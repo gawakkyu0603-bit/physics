@@ -178,6 +178,60 @@
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
+      "slug": "ostqd-matrix-gauss",
+      "field": "quantum-gravity",
+      "archive_slug": "autonomous-matrix-block-open-dynamics",
+      "title": "Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes",
+      "author": "Yohtaro Soga",
+      "date": "2026-11-29",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 4,
+      "source_path": "quantum-gravity/autonomous-matrix-block-open-dynamics/materials",
+      "content_prefix": "ostqd-matrix-gauss-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–Matrix Gauss",
+      "summary": {
+        "en": "The fourth OSTQD study tests earlier observer-separated constraints in gauged matrix quantum mechanics: full-Gauss bare-vacuum collapse, scalar fuzzy-sphere gaps, gauge-covariant reduced dynamics, sector entropy, finite-N trace codes and conditional selective-record bounds."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore gauge constraints, fuzzy spheres, radiation entropy and quantum records."
+        },
+        "student": {
+          "en": "Work through block Gauss operators, covariant channels, entropy, Gram matrices and record probabilities."
+        },
+        "expert": {
+          "en": "Examine exact shell projections, no-go hypotheses, algebraic equivalences and independent model boundaries."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover all five theorems and Proposition 1: bare-vacuum collapse, scalar Laplacian bounds, equivariant open dynamics, ambient-trace entropy, trace encodings, selective records, concentration and trace scaling.",
+          "Four evidence classes separate exact Fock-cutoff calculations, fixed-background/invariant theory, algebraic results and independent toy benchmarks. Full interacting evaporation, microscopic outcome selection, full fluctuation Hessians and a continuum gravitational limit remain open."
+        ]
+      },
+      "hero_figure": "ostqd-matrix-gauss-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-matrix-gauss.pdf",
+          "source_path": "quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf",
+          "sha256": "496160284061556837862b28db02773ab58ebc755bd58dd432ef438a932268f5",
+          "page_count": 31
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     }
   ],
   "languages": [

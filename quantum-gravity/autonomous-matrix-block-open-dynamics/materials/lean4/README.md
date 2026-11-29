@@ -1,0 +1,29 @@
+# `OSTQD_MatrixGauss` — Lean 4.36.0 + Mathlib4 Formalization
+
+Independent Lean 4.36.0 (`leanprover/lean4:v4.36.0`) + Mathlib4 (`v4.36.0`) formal verification library accompanying *Autonomous $U(N)$ Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-$N$ Non-Isometric Trace Codes*.
+
+## Modules (63 audited theorem declarations)
+
+- `OSTQD_MatrixGauss/BlockDecomp.lean` (12): Frobenius norm characterization, trace-Frobenius identity, anti-Hermiticity of Hermitian commutators, exact Hermitian-commutator square Gram positivity (`negative_commutator_square_eq_gram`: $-[A,B]^2=[A,B]^\dagger[A,B]$), exact scalar-matrix Yang–Mills potential positivity $-\mathrm{Re}\,\mathrm{Tr}([X,Y]^2) = \|[X,Y]\|_F^2$, exact $2 \times 2$ block commutator expansion on $\mathrm{Fin}\,n_A \oplus \mathrm{Fin}\,n_B$, diagonal commutator trace cancellation, exact opposite-sign $U(1)_{\mathrm{rel}}$ off-diagonal flux identity, total block Gauss trace vanishing, separated-brane commutator action, and exact spin-blind transverse-separation commutator mass gap $d^2(\|Y_{AB}\|_F^2 + \|Y_{BA}\|_F^2)$.
+- `OSTQD_MatrixGauss/GaussNoGo.lean` (10): Exact $\mathfrak{u}(N)$ adjoint Lie algebra, operator-level global trace vanishing $\sum_p G_{pp} = 0$, exact block-$A$/block-$B$ relative flux identities $\mathrm{Tr}_A G_{AA} = -\mathrm{Tr}_B G_{BB} = Q_{\mathrm{rel}}$, general-$(n_A, n_B)$ Fixed-Frame Full-$U(N)$ Off-Diagonal Vacuum Collapse theorem on all individual modes and every traceless $SU(N)$ combination ($\mathrm{Tr}\,T = 0$), concrete $N=2$ bosonic quadratic non-factorization witness, exact 8D $N=2$ traceless adjoint-fermion $\mathfrak{su}(2)$ Lie algebra and sharpness contrast ($N_{\mathrm{off}}=0$ vacuum collapse vs. $N_{\mathrm{off}}=2$ Pauli-filled factorized top state), and residual $U(N_A)\times U(N_B)$ single-string prohibition vs. color-singlet pair survival.
+- `OSTQD_MatrixGauss/FuzzySpinBundle.lean` (9): Exact commutation of $U(N)$ gauge conjugation with $O(3)$ orthogonal transformations, $O(3)$ invariance of $\sum_{I=1}^3 [X^I, P^I]$, exact induced off-diagonal $SU(2)$ Lie algebra on $\mathrm{Hom}(\mathbb{C}^{n_B}, \mathbb{C}^{n_A})$, explicit $j = 1/2, 1$ Lie algebra checks, concentric fuzzy-sphere monopole bundle witnesses for $(2,1)$ ($\mathcal{O}(1), \ell=1/2$), $(3,1)$ ($\mathcal{O}(2), \ell=1$), and $(3,2)$ ($\mathcal{O}(1), \ell=1/2 \oplus 3/2$), exact $D=3$ ($N_A=N_B=2, r_A=2, r_B=1, d=0$) concentric scalar-Laplacian witness ($\lambda_0 = 3/4 < (r_A-r_B)^2 = 1$), and spin-blindness of the $D \ge 4$ transverse 4th-direction commutator mass gap.
+- `OSTQD_MatrixGauss/CovariantOpenDynamics.lean` (7): $G$-covariant Heisenberg dual algebra closure, singlet-portal central sector conservation, concrete 4D $SU(2)$ adjoint-covariant CPTP witness ($\mathbf{1} \to \mathbf{3}$ with probability $1$), general GKSL trace preservation, exact $(t,s)$ commutation $[\mathcal{H}_B, \mathcal{D}] = 0$ for Bohr-frequency Davies eigenoperators, KMS stationarity and nonpositive diagonal GNS $\chi^2$ dissipation rate under detailed balance, and discrete Duhamel telescoping.
+- `OSTQD_MatrixGauss/TraceCodeAndEntropy.lean` (14): Exact $2\times 2$ Cayley–Hamilton identity, $2\times 2$ cubic trace relation, $2\times 2$ two-matrix Procesi identity, $3\times 3$ quartic trace relation, $N=2$ ($K\le 2$) low-degree functional injectivity witness, explicit nonzero Cayley–Hamilton null-space witnesses for $(N=2, K=3)$ and $(N=3, K=4)$, sequential intertwining composition identity and conditional kernel obstruction, Gram metric-preservation necessity (`unitary_intertwining_preserves_gram`: $UV=VW\implies W^\dagger(V^\dagger V)W=V^\dagger V$), positive witness of a non-injective map ($\dim\ker V=1$) satisfying exact all-order intertwining $H_{\mathrm{phys}}^n V = V H_{\mathrm{eff}}^n$, exact ambient-trace three-term sector entropy decomposition, boundary endpoint vanishing, sharp Fano sector-concentration bound, and exact all-order orthogonal-sector transition vanishing ($PEP=0$).
+- `OSTQD_MatrixGauss/Layer2MatrixBoundary.lean` (11): Exact vanishing of relative cross-sector coherent Kraus interference on $\mathcal{A}_{\mathrm{out}}$, central Kraus mixing equivalence to classical mixing, exact quadratic $\mathcal{O}(\|\delta K\|^2)$ joint-probability record-orthogonality trace identities for single-Kraus (`asymptotic_record_orthogonality_quadratic_defect`) and multi-Kraus outcome sums (`asymptotic_record_orthogonality_outcome_sum_defect`, given $F_b K_{a,\alpha}^{(0)}=0$), arbitrary-dimension Layer-1 invariance under unitary Kraus-list mixing $U(r)$, existential arbitrary-$m\ge 2$ dephasing family (continuous $SO(2)\subset U(2)$ single-shot Born-weight shift at zero Layer-1 change), general Choi-rank-1 unitary-channel common-output conditional-state invariance ($K_x = c_x U \implies U\rho U^\dagger$) and its identity-channel specialization ($U = \mathbf{1}_m \implies \rho$), $m=1$ Abelian uniqueness contrast, per-branch gauge-covariant unraveling Born/algebra consistency, and finite-$N$ Segal-entropy branch-split trace-scale invariance.
+- `OSTQD_MatrixGauss/AxiomCheck.lean`: Audits every one of the 63 public declarations via `#print axioms` confirming sole dependence on `[propext, Classical.choice, Quot.sound]`.
+
+## Reproduction
+
+```bash
+lake exe cache get
+lake build +OSTQD_MatrixGauss.BlockDecomp
+lake build +OSTQD_MatrixGauss.GaussNoGo
+lake build +OSTQD_MatrixGauss.FuzzySpinBundle
+lake build +OSTQD_MatrixGauss.CovariantOpenDynamics
+lake build +OSTQD_MatrixGauss.TraceCodeAndEntropy
+lake build +OSTQD_MatrixGauss.Layer2MatrixBoundary
+lake build OSTQD_MatrixGauss
+lake env lean OSTQD_MatrixGauss/AxiomCheck.lean
+```
+
+Complete build logs, forbidden-token scan (`ZERO FORBIDDEN TOKENS FOUND.`), and `#print axioms` audit are archived in `VERIFICATION_LOG.txt`.

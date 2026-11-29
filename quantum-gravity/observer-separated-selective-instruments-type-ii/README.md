@@ -15,3 +15,4 @@ Conditional steering obstructions and contextual Born records; a general semifin
 - Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)
 - Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)
 - Paper 3: Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras (this study)
+- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)

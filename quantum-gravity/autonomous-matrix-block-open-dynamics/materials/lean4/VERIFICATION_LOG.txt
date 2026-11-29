@@ -1,0 +1,137 @@
+=== OSTQD_MatrixGauss Lean 4.36.0 Verification Log ===
+Date (UTC): 2026-11-29T03:00:19Z
+Lean version: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+=== 1. lake build OSTQD_MatrixGauss ===
+⚠ [6370/6384] Built OSTQD_MatrixGauss.BlockDecomp (17s)
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6371/6384] Ran OSTQD_MatrixGauss.BlockDecomp:irArts
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixGauss/BlockDecomp.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6372/6384] Built OSTQD_MatrixGauss.TraceCodeAndEntropy (8.8s)
+warning: OSTQD_MatrixGauss/TraceCodeAndEntropy.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6373/6384] Ran OSTQD_MatrixGauss.TraceCodeAndEntropy:irArts
+warning: OSTQD_MatrixGauss/TraceCodeAndEntropy.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6374/6384] Built OSTQD_MatrixGauss.CovariantOpenDynamics (17s)
+✔ [6376/6384] Built OSTQD_MatrixGauss.Layer2MatrixBoundary (17s)
+✔ [6378/6384] Built OSTQD_MatrixGauss.FuzzySpinBundle (35s)
+✔ [6380/6384] Built OSTQD_MatrixGauss.GaussNoGo (39s)
+✔ [6382/6384] Built OSTQD_MatrixGauss (1.8s)
+Build completed successfully (6384 jobs).
+
+=== 2. Axiom Audit (OSTQD_MatrixGauss/AxiomCheck.lean) ===
+'OSTQD_MatrixGauss.frobNormSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.frobNormSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.trace_conjTranspose_mul_self_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.hermitian_comm_antiHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.negative_commutator_square_eq_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.ym_potential_eq_frobNormSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.fromBlocks_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.diag_block_comm_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.offdiag_flux_opposite_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.block_total_gauss_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.separated_branes_comm_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.separated_branes_ym_mass_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.gauss_adjoint_lie_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.gaussOp_total_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.gaussOp_blockA_trace_eq_rel_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.gaussOp_blockB_trace_eq_neg_blockA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.full_un_offdiag_vacuum_collapse_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.full_un_offdiag_vacuum_collapse_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.su2_quadratic_singlet_requires_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.su2_fermion_8d_gauss_lie_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.su2_fermion_8d_noff_zero_vs_top_state_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.residual_gauss_single_string_forbidden_pair_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.gauge_commutes_with_so3_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.gauss_commutator_so3_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.fuzzy_offdiag_su2_lie_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.su2_spin_half_and_one_lie_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.fuzzy_monopole_2_1_spin_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.fuzzy_monopole_3_1_spin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.fuzzy_monopole_3_2_clebsch_gordan_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.concentric_fuzzy_spin_half_scalar_laplacian_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.fuzzy_radial_gap_commutes_with_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.covariant_channel_preserves_gauge_invariant_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.singlet_kraus_preserves_central_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.su2_adjoint_portal_induces_sector_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.gksl_trace_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.davies_eigenoperators_commute_with_hamiltonian_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.davies_kms_stationary_and_gns_chi2_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.discrete_duhamel_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.cayley_hamilton_2x2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.trace_relation_2x2_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.procesi_2x2_two_matrix_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.trace_relation_3x3_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.trace_code_2x2_low_degree_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.trace_code_2x2_high_degree_nontrivial_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.trace_code_3x3_high_degree_nontrivial_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.sequential_intertwining_composition_and_kernel_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.unitary_intertwining_preserves_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.noninjective_code_exact_intertwining_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.three_term_sector_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.sector_entropy_endpoint_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.delta_gauss_fano_concentration_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.superselection_all_order_transition_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.central_sector_cross_interference_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.central_kraus_mixing_equals_classical_mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.asymptotic_record_orthogonality_quadratic_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.asymptotic_record_orthogonality_outcome_sum_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.intrasector_unitary_kraus_gauge_preserves_layer1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.matrix_layer2_nonderivation_intrasector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixGauss.choi_rank_one_unitary_channel_conditional_state_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.choi_rank_one_identity_channel_conditional_state_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.abelian_sector_m1_conditional_state_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.covariant_unraveling_layer1_and_born_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixGauss.finite_n_segal_branch_split_scale_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== 3. Forbidden Token Scan (sorry / admit / axiom / unsafe / implemented_by / native_decide / partial) ===
+ZERO FORBIDDEN TOKENS FOUND.

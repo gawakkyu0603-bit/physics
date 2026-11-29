@@ -79,5 +79,32 @@
     "figures": 5,
     "tables": 0,
     "h2_sections": 10
+  },
+  "en/quantum-gravity/ostqd-matrix-gauss/general.html": {
+    "source_text_characters_including_tex": 8126,
+    "source_words_including_tex": 1139,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-matrix-gauss/student.html": {
+    "source_text_characters_including_tex": 8628,
+    "source_words_including_tex": 1094,
+    "math_expressions": 9,
+    "display_equations": 9,
+    "figures": 5,
+    "tables": 3,
+    "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-matrix-gauss/expert.html": {
+    "source_text_characters_including_tex": 12003,
+    "source_words_including_tex": 1473,
+    "math_expressions": 11,
+    "display_equations": 11,
+    "figures": 5,
+    "tables": 2,
+    "h2_sections": 9
   }
 }

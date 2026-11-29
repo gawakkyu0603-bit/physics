@@ -1,0 +1,83 @@
+import OSTQD_MatrixGauss
+
+/-!
+# OSTQD_MatrixGauss.AxiomCheck
+
+Audits every public theorem declaration in `OSTQD_MatrixGauss` to verify that all proofs
+depend strictly on the standard three Lean 4 axioms `[propext, Classical.choice, Quot.sound]`.
+-/
+
+-- Module 1: BlockDecomp (12)
+#print axioms OSTQD_MatrixGauss.frobNormSq_nonneg
+#print axioms OSTQD_MatrixGauss.frobNormSq_eq_zero_iff
+#print axioms OSTQD_MatrixGauss.trace_conjTranspose_mul_self_re
+#print axioms OSTQD_MatrixGauss.hermitian_comm_antiHermitian
+#print axioms OSTQD_MatrixGauss.negative_commutator_square_eq_gram
+#print axioms OSTQD_MatrixGauss.ym_potential_eq_frobNormSq
+#print axioms OSTQD_MatrixGauss.fromBlocks_comm
+#print axioms OSTQD_MatrixGauss.diag_block_comm_trace_zero
+#print axioms OSTQD_MatrixGauss.offdiag_flux_opposite_sign
+#print axioms OSTQD_MatrixGauss.block_total_gauss_trace_zero
+#print axioms OSTQD_MatrixGauss.separated_branes_comm_offdiag
+#print axioms OSTQD_MatrixGauss.separated_branes_ym_mass_gap
+
+-- Module 2: GaussNoGo (10)
+#print axioms OSTQD_MatrixGauss.gauss_adjoint_lie_algebra
+#print axioms OSTQD_MatrixGauss.gaussOp_total_trace_zero
+#print axioms OSTQD_MatrixGauss.gaussOp_blockA_trace_eq_rel_flux
+#print axioms OSTQD_MatrixGauss.gaussOp_blockB_trace_eq_neg_blockA
+#print axioms OSTQD_MatrixGauss.full_un_offdiag_vacuum_collapse_modes
+#print axioms OSTQD_MatrixGauss.full_un_offdiag_vacuum_collapse_traceless
+#print axioms OSTQD_MatrixGauss.su2_quadratic_singlet_requires_offdiag
+#print axioms OSTQD_MatrixGauss.su2_fermion_8d_gauss_lie_algebra
+#print axioms OSTQD_MatrixGauss.su2_fermion_8d_noff_zero_vs_top_state_contrast
+#print axioms OSTQD_MatrixGauss.residual_gauss_single_string_forbidden_pair_allowed
+
+-- Module 3: FuzzySpinBundle (9)
+#print axioms OSTQD_MatrixGauss.gauge_commutes_with_so3_rotation
+#print axioms OSTQD_MatrixGauss.gauss_commutator_so3_invariant
+#print axioms OSTQD_MatrixGauss.fuzzy_offdiag_su2_lie_algebra
+#print axioms OSTQD_MatrixGauss.su2_spin_half_and_one_lie_algebra
+#print axioms OSTQD_MatrixGauss.fuzzy_monopole_2_1_spin_half
+#print axioms OSTQD_MatrixGauss.fuzzy_monopole_3_1_spin_one
+#print axioms OSTQD_MatrixGauss.fuzzy_monopole_3_2_clebsch_gordan_witness
+#print axioms OSTQD_MatrixGauss.concentric_fuzzy_spin_half_scalar_laplacian_witness
+#print axioms OSTQD_MatrixGauss.fuzzy_radial_gap_commutes_with_spin
+
+-- Module 4: CovariantOpenDynamics (7)
+#print axioms OSTQD_MatrixGauss.covariant_channel_preserves_gauge_invariant_algebra
+#print axioms OSTQD_MatrixGauss.singlet_kraus_preserves_central_sector
+#print axioms OSTQD_MatrixGauss.su2_adjoint_portal_induces_sector_transition
+#print axioms OSTQD_MatrixGauss.gksl_trace_preserving
+#print axioms OSTQD_MatrixGauss.davies_eigenoperators_commute_with_hamiltonian_flow
+#print axioms OSTQD_MatrixGauss.davies_kms_stationary_and_gns_chi2_decay
+#print axioms OSTQD_MatrixGauss.discrete_duhamel_telescoping
+
+-- Module 5: TraceCodeAndEntropy (14)
+#print axioms OSTQD_MatrixGauss.cayley_hamilton_2x2_exact
+#print axioms OSTQD_MatrixGauss.trace_relation_2x2_cubic
+#print axioms OSTQD_MatrixGauss.procesi_2x2_two_matrix_identity
+#print axioms OSTQD_MatrixGauss.trace_relation_3x3_quartic
+#print axioms OSTQD_MatrixGauss.trace_code_2x2_low_degree_injective
+#print axioms OSTQD_MatrixGauss.trace_code_2x2_high_degree_nontrivial_kernel
+#print axioms OSTQD_MatrixGauss.trace_code_3x3_high_degree_nontrivial_kernel
+#print axioms OSTQD_MatrixGauss.sequential_intertwining_composition_and_kernel_obstruction
+#print axioms OSTQD_MatrixGauss.unitary_intertwining_preserves_gram
+#print axioms OSTQD_MatrixGauss.noninjective_code_exact_intertwining_witness
+#print axioms OSTQD_MatrixGauss.three_term_sector_entropy_exact
+#print axioms OSTQD_MatrixGauss.sector_entropy_endpoint_vanishing
+#print axioms OSTQD_MatrixGauss.delta_gauss_fano_concentration_bound
+#print axioms OSTQD_MatrixGauss.superselection_all_order_transition_vanishes
+
+-- Module 6: Layer2MatrixBoundary (11)
+#print axioms OSTQD_MatrixGauss.central_sector_cross_interference_vanishes
+#print axioms OSTQD_MatrixGauss.central_kraus_mixing_equals_classical_mixture
+#print axioms OSTQD_MatrixGauss.asymptotic_record_orthogonality_quadratic_defect
+#print axioms OSTQD_MatrixGauss.asymptotic_record_orthogonality_outcome_sum_defect
+#print axioms OSTQD_MatrixGauss.intrasector_unitary_kraus_gauge_preserves_layer1
+#print axioms OSTQD_MatrixGauss.matrix_layer2_nonderivation_intrasector
+#print axioms OSTQD_MatrixGauss.choi_rank_one_unitary_channel_conditional_state_invariant
+#print axioms OSTQD_MatrixGauss.choi_rank_one_identity_channel_conditional_state_invariant
+#print axioms OSTQD_MatrixGauss.abelian_sector_m1_conditional_state_unique
+#print axioms OSTQD_MatrixGauss.covariant_unraveling_layer1_and_born_consistent
+#print axioms OSTQD_MatrixGauss.finite_n_segal_branch_split_scale_invariant

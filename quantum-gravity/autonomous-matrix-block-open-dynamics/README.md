@@ -1,0 +1,28 @@
+# Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes
+
+Yohtaro Soga · November 29, 2026
+
+The fourth OSTQD study tests earlier observer-separated constraints in gauged matrix quantum mechanics: full-Gauss bare-vacuum collapse, scalar fuzzy-sphere gaps, gauge-covariant reduced dynamics, sector entropy, finite-N trace codes and conditional selective-record bounds.
+
+| Result | Scope |
+| --- | --- |
+| Gauss-law obstruction and fuzzy spheres | Full U(N) invariance plus fixed-frame zero off-diagonal occupation forces the traceless vacuum. Residual block singlets allow neutral pairs; scalar bounds do not establish full Hessian stability. |
+| Gauge-covariant open dynamics | Extended product-preparation channels, sector selection rules and conditional Davies limits. |
+| Sector entropy | Number, Gauss-edge and sector-bulk terms under the ambient trace. Independent lattice turnover is not derived from the full matrix model. |
+| Finite-N trace codes | Single-matrix bosonic trace relations, physical Gram matrices and exact intertwining criterion; specific interacting leakage. |
+| Selective records | Relative central-sector interference, joint mismatch bounds, existential Kraus freedom, sector entropy concentration and trace scaling. |
+
+[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+
+## English reading guides
+
+[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html)
+
+## OSTQD research series
+
+- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)
+- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)
+- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)
+- Paper 4: Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes (this study)
+
+The four evidence classes separate exact Fock-cutoff calculations, fixed-background/invariant calculations, general algebraic results and independent toy benchmarks. The continuum and microscopic dynamical bridges remain open.
