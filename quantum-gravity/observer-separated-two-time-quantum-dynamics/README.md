@@ -18,3 +18,4 @@ Five conditional finite-dimensional results: autonomous algebra closure versus r
 - Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)
 - Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)
 - Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)
+- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)

@@ -232,6 +232,60 @@
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
+      "slug": "ostqd-matrix-qrf-rs",
+      "field": "quantum-gravity",
+      "archive_slug": "cross-perspective-rigidity-matrix-qrf",
+      "title": "Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks",
+      "author": "Yohtaro Soga",
+      "date": "2026-11-29",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 5,
+      "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials",
+      "content_prefix": "ostqd-matrix-qrf-rs-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–Matrix QRF / RS",
+      "summary": {
+        "en": "The fifth OSTQD study classifies exactly repeatable instruments and bounds every approximately repeatable CP branch independently of dimension and spectral gap. It develops modular Kraus constraints and controlled gauged matrix reference-frame, dressed-code, and finite-bath benchmarks."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore repeatable records, approximate agreement, relational frames and finite-bath memory."
+        },
+        "student": {
+          "en": "Work through CP instruments, effect projections, Bohr blocks, Gaussian squeezing and reduced-map compatibility."
+        },
+        "expert": {
+          "en": "Examine branch granularity, universal epsilon-RS bounds, quadratic Hessians and benchmark controls."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover Theorems 1–4 and Proposition 1: repeatability and quantitative rigidity, modular Kraus freedom, Gauss-reduced kinetic and potential Hessians, dressed dictionaries, Pechukas compatibility, fixed-N trace rank and a finite SU(3) bath.",
+          "The results assume linear CP instruments and Born probabilities. Immediate same-space reapplication is an operational idealization. The frozen backgrounds, reduced infall and finite-bath models do not derive a causal horizon, real-time evaporation or single-trial actualization."
+        ]
+      },
+      "hero_figure": "ostqd-matrix-qrf-rs-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-matrix-qrf-rs.pdf",
+          "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf",
+          "sha256": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9",
+          "page_count": 28
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     }
   ],
   "languages": [

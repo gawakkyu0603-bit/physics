@@ -1,0 +1,90 @@
+import OSTQD_MatrixQRF_RS
+
+-- Module 1: GaussSqueezing (13 declarations)
+#print axioms OSTQD_MatrixQRF_RS.coset_metric_kernel_unsqueezed
+#print axioms OSTQD_MatrixQRF_RS.coset_metric_nonzero_spec_transfer
+#print axioms OSTQD_MatrixQRF_RS.metricZ_ge_one
+#print axioms OSTQD_MatrixQRF_RS.metricZ_gt_one
+#print axioms OSTQD_MatrixQRF_RS.metricZ_strictAnti_r
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_sq_add_sqTanh_sq
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_pos
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_le_one
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_lt_one_of_gt_one
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_frequency_cancellation
+#print axioms OSTQD_MatrixQRF_RS.sqOverlap_strictAnti_ge_one
+#print axioms OSTQD_MatrixQRF_RS.anderson_orthogonality_catastrophe
+#print axioms OSTQD_MatrixQRF_RS.soft_cloud_centrifugal_variance_compression
+
+-- Module 2: FiniteNGramFloor (13 declarations)
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_transpose
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_zero_eq_zero
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_vCH4_vanishes_le_three
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_vCH4_nonzero_at_four
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_vCH3_vanishes_le_two
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_vCH3_nonzero_at_three
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_one_eq_rank_one
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_vCH4_last_entry
+#print axioms OSTQD_MatrixQRF_RS.gramDeg4_four_det_pos
+#print axioms OSTQD_MatrixQRF_RS.gram_contraction_forbids_intertwining
+#print axioms OSTQD_MatrixQRF_RS.pechukas_contraction_choi_negative
+#print axioms OSTQD_MatrixQRF_RS.pechukas_commuting_evolution_unitary_cptp
+#print axioms OSTQD_MatrixQRF_RS.pechukas_dephasing_recoherence_iff_psd
+
+-- Module 3: ModularKraus (9 declarations)
+#print axioms OSTQD_MatrixQRF_RS.modUnitary_conjTranspose_mul
+#print axioms OSTQD_MatrixQRF_RS.modUnitary_conj_bohrEigenOp
+#print axioms OSTQD_MatrixQRF_RS.bohrEigenOp_branch_modular_covariant
+#print axioms OSTQD_MatrixQRF_RS.nondeg_gap_bohr_space_one_dim
+#print axioms OSTQD_MatrixQRF_RS.centralizer_zero_freq_continuous_freedom
+#print axioms OSTQD_MatrixQRF_RS.tracial_limit_trivial_modular_flow
+#print axioms OSTQD_MatrixQRF_RS.nonminimal_bohr_kraus_prob_split_freedom
+#print axioms OSTQD_MatrixQRF_RS.branch_phase_leaves_cp_branch_invariant
+#print axioms OSTQD_MatrixQRF_RS.zero_freq_commutant_nondeg_iff_diagonal
+
+-- Module 4: ExactRSRigidity (15 declarations)
+#print axioms OSTQD_MatrixQRF_RS.trace_mul_conjTranspose_re_eq_frobSq
+#print axioms OSTQD_MatrixQRF_RS.trace_conjTranspose_mul_re_eq_frobSq
+#print axioms OSTQD_MatrixQRF_RS.frobSq_nonneg
+#print axioms OSTQD_MatrixQRF_RS.frobSq_eq_zero_iff
+#print axioms OSTQD_MatrixQRF_RS.trace_cpApply_eq_trace_cpDual
+#print axioms OSTQD_MatrixQRF_RS.cpDual_one_isHermitian
+#print axioms OSTQD_MatrixQRF_RS.cross_branch_zero_iff_kraus_prod_zero
+#print axioms OSTQD_MatrixQRF_RS.rs_automatic_range_orthogonality
+#print axioms OSTQD_MatrixQRF_RS.exact_rs_rigidity_forward
+#print axioms OSTQD_MatrixQRF_RS.exact_rs_rigidity_converse
+#print axioms OSTQD_MatrixQRF_RS.intra_branch_kraus_unitary_invariant
+#print axioms OSTQD_MatrixQRF_RS.two_observer_cpl_cross_orthogonality
+#print axioms OSTQD_MatrixQRF_RS.two_observer_cpl_misalignment_sin_sq
+#print axioms OSTQD_MatrixQRF_RS.exact_cpl_coarse_graining_nonunique
+#print axioms OSTQD_MatrixQRF_RS.exact_cpl_output_commutant_abelian
+
+-- Module 5: EpsilonRSRigidity (11 declarations)
+#print axioms OSTQD_MatrixQRF_RS.isLeftContraction_of_psd
+#print axioms OSTQD_MatrixQRF_RS.markov_psd_trace_bound
+#print axioms OSTQD_MatrixQRF_RS.approximate_projector_overlap_bound
+#print axioms OSTQD_MatrixQRF_RS.norm_trace_conjTranspose_mul_le
+#print axioms OSTQD_MatrixQRF_RS.frobSq_projector_pythagoras
+#print axioms OSTQD_MatrixQRF_RS.gentle_measurement_dual_trace_norm
+#print axioms OSTQD_MatrixQRF_RS.cpApply_gentle_measurement_bound
+#print axioms OSTQD_MatrixQRF_RS.cpApply_projected_leak_bound
+#print axioms OSTQD_MatrixQRF_RS.universal_epsilon_rs_rigidity_general_tau
+#print axioms OSTQD_MatrixQRF_RS.universal_epsilon_rs_rigidity
+#print axioms OSTQD_MatrixQRF_RS.epsilon_rs_sqrt_sharpness_witness
+
+-- Module 6: NoGoAndGisin (16 declarations)
+#print axioms OSTQD_MatrixQRF_RS.rank1_replacer_exact_nogo
+#print axioms OSTQD_MatrixQRF_RS.rank1_replacer_quantitative_lower_bound
+#print axioms OSTQD_MatrixQRF_RS.rank1_replacer_three_branch_pair_counterexample
+#print axioms OSTQD_MatrixQRF_RS.primitive_full_rank_no_absorbing_split
+#print axioms OSTQD_MatrixQRF_RS.primitive_power_no_absorbing_split
+#print axioms OSTQD_MatrixQRF_RS.unitary_channel_no_nontrivial_rs_split
+#print axioms OSTQD_MatrixQRF_RS.bitflip_violates_absorption
+#print axioms OSTQD_MatrixQRF_RS.depolarizing_violates_absorption
+#print axioms OSTQD_MatrixQRF_RS.partial_dephasing_exact_cpl_defect
+#print axioms OSTQD_MatrixQRF_RS.partial_dephasing_cpl_lower_bound
+#print axioms OSTQD_MatrixQRF_RS.partial_dephasing_general_M_lower_bound
+#print axioms OSTQD_MatrixQRF_RS.partial_dephasing_three_branch_counterexample
+#print axioms OSTQD_MatrixQRF_RS.gisin_state_dependent_projector_signaling
+#print axioms OSTQD_MatrixQRF_RS.multiplicity_one_abelian_commutant
+#print axioms OSTQD_MatrixQRF_RS.multiplicity_two_nonabelian_commutant
+#print axioms OSTQD_MatrixQRF_RS.rare_branch_small_joint_cpl_large_conditional_error

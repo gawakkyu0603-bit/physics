@@ -18,3 +18,4 @@ Thermal eigenoperators and tracking, frozen JT cumulants and exact reversible en
 - Paper 2: Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity (this study)
 - Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)
 - Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)
+- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)

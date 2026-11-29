@@ -106,5 +106,32 @@
     "figures": 5,
     "tables": 2,
     "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-matrix-qrf-rs/general.html": {
+    "source_text_characters_including_tex": 8499,
+    "source_words_including_tex": 1207,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-matrix-qrf-rs/student.html": {
+    "source_text_characters_including_tex": 9080,
+    "source_words_including_tex": 1207,
+    "math_expressions": 6,
+    "display_equations": 6,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html": {
+    "source_text_characters_including_tex": 11477,
+    "source_words_including_tex": 1448,
+    "math_expressions": 6,
+    "display_equations": 6,
+    "figures": 5,
+    "tables": 2,
+    "h2_sections": 9
   }
 }

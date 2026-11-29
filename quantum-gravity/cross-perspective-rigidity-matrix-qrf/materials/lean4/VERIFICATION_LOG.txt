@@ -1,0 +1,154 @@
+=== OSTQD_MatrixQRF_RS Lean 4.36.0 Verification Log ===
+Date (UTC): 2026-11-29T12:54:05Z
+Lean version: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+=== 1. lake build OSTQD_MatrixQRF_RS ===
+⚠ [6374/6388] Replayed OSTQD_MatrixQRF_RS.ModularKraus
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6375/6388] Ran OSTQD_MatrixQRF_RS.ModularKraus:irArts
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ModularKraus.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6376/6388] Replayed OSTQD_MatrixQRF_RS.ExactRSRigidity
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6377/6388] Ran OSTQD_MatrixQRF_RS.ExactRSRigidity:irArts
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/ExactRSRigidity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6380/6388] Built OSTQD_MatrixQRF_RS.GaussSqueezing (15s)
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Topology.Algebra.Order.LiminfLimsup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6381/6388] Ran OSTQD_MatrixQRF_RS.GaussSqueezing:irArts
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Topology.Algebra.Order.LiminfLimsup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/GaussSqueezing.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6382/6388] Built OSTQD_MatrixQRF_RS.EpsilonRSRigidity (17s)
+⚠ [6384/6388] Built OSTQD_MatrixQRF_RS.FiniteNGramFloor (23s)
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6385/6388] Ran OSTQD_MatrixQRF_RS.FiniteNGramFloor:irArts
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6386/6388] Built OSTQD_MatrixQRF_RS (2.2s)
+Build completed successfully (6388 jobs).
+
+=== 2. Axiom Audit (OSTQD_MatrixQRF_RS/AxiomCheck.lean) ===
+'OSTQD_MatrixQRF_RS.coset_metric_kernel_unsqueezed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.coset_metric_nonzero_spec_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.metricZ_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.metricZ_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.metricZ_strictAnti_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_sq_add_sqTanh_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_lt_one_of_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_frequency_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.sqOverlap_strictAnti_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.anderson_orthogonality_catastrophe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.soft_cloud_centrifugal_variance_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_zero_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_vCH4_vanishes_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_vCH4_nonzero_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_vCH3_vanishes_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_vCH3_nonzero_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_one_eq_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_vCH4_last_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gramDeg4_four_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gram_contraction_forbids_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.pechukas_contraction_choi_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.pechukas_commuting_evolution_unitary_cptp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.pechukas_dephasing_recoherence_iff_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.modUnitary_conjTranspose_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.modUnitary_conj_bohrEigenOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.bohrEigenOp_branch_modular_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.nondeg_gap_bohr_space_one_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.centralizer_zero_freq_continuous_freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.tracial_limit_trivial_modular_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.nonminimal_bohr_kraus_prob_split_freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.branch_phase_leaves_cp_branch_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.zero_freq_commutant_nondeg_iff_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.trace_mul_conjTranspose_re_eq_frobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.trace_conjTranspose_mul_re_eq_frobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.frobSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.frobSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.trace_cpApply_eq_trace_cpDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.cpDual_one_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.cross_branch_zero_iff_kraus_prod_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.rs_automatic_range_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.exact_rs_rigidity_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.exact_rs_rigidity_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.intra_branch_kraus_unitary_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.two_observer_cpl_cross_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.two_observer_cpl_misalignment_sin_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.exact_cpl_coarse_graining_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.exact_cpl_output_commutant_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.isLeftContraction_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.markov_psd_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.approximate_projector_overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.norm_trace_conjTranspose_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.frobSq_projector_pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.gentle_measurement_dual_trace_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.cpApply_gentle_measurement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.cpApply_projected_leak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.universal_epsilon_rs_rigidity_general_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.universal_epsilon_rs_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.epsilon_rs_sqrt_sharpness_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.rank1_replacer_exact_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.rank1_replacer_quantitative_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.rank1_replacer_three_branch_pair_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.primitive_full_rank_no_absorbing_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.primitive_power_no_absorbing_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.unitary_channel_no_nontrivial_rs_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.bitflip_violates_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.depolarizing_violates_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.partial_dephasing_exact_cpl_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.partial_dephasing_cpl_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.partial_dephasing_general_M_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.partial_dephasing_three_branch_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.gisin_state_dependent_projector_signaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_MatrixQRF_RS.multiplicity_one_abelian_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.multiplicity_two_nonabelian_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MatrixQRF_RS.rare_branch_small_joint_cpl_large_conditional_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== 3. Forbidden Token Scan ===
+ZERO FORBIDDEN TOKENS FOUND.

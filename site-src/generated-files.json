@@ -12,6 +12,11 @@
       "sha256": "496160284061556837862b28db02773ab58ebc755bd58dd432ef438a932268f5"
     },
     {
+      "path": "downloads/ostqd-matrix-qrf-rs.pdf",
+      "role": "document",
+      "sha256": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9"
+    },
+    {
       "path": "downloads/ostqd-sk-jt.pdf",
       "role": "document",
       "sha256": "cdc640d99df6a64483964943d2d3c604f50f72368f4031ed82165335225ae656"
@@ -24,102 +29,122 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "5150faaae25edfee598045e83080336c988ca2f4546fbb9fc8ebf3f753a8ff62"
+      "sha256": "26ce9a25540f2cad1e346f26ea5a3b0899c1e8844b3efe56fa070e297152a6b5"
     },
     {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
-      "sha256": "ad27091ce4773ecffe7f7b3528e2d4720de4b40e401a731afd0a8f79c9e719de"
+      "sha256": "b563099d10cad92f5eec5c6c371c3100faf28feb63de87aa9a0a002febeeb712"
     },
     {
       "path": "en/quantum-gravity/ostqd-layer2-type2/expert.html",
       "role": "page",
-      "sha256": "f2027ab4931f230d45d3534a48143329814dfe0824ca8226a8cf93acc80ba34b"
+      "sha256": "dd320be031b00d6ec56766ffc7b4a9683be130248be3c2bb0aebd71020682e88"
     },
     {
       "path": "en/quantum-gravity/ostqd-layer2-type2/general.html",
       "role": "page",
-      "sha256": "3cfb457351c90941f11cf7d2f2d13ffb87995aca38e4407c78785fe82ecb7203"
+      "sha256": "8dc6991867b6ff850dad27dc01d0abc499ea9180c1ca967ea758da72fb59278c"
     },
     {
       "path": "en/quantum-gravity/ostqd-layer2-type2/index.html",
       "role": "page",
-      "sha256": "3cc072d8da2b3a894bcd46db6e992950fc656f3e040c41dc3d2a3fdcebc3646a"
+      "sha256": "af800bec1fcef1e5188d3e914e38d918a1c268699a0c6778bd2d38d4722c67c6"
     },
     {
       "path": "en/quantum-gravity/ostqd-layer2-type2/student.html",
       "role": "page",
-      "sha256": "bcb2ae2ed78fbe671937d6c338fd20d873147384485db1b7f301917a0e3f9c09"
+      "sha256": "89e6ba7a0dd20a6984c33e4168db403de126c705c3aeba464f63a757104cfc8e"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-gauss/expert.html",
       "role": "page",
-      "sha256": "a7121d3fe57edbca8b3f7d786e636c2f39d757cf9e409e20058e1f48651daeef"
+      "sha256": "157f1e38699e42912894ce14d70859f94afdeffa94aa3f32c8e71a1623a9af31"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-gauss/general.html",
       "role": "page",
-      "sha256": "193f117f13c3a0f47a5c9651fe1ad8e9daab1543d58de9601a93605c91671a5b"
+      "sha256": "13b895e376df029b06cea95ab75178c2324756074fd930b755f6b28ceee9e1b9"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-gauss/index.html",
       "role": "page",
-      "sha256": "4c3648ecd42d910cb2c4c874ceaf0632bf67c6b19eded6caa651ae57f4a935ee"
+      "sha256": "be1e8d558777bd4001ddb603e7d4da497a45112532b3a1bf1d612e7523967a45"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-gauss/student.html",
       "role": "page",
-      "sha256": "28749108b0e0685d8ad5c87d417bae18a68166537332a94dde61c7fcfd6ecab8"
+      "sha256": "16bd313b34ee7ac9699ae384ca4cf10f21d046125ebbf2f0c61df7108c4bba8a"
+    },
+    {
+      "path": "en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html",
+      "role": "page",
+      "sha256": "eeff9488906771b986cd55e75c65aa03413a31481b362e634a0ebfafc4b4f826"
+    },
+    {
+      "path": "en/quantum-gravity/ostqd-matrix-qrf-rs/general.html",
+      "role": "page",
+      "sha256": "3e692e02e30630e914f425cc801f7c1bd5636e59e0a46349edac31ab1fd12752"
+    },
+    {
+      "path": "en/quantum-gravity/ostqd-matrix-qrf-rs/index.html",
+      "role": "page",
+      "sha256": "f93725c0b8299b2a14534a4be44df58f78688f5a1bab3864c0312bbe3f9da7c3"
+    },
+    {
+      "path": "en/quantum-gravity/ostqd-matrix-qrf-rs/student.html",
+      "role": "page",
+      "sha256": "55757a3b5b0f3feb020f98689f89c26a6792149c3f5708e5db537293446184e1"
     },
     {
       "path": "en/quantum-gravity/ostqd-sk-jt/expert.html",
       "role": "page",
-      "sha256": "dee959ed0fe28e10350e7b4fcd34eb16042b91721be1fc81b698ac0a055e9f5e"
+      "sha256": "8125b5ff2d40bfae7bc1f185941b6f684f6d35e6d70f5cfb548de80bb102a801"
     },
     {
       "path": "en/quantum-gravity/ostqd-sk-jt/general.html",
       "role": "page",
-      "sha256": "53cd0c6c5948a55dc04b3e5ce6ec39d40e84b24c25246d04c8c3b005f0a567ed"
+      "sha256": "9ade48bb5cbe96759b2b59b56368c847e06ad175b3882b39d9cd0aede1485c3f"
     },
     {
       "path": "en/quantum-gravity/ostqd-sk-jt/index.html",
       "role": "page",
-      "sha256": "34687a6ce1c50aa2be169136c2ac0ab9dfae9a33c80806385d51870b8bfd90e9"
+      "sha256": "fb46df23c9f8e8514deb5024353d4b1968bc2b71cf19f26c61715b525b55447f"
     },
     {
       "path": "en/quantum-gravity/ostqd-sk-jt/student.html",
       "role": "page",
-      "sha256": "c0e802111a25a1560cae340f3dff2a73a524dda19d218582dfd3eaca9b60d443"
+      "sha256": "a7d2c6143e723b1136f6a3413c1471388317402306d75064f642b1e2b4913a31"
     },
     {
       "path": "en/quantum-gravity/ostqd/expert.html",
       "role": "page",
-      "sha256": "2967f4c7e076dcddb5e869ef3b062d3b986a091bbc335cd68e17659da0be9038"
+      "sha256": "38e7ee7ee71a1df6e4506765efc1134a46d608b3583d9718a9dad754116b4520"
     },
     {
       "path": "en/quantum-gravity/ostqd/general.html",
       "role": "page",
-      "sha256": "f74ec1dafaf4a56b771f4f5192b564ba2936ca81ba14988aab7762196c1db8a7"
+      "sha256": "3a8f91a8dc7d58257b4b7f96e06d15a47d070516f3aad367d6a9502532b8a6c9"
     },
     {
       "path": "en/quantum-gravity/ostqd/index.html",
       "role": "page",
-      "sha256": "2fb35f388ff957d358ca2df43f579283914934a0cc6d1bf06fec53ce635067cf"
+      "sha256": "5c2fecc38c3e6efe8882887158aff71dba964bd478002fb6980c9427d3c46f64"
     },
     {
       "path": "en/quantum-gravity/ostqd/student.html",
       "role": "page",
-      "sha256": "84df38f8e7d621d180d0bca7a498dc9643029b5de38bdda801dc8b2bce58589c"
+      "sha256": "c69eb9beedf7fb0c72f21c79af032f9d1bd5de14be662c7289d4b73a4f8eab69"
     },
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "6ae7cf122f3381df2499ccdbcd969ddf660cfe878e500d3f8f10831956771581"
+      "sha256": "a6e2c5ad483b7413c27973547301d459a54b85cc9d392bb1701c8c2eb727da7e"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "f419e56408ee8f07282ea8595966cb103f26042a6d36857b389f6afe15563bf7"
+      "sha256": "e9573503b7437c1a03a488b9256dbb0aed8347f3f79457c4a713046ddaa574a4"
     }
   ]
 }
