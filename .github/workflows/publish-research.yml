@@ -45,6 +45,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_site_publication.py'
           python3 tools/build_site.py
           python3 tools/verify_site.py
+          python3 tools/check_public_presentation.py
           if [[ -f /tmp/ostqd-current-series-imported ]]; then
             python3 tools/check_current_series.py
           fi
