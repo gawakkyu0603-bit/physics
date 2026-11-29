@@ -1,0 +1,260 @@
+{
+  "archive": "paper5_matrix_qrf_rs.zip",
+  "archive_sha256": "2a7b5914ef5054025be34f66f97b849186214821b8f648050d3301fd0a73cee6",
+  "source_prefix": "paper5_matrix_qrf_rs/",
+  "destination": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials",
+  "files": [
+    {
+      "sha256": "4eac1d9ba23150014ca8bba363f60a1295d0663c5e0d8756d41de32ee81c0a3d",
+      "path": "docs/numerical_verification.json"
+    },
+    {
+      "sha256": "430e0e081076025a43ad9874922dea4223c5b7141af32dda77fb410fa1add264",
+      "path": "lean4/lake-manifest.json"
+    },
+    {
+      "sha256": "44dd3c2f9c149be222a3d0c4485b794019b92cc60d1a3dba05daf76d887e6f3b",
+      "path": "lean4/lakefile.toml"
+    },
+    {
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "path": "lean4/lean-toolchain"
+    },
+    {
+      "sha256": "f1fc24acf54cb2cd638426c6f89b745555abb01adadddb23d72315cf9591ff31",
+      "path": "lean4/OSTQD_MatrixQRF_RS/AxiomCheck.lean"
+    },
+    {
+      "sha256": "a3a7593f2e75e8c05c7f408b8a4e408c84c1c406a9b0a3e3d676a8500c37cb56",
+      "path": "lean4/OSTQD_MatrixQRF_RS/EpsilonRSRigidity.lean"
+    },
+    {
+      "sha256": "629b14b1de1bc2d743449c8b33783c792b0414a56ba175ca0c6d8ec59f8836d1",
+      "path": "lean4/OSTQD_MatrixQRF_RS/ExactRSRigidity.lean"
+    },
+    {
+      "sha256": "655cc440440135c4224f230509fe03466cf7e63d09d2a0627a2715eaec94e15b",
+      "path": "lean4/OSTQD_MatrixQRF_RS/FiniteNGramFloor.lean"
+    },
+    {
+      "sha256": "bf060c7af45ce555607c381e0df6dc729e5a3fe2b03cf93d92008bd148027917",
+      "path": "lean4/OSTQD_MatrixQRF_RS/GaussSqueezing.lean"
+    },
+    {
+      "sha256": "b53817565fbc11add10a2927aa2e67299ca21daa3a3a928577b7d19e42293850",
+      "path": "lean4/OSTQD_MatrixQRF_RS/ModularKraus.lean"
+    },
+    {
+      "sha256": "6b56be9e6e6b50e76e53c20c00dd919c66a36677b524a83ca988031d41bedd34",
+      "path": "lean4/OSTQD_MatrixQRF_RS/NoGoAndGisin.lean"
+    },
+    {
+      "sha256": "46e7a3dd23476afbaee00be130242afbd61c287be304c5dbe8f3c58d5a29841e",
+      "path": "lean4/OSTQD_MatrixQRF_RS.lean"
+    },
+    {
+      "sha256": "6f43c66791b23333685d0647fc6ccfadae00194790c68f4a8bfb23bdb710d954",
+      "path": "lean4/README.md"
+    },
+    {
+      "sha256": "48df0928a56c77e3d34e60c6f619b6728c4e043d5c59110907fde54f6ad5aa92",
+      "path": "lean4/VERIFICATION_LOG.txt"
+    },
+    {
+      "sha256": "b608018d849e697927de0159a4b19178fccf674126b2f0fc028b30fbc1e84574",
+      "path": "paper/figures/fig1_horizon_squeezing.pdf"
+    },
+    {
+      "sha256": "b1127938d33e72b6d8873c39be8b43dfa0b014ebf80586d3eec415a46d5b4b86",
+      "path": "paper/figures/fig2_infall_pechukas_gram.pdf"
+    },
+    {
+      "sha256": "a7767ad9ad533e06ef521c237f7ffd732a6dfbab3fe3db9b9932db5051633b40",
+      "path": "paper/figures/fig3_epsilon_rs_rigidity.pdf"
+    },
+    {
+      "sha256": "06e46b08b1cc09e7ebdbf31b394322d91119eddb42a435f6aeb36edae14ee9e0",
+      "path": "paper/figures/fig4_peripheral_horizon_collapse.pdf"
+    },
+    {
+      "sha256": "a27a46aeda1754bd36c5c0f5d11b7ed5302e2d9a7fdf0be15549e726ecb1d063",
+      "path": "paper/main.bbl"
+    },
+    {
+      "sha256": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9",
+      "path": "paper/main.pdf"
+    },
+    {
+      "sha256": "ae4f91058e64ebf73547de6efd6986011b9bb30ba7b1b58d3e3a0d7b06bfd5eb",
+      "path": "paper/main.tex"
+    },
+    {
+      "sha256": "eeaa50df1c1c6437f56f1640c53d19545e3671385a5ad12788a467f98fdb357c",
+      "path": "paper/references.bib"
+    },
+    {
+      "sha256": "0c5612d24fefb47eb96284622eef2b3f5349c252c0e5d694a2b5c572adc04d4c",
+      "path": "PRIOR_ART.md"
+    },
+    {
+      "sha256": "ca8c4c127f36a021d709bf3ac2eedb210b32da32acf90041dd1715a91a2098db",
+      "path": "REVISION_RESPONSE.md"
+    },
+    {
+      "sha256": "b7b72c689d3158a4986d58d7c75054aeb7086c2c3960bb7408688d8e629146a7",
+      "path": "scripts/verify_matrix_qrf_rs.py"
+    },
+    {
+      "sha256": "97cfff7cbe6874c7233430a618b54b01e4a3b3af62d1ad06d8b06fe47fae67b9",
+      "path": "VERIFICATION.md"
+    }
+  ],
+  "exclude": [
+    "REVISION_RESPONSE.md"
+  ],
+  "editorial_replacements": [
+    {
+      "path": "PRIOR_ART.md",
+      "published_sha256": "9989c0d103a9e6c77206b683b276c831c0a8a16efa53d29c1246cf0758b5d8ce",
+      "replacements": [
+        {
+          "old": "provisional PDF",
+          "new": "public PDF",
+          "count": 4
+        },
+        {
+          "old": "including all primary references highlighted across all external peer-review rounds:",
+          "new": "including the primary references:",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "paper": {
+    "field": "quantum-gravity",
+    "slug": "ostqd-matrix-qrf-rs",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-matrix-qrf-rs",
+    "field": "quantum-gravity",
+    "archive_slug": "cross-perspective-rigidity-matrix-qrf",
+    "title": "Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks",
+    "author": "Yohtaro Soga",
+    "date": "2026-11-29",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 5,
+    "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials",
+    "content_prefix": "ostqd-matrix-qrf-rs-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "OSTQD–Matrix QRF / RS",
+    "summary": {
+      "en": "The fifth OSTQD study classifies exactly repeatable instruments and bounds every approximately repeatable CP branch independently of dimension and spectral gap. It develops modular Kraus constraints and controlled gauged matrix reference-frame, dressed-code, and finite-bath benchmarks."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Explore repeatable records, approximate agreement, relational frames and finite-bath memory."
+      },
+      "student": {
+        "en": "Work through CP instruments, effect projections, Bohr blocks, Gaussian squeezing and reduced-map compatibility."
+      },
+      "expert": {
+        "en": "Examine branch granularity, universal epsilon-RS bounds, quadratic Hessians and benchmark controls."
+      }
+    },
+    "scope": {
+      "en": [
+        "The guides cover Theorems 1–4 and Proposition 1: repeatability and quantitative rigidity, modular Kraus freedom, Gauss-reduced kinetic and potential Hessians, dressed dictionaries, Pechukas compatibility, fixed-N trace rank and a finite SU(3) bath.",
+        "The results assume linear CP instruments and Born probabilities. Immediate same-space reapplication is an operational idealization. The frozen backgrounds, reduced infall and finite-bath models do not derive a causal horizon, real-time evaporation or single-trial actualization."
+      ]
+    },
+    "hero_figure": "ostqd-matrix-qrf-rs-overview",
+    "documents": []
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-matrix-qrf-rs.pdf",
+    "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf",
+    "sha256": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9",
+    "page_count": 28
+  },
+  "web_figures": [
+    {
+      "id": "ostqd-matrix-qrf-rs-squeezing",
+      "source": "paper/figures/fig1_horizon_squeezing.pdf",
+      "title": "Kinetic squeezing and reference-vacuum overlap",
+      "description": "Original Figure: the frozen-background D=2 overlap is independent of g; the soft-cloud distribution varies with g. The half-overlap radius is not a causal horizon."
+    },
+    {
+      "id": "ostqd-matrix-qrf-rs-infall",
+      "source": "paper/figures/fig2_infall_pechukas_gram.pdf",
+      "title": "Dressed infall, reduced-map compatibility and trace rank",
+      "description": "Original Figure: bare, local-vacuum reference and local-squeezed excitation probabilities are distinct. The non-CP extension witness and fixed-N degree-four ranks are separate results."
+    },
+    {
+      "id": "ostqd-matrix-qrf-rs-rigidity",
+      "source": "paper/figures/fig3_epsilon_rs_rigidity.pdf",
+      "title": "Approximate repeatability and boundary witnesses",
+      "description": "Original Figure: the rotation witness establishes the square-root exponent; the numerical search is a sampled lower bound. Misaligned readouts and ensemble-dependent modifications test different conditions."
+    },
+    {
+      "id": "ostqd-matrix-qrf-rs-bath",
+      "source": "paper/figures/fig4_peripheral_horizon_collapse.pdf",
+      "title": "Near-peripheral decay and two-step reset protocol",
+      "description": "Original Figure: a selected informative instrument in a 15D SU(3) singlet bath has increasing joint disagreement under fresh-bath reapplication. Retained-bath outcome statistics require a separate multi-time protocol."
+    }
+  ],
+  "readme": "# Research materials\n\n**Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks**\n\nYohtaro Soga · November 29, 2026\n\n[Research overview](../README.md) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript (PDF)](paper/main.pdf) | 28 pages, 77 cited references. |\n| [LaTeX source](paper/main.tex) · [Bibliography](paper/references.bib) | Original source, compiled bibliography and four vector figures. |\n| [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 77 audited declarations across six modules in the supplied build. |\n| [Numerical code](scripts/verify_matrix_qrf_rs.py) · [Recorded results](docs/numerical_verification.json) | Q1–Q6, 1,022 scientific numeric fields, seed 20261129. |\n| [Prior literature](PRIOR_ART.md) · [Verification scope](VERIFICATION.md) · [SHA-256 checksums](SHA256SUMS) | Attribution, analytical boundaries and published file identities. |\n\n## Reproduction\n\nUse a working copy; the numerical script regenerates results and figures.\n\n```sh\npython -m pip install numpy scipy matplotlib\nOPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python scripts/verify_matrix_qrf_rs.py\n```\n\nWith elan installed, run from `lean4/` using the pinned toolchain and dependencies:\n\n```sh\nlake exe cache get\nlake build OSTQD_MatrixQRF_RS\nlake env lean OSTQD_MatrixQRF_RS/AxiomCheck.lean\n```\n\nCompile from `paper/` with `pdflatex main.tex`, `bibtex main`, and two further `pdflatex main.tex` runs. Cite the manuscript and its stable [public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-qrf-rs.pdf). Original scientific content and contribution statements are retained; no new blanket license is assigned.\n",
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
+      "content": "# Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks\n\nYohtaro Soga · November 29, 2026\n\nThe fifth OSTQD study classifies exactly repeatable instruments and bounds every approximately repeatable CP branch independently of dimension and spectral gap. It develops modular Kraus constraints and controlled gauged matrix reference-frame, dressed-code, and finite-bath benchmarks.\n\n| Result | Exact scope |\n| --- | --- |\n| Repeatable and approximate instruments | Exact output-compression characterization, Abelian finest split, dimension- and gap-independent trace-norm bound and sharp square-root exponent. Joint, not conditional, disagreement. |\n| Modular covariance | Fixed-label minimal Bohr Kraus orbits, distinct from non-minimal label splitting and zero-frequency freedom. |\n| Gauged Matrix-QRF | Inter-cluster Gauss reduction, kinetic SVD and full frozen quadratic potential regimes; reference-vacuum overlap rather than causal horizon. |\n| Dressed dictionaries and finite rank | SW and radial-string comparisons, compatible-domain Pechukas criterion, degree-four fixed-N Gram rank, not dynamical evaporation. |\n| Controlled finite bath | Informative versus uninformative readout, near-peripheral modes, fresh reset and retained-bath memory. |\n\n[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks (this study)\n\nThe standard CP-instrument and Born-probability assumptions, immediate-reapplication idealization, and finite model boundaries remain essential. Single-trial actualization and a gravitational continuum mechanism are open.\n"
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 4.** [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](quantum-gravity/autonomous-matrix-block-open-dynamics/README.md) | Full-Gauss bare vacuum obstruction, scalar gaps, covariant channels, sector entropy, finite trace codes and conditional records; independent toys distinguished from exact results. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html) · [PDF](quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf) · [Research materials](quantum-gravity/autonomous-matrix-block-open-dynamics/materials/README.md) |",
+      "new": "| **Paper 4.** [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](quantum-gravity/autonomous-matrix-block-open-dynamics/README.md) | Full-Gauss bare vacuum obstruction, scalar gaps, covariant channels, sector entropy, finite trace codes and conditional records; independent toys distinguished from exact results. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html) · [PDF](quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf) · [Research materials](quantum-gravity/autonomous-matrix-block-open-dynamics/materials/README.md) |\n| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 4.** [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](autonomous-matrix-block-open-dynamics/README.md) | Full-Gauss bare vacuum obstruction, scalar gaps, covariant channels, sector entropy, finite trace codes and conditional records; independent toys distinguished from exact results. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html) · [PDF](autonomous-matrix-block-open-dynamics/materials/paper/main.pdf) · [Research materials](autonomous-matrix-block-open-dynamics/materials/README.md) |",
+      "new": "| **Paper 4.** [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](autonomous-matrix-block-open-dynamics/README.md) | Full-Gauss bare vacuum obstruction, scalar gaps, covariant channels, sector entropy, finite trace codes and conditional records; independent toys distinguished from exact results. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html) · [PDF](autonomous-matrix-block-open-dynamics/materials/paper/main.pdf) · [Research materials](autonomous-matrix-block-open-dynamics/materials/README.md) |\n| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](cross-perspective-rigidity-matrix-qrf/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
+      "old": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)",
+      "new": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
+      "old": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)",
+      "new": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
+      "old": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)",
+      "new": "- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
+      "old": "- Paper 4: Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes (this study)",
+      "new": "- Paper 4: Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes (this study)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "# Reading-guide coverage\n\n## Observer-Separated Two-Time Quantum Dynamics\n\nThe three OSTQD reading guides explain the following topics, following the paper's structure.\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §§1–2: motivation and framework | [Horizon](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-horizon), [two parameters](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-times) | [Framework](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-framework) | [Framework](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-framework) |\n| §3: energy moments and local obstruction | [Energy](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-energy), [locality](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-locality) | [BPS](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-bps), [locality](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-local) | [BPS](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-bps), [horizon](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-horizon) |\n| §4: recovery and joint extension | [Recovery](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-recovery) | [Joint channels](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-joint) | [CPL](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-cpl) |\n| §5: pinching and bottleneck | [Entropy](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-entropy), [memory](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-memory) | [Pinching](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-pinching), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-bottleneck) | [Arrow](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-arrow), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-bottleneck) |\n| §§6–7: finite models and physical limits | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-models), [future](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-future) | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-models), [limits](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-limits) | [Benchmarks](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-benchmarks), [scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-scope) |\n| §8: algebraic proof scope | [Evidence](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-mathematical-evidence) | [Proof scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-mathematical-evidence) | [Formal scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-formal-scope) |\n\n\n## Observer-separated open dynamics in 2D dilaton gravity\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §1: baseline and motivation | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-continuation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-baseline) |\n| §2: SK and selective/ensemble distinction | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-sk) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-sk) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-sk) |\n| §3: KMS covariance and nonstationarity | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-kms) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-kms) |\n| §4: Ward identities, JT fluctuations | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-ward) |\n| §4: cumulants and equilibrium closures | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-cumulants) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-cumulants) |\n| §5: mode law and chiral-horizon defect | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-horizon) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-horizon) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-horizon) |\n| §5: selective instrument scope | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-outcomes) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-instruments) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-instruments) |\n| §6: thermal ports, scattering and recovery | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-ports) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-greybody) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-ports) |\n| §§7–9: evidence and open problems | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-evidence) |\n\n## Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §§1–2: framework | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-framework) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-framework) |\n| §3: conditional state change and LF | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-steering) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-steering) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-steering) |\n| §4: contextual weights and records | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-branching) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-branching) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-branching) |\n| §5: finite clock and semifinite entropy | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-entropy) |\n| §6: non-isometric bounds and sequential emission | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-pullback) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-polar) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-polar) |\n| §7: coupling tests | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-gate) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-gate) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-gate) |\n| §§8–9: evidence and open problems | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-scope) |\n\n## Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Hamiltonian and provenance | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-model) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-model) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-model) |\n| Gauss law and fuzzy spheres | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-gauss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-gauss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-gauss) |\n| Covariant channels and finite baths | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-open) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-open) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-open) |\n| Sector entropy | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-entropy) |\n| Trace relations and Gram preservation | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-code) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-code) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-code) |\n| Layer 2 records | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-records) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-records) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-records) |\n| Orthogonality, Fano and trace scaling | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-checks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-checks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-checks) |\n| Evidence and open limits | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-scope) |\n",
+      "new": "# Reading-guide coverage\n\n## Observer-Separated Two-Time Quantum Dynamics\n\nThe three OSTQD reading guides explain the following topics, following the paper's structure.\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §§1–2: motivation and framework | [Horizon](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-horizon), [two parameters](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-times) | [Framework](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-framework) | [Framework](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-framework) |\n| §3: energy moments and local obstruction | [Energy](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-energy), [locality](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-locality) | [BPS](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-bps), [locality](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-local) | [BPS](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-bps), [horizon](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-horizon) |\n| §4: recovery and joint extension | [Recovery](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-recovery) | [Joint channels](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-joint) | [CPL](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-cpl) |\n| §5: pinching and bottleneck | [Entropy](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-entropy), [memory](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-memory) | [Pinching](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-pinching), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-bottleneck) | [Arrow](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-arrow), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-bottleneck) |\n| §§6–7: finite models and physical limits | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-models), [future](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-future) | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-models), [limits](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-limits) | [Benchmarks](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-benchmarks), [scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-scope) |\n| §8: algebraic proof scope | [Evidence](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-mathematical-evidence) | [Proof scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-mathematical-evidence) | [Formal scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-formal-scope) |\n\n\n## Observer-separated open dynamics in 2D dilaton gravity\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §1: baseline and motivation | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-continuation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-baseline) |\n| §2: SK and selective/ensemble distinction | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-sk) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-sk) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-sk) |\n| §3: KMS covariance and nonstationarity | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-kms) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-kms) |\n| §4: Ward identities, JT fluctuations | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-ward) |\n| §4: cumulants and equilibrium closures | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-jt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-cumulants) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-cumulants) |\n| §5: mode law and chiral-horizon defect | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-horizon) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-horizon) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-horizon) |\n| §5: selective instrument scope | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-outcomes) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-instruments) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-instruments) |\n| §6: thermal ports, scattering and recovery | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-ports) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-greybody) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-ports) |\n| §§7–9: evidence and open problems | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-evidence) |\n\n## Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| §§1–2: framework | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-framework) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-framework) |\n| §3: conditional state change and LF | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-steering) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-steering) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-steering) |\n| §4: contextual weights and records | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-branching) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-branching) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-branching) |\n| §5: finite clock and semifinite entropy | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-entropy) |\n| §6: non-isometric bounds and sequential emission | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-pullback) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-polar) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-polar) |\n| §7: coupling tests | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-gate) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-gate) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-gate) |\n| §§8–9: evidence and open problems | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/expert.html#expert-scope) |\n\n## Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Hamiltonian and provenance | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-model) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-model) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-model) |\n| Gauss law and fuzzy spheres | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-gauss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-gauss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-gauss) |\n| Covariant channels and finite baths | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-open) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-open) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-open) |\n| Sector entropy | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-entropy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-entropy) |\n| Trace relations and Gram preservation | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-code) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-code) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-code) |\n| Layer 2 records | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-records) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-records) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-records) |\n| Orthogonality, Fano and trace scaling | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-checks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-checks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-checks) |\n| Evidence and open limits | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/expert.html#expert-scope) |\n\n## Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Operational setting and earlier studies | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-foundation) |\n| Exact repeatability and branch classification | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-exact) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-exact) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-exact) |\n| Universal epsilon-RS bound and no-go witnesses | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-approx) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-approx) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-approx) |\n| Modular covariance | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-modular) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-modular) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-modular) |\n| Gauss kinetic metric and full Hessian | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-qrf) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-qrf) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-qrf) |\n| Dressed infall, Pechukas and Gram rank | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-infall) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-infall) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-infall) |\n| Finite bath and memory | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-bath) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-bath) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-bath) |\n| Evidence and open physical frontiers | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html#expert-scope) |\n"
+    }
+  ]
+}

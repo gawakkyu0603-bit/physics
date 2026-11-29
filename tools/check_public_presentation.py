@@ -38,9 +38,12 @@ for manifest in sorted((ROOT/"site-src/imports").glob("*.json")):
         continue
     dest=ROOT/spec["destination"]
     expected={x["path"]:x["sha256"] for x in spec["files"] if x["path"] not in spec.get("exclude",[])}
+    for item in spec.get("editorial_replacements", []):
+        assert item["path"] in expected
+        expected[item["path"]] = item["published_sha256"]
     for name,sha in expected.items():
         assert hashlib.sha256((dest/name).read_bytes()).hexdigest()==sha, name
     assert {p.relative_to(dest).as_posix() for p in dest.rglob("*") if p.is_file()}==set(expected)|{"README.md","SHA256SUMS"}, dest
     assert not (ROOT/spec["archive"]).exists()
-    print(f"{spec['paper']['slug']}: {len(expected)} original files checked after import")
+    print(f"{spec['paper']['slug']}: {len(expected)} published files checked after import")
 print(f"Public presentation checked: {len(generated_page_paths(catalog))} pages and scientific series order.")

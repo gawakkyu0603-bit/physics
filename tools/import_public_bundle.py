@@ -84,6 +84,12 @@ def load(root, manifest):
     excluded = set(spec.get("exclude", []))
     if not excluded <= set(expected):
         raise ValueError("Excluded path is not in the approved archive")
+    editorial = {item["path"]: item for item in spec.get("editorial_replacements", [])}
+    if len(editorial) != len(spec.get("editorial_replacements", [])) or not set(editorial) <= set(expected) - excluded:
+        raise ValueError("Invalid editorial replacement inventory")
+    if any(not name.endswith(".md") for name in editorial):
+        raise ValueError("Editorial replacements are limited to Markdown")
+    published_hashes = dict(expected)
     data = {}
     with zipfile.ZipFile(archive) as bundle:
         infos = bundle.infolist()
@@ -102,6 +108,18 @@ def load(root, manifest):
                 raise ValueError(f"Research-file SHA-256 mismatch: {info.filename}")
             if relative in excluded:
                 continue
+            if relative in editorial:
+                edit = editorial[relative]
+                rendered = raw.decode("utf-8")
+                for change in edit["replacements"]:
+                    if rendered.count(change["old"]) != change["count"]:
+                        raise ValueError(f"Unexpected editorial match count: {relative}")
+                    rendered = rendered.replace(change["old"], change["new"])
+                raw = rendered.encode("utf-8")
+                if digest(raw) != edit["published_sha256"]:
+                    raise ValueError(f"Unexpected editorial output: {relative}")
+                published_hashes[relative] = digest(raw)
+                print(f"Editorial wording only: {relative}, original and published SHA-256 verified")
             if out.exists() and (not out.is_file() or out.read_bytes() != raw):
                 raise ValueError(f"Refusing to overwrite different existing research: {out}")
             data[out] = raw
@@ -169,12 +187,12 @@ def load(root, manifest):
     for out, rendered in edits.items():
         out.write_text(rendered, encoding="utf-8")
     (destination / "README.md").write_text(spec["readme"], encoding="utf-8")
-    (destination / "SHA256SUMS").write_text("".join(f"{item['sha256']}  {item['path']}\n" for item in spec["files"] if item["path"] not in excluded), encoding="utf-8")
+    (destination / "SHA256SUMS").write_text("".join(f"{published_hashes[item['path']]}  {item['path']}\n" for item in spec["files"] if item["path"] not in excluded), encoding="utf-8")
     if excluded:
         print(f"Checked {len(expected)} archive entries; omitted {len(excluded)} designated editorial/planning files")
     catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     archive.unlink()
-    print(f"Imported {len(data)} original files with matching SHA-256")
+    print(f"Imported {len(data)} files with matching published SHA-256; {len(data)-len(editorial)} byte-identical originals")
     return True
 
 def main():
