@@ -1,0 +1,6 @@
+beta 0.501 cutoff 0.171397998639217 secular error 1.71e-48 infinite 0.001570405291466
+beta 0.75 cutoff 0.453124146848234 secular error 5.96e-49 infinite 0.412160704014317
+beta 1.0 cutoff 0.983122884926900 secular error 3.00e-55 infinite 1.000000000000000
+beta 1.28 cutoff 2.070589060224396 secular error 5.85e-48 infinite 2.137890085101404
+beta 1.499 cutoff 3.554437355499678 secular error 4.79e-47 infinite 3.675995874215777
+Dirac kernel 14 modes, max error 2.28e-16, exact infinite midpoint 0.857804703723022
