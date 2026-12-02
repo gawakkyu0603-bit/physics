@@ -1,0 +1,24 @@
+r=0.10 two-number threshold E_c=0.813799139
+r=0.50 two-number threshold E_c=0.437913028
+r=0.85 two-number threshold E_c=0.352389739
+r=0.99 two-number threshold E_c=0.334453198
+r=0.10 E=0.200000 M=1 P_err=0.2328809285
+r=0.50 E=0.333333 M=1 P_err=0.1175454856
+r=0.50 E=0.800000 M=2 P_err=0.0602338276
+r=0.50 E=2.000000 M=4 P_err=0.0171950550
+r=0.85 E=0.600000 M=2 P_err=0.0290561786
+r=0.85 E=1.500000 M=4 P_err=0.0141752949
+r=0.85 E=4.500000 M=10 P_err=0.0039498584
+All seven cutoff/Helstrom/simplex examples and 48 raw-probe checks passed.
+n=1 r=0.000001 E=0.2 M=1 P_err=0.24384462935
+n=1 r=0.5 E=0.8 M=2 P_err=0.06023382759
+n=2 r=0.5 E=0.5 M=1 P_err=0.03796627063
+n=2 r=0.85 E=1.5 M=3 P_err=0.00118588819
+n=3 r=0.99 E=0.6 M=1 P_err=0.00000013940
+n=3 r=0.7 E=1.4 M=3 P_err=0.00089999235
+All six decimal examples agree with direct occupation-basis eigenvalues.
+prior_I=0.05 r=0.50 E=0.20 M=5 vacuum_positive_trace=0.000000 P_err=0.0472387956
+prior_I=0.20 r=0.70 E=1.00 M=3 vacuum_positive_trace=0.000000 P_err=0.0536169677
+prior_I=0.80 r=0.50 E=0.20 M=1 vacuum_positive_trace=0.700000 P_err=0.0649671067
+prior_I=0.95 r=0.45 E=1.60 M=3 vacuum_positive_trace=0.922500 P_err=0.0024873063
+All four unequal-prior checks agree with direct diagonalization and simplex optimization.
