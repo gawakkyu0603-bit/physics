@@ -1,0 +1,13 @@
+python verify_envelope.py
+Product maxima checked: 49
+Highest relative discrepancy: 4.440892099e-16
+Saturating Bell mixtures checked: 25
+Horodecki r=2/3, n, p, envelope, refined, exact: 0.2060113296 0.7236067977 0.1261819116 0.1513230750 0.2516291674
+Known exact REE inputs: 128
+Smallest exact-minus-refined gap (bits): 6.584920202e-05
+Range of refinement gain (bits): 4.573275025e-05 0.01302643157
+
+python verify_horodecki.py
+Horodecki states with strict inequalities: 1007
+singlet_fraction, Schmidt_p, negativity, envelope, witness_lower, exact_REE
+(0.5, 0.8535533905932737, 0.10355339059327376, 0.031165994289845584, 0.04664348732581663, 0.12255624891826573)

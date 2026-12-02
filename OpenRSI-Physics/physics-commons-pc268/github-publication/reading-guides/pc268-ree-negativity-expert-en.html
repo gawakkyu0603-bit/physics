@@ -1,0 +1,58 @@
+<article lang="en">
+  <header class="article-header">
+    <h1>The sharp lower envelope of two-qubit relative entropy of entanglement</h1>
+    <p class="lead">A scalar tilt of the partial-transpose witness converts the minimization over separable reference states into a product numerical range. Equality in binary data processing identifies every entangled minimizer.</p>
+  </header>
+  <aside class="tldr" id="pc268-expert-tldr">
+    <h2>TL;DR</h2>
+    <p>For two qubits with negativity \(\nu=(\|\rho^\Gamma\|_1-1)/2\), the minimum single-copy Umegaki relative entropy of entanglement in bits is \(1-h_2(1/2+\nu)\). At \(\nu>0\), equality is equivalent to both marginals being \(I_2/2\). For unequal Schmidt weights of the negative eigenvector of \(\rho^\Gamma\), the exact separable support function of the tilted witness yields a strictly larger lower bound. This establishes the lower inequality of the 2008 fixed-negativity conjecture.</p>
+  </aside>
+  <section id="pc268-expert-framework">
+    <h2>Convention, optimization and prior conjecture</h2>
+    <p>Take \(\Gamma\) on the second tensor factor. Define \(D_2(\rho\Vert\sigma)=\operatorname{Tr}\rho(\log_2\rho-\log_2\sigma)\) on \(\operatorname{supp}\rho\subseteq\operatorname{supp}\sigma\), with value \(+\infty\) otherwise. Minimize over normalized separable states to obtain \(E_R\). The state space is \(\mathbb C^2\otimes\mathbb C^2\), with \(0\leq\nu\leq1/2\). Compactness and lower semicontinuity give a minimizer. The admissible reference \(I_4/4\) ensures finiteness.</p>
+    <p>The earlier conjecture uses \(N=2\nu\). Its Bell-diagonal value \(1-h_2((1+N)/2)\) follows by explicit evaluation. The missing implication is a uniform inequality over inputs with this \(N\). The present theorem also classifies the full equality set and bounds \(E_R\) using witness information available from an individual input. <a href="https://arxiv.org/pdf/quant-ph/0409153">Miranowicz and Grudka, Eq. (14)</a> · <a href="https://arxiv.org/pdf/quant-ph/0409009">Miranowicz et al., Eqs. (16) and (35)</a></p>
+    <p><a href="{{PAPER_PDF}}#page=1">Theorem, p. 1</a></p>
+  </section>
+  <section id="pc268-expert-witness">
+    <h2>Reduce quantum distinguishability to one witness statistic</h2>
+    <p>A two-dimensional subspace of two qubits contains a product vector by the determinant criterion on a pencil of \(2\times2\) coefficient matrices. Since the partial transpose is block positive, its negative subspace has dimension at most one. For an NPT state the negative eigenvalue is therefore \(-\nu\). Let \(v\) be its unit eigenvector, with Schmidt probabilities \(p,q\) and \(k=\sqrt{pq}\). The witness \(W=(|v\rangle\langle v|)^\Gamma\) has spectrum \(\{p,q,k,-k\}\) and mean \(-\nu\) in \(\rho\).</p>
+    <p>Measure the spectral projections of \(W\) on \(\rho,\sigma\) to get laws \(P,Q\). For \(t>0\), form \(Q_t(w)=Q(w)e^{-tw}/Z_\sigma(t)\), where \(Z_\sigma(t)=\operatorname{Tr}\sigma e^{-tW}\). Classical nonnegativity of \(D(P\Vert Q_t)\) and data processing give</p>
+    <div class="equation">\[(\ln 2)D_2(\rho\Vert\sigma)\ \geq\ t\nu-\ln Z_\sigma(t).\]</div>
+    <p>Maximizing \(Z_\sigma\) over separable \(\sigma\) amounts to taking the largest pure product expectation of \(e^{-tW}\). Measurement support issues are harmless when the initial divergence is finite. The infinite case already satisfies the bound.</p>
+    <p><a href="{{PAPER_PDF}}#page=2">Manuscript §1, witness calculation on p. 2</a></p>
+  </section>
+  <section id="pc268-expert-products">
+    <h2>Compute the exact product maximum</h2>
+    <p>Put \(A=e^{-tp}\), \(B=e^{-tq}\), \(C_0=\cosh(tk)\), \(S=\sinh(tk)\) and \(R=e^{tk}\). In Schmidt bases the exponential has diagonal \(A,C_0,C_0,B\) and middle off-diagonal entries \(-S\). Testing \(|01\rangle\) forces \(c\geq C_0\) for a candidate product bound. On a product vector let \(X,Y,U,V\) be the component magnitudes in positions \(00,11,01,10\) respectively. They satisfy \(XY=UV\). Minimizing over phases, then applying arithmetic–geometric mean to each pair of diagonal terms, gives the exact criterion</p>
+    <div class="equation">\[S\leq c-C_0+\sqrt{(c-A)(c-B)}.\]</div>
+    <p>Necessity uses simultaneous saturation at \(U=V\) and \(X/Y=\sqrt{(c-B)/(c-A)}\), achievable by equal population ratios on the two factors. For \(c&lt;R\) squaring is valid, and the threshold obtained lies strictly below \(R\). The exact maximum is</p>
+    <div class="equation">\[M(t)=\max\!\left\{C_0,\frac{R^2-AB}{2R-A-B}\right\},\qquad E_R(\rho)\geq\frac{t\nu-\ln M(t)}{\ln 2}.\]</div>
+    <p>The second branch accounts for product superpositions with coherences in the middle block. Keeping only the computational basis test would omit that possibility.</p>
+    <p><a href="{{PAPER_PDF}}#page=2">Manuscript §2, p. 2</a></p>
+  </section>
+  <section id="pc268-expert-envelope">
+    <h2>Compare the support functions and optimize the tilt</h2>
+    <p>Set \(s=t/2\), \(h=2k\), \(z=|p-q|\) and \(C=\cosh s\). Because \(h^2+z^2=1\), each \(1-h^{2m}\) dominates \(z^{2m}\) for \(m\geq1\). The power series yields \(\cosh s-\cosh(sh)\geq\cosh(sz)-1\). In the exact product criterion one has</p>
+    <div class="equation">\[(C-A)(C-B)-(R-C)^2=2e^{sh}\bigl[C-\cosh(sh)\bigr]-(1+e^{-2s})\bigl[\cosh(sz)-1\bigr].\]</div>
+    <p>Here \(2e^{sh}>1+e^{-2s}\). Thus \(M(t)\leq C\), strictly for \(z>0\). For \(z=0\), the first branch already equals \(C\). At \(0&lt;\nu&lt;1/2\) the optimizing tilt of \(t\nu-\ln\cosh(t/2)\) is \(t_*=\ln[(1+2\nu)/(1-2\nu)]\). The optimum divided by \(\ln2\) is \(1-h_2(1/2+\nu)\). Using the same \(t_*\) with \(M(t_*)\) retains strictness for \(p\ne q\). Two Bell components with probabilities \(F=1/2+\nu\) and \(1-F\) attain the curve, using their equal mixture as a separable reference.</p>
+    <p><a href="{{PAPER_PDF}}#page=2">Manuscript §3, pp. 2–3</a></p>
+  </section>
+  <section id="pc268-expert-equality">
+    <h2>Classify states attaining equality</h2>
+    <p>Interior equality forces \(p=q\). Local unitaries put \(W=I/2-P_s\) with singlet projector \(P_s\). For a closest separable \(\sigma\), its singlet overlap \(G\) is at most \(1/2\). The binary divergence with input probability \(F=1/2+\nu\) decreases strictly in \(G\) up to \(1/2\), forcing \(G=1/2\) and equality in the binary measurement channel. Petz recovery gives</p>
+    <div class="equation">\[\rho=2(1-F)\sigma+2(2F-1)\sqrt{\sigma}\,P_s\sqrt{\sigma}.\]</div>
+    <p>Taking the singlet expectation shows that \(\sqrt{\sigma}\) has zero variance on the singlet. Hence \(\sigma P_s=P_s/2\) and \(\rho=2(1-F)\sigma+(2F-1)P_s\). The reference is swap invariant. Every term in its pure product decomposition attains singlet overlap \(1/2\), so its two local projectors are orthogonal and sum to the identity. Summing and using swap invariance yields \(\sigma_A=\sigma_B=I_2/2\) and the same marginals for \(\rho\). The recovery step accommodates singular \(\sigma\) because its output law has full binary support. <a href="https://arxiv.org/pdf/1509.07127">Junge et al., Eq. (5)</a></p>
+    <p>Conversely a signed SVD of the Pauli correlation matrix brings a state with both marginals \(I_2/2\) to Bell-diagonal form by local unitaries. Its partial-transpose spectrum is \(\{1/2-\lambda_i\}\). For dominant weight \(1/2&lt;F&lt;1\), assign reference weight \(1/2\) to this component and \(\lambda_i/[2(1-F)]\) to the rest. This normalized Bell-diagonal reference is PPT, hence separable, and attains the bound even when some weights vanish. At \(\nu=1/2\), singlet overlap one forces a Bell projector. At \(\nu=0\), PPT–separability identifies all minimizers.</p>
+    <p><a href="{{PAPER_PDF}}#page=3">Manuscript §4, p. 3</a></p>
+  </section>
+  <section id="pc268-expert-example">
+    <h2>Evaluate the input-dependent improvement</h2>
+    <p>For \(\rho=(2/3)|\Psi^+\rangle\langle\Psi^+|+(1/3)|00\rangle\langle00|\), the negative eigenvalue is \((1-\sqrt5)/6\). Its eigenvector has larger Schmidt probability \((1+1/\sqrt5)/2\). With \(\nu=0.2060113296\), the universal curve is \(0.1261819116\) bits and the witness bound at \(t_*\) gives \(0.1513230750\) bits. The analytically known value is \(0.2516291674\) bits. An improvement of about \(0.02514\) bits leaves a gap of about \(0.10031\) bits to the exact result. <a href="https://arxiv.org/pdf/quant-ph/0409153">Horodecki mixture, Eq. (11)</a></p>
+    <p><a href="{{PAPER_PDF}}#page=3">Manuscript example, p. 3</a></p>
+  </section>
+  <section id="pc268-expert-scope">
+    <h2>Reproducibility and unresolved optimizations</h2>
+    <p>The numerical checks include 49 product optima, 25 saturating Bell mixtures, 128 full-rank inputs obtained from known closest separable states, and 1,007 rank-two Horodecki mixtures. The last group tests the inequalities using 85-decimal-digit arithmetic. These comparisons exercise the product formula and refinement. Global sharpness and the equality classification follow from Sections 1–4 of the manuscript.</p>
+    <p>The result gives the lower side of the fixed-negativity region. The proposed upper side and the closest-state forward optimization for arbitrary two-qubit inputs remain distinct open targets in this work. All claims concern the single-copy quantity. <a href="{{PAPER_PDF}}">Manuscript and worked example</a> · <a href="{{SOURCE_ROOT}}">Source materials</a> · <a href="https://oqp.iqoqi.oeaw.ac.at/qubit-formula-for-relative-entropy-of-entanglement/">Vienna Open Quantum Problem 8</a></p>
+  </section>
+</article>

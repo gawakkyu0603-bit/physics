@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 298" role="img" aria-labelledby="pc268-bars-title pc268-bars-desc">
+  <title id="pc268-bars-title">Two lower bounds and the exact entanglement of one two-qubit state</title>
+  <desc id="pc268-bars-desc">Three horizontal bars on a common relative entropy scale in bits. The negativity-only lower bound is 0.12618, the eigenvector-dependent lower bound is 0.15132, and the known exact value is 0.25163.</desc>
+  <rect x="0" y="0" width="600" height="298" fill="#fff"/>
+  <g font-family="system-ui, sans-serif" fill="#172a40">
+    <g fill="none" stroke="#ccd5dc">
+      <path d="M48 32V234 M203 32V234 M358 32V234 M513 32V234"/>
+    </g>
+    <g font-size="17">
+      <text x="49" y="35">Using negativity alone</text>
+      <text x="49" y="103">Using the negative eigenvector</text>
+      <text x="49" y="171">Known exact value for this state</text>
+    </g>
+    <g>
+      <rect x="48" y="45" width="195.582" height="23" fill="#558298"/>
+      <rect x="48" y="113" width="234.551" height="23" fill="#1d6577"/>
+      <rect x="48" y="181" width="390.025" height="23" fill="#233a68"/>
+    </g>
+    <g font-size="17" font-weight="600">
+      <text x="252" y="63">0.12618</text>
+      <text x="291" y="131">0.15132</text>
+      <text x="448" y="199">0.25163</text>
+    </g>
+    <path d="M48 234H513" stroke="#536074"/>
+    <g text-anchor="middle" font-size="15">
+      <text x="48" y="255">0</text>
+      <text x="203" y="255">0.10</text>
+      <text x="358" y="255">0.20</text>
+      <text x="513" y="255">0.30</text>
+      <text x="280" y="281" font-size="16">Relative entropy of entanglement (bits)</text>
+    </g>
+  </g>
+</svg>
