@@ -1,0 +1,21 @@
+certify_radius.py
+Rational LDL test: three 4 by 4 and one 12 by 12 Gram blocks exceed I/16.
+Brouwer self-map bound 229905/67108864 < r=1/256; 9*delta=9/80000 < epsilon=1/8192.
+
+check_local.py
+Weights: 15201839/121824811, 83104644/121824811, 23518328/121824811, 16743856/121824811, 58691863/121824811, 16863840/121824811, 29525252/121824811, 53771930/121824811, 19188730/121824811, 9187203/121824811, 39676948/121824811
+Common coordinates: 1167188382/121824811, 567241904/121824811, -148355270/121824811, -239266598/121824811
+Full real Jacobian rank 32; minimum singular value 1.4627069
+Commutator norm after perturbation 0.188159
+Old code residual 0.00598509; refitted code residual 2.4036e-14
+
+check_independent.py
+Cramer absolute determinant 487299244 moments 1167188382/121824811, 567241904/121824811, -148355270/121824811, -239266598/121824811
+D=5 verified by first five physical rows; affine determinant -8656
+D=5 persists throughout ball; first minor inverse infinity norm 1225/541
+Independent integer Sylvester leading minors positive [4, 4, 4, 12]
+Direct 36x52 Jacobian and 36 block eigenvalues agree; min 0.0718415969
+Physical boundary sample 1; initial 4.398e-05, iteration 2, final 2.459e-15
+Physical boundary sample 2; initial 6.708e-05, iteration 2, final 8.923e-15
+Physical boundary sample 3; initial 2.008e-05, iteration 2, final 1.136e-15
+Contraction bound 114969/131072 = 0.8771438599

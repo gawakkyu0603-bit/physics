@@ -1,0 +1,198 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,microtype,xcolor}
+\geometry{left=25mm,right=25mm,top=22mm,bottom=22mm}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={An exact logical qutrit under perturbations of two errors},pdfauthor={Yohtaro Soga},pdfsubject={Physics Commons PC-273 analytical supplement}}
+\newcommand{\filelink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\SourceRef/OpenRSI-Physics/physics-commons-pc273/qutrit-stability/#1}{#2}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\Herm}{\operatorname{Herm}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\linespread{1.035}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries An exact logical qutrit under\\[2pt] perturbations of two errors\par}
+\vspace{5pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small \RecordLine}
+\end{center}
+
+\textbf{Abstract.} A three-dimensional subspace of an eleven-dimensional system can correct two explicitly specified errors even when both errors change independently in arbitrary complex directions. Every pair in an operator-norm ball of radius \(1/80000\) has an exactly correcting subspace. An iteration with certified contraction factor \(114969/131072\) constructs one such subspace. We derive the general local result from the derivative at a regular diagonal Tverberg partition, then give a rational finite-radius certificate for the example. A third Kraus operator and an output flag realize the resulting five-dimensional operator systems as trace-preserving channels.
+
+\section{The error model and the guarantee}
+Let \(A,B:\C^n\to\C^n\). A code of rank \(k\) is the range of an isometry \(U:\C^k\to\C^n\). Exact correction of their linear span means that
+\[
+ U^*E_i^*E_jU=\lambda_{ij}I_k,\qquad E_1=A,\quad E_2=B .
+\]
+By linearity in the second error and conjugate linearity in the first, these four tests cover every error pair in the span. Since the identity already compresses to the identity, they are equivalent to scalar compression of the Hermitian tuple
+\[
+  H_1=A^*A,\quad H_2=B^*B,\quad H_3=\Re(A^*B),\quad H_4=\Im(A^*B).
+\]
+Here \(\Re M=(M+M^*)/2\) and \(\Im M=(M-M^*)/(2i)\). The complex operator system is \(\operatorname{span}_{\C}\{I,H_1,H_2,H_3,H_4\}\).
+
+\textbf{The finite-radius result.} For the pair on page~4, choose any complex disturbances satisfying \(\max(\|\delta A\|_{\op},\|\delta B\|_{\op})\le1/80000\). Some rank-three isometry exactly corrects \(A+\delta A,B+\delta B\). It may depend on both disturbances. The product system has dimension five throughout the ball. The disturbances can be full-rank and the new pair can be noncommuting.
+
+The general existence problem for every pair in dimension eleven remains open. The official V1 Lean target concerns rank two in dimension six. This supplement reports an analytical result on rank three. \href{\RecordURL}{Submission record} \(\cdot\) \href{\SourceURL}{Fixed primary manuscript and programs}.
+
+\newpage
+\section{How a regular partition absorbs off-diagonal errors}
+Let \(H_a\), \(1\le a\le m\), initially be diagonal, with simultaneous labels \(a_s\in\R^m\). Suppose \(S_1,\ldots,S_k\) partition the sites. In each block choose strictly positive weights of sum one with the same barycentre \(\lambda\). With \(x_i=\sum_{s\in S_i}\sqrt{w_s}\ket{s}\) and \(X=(x_i)\), disjoint supports and the common barycentre give \(X^*H_aX=\lambda_a I_k\).
+
+Write \(L_i=\operatorname{span}_{\R}\{a_s-\lambda:s\in S_i\}\) and \(N_i=L_i^\perp\). Assume that if \(c_i\in N_i\) sum to zero, every \(c_i\) vanishes. The normal spaces thus form an internal direct sum. We claim that at \(X\) the derivative of the traceless compression map is onto. Set \(\tf(M)=M-\tr(M)I_k/k\).
+
+\textbf{Diagonal entries.} On block \(i\), change real weights with \(\sum_{s\in S_i}\delta w_s=0\). The frame variation \(\delta x_{i,s}=\delta w_s/(2\sqrt{w_s})\) is horizontal and changes that block's expectations through all of \(L_i\). These choices map onto the diagonal differences \((\R^m)^k/\diag(\R^m)\). A functional annihilating their image would be a tuple \(c_i\in N_i\) with zero sum. The normal-space assumption forces it to vanish.
+
+\textbf{Off-diagonal entries.} For \(i<j\), vary \(x_j\) within \(\C^{S_i}\ominus\C x_i\) and \(x_i\) within \(\C^{S_j}\ominus\C x_j\). Their contributions to entry \(ij\) span \(L_i\otimes\C\) and \(L_j\otimes\C\). The first gives \(\sum_{s\in S_i}\sqrt{w_s}\delta x_{j,s}(a_s-\lambda)\). A linear combination can be adjusted to have coefficient sum zero by subtracting a multiple of \(w\), whose centered weighted sum is zero. Since \(N_i\cap N_j=0\), \(L_i+L_j=\R^m\). Each pair can be varied independently without affecting the others or the diagonal.
+
+For \(X^*Z=0\) use the chart
+\[
+ X(Z)=(X+Z)(I+Z^*Z)^{-1/2}.
+\]
+Its derivative at zero is \(Z\). The preceding directions span the target \(\Herm_0(k)^m\) of the derivative of \(\big(\tf(X(Z)^*H_aX(Z))\big)_a\). Restrict the variables to a complement of the derivative kernel and apply the implicit function theorem. Every sufficiently small Hermitian perturbation of the tuple has a smooth local choice of correcting plane. With the plane considered modulo a change of frame, the local solution set for a fixed nearby tuple has real dimension
+\[
+                   2k(n-k)-m(k^2-1).
+\]
+For \(k=3,m=4,n=11\) this dimension is \(16\). The explicit iteration below chooses one plane.
+
+\newpage
+\section{Why the critical diagonal size suffices locally}
+Put \(d=m+1\) and \(n=d(k-1)+1\). A classical theorem of Tverberg gives \(k\) disjoint sets with convex hulls sharing a point for any \(n\) labels in \(\R^m\). To apply page~2 we also need regularity of their intersection. It holds on a full-measure real Zariski-open subset of the diagonal parameter space.
+
+Set \(b_s=(1,a_s)\in\R^d\). Choose \(t_1,\ldots,t_k\in\R^{k-1}\) of sum zero, with any \(k-1\) independent. Take disjoint lists \(S_i\) of size at most \(d\) and total size at most \(d(k-1)\). Generically the columns
+\[
+                         t_i\otimes b_s,\qquad s\in S_i ,
+\]
+are linearly independent. To exhibit a nonzero maximal minor, list the sites block by block and color them cyclically with \(d\) colors. Each block uses a given color at most once, and at most \(k-1\) groups use a given color. Assign affinely independent labels by color. The augmented vectors for distinct colors form a basis, and within a color the associated \(t_i\)'s are independent. This proves generic independence for each list. Finitely many lists impose finitely many nonzero polynomial conditions.
+
+For \(e\) physical diagonal errors, the allowable \(a_s\) come from the rank-one Gram labels \(v_sv_s^*\in\Herm(e)\), up to a fixed real coordinate reflection. Their affine span has dimension \(m=e^2\). Zero, standard vectors and real and imaginary sums of pairs of standard vectors yield \(d=e^2+1\) affinely independent labels. The coloring argument therefore works on this constrained family too. The minors are polynomials in the real and imaginary parts of the diagonal amplitudes. The resulting generic set is taken within those amplitudes.
+
+At a generic Tverberg partition, Carath\'eodory's theorem gives positive weights on at most \(d\) members in each block. Their common barycentre induces
+\[
+                 \sum_i\sum_{s\in S_i}w_s\,t_i\otimes b_s=0.
+\]
+If the partition used fewer than all \(n\) sites, this would contradict the independence just proved. Removing any one column leaves an independent list. The tensor kernel is therefore exactly the line generated by the positive weights. Infinitesimal block weights of zero block sum have dimension \(n-k=m(k-1)\), equal to the dimension of the barycentre differences. A variation in the kernel of the difference map would give a tensor dependence with all block sums zero. The positive generating relation has all block sums one. Thus the map is bijective and its annihilator supplies precisely the normal-space condition on page~2.
+
+This proves local existence about each regular diagonal base point, including for arbitrary small changes in the original complex errors. Degenerate diagonal partitions can have dependent normals. The argument supplies no radius uniform over all base points.
+
+\newpage
+\section{The eleven-site center and an exact derivative bound}
+Set \(A=\diag(\alpha_s)\), \(B=\diag(\beta_s)\). The table gives the full physical center and the three disjoint codeword supports. Each listed weight is divided by \(D_0=121824811\).
+\begin{center}\small
+\begin{tabular}{@{}crrrrrr@{}}\toprule
+Block & Site & \(\Re\alpha_s\) & \(\Im\alpha_s\) & \(\Re\beta_s\) & \(\Im\beta_s\) & \(D_0w_s\)\\\midrule
+1 &1&-1&-1&0&-2&15201839\\
+ &2&3&1&-1&0&83104644\\
+ &3&-2&3&3&3&23518328\\\midrule
+2&4&-3&-2&1&-2&16743856\\
+ &5&-3&1&0&2&58691863\\
+ &6&3&3&-2&-3&16863840\\
+ &7&1&-1&0&1&29525252\\\midrule
+3&8&-2&3&1&1&53771930\\
+ &9&0&-1&2&1&19188730\\
+ &10&-3&1&-3&-3&9187203\\
+ &11&0&-3&-1&2&39676948\\\bottomrule
+\end{tabular}
+\end{center}
+The weighted mean of the four test coordinates is the same in every block,
+\[
+       \lambda=D_0^{-1}(1167188382,567241904,-148355270,-239266598).
+\]
+Define \(B_a=H_a-\lambda_a I\), \(b_{sa}=(B_a)_{ss}\); the letter \(B_a\) here denotes a centered test. Each \(\|B_a\|_{\op}<14\). Define \(C_i=(\sum_{s\in S_i}w_sb_{sa}b_{sb})_{ab}\). These real covariance matrices are rational even though the frame contains square roots.
+
+Use horizontal complex \(Z\), real \(\sigma\in\R^4\), and pooled Frobenius/Euclidean norms. The derivative into four Hermitian \(3\times3\) matrices and its real adjoint are
+\begin{align*}
+ L_a(Z,\sigma)&=X^*B_aZ+Z^*B_aX-\sigma_aI_3,\\
+ L^*(Y)&=\left(2\sum_a B_aXY_a,\;(-\tr Y_a)_a\right).
+\end{align*}
+The absence of a horizontal projection follows from \(X^*B_aX=0\). Since \(X^*B_aB_bX\) is diagonal with entries \((C_i)_{ab}\), the blocks of \(LL^*\) are \(2(C_i+C_j)\) on each normalized real or imaginary off-diagonal entry, and
+\[
+         4\,\operatorname{blockdiag}(C_1,C_2,C_3)
+                +(\mathbf1\mathbf1^\mathsf{T})\otimes I_4
+\]
+on the diagonal entries. Rational elimination gives strictly positive pivots in each block after subtracting \(I/16\). Thus the right inverse \(R=L^*(LL^*)^{-1}\) obeys \(\|R\|<4\). \filelink{certify_radius.py}{Fraction-only certificate}.
+
+\newpage
+\section{A uniform radius and a constructive recovery}
+Suppose the Hermitian tests change to \(H_a+\Delta_a\), each with operator norm disturbance at most \(\epsilon=1/8192\). Write \(r=1/256\), \(z=(Z,\sigma)\), \(W=X+Z\) and
+\[
+               g_a(z)=W^*(B_a+\Delta_a-\sigma_a I)W,\qquad
+               T(z)=-R(g(z)-Lz).
+\]
+We use \(X^*Z=0\). Then \(W^*W=I+Z^*Z\) is invertible throughout the ball. A zero of \(g\) yields \(U=W(W^*W)^{-1/2}\) and the exact common scalar for test \(a\) is \(\lambda_a+\sigma_a\).
+
+For \(\|z\|\le r\), direct expansion gives
+\[
+ \|g(z)-Lz\|\le\sqrt{12}\,\epsilon+28r^2+2\epsilon(2r+r^2)+r^3.
+\]
+The constant term is the pooled norm of the four \(X^*\Delta_aX\), each bounded in Frobenius norm by \(\sqrt3\,\epsilon\). Centered quadratic terms each cost \(14r^2\). The disturbance terms involving \(Z\) each cost \(\epsilon(2r+r^2)\). The remaining tuple \((\sigma_aZ^*Z)_a\) costs at most \(r^3\). The factor \(2\) from pooling four bounds accounts for the middle terms. Multiplying by \(4\), using \(\sqrt{12}<7/2\), gives
+\[
+                      \|T(z)\|\le229905/67108864<1/256 .
+\]
+Differencing the same terms on the ball, the centered quadratic part costs \(56r\) times \(\|z-z'\|\), the disturbances cost \(4\epsilon(1+r)\) and the cubic part costs \(3r^2\). Hence
+\[
+          \operatorname{Lip}T\le q=4\{56r+4\epsilon(1+r)+3r^2\}
+                        =114969/131072<1 .
+\]
+Starting at \(z_0=0\), set \(z_{j+1}=T(z_j)\). The iterations converge to a fixed point \(z_*\) in the closed ball. Applying \(L\) and \(LR=I\) gives \(g(z_*)=0\). Two exact-arithmetic error bounds are
+\[
+ \|z_j-z_*\|\le q^j/256,\qquad
+ \|z_j-z_*\|\le \frac{q}{1-q}\|z_j-z_{j-1}\|\quad(j\ge1).
+\]
+The fixed point of this iteration on the ball is unique. Additional correcting planes may exist. The finite-precision residuals on page~7 are separate checks.
+
+Finally \(\|A\|,\|B\|\le\sqrt{18}\). If each physical disturbance has operator norm at most \(\delta=1/80000\), each of the four product disturbances is bounded by
+\[
+       2\sqrt{18}\,\delta+\delta^2<9\delta<1/8192 .
+\]
+The bound holds at the stated physical radius itself, and for independently chosen dense disturbances of any rank.
+
+\newpage
+\section{Trace preservation and the physical flag}
+The local theorem is stated for the span of two linear errors. To check its relation to a channel given by two Kraus operators, restrict \(I,H_1,H_2,H_3,H_4\) to their diagonal entries at the first five sites. The resulting integer matrix \(M\) has \(|\det M|=8656\) and \(\|M^{-1}\|_\infty=1225/541\). At the perturbed pair \(A',B'\), the four test columns each change by at most \(\epsilon\) at each site. The matrix perturbation has \(\|\delta M\|_\infty\le4\epsilon\). Since \((1225/541)4\epsilon<1\), the minor remains invertible, even if its corresponding tests develop off-diagonal entries. The full product system has complex dimension five everywhere in the ball.
+
+For a trace-preserving channel with two Kraus operators, \(\sum_i E_i^*E_i=I\). Its product system has dimension at most four. Changing the basis of the error span preserves the span of its four products, so no basis of the certified pair can be the two Kraus operators of such a channel. Zhang's general bound \(n\ge Dk-1\) for a \(D\)-dimensional system already gives \(n=11\) when \(D=4,\ k=3\). At \(D=5\) its sufficient ambient size is \(14\). [8]
+
+\subsection*{A trace-preserving channel with the same correcting planes}
+There is a physical channel on the certified family if the output can record which sector was used. Let \(c=1/7\), \(S=I-c^2(A'^*A'+B'^*B')\). It is positive because \(2(\sqrt{18}+1/80000)^2<49\). On \(\C^{11}\to\C^{11}\oplus\C^{11}\), take the three Kraus operators
+\begin{align*}
+   K_1x&=(cA'x,0), & K_2x&=(cB'x,0), & K_3x&=(0,\sqrt S\,x).
+\end{align*}
+They give the completely positive map \(\rho\mapsto\sum_iK_i\rho K_i^*\), and \(\sum_iK_i^*K_i=I\) proves trace preservation. Products crossing the orthogonal flag sectors vanish. Within the first sector the products are scaled versions of the four original products. The other nonzero product is \(S=I-c^2(A'^*A'+B'^*B')\). Hence the Kraus product span contains the original products and \(I\), and is contained in their five-dimensional span. Exact correction holds for the entire channel with its flag included in the available output, including the third outcome.
+
+The proof covers a neighborhood of a regular pair. Requiring the same guarantee around every commuting tuple would go further, since any failing pair could be scaled arbitrarily close to the zero tuple. Critical-size universality at \(k=3,n=11\) does not follow from local regularity.
+
+\newpage
+\section{Reproduction, prior work and submission record}
+The fixed primary archive contains the two proofs, three scripts and recorded outputs. The rational certificate uses the Python standard library. The numerical programs were tested with NumPy 2.4.2 and SciPy 1.17.1. Run each file in the primary source directory. \href{\SourceURL}{Nine original files}.
+
+{\small
+\begin{tabular}{@{}p{.29\linewidth}p{.655\linewidth}@{}}\toprule
+\filelink{certify_radius.py}{\texttt{certify\_radius.py}} & Verifies by fractions the Gram margins for three \(4\times4\) blocks and one \(12\times12\) block, alongside self-map and radius inequalities.\\
+\filelink{check_local.py}{\texttt{check\_local.py}} & At a disturbance of norm \(0.002\), beyond the certified radius, the original residual is \(0.00598509\). A numerical fit reaches \(2.4036\times10^{-14}\). The product commutator norm is \(0.188159\).\\
+\filelink{check_independent.py}{\texttt{check\_independent.py}} & Reconstructs the certificate, checks the \(36\times52\) real derivative, and tests three disturbances on the \(1/80000\) boundary. All three reach a residual below \(9\times10^{-15}\) in two steps.\\\bottomrule
+\end{tabular}}
+
+\textbf{Relation to earlier results.} Classical Tverberg partitions, the tensor form, and disjoint-support codes have substantial precedents [1--4]. Li, Poon and Sze treat global higher-rank numerical ranges for two Hermitian constraints and perturbations controlled by rank [5]. Weaver formulates the universal lower quantum Tur\'an problem [6]. Nadiger studies the derivative and its covariance at exact codes, including erased states of full rank, stacked erasures and product-closed algebras [7]. Here the block covariances can differ, giving the pairwise sums on page~4. This yields a certificate for arbitrary small, possibly full-rank disturbances of this two-error pair. Zhang's global sufficient bound applies to every system of the specified dimension [8].
+
+{\small\raggedright
+[1] H. Tverberg, \href{https://doi.org/10.1112/jlms/s1-41.1.123}{A generalization of Radon's theorem} (1966).\\
+{}[2] M. A. Perles and M. Sigron, \href{https://arxiv.org/abs/1409.2899}{Strong general position} (2014).\\
+{}[3] E. Knill, R. Laflamme and L. Viola, \href{https://arxiv.org/abs/quant-ph/9908066}{Theory of quantum error correction for general noise} (2000).\\
+{}[4] C.-K. Li and Y.-T. Poon, \href{https://arxiv.org/abs/0812.4772}{Quantum error correction and generalized numerical ranges}, Prop.~2.4.\\
+{}[5] C.-K. Li, Y.-T. Poon and N.-S. Sze, \href{https://arxiv.org/abs/0706.1540}{Higher rank numerical ranges} and \href{https://arxiv.org/abs/0710.2898}{low-rank perturbations}.\\
+{}[6] N. Weaver, \href{https://doi.org/10.2140/pjm.2019.301.335}{The quantum Tur\'an problem} (2019).\\
+{}[7] A. Nadiger, \href{https://ayushnadiger.github.io/projects/covariance-geometry-qec.html}{Covariance geometry of linearized quantum erasure correction}, \S\S5, 9, 10 and 12 (2026).\\
+{}[8] Y. Zhang, \href{https://yuxuanzhang1995.github.io/assets/pdf/agentic/tough-error-models-v2.pdf}{Scalar compressions and asymptotically optimal tough error models}, v2 (November 2026).\par}
+
+{\small\textbf{Attribution.} Yohtaro Soga, independent researcher. OpenAI Codex assisted with derivation, scripts, literature, drafting and internal adversarial review. Text and recorded data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Code is licensed under \filelink{LICENSE-APACHE-2.0.txt}{Apache 2.0}. \href{\RecordURL}{Submitted supplement}, 2 December 2026.}
+\end{document}
