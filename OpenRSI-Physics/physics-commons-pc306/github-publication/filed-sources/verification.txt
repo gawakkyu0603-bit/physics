@@ -1,0 +1,59 @@
+python check_bounds.py
+96 independently generated pairs, each tested at 5 probabilities
+observations = 480
+minimum slack leakage bound = -3.527896372e-16
+minimum slack coherence bound = -2.220446049e-16
+minimum slack diagonal sign = -1.026149886e-16
+opposite-word equality tests = 40
+maximum absolute sharpness error = 1.885814398e-16
+PASS; numerical tolerance 2e-10
+
+python probe.py
+control p=0.25 q=0.13 Ic=0.000416899618859
+at_gap p=0.25 q=0.2 Ic=-8.88415395332e-05
+inside_gap p=0.25 q=0.201 Ic=-9.72165227733e-05
+n=2 rank2=80 p=0.05 q-g=.0001 max_Ic=-3.26062834e-05
+n=2 rank2=80 p=0.15 q-g=.0001 max_Ic=-4.52000061e-05
+n=2 rank2=80 p=0.25 q-g=.0001 max_Ic=-3.50907124e-05
+n=2 rank2=80 p=0.35 q-g=.0001 max_Ic=-9.59314432e-06
+n=2 rank2=80 p=0.45 q-g=.0001 max_Ic=-1.41215478e-07
+n=3 rank2=80 p=0.05 q-g=.0001 max_Ic=-3.21279015e-05
+n=3 rank2=80 p=0.15 q-g=.0001 max_Ic=-2.91669525e-05
+n=3 rank2=80 p=0.25 q-g=.0001 max_Ic=-1.3991545e-05
+n=3 rank2=80 p=0.35 q-g=.0001 max_Ic=-3.65337022e-06
+n=3 rank2=80 p=0.45 q-g=.0001 max_Ic=-2.89669869e-07
+n=4 rank2=40 p=0.05 q-g=.0001 max_Ic=-0.000238414585
+n=4 rank2=40 p=0.15 q-g=.0001 max_Ic=-0.000220396719
+n=4 rank2=40 p=0.25 q-g=.0001 max_Ic=-0.000125289509
+n=4 rank2=40 p=0.35 q-g=.0001 max_Ic=-4.14809484e-05
+n=4 rank2=40 p=0.45 q-g=.0001 max_Ic=-4.17347122e-06
+
+python rare_direction.py
+n=2 anchors=48 p=0.05 q-g=.001 best_log_coefficient=-0.0016203439 Ic_eps_1e-3=-0.00017881032 Ic_eps_1e-5=-1.9030543e-06 Ic_eps_1e-7=-2.0108256e-08
+n=2 anchors=48 p=0.15 q-g=.001 best_log_coefficient=-0.0009807599 Ic_eps_1e-3=-0.00014557762 Ic_eps_1e-5=-1.5287211e-06 Ic_eps_1e-7=-1.594013e-08
+n=2 anchors=48 p=0.25 q-g=.001 best_log_coefficient=-0.0005009375 Ic_eps_1e-3=-6.1090716e-05 Ic_eps_1e-5=-6.4763176e-07 Ic_eps_1e-7=-6.8097229e-09
+n=2 anchors=48 p=0.35 q-g=.001 best_log_coefficient=-0.0001809919 Ic_eps_1e-3=-1.1776577e-05 Ic_eps_1e-5=-1.3040696e-07 Ic_eps_1e-7=-1.4244239e-09
+n=2 anchors=48 p=0.45 q-g=.001 best_log_coefficient=-2.09999e-05 Ic_eps_1e-3=-3.7978991e-07 Ic_eps_1e-5=-5.2021578e-09 Ic_eps_1e-7=-6.5975157e-11
+n=3 anchors=48 p=0.05 q-g=.001 best_log_coefficient=-0.001087921795 Ic_eps_1e-3=-9.7932417e-05 Ic_eps_1e-5=-1.0558629e-06 Ic_eps_1e-7=-1.1282128e-08
+n=3 anchors=48 p=0.15 q-g=.001 best_log_coefficient=-0.0004841736364 Ic_eps_1e-3=-5.3179466e-05 Ic_eps_1e-5=-5.6686529e-07 Ic_eps_1e-7=-5.9908262e-09
+n=3 anchors=48 p=0.25 q-g=.001 best_log_coefficient=-0.0001505635156 Ic_eps_1e-3=-1.3052778e-05 Ic_eps_1e-5=-1.4124805e-07 Ic_eps_1e-7=-1.5126359e-09
+n=3 anchors=48 p=0.35 q-g=.001 best_log_coefficient=-2.254027871e-05 Ic_eps_1e-3=-1.0611168e-06 Ic_eps_1e-5=-1.215992e-08 Ic_eps_1e-7=-1.3658342e-10
+n=3 anchors=48 p=0.45 q-g=.001 best_log_coefficient=-3.27729704e-07 Ic_eps_1e-3=-5.1257245e-09 Ic_eps_1e-5=-7.3122017e-11 Ic_eps_1e-7=-9.4939155e-13
+n=4 anchors=48 p=0.05 q-g=.001 best_log_coefficient=-0.0006492862793 Ic_eps_1e-3=-4.9963737e-05 Ic_eps_1e-5=-5.4502497e-07 Ic_eps_1e-7=-5.882e-09
+n=4 anchors=48 p=0.15 q-g=.001 best_log_coefficient=-0.0002124651944 Ic_eps_1e-3=-1.8601784e-05 Ic_eps_1e-5=-2.0114185e-07 Ic_eps_1e-7=-2.1527501e-09
+n=4 anchors=48 p=0.25 q-g=.001 best_log_coefficient=-4.02258135e-05 Ic_eps_1e-3=-2.7364894e-06 Ic_eps_1e-5=-3.0182179e-08 Ic_eps_1e-7=-3.2857209e-10
+n=4 anchors=48 p=0.35 q-g=.001 best_log_coefficient=-2.495244688e-06 Ic_eps_1e-3=-9.4798595e-08 Ic_eps_1e-5=-1.1179969e-09 Ic_eps_1e-7=-1.2838528e-11
+n=4 anchors=48 p=0.45 q-g=.001 best_log_coefficient=-4.549907009e-09 Ic_eps_1e-3=-6.5623559e-11 Ic_eps_1e-5=-9.5938831e-13 Ic_eps_1e-7=-1.2465149e-14
+n=5 anchors=30 p=0.05 q-g=.001 best_log_coefficient=-0.0003632843103 Ic_eps_1e-3=-2.4581617e-05 Ic_eps_1e-5=-2.7107982e-07 Ic_eps_1e-7=-2.9523479e-09
+n=5 anchors=30 p=0.15 q-g=.001 best_log_coefficient=-8.74070514e-05 Ic_eps_1e-3=-6.3919637e-06 Ic_eps_1e-5=-7.0066701e-08 Ic_eps_1e-7=-7.587973e-10
+n=5 anchors=30 p=0.25 q-g=.001 best_log_coefficient=-1.007540725e-05 Ic_eps_1e-3=-5.7055486e-07 Ic_eps_1e-5=-6.4039422e-09 Ic_eps_1e-7=-7.0738381e-11
+n=5 anchors=30 p=0.35 q-g=.001 best_log_coefficient=-2.589670511e-07 Ic_eps_1e-3=-8.4254997e-09 Ic_eps_1e-5=-1.0180976e-10 Ic_eps_1e-7=-1.1901761e-12
+n=5 anchors=30 p=0.45 q-g=.001 best_log_coefficient=-5.926524027e-11 Ic_eps_1e-3=-8.1172272e-13 Ic_eps_1e-5=-1.2065496e-14 Ic_eps_1e-7=-1.7367971e-16
+
+Official PC-306 checker (same input bytes as the regenerated examples)
+control
+{"valid": true, "level": "A", "milestone": "L1", "score": -0.07, "objective": -0.07, "improves_record": false, "message": "Positive block coherent information certified."}
+at_gap
+{"valid": false, "level": "A", "milestone": "L0", "score": 0, "objective": null, "improves_record": false, "message": "Could not certify strictly positive coherent information."}
+inside_gap
+{"valid": false, "level": "A", "milestone": "L0", "score": 0, "objective": null, "improves_record": false, "message": "Could not certify strictly positive coherent information."}

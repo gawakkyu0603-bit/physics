@@ -1,0 +1,195 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,microtype,xcolor}
+\geometry{left=25mm,right=25mm,top=22mm,bottom=22mm}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={Two obstructions to positive coherent information in the dephrasure gap},pdfauthor={Yohtaro Soga}}
+\newcommand{\filelink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\SourceRef/OpenRSI-Physics/physics-commons-pc306/#1}{#2}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\proj}[1]{\ket{#1}\!\bra{#1}}
+\newcommand{\Ic}{I_{\mathrm c}}
+\newcommand{\Prb}{\operatorname{Pr}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two obstructions to positive coherent\\[2pt] information in the dephrasure gap\par}
+\vspace{4pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small \RecordLine}
+\end{center}
+
+\textbf{Abstract.} A qubit dephrasure channel combines phase noise with flagged erasure. In its unresolved capacity interval we prove two restrictions on finite-block inputs. Every computational-basis diagonal mixture of at least two words has strictly negative coherent information at every blocklength. For arbitrary, possibly entangled inputs we also determine the largest uniform lower bound on the excess of new environment support over new receiver support along an affine mixture. Opposite repetition words attain the sharp coefficient at every length. The included official checker input illustrates the known positive region. Unassisted quantum capacity in the gap remains open.
+
+\section{Channel, thresholds and results}
+For \(0<p<1/2,\ 0\le q\le1\), each use independently sends the qubit to the channel
+\[
+ \mathcal N_{p,q}(\rho)=(1-q)[(1-p)\rho+pZ\rho Z]
+                    +q\,\tr(\rho)\proj e ,
+\]
+where the erasure flag is orthogonal to the qubit. Write \(B=\mathcal N_{p,q}^{\otimes n}\), let \(E\) be its complement, and set \(\Ic(\rho)=S(B\rho)-S(E\rho)\). Let
+\[
+ c=1-2p,\qquad g(p)=\frac{c^2}{1+c^2},\qquad k(p)=\frac{c}{1+c}.
+\]
+Positive coherent information is known below \(g\). Antidegradability gives zero capacity at or above \(k\). The two obstructions apply throughout \(q\ge g\).
+
+\textbf{Diagonal inputs.} At \(q\ge g\) their maximum is zero, attained precisely by a single computational word. Positive asymptotic rate requires a linear amount of relative entropy of coherence in the computational basis.
+
+\textbf{Arbitrary inputs.} For a fixed mixture \((1-a)\rho+a\sigma\), the leading \(a\log(1/a)\) coefficient in \(\Ic\) is bounded above by
+\[
+             -K_n\,\tr[(I-P_\rho)\sigma],\qquad
+             K_n=q^n-[(1-q)c^2]^n ,
+\]
+where \(P_\rho\) projects onto the support. This is a sharp, all-input statement about the slope near \(a=0\). It leaves the sign at finite amplitudes open. \href{\SourceURL}{Fixed primary proofs and reproduction files}.
+
+\newpage
+\section{A binary tag with quantum side information}
+Suppose the signal supplies a classical bit \(X\). The conditional states of a finite register \(C\), with their priors included, are \(A_0,A_1\ge0\) of total trace one. Independently given \(X=i\), prepare a pure tag \(\ket{t_i}\) in \(T\), of overlap \(c=|\langle t_0|t_1\rangle|\). Then
+\[
+                 H(X|CT)\le c^2 H(X|C).
+\]
+The side states can be singular and need not commute. Consider the Gram matrix of the two columns \(\ket{t_i}\otimes\sqrt{A_i}\), choosing phases so the overlap is real and nonnegative. For variable overlap \(s\) this gives
+\[
+ D=\diag(A_0,A_1),\qquad
+ V=\begin{pmatrix}0&\sqrt{A_0}\sqrt{A_1}\\
+                   \sqrt{A_1}\sqrt{A_0}&0\end{pmatrix},
+ \qquad G_s=D+sV .
+\]
+The Gram matrix and the joint marginal on \(CT\) have the same nonzero eigenvalues. The entropy conditioned on the tag and memory is \(S(D)-S(G_c)=D_{\rm rel}(G_c\|D)\), while \(H(X|C)=D_{\rm rel}(G_1\|D)\). Pinching onto the two blocks sends \(G_1\) to \(D\). For the semigroup that multiplies off-diagonal blocks by \(e^{-t}\), Wirth and Zhang's Theorem 5 and Corollary 1 give relative-entropy contraction by \(e^{-2t}\). Substitution gives the displayed estimate. \href{https://doi.org/10.1007/s00220-021-04199-4}{Wirth and Zhang (2021)}.
+
+\textbf{Why equality is strict for overlapping memory states.} In nats let \(h(s)=S(D)-S(G_s)\). Work on the support of \(D\). Since \(D\pm V\succeq0\), \(G_s\succeq(1-s)D>0\) for \(0\le s<1\). The resolvent derivative of the logarithm gives
+\[
+ h''(s)=\int_0^\infty\tr\!\left[M_z^2(I+sM_z)^{-2}\right]dz,\qquad
+ M_z=(D+zI)^{-1/2}V(D+zI)^{-1/2}.
+\]
+Block-sign conjugation pairs eigenvalues \(\pm x\) with \(0\le x\le1\). Each nonzero pair contributes \(x^2[(1+sx)^{-2}+(1-sx)^{-2}]\), strictly increasing for \(s>0\). Evenness gives \(h(0)=h'(0)=0\). Thus \(h(s)/s^2=\int_0^1(1-u)h''(su)\,du\) increases, strictly if \(V\ne0\). Continuity at one proves strictness for \(0<c<1\) whenever the weighted supports overlap. Orthogonal weighted supports give zero on both sides.
+
+\newpage
+\section{All diagonal laws, including the threshold}
+For a diagonal input let \(X^n\) have its distribution on words. Conditional on a word, the joint receiver--environment state is pure. Their conditional entropies agree, giving \(\Ic=I(X^n;B^n)-I(X^n;E^n)\), where superscripts on registers denote the list of outputs. On a single symbol \(x\), the receiver learns the bit with probability \(1-q\). The environment learns it when the use erases and otherwise obtains
+\[
+                 \ket{t_x}=\sqrt{1-p}\ket0+(-1)^x\sqrt p\ket1 .
+\]
+Replace receiver registers by their environment counterparts one at a time. At site \(i\), keep \(C_i=E_{<i}B_{>i}\). The local preparation is independent of the other outputs given \(X_i\). Its flagged contributions to the mutual-information difference at this step are
+\[
+ (1-q)H(X_i|C_iT_i)-qH(X_i|C_i)
+          \le [(1-q)c^2-q]H(X_i|C_i)\le0 .
+\]
+The last sign holds for \(q\ge g\), since the conditioned bit is classical. Telescoping gives the result for arbitrarily correlated words.
+
+If two possible words differ at \(i\), select a flag pattern with only pure tags in \(E_{<i}\) and only erasures in \(B_{>i}\). Its probability is \((1-q)^{i-1}q^{n-i}>0\) when \(0<q<1\). In that sector the two words give nonorthogonal conditional memory states, since all local tag overlaps are positive. Page~2 gives a strictly negative summand, including at \(q=g\). A single word has zero coherent information. At \(q=1\) the answer is \(-S(\rho)\).
+
+For one bit of smaller prior \(a\), its exact coherent information in bits is
+\[
+ (1-2q)h_2(a)-(1-q)h_2\!\left(\frac{1-\sqrt{1-4a(1-a)(1-c^2)}}2\right).
+\]
+As \(a\downarrow0\), the coefficient of \(a\log_2(1/a)\) is \((1-q)c^2-q\). This proves positivity below \(g\) in the restricted family, with pure padding for longer blocks. Leditzky, Leung and Smith derived \(g\) for weighted repetition and introduced the full diagonal family in Appendix E, Eq.~(E3). Their four-use numerical example improves an achievable rate below \(g\). The all-distributions converse above determines its threshold at every length. \href{https://arxiv.org/pdf/1806.08327}{Original dephrasure paper}.
+
+\newpage
+\section{Coherence required for a positive rate}
+Let \(\Delta_T\) pinch coordinates in \(T\) in the computational basis, \(\Delta=\Delta_{[n]}\), and define \(C_Z(\rho)=S(\Delta\rho)-S(\rho)\). For all \(p,q,n\) in the stated range we have
+\[
+                   \Ic(\rho)-\Ic(\Delta\rho)\le q\,C_Z(\rho).
+\]
+To prove it, randomize the input by independent Pauli \(Z\) signs. The resulting state is \(\Delta\rho\). In each flag sector these phase operations act on the surviving qubits at the receiver and on the erased qubits at the environment. An environment tag for a surviving qubit depends only on its diagonal. The entropy gain at either output equals its relative entropy to the randomized output. Consequently
+\[
+ \Ic(\rho)-\Ic(\Delta\rho)
+     =D_{\rm rel}(E\rho\|E\Delta\rho)-D_{\rm rel}(B\rho\|B\Delta\rho).
+\]
+For the random set \(S\) of erased coordinates, the environment receives those inputs intact and records only tags on \(S^c\). The branch factors through \(\Delta_{S^c}\). The first divergence is at most \(\mathbb E f(S)\) by data processing in each flag sector, where
+\[
+ f(S)=D_{\rm rel}(\Delta_{S^c}\rho\|\Delta\rho)=S(\Delta\rho)-S(\Delta_{S^c}\rho).
+\]
+For \(i\notin T\) the increment \(f(T\cup\{i\})-f(T)\) is \(D_{\rm rel}(\tau\|\Delta_i\tau)\) at \(\tau=\Delta_{(T\cup\{i\})^c}\rho\). Replacing \(T\) by a smaller set adds common pinchings in both arguments, decreasing the increment. Build \(S\) in increasing coordinate order. Bound the \(i\)th included increment by its value when all preceding coordinates are present, and use \(\Prb(i\in S)=q\). Writing \([i]=\{1,\ldots,i\}\),
+\[
+        \mathbb Ef(S)\le q\sum_{i=1}^n[f([i])-f([i-1])]=q C_Z(\rho).
+\]
+The remaining receiver divergence is nonnegative. In particular, if \(q\ge g\) and a sequence has \(C_Z(\rho_n)=o(n)\), its coherent information per use has nonpositive limit superior. Linear coherence is a necessary resource for a strictly positive limiting rate. Its presence alone does not determine the sign.
+
+\newpage
+\section{Detecting an output outside the anchor support}
+For arbitrary anchor \(\rho\) and added state \(\sigma\) on \(n\) uses, write \(w_F=\tr[(I-P_{F\rho})F\sigma]\) for \(F=B,E\). This is the probability of a detection impossible under the anchor, measured by the projector onto the kernel of its output. In a finite-dimensional affine mixture, eigenvalues emerging from zero have first derivatives given by the compression of the added state to this kernel. Hence
+\[
+ \Ic((1-a)\rho+a\sigma)
+  =\Ic(\rho)+(w_B-w_E)a\log(1/a)+O(a).
+\]
+The logarithm has the same base as the entropy. The general perturbative principle is due to Siddhu. Singh and Datta formulate the support test for positive capacity. \href{https://doi.org/10.1038/s41467-021-25954-0}{Siddhu (2021)} \(\cdot\) \href{https://doi.org/10.1038/s41534-022-00550-2}{Singh and Datta (2022)}.
+
+Let \(A=\{x:\rho_{xx}>0\}\) and \(P_A=\sum_{x\in A}\proj x\). Positivity gives \(P_\rho\le P_A\) and \(\rho\le M\Delta\rho\) for finite \(M\). For a word \(x\), let \(u_x(T)=1\) if no word in \(A\) agrees with \(x\) on all coordinates in \(T\), and zero otherwise. This indicator increases with \(T\). Let \(U_x(s)\) be its expectation when sites enter \(T\) independently with probability \(s\).
+
+On sites \(J\) surviving to the receiver, the output is the entrywise product of \(\tau=\tr_{J^c}\rho\) and \(H_{bb'}=c^{d(b,b')}\), with \(d\) the Hamming distance. The matrix \(H\) is a tensor product of positive definite two-by-two matrices. Thus \(H\odot\tau\succeq\lambda_{\min}(H)\diag\tau\). Positivity removes all rows with zero diagonal. The support is precisely the coordinate span of the projection of \(A\) onto \(J\). It follows that
+\[
+                      w_B=\sum_x\sigma_{xx}U_x(1-q).
+\]
+For the environment put \(\bar w_E=\tr[(I-P_{E\Delta\rho})E\sigma]\). The target projector is diagonal on the erased word, and surviving sites are already measured in the computational basis. Thus replacing \(\sigma\) by \(\Delta\sigma\) preserves \(\bar w_E\). The projectors obey \(P_{E\rho}\le P_{E\Delta\rho}\) on each flag sector. When all sites erase, the environment is the identity up to an isometry. Keeping just this sector gives
+\[
+                    w_E-\bar w_E\ge q^n\tr[(P_A-P_\rho)\sigma].
+\]
+This retains off-diagonal information in the anchor and permits arbitrary entangled inputs.
+
+\newpage
+\section{From one-sided tests to the sharp constant}
+Consider a candidate word \(x\) in \(\Delta\sigma\). Read the erased bits. At each other site project the tag onto the orthogonal complement of \(\ket{t_{1-x_i}}\). A match at this site is confirmed with probability \(1-c^2\) under \(x\), and never confirmed under \(1-x_i\). Accept if all erased bits match \(x\) and the known coordinates exclude all of \(A\). Under every word in \(A\) the test accepts with probability zero. Its effect is dominated by \(I-P_{E\Delta\rho}\). Therefore a different test can lower-bound the same projector on each component of \(\Delta\sigma\).
+
+Under the particular \(x\) each coordinate is read or confirmed independently with probability
+\[
+       \alpha=1-(1-q)c^2,\qquad \beta=1-q,\qquad \alpha\ge\beta
+       \quad(q\ge g).
+\]
+We obtain \(\bar w_E\ge\sum_x\sigma_{xx}U_x(\alpha)\). For \(x\in A\), \(u_x=0\). For \(x\notin A\), average \(u_x\) over the \(j\)-element subsets to obtain \(m_j\). A random ordering gives \(0=m_0\le\cdots\le m_n=1\). Let \(N_s\) be binomial with parameters \(n,s\). Summing by parts gives
+\[
+ U_x(\alpha)-U_x(\beta)=\sum_{j=1}^n(m_j-m_{j-1})D_j,\qquad
+ D_j=\Prb(N_\alpha\ge j)-\Prb(N_\beta\ge j).
+\]
+The binomial mass ratio for \(\alpha\) versus \(\beta\) increases with \(j\). Thus \(D_{j+1}-D_j=\Prb(N_\beta=j)-\Prb(N_\alpha=j)\) changes sign at most once, from positive to negative. The minimum of the \(D_j\)'s is at \(1\) or \(n\). Since \(\alpha+\beta=1+(1-q)(1-c^2)\ge1\), the increment of \(t^n\) from \(\beta\) to \(\alpha\) dominates that from \(1-\alpha\) to \(1-\beta\). Thus every \(D_j\ge D_1=K_n\), also at degenerate endpoints by continuity. Page~5 now gives
+\begin{align*}
+ w_E-w_B&\ge K_n\tr[(I-P_A)\sigma]+q^n\tr[(P_A-P_\rho)\sigma]\\
+        &\ge K_n\tr[(I-P_\rho)\sigma],\qquad K_n=q^n-[(1-q)c^2]^n.
+\end{align*}
+
+\textbf{Equality at every length.} Set \(\rho=\proj{0^n}\), \(\sigma=\proj{1^n}\). Any surviving bit distinguishes the receiver outputs perfectly. Any erased bit distinguishes the environment outputs perfectly. If none is erased their tag words have squared overlap \(c^{2n}\). Hence \(w_B=1-q^n\), \(w_E=1-[(1-q)c^2]^n\), with unit input leakage. These are the signals of the previously studied repetition code. Here they prove optimality uniformly over all state pairs.
+
+\newpage
+\section{What a logarithmic obstruction establishes}
+In the strict gap \(g<q<k\), \(K_n>0\) for every fixed \(n\). If the added state leaves the anchor support, coherent information therefore decreases along this fixed affine direction for all sufficiently small positive mixture weights. Every pure anchor has \(\Ic=0\), because its joint output is pure. Consequently none of those infinitesimal mixtures out of a pure anchor gives a positive gap witness.
+
+If \(\supp\sigma\subseteq\supp\rho\), each output remains on the support of its anchor and both leakage probabilities vanish. At \(q=g\) a transverse direction can also have zero logarithmic coefficient, as the repetition equality demonstrates. The order-\(a\) remainder can then matter. The theorem gives no uniform finite interval in \(a\), and it does not decide the sign for arbitrary inputs at finite mixing weight.
+
+\subsection*{A necessary zero-capacity condition at all lengths}
+Testing against every density matrix \(\sigma\) gives the dual operator inequality
+\[
+ E^*(I-P_{E\rho})-B^*(I-P_{B\rho})\succeq K_n(I-P_\rho).
+\]
+Apply it to a pure anchor and retain the nonnegative left side. This is the necessary condition of Singh and Datta, published Theorem II.14, applied to every tensor power. Their discussion asks for further examples satisfying this condition. The dephrasure channels in \(g\le q<k\) give such a family. Two checks put it in context.
+
+First, the normalized Choi state's surviving block has partial-transpose eigenvalue \(-(1-q)c/2\) on the antisymmetric vector, so its partial transpose has a negative eigenvalue. Second, compare the single-qubit signals \(\ket+\) and \(\ket-\). Their receiver outputs have trace distance \((1-q)c\). Their environment outputs have trace distance \(q\), since the surviving tag branch sees the same computational-basis law for both. If \(q<k=c/(1+c)\), then \((1-q)c>q\). Trace-distance data processing rules out a channel from the environment to the receiver. These tests show why neither a positive-partial-transpose argument nor ordinary antidegradability gives zero capacity in this gap.
+
+A positive witness must contain computational-basis coherence. In the strict gap, a fixed infinitesimal admixture into a pure state cannot furnish the desired positive logarithmic change. A finite-amplitude coherent code remains a possible way to demonstrate positive capacity. \filelink{logarithmic.md}{Complete support proof} \(\cdot\) \href{https://doi.org/10.1038/s41534-022-00550-2}{Singh and Datta, Theorems II.7 and II.14}.
+
+\newpage
+\section{Checker controls, reproducibility and attribution}
+The submitted package contains twelve primary files. Its integer-amplitude two-use purification has, in binary word order, reference rows \((1000,0,i,0)\) and \((0,0,0,40)\), followed by joint normalization. The fixed two-use control uses \(p=1/4\), for which \(g=0.2\) and \(k=1/3\). The same state was also tested at two other erasure probabilities.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+\(q\) & Computed \(\Ic\) (bits/block) & Official checker & Record improved\\\midrule
+0.13  & \(+0.000416899618859\) & A/L1, valid & No\\
+0.20  & \(-0.0000888415395332\) & A/L0 & No\\
+0.201 & \(-0.0000972165227733\) & A/L0 & No\\\bottomrule
+\end{tabular}
+\end{center}
+The included \filelink{witness.json}{checker input} is the first row, in the known positive region. Its official objective \(q-g=-0.07\) provides a reproducibility control. The L0 responses report that the checker did not certify positive coherent information. The signed numbers in the second column are separate numerical evaluations. An editorial decision and a proof of positivity in the gap are separate from this control.
+
+\textbf{Reproduction.} Run \filelink{check_bounds.py}{\texttt{check\_bounds.py}} to construct both marginals of a joint Stinespring output and check support projectors. The 480 tests (96 state pairs at five erasure probabilities) include 40 checks of the optimal coefficient. The observed maximum equality error was \(1.89\times10^{-16}\). Two further programs, \filelink{probe.py}{\texttt{probe.py}} and \filelink{rare_direction.py}{\texttt{rare\_direction.py}}, sample finite-amplitude and rare-direction inputs. Their observed outcomes are tabulated in the \filelink{verification.txt}{primary verification record}. These floating-point checks illustrate the proved results.
+
+\textbf{Research context.} Leditzky, Leung and Smith supplied the diagonal ansatz and exact repetition threshold. Wirth and Zhang's complete two-block pinching estimate supplies the binary tag contraction. Siddhu and Singh--Datta developed the logarithmic perturbation criterion. Other multiletter searches considered coherent inputs and improved rates at some parameters. Here the new comparisons quantify over every diagonal distribution or every fixed perturbation pair at each finite length. \href{https://arxiv.org/pdf/1806.08327}{Leditzky, Leung and Smith} \(\cdot\) \href{https://doi.org/10.1007/s00220-021-04199-4}{Wirth and Zhang} \(\cdot\) \href{https://doi.org/10.1038/s41467-021-25954-0}{Siddhu} \(\cdot\) \href{https://doi.org/10.1038/s41534-022-00550-2}{Singh and Datta} \(\cdot\) \filelink{literature.md}{Further comparisons}.
+
+{\small Yohtaro Soga, independent researcher. OpenAI Codex assisted with derivations, literature, programming, writing and internal adversarial review. Text and data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and programs under \filelink{LICENSE-APACHE-2.0.txt}{Apache 2.0}. \href{\RecordURL}{Submission record} \(\cdot\) \href{\SourceURL}{Fixed originals}.}
+\end{document}
