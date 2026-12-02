@@ -1,0 +1,267 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,etoolbox}
+\usepackage[left=25mm,right=25mm,top=22mm,bottom=24mm]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{27,68,92}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Minimum-work translation of a Brownian trap with unavailable center positions},pdfauthor={Yohtaro Soga}}
+\input{submission-record}
+\newcommand{\W}{\mathcal W}
+\newcommand{\argmin}{\mathop{\rm arg\,min}}
+\DeclareMathOperator{\arsinh}{arsinh}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Minimum-work translation of a Brownian trap\\[3pt]
+with unavailable center positions\par}
+\vspace{7pt}
+{\large Yohtaro Soga}\par
+{\small Independent researcher}\par
+\vspace{3pt}
+{\small \SubmissionStatus\\\SubmissionDate
+\ifdefempty{\SubmissionIssue}{}{\\\expandafter\url\expandafter{\SubmissionIssue}}}
+\end{center}
+
+\textbf{Abstract.} A harmonic trap may have to move between separated ranges of
+addressable positions. For any prescribed compact set of allowed positions on
+a line and any positive transfer time, we construct a globally minimum-work
+open-loop protocol. A scalar time equation determines the protocol, and an
+integral inequality certifies its optimality even against controls that reverse.
+In the slow limit each forbidden gap of length $g$ leaves a work cost $kg^2/2$,
+where $k$ is the stiffness. If a neighborhood of each endpoint is accessible,
+the exact finite-time work in a specified slow regime depends only on the gap
+lengths. This is a special case of the arbitrary-potential problem PC-676.
+
+\section{A trap with restricted center positions}
+Let $y$ be the position of an overdamped Brownian particle in potential
+$U(y,q)=k(y-q)^2/2$, with fixed $k>0$, mobility $\mu>0$ and constant bath
+temperature $\Theta>0$. Its drift is $-\mu k(y-q)$ and its diffusion coefficient
+is $\mu k_{\rm B}\Theta$. The deterministic control $q$ belongs to a compact
+set $K\subset[0,L]$ containing $0,L$, with $L>0$. Initially the system is in
+equilibrium at $q=0$. The center is set to $L$ at the prescribed physical time
+$\tau$, allowing subsequent equilibration with the center fixed.
+
+Write $t=\mu k s$ for dimensionless time corresponding to physical time $s$,
+$T=\mu k\tau$ and $x(t)=\mathbb E[y]$. Then $\dot x=q-x$, $x(0)=0$, and
+$0\le x(t)\le L$. The variance remains at its equilibrium value. On a smooth
+control segment, the expected work increment divided by $k$ is $(q-x)\,dq$.
+Subtracting the exact differential of $(q-x)^2/2$ leaves $(q-x)\,dx$. At a jump,
+the work equals the change in this same energy at fixed $x$. Consequently
+\begin{equation}\label{work}
+ \W[q]\equiv\frac{\mathbb E[W]}{k}
+ =\int_0^T\dot x^2\,dt+\frac{(L-x(T))^2}{2}.
+\end{equation}
+The two terms are the running cost and the energy remaining in displacement of
+the mean at the end of the switch. Work at the subsequently fixed center is zero.
+The bounded-variation (BV) chain rule gives \eqref{work} with the exact energy
+increment at every jump. The linear equation for $x$ also makes the right side
+continuous under $L^2$ approximation of bounded controls. Quantity $\W$ has
+units of length squared.
+
+\newpage
+\section{The exact protocol and its certificate}
+When $K=\{0,L\}$, a single jump at any time attains $\W_{\min}=L^2/2$.
+For every other $K$, put $P=\max_{q\in K}q(L-q)>0$. For $0<p<P$ let
+\begin{align}
+ b(p)&=\max_{\substack{q\in K\\q<L}}\left(q-\frac{p}{L-q}\right),\label{end}\\
+ V_p(x)&=\min\argmin_{\substack{v=q-x>0\\q\in K}}
+                       \left(v+\frac p v\right),\qquad 0\le x<b(p).\label{vel}
+\end{align}
+The outer minimum in \eqref{vel} selects the smaller velocity at a tie.
+At each $x$, only the two admissible neighbors bracketing $x+\sqrt p$ can
+minimize the running expression. Discard any candidate with $q\le x$.
+
+\textbf{Theorem.} There is a unique multiplier $p$ for each prescribed $T>0$.
+The time and globally minimal work are given by
+\begin{equation}\label{opt}
+ T=\int_0^{b(p)}\frac{dx}{V_p(x)},\qquad
+ \W_{\min}(T)=\int_0^{b(p)}V_p(x)\,dx+\frac{(L-b(p))^2}{2}.
+\end{equation}
+Advance the mean at $\dot x=V_p(x)$, choose $q=x+V_p(x)$ during the transfer
+and set $q=L$ at $T$. Direct evaluation for a numerical set representation
+requires its bracketing positions and the maximum in \eqref{end}.
+
+\textbf{Global lower bound.} At $x<L$ define
+\[
+ h_p(x)=\min\!\left\{L-x,\
+       \min_{\substack{q\in K\\q>x}}\!\left(q-x+\frac p{q-x}\right)\right\},
+ \qquad h_p(L)=0 .
+\]
+The minimum of the two branches, extended by $L-x$ for $q\le x$, is jointly
+continuous in $(x,q)$. Minimization over compact $K$ gives a continuous $h_p$.
+For each admissible velocity $v=q-x$, $v^2+p\ge h_p(x)v$. This also holds
+for $v\le0$ by nonnegativity of $h_p$. Since $h_p(x)\le L-x$, the terminal
+penalty satisfies $(L-z)^2/2\ge\int_z^L h_p(x)\,dx$. Applying the chain rule
+to a primitive along the entire trajectory yields
+\begin{equation}\label{certificate}
+       \W[q]+pT\ \ge\ \int_0^L h_p(x)\,dx .
+\end{equation}
+A center $q<L$ with positive velocity beats the terminal branch precisely when
+$x<q-p/(L-q)$. The running branch wins for $x<b(p)$; $h_p(x)=L-x$ for
+$x\ge b(p)$. The protocol in \eqref{opt} therefore makes both inequalities
+equalities. This certificate includes waiting, reversals and arbitrarily many
+switches.
+
+\textbf{Choice of center.} Where the running branch wins, a minimizer exists
+because the running expression diverges at $v=0$; it satisfies $V_p\ge p/L$.
+A tie can occur only across a complementary gap $(a,b)$ with
+$(a-x)(b-x)=p$, $x<a$. Each gap yields at most one tie, and there are at most
+countably many gaps. For fixed $p$ the selected center is nondecreasing in $x$.
+For $q_1<q_2$ both feasible, the smaller center has lower cost when
+$(q_1-x)(q_2-x)>p$; this product decreases as $x$ increases.
+
+\newpage
+\section{Existence and the residual work}
+For fixed $x$ the selected velocity is nondecreasing in $p$ because the
+competing cost lines in $p$ have slopes $1/v$. On each compact positive
+multiplier interval the maximum in \eqref{end} is attained uniformly away
+from $L$. It varies continuously in $p$ and strictly decreases: all the
+competing values decrease by at least $\Delta p/L$. Its limits at $0$ and
+$P$ are $\sup(K\setminus\{L\})$ and $0$, respectively. Almost every active
+$x$ has a unique minimizer at a given $p$. At such $x$, compactness and the
+strictly positive velocity bound give continuity of the minimizer as $p$
+varies. Dominated convergence now gives continuity of the time integral.
+Shrinking the active domain strictly and increasing its velocities makes
+that integral strictly decreasing. Its upper-multiplier limit is zero.
+
+To get arbitrarily long times, fix any $c\in K\cap(0,L)$ and
+$0<\eta<\delta<c$. For small enough $p$, $b(p)>c-\eta$ and
+$\sqrt p<\eta$. For $c-\delta\le x\le c-\eta$ the available velocity
+$c-x$ lies on the increasing branch of $v+p/v$. Hence $V_p(x)\le c-x$
+and the time integral exceeds or equals $\log(\delta/\eta)$. Letting $\eta$
+decrease establishes the missing infinite limit and proves uniqueness in
+\eqref{opt}. Inverting the time integral up to $x$ constructs the path.
+Monotonicity of the center proves BV attainment. If controls must consist
+of finitely many smooth pieces and jumps, finite staircases sampled from
+the optimal center converge to it in $L^2$, giving the minimizing limit.
+Finite $K$ itself gives an attained finite staircase.
+
+\textbf{Work at long times.} If the complementary gaps of $K$ in $[0,L]$
+have lengths $g_j$, then
+\begin{equation}\label{floor}
+              \lim_{T\to\infty}\W_{\min}(T)=\frac12\sum_jg_j^2.
+\end{equation}
+Indeed, $h_p$ decreases pointwise to $h_0$ as $p\downarrow0$, by testing
+each feasible positive velocity before taking its infimum. At $p=0$ this
+infimum is the rightward distance to the next allowed position. It
+equals $b_j-x$ in a gap $(a_j,b_j)$ and is zero on $K$ except possibly
+at countably many right-isolated points and at $L$. Thus
+$\int h_0=\sum_j g_j^2/2$. Passing to $p=0$ in \eqref{certificate} for
+each competitor gives this lower bound at every duration, also for the
+two-position case. At the matched multiplier \eqref{certificate} is exact,
+so $\W_{\min}\le\int h_p$. As $T\to\infty$ the matched $p$ tends to zero
+and $h_p\le L-x$ gives the desired upper limit.
+
+For example, the middle-thirds Cantor actuator on $[0,L]$ has
+$2^{n-1}$ gaps of length $L/3^n$ at level $n\ge1$. Its irreducible work
+is therefore $kL^2/14$. With every position accessible, the gap sum
+vanishes and the exact finite-time result reduces to the moving-trap
+solution of Schmiedl and Seifert~\cite{ss}.
+
+\newpage
+\section{What depends only on gap lengths}
+Suppose $[0,\epsilon]\cup[L-\epsilon,L]\subseteq K$, with
+$0<\epsilon\le L/2$. Write $A=|K|$ for the Lebesgue length of $K$.
+For $r=\sqrt p\le\epsilon$ and $0<p<P$,
+\begin{align}
+ T&=\frac A r-2+2\sum_j\arsinh\!\left(\frac{g_j}{2r}\right),\label{gapT}\\
+ \W_{\min}&=Ar+\frac12\sum_j g_j\sqrt{g_j^2+4r^2}. \label{gapW}
+\end{align}
+Two sets of the same span with the same multiset of gap lengths give the
+same work curve over their common parameter range in \eqref{gapT}.
+Their actual switching positions can differ.
+
+The terminal maximum in \eqref{end} is attained at $L-r$, so $b(p)=L-2r$.
+Write $z=x+r$. When $z\in K$, the mean advances at speed $r$. As $z$
+traverses a gap $(a,b)$ of length $g$, the center holds $a$ and then $b$.
+The switch occurs at $x=a-d$, with
+\[
+ d=\frac{2r^2}{\sqrt{g^2+4r^2}+g},\qquad d(g+d)=r^2.
+\]
+The two holding times are $\log(r/d)$ and $\log((g+d)/r)$. Together they
+give the summand in \eqref{gapT}. The two holds contribute
+$((g+d)^2-d^2)/2=g^2/2+gd$ to the work integral. The remaining accessible
+part of the traversed $x$ interval has length $A-2r$, and the terminal
+penalty is $2r^2$. This proves \eqref{gapT}--\eqref{gapW}, including
+countably many gaps by additivity. For each fixed $g>0$, both
+$2r\arsinh(g/(2r))$ and $gd/r$ are bounded by $g$ and tend to zero.
+Since $\sum_jg_j\le L$, dominated convergence gives $rT\to A$ and
+$(\W_{\min}-\sum_jg_j^2/2)/r\to A$. In particular,
+\begin{equation}\label{first}
+       \lim_{T\to\infty}T\left(\W_{\min}-\tfrac12\sum_jg_j^2\right)=A^2 .
+\end{equation}
+
+\textbf{Examples.} Length is normalized to $L=1$ in Table~\ref{examples}.
+For the single gap, $r=0.1$ gives two ramps and two holds; the endpoint
+centers are $0$ and $1$. The equal-width pair uses $r=0.05$ with both
+gaps inside the endpoint bands' complement. The four-position case
+instead uses \eqref{opt}; its optimum jumps to $0.14$, then to $0.68$
+at $t=0.2616607134$, and finally to $1$.
+
+\begin{table}[h]\centering\small
+\caption{Times, optimal work and long-duration floors. The actuator for
+row A has gaps $(.20,.30),(.56,.76)$; row B has $(.12,.32),(.60,.70)$.}
+\label{examples}
+\begin{tabular}{lrrr}
+\toprule Allowed centers & $T$ & $\mathbb E[W]_{\min}/k$ & Slow floor\\
+\midrule
+$\{0,.14,.68,1\}$      & 1.35000000 & 0.33480351 & 0.2068\\
+$[0,.25]\cup[.75,1]$   & 6.29446229 & 0.18462912 & 0.1250\\
+Two gaps A               &16.65001812 & 0.06443175 & 0.0250\\
+Two gaps B               &16.65001812 & 0.06443175 & 0.0250\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+\section{Relation to earlier work and scope}
+For unrestricted positions the result $\mathbb E[W]_{\min}=kL^2/(T+2)$
+and its jumps at both endpoints are known~\cite{ss}. For a staircase with
+signed center increments $\Delta q_i$ at times $t_i$ in our dimensionless
+units, relaxation leaves a mean lag $\sum_{j<i}\Delta q_j e^{-(t_i-t_j)}$
+just before jump $i$. Adding the work increments gives the established
+staircase formula~\cite{ls},
+\[
+      \W=\frac12\sum_{i,j}\Delta q_i\Delta q_j e^{-|t_i-t_j|}.
+\]
+Large and Sivak's Eq.~(32) is exact for the prescribed times; their
+Eq.~(24) allocates time within an approximation. For monotone moves on
+an equally spaced grid, skipped levels amount to coincident positive
+unit steps. The minimization over ordered times thus reduces to a known
+equal-weight exponential-kernel energy problem~\cite{emmerich,li}.
+For a finite nonuniform grid the ordered masses are unequal. In optimal
+trade execution, a similar kernel permits simultaneous optimization
+of times and freely chosen trade sizes~\cite{as,ow}.
+
+Here the actuator values themselves must lie in a prescribed compact
+set at every time. Equations \eqref{opt} and \eqref{certificate} apply
+without assuming monotonicity, and \eqref{floor}--\eqref{first} include
+infinitely many gaps. Questions about optimal control for general smooth
+families of confining potentials remain open. The particular gap
+identities rely on the harmonic mean-relaxation law and deterministic
+open-loop control.
+
+\textbf{Reproducibility.} The accompanying Python solver evaluates the branch
+integrals analytically for a finite union of closed intervals and isolated
+points and solves one scalar time equation. The verification script includes
+the unrestricted case, a separately optimized three-jump staircase, a
+four-step exhaustive search allowing reversals, gap relocations, and
+the short- and long-duration numerical limits. These are internal checks.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/main/OpenRSI-Physics/physics-commons-pc676}{research materials} also include an independent switch-time minimization.
+OpenAI Codex (GPT-6) assisted with derivation, writing, computation and
+internal adversarial review. The original question is
+\href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-676}{Physics Commons PC-676}.
+
+\begin{thebibliography}{9}\small
+\bibitem{ss} T. Schmiedl and U. Seifert, \href{https://arxiv.org/abs/cond-mat/0701554}{Optimal finite-time processes in stochastic thermodynamics}, Phys. Rev. Lett. \textbf{98}, 108301 (2007).
+\bibitem{ls} S. J. Large and D. A. Sivak, \href{https://arxiv.org/pdf/1812.08216}{Optimal discrete control: minimizing dissipation in discretely driven nonequilibrium systems} (2019), Secs. 5--6.
+\bibitem{emmerich} M. T. M. Emmerich, \href{https://arxiv.org/abs/2603.28179}{Critical phase transitions in minimum-energy configurations for the exponential kernel family on the unit interval} (2026), Sec. 4.
+\bibitem{li} A. C. Li, \href{https://doi.org/10.5281/zenodo.23289097}{Exact Configurations and Collision Scales for Exponential Energy}, working paper (2026), Thm. 2.1.
+\bibitem{as} A. Alfonsi and A. Schied, \href{https://doi.org/10.1137/090762786}{Optimal trade execution and absence of price manipulations in limit order book models} (2010), Thm. 2.7.
+\bibitem{ow} A. A. Obizhaeva and J. Wang, \href{https://web.mit.edu/wangj/www/pap/ObizhaevaWang13.pdf}{Optimal trading strategy and supply/demand dynamics} (2013), Prop. 3.
+\end{thebibliography}
+\end{document}
