@@ -594,7 +594,8 @@
       },
       "scope": {
         "en": [
-          "The chain has fixed endpoints and stochastic swaps of adjacent momenta. The pointwise temperature comparison holds for fixed positive mechanical parameters. The reference-temperature limit, its spatial kernel and the universal amplitude are open."
+          "The chain has fixed endpoints and stochastic swaps of adjacent momenta. The pointwise temperature comparison holds for fixed positive mechanical parameters. The reference-temperature limit, its spatial kernel and the universal amplitude are open.",
+          "A companion paper constructs the unique continuum inverse kernel, proves a sharp cutoff-error exponent, and evaluates a separate Green–Kubo spectral identity. The microscopic covariance limit remains open."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication",
@@ -624,6 +625,21 @@
           "path": "downloads/pc631.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication/PC-631-reproducibility.zip",
           "sha256": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f"
+        },
+        {
+          "id": "continuum",
+          "label": "Continuum supplement",
+          "path": "downloads/pc631-continuum.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/continuum-kernel/github-publication/paper/main.pdf",
+          "sha256": "ec3fe321936617536f08b959241da4387ad4cd09903481d383628da4f547a005",
+          "page_count": 6
+        },
+        {
+          "id": "continuum-archive",
+          "label": "Supplement reproducibility archive",
+          "path": "downloads/pc631-continuum.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/continuum-kernel/github-publication/PC-631-continuum-reproducibility.zip",
+          "sha256": "46869ac71a140aa9df946b124e2e5f503f7fed713edd58f95b22e59fd2fbd4dc"
         }
       ]
     },
