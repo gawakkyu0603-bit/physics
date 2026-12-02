@@ -62,6 +62,16 @@
       "sha256": "9e3d965a0cd663c4ef75256e9ae6aeea320a7fea4c79872e0699278e6a3f0f52"
     },
     {
+      "path": "downloads/pc384-adaptive.pdf",
+      "role": "document",
+      "sha256": "790a82d8546e4dc0ffacae91cfb7e1becacc0e31ac41c8a3e74b8bf61c07b4b3"
+    },
+    {
+      "path": "downloads/pc384-adaptive.zip",
+      "role": "document",
+      "sha256": "ecf3e3f63ec2e0bfaadfcdc9f64f71cb489dc4e8d37389589a06a73f05c7d424"
+    },
+    {
       "path": "downloads/pc384.pdf",
       "role": "document",
       "sha256": "54c10e52e80d48979b7181f149764fa66a6724dbac6683e6c041f67abd81c528"
@@ -134,12 +144,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "60f0eaa80934b551e4052715b797ce4e778703b7194fd4bb6e014b6266a5973d"
+      "sha256": "1ec45e92a615d3080295e2f22f6c352a2293e5a7812064cbfdaacf439764863b"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "99639089247724018b111faf45affbecdd856d838cdf3b6045c8611866cbf36d"
+      "sha256": "398ff4195ed4f5a1c6d78a620b7b3fa7d2d6d6cf0abf0a4088a4939874322efe"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -200,6 +210,26 @@
       "path": "en/openrsi-physics/pc349/student.html",
       "role": "page",
       "sha256": "be2b70fa2c6670583be0936f78ad970e54e8df32e5b62e0e87b1601ce6426445"
+    },
+    {
+      "path": "en/openrsi-physics/pc384-adaptive/expert.html",
+      "role": "page",
+      "sha256": "390397c0d19a7c9b035f36507c24d4977b08b2d29e164523fea5db303e4e3f47"
+    },
+    {
+      "path": "en/openrsi-physics/pc384-adaptive/general.html",
+      "role": "page",
+      "sha256": "71cba1b2534094c7feb4ea663483743617c231192e30eedbeea38a8327081d85"
+    },
+    {
+      "path": "en/openrsi-physics/pc384-adaptive/index.html",
+      "role": "page",
+      "sha256": "58eeb5be90a38b8e052ec94ea89aea7bccae220879eac920dc06ae580efb2314"
+    },
+    {
+      "path": "en/openrsi-physics/pc384-adaptive/student.html",
+      "role": "page",
+      "sha256": "3b40bc5041cb7107986ee380aeb0fd405ceaefe6d2e165ae462a6df27cd2ae14"
     },
     {
       "path": "en/openrsi-physics/pc384/expert.html",
@@ -449,12 +479,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "72b4364a58d228bba8a671a33d9c1a3442e056bad216ecd424b4c559cfd38f99"
+      "sha256": "d5de9c5d23ca077917d73ecb3b56921ca80df1394fa066a05671e64805260ef6"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "f2626edcca9ef293a63c0d41e1f43ffee5bc12b8cc6b92dca9b31b3a00f7e396"
+      "sha256": "188b30719820ac244ce265fa6d17d99a08f57f8f70baebf7ed2eebbd2bb485da"
     }
   ]
 }

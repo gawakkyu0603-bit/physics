@@ -537,6 +537,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc384-adaptive",
+      "title": "PC-384 · Two adaptive uses of a thermal optical channel",
+      "short_title": "PC-384 adaptive",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "At a fixed budget of half a signal photon, using the first optical return to prepare the second input improves discrimination between two loss settings."
+      },
+      "scope": {
+        "en": [
+          "For two uses of a thermal attenuator with bath occupancy one, an explicit adaptive receiver beats every energy-feasible parallel strategy at the identity and replacement endpoints, and at specified pairs of strictly interior transmissivities. The optimal adaptive error and the local estimation problem remain open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc384/adaptive-discrimination/github-publication",
+      "source_ref": "d4a5187a133fa3b8480927b9d6e75953bb2aca64",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/28",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc384-adaptive-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc384-adaptive.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc384/adaptive-discrimination/github-publication/paper/main.pdf",
+          "sha256": "790a82d8546e4dc0ffacae91cfb7e1becacc0e31ac41c8a3e74b8bf61c07b4b3",
+          "page_count": 7
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc384-adaptive.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc384/adaptive-discrimination/github-publication/PC-384-adaptive-reproducibility.zip",
+          "sha256": "ecf3e3f63ec2e0bfaadfcdc9f64f71cb489dc4e8d37389589a06a73f05c7d424"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc418",
       "title": "PC-418 · Local spin anisotropy at matched thermal energy",
       "short_title": "PC-418",
