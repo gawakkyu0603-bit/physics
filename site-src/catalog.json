@@ -445,6 +445,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc273",
+      "title": "PC-273 · When two arbitrary quantum errors leave a correctable qubit",
+      "short_title": "PC-273",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "Two arbitrary errors on six complex dimensions always leave a correctable qubit. The sharp threshold for an error space of dimension e is an ambient dimension of e² + 2."
+      },
+      "scope": {
+        "en": [
+          "The proof settles the registered six-dimensional instance analytically and gives the sharp threshold for a two-dimensional code for every error-space dimension. The unrestricted higher-rank optimum remains open. The submitted materials contain no kernel-checked Lean certificate."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
+      "source_ref": "4a50ecd94635cdc44b86d5e6c4cd0b47988bd306",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/29",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc273-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc273.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication/paper/main.pdf",
+          "sha256": "9f257e7f980e0633056510115094fc7905457bd58e7c1315ad0015659a567068",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc273.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication/PC-273-reproducibility.zip",
+          "sha256": "23dc39256971d81c832a6d172e0d61a286a37db97159460220c71a9386db56a7"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc349",
       "title": "PC-349 · Inferring work and heat from local measurements",
       "short_title": "PC-349",

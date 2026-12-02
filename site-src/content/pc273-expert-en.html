@@ -1,0 +1,31 @@
+<article lang="en">
+  <header class="article-header">
+    <h1>The rank-two lower quantum Turán threshold</h1>
+    <p class="lead">For every complex operator system of dimension \(D&lt;n\), the joint rank-two numerical range of a Hermitian generating tuple is nonempty. The diagonal algebra at \(D=n\) shows \(T^\downarrow(n,1)=n\). The proof combines a Segre incidence locus with a relative Borel obstruction.</p>
+  </header>
+  <aside class="tldr" id="pc273-expert-tldr">
+    <h2>TL;DR</h2>
+    <p>The identity is included in <i>D</i>. For unrestricted error spaces the resulting sharp threshold is \(n=e^2+2\). Zhang’s block construction supplies the matching upper bound. His previous bounds leave \(e^2+2\le n\le2e^2\) undecided for \(e\ge2\). General code ranks of at least three are outside this result.</p>
+  </aside>
+  <section id="pc273-expert-incidence">
+    <h2>Off-diagonals and the singular relative pair</h2>
+    <p>The <i>D</i> equations \(u^{\mathsf T}H_a v=0\) define a linear section of the Segre product of dimension \(N=2n-2\). The complement has a cover by <i>D</i> affine opens. Every nonempty finite intersection is a smooth affine distinguished open. Andreotti–Frankel and the finite-cover spectral sequence give \(H_i(U)=0\) for \(i&gt;N+D-1\). Compact-support duality gives relative vanishing through \(N-D\), inclusively. <a href="{{PAPER_PDF}}#page=1">Theorem and quantum-code reduction, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Proof for singular sections, p. 2</a></p>
+  </section>
+  <section id="pc273-expert-borel">
+    <h2>Track the power which precludes an odd map</h2>
+    <p>Conjugate-swap fixes the ambient product at points outside the incidence locus and acts freely on that locus. The relative Borel sequence injects ambient equivariant cohomology through degree \(N-D\). A normalized map of the \(D-1\) independent diagonal differences would annihilate \(t^{D-1}\). For \(D=5,n=6\) this is a degree-four obstruction in an injection range reaching degree five. <a href="{{PAPER_PDF}}#page=3">Borel argument and reconstruction of the orthogonal projector, p. 3</a></p>
+  </section>
+  <section id="pc273-expert-sharpness">
+    <h2>Extremal Gram labels and normalization</h2>
+    <p>In the balanced diagonal family, affine independence of zero and the selected rank-one Gram labels yields the block projections. A nonzero compressed weight then bounds code rank by the largest block. For normalized Kraus operators the identity already belongs to the product span. Dropping the zero label and normalizing the remaining vectors produces the sharp threshold \(e^2+1\), including the separate high-error-count construction. <a href="{{PAPER_PDF}}#page=4">Upper models and both thresholds, p. 4</a></p>
+  </section>
+  <section id="pc273-expert-real">
+    <h2>Independent reduction under a common real structure</h2>
+    <p>Four real symmetric quadrics impose off-diagonal constraints in projective space. Their intersection is connected at dimension six, and the single skew-generator expectation is conjugation odd. The resulting code is a real two-plane after complexification. A three-singleton plus rotation-block construction excludes even complex two-codes in dimension five. <a href="{{PAPER_PDF}}#page=5">Real proof and sharp obstruction, p. 5</a></p>
+  </section>
+  <section id="pc273-expert-priority">
+    <h2>Compare the exact parameter regimes</h2>
+    <p>Li–Poon–Sze already implies the sharp three-dimensional-system case. The Allen–Kornell Ramsey formula permits a clique and their lower Turán range includes \(T^\downarrow(4,1)=4\). Zhang’s all-rank estimate requires \(n\ge Dk-1\); the new argument improves the fixed rank-two threshold for larger <i>D</i>. The record contains an analytical proof of the registered finite proposition. The checker reported a missing <code>Solution.lean</code>, so no full-target kernel certificate accompanies it. <a href="{{PAPER_PDF}}#page=6">Primary comparisons, reproduction and formal scope, p. 6</a></p>
+    <p><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-273">Official problem PC-273</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/29">Submission record, Issue #29</a> · <time datetime="2026-12-02T12:27:53Z">2 December 2026, 12:27:53 UTC</time> · <a href="https://github.com/gawakkyu0603-bit/physics/tree/bbdd123687d161aa5e5c5be5b11a347fdbf581b7/OpenRSI-Physics/physics-commons-pc273">Immutable proofs, verification artifacts and priority record</a></p>
+  </section>
+</article>

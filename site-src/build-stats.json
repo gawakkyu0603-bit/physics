@@ -215,6 +215,33 @@
     "tables": 0,
     "h2_sections": 6
   },
+  "en/openrsi-physics/pc273/general.html": {
+    "source_text_characters_including_tex": 2744,
+    "source_words_including_tex": 436,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 6
+  },
+  "en/openrsi-physics/pc273/student.html": {
+    "source_text_characters_including_tex": 3065,
+    "source_words_including_tex": 486,
+    "math_expressions": 3,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 6
+  },
+  "en/openrsi-physics/pc273/expert.html": {
+    "source_text_characters_including_tex": 3343,
+    "source_words_including_tex": 469,
+    "math_expressions": 18,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 6
+  },
   "en/openrsi-physics/pc349/general.html": {
     "source_text_characters_including_tex": 4387,
     "source_words_including_tex": 721,
