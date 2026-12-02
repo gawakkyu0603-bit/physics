@@ -1,0 +1,36 @@
+<article lang="en">
+  <header class="article-header">
+    <h1>From frozen Schrödinger barriers to escape on long intervals</h1>
+    <p class="lead">Follow a localized source and detector through a time-dependent potential. A bound on the slowly changing propagator turns into a bound on the average time any state can spend in the detector.</p>
+  </header>
+  <aside class="tldr" id="pc623-student-tldr">
+    <h2>TL;DR</h2>
+    <p>In three dimensions a compact family of nonnegative, bounded barriers with common spatial support has uniform frozen local decay. A weighted time modulus small enough on an interval preserves the rate \((1+|t-s|)^{-3/2}\). An entire good half-line gives scattering. Separated good intervals give late escape for every normalized state.</p>
+  </aside>
+  <section id="pc623-student-model">
+    <h2>Define the measured quantity and the frozen input</h2>
+    <p>In the paper’s units \(i\partial_t\psi=(-\Delta+V(t,x))\psi\). The multiplier \(\chi_D\) selects the detector ball \(D\), so \(\|\chi_D\psi(t)\|_2^2\) is its probability. Let \(U(t,s)\) denote propagation between two times, and \(B\) the common support ball. The frozen \(B\)-to-\(B\) local operator norm is at most \(Aw(u)\) over time lag \(u\), where \(w(u)=(1+u)^{-3/2}\). The exponent describes an amplitude norm.</p>
+    <p>A nonnegative compactly supported static barrier has neither bound states nor zero-energy resonances. Static dispersion and unitarity give the cutoff rate at long and short times, respectively. Compactness of the family lets one choose a single \(A\). <a href="{{PAPER_PDF}}#page=1">Definitions and time modulus, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Spectrum and the uniform frozen estimate, p. 2</a></p>
+  </section>
+  <section id="pc623-student-freezing">
+    <h2>Bound the accumulated change in shape</h2>
+    <p>Let \(\omega_I(u)\) be the largest difference of two potential profiles in interval \(I\) separated by at most \(u\), using the spatial supremum norm. Duhamel’s formula compares the true dynamics with a barrier frozen at the final observation time. Each correction is bounded by</p>
+    <div class="equation">\[g(u)=Aw(u)\omega_I(u),\qquad a_I=\int_0^\infty g(u)\,du.\]</div>
+    <p>When \(a_I\le a&lt;1\), the iterated corrections form a summable series. Retaining the longest time lag in each term preserves the \(u^{-3/2}\) tail. For a rate bound \(\nu\) and maximal height \(M\), the pointwise change is at most \(\min(M,\nu u)\), so \(4A\sqrt{M\nu}&lt;1\) is sufficient. It permits, for example, a barrier modulated by two sufficiently slow incommensurate frequencies for all future time. <a href="{{PAPER_PDF}}#page=3">Convolution estimate and quasiperiodic example, p. 3</a></p>
+  </section>
+  <section id="pc623-student-limits">
+    <h2>Why separate long windows from a whole half-line?</h2>
+    <p>The kernel of the operator \(TT^*\) for \(Tf(t)=\chi_DU(t,s_0)f\) involves \(\chi_DU(t,s)\chi_D\). Integrating its bound gives \(\int_I\|\chi_DU(t,s_0)f\|_2^2dt\le C_D\|f\|_2^2\), uniformly in the interval length. The mean probability is consequently at most \(C_D/|I|\) for a unit state. Taking the second halves of long intervals supplies late times at which that probability tends to zero, even when the original intervals are nested.</p>
+    <p>On a good half-line, Cook’s comparison with free motion converges on a dense set, then extends to all \(L^2\) by unitarity. The comparison in the reverse direction converges as well, giving an onto map to free final data. <a href="{{PAPER_PDF}}#page=1">Precise escape conclusion, p. 1</a> · <a href="{{PAPER_PDF}}#page=3">Time integration and completeness, p. 3</a></p>
+  </section>
+  <section id="pc623-student-pulse">
+    <h2>Work through a short, intense pulse train</h2>
+    <p>Let \(b(t)\) be the maximum height of the added pulse. Weighted time integrals of \(b\) in the past and future of each point measure how much it can disturb local propagation. If pulses occupy at most \(\delta\) of every unit of time, each directional integral is at most \(3B_*\delta\), where \(B_*\) is the peak height. The bound follows by dividing time into unit bins and summing \((1+k)^{-3/2}\).</p>
+    <p>For zero background on the unit ball the cutoff constant is below two. With \(B_*=1000\) and \(\delta=10^{-8}\), the pointwise contraction factor is bounded by \(2^{3/2}\cdot2\cdot6\cdot1000\cdot10^{-8}\approx0.000339411\). It is below one, although the full barrier may have rapid changes in every long interval. <a href="{{PAPER_PDF}}#page=4">Integrated criterion, p. 4</a> · <a href="{{PAPER_PDF}}#page=5">Pointwise criterion and example, p. 5</a></p>
+  </section>
+  <section id="pc623-student-verification">
+    <h2>Check the scope against the official problem</h2>
+    <p>Quadrature verifies examples of the integrated modulus, plus the unit-ball and convolution constants. None of these numerical examples establishes escape for all admissible drives. The paper proves sufficient conditions, and the official full-problem Lean checker returned “valid: false” for lack of the required Solution.lean. <a href="{{PAPER_PDF}}#page=6">Verification and primary comparisons, p. 6</a></p>
+    <p><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-623">Official problem PC-623</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/26">Submission record, Issue #26</a> · <time datetime="2026-12-02T11:50:53Z">2 December 2026, 11:50:53 UTC</time> · <a href="https://github.com/gawakkyu0603-bit/physics/tree/24c209a98a2186eba9610d1a077998a477cc5021/OpenRSI-Physics/physics-commons-pc623">Submitted proofs and verification code</a></p>
+  </section>
+</article>

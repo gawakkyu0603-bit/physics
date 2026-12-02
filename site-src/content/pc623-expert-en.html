@@ -1,0 +1,37 @@
+<article lang="en">
+  <header class="article-header">
+    <h1>Full-space local decay for slow paths of compactly supported barriers</h1>
+    <p class="lead">Uniform frozen cutoff decay and a subcritical positive Volterra kernel yield local propagation on each admissible interval. Perturbation against the evolving background extends the argument to sparse bursts.</p>
+  </header>
+  <aside class="tldr" id="pc623-expert-tldr">
+    <h2>TL;DR</h2>
+    <p>For a norm-compact family of bounded nonnegative profiles supported in a common ball in three dimensions, a weighted temporal modulus below one preserves full-space cutoff decay and integrated local smoothing. A good future half-line yields complete future wave operators on all \(L^2\). Recurrent long good windows rule out uniform tightness. The two pulse criteria treat large rapid perturbations.</p>
+  </aside>
+  <section id="pc623-expert-static">
+    <h2>Compact-family constants and threshold regularity</h2>
+    <p>Write \(H_W=-\Delta+W\), \(A=\sup_{W\in\mathcal V,\,u\ge0}w(u)^{-1}\|\chi_B e^{-iuH_W}\chi_B\|_{2\to2}\), where the supremum over \(W\) is over the compact family and \(w(u)=(1+u)^{-3/2}\). Here \(W\ge0\) excludes negative spectrum. A zero resonance has a decaying exterior harmonic expansion and a vanishing large-sphere boundary term, so integration of the positive form excludes it. Rellich and unique continuation exclude positive eigenvalues. The local bound follows from the three-dimensional absolutely continuous dispersive estimate.</p>
+    <p>Duhamel at a fixed profile controls perturbations \(Q-W\) with support in \(B\) in the weighted sup norm of the cutoff propagator. The scalar bound \(w*w\le2^{5/2}\|w\|_1w\) and a finite subcover yield uniform constants for each input and output ball. <a href="{{PAPER_PDF}}#page=1">Profile family and interval conditions, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Uniform frozen estimate, p. 2</a></p>
+  </section>
+  <section id="pc623-expert-volterra">
+    <h2>Recover the exact decay exponent under a mass condition</h2>
+    <p>Freeze the Hamiltonian at final time \(t\). The localized Duhamel kernel admits a scalar majorant \(g(u)=Aw(u)\omega_I(u)\). Its \(L^1\) norm is bounded by \(a&lt;1\), and \(g\le b w\). At least one lag of an \(m\)-fold convolution is at least \(u/m\). Integrating over the other coordinates gives</p>
+    <div class="equation">\[g^{*m}(u)\le b\,m^{5/2}a^{m-1}w(u).\]</div>
+    <p>This separates control of the tail from the mass-contraction argument and allows \(a\) arbitrarily close to one with a fixed uniform slack across the chosen windows. Unitarity kills the iterative remainder. Duhamel once more handles arbitrary detector cutoffs, and adjunction covers reversed time. <a href="{{PAPER_PDF}}#page=3">Time-dependent comparison, p. 3</a></p>
+  </section>
+  <section id="pc623-expert-conclusions">
+    <h2>Quantifiers in local smoothing and scattering</h2>
+    <p>The \(TT^*\) kernel on \(I\) is \(\chi_D U(t,\tau)\chi_D\). Its Schur norm bound is independent of \(|I|\). Thus every normalized state has exterior-probability limsup one outside every fixed ball along arbitrarily long good windows, including nested windows. No wave operator on the complementary time sets is needed. On a good half-line the interacting and free Cook bounds hold on bounded-support data, giving mutual-inverse comparison limits at future infinity on the full space.</p>
+    <p>The sufficient rate bound uses \(\omega_I(u)\le\min(M,\nu u)\) and \(\int w\min(M,\nu u)=4\nu(\sqrt{1+M/\nu}-1)\). The recurrent example can have time derivative outside every finite temporal \(L^p\) space. <a href="{{PAPER_PDF}}#page=1">Three conclusions, p. 1</a> · <a href="{{PAPER_PDF}}#page=3">Cook argument and rate criterion, p. 3</a></p>
+  </section>
+  <section id="pc623-expert-pulses">
+    <h2>Perturb an evolving background in two norms</h2>
+    <p>For an added term of size \(b(t)\le B_*\), let \(d_-\) and \(d_+\) be the suprema of the past and future \(w\)-weighted integrals of \(b\), and \(C\) the background \(B,B\) cutoff constant. A one-sided Schur test gives integrated local control from the left endpoint when \(C^2 d_-B_*\|w\|_1&lt;1\). Its half-line scattering proof uses the adjoint free smoothing bound on the interacting source tail.</p>
+    <p>Splitting the two-propagator convolution at its midpoint gives a separate pointwise sufficient bound \(2^{3/2}C(d_-+d_+)&lt;1\). It yields the full localized propagator estimate. For the unit-ball free background and the prescribed width \(10^{-8}\), the two tests give \(0.24\) and at most \(0.000339412\) at peak bound 1000. Width and amplitude are fixed bounds within a single admissible smooth drive. <a href="{{PAPER_PDF}}#page=4">Causal smoothing argument, p. 4</a> · <a href="{{PAPER_PDF}}#page=5">Two-sided estimate, p. 5</a></p>
+  </section>
+  <section id="pc623-expert-priority">
+    <h2>Distinguish prior scattering results and formal scope</h2>
+    <p>Fishman–Soffer also treat an eventually static background plus a decaying term. Beceanu permits some infinite temporal variation with time-integrable weighted derivative. Floquet local-decay theorems account for bound and threshold components in periodic dynamics. The present estimate acts on all data for a specified class of 3D compact-support paths, including nondecaying modulation or bounded-height pulses with sufficiently small duty time.</p>
+    <p>The recorded checks are scalar quadratures and inequalities. The official Lean checker returned “valid: false” on these files because it requires a Solution.lean for the unrestricted existence proposition or its universal negation. Neither target follows from these sufficient conditions. <a href="{{PAPER_PDF}}#page=6">Literature, program and formal checker, p. 6</a></p>
+    <p><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-623">Official problem PC-623</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/26">Submission record, Issue #26</a> · <time datetime="2026-12-02T11:50:53Z">2 December 2026, 11:50:53 UTC</time> · <a href="https://github.com/gawakkyu0603-bit/physics/tree/24c209a98a2186eba9610d1a077998a477cc5021/OpenRSI-Physics/physics-commons-pc623">Submitted proofs and verification code</a></p>
+  </section>
+</article>

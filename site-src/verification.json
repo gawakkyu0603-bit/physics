@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 60,
-    "article_pages": 42,
-    "local_links": 1822,
-    "paper_source_links": 76,
+    "html_pages": 64,
+    "article_pages": 45,
+    "local_links": 1948,
+    "paper_source_links": 83,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -25,6 +25,8 @@
       "downloads/pc384.zip": "618dc64e9625a3da347b13bb421c593b1a094efcdf001163cd54b42ce9bffe12",
       "downloads/pc418.pdf": "d51a118ddf89fa8ec979d46b1f4d4a19a465d8b39ff12a3d3fa99cbe6ca35c5f",
       "downloads/pc418.zip": "44c21247a9883032243c1106cd2b16ddce7cf7cf27c796a029d8aa2736669205",
+      "downloads/pc623.pdf": "83ac5df0be50bc6e9fbcc4d286a89787d47342cf7af2f6e0c1067bcce981d8c3",
+      "downloads/pc623.zip": "ede9ef37fa44c8d495262142fd7afeb602a2bb86ceb9715160cca8ff88755b39",
       "downloads/pc631.pdf": "8e4234869620b870ea977599178b97c27b69691157bb5a6a4259c5afb9532a3c",
       "downloads/pc631.zip": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f",
       "downloads/pc631-continuum.pdf": "ec3fe321936617536f08b959241da4387ad4cd09903481d383628da4f547a005",
@@ -163,6 +165,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/pc623/v1/main": {
+        "path": "downloads/pc623.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc623/v1/reproducibility": {
+        "path": "downloads/pc623.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/pc631/v1/main": {
         "path": "downloads/pc631.pdf",
         "identity": "verified",
@@ -243,13 +261,14 @@
       "openrsi-physics/pc349": "1",
       "openrsi-physics/pc384": "1",
       "openrsi-physics/pc418": "1",
+      "openrsi-physics/pc623": "1",
       "openrsi-physics/pc631": "1",
       "openrsi-physics/pc676": "1",
       "openrsi-physics/pc677": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 62,
-    "sitemap_urls": 60
+    "hreflang_links": 66,
+    "sitemap_urls": 64
   },
   "error_count": 0,
   "errors": []

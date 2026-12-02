@@ -583,6 +583,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc623",
+      "title": "PC-623 · Local escape from a time-dependent Schrödinger barrier",
+      "short_title": "PC-623",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "A three-dimensional quantum wave can escape a nonnegative barrier even when its height keeps changing. The paper gives conditions on slow intervals and on brief, intense pulses."
+      },
+      "scope": {
+        "en": [
+          "On arbitrarily long intervals with uniformly small temporal oscillation, the probability outside every fixed detector ball comes arbitrarily close to one at arbitrarily late times. If the condition holds throughout the future, every square-integrable wave scatters. A separate bound covers large pulses of short duration. The unrestricted trapping question remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc623/github-publication",
+      "source_ref": "d6d9ef18037804f537f30c3aa3ef393c62f6954c",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/26",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc623-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc623.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc623/github-publication/paper/main.pdf",
+          "sha256": "83ac5df0be50bc6e9fbcc4d286a89787d47342cf7af2f6e0c1067bcce981d8c3",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc623.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc623/github-publication/PC-623-reproducibility.zip",
+          "sha256": "ede9ef37fa44c8d495262142fd7afeb602a2bb86ceb9715160cca8ff88755b39"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc631",
       "title": "PC-631 · Bath-temperature dependence of energy correlations in a harmonic chain",
       "short_title": "PC-631",
