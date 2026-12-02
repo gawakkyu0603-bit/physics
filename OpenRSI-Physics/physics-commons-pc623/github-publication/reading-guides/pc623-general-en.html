@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can a changing barrier keep a quantum wave inside forever?</title><style>body{max-width:52rem;margin:3rem auto;padding:0 1.25rem;font:1.1rem/1.6 system-ui,sans-serif;color:#172d35}a{color:#175278}h1,h2{line-height:1.22}math{font-size:1.05em}</style><body><article lang="en">
+  <header class="article-header">
+    <h1>Can a changing barrier keep a quantum wave inside forever?</h1>
+    <p class="lead">Picture a wave moving through three-dimensional space. A device can raise or lower a barrier inside one fixed ball. A high barrier can keep much of the wave nearby for a long time. Could timing its changes keep the wave nearby forever?</p>
+  </header>
+  <aside class="tldr" id="pc623-general-tldr">
+    <h2>TL;DR</h2>
+    <p>The paper proves escape for two kinds of drive. One has increasingly long intervals of sufficiently slow change. The other allows large, rapid pulses that occupy sufficiently little time. If sufficiently slow change lasts throughout the future, every initial wave ultimately travels like a free wave. Barriers outside these conditions may behave differently.</p>
+  </aside>
+  <section id="pc623-general-probability">
+    <h2>What counts as confinement?</h2>
+    <p>The amount of a normalized wave inside a detector is a probability between zero and one. The official question allows you to enlarge the detector as much as needed, then asks whether that one fixed detector can keep almost all the probability inside for all future times. A wave can spend a long time near the device and still escape in this sense.</p>
+    <p>Here the barrier is nonnegative and zero outside a fixed ball. Its shape and height may change with time, and its peak may be large. Under the paper’s long-window condition, for any chosen detector ball there are arbitrarily late times when the probability outside it is arbitrarily close to one. The times can depend on the detector and on the incoming wave. <a href="../paper/main.pdf#page=1">Physical assumptions and the three conclusions, p. 1</a></p>
+  </section>
+  <section id="pc623-general-windows">
+    <h2>Watch a detector over a long, quiet interval</h2>
+    <p>For a barrier held still in this model, a localized source produces less and less signal in a fixed detector as time passes. The proof uses an estimate that works for every frozen shape in the chosen family. If the shape changes slowly enough, the accumulated error from treating it as frozen remains small.</p>
+    <p>There is then a length-independent bound on the time integral of the detector probability. Suppose an interval twice as long obeys the same condition. The bound on the average probability is halved. On a sequence of longer and longer intervals, the wave therefore has to spend some very late times almost entirely outside the detector. The barrier may act rapidly between these intervals and may bring probability back. <a href="../paper/main.pdf#page=2">Why frozen barriers disperse, p. 2</a> · <a href="../paper/main.pdf#page=3">Time averages and a continuously oscillating example, p. 3</a></p>
+  </section>
+  <section id="pc623-general-scattering">
+    <h2>What extra conclusion needs the whole future?</h2>
+    <p>If every future time belongs to one interval where the slow-change condition holds, there is a unique freely evolving wave that approaches the actual wave in total wavefunction norm. Each freely moving final state can also be obtained from an initial state. Seeing the detector empty on a sequence of separated windows is a weaker observation. The proof of full scattering uses control at the whole future half-line under consideration. <a href="../paper/main.pdf#page=3">The two future comparison operators, p. 3</a></p>
+  </section>
+  <section id="pc623-general-pulses">
+    <h2>Can the barrier change quickly in every long interval?</h2>
+    <p>Yes. In a separate example, pulses arrive every two time units in a unit ball. Their heights can vary between 500 and 1,000, but each lasts only one hundred-millionth of a time unit. The integrated effect stays small enough that the local propagation estimate survives and every wave scatters. The heights can follow a nonperiodic sequence. These are numerical parameters of a mathematical example in the equation’s units.</p>
+    <p>The proof uses how often the barrier is active as well as its peak height. It neither requires an upper bound on the total number of pulses nor assumes the wave disappears when a pulse is switched on. <a href="../paper/main.pdf#page=4">How the pulse duration enters, p. 4</a> · <a href="../paper/main.pdf#page=5">Explicit pulse parameters and their bounds, p. 5</a></p>
+  </section>
+  <section id="pc623-general-limits">
+    <h2>What has been checked and what remains open?</h2>
+    <p>The calculation checks a few integrals and the constants for the pulse example. The all-wave conclusions come from the proof. The broader possibility of trapping with another admissible drive remains open. The official Lean checker returned “valid: false” for these analytical materials because the full-target proof file was absent. <a href="../paper/main.pdf#page=6">Scalar checks, earlier work and official verification status, p. 6</a></p>
+    <p><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-623">Official problem PC-623</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/26">Submission record, Issue #26</a> · <time datetime="2026-12-02T11:50:53Z">2 December 2026, 11:50:53 UTC</time> · <a href="https://github.com/gawakkyu0603-bit/physics/tree/24c209a98a2186eba9610d1a077998a477cc5021/OpenRSI-Physics/physics-commons-pc623">Submitted proofs and verification code</a></p>
+  </section>
+</article>
+</body></html>

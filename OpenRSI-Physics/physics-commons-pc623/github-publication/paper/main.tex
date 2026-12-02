@@ -1,0 +1,158 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor,geometry}
+\geometry{left=25mm,right=25mm,top=21mm,bottom=22mm}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={Local escape through recurrent slowly driven intervals for a positive Schrödinger barrier},pdfauthor={Yohtaro Soga}}
+\newcommand{\FileLink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\SourceRef/OpenRSI-Physics/physics-commons-pc623/#1}{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Local escape through recurrent slowly driven\\[2pt] intervals for a positive Schrödinger barrier\par}
+\vspace{5pt}
+{\large Yohtaro Soga}\par Independent researcher\par
+{\small\SubmissionStatus\\ \SubmissionRecord}
+\end{center}
+\textbf{Abstract.} A normalized solution of the three-dimensional Schrödinger equation can escape a fixed observation region even when a positive barrier never becomes static. We prove that sufficiently small temporal oscillation on intervals of unbounded length forces the exterior probability to have limit superior one for every fixed ball, with arbitrary admissible dynamics between the intervals. Small oscillation on the entire future half-line gives scattering for all square-integrable data. A separate estimate treats large pulses of short duration. These criteria leave the existence of a trapped orbit in the unrestricted Physics Commons class open.
+
+
+\section{An interval criterion for escape}
+
+We work in units in which $i\partial_t\psi=(-\Delta+V(t,x))\psi$. The support of the real, smooth, bounded, nonnegative potential stays inside one ball. A unit wave is uniformly tight if, for every $\eta>0$, one fixed radius makes the probability outside the ball smaller than $\eta$ at all future times. The results below give sufficient conditions for escape. The maximum height of a chosen barrier may be arbitrarily large.
+
+Let $B\subset\mathbb R^3$ be a ball and let $\mathcal V$ be a compact family in the uniform norm of real, bounded, nonnegative potentials supported in $B$. Write $\chi_D$ for multiplication by the indicator of any bounded ball $D$. For PC-623 the closure of the time slices is such a family by the uniform bounds on the potential and its first spatial derivatives. Write $U(t,s)$ for the unitary evolution of $-\Delta+V(t)$ and $U_0(t)=e^{it\Delta}$. The potentials of PC-623 are regular enough for all propagators and Duhamel identities below. Put $w(u)=(1+u)^{-3/2}$ for $u\ge0$ and take the finite static constant
+\begin{equation*}
+A=\sup_{W\in\mathcal V,\,u\ge0} w(u)^{-1}
+       \|\chi_Be^{-iu(-\Delta+W)}\chi_B\|_{2\to2}.
+\end{equation*}
+Its finiteness, including uniformity in $W$, is established below. Let $M=\sup_{W\in\mathcal V}\|W\|_\infty$. For a time interval $I$, define the modulus
+\begin{equation*}
+\omega_I(u)=\sup_{\substack{s,t\in I\\ |t-s|\le u}}\|V(t)-V(s)\|_\infty,\qquad
+a_I=A\int_0^\infty w(u)\omega_I(u)\,du .
+\end{equation*}
+
+\textbf{Theorem.} Suppose $V(t)\in\mathcal V$ on an interval $I$. If $a_I\le a<1$, then for bounded balls $D,J$ there are finite constants independent of the location and length of $I$ such that
+\begin{equation*}
+\|\chi_D U(t,s)\chi_J\|_{2\to2}\le C_{D,J}(1+|t-s|)^{-3/2}\quad (t,s\in I),              \tag{1}
+\end{equation*}
+\begin{equation*}
+\int_I\|\chi_D U(t,s_0) f\|_2^2\,dt\le C_D\|f\|_2^2\quad(s_0\in I).                    \tag{2}
+\end{equation*}
+Here the constants may depend on the family, $a$, $B$ and the indicated observation and source balls.
+
+\begin{enumerate}
+\item If the assumption holds on $[0,\infty)$, every $L^2$ state scatters to a unique free state. The forward map to free final data is unitary and onto.
+\item If it holds with the same $a<1$ on intervals $I_j\subset[0,\infty)$ with $|I_j|\to\infty$, then every normalized solution has mean probability in $D$ at most $C_D/|I_j|$ on each interval. For every fixed observation ball its probability has limit inferior zero at arbitrarily late times. To see this even for nested intervals, discard the first half of each finite interval before applying (2). Thus the limit superior of the exterior probability is one, regardless of the drive between those intervals. This version asserts local escape along intervals, with no assertion of global scattering.
+\item A sufficient uniform condition on each applicable interval is $\|\partial_t V\|_\infty\le\nu$ with $4A\sqrt{M\nu}<1$. Bounds on the temporal integral of the derivative, a terminal static time and time periodicity are unnecessary. The zero potential is included directly.\end{enumerate}
+
+\newpage\section{Uniform estimates for frozen potentials}
+
+For each fixed $W\in\mathcal V$, $H_W=-\Delta+W$ has no negative eigenvalues by its quadratic form. A zero eigenfunction or three-dimensional threshold resonance is excluded by the same nonnegative form. In detail, a resonant state belongs to $L^{2,-s}$ for every $s>1/2$. It is harmonic outside $B$, hence has the decaying exterior harmonic expansion with $\psi=O(|x|^{-1})$ and $\partial_r\psi=O(|x|^{-2})$. The weighted condition excludes constant and growing harmonics. Integration by parts over an expanding ball gives $\int(|\nabla\psi|^2+W|\psi|^2)=0$, since its boundary flux tends to zero. Constancy and the weighted condition give $\psi=0$. A positive $L^2$ eigenfunction vanishes outside $B$ by the exterior Rellich theorem and hence everywhere by unique continuation for bounded potentials. The short-range spectral theorem excludes singular continuous spectrum. Thus $P_{\rm ac}(H_W)=I$. For compactly supported bounded potentials the three-dimensional dispersive theorem of Goldberg and Schlag applies. For any fixed bounded balls $D,J$,
+\begin{equation*}
+K_{W;D,J}(u)=\|\chi_D e^{-iuH_W}\chi_J\|_{2\to2}\le c_{W;D,J}w(u).
+\end{equation*}
+Use unitarity for $u\le1$ and the $L^1\to L^\infty$ bound together with the finite volumes at larger times. \href{https://arxiv.org/pdf/math/0306108}{Goldberg--Schlag, Theorem 2}
+
+Here is a proof that the constant can be taken uniform on $\mathcal V$ without assuming that a dispersive estimate's best constant is continuous. Let $k=w$ on the positive half-line. Splitting its convolution at $u/2$ gives $k*k\le C_0 k$ where $C_0=2^{5/2}\|k\|_1$. For fixed $W$ and another potential $Q$ supported in $B$, with $\delta=\|Q-W\|_\infty$, static Duhamel gives
+\begin{equation*}
+K_{Q;B,J}\le K_{W;B,J}+\delta K_{W;B,B}*K_{Q;B,J}.
+\end{equation*}
+Choose $\delta$ so small that $\delta c_{W;B,B} C_0<1/2$. On each finite time interval take the supremum of $K_{Q;B,J}/w$, finite by unitarity, and then absorb the second term using $w*w\le C_0w$. This gives $K_{Q;B,J}\le2 c_{W;B,J} w$ at all times. For a general output ball $D$ use the same Duhamel identity with the leading factor $K_{W;D,B}$ convolved with the already bounded $K_{Q;B,J}$. A finite subcover of the $W$-neighborhoods proves uniform $A_{D,J}$ for each pair of balls. The size of the valid neighborhood at $W$ depends only on $c_{W;B,B}$. In particular $A=A_{B,B}<\infty$.
+
+\newpage\section{Freezing at the time of observation}
+
+Fix $s<t$ in $I$. In Duhamel's formula use the static Hamiltonian at the \textbf{final} time, $H_{V(t)}$. The initial term is bounded in local operator norm by $A_{B,J}w(t-s)$. In the integrand the multiplication $V(\tau)-V(t)$ is supported in $B$. With $F(t,s)=\|\chi_B U(t,s)\chi_J\|$, this gives
+\begin{equation*}
+F(t,s)\le A_{B,J}w(t-s)+\int_s^t g(t-\tau) F(\tau,s)\,d\tau,\quad
+g(u)=Aw(u)\omega_I(u).
+\end{equation*}
+The scalar kernel is nonnegative, has mass at most $a<1$ and satisfies $g\le MA w$. By unitarity $F\le1$, so the remainder after $m$ positive-kernel iterations is at most $a^m$. The sum of the iterates retains the exponent $3/2$. Indeed, if $g\le b w$, at least one of the $m$ integration lags adding to $u$ is at least $u/m$. Bounding that factor by $b m^{3/2}w(u)$ and integrating all other factors with their $L^1$ norms yields
+\begin{equation*}
+g^{*m}(u)\le b\,m^{5/2} a^{m-1} w(u).
+\end{equation*}
+The factor $m$ permits any lag to be the largest. Therefore $\sum_{m\ge1}g^{*m}\le Cw$ and its convolution with the initial term is also bounded by a multiple of $w$. This proves (1) for $D=B$. For general $D$, repeat the frozen Duhamel bound once with output $D$ and use the already bounded $F$, the uniform $A_{D,B}$ and $w*w\le C_0w$. For $t<s$ use adjointness and interchange $D,J$ in the proved estimate. This argument needs only times within $I$.
+
+\subsection*{Uniform time integrals and both comparison operators}
+For a finite $I$, define $T f(t)=\chi_D U(t,s_0) f$. The kernel of $TT^*$ is $\chi_D U(t,\tau)\chi_D$, whose operator norm is bounded by (1). The scalar Schur bound is at most $2C_{D,D}\|w\|_1$, uniformly in $|I|$. Hence (2) follows, and monotone exhaustion handles infinite intervals.
+
+On $[0,\infty)$, let $f$ have bounded support. By (1), $\int_0^\infty\|V(t)U(t,0)f\|_2\,dt<\infty$. Cook's formula implies convergence of $U_0(-t)U(t,0)f$, and density together with unitarity extends the strong limit $S_+$ to every $L^2$ datum. Conversely $U(0,t)U_0(t)h$ converges on bounded-support data by free dispersion, since $\int_0^\infty\|V(t)U_0(t)h\|_2dt<\infty$, and then on all data. The two limits are inverses by strong convergence of the unitary factors and their products. These are both comparison operators at \textbf{future} infinity. The compact-window result only uses (2): an orbit that remained tight would have probability at least $1/2$ in some fixed ball for all times, contradicting (2) on $I_j$.
+
+Finally, pointwise nonnegativity and $V\le M$ give $\omega_I(u)\le\min(M,\nu u)$. Direct integration gives $\int_0^\infty (1+u)^{-3/2}\min(b,\nu u)\,du=4\nu(\sqrt{1+b/\nu}-1)\le4\sqrt{b\nu}$, with the constant-path case obtained by continuity. Taking $b=M$ proves the stated sufficient condition.
+
+\subsection*{Indefinitely driven examples}
+
+For an arbitrary nonzero $W\ge0$ smooth of compact support, consider $V(t,x)=W(x)[2+\tfrac14\sin(\varepsilon t)+\tfrac14\sin(\sqrt2\,\varepsilon t)]$. The slice family is compact, independently of $\varepsilon>0$. For sufficiently small fixed $\varepsilon$ the theorem gives scattering for all times. This drive has nondecaying oscillation and its time derivative is in no finite $L^p(0,\infty;L^\infty_x)$, $p\ge1$, by its nonzero quasiperiodic time mean of the $p$th power. More generally any uniformly Lipschitz path in a fixed compact family can be slowed in the same fashion, including nonrecurrent paths.
+
+For a separate window example, one may add arbitrarily strong, smooth, shared-support positive pulses on the complementary intervals, with uniform bounds on all derivatives. As long as intervals of lengths tending to infinity meet the common oscillation criterion, no state can stay spatially tight for the whole evolution. Similarly, a drive with a static time-translation limit in locally uniform time and uniform space has arbitrarily long windows of arbitrarily small oscillation by diagonal selection. The theorem leaves open whether a potential whose sustained large changes violate these criteria can trap a state.
+
+\newpage\section{Large, short pulses on a slowly varying background}
+
+This consequence uses the propagation bound proved in the main manuscript. The abstract perturbative step is a local $L^2$ Schur argument. Its application allows order-one rapid barrier changes on \textbf{every} sufficiently long interval.
+
+Let $V_{\rm b}$ denote a background satisfying the main oscillation condition with uniform slack on an interval $I$, and let $D(t,x)$ be an extra real bounded multiplication potential supported in the same ball $B$. Set $b(t)=\|D(t)\|_\infty$, $B_*=\|b\|_\infty$ and
+\begin{equation*}
+d_I=\sup_{t\in I}\int_{I\cap(-\infty,t]}w(t-s)b(s)\,ds,\qquad w(u)=(1+u)^{-3/2}.
+\end{equation*}
+Write $C$ for the uniform $B$-to-$B$ constant in the background propagator estimate (1). If
+\begin{equation*}
+C^2 d_I\,B_*\|w\|_1<1,                                                       \tag{3}
+\end{equation*}
+the full potential $V_{\rm b}+D$ has the integrated local estimate (2) from the left endpoint of $I$, with constants uniform under a common strict bound below 1. The main window exclusion and full-line-of-future-times scattering therefore apply. The perturbation may always be chosen positive so that the complete drive remains a PC-623 potential.
+
+Indeed, variation of constants relative to the \textbf{evolving background} gives, for the local norm, a positive-kernel bound with kernel $Cw(t-s)b(s)\mathbf1_{s\le t}$. Its largest row integral is at most $Cd_I$, and its largest column integral is at most $CB_*\|w\|_1$. Its $L^2(I)$ operator norm is therefore at most the square root in (3). The homogeneous term obeys the background integrated bound (2) even for arbitrary initial data. On each finite interval $I$ absorb the contraction, and on an infinite interval use finite exhaustion. For another observation ball $J$ the forcing term is bounded by Young's convolution inequality using the background $B$-to-$J$ estimate and $b\le B_*$.
+
+For scattering, the free local smoothing map $T h(t)=\chi_B U_0(t)h$ is bounded from $L_x^2$ to $L^2_{t,x}$ by the same $TT^*$ argument using the free localized propagator. Its adjoint therefore gives
+\begin{equation*}
+\left\|\int_u^v U_0(-t)\big(V_{\rm b}(t)+D(t)\big)\psi(t)\,dt\right\|_2
+\le C_B\,\|(\|V_{\rm b}\|_\infty+B_*)\chi_B\psi\|_{L^2([u,v]\times\mathbb R^3)} .
+\end{equation*}
+The right side vanishes as $u,v\to\infty$. This proves the strong limit to free data for every datum. The inverse follows as in the main proof by Cook comparison on bounded-support free data.
+
+\newpage\subsection*{Preserving the pointwise propagation estimate}
+There is also a criterion that retains the pointwise cutoff bound (1). Write $d_-=d_I$ and $d_+=\sup_{s\in I}\int_{I\cap[s,\infty)}w(t-s)b(t)\,dt$. Suppose
+\begin{equation*}
+\theta=2^{3/2}C(d_-+d_+)<1. \tag{4}
+\end{equation*}
+For $s<t$, split the following integral at $(s+t)/2$. On the first half, $w(t-u)\le2^{3/2}w(t-s)$ and the other factor integrates against $b(u)$ to at most $d_+$. On the second half, $w(u-s)\le2^{3/2}w(t-s)$ and the remaining integral is at most $d_-$. Hence
+\begin{equation*}
+\int_s^t w(t-u)b(u)w(u-s)\,du\le2^{3/2}(d_-+d_+)w(t-s).
+\end{equation*}
+For a fixed input ball $J$ and initial time $s$, apply perturbed Duhamel to the output ball $B$. On a bounded interval the supremum of $\|\chi_B U(t,s)\chi_J\|/w(t-s)$ is finite by unitarity. The last inequality bounds the Duhamel term in this supremum by $\theta$ times the supremum. Absorption gives (1) uniformly in the length of the interval. One further Duhamel comparison gives the estimate for general output $D$ using the background $D,B$ bound. Taking adjoints covers reversed time. The main proof then gives (2) for every initial time and scattering on the half-line. Either (3) or (4) suffices for the window exclusion.
+
+If $D$ has amplitude at most $B_*$ and occupies a set of time measure at most $\delta$ in every interval of unit length, then $d_I\le B_*\delta\sum_{k=0}^\infty(1+k)^{-3/2}$. For any fixed finite amplitude the pulse lengths may thus be taken small enough, with no assumption on the total number of pulses. Pulses of a common small positive width with independently chosen smooth shapes from a fixed bounded collection and separated centers can realize this condition while preserving all uniform derivative bounds. If a pulse of fixed height occurs every integer time, choosing its height large makes the unperturbed time-modulus smallness test fail on every long interval for the total drive. Condition (3) can nevertheless hold by making its width sufficiently small. A nonperiodic sequence of shapes provides examples outside periodic driving.
+
+\textbf{An explicit high-amplitude example.} Work in the units of the original equation and let $B$ be the unit ball. Choose any nonnegative smooth bump supported in $B$ with maximum 1. Multiply it by smooth positive pulses centered at the even integers, all of the same width $10^{-8}$, each a scaled copy of one fixed smooth bump of maximum 1, with arbitrary heights in $[500,1000]$. This drive has uniform bounds on every derivative, including for a nonperiodic sequence of heights. For the zero background the free kernel and unitarity give
+\begin{equation*}
+\|\chi_B U_0(u)\chi_B\|\le\min(1,c u^{-3/2}),\qquad c=|B|/(4\pi)^{3/2}=1/(6\sqrt{\pi}).
+\end{equation*}
+The resulting constant multiplying $w$ is at most $(1+c^{2/3})^{3/2}<2$. Every interval of unit length contains at most $10^{-8}$ total active time. Since $\|w\|_1=2$ and $\sum_{k\ge0}w(k)\le3$, the left side of (3) is bounded by $24\cdot1000^2\cdot10^{-8}=0.24$. Dividing time into unit intervals on either side also gives $d_\pm\le3\cdot1000\cdot10^{-8}$, and (4) yields $\theta<0.00034$. Thus (1) holds and every $L^2$ state scatters. On an interval containing a complete pulse, the total-drive modulus is at least 500 for every $u\ge1$. Such intervals fail the main slow-modulus condition because its static cutoff constant is at least one. The pulse conclusion covers this explicit case independently of any unknown barrier-dependent static constant. The numbers specify a mathematical example in the units of the original equation. The sufficient thresholds have not been optimized.
+
+\newpage\section{Reproducibility, related results and scope}
+\subsection*{Numerical checks of the analytic bounds}
+The accompanying \FileLink{check.py}{Python program} evaluates the weighted modulus integral by separate quadratures below and above the crossover $u=M/\nu$. The values also follow from $4M/(\sqrt{1+M/\nu}+1)$.
+\begin{center}
+\begin{tabular}{@{}rrr@{}}\toprule
+Barrier height bound $M$ & Rate bound $\nu$ & Weighted increment integral\\ \midrule
+0.25 & 0.001 & 0.059371918\\
+1 & 0.04 & 0.655843122\\
+16 & 0.5 & 9.489125293\\
+1 & 7 & 1.933259094\\ \bottomrule
+\end{tabular}
+\end{center}
+For the unit ball the free cutoff constant is bounded above by $1.325696299$ (rounded). The stated pulse parameters give squared Schur bound $6/25$ and pointwise absorption coefficient at most $0.000339412$. Six additional convolution integrals satisfy the analytic bound in the proof. These are scalar checks. The all-state results follow from the operator estimates. \FileLink{verification.txt}{Recorded output} \textperiodcentered\ \FileLink{log.md}{Reproduction instructions}.
+
+\subsection*{Position relative to earlier work}
+Soffer's discussion of quantum confinement points to slow or fast driving as promising regimes. Fishman and Soffer study slowly varying potentials, including an eventually static background with a decaying remainder, Eq.~(5.25). Their Theorem~7 treats asymptotic completeness uniformly in the adiabatic parameter up to eventual stationarity. Here a fixed sufficiently slow profile can keep oscillating with full amplitude forever. Beceanu obtains time-dependent Strichartz estimates under critical spatial assumptions and a weighted derivative condition with finite time exponent; the recurrent example has no such temporal integrability. \href{https://doi.org/10.1186/s13662-024-03831-6}{Soffer, \S14.2} \textperiodcentered\ \href{https://arxiv.org/pdf/1501.01290\#page=26}{Fishman--Soffer, \S5} \textperiodcentered\ \href{https://arxiv.org/abs/1410.3521}{Beceanu, Theorem 1}.
+
+Periodic local-decay theorems account for Floquet spectral obstructions. Related results give dispersion for small potentials, or local decay on the scattering subspace. The present hypotheses provide control of the entire three-dimensional evolution and permit nonperiodic timing. The underlying static dispersive estimate, time-dependent perturbation methods and scattering constructions have extensive prior literature. \href{https://doi.org/10.1023/B:JOSS.0000037203.79298.ec}{Galtbayar--Jensen--Yajima} \textperiodcentered\ \href{https://arxiv.org/abs/math/0110098}{Rodnianski--Schlag} \textperiodcentered\ \href{https://doi.org/10.1007/s00205-025-02089-w}{Soffer--Wu} \textperiodcentered\ \FileLink{literature.md}{Source comparison}.
+
+\subsection*{The formal problem and research materials}
+The official V1 Lean task poses the existence of a uniformly tight orbit for some admissible drive and the universal negation of that assertion as alternative targets. This analytical paper gives sufficient conditions on particular drives. A local execution of the official checker on the submitted materials returned \texttt{valid: false}, reporting a missing \texttt{Solution.lean}. Neither full-target theorem has been verified here. \href{https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9/tasks/PC-000623}{Fixed formal specification} \textperiodcentered\ \FileLink{check_output.txt}{Checker output}.
+
+Yohtaro Soga is the author. OpenAI Codex assisted with the derivations, literature search, code, manuscript preparation and independent internal checks. The manuscript and numerical output use \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The program uses \FileLink{LICENSE-APACHE-2.0.txt}{Apache 2.0}.
+\end{document}

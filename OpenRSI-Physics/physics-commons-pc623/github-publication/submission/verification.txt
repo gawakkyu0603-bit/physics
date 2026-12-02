@@ -1,0 +1,8 @@
+M=0.25 nu=0.001 weighted increment=0.059371918
+M=1 nu=0.04 weighted increment=0.655843122
+M=16 nu=0.5 weighted increment=9.489125293
+M=1 nu=7 weighted increment=1.933259094
+Unit-ball free cutoff constant bound=1.325696299
+Squared Schur bound for the large pulse example <= 6/25
+Two-sided pointwise contraction bound <= 0.000339411
+Six convolution values satisfy the analytic uniform majorant.
