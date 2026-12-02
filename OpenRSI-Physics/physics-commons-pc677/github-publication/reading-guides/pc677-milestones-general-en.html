@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which way is the film running?</title><style>body{max-width:52rem;margin:3rem auto;padding:0 1.25rem;font:1.1rem/1.6 system-ui,sans-serif;color:#172d35}a{color:#175278}h1,h2{line-height:1.22}math{font-size:1.05em}</style><body><article lang="en">
+  <h1>Which way is the film running?</h1>
+  <p>A tiny particle jitters around a ring. A steady push favors clockwise motion. A detector flashes a color whenever the particle touches one of the marks around the ring. Watching a few flashes, how could you tell whether someone had played the film backward?</p>
+  <p>Yohtaro Soga submitted this partial result to Physics Commons on 2 December 2026 at 09:06:13 UTC. <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/13">Submission and review thread</a></p>
+  <section id="pc677-general-example">
+    <h2>Four flashes can tell a different story from three</h2>
+    <p>Imagine 120 marks on the ring painted with six colors, numbered 0 to 5. Count a new flash when the particle reaches a different mark. For one arrangement, every sequence of three flashes occurs just as often as its reverse. Even the times taken to cross between marks and the waiting time between crossings have the same statistics when the film is reversed.</p>
+    <p>Now count four flashes. In the worked example, the sequence 0, 1, 3, 2 occurs 27 times as often in the long run as 2, 3, 1, 0. This gives a way to tell which film is running forward. A different arrangement can delay the first such discrepancy to any chosen number of crossings from three upward, using the same six colors and more marks. <a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc677/verification.txt">Worked examples and counts</a></p>
+  </section>
+  <section id="pc677-general-time">
+    <h2>What the clock sees</h2>
+    <p>The particle can touch the same mark, move partway toward a neighbor and come back. The detector sees these contacts. A completed crossing starts at its last touch of the departure mark and ends at its first touch of the next mark. In a backward film those two contacts exchange roles. This convention lets the observer test the whole pattern of times associated with a short sequence, including the waiting between completed crossings. <a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc677/proof.md#question-and-result">Definition of the observation</a></p>
+  </section>
+  <section id="pc677-general-whole">
+    <h2>What the long record reveals</h2>
+    <p>The marks on either side of any mark have different colors. If the particle reports red, blue, red, it has doubled back. Continuing this rule through a long record reconstructs all the changes of direction once an initial direction is chosen. The arrangement around the ring also distinguishes its two orientations once enough positions have been visited. Even in a short film where the direction is still ambiguous, the uncertainty in net travel is bounded by the size of the ring.</p>
+    <p>The average information distinguishing forward from backward motion grows with the duration of the film. The amount lost by recording only the ordered colors stays bounded. Per unit time, a long sequence of colors therefore retains the full rate at which the driven particle produces entropy. <a href="../paper/main.pdf">Read the paper</a></p>
+  </section>
+  <section id="pc677-general-two-models">
+    <h2>Can the short record certify dissipation?</h2>
+    <p>If the observer knows the particle follows the steady-push Brownian model, the fraction of two-crossing sequences that double back and the number of crossings per second already determine the rate. If the observer knows only the short statistics, another physical system can reproduce them. In that system a freely turning rotor starts with either spin direction, chosen with equal probability, and keeps it. A Brownian angle is added to the rotor angle before the detector reads it. Under reversal the spin changes sign, and the whole ensemble is reversible. Its short statistics match those of the steadily pushed particle, with zero entropy production. Longer records distinguish the two systems. <a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc677/proof.md#sharp-infimum-for-the-truncated-timed-data">How the reversible comparison works</a></p>
+  </section>
+</article>
+</body></html>
