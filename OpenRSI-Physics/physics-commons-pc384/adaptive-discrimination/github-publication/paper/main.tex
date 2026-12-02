@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,microtype,xcolor}
+\geometry{left=26mm,right=26mm,top=22mm,bottom=22mm}
+\definecolor{linkink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=linkink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={Adaptive advantage in two uses of a thermal optical loss channel},pdfauthor={Yohtaro Soga}}
+\newcommand{\FileLink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\SourceRef/OpenRSI-Physics/physics-commons-pc384/adaptive-discrimination/#1}{#2}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Loss}{\mathcal L}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.3pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Adaptive advantage in two uses of a\\[2pt] thermal optical loss channel\par}
+\vspace{5pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small\SubmissionStatus\\ \SubmissionRecord}
+\end{center}
+
+\textbf{Abstract.} Can the first return from an optical loss channel help prepare a better second input? With a thermal bath of mean occupation one and a total mean incident energy of half a photon, we construct a two-use feedback strategy that beats every parallel signal--idler probe. At zero versus unit transmissivity the parallel minimum error is $0.037966270625\ldots$ and a fixed adaptive receiver attains $0.036028185807\ldots$. A simulation by endpoint channels gives a parallel converse for two strictly interior transmissivities. The same adaptive circuit beats this converse while satisfying the energy bound separately under both hypotheses.
+
+\section{Decision problem and results}
+Under hypothesis $h\in\{L,H\}$, each use mixes the signal $a$ with a fresh, independent thermal mode $b$ of mean photon number $N=1$. The observed mode is $\sqrt{\eta_h}\,a+\sqrt{1-\eta_h}\,b$. Prior probabilities are equal. A parallel strategy prepares both signals and an arbitrary idler before the first return, then measures the joint output. An adaptive strategy may retain the first return and condition the second input on it. Both strategies make \emph{exactly} two calls. For each hypothesis the budget is
+\[
+    \av{n_1}+\sum_f \Pr_h(f)\,\tr\!\left(n_2\rho^{(h)}_{2\mid f}\right)\le\tfrac12 .
+\]
+Here $f$ is the feedback outcome and $\rho^{(h)}_{2\mid f}$ the conditional second signal. The second term averages over outcomes under $h$, including any failure. Idlers, joint controls and the receiver are noiseless and unrestricted.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Transmissivities $(\eta_L,\eta_H)$ & Every parallel strategy & Achieved by feedback\\\midrule
+$(0,1)$ & minimum $0.037966270625\ldots$ & $0.036028185807\ldots$\\
+$(0.0001,0.9999)$ & error $>0.0367052$ & error $<0.0365172$\\\bottomrule
+\end{tabular}
+\end{center}
+The proof below gives the exact endpoint benchmark, an explicit control and receiver, and an open neighborhood of strict separation at the interior pair. A uniform perturbation estimate gives a second interior region adjoining the endpoints. The minimum over all adaptive controls, the classification of interior pairs and the estimation branch of Physics Commons PC-384 remain open. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/24}{Earlier endpoint parallel result, Issue 24}.
+
+\newpage
+\section{A parallel converse without a photon cutoff}
+At $\eta=1$ the channel is identity. At $\eta=0$ it discards the input and emits a thermal state $\tau$ with number probabilities $q_i=2^{-(i+1)}$. Purify any parallel probe by extending its idler $R$. For an input $\psi$ the output difference is
+\[
+    \Delta=\ket{\psi}\langle\psi|-\rho_R\otimes\tau^{\otimes2}.
+\]
+The positive part has rank at most one. Its positive eigenvalue $\lambda$ satisfies the rank-one resolvent equation
+$\langle\psi|(\lambda I+\rho_R\otimes\tau^{\otimes2})^{-1}|\psi\rangle=1$.
+Equal-prior minimum error is $(1-\lambda)/2$. Write $s_\alpha$ and $w_\alpha$ for the probabilities and signal vectors of the Schmidt decomposition, completing the signal basis with zero weights. Resolvent expansion gives
+\begin{align*}
+1
+ &=\sum_{ij,\alpha}|\langle ij|w_\alpha\rangle|^2
+         \frac{s_\alpha}{\lambda+q_iq_j s_\alpha}\\
+ &\le F_\lambda(p):=\sum_{ij}\frac{p_{ij}}{\lambda+q_iq_jp_{ij}},
+ \qquad p_{ij}=\sum_\alpha|\langle ij|w_\alpha\rangle|^2s_\alpha.
+\end{align*}
+The scalar function in each row is concave. Jensen's inequality thus bounds the eigenvalue of every probe by a problem in its Fock probabilities, with the same mean incident energy. A pure probe that records each Fock pair coherently in an orthonormal idler attains equality. This is the parallel endpoint reduction established in Issue 24.
+
+\subsection*{A certificate at half a photon}
+Take $p_{00}=1/2$, $p_{10}=p_{01}=1/4$, and zero elsewhere. Its equation
+\[
+ \frac{1/2}{L+1/8}+\frac{1/2}{L+1/32}=1
+ \quad\Longrightarrow\quad L=\frac{27+\sqrt{1033}}{64}
+\]
+furnishes a feasible positive eigenvalue. At this point the derivatives of $F_L$ on total-number shells 0 and 1 are $d_0=L/(L+1/8)^2$ and $d_1=L/(L+1/32)^2$. Inactive derivatives equal $1/L$. The increasing affine function $d_0+(d_1-d_0)(i+j)$ dominates the derivatives on all inactive shells if it does so on shell 2. With $H(x)=1-(1+x)^{-2}$ and $t=1/(32L)<1/27$, that condition is $H(4t)\ge2H(t)$. Indeed
+\[
+ \frac{H(4t)}{H(t)}=\frac{4(2+4t)(1+t)^2}{(2+t)(1+4t)^2}
+ >4(27/31)^2>2 .
+\]
+The supporting tangent then yields $F_L(p)\le1$ for every normalized distribution of energy at most $1/2$. Its affine majorant is integrable against any feasible distribution, so the argument includes infinite tails. Since $F_\lambda$ decreases in $\lambda$, $L$ is globally optimal. In the three matched basis vectors labeled $(i,j)=(0,0),(1,0),(0,1)$ the optimal input is $\psi=(A,B,B)^T$, $A=1/\sqrt2$, $B=1/2$. A unit positive eigenvector is
+\[
+ w=(u,v,v)^T,\qquad m=\frac{L+1/32}{L+1/8},\quad
+ v=(2+2m^2)^{-1/2},\quad u=\sqrt2\,m v .
+\]
+
+\newpage
+\section{A coherent test between the two queries}
+Prepare the optimal parallel input. Its matched basis vectors are $\ket{ij}_R\ket{i}_1\ket{j}_2$ with the three labels on page 2. Send mode 1. On its return test the \emph{single} projector onto their joint span $K$, with the first signal replaced by the returned mode. The test has two outcomes and leaves coherence between all matching histories intact. Measuring each occupation individually would erase the coherence used by the protocol.
+
+A failed test stores a flag, sends vacuum on use two and decides $L$. After a successful test, act jointly on the returned mode, idler and waiting signal by the following rotation on $K$:
+\[
+ G=\begin{pmatrix}0&-B&B\\B&0&-A\\-B&A&0\end{pmatrix},\qquad
+ U=\frac{17}{19}I+\frac2{19}\psi\psi^T-\frac{6\sqrt2}{19}G .
+\]
+The unit axis is $\psi$, the cosine is $17/19$ and the sine is $-6\sqrt2/19$. Thus $U\psi=\psi$. Send mode two. Decide $H$ precisely when the output matched projection onto $w$ succeeds on this branch. Under identity the first test always succeeds, and the state presented to the final receiver is exactly the original $\psi$.
+
+\subsection*{How replacement changes the response}
+For the replacer put $q=1/2$, $k=1/4$. The unnormalized successful state just after the first test and the positive effect for a high decision just after the rotation are respectively
+\[
+ T=\begin{pmatrix}qA^2&0&qAB\\0&kB^2&0\\qAB&0&qB^2\end{pmatrix},\qquad
+ O=\begin{pmatrix}qu^2&quv&0\\quv&qv^2&0\\0&0&kv^2\end{pmatrix}.
+\]
+Tracing the original first signal retains off-diagonal terms within fixed $i$. Tracing the final effect against the replacement on use two instead retains pairs at fixed $j$. The rejected branch contributes zero false-high probability. With $U=I$, the first test leaves the original endpoint decision probabilities unchanged: unmatched first returns were outside the support of the final high effect. The gain in equiprobable error obtained by the rotation is therefore
+\[
+   g=\tfrac12\tr\!\left[O(T-UTU^T)\right].
+\]
+A rational calculation is available after the similarity $X\mapsto D^{-1}XD$ with $D=\mathrm{diag}(\sqrt2,1,1)$. For example,
+\[
+ \widetilde U=\tfrac1{38}\begin{pmatrix}36&7&-5\\-10&35&13\\14&-11&35\end{pmatrix},
+ \qquad
+ \widetilde T=\begin{pmatrix}1/4&0&1/8\\0&1/16&0\\1/4&0&1/8\end{pmatrix}.
+\]
+In these coordinates the right factor is $\widetilde U^{-1}$. Matrix multiplication gives the gain and the signal costs on page 4.
+
+\newpage
+\section{Endpoint gain, energy and angular stability}
+The exact error gain over the optimal parallel strategy is
+\[
+ g=\frac{7336m^2-3448m-1633}{369664(1+m^2)}>\frac1{625}.
+\]
+Indeed $L>27/32$ implies $9/10<m<1$; the numerator increases on that range. Substituting $9/10$ in its numerator and $2$ for $1+m^2$ bounds $g$ from below. The achieved error is $(1-L)/2-g$. Use one always costs $B^2=1/4$. Under identity, use two costs $1/4$. Under replacement it costs $(UTU^T)_{33}=4923/23104$, since only the third basis vector has a photon in mode two and failures send vacuum. The total is respectively $1/2$ and $10699/23104$.
+
+\subsection*{A bound uniform over parallel transmitters}
+Set $\eta=\cos^2\theta$. The beam-splitter generator $J=i(a^\dagger b-ab^\dagger)$ has $\langle J^2\rangle=(2N+1)x+N$ for signal mean $x$ and an independent thermal environment of mean $N$. This follows by expanding $J^2$ and using $\langle b\rangle=\langle b^2\rangle=0$. Purify both inputs. The spectral inequality $|e^{-ihy}-1|\le |hy|$ bounds the change in vector norm, hence the trace distance of the outputs, by $|h|\sqrt{(2N+1)x+N}$. Finite mean places the purification in the generator's form estimate. Here trace distance is one half of the trace norm.
+
+For two parallel signals the generator is $J_1+J_2$. The two fresh thermal modes are independent and centered, so its mixed expectation vanishes even for correlated signals. At $N=1$ and total energy $1/2$, a change in either hypothesis' angle by at most $h$ changes its joint output in trace distance by at most $h\sqrt{7/2}$. This bound is uniform over the transmitters and receivers, so the parallel minimum error obeys the same bound.
+
+\subsection*{A feasible adaptive strategy throughout a rectangle}
+For the feedback protocol the first signal costs $1/4$, and the second input is supported on occupations 0 and 1 for every transmissivity. A two-use hybrid argument with contractivity bounds each final state's trace distance from its endpoint version by $h(\sqrt7/2+2)$. Before the second call, its photon number is an effect on the occupied subspace. The change of its unconditional mean therefore costs at most $h\sqrt7/2$.
+
+Before the first call, with probability $1/2500$ send two vacua and make a fair guess; otherwise run the circuit. Under each hypothesis the energy is at most $(1-1/2500)(1/2+h\sqrt7/2)<1/2$ for $h\le10^{-4}$. Mixing adds at most $1/5000$ to the error. Thus for $0\le\theta_H\le10^{-4}$, $\pi/2-10^{-4}\le\theta_L\le\pi/2$ the parallel minimum exceeds the achievable error by at least
+\[
+ g-\tfrac1{5000}-10^{-4}(\sqrt{7/2}+\sqrt7/2+2)>8\times10^{-4}.
+\]
+This supplies strictly interior pairs with both channels queried twice.
+
+\newpage
+\section{A parallel lower bound at interior transmissivities}
+The angular estimate gives an explicit but narrow rectangle. To separate the larger interior pair $(0.0001,0.9999)$ we simulate both interior channels from the same endpoint box. Let $0\le\eta_L<\eta_H\le1$, $c=\sqrt{\eta_L/\eta_H}$. Mix each signal $a$ with an independent thermal mode $e$ of the same mean $N$. Keep one port $a_B$ and query the unknown endpoint box on the other:
+\[
+ a_Q=\sqrt{1-c}\,a+\sqrt c\,e,\qquad
+ a_B=\sqrt c\,a-\sqrt{1-c}\,e .
+\]
+Recombine by the inverse of the first beam splitter, keep the signal port and apply a fixed thermal-loss channel of transmissivity $\eta_H$ and the same bath occupation. When the box is identity the splitters cancel, producing the high channel. When it replaces its input by thermal $e'$, the reconstructed signal before the fixed attenuator is
+\[
+ \sqrt{1-c}\,e'+\sqrt c\,a_B
+     =ca+\sqrt{1-c}\,e'-\sqrt{c(1-c)}\,e .
+\]
+The two noise coefficients have squared norm $1-c^2$. Independent thermal modes at equal temperature are invariant under passive mixing, so their normalized combination is an independent thermal mode. The effective low transmissivity is $c^2\eta_H=\eta_L$. This identity of channels holds on inputs entangled with an arbitrary retained idler.
+
+For an original signal of mean $x$ the energy entering the simulated endpoint query is $(1-c)x+cN$. Parallel application to $n$ signals gives the converse
+\[
+ P_{\parallel}(\eta_L,\eta_H;E,N,n)\ \ge\
+ P_{\parallel}(0,1;(1-c)E+ncN,N,n).
+\]
+Any strategy for the interior pair yields an endpoint strategy with the same error at this adjusted budget. The formula accounts for bath photons put into the query mode by the simulator. This energy is a comparison parameter, distinct from the physical budget imposed on the proposed adaptive experiment.
+
+\subsection*{Evaluation at the larger interior pair}
+For $n=2$, $N=1$, $E=1/2$ the adjusted energy is $e'=1/2+(3/2)c=0.515000750056\ldots$. Try mass $1-e'$ in the vacuum and $e'/2$ in each of the two one-photon configurations. Write $a_0=(1-e')/4$, $b_1=e'/16$. The positive resolvent root is
+\[
+ \ell=\frac{1-a_0-b_1+
+ \sqrt{(1-a_0-b_1)^2+4e'(1-e')\,19/64}}{2}.
+\]
+The affine tangent from page 2 certifies global optimality when $H(a_0/\ell)\ge2H(b_1/\ell)$. The certified difference exceeds $0.086$. Therefore the parallel minimum at this adjusted endpoint energy equals $(1-\ell)/2$ and every parallel strategy at the actual interior pair has error greater than $0.0367052$.
+
+\newpage
+\section{Exact interior response and reproducibility}
+The binary projectors require only the channel elements
+\[
+ K_{ij}(\eta)=\langle i|\Loss_{\eta,1}(\ket{i}\langle j|)|j\rangle,\qquad
+      i,j\in\{0,1\}.
+\]
+Set $G=2-\eta$. Then
+\[
+ K_{00}=G^{-1},\qquad K_{01}=K_{10}=\sqrt{\eta}\,G^{-2},\qquad
+ K_{11}=\frac{\eta+2(1-\eta)^2}{G^3}.
+\]
+For example, decompose the channel into vacuum loss of transmissivity $\eta/G$ followed by a quantum-limited amplifier of gain $G$. The amplifier sends vacuum to zero or one photons with probabilities $1/G$ and $(G-1)/G^2$, and sends a single photon to one with probability $1/G^2$. Its matched vacuum--one coherence coefficient is $G^{-3/2}$. Composing these entries gives the formulas above. The decomposition matches the channel's phase-insensitive Gaussian action. \href{https://arxiv.org/abs/1012.4266}{Ivan, Sabapathy and Simon, operator-sum treatment}.
+
+Let $\alpha$ denote the matched label $(i_\alpha,j_\alpha)$ and write
+\begin{align*}
+ (T_\eta)_{\alpha\beta}
+  &=\psi_\alpha\psi_\beta K_{i_\alpha i_\beta}(\eta),&
+ (O_\eta)_{\alpha\beta}
+  &=w_\alpha w_\beta K_{j_\alpha j_\beta}(\eta),\\
+ Z_\eta&=UT_\eta U^T,& f(\eta)&=\tr(O_\eta Z_\eta).
+\end{align*}
+Here $f(\eta)$ is the probability of a high report under that actual channel. At the first projector all unlisted returns are rejected; at the end the high decision only has support on the three matched histories. The unbounded thermal output space is fully accounted for. With the same input, rotation and receiver as at the endpoints, the error and total incident energy are
+\[
+ P_{\rm fixed}=\frac{1-f(\eta_H)+f(\eta_L)}2,\qquad
+ E_{\rm fixed}(\eta)=\tfrac14+(Z_\eta)_{33}.
+\]
+Rational interval evaluation gives $0.0365170<P_{\rm fixed}<0.0365172$ and
+\[
+     E_{\rm fixed}(0.0001)<0.462625,\qquad
+     E_{\rm fixed}(0.9999)<0.499997 .
+\]
+The circuit uses no vacuum randomization here. The parallel converse and the attained error give a gap greater than $0.00018$. The measured response, energy formulas and explicit parallel lower bound vary continuously while the two-shell certificate stays strict. Their strict inequalities therefore hold in a neighborhood of this pair.
+
+\subsection*{Reproducing the certificates}
+The \FileLink{check_endpoint.py}{endpoint program} uses NumPy and rational matrix algebra to check the gain, both energies and the angular margin. The \FileLink{check_interior.py}{interior program} uses Python's standard library to bracket every positive rational square root between rationals of denominator $10^{20}$ by integer square root and exact squaring. Matrix entries, tangent feasibility, costs and errors are propagated by interval arithmetic. The \FileLink{verification.txt}{recorded outputs} accompany the two analytical proofs.
+
+\newpage
+\section{Relation to earlier discrimination results}
+\textbf{Endpoint optimization.} Bradshaw's single-use analysis characterizes number-correlated candidates for the identity versus a thermal replacer. The earlier PC-384 submission proves properties of the global endpoint optimum, including the nonadaptive parallel setting. Here that optimum supplies the converse on page 2; the new comparison concerns what a fixed intermediate operation can achieve between two queries. \href{https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/beab87c6-32f4-4a19-8e69-a4e1ae59581b/content\#page=64}{Bradshaw, \S4.5.3} \textperiodcentered\ \href{https://arxiv.org/abs/2010.09156}{Bradshaw et al.} \textperiodcentered\ \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/24}{Issue 24}.
+
+\textbf{Damping in finite dimensions.} Harrow, Hassidim, Leung and Watrous gave a two-use adaptive separation. Bavaresco, Murao and Quintino certify a two-call advantage for two qubit amplitude-damping channels in Appendix D. Katariya and Wilde compare strategy distances for two generalized amplitude-damping qubits with a common bath parameter. A bound on probes restricted to two levels does not control the parallel bosonic infimum: even thermal replacement of vacuum has support at every occupation. The energy-weighted tangent on page 2 supplies that control here. \href{https://arxiv.org/abs/0909.0256}{Harrow et al.} \textperiodcentered\ \href{https://arxiv.org/pdf/2011.08300\#page=18}{Bavaresco et al., Appendix D} \textperiodcentered\ \href{https://doi.org/10.1103/PhysRevA.104.052406}{Katariya and Wilde, Fig.~3}.
+
+\textbf{Repeated optical encounters.} Mitchison, Massar and Pironio analyze discrimination at constrained absorbed dose. Chaturvedi and colleagues compare two-encounter optical strategies for conclusive, absorption-free localization of an ideal absorber and use the same three initial path weights. In PC-384 every photon incident on either use counts, including at a perfectly transmitting sample. Every measurement record enters the symmetric decision error. The comparator includes arbitrary parallel signal--idler preparations. \href{https://arxiv.org/abs/quant-ph/0105098}{Mitchison, Massar and Pironio} \textperiodcentered\ \href{https://arxiv.org/html/2607.26293\#S5}{Chaturvedi et al., \S V}.
+
+\textbf{Asymptotic testing.} Cooney, Mosonyi and Wilde establish optimal nonadaptive tensor-power exponents in asymmetric testing against a replacer. This leaves room for different optimal errors at two calls and equal priors. The proof here establishes a gap with a specified feasible receiver. Its physical implementation under restricted gates and the exact minimum over all adaptive receivers call for additional analysis. \href{https://arxiv.org/abs/1408.3373}{Cooney, Mosonyi and Wilde} \textperiodcentered\ \FileLink{literature.md}{Detailed primary-source comparison}.
+
+\subsection*{Research record}
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/28}{Official filing, Issue 28} \textperiodcentered\ \FileLink{proof.md}{Endpoint and angular proof} \textperiodcentered\ \FileLink{interior.md}{Interior proof} \textperiodcentered\ \FileLink{log.md}{Research log}.
+
+Yohtaro Soga is the author. OpenAI Codex (GPT-6) assisted with mathematical derivation, literature research, writing, programming and independent adversarial review. The text and numerical output use \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The Python programs use \FileLink{LICENSE-APACHE-2.0.txt}{Apache 2.0}.
+\end{document}

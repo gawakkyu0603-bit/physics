@@ -1,0 +1,13 @@
+check_endpoint.py
+Exact endpoint energy, identity=1/2, replacer=10699/23104
+Rational coefficients 917/11552 -431/11552 -1633/92416
+Certified endpoint gain >= 30149/18483200 > 1/625
+Parallel error=0.037966270625, adaptive error=0.036028185807, gain=0.001938084818
+Certified interior error gap > 263/300000 > 8/10000
+
+check_interior.py
+Thermal occupancy 1; two uses; E=1/2; eta_low=1/10000, eta_high=9999/10000
+Rational interval estimates: adaptive error < 0.0365172; parallel error > 0.0367052
+Both energies are feasible: low < 0.462625; high < 0.499997
+Verified two-shell cutoff slack > 0.086; certified adaptive gap > 0.00018
+
