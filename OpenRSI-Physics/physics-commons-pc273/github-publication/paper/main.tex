@@ -1,0 +1,167 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,geometry,xcolor}
+\geometry{left=25mm,right=25mm,top=21mm,bottom=23mm}
+\definecolor{ink}{RGB}{24,70,88}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={The first guaranteed qubit for an arbitrary space of quantum errors},pdfauthor={Yohtaro Soga}}
+\newcommand{\FileLink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\SourceRef/\PrimaryPath/#1}{#2}}
+\newcommand{\CC}{\mathbb C} \newcommand{\RR}{\mathbb R} \newcommand{\FF}{\mathbb F_2}
+\newcommand{\CP}{\mathbb{CP}} \newcommand{\cV}{\mathcal V} \newcommand{\cE}{\mathcal E}
+\newcommand{\tr}{\operatorname{tr}} \newcommand{\spn}{\operatorname{span}}
+\setlength\parindent{0pt}\setlength\parskip{5pt plus 1pt minus 1pt}
+\setlength\emergencystretch{2em}\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The first guaranteed qubit for an arbitrary\\[2pt] space of quantum errors\par}
+\vspace{7pt}
+{\large Yohtaro Soga}\par Independent researcher\par
+{\small\SubmissionStatus\\\SubmissionRecord}
+\end{center}
+
+\textbf{Abstract.}
+An $e$-dimensional complex space of errors on $\CC^n$ always admits a two-dimensional exact quantum code precisely when $n\ge e^2+2$. For two errors the first guaranteed dimension is six. We prove that any complex operator system of dimension $D<n$ has a rank-two scalar compression. The proof treats off-diagonal conditions as hyperplane equations on a product of projective spaces. An involution on their common zero set then forces equality of diagonal expectations. The argument includes singular intersections. Combining it with Zhang's balanced diagonal models gives a finite strip on which the worst-case code dimension is exactly two.
+
+\section{What the dimension guarantee measures}
+A code with orthogonal projector $P$ corrects an error space $\cE\subset M_n(\CC)$ if
+\begin{equation}
+ P A^* B P=\lambda(A,B)P\qquad(A,B\in\cE).
+ \label{kl}
+\end{equation}
+The coefficient allows different probabilities and correlations for the errors while fixing them across logical states. For a basis $A_1,\ldots,A_e$, all constraints lie in the operator system $\cV=\spn_{\CC}\{I,A_a^*A_b:1\le a,b\le e\}$. This is a complex vector space closed under adjoint and containing the identity, so $D=\dim_{\CC}\cV\le e^2+1$. The model permits arbitrary error spaces, including ones without a trace-preserving Kraus basis.
+
+\textbf{Theorem.} If a complex operator system on $\CC^n$ has dimension $D<n$, it admits a rank-two orthogonal projection $P$ with $P\cV P=\CC P$. At $D=n$, the diagonal algebra rules out any such projection.
+
+Writing $c(e,n)$ for the worst-case largest code dimension, the resulting bounds meet as follows:
+\[
+ c(e,n)=1\ (n\le e^2+1),\qquad
+ c(e,n)=2\ (e^2+2\le n\le2(e^2+1)).
+\]
+Here $1\le e\le n^2$. In particular $c(2,6)=c(2,7)=c(2,8)=2$. The unrestricted higher-rank question remains open in general. Sections 2--3 prove the lower bound, and Section 4 gives the upper examples and the change under normalization.
+
+\newpage
+\section{Making the off-diagonal conditions algebraic}
+Choose a Hermitian basis $H_0=I,H_1,\ldots,H_{D-1}$ of $\cV$. The self-adjoint elements form a real space of dimension $D$ whose complexification is $\cV$. A useful parameter space for the two prospective orthogonal rays is
+\begin{equation}
+ M=\CP^{n-1}\times\CP^{n-1},\qquad
+ Y=\{([u],[v])\in M:u^{\mathsf T}H_a v=0,\ 0\le a<D\}.
+ \label{Y}
+\end{equation}
+We use the transpose in these homogeneous equations. Under the Segre embedding $([u],[v])\mapsto[u_i v_j]_{ij}$ each is a complex hyperplane section. The physical rays are $[\bar u]$ and $[v]$, so the equations give their ordinary Hermitian off-diagonal matrix elements exactly.
+
+\textbf{Relative vanishing.} Let $M$ be a smooth projective variety of pure complex dimension $N$ in a fixed embedding, and let $Y$ be any intersection of $D$ hyperplanes on $M$. With coefficients in $\FF$,
+\begin{equation}
+ H^q(M,Y;\FF)=0,\qquad 0\le q\le N-D .
+ \label{van}
+\end{equation}
+To prove this, cover $U=M\setminus Y$ by the $D$ hyperplane complements $U_a$. Each nonempty intersection of members of the cover is a smooth affine complex variety of dimension $N$: it is the distinguished open set of the product of the corresponding linear forms. Its smoothness follows by openness in the smooth ambient space. The Andreotti--Frankel theorem bounds its real CW dimension by $N$. Thus in the finite-cover homology spectral sequence
+\[
+ E^1_{p,s}=\bigoplus_{|J|=p+1} H_s\!\left(\bigcap_{a\in J}U_a;\FF\right)
+ \ \Longrightarrow\ H_{p+s}(U;\FF)
+\]
+only $0\le p\le D-1$, $0\le s\le N$ can contribute. In particular, $H_i(U;\FF)=0$ for $i>N+D-1$.
+
+The projective pair is semialgebraic and admits a compatible triangulation. Since $M$ is compact, relative cohomology is compactly supported cohomology of $U$. Duality applies to this open real $2N$-manifold, giving
+\[
+ H^q(M,Y;\FF)\simeq H_c^q(U;\FF)\simeq H_{2N-q}(U;\FF).
+\]
+For $q=N-D$, the homology degree is $N+D$, strictly above the last possible term. This proves \eqref{van} even at the boundary and for singular or reducible $Y$. In \eqref{Y} the ambient complex dimension is $N=2n-2$.
+
+The classical analytic input is the theorem on the homotopy dimension of affine manifolds. \href{https://doi.org/10.2307/1970034}{Andreotti and Frankel (1959)}
+
+\newpage
+\section{Equal expectations from the involution}
+Let $G=\mathbb Z/2$. Give $M$ the involution $\tau([u],[v])=([\bar v],[\bar u])$. Hermiticity gives
+\[
+ \bar v^{\mathsf T}H_a\bar u=\overline{u^{\mathsf T}H_a v},
+\]
+so $Y$ is invariant. The fixed point $([e_1],[e_1])$ lies in $M$. On $Y$ the action is free: at a fixed point $u$ is a nonzero multiple of $\bar v$, which contradicts $u^{\mathsf T}v=0$.
+
+Write $M_G=EG\times_G M$ and similarly for $Y_G$. A fixed point of $M$ gives a section of $M_G\to BG$. Hence every power of $t\in H^1(BG;\FF)$, the generator of $H^*(BG;\FF)=\FF[t]$, remains nonzero on $M_G$. To restrict it to $Y_G$, apply the relative Serre spectral sequence
+\[
+ E_2^{p,q}=H^p\bigl(G;H^q(M,Y;\FF)\bigr)
+ \ \Longrightarrow\ H^{p+q}(M_G,Y_G;\FF).
+\]
+It lies in the first quadrant. Equation \eqref{van} kills every term of total degree at most $N-D$ even with monodromy. The long exact sequence of the pair now injects $H^j(M_G;\FF)$ into $H^j(Y_G;\FF)$ for all $j\le N-D$. In particular the pullback of $t^j$ survives there.
+
+Normalize $x=\bar u/\|u\|$, $y=v/\|v\|$ for representatives on $Y$, and define a continuous map to $\RR^{D-1}$ by
+\begin{equation}
+ F_a([u],[v])=x^*H_a x-y^*H_a y,\qquad 1\le a<D .
+ \label{F}
+\end{equation}
+The expectations are real and phase independent; the involution exchanges the rays and changes the sign of $F$. If $D\ge2$ and $F$ never vanished, normalizing it would give a $G$-map $Y\to S^{D-2}$ with the antipodal action. The Borel space of this sphere is homotopy equivalent to $\mathbb{RP}^{D-2}$, where $t^{D-1}=0$. This contradicts its survival on $Y_G$, since $n\ge D+1$ implies $N-D=2n-2-D\ge D$.
+
+At a zero of $F$ the diagonals agree and both off-diagonal entries vanish for every basis matrix. Equation \eqref{Y} for $H_0=I$ makes $x,y$ orthonormal. Thus the isometry $X=[x\ y]$ has $X^*H_a X=\lambda_a I_2$. Set $P=XX^*$ and extend by complex linearity to obtain $P\cV P=\CC P$. For $D=1$ every two-plane works directly.
+
+For the registered case $n=6$, there are at most five equations in \eqref{Y}. At $D=5$ one has $N=10$, $N-D=5$, and degree four suffices for the four diagonal differences. This yields precisely the projector requested in \eqref{kl}.
+
+\newpage
+\section{Sharp models and trace preservation}
+At $n=D$, a rank-two compression of a rank-one coordinate projection can only have scalar zero. All $n$ coordinate projections cannot compress to zero since they sum to identity. Thus the full diagonal algebra witnesses sharpness. In Weaver's notation this identifies the lower quantum Turán number $T^\downarrow(n,1)=n$.
+
+\textbf{Reaching the upper bound with $e$ errors.} For $e<n$, Zhang's construction splits the coordinates into $t=\min(n,e^2+1)$ nonempty balanced blocks and assigns vector labels in $\CC^e$. Start with zero, then take the first $t-1$ labels from the list of standard vectors $f_i$ followed by
+\[
+ f_i+f_j,\quad f_i+\mathrm i f_j\qquad(1\le i<j\le e).
+\]
+On each block define $A_a$ to be the scalar given by the $a$-th coordinate of its label. The standard vectors ensure that all errors are independent. The outer products of the nonzero labels are real-linearly independent: real and imaginary off-diagonal entries separate the pair labels, after which the diagonal entries separate the standard vectors. Adjoining the zero label gives affine independence. Consequently the product system spans every block projection, including the zero-label block by adjoining the identity. If their scalar compressions on a code are $\lambda_s P$, then $\lambda_s\ge0$ and $\sum_s\lambda_s=1$. Some positive $\lambda_s$ gives $\mathrm{rank}\,P\le\mathrm{rank}\,P_s$. Conversely the largest block corrects all errors. The largest code therefore has dimension $\lceil n/t\rceil$.
+
+For $e\ge n$, choose all coordinate projections among $e$ linearly independent matrix units. They again exclude every two-plane. These examples supply the upper bounds on page 1. For $e=2,n=5$ the diagonal pair can be written explicitly as
+\[
+ \operatorname{diag}(0,1,0,1,1),\qquad \operatorname{diag}(0,0,1,1,\mathrm i).
+\]
+Their joint products and the identity span every site projection. \href{https://yuxuanzhang1995.github.io/assets/pdf/agentic/tough-error-models-v2.pdf}{Zhang, Section 3}
+
+\textbf{Normalized Kraus families.} If $\sum_a A_a^*A_a=I$, then $D\le e^2$ and $n\ge e^2+1$ suffices. For $e<n\le e^2$, drop the zero label, normalize each nonzero label to length one, and take the first $n$. Individual rescaling preserves independence of their outer products. The errors now satisfy trace preservation and every site projector still belongs to the product span. For $n\le e$ extend the diagonal matrix units to $e$ distinct matrix units $T_a$. Right multiplication by $(\sum_aT_a^*T_a)^{-1/2}$ normalizes them; the square root is positive diagonal and the scaled site projections persist. For $e=1$ a normalized square Kraus operator is unitary. Thus $e^2+1$ is the sharp normalized threshold as well.
+
+\newpage
+\section{A separate proof for real errors}
+Suppose that input and output orthonormal bases make two error matrices $A,B$ real. The correcting plane at $n\ge6$ can then be chosen with a real orthonormal basis in the input coordinates. To see this, set
+\[
+\begin{aligned}
+ S_0 &= I,& S_1 &= A^{\mathsf T}A,& S_2&=B^{\mathsf T}B,\\
+ S_3 &=(A^{\mathsf T}B+B^{\mathsf T}A)/2,&&
+ K&=(A^{\mathsf T}B-B^{\mathsf T}A)/2 .
+\end{aligned}
+\]
+The four $S_a$ are real symmetric and $K$ is real skew. In $\CP^{n-1}$ intersect the four quadrics $z^{\mathsf T}S_a z=0$. Their common zero set $Z$ is nonempty and connected. Indeed the quadratic Veronese embedding makes them hyperplane sections. In \eqref{van} take $N=n-1$ and $D=4$; relative $H^0$ and $H^1$ vanish since $n\ge6$. The long exact sequence gives $H^0(Z;\FF)=\FF$.
+
+Coordinatewise conjugation preserves $Z$. The real continuous function
+\[
+ [z]\longmapsto z^*(\mathrm i K)z/(z^*z)
+\]
+changes sign under conjugation, so connectedness forces it to have a zero. Normalize a representative there. The identity quadric implies $z\perp\bar z$. For each real symmetric matrix $S_a$ their expectations coincide and the defining quadrics give zero off-diagonals. For $\mathrm i K$ its two expectations vanish by construction and its off-diagonals vanish by skew symmetry. This proves \eqref{kl}. The vectors $\sqrt2\,\operatorname{Re}z,\sqrt2\,\operatorname{Im}z$ are real and orthonormal, and span the same complex plane.
+
+\textbf{Real failure in five dimensions.} On three scalar blocks followed by a two-dimensional block use error pairs
+\[
+ (0,0),\quad (1,0),\quad (0,1),\quad (I_2,I_2+J),\qquad
+ J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+The block values of $(S_1,S_2,S_3)$ are $(0,0,0)$, $(1,0,0)$, $(0,1,0)$ and $(1,2,1)$. These four points are affinely independent, so all four block projections belong to the product system. Any correcting two-plane must give zero weight to each singleton and must equal the final block. On that block $A^{\mathsf T}B=I_2+J$ is nonscalar. The obstruction rules out even a complex code. Duplicating the common zero site gives a six-dimensional real model whose largest code is exactly two.
+
+The conjugation argument uses the common real structure. The general projective-product proof on pages 2--3 treats arbitrary complex pairs.
+
+\newpage
+\section{Previous bounds, reproducibility and submission}
+The Knill--Laflamme criterion and the general-noise constructions of Knill, Laflamme and Viola precede this problem. Li and Poon's Proposition 2.4 gives nonempty joint rank-$k$ numerical range for $m$ Hermitian matrices when $n\ge(k-1)(m+1)^2$. A single complex matrix represents only two Hermitian matrices, for which Li, Poon and Sze proved the sharper $n\ge3k-2$. Weaver formulated the lower quantum Turán conjecture, and Allen and Kornell established it for $m\ge n/4$ in their notation, including $T^\downarrow(4,1)=4$. Their general rank-two bound at $D=5$ requires $n>9$.
+
+Zhang's November 2026 review preprint gives $n\ge Dk-1$ at every rank and an explicit extremal upper family. The second version adds an approximate search and recovery guarantee and still records $1\le c(2,6)\le2$. At rank two our proof settles the finite range $e^2+2\le n\le 2e^2$ previously left undecided by those bounds for $e\ge2$. A search of the cited primary literature found no prior proof of the arbitrary-$D$ rank-two threshold. The topological ingredients are classical.
+
+\textbf{Computational checks.} The reproduction script uses rational elimination on the augmented block labels for $1\le e\le8$ and checks the skew term in the real example. For a seeded dense complex pair in dimension six, it searches a local chart for a numerical isometry and evaluates all four original Knill--Laflamme products. Its largest Frobenius residual is $8.209\times10^{-14}$. The universal guarantee comes from Sections 2--3. \FileLink{check.py}{Code} and \FileLink{verification.txt}{expected output}.
+
+\textbf{Verification status.} The registered benchmark asks for an orthogonal projection of rank two for every two-dimensional complex error space in dimension six. Equation \eqref{kl} and the proof on page 3 establish that finite assertion analytically. The submitted materials contain no full-target Lean proof. The official checker returned \texttt{valid: false} with a missing \texttt{Solution.lean}. The Issue records submission; editorial acceptance has not been reported here. \FileLink{check_output.txt}{Official checker output} and \href{\IssueURL}{Issue \#29}.
+
+{\small \textbf{Selected primary sources.}
+\href{https://arxiv.org/abs/quant-ph/0504166}{Krüger and Werner, Problem 14};
+\href{https://doi.org/10.1103/PhysRevA.55.900}{Knill and Laflamme (1997)};
+\href{https://doi.org/10.1103/PhysRevLett.84.2525}{Knill, Laflamme and Viola (2000)};
+\href{https://arxiv.org/abs/0812.4772}{Li and Poon};
+\href{https://arxiv.org/abs/0706.1540}{Li, Poon and Sze};
+\href{https://doi.org/10.2140/pjm.2019.301.335}{Weaver (2019)};
+\href{https://arxiv.org/abs/2507.04128}{Allen and Kornell (2025)};
+\href{https://yuxuanzhang1995.github.io/agentic-research/tough-error-models/}{Zhang, version 2 (2026)};
+\href{https://doi.org/10.2307/1970034}{Andreotti and Frankel};
+\href{https://doi.org/10.2307/1969485}{Serre}. \FileLink{literature.md}{Detailed literature comparison}.}
+
+{\small \textbf{Contributions and reuse.} OpenAI Codex (GPT-6) assisted with the derivation, literature search, writing, computation and independent adversarial review. The text and numerical output are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The reproduction code uses the \FileLink{LICENSE-APACHE-2.0.txt}{Apache License 2.0}.}
+\end{document}

@@ -1,0 +1,10 @@
+e=1: exact affine label test rank 2
+e=2: exact affine label test rank 5
+e=3: exact affine label test rank 10
+e=4: exact affine label test rank 17
+e=5: exact affine label test rank 26
+e=6: exact affine label test rank 37
+e=7: exact affine label test rank 50
+e=8: exact affine label test rank 65
+Real n=5 obstruction: four block indicators and non-scalar skew block.
+Dense complex n=6 pair: maximum KL residual 8.209e-14
