@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 72,
     "article_pages": 51,
-    "local_links": 2196,
+    "local_links": 2219,
     "paper_source_links": 97,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -21,6 +21,8 @@
       "downloads/pc268-upper.zip": "d629712382f065d239ef569ae4e4bae69640fc77da46060f8d5d5322ca0ea18c",
       "downloads/pc273.pdf": "9f257e7f980e0633056510115094fc7905457bd58e7c1315ad0015659a567068",
       "downloads/pc273.zip": "23dc39256971d81c832a6d172e0d61a286a37db97159460220c71a9386db56a7",
+      "downloads/pc273-qutrit.pdf": "46d097ec89a9e0c4ea554a5588aa71c89655bd4e10a3b0d4efae6a136a49c1f0",
+      "downloads/pc273-qutrit.zip": "28ada41ad9704390fc9dfac9668cf709339fab6351a817788f7cdbb87ad042a7",
       "downloads/pc349.pdf": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0",
       "downloads/pc349.zip": "9e3d965a0cd663c4ef75256e9ae6aeea320a7fea4c79872e0699278e6a3f0f52",
       "downloads/pc384.pdf": "54c10e52e80d48979b7181f149764fa66a6724dbac6683e6c041f67abd81c528",
@@ -131,6 +133,22 @@
       },
       "openrsi-physics/pc273/v1/reproducibility": {
         "path": "downloads/pc273.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/qutrit": {
+        "path": "downloads/pc273-qutrit.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/qutrit-archive": {
+        "path": "downloads/pc273-qutrit.zip",
         "identity": "verified",
         "methods": [
           "sha256",

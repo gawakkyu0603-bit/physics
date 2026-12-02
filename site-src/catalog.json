@@ -456,7 +456,9 @@
       },
       "scope": {
         "en": [
-          "The proof settles the registered six-dimensional instance analytically and gives the sharp threshold for a two-dimensional code for every error-space dimension. The unrestricted higher-rank optimum remains open. The submitted materials contain no kernel-checked Lean certificate."
+          "The proof settles the registered six-dimensional instance analytically and gives the sharp threshold for a two-dimensional code for every error-space dimension. The unrestricted higher-rank optimum remains open. The submitted materials contain no kernel-checked Lean certificate.",
+          "A follow-up establishes an exact qutrit code for a specific open family of two-error models in dimension eleven. The code can be recovered after independent changes in either error of operator norm at most 1/80000.",
+          "The first official Lean check of the earlier six-dimensional submission returned valid: false because the full Solution.lean was absent. The accompanying analytical qutrit result concerns a different rank."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
@@ -486,6 +488,21 @@
           "path": "downloads/pc273.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication/PC-273-reproducibility.zip",
           "sha256": "23dc39256971d81c832a6d172e0d61a286a37db97159460220c71a9386db56a7"
+        },
+        {
+          "id": "qutrit",
+          "label": "Qutrit stability supplement",
+          "path": "downloads/pc273-qutrit.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/qutrit-stability/github-publication/paper/main.pdf",
+          "sha256": "46d097ec89a9e0c4ea554a5588aa71c89655bd4e10a3b0d4efae6a136a49c1f0",
+          "page_count": 7
+        },
+        {
+          "id": "qutrit-archive",
+          "label": "Qutrit reproducibility archive",
+          "path": "downloads/pc273-qutrit.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/qutrit-stability/github-publication/PC-273-qutrit-reproducibility.zip",
+          "sha256": "28ada41ad9704390fc9dfac9668cf709339fab6351a817788f7cdbb87ad042a7"
         }
       ]
     },
