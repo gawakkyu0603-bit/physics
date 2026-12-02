@@ -286,6 +286,60 @@
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
+      "slug": "ostqd-susy-matrix-rcpl",
+      "field": "quantum-gravity",
+      "archive_slug": "bidirectional-relative-cpl-susy-matrix-qrf",
+      "title": "Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 6,
+      "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials",
+      "content_prefix": "ostqd-susy-matrix-rcpl-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–SUSY Matrix / Relative CPL",
+      "summary": {
+        "en": "The sixth OSTQD study establishes prior-free bidirectional relative repeatability and an additive obstruction for non-projective instruments when d ≤ M, distinguishes fresh and retained baths, and analyzes fixed-background supersymmetric matrix reference frames with controlled finite-bath benchmarks."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore reliable rare records, why environmental memory matters, and what supersymmetric reference frames measure."
+        },
+        "student": {
+          "en": "Work through operator inequalities, two-step combs, Ward identities, overlaps and perturbative benchmarks."
+        },
+        "expert": {
+          "en": "Examine sharp witnesses, dimension bounds, formal verification boundaries, gauge covariance and uniform asymptotics."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover Theorems 1–4 and Propositions 1–3, including rare-branch flooding, additive d ≤ M obstruction, memory-conditioned recovery, fixed-background Ward–EOM and overlap results, Clifford selection and controlled numerical tests.",
+          "The finite-dimensional operational theory is not a derivation of quantum gravitational evaporation. Matrix calculations use frozen backgrounds, finite cutoffs and explicit selection-rule hypotheses; a continuum or thermodynamic limit remains open."
+        ]
+      },
+      "hero_figure": "ostqd-susy-matrix-rcpl-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-susy-matrix-rcpl.pdf",
+          "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf",
+          "sha256": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
+          "page_count": 31
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     }
   ],
   "languages": [

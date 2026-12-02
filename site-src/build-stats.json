@@ -133,5 +133,32 @@
     "figures": 5,
     "tables": 2,
     "h2_sections": 9
+  },
+  "en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html": {
+    "source_text_characters_including_tex": 9754,
+    "source_words_including_tex": 1447,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 2,
+    "h2_sections": 10
+  },
+  "en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html": {
+    "source_text_characters_including_tex": 13083,
+    "source_words_including_tex": 1686,
+    "math_expressions": 10,
+    "display_equations": 10,
+    "figures": 5,
+    "tables": 2,
+    "h2_sections": 10
+  },
+  "en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html": {
+    "source_text_characters_including_tex": 15663,
+    "source_words_including_tex": 1904,
+    "math_expressions": 7,
+    "display_equations": 7,
+    "figures": 5,
+    "tables": 2,
+    "h2_sections": 10
   }
 }

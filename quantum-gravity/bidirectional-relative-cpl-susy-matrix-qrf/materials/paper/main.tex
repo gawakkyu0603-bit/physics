@@ -1,0 +1,788 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=teal!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Bidirectional Relative-CPL Rigidity, Additive d <= M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations},
+  pdfauthor={Yohtaro Soga}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\bbC}{\mathbb{C}}
+\newcommand{\bbR}{\mathbb{R}}
+\newcommand{\bbZ}{\mathbb{Z}}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\normF}[1]{\|#1\|_F}
+\newcommand{\normTr}[1]{\|#1\|_1}
+\newcommand{\normOp}[1]{\|#1\|_{\mathrm{op}}}
+\newcommand{\normDia}[1]{\|#1\|_{\diamond}}
+\newcommand{\code}[1]{{\scriptsize\ttfamily #1}}
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+
+\title{\textbf{Bidirectional Relative-CPL Rigidity, Additive \texorpdfstring{$d \le M$}{d <= M} Obstructions,\\
+and Fixed-Background Supersymmetric Matrix-QRF Realizations}}
+
+\author{Yohtaro Soga\thanks{Independent researcher. Correspondence: \href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}. Author contributions and AI assistance are disclosed in Section~\ref{sec:ai-disclosure}.}}
+
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1.6em}
+\begin{abstract}\footnotesize
+We establish finite-dimensional operational rigidity theorems for selective quantum instruments and examine their realizations in fixed-background supersymmetric gauged matrix quantum mechanics without random-matrix baths. In the operational core (Sections~\ref{sec:forward-rcpl}--\ref{sec:process-comb}), forward relative approximate repeatability---or forward relative cross-perspective link (CPL), $\cI_x^\dagger(\1-E_x)\le\delta_F E_x$---guarantees uniform Schatten-$1$ localization as branch probabilities vanish yet permits rare-branch flooding ($\|\hat\sigma_0-\hat\phi_0\|_1 \to 2$). Adding backward relative CPL ($\sum_{y\neq x}\cI_y^\dagger(E_x)\le\delta_B E_x$) enforces uniform compression rigidity with leading square-root term $2\sqrt{2\delta_F}$ saturated on $\bbC^3$, proves $\delta_F+\delta_B\ge 1$ for every non-projective $M$-outcome instrument with nonzero effects and $1\le d\le M$ (tight across $d=M\ge 2$ via $\delta_F=\lambda, \delta_B=1-\lambda$; lifted at $d=M+1$), and explains why full-rank channels jump discontinuously at projective L\"uders updates yet recover continuous floor-protected rigidity. On process-tensor combs, $10\times 10$ and $4\times 4$ dilations separate retained-bath from fresh-bath CPL, reconciled by Markov recovery and a memory-conditioned obstruction. In the matrix quantum reference frame (Matrix-QRF) realizations (Sections~\ref{sec:ward-eom}--\ref{sec:clifford-gauss}), we derive a Ward--equation-of-motion identity, analyze centered zero-force cluster overlaps across canonical 't~Hooft regimes, and benchmark reduced models against a 20-seed selection-rule-matched control; in the weak-coupling Model~1 regime ($r=20$), fixed probability floors reduce large unrestricted worst-case comb/fresh ratios back near unity. Operator cores are checked in Lean~4.36.0 (148 public declarations) and audited in Python.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+\subsection{Operational Instrument Rigidity and Fixed-Background Matrix Models}
+\label{sec:starting-point}
+
+The overarching motivation of our observer-separated two-time quantum dynamics (OSTQD) program \cite{Soga2026OSTQD,Soga2026OSTQDSK,Soga2026OSTQDLayer2,Soga2026OSTQDMatrixGauss,Soga2026OSTQDMatrixQRF} is the Hawking-evaporation observer-discrepancy problem \cite{Hawking1975,Page1993}: reconciling locally smooth infalling dynamics with external radiation records, a classical conceptual tension in complementarity and Wigner's-friend analyses \cite{Susskind1993,NomuraVarelaWeinberg2013,UnruhWald2017,HausmannRenner2025}. Rather than claiming to resolve black-hole evaporation, this paper establishes self-contained finite-dimensional theorems on selective-instrument consistency and tests how they interact with fixed-background supersymmetric gauged matrix quantum mechanics. Throughout, \emph{matrix quantum reference frame} (Matrix-QRF) refers specifically to using the heavy background $N_{\mathrm{BH}}\times N_{\mathrm{BH}}$ matrix cluster $X_{\mathrm{BH}}$ and probe separation coordinate $X_{\mathrm{sep}}$ as an internal reference defining relative probe observables (coordinate blocks and Riesz-projected spinors) on the separated-spectrum gauge-invariant subspace $\Omega_\gamma \subset \ker G$ (defined in Section~\ref{sec:clifford-gauss}).
+
+Three research threads intersect here:
+\begin{enumerate}
+  \item \emph{Operational instrument rigidity, approximate repeatability, and backward error:} Classical quantum measurement theory characterizes sharp repeatability via eigenvalue-one effect subspaces \cite{DaviesLewis1970,Ozawa1984,BuschLahtiPellonpaaYlinen2016,Mohammady2021}, non-disturbance and joint measurability \cite{HeinosaariWolf2010}, pure non-orthogonal repeatable measurements \cite{BuscemiDArianoPerinotti2004}, repeated-measurement saturation \cite{HaapasaloHeinosaariKuramochi2016}, all-input relative approximate repeatability (Carmeli--Heinonen--Toigo \cite{CarmeliHeinonenToigo2007}, Def.~7(ii), Eq.~(9)), simultaneous sharp-measurement intersubjectivity \cite{Ozawa2025}, POVM orthogonalization \cite{delaSalle2022}, gentle measurement \cite{Winter1999}, conservation-law disturbance \cite{MohammadyMiyaderaLoveridge2023}, and relational cross-perspective links (CPL) \cite{AdlamRovelli2023}. Independently, Bayesian quantum retrodiction via the Petz recovery map \cite{BuscemiScarani2021,AwBuscemiScarani2021,ParzygnatBuscemi2023} has been applied by Kuang, Nagasawa, Torii, and Buscemi \cite{Kuang2026} to quantify prior-dependent POVM objectivity. Here we develop a \emph{bidirectional, prior-free, worst-case, uniform normalized} trace-norm compression framework surviving $p_x(\rho)\to 0$, close the cross-branch flooding loophole of forward-only relative repeatability, and prove the additive obstruction $\delta_F + \delta_B \ge 1$ for every non-projective instrument with $1 \le d \le M$ (tight across $d=M\ge 2$)---providing a quantitative stability counterpart to Davies--Lewis/Ozawa/Busch repeatability.
+  \item \emph{Non-Markovian process tensors and retained-bath memory:} The quantum comb / process-tensor framework \cite{ChiribellaDArianoPerinotti2009,Pollock2018,MilzModi2021} separates single-use channel dynamics from multi-time environmental memory (cf.\ Pechukas \cite{Pechukas1994} and the classicality characterization of Milz \emph{et al.}\ \cite{Milz2020PRX}). We exhibit explicit finite-dimensional dilations demonstrating two-way separation between fresh-bath and retained-bath relative-CPL defects, and establish both Markov-conditioned recovery and a memory-conditioned comb full-rank obstruction.
+  \item \emph{Supersymmetric matrix quantum mechanics and gauge dependence:} In BFSS \cite{BFSS1997}, IKKT \cite{IKKT1997}, and BMN \cite{BMN2002} matrix models (reviewed in \cite{Taylor2001}; supergravity scales in Itzhaki \emph{et al.}\ \cite{Itzhaki1998}; polarized IKKT in \cite{HartnollLiu2025,HartnollLiu2025SciPost}; recent $SU(2)$ BFSS variational ground states in Michel, Scheinpflug, and Yin \cite{Michel2026}), bosonic and fermionic open-string zero-point energies cancel on mutually BPS backgrounds, giving asymptotically free probes with velocity-dependent one-loop scattering ($-\frac{3}{4}v^2/r^3$ in $D=3$, $-\frac{1}{2}v^2/r^3$ in $D=5$, $-\frac{15}{16}v^4/r^7$ in $D=9$ \cite{DouglasKabatPouliotShenker1997,LifschytzMathur1997,Harvey1997,DiaconescuEntin1997,BeckerBeckerPolchinskiTseytlin1997,Kraus1997}). Off-diagonal Hessians and tachyons were studied in \cite{KabatLifschytz1998,BerensteinTrancanelli2011,BerensteinDzienkowski2012}, Born--Oppenheimer zero-mode dynamics in \cite{Smilga2002}, single-color fermionic ground-state projectors and Berry holonomy in Pedder, Sonner, and Tong \cite{PedderSonnerTong2008}, BMN fuzzy-sphere spectra in \cite{DasguptaSheikhJabbariVanRaamsdonk2002}, off-shell gauge dependence in DeWitt \cite{DeWitt1967} and Nielsen \cite{Nielsen1975}, and matrix target-space entanglement in \cite{DasBulkMatrix2020,DasGaugeTarget2020,Sugishita2021,FrenkelHartnoll2022,FrenkelHartnoll2023,GautamMatrixEnt2023}.
+\end{enumerate}
+
+\subsection{Architecture, Upfront Scope Bridge, and Continuity}
+\label{sec:continuity}
+
+This manuscript is organized with the operational measurement theory first as its mathematical core, followed by fixed-background supersymmetric matrix-model realizations and controlled numerical benchmarks (all definitions, theorems, and proofs are self-contained relative to the unrefereed companion preprints \cite{Soga2026OSTQD,Soga2026OSTQDSK,Soga2026OSTQDLayer2,Soga2026OSTQDMatrixGauss,Soga2026OSTQDMatrixQRF}):
+\begin{itemize}
+  \item \textbf{Core Operational Theory --- Pillar~B (Sections~\ref{sec:forward-rcpl}--\ref{sec:process-comb}):} Forward relative approximate repeatability / CPL localization and $\bbC^3$ cross-branch flooding (Theorem~\ref{thm:forward-rcpl}); bidirectional Schatten-$1$ compression rigidity, the full-rank obstruction, the $1\le d\le M$ additive obstruction $\delta_F+\delta_B\ge 1$ (tight at $d=M\ge 2$) versus continuous rank-$2$ $d=M+1$ families, discontinuity at projective L\"uders updates versus continuous floor-restricted defects, and floor-protected rigidity (Theorem~\ref{thm:bidir-rcpl}); and two-way process-tensor comb separation, Markov-conditioned recovery, and memory-conditioned comb full-rank obstruction (Proposition~\ref{prop:process-comb}).
+  \item \textbf{Fixed-Background Matrix-Model Realizations --- Pillar~A (Sections~\ref{sec:ward-eom}--\ref{sec:fermion-tilt}):} Explicit Hamiltonian realization of the Nielsen/DeWitt off-shell Ward--EOM relation for Gauss kinetic metric $K_c$ and Hessian $V_c^{\mathrm{tot}}$ (for massless SYM and $SO(6)$-axis BMN), BMN $SO(6)/SO(3)$ fermion-gap dichotomy, and Sylvester tachyon invariance (Theorem~\ref{thm:ward-eom}); and zero-force BPS multi-color background D0-brane cluster bare-reference overlap, centered global $SO(D)$ frame non-removability, exterior crossovers, dimension-dependent canonical 't~Hooft thresholds, and real-time $N_{\mathrm{BH}}=2, D=2$ infall dictionary diagnostics (Theorem~\ref{thm:fermion-tilt}).
+  \item \textbf{Operational--Matrix Bridge and Controlled Benchmarks --- Pillar~A$\times$B (Section~\ref{sec:clifford-gauss}):} Operator-level parity-superselection-consistent probe--cluster cross-bilinears $C_{\alpha\beta}^{\mathrm{op}}$ on $\Cl_4^{\mathrm{probe}}\hat{\otimes}\Cl_4^{\mathrm{cluster}}$ with non-real breaking and commuting controls (Proposition~\ref{prop:clifford-gauss}); a basis-invariant perturbative gap-to-rigidity scaling proposition (Proposition~\ref{prop:perturbative-bridge}) explaining how parametric comb/fresh ratio growth $\Delta^2 t^2$ follows from a ground-manifold selection rule plus accessible excited-manifold coupling; and four reduced fixed-background gauged SYM benchmarks compared against a 20-seed selection-rule-matched random control.
+\end{itemize}
+
+\emph{Upfront bridge between Pillar~B and the physical matrix benchmarks:} Every open-system benchmark evaluated at finite evolution time $t>0$ in Section~\ref{sec:clifford-gauss} has full-rank effects ($E_x > 0$; by contrast, trivial zero-coupling evolution $U=\1$ gives sharp $E_x=P_x$). Whenever effects are full-rank, Theorem~\ref{thm:bidir-rcpl}(b) \emph{obstructs} the uniform ($p_x \to 0$) bidirectional rigidity regime ($\delta_F + \delta_B < 1$). Pillar~B connects quantitatively to Section~\ref{sec:clifford-gauss} through two channels: (i)~\emph{floor-protected normalized rigidity} (Theorem~\ref{thm:bidir-rcpl}(e)), which restores continuous trace-norm bounds on bounded-probability inputs $p_x(\rho)\ge p_{\min}>0$ and is swept across Models~1--3 on a symmetric evolve--project--evolve readout using parity-superselection-consistent inputs \cite{Friis2016}; and (ii)~\emph{memory-conditioned comb diagnostics and perturbative gap scaling} (Propositions~\ref{prop:process-comb}(c) and~\ref{prop:perturbative-bridge}), which separate generic full-rank kinematics from selection-rule-induced excited-bath resonance. Relative to \cite{Soga2026OSTQDMatrixQRF} (which treated additive $\varepsilon$-RS rigidity and purely bosonic Matrix-QRF baths), the new contributions here are uniform normalized bidirectional rigidity, the $1\le d\le M$ additive obstruction, PVM discontinuity versus floor continuity, memory-conditioned comb bounds, the non-Abelian Ward--EOM / centered BPS Dirac-sea analyses, and the selection-rule-matched SYM benchmarks.
+
+Table~\ref{tab:abc} delineates adapted prior-art baselines (denoted \emph{Class~(A) baselines} below), new results~(B), and verification coverage~(C).
+
+\begin{table}[tbp]
+\centering
+\caption{Epistemological separation of adapted prior-art baselines (Class~(A)), new theorems and controlled benchmarks (Class~(B)), and verification coverage (Class~(C)).}
+\label{tab:abc}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.85cm}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{6.05cm}>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+\textbf{Section / Result} & \textbf{(A) Prior Art / Baselines} & \textbf{(B) New Results in This Paper} & \textbf{(C) Verification} \\
+\midrule
+\S\ref{sec:forward-rcpl}--\ref{sec:bidir-rcpl} (Thms~\ref{thm:forward-rcpl}--\ref{thm:bidir-rcpl}) & Repeatability \& non-disturbance \cite{DaviesLewis1970,Ozawa1984,BuscemiDArianoPerinotti2004,BuschLahtiPellonpaaYlinen2016,HeinosaariWolf2010,CarmeliHeinonenToigo2007,HaapasaloHeinosaariKuramochi2016,Mohammady2021}; gentle measurement \cite{Winter1999}; orthogonalization \cite{delaSalle2022}; Petz retrodiction \cite{BuscemiScarani2021,Kuang2026}; additive $\varepsilon$-RS \cite{Soga2026OSTQDMatrixQRF}. & Uniform forward localization + $\bbC^3$ flooding; literal Schatten-$1$ bidirectional rigidity ($2\sqrt{2\delta_F}$ saturation); $1\le d\le M$ additive obstruction $\delta_F+\delta_B\ge 1$ (tight at $d=M\ge 2$) vs.\ $d=M+1$; PVM discontinuity vs.\ continuous $\delta_{F,\mathrm{reg}}(p_{\min})$ \& floor-protected rigidity. & Lean \code{SpectralTraceNorm}, \code{ForwardRelativeCPL}, \code{BidirectionalRigidity}; Python S3--S4 (12-case Loewner suite, floor boundary regressions, 4,000 trials). \\
+\addlinespace[2.5pt]
+\S\ref{sec:process-comb} (Prop.~\ref{prop:process-comb}) & Quantum combs \& Markov condition \cite{ChiribellaDArianoPerinotti2009,Pollock2018,MilzModi2021}; classicality \cite{Milz2020PRX}; initial correlations \cite{Pechukas1994}. & Explicit $10\times 10$ $U_{\mathrm{dep}}$ and $4\times 4$ $U_{\mathrm{backflow}}$ two-way separation; symmetric Markov recovery; memory-conditioned comb full-rank obstruction. & Lean \code{ProcessTensorComb} ($\bbZ[\sqrt{2}]$ dilations + scalar memory core); Python S5 (incl.\ mixed-bath regression). \\
+\addlinespace[2.5pt]
+\S\ref{sec:ward-eom} (Thm~\ref{thm:ward-eom}) & Off-shell gauge dependence \cite{DeWitt1967,Nielsen1975}; BFG Hessian \cite{KabatLifschytz1998}; BMN spheres \& tachyons \cite{BMN2002,DasguptaSheikhJabbariVanRaamsdonk2002,BerensteinTrancanelli2011}; 1-loop scattering \cite{DouglasKabatPouliotShenker1997,BeckerBeckerPolchinskiTseytlin1997}. & Index-explicit Hamiltonian Ward--EOM identity $K_c V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}} + r^{-2}\cA^\dagger E_{\mathrm{op}}$ (massless SYM \& $SO(6)$ BMN); on-shell restoration vs.\ commuting off-shell witness; YM Frobenius trace sign; BMN $SO(6)/SO(3)$ gap dichotomy; Sylvester tachyon invariance. & Lean \code{WardEOMIdentity} (given Eq.~\eqref{eq:ward-eom-pre}); Python S1 (full polarization Hessians, Yoshida, Schwinger). \\
+\addlinespace[2.5pt]
+\S\ref{sec:fermion-tilt} (Thm~\ref{thm:fermion-tilt}) & Single-color D0 projector \cite{PedderSonnerTong2008}; Anderson analogy \cite{Anderson1967}; SYM Born--Oppenheimer \cite{Smilga2002}; canonical 't~Hooft coupling \cite{Itzhaki1998}; bosonic squeezing \cite{Soga2026OSTQDMatrixQRF}. & Multi-color centered ($\Tr A^a=0$) global $SO(D)$ frame non-removability (AM--GM); real/complex crossovers $Z_*^{(\mathbb{R})}, Z_*^{(\mathbb{C})}=9+4\sqrt{5}$; dimension-dependent 't~Hooft thresholds ($D\in\{2,3,5,9\}$); $N_{\mathrm{BH}}=2, D=2$ infall dictionary audit. & Lean \code{FermionicDiracTilt} (full real root iff, complex equality, AM--GM, scaling); Python S2 ($N_{\mathrm{BH}}\le 8192$, Krylov PDE). \\
+\addlinespace[2.5pt]
+\S\ref{sec:clifford-gauss} (Props~\ref{prop:clifford-gauss}--\ref{prop:perturbative-bridge}) & Matrix subalgebras \cite{DasGaugeTarget2020,Sugishita2021}; Schrieffer--Wolff \cite{BravyiDiVincenzoLoss2011}; fermion superselection \cite{Friis2016}; $SU(2)$ BFSS \cite{Michel2026}; bosonic bath \cite{Soga2026OSTQDMatrixQRF}. & Single-color $\Cl_4\hat{\otimes}\Cl_4$ operator cross-bilinear ($S(\Pi)=0\iff\Pi^\top=\Pi$) vs.\ multi-color spin partial transpose \& 2-color Fock witness; uniformly bounded perturbative bridge (Prop.~\ref{prop:perturbative-bridge}); Models~1--4 (gauge-neutral Mod.~4, parity-SS EPE, matched-window S-lemma, 20-seed control). & Lean \code{Intrinsic\allowbreak Clifford\allowbreak Gauss} ($\bbZ[i]$ 16D composite); Python S6 (142,372 tracked Loewner calls, 4D/6D counterexamples). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Forward Relative Approximate Repeatability and Cross-Branch Flooding}
+\label{sec:forward-rcpl}
+
+Consider a finite-dimensional selective quantum instrument $\cI = \{\cI_x\}_{x=1}^M$ on $M_d(\bbC)$ unraveling a completely positive trace-preserving (CPTP) channel $\Phi = \sum_{x=1}^M \cI_x$, with completely positive branches $\cI_x(\rho) = \sum_{\gamma=1}^{r} K_{x,\gamma}\rho K_{x,\gamma}^\dagger$, Heisenberg duals $\cI_x^\dagger(A) = \sum_\gamma K_{x,\gamma}^\dagger A K_{x,\gamma}$, and POVM effects $E_x = \cI_x^\dagger(\1) \ge 0$ obeying $\sum_{x=1}^M E_x = \1$ \cite{DaviesLewis1970,Ozawa1984,Watrous2018}. For any input state $\rho \ge 0$ with branch probability $p_x(\rho) := \Tr[\cI_x(\rho)] = \Tr(E_x\rho) > 0$, let $\hat\sigma_x(\rho) := \cI_x(\rho)/p_x(\rho)$ denote the normalized post-measurement state.
+
+In \cite{Soga2026OSTQDMatrixQRF}, additive immediate-reapplication consistency ($\normDia{\cI_y\circ\cI_x}\le\varepsilon$ for $x\neq y$) yielded an unnormalized trace-norm bound scaling as $\sqrt{\varepsilon}$, which becomes vacuous for normalized post-measurement states whenever $p_x(\rho)\ll\varepsilon$. To govern rare branches uniformly as $p_x(\rho)\to 0$, we use a discrete, single-outcome, closed-inequality version of the all-input relative approximate-repeatability condition formulated by Carmeli, Heinonen, and Toigo \cite{CarmeliHeinonenToigo2007} (Definition~7(ii), Eq.~(9), which treats enlarged outcome sets $X_\varepsilon$ and strict inequalities, citing earlier ideas therein; see also \cite{BuschLahtiPellonpaaYlinen2016,HeinosaariWolf2010,HaapasaloHeinosaariKuramochi2016}), which in the present operator-ordered notation we call \emph{forward relative $\delta_F$-CPL}:
+\begin{equation}
+  \cI_x^\dagger(\1 - E_x) \;\le\; \delta_F^{(x)}\,E_x \qquad (\forall x\in\{1,\dots,M\}),
+  \qquad \delta_F := \max_x \delta_F^{(x)}.
+  \label{eq:fwd-rcpl}
+\end{equation}
+Equivalently, $\Tr[\cI_x(\rho)(\1-E_x)] / \Tr[\cI_x(\rho)] \le \delta_F^{(x)} \le \delta_F$ for every input $\rho$ with $p_x(\rho) > 0$: conditional on outcome~$x$, the probability of observing $y\neq x$ upon immediate reapplication of $\cI$ never exceeds $\delta_F$. Let $P_x^{(\tau)} := \1_{(\tau, 1]}(E_x)$ denote the spectral indicator projector of $E_x$ above threshold $\tau\in[0,1)$, and define the compressed unselective branch $\phi_x(\rho) := P_x^{(\tau)}\Phi(\rho)P_x^{(\tau)}$ with normalized state $\hat\phi_x(\rho) := \phi_x(\rho)/q_x(\rho)$ when $q_x(\rho) := \Tr[\phi_x(\rho)] > 0$. Measuring $\normTr{\hat\sigma_x(\rho) - \hat\phi_x(\rho)}$ tests whether an observer accessing only the unselective marginal $\Phi(\rho)$ can reconstruct the selective branch~$x$ via a projective readout onto $P_x^{(\tau)}$.
+
+\begin{theorem}[Forward Relative-CPL Dichotomy: Uniform Localization vs.\ Cross-Branch Flooding]
+\label{thm:forward-rcpl}
+Let $\cI = \{\cI_x\}_{x=1}^M$ be a finite-dimensional CP instrument on $M_d(\bbC)$ with nonzero effects $E_x$ ($\sum_x E_x = \1$) satisfying forward relative $\delta_F$-CPL~\eqref{eq:fwd-rcpl} with $\delta_F \ge 0$. Then:
+\begin{enumerate}
+  \item[\textup{(a)}] \emph{Uniform normalized localization (all $p_x > 0$):} For every $x$, every $\tau\in[0,1)$, and every PSD input $\rho$ with $p_x(\rho) > 0$,
+  \begin{equation}
+    \normTr{\hat\sigma_x(\rho) - P_x^{(\tau)}\hat\sigma_x(\rho) P_x^{(\tau)}} \;\le\; 2\sqrt{\frac{\delta_F}{1 - \tau}}.
+    \label{eq:fwd-loc}
+  \end{equation}
+  \item[\textup{(b)}] \emph{Dimension lower bound ($M > d$):} Every $M$-outcome instrument on $\bbC^d$ obeys $\delta_F \ge 1 - d/M$, saturated identically at $\delta_F = 1/3$ by the $d=2, M=3$ symmetric trine POVM with rank-$1$ L\"uders updates.
+  \item[\textup{(c)}] \emph{Rank-$1$ replacer floor:} Any constant-output replacer $\cI_x(\rho) = \Tr(E_x\rho)\,|\psi\rangle\langle\psi|$ ($\sum_x E_x=\1$) obeys $\delta_F \ge 1 - 1/M$ independently of the weights $\langle\psi, E_x\psi\rangle$.
+  \item[\textup{(d)}] \emph{Cross-branch flooding no-go ($\bbC^3$ witness):} Forward relative $\delta_F$-CPL alone does not control $\normTr{\hat\sigma_x(\rho) - \hat\phi_x(\rho)}$ on rare branches. For every $\varepsilon\in(0, 1/2)$, there exists a $2$-outcome CP instrument on $\bbC^3$ obeying~\eqref{eq:fwd-rcpl} with $\delta_F = \frac{\varepsilon}{2} + \cO(\varepsilon^2) \le \varepsilon$ (and $\tau=\frac{1}{2}$) and a pure state $\rho = |2\rangle\langle 2|$ with rare-branch probability $p_0(\rho) = \varepsilon^2/4 > 0$ such that
+  \begin{equation}
+    \frac{1}{p_0(\rho)}\normTr{\cI_0(\rho) - P_0^{(1/2)}\Phi(\rho)P_0^{(1/2)}} \;=\; \frac{2}{\varepsilon} \;\xrightarrow[\varepsilon\to 0]{}\; +\infty, \qquad
+    \normTr{\hat\sigma_0(\rho) - \hat\phi_0(\rho)} \;=\; \frac{4}{2 + \varepsilon} \;\xrightarrow[\varepsilon\to 0]{}\; 2.
+    \label{eq:flooding-nogo}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By spectral decomposition of $E_x$ (\code{SpectralTraceNorm.lean}), $(1-\tau)(\1 - P_x^{(\tau)}) \le \1 - E_x$. Monotonicity of $\cI_x^\dagger$ and~\eqref{eq:fwd-rcpl} yield $\Tr[\hat\sigma_x(\rho)(\1 - P_x^{(\tau)})] \le \delta_F/(1-\tau)$, and the multi-Kraus gentle measurement lemma in literal Schatten-$1$ norm ($\normTr{\sigma - P\sigma P} \le 2\sqrt{\Tr(\sigma)\Tr((\1-P)\sigma)}$, proved via the unitary Hermitian sign operator $\mathrm{sgn}(H)$ and Hilbert--Schmidt Cauchy--Schwarz) gives~\eqref{eq:fwd-loc}. For~(b), $\cI_x^\dagger(E_x)\ge(1-\delta_F)E_x$ implies $\normOp{E_x}\ge 1-\delta_F$, hence $\Tr(E_x) \ge 1-\delta_F$; summing over $x=1,\dots,M$ yields $M(1-\delta_F) \le d$. For the symmetric trine POVM $E_x = \frac{2}{3}|\psi_x\rangle\langle\psi_x|$ on $\bbC^2$ ($|\langle\psi_x|\psi_y\rangle|^2 = 1/4$ for $x\neq y$) with L\"uders Kraus $K_x = \sqrt{2/3}|\psi_x\rangle\langle\psi_x|$, $\cI_x^\dagger(\1-E_x) = \frac{1}{3}E_x$, saturating $\delta_F = 1/3$. Part~(c) sums $\langle\psi,(\1-E_x)\psi\rangle \le \delta_F$ over $x$ using $\sum_x E_x = \1$. For~(d), set $\alpha = \varepsilon^2/4$ and $\beta = \varepsilon/2$ on $\bbC^3$ with $K_{0,1}=|0\rangle\langle 0|+|1\rangle\langle 1|$, $K_{0,2}=(\varepsilon/2)\,|0\rangle\langle 2|$, $K_{1,1}=\sqrt{1-\alpha-\beta}\,|2\rangle\langle 2|$, and $K_{1,2}=\sqrt{\varepsilon/2}\,|1\rangle\langle 2|$ ($E_0 = \mathrm{diag}(1,1,\alpha)$, $E_1 = \mathrm{diag}(0,0,1-\alpha)$, $P_0^{(1/2)} = |0\rangle\langle 0|+|1\rangle\langle 1|$). Then $\cI_0^\dagger(\1-E_0) = 0$ and $\cI_1^\dagger(\1-E_1) = [(1-\alpha-\beta)\alpha + \beta]|2\rangle\langle 2| = \frac{\varepsilon/2 + \varepsilon^2/4 - \varepsilon^3/8 - \varepsilon^4/16}{1 - \varepsilon^2/4} E_1$, so $\delta_F = \frac{\varepsilon}{2} + \cO(\varepsilon^2) \le \varepsilon$ on $(0, 1/2)$. On $\rho = |2\rangle\langle 2|$, branch~$0$ yields $\alpha|0\rangle\langle 0|$ while branch~$1$ floods $|1\rangle\in\mathrm{ran}(P_0^{(1/2)})$ with weight $\beta$, giving unnormalized relative error $\beta/\alpha = 2/\varepsilon$ and literal trace distance $2\beta/(\alpha+\beta) = 4/(2+\varepsilon)$. Parts~(a)--(d) are formalized in \code{ForwardRelativeCPL.lean} and audited in Module~S3 (500 random trials, 0 violations, max ratio $0.625$; at $\varepsilon=10^{-4}$, $\delta_F = 5.00\times 10^{-5}$, $p_0 = 2.5\times 10^{-9}$, relative error $20{,}000$, normalized distance $1.9999$).
+\end{proof}
+
+\section{Bidirectional Relative-CPL Rigidity, Additive \texorpdfstring{$d \le M$}{d <= M} Obstruction, and Continuity Under Probability Floors}
+\label{sec:bidir-rcpl}
+
+\subsection{Backward Relative-CPL, Uniform Rigidity, and Additive \texorpdfstring{$d \le M$}{d <= M} Obstruction}
+\label{sec:bidir-theorem}
+
+Theorem~\ref{thm:forward-rcpl}(d) pinpoints the mechanism of rare-branch flooding: forward relative CPL stops $\cI_x$ from leaving $P_x^{(\tau)}$, but does not prevent foreign branches $y\neq x$ from dumping weight into $P_x^{(\tau)}$. To prevent foreign branches from impersonating outcome~$x$ at the second readout uniformly across all inputs, we impose \emph{backward relative $\delta_B$-CPL}:
+\begin{equation}
+  \sum_{y\neq x} \cI_y^\dagger(E_x) \;\le\; \delta_B\,E_x \qquad (\forall x\in\{1,\dots,M\}).
+  \label{eq:bwd-rcpl}
+\end{equation}
+Unlike Bayesian quantum retrodiction via the prior-dependent Petz recovery map \cite{BuscemiScarani2021,AwBuscemiScarani2021,ParzygnatBuscemi2023} or prior-dependent POVM objectivity \cite{Kuang2026}, Eq.~\eqref{eq:bwd-rcpl} is completely \emph{prior-free}: it bounds the worst-case likelihood ratio of observing $(y\neq x, x)$ relative to observing~$x$ at step~$1$, and governs the \emph{prior-free worst-case backward likelihood-ratio error}
+\begin{equation}
+  \eta_B(\cI) \;:=\; \max_{x}\sup_{\rho:\,\Tr[\Phi^\dagger(E_x)\rho]>0}
+  \frac{\sum_{y\neq x}\Tr[\cI_y^\dagger(E_x)\rho]}{\sum_{y=1}^M \Tr[\cI_y^\dagger(E_x)\rho]}.
+  \label{eq:eta-B-def}
+\end{equation}
+Combining~\eqref{eq:fwd-rcpl} and~\eqref{eq:bwd-rcpl} establishes both uniform normalized compression rigidity and the additive obstruction $\delta_F + \delta_B \ge 1$ for every instrument having any subunit-norm effect---and hence for every non-projective instrument with $1 \le d \le M$.
+
+\begin{theorem}[Bidirectional Relative-CPL Rigidity, Additive $d \le M$ Obstruction, and Floor Continuity]
+\label{thm:bidir-rcpl}
+Let $\cI = \{\cI_x\}_{x=1}^M$ be a CP instrument on $M_d(\bbC)$ with nonzero effects $E_x$ ($\sum_x E_x = \1$) satisfying forward ($\delta_F\ge 0$) and backward ($\delta_B\ge 0$) relative CPL~\eqref{eq:fwd-rcpl} and~\eqref{eq:bwd-rcpl}. For $\tau\in(0,1)$, set $P_x^{(\tau)} = \1_{(\tau,1]}(E_x)$, $\sigma_x(\rho)=\cI_x(\rho)$, $\phi_x(\rho) = P_x^{(\tau)}\Phi(\rho)P_x^{(\tau)}$, $p_x(\rho)=\Tr\sigma_x(\rho)$, and $q_x(\rho)=\Tr\phi_x(\rho)$. Then:
+\begin{enumerate}
+  \item[\textup{(a)}] \emph{Uniform normalized bidirectional rigidity (all $p_x, q_x > 0$):} For every $x$, $\tau\in(0,1)$, and PSD input $\rho$ with $p_x(\rho), q_x(\rho) > 0$,
+  \begin{align}
+    \frac{1}{p_x(\rho)}\normTr{\sigma_x(\rho) - \phi_x(\rho)} &\;\le\; 2\sqrt{\frac{\delta_F}{1 - \tau}} + \frac{\delta_B}{\tau},
+    \label{eq:bidir-unnorm}\\
+    \normTr{\hat\sigma_x(\rho) - \hat\phi_x(\rho)} &\;\le\; 2\sqrt{\frac{\delta_F}{1 - \tau}} + \frac{\delta_B}{\tau} + \max\!\left(\frac{\delta_F}{1 - \tau},\,\frac{\delta_B}{\tau}\right),
+    \label{eq:bidir-norm}
+  \end{align}
+  with leading square-root term $2\sqrt{2\delta_F}$ at $\tau=\frac{1}{2}$ saturated identically by a continuous $2$-outcome family on $\bbC^3$.
+  \item[\textup{(b)}] \emph{Full-rank effect obstruction:} If $M\ge 2$ and some effect $E_x$ has full rank ($\lambda := \lambda_{\min}(E_x) \in (0, 1)$, so $E_x \ge \lambda\1$), then
+  \begin{equation}
+    \lambda \;\le\; \delta_F, \qquad 1 - \lambda \;\le\; \delta_B, \qquad \delta_F + \delta_B \;\ge\; 1, \qquad
+    \eta_B(\cI) \;\ge\; \frac{1 - \lambda}{2 - \lambda},
+    \label{eq:full-rank-obs}
+  \end{equation}
+  and whenever $\delta_F < 1$, also $\eta_B(\cI) \ge (1-\delta_F)/(2-\delta_F)$.
+  \item[\textup{(c)}] \emph{Norm-subunit obstruction and $1 \le d \le M$ additive obstruction:}
+  \begin{itemize}
+    \item If \emph{any} nonzero effect $E_{x_1}$ has operator norm $\mu := \normOp{E_{x_1}} \in (0, 1)$ (i.e., $E_{x_1}$ has no eigenvalue~$1$), then necessarily
+    \begin{equation}
+      1 - \mu \;\le\; \delta_F, \qquad \mu \;\le\; \delta_B, \qquad \delta_F + \delta_B \;\ge\; 1.
+      \label{eq:norm-subunit-obs}
+    \end{equation}
+    \item Consequently, for every finite-dimensional $M$-outcome instrument on $\bbC^d$ with $1 \le d \le M$ that is \emph{not} a sharp rank-$1$ PVM (automatic whenever $d < M$), some effect has $\normOp{E_{x_1}} < 1$, and unconditionally
+    \begin{equation}
+      \delta_F + \delta_B \;\ge\; 1.
+      \label{eq:exact-d-le-M}
+    \end{equation}
+    As a common lower bound over $1 \le d \le M$, the constant~$1$ is tight across every $d = M \ge 2$: for any $\lambda \in (0, 1)$, the non-PVM $M$-outcome instrument $E_0 = |0\rangle\langle 0| + \lambda|1\rangle\langle 1|$, $E_1 = (1-\lambda)|1\rangle\langle 1|$, $E_x = |x\rangle\langle x|$ ($x\ge 2$) with Kraus operators $K_{0,0}=|0\rangle\langle 0|$, $K_{0,1}=\sqrt{\lambda}|0\rangle\langle 1|$, $K_{1,0}=\sqrt{1-\lambda}|1\rangle\langle 1|$, $K_{x,0}=|x\rangle\langle x|$ achieves $\delta_F = \lambda$, $\delta_B = 1 - \lambda$, and $\delta_F + \delta_B = 1$ identically. (For fixed $d < M$, the minimal sum can be strictly larger; e.g., at $d=1$, scalar effects $E_x = w_x > 0$ give $\delta_F = \delta_B = 1 - \min_x w_x$ and minimal sum $2(1 - 1/M)$.)
+  \end{itemize}
+  \item[\textup{(d)}] \emph{Lifting at $d = M+1$:} For every $M\ge 2$, the continuous non-PVM rank-$2$ family on $\bbC^{M+1}$ defined by $K_{x,0} = |x\rangle\langle x|$ and $K_{x,1} = \frac{1}{\sqrt{M}}(\cos\theta\,|x\rangle + \sin\theta\,|M\rangle)\langle M|$ ($x=0,\dots,M-1$, $E_x = |x\rangle\langle x| + \frac{1}{M}|M\rangle\langle M|$, $\theta\in[0,\pi/2)$) satisfies $\delta_F(\theta) = \delta_B(\theta) = \frac{M-1}{M}\sin^2\theta \to 0$ (and $\delta_F = \delta_B = 0$ at $\theta = 0$; whereas pure single-Kraus repeatable instruments require distinct structural conditions \cite{BuscemiDArianoPerinotti2004}, this multi-Kraus family uses two Kraus operators per outcome).
+  \item[\textup{(e)}] \emph{Floor-protected normalized rigidity for full-rank channels:} If $\cI$ obeys additive bounds $\cI_x^\dagger(\1-E_x)\le \varepsilon_F\1$ and $\sum_{y\neq x}\cI_y^\dagger(E_x)\le\varepsilon_B\1$, then restricting to normalized states ($\rho\ge 0, \Tr\rho = 1$) with probability floor $p_x(\rho)\ge p_{\min}>0$ and $q_x(\rho) > 0$ (guaranteed when $\varepsilon_F/[(1-\tau)p_{\min}] < 1$) restores~\eqref{eq:bidir-norm} with $\alpha = \varepsilon_F/[(1-\tau)p_{\min}]$ and $\beta = \varepsilon_B/(\tau p_{\min})$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Parts~(a)--(c),~(e), and the $M=2$ case of~(d) (\code{c3SatKraus}) are verified in \code{Bidirectional\allowbreak Rigidity.lean} (23 declarations).
+For~(a), $\phi_x = P_x^{(\tau)}\sigma_x P_x^{(\tau)} + C$ where $C = \sum_{y\neq x} P_x^{(\tau)}\sigma_y P_x^{(\tau)} \ge 0$ satisfies $\Tr(C) \le \tau^{-1}\sum_{y\neq x}\Tr[\cI_y^\dagger(E_x)\rho] \le (\delta_B/\tau)p_x$ via $\tau P_x^{(\tau)}\le E_x$. Combining $\normTr{\sigma_x - \phi_x} \le \normTr{\sigma_x - P_x^{(\tau)}\sigma_x P_x^{(\tau)}} + \Tr(C)$ with Theorem~\ref{thm:forward-rcpl}(a) yields~\eqref{eq:bidir-unnorm}. Since $|q_x - p_x|/p_x \le \max(\delta_F/(1-\tau), \delta_B/\tau)$, the elementary inequality $\normTr{A/\Tr A - B/\Tr B} \le (\normTr{A-B} + |\Tr B - \Tr A|)/\Tr A$ for $A,B\ge 0$ produces~\eqref{eq:bidir-norm}.
+
+For~(b), pick $y\neq x$ and $\rho_y$ with $\Tr(E_y\rho_y)>0$; then $\lambda E_y \le \cI_y^\dagger(E_x) \le \cI_y^\dagger(\1-E_y) \le \delta_F E_y$ yields $\lambda \le \delta_F$. Conversely, $\sum_{z\neq x}\cI_z^\dagger(E_x) \ge \lambda(\1-E_x)$ evaluated on a unit $\lambda$-eigenvector $u$ of $E_x$ gives $\lambda(1-\lambda) \le \delta_B\lambda$, hence $1-\lambda \le \delta_B$, and $\langle u, \cI_x^\dagger(E_x)u\rangle \le \lambda$ yields $\eta_B \ge (1-\lambda)/(2-\lambda)$.
+
+For~(c), we give the complete six-line proof of~\eqref{eq:norm-subunit-obs}--\eqref{eq:exact-d-le-M} (\code{norm\_subunit\_effect\_obstruction} and \code{exact\_d\_le\_M\_additive\_collapse}). Suppose some nonzero effect $E_{x_1}$ has operator norm $\mu := \normOp{E_{x_1}} \in (0, 1)$, attained on a unit eigenvector $u$ ($E_{x_1} u = \mu u$). Then $(1-\mu)\1 \le \1 - E_{x_1}$; applying $\cI_{x_1}^\dagger$ yields
+\[
+  (1-\mu)\,E_{x_1} \;\le\; \cI_{x_1}^\dagger(\1 - E_{x_1}) \;\le\; \delta_F\,E_{x_1},
+\]
+so evaluating at $u$ ($\mu > 0$) gives $1 - \mu \le \delta_F$. For the backward bound, summing $\cI_{x_1}^\dagger(E_y) \le \sum_{z\neq y}\cI_z^\dagger(E_y) \le \delta_B E_y$ over all $y \neq x_1$ gives $\cI_{x_1}^\dagger(\1 - E_{x_1}) \le \delta_B(\1 - E_{x_1})$. Combining with $(1-\mu)E_{x_1} \le \cI_{x_1}^\dagger(\1-E_{x_1})$ and evaluating at $u$ yields $(1-\mu)\mu \le \delta_B(1-\mu)$; dividing by $1-\mu > 0$ gives $\mu \le \delta_B$, and adding establishes $\delta_F + \delta_B \ge 1$. Now assume $1 \le d \le M$ and that $\{E_x\}$ is not a PVM. If instead every $E_x$ attained eigenvalue~$1$ on some unit vector $v_x\in\bbC^d$, then for every $y\neq x$, $0 \le \langle v_x, E_y v_x\rangle \le \langle v_x, (\1 - E_x) v_x\rangle = 0$ forces $E_y v_x = 0$, hence $\langle v_x, v_y\rangle = \langle v_x, E_y v_y\rangle = \langle E_y v_x, v_y\rangle = 0$. The $d\times M$ matrix $W$ with columns $\{v_x\}$ therefore satisfies $W^\dagger W = \1_M$, so the projector $P = W W^\dagger$ obeys $\normF{\1_d - P}^2 = \Tr(\1_d - P) = d - M \le 0$, forcing $d = M$ and $W W^\dagger = \1_d$. Since $E_x v_y = \delta_{xy} v_y$, $E_x = |v_x\rangle\langle v_x|$ is a sharp rank-$1$ PVM for every $x$, contradiction. Thus at least one $E_{x_1}$ has $\normOp{E_{x_1}} < 1$, proving $\delta_F + \delta_B \ge 1$. Direct substitution on the $d=M$ saturation family gives $\cI_0^\dagger(\1-E_0)=0$, $\cI_1^\dagger(\1-E_1)=\lambda E_1$, $\cI_1^\dagger(E_0)=(1-\lambda)\lambda|1\rangle\langle 1|\le(1-\lambda)E_0$, and all other cross terms zero, hence $\delta_F=\lambda$, $\delta_B=1-\lambda$.
+
+For~(d), $K_{x,0}^\dagger K_{x,0} + K_{x,1}^\dagger K_{x,1} = |x\rangle\langle x| + \frac{1}{M}|M\rangle\langle M|$ gives $\cI_x^\dagger(\1-E_x) = \sum_{y\neq x}\cI_y^\dagger(E_x) = \frac{M-1}{M^2}\sin^2\theta\,|M\rangle\langle M|$, hence $\delta_F=\delta_B=\frac{M-1}{M}\sin^2\theta$; at $M=2$ on $\rho=|2\rangle\langle 2|$, $\normTr{\hat\sigma_0-\hat\phi_0} = 2\sin\theta = 2\sqrt{2\delta_F}$. Part~(e) substitutes $\varepsilon_F/p_{\min}$ and $\varepsilon_B/p_{\min}$ into~(a).
+\end{proof}
+
+Theorem~\ref{thm:bidir-rcpl}(c) admits a clear conceptual reading in quantum measurement theory: Davies--Lewis, Ozawa, and Busch--Lahti--Pellonp\"a\"a--Ylinen \cite{DaviesLewis1970,Ozawa1984,BuschLahtiPellonpaaYlinen2016} established that a strictly repeatable instrument requires every nonzero effect to have $\normOp{E_x} = 1$, which for $d \le M$ forces a sharp rank-$1$ PVM. Equations~\eqref{eq:norm-subunit-obs}--\eqref{eq:exact-d-le-M} furnish the \emph{quantitative stability counterpart}: whenever any effect fails $\normOp{E_x}=1$, the sum of worst-case forward and backward relative defects cannot approach zero, remaining bounded below by~$1$ regardless of how small $\delta_F$ alone is made. (Note that the backward condition is strictly required: the $d=M$ saturation family achieves $\delta_F = \lambda \to 0$ while forcing $\delta_B = 1 - \lambda \to 1$.)
+
+\subsection{Discontinuity of Multiplicative Defects at PVMs vs.\ Floor-Restricted Continuity}
+\label{sec:pvm-discontinuity}
+
+A key structural feature of~\eqref{eq:fwd-rcpl} and~\eqref{eq:bwd-rcpl} must be stated explicitly so that Theorem~\ref{thm:bidir-rcpl}(b)--(c) is not misread as a physical impossibility of approximate measurement. Because $\delta_F$ and $\delta_B$ enforce \emph{multiplicative} control uniformly down to arbitrarily rare inputs $p_x(\rho)\to 0$, the functional $\cI \mapsto \delta_F(\cI) + \delta_B(\cI)$ is \emph{discontinuous at every non-trivial sharp PVM equipped with its L\"uders update} (by contrast, a PVM paired with a bit-flipping update already has $\delta_B = +\infty$; cf.\ Remark~\ref{rem:kuang}). Consider a sharp PVM $P_x = |x\rangle\langle x|$ on $\bbC^M$ ($d=M$) perturbed by infinitesimal depolarizing noise $E_x(\varepsilon) = (1-\varepsilon)P_x + \frac{\varepsilon}{M}\1_M$ with L\"uders Kraus operators $K_x = \sqrt{E_x(\varepsilon)}$ ($\varepsilon > 0$). At $\varepsilon = 0$, $\delta_F(0) = \delta_B(0) = 0$. For every $\varepsilon > 0$, however, $E_x(\varepsilon)$ is full-rank with $\lambda_{\min} = \varepsilon/M$, giving $\delta_F(\varepsilon) = \delta_B(\varepsilon) = 1 - \varepsilon/M \to 1$ as $\varepsilon \to 0^+$: the sum $\delta_F(\varepsilon) + \delta_B(\varepsilon) = 2 - 2\varepsilon/M$ jumps discontinuously from $0$ to $2$ under an arbitrarily small perturbation.
+
+By contrast, restricting the supremum to states satisfying a fixed probability floor $\langle v, E_x v\rangle \ge p_{\min} > 0$ defines the \emph{floor-regularized relative defect}
+\begin{equation}
+  \delta_{F,\mathrm{reg}}(p_{\min}) \;:=\; \max_x \sup_{\substack{\|v\|=1 \\ \langle v, E_x v\rangle \ge p_{\min}}} \frac{\langle v, \cI_x^\dagger(\1-E_x) v\rangle}{\langle v, E_x v\rangle}
+  \;\le\; \max_x \frac{\normOp{\cI_x^\dagger(\1-E_x)}}{p_{\min}},
+  \label{eq:floor-reg-def}
+\end{equation}
+which for any fixed $0 < p_{\min} < 1$ restores continuity at L\"uders PVMs (at $p_{\min}=1$ the feasible set becomes empty whenever $\varepsilon > 0$ lowers $\normOp{E_x(\varepsilon)} < 1$): for the depolarized PVM $E_x(\varepsilon)$, $\delta_{F,\mathrm{reg}}(\varepsilon; p_{\min}) = \cO(\varepsilon / p_{\min}) \to 0$ linearly as $\varepsilon \to 0^+$ (for $\varepsilon < \frac{M}{M-1}(1-p_{\min})$). Module~S4 verifies this contrast directly at $d=M=3$ via the doubly scale-normalized Hermitian S-lemma (Section~\ref{sec:sym-quadriad}, passing $s=10^{-13}$ rescaling, boundary $p_{\min}=\lambda_{\max}(E)$, and infeasible regressions): as $\varepsilon$ drops from $10^{-1}$ to $10^{-5}$, uniform $\delta_F(\varepsilon)+\delta_B(\varepsilon)$ climbs from $1.933$ to $1.999993$, whereas $\delta_{F,\mathrm{reg}}(\varepsilon; p_{\min}=0.1)$ falls linearly from $0.344$ to $3.67\times 10^{-5}$ (and at $p_{\min}=0.01$, from $0.334$ at $\varepsilon=10^{-2}$ to $3.37\times 10^{-4}$ at $\varepsilon=10^{-5}$). Accordingly, the full-rank obstruction of Theorem~\ref{thm:bidir-rcpl}(b) is a \emph{metric consequence of demanding uniform $p_x\to 0$ relative control}, whereas physical noisy measurements recover smooth operational stability under Theorem~\ref{thm:bidir-rcpl}(e).
+
+\begin{remark}[Relation to Prior-Dependent POVM Objectivity]
+\label{rem:kuang}
+Kuang \emph{et al.}\ \cite{Kuang2026} quantified measurement non-objectivity of a POVM relative to a faithful prior $\rho_0$ via unsharpness and Wigner--Yanase asymmetry, vanishing iff the POVM is sharp and commutes with $\rho_0$. Theorem~\ref{thm:bidir-rcpl} constrains a two-step state-updating instrument uniformly over all inputs, and neither notion implies the other: (i)~a sharp $\sigma_z$-PVM with L\"uders update has $\delta_F=\delta_B=0$ yet nonzero Wigner--Yanase asymmetry $I_{\mathrm{WY}}(\rho_0,\sigma_z)=0.2$ for $\rho_0=(\1+0.6\sigma_x)/2$; (ii)~the same $\sigma_z$-PVM with bit-flipping update $\cI_k(\rho)=\sigma_x P_k\rho P_k\sigma_x$ ($k\in\{0,1\}$) satisfies the sharp-commuting condition on $\rho_0=\1/2$ yet has $\delta_F=1,\delta_B=+\infty$; and (iii)~Theorem~\ref{thm:bidir-rcpl}(d) at $\theta=0$ is non-sharp yet exact-repeatable ($\delta_F=\delta_B=0$).
+\end{remark}
+
+Module~S4 checks Theorem~\ref{thm:bidir-rcpl} numerically (Figure~\ref{fig:bidir-comb}a--c): (i)~the $\bbC^3$ witness saturates $2\sqrt{2\delta_F}$ identically (ratio $1.0000$) across $\theta\in[0.02, 0.7]$ and stays flat ($0.1997 \le 0.2196$) across $p_0\in[10^{-6}, 0.5]$ ($\tau_{\mathrm{opt}}=0.075$ lowers the bound to $0.0684$ at $\delta_F=10^{-3}, \delta_B=10^{-4}$); (ii)~the exact $d=M$ saturation family achieves $|\delta_F-\lambda|, |\delta_B-(1-\lambda)| < 10^{-13}$ across $M\in\{2,\dots,6\}$ and $\lambda\in[10^{-6}, 10^{-1}]$; and (iii)~a supplementary 4,000-trial random check across $M\in\{2,3,4,5\}$ shows 0 violations of $\delta_F+\delta_B\ge 1$ ($\min(\delta_F+\delta_B)\in[1.001, 1.007]$), contrasted with the continuous $d=M+1$ curves approaching $(0,0)$.
+
+\section{Process-Tensor Comb Separation and Memory-Conditioned Bounds}
+\label{sec:process-comb}
+
+When an instrument arises microscopically from a system--environment unitary $U_{SE}$ on $\cH_S\otimes\cH_E$ with initial bath state $\rho_E$ and projective system readouts $\{P_x\}_{x=1}^M$, two distinct two-step consistency protocols exist \cite{ChiribellaDArianoPerinotti2009,Pollock2018,MilzModi2021}:
+\begin{enumerate}
+  \item \emph{Fresh-bath (Markovian) composition:} the environment resets to $\rho_E$ between steps, yielding $A_{x,y}^{\mathrm{fresh}} := \cI_x^\dagger(E_y)$ and relative defects $\delta_F^{\mathrm{fresh}}, \delta_B^{\mathrm{fresh}}$.
+  \item \emph{Retained-bath (process-tensor comb) composition:} the same environment evolves across both steps, yielding two-time Heisenberg operators
+  \begin{equation}
+    A_{x,y}^{\mathrm{comb}} \;:=\; \Tr_E\!\left[(\1_S\otimes\rho_E)\,U_{SE}^\dagger (P_x\otimes\1_E) U_{SE}^\dagger (P_y\otimes\1_E) U_{SE} (P_x\otimes\1_E) U_{SE}\right].
+    \label{eq:A-comb-def}
+  \end{equation}
+  By causality, summing over the second outcome recovers the single-step effect, $\sum_{y=1}^M A_{x,y}^{\mathrm{comb}} = E_x$, whereas summing over the first outcome gives the second-step marginal effect
+  \[
+    \sum_{y=1}^M A_{y,x}^{\mathrm{comb}}
+    \;=\; \Tr_E\!\left[(\1_S\otimes\rho_E)\,U_{SE}^\dagger\sum_{y=1}^M (P_y\otimes\1_E) U_{SE}^\dagger (P_x\otimes\1_E) U_{SE} (P_y\otimes\1_E) U_{SE}\right],
+  \]
+  which in general \emph{differs} from $E_x$ in a non-Markovian comb. We define $\delta_F^{\mathrm{comb}} := \max_x \inf\{\delta\ge 0 : \sum_{y\neq x} A_{x,y}^{\mathrm{comb}} \le \delta E_x\}$, $\delta_B^{\mathrm{comb}} := \max_x \inf\{\delta\ge 0 : \sum_{y\neq x} A_{y,x}^{\mathrm{comb}} \le \delta E_x\}$ (with $\inf\emptyset = +\infty$), and
+  \[
+    \eta_B^{\mathrm{comb}} \;:=\; \max_x \sup_{v:\,\langle v, \sum_y A_{y,x}^{\mathrm{comb}} v\rangle > 0} \frac{\langle v, \sum_{y\neq x} A_{y,x}^{\mathrm{comb}} v\rangle}{\langle v, \sum_y A_{y,x}^{\mathrm{comb}} v\rangle}.
+  \]
+\end{enumerate}
+
+\begin{proposition}[Two-Way Comb Separation, Markov Recovery, and Memory-Conditioned Obstruction]
+\label{prop:process-comb}
+For finite-dimensional dilations $(U_{SE}, \rho_E, \{P_x\})$:
+\begin{enumerate}
+  \item[\textup{(a)}] \emph{Two-way separation between fresh and comb CPL:}
+  \begin{itemize}
+    \item \emph{Depolarizing comb suppression ($U_{\mathrm{dep}}$ on $\bbC^2_S\otimes\bbC^5_E$, Appendix~\ref{app:udep}):} There exists an explicit real orthogonal $10\times 10$ unitary $U_{\mathrm{dep}}$ with $\rho_E = |0\rangle\langle 0|$ whose single-step marginal is complete depolarization $\Phi(\rho) = \frac{1}{2}\Tr(\rho)\1_2$ ($E_0 = E_1 = \frac{1}{2}\1_2$), giving $\delta_F^{\mathrm{fresh}} = \delta_B^{\mathrm{fresh}} = \frac{1}{2}$ while $\delta_F^{\mathrm{comb}} = \delta_B^{\mathrm{comb}} = \eta_B^{\mathrm{comb}} = 0$.
+    \item \emph{Coherent comb inversion ($U_{\mathrm{backflow}}$ on $\bbC^2_S\otimes\bbC^2_E$):} The $4\times 4$ permutation unitary $U_{\mathrm{backflow}}|k\rangle = |k+1\bmod 4\rangle$ with $\rho_E = |0\rangle\langle 0|$ realizes exact single-step projective measurement ($\delta_F^{\mathrm{fresh}} = \delta_B^{\mathrm{fresh}} = 0$) yet deterministic second-step outcome inversion ($\delta_F^{\mathrm{comb}} = 1$, $\delta_B^{\mathrm{comb}} = +\infty$, $\eta_B^{\mathrm{comb}} = 1$).
+  \end{itemize}
+  \item[\textup{(b)}] \emph{Symmetric forward and backward Markov-conditioned recovery:} Let $A^{\mathrm{fresh}}, A^{\mathrm{comb}}, E$ denote either the forward sum ($\sum_{y\neq x} A_{x,y}$) or the backward sum ($\sum_{y\neq x} A_{y,x}$) against $E = E_x$. Whenever $A^{\mathrm{comb}} \le \delta_{\mathrm{comb}} E$ and the relative bath-memory deviation obeys $|\langle v, (A^{\mathrm{comb}} - A^{\mathrm{fresh}}) v\rangle| \le \mu_{\mathrm{rel}}\langle v, E v\rangle$ for all $v\in\bbC^d$,
+  \begin{equation}
+    \delta_F^{\mathrm{fresh}} \;\le\; \delta_F^{\mathrm{comb}} + \mu_{\mathrm{rel}}^{(F)}, \qquad
+    \delta_B^{\mathrm{fresh}} \;\le\; \delta_B^{\mathrm{comb}} + \mu_{\mathrm{rel}}^{(B)},
+    \label{eq:markov-recovery}
+  \end{equation}
+  saturated identically along bath-reset interpolation $(1-p_{\mathrm{reset}})\id_E + p_{\mathrm{reset}}\rho_E\Tr_E$ ($p_{\mathrm{reset}}\in[0,1]$) on $U_{\mathrm{dep}}$, where $\delta_{F/B}^{\mathrm{comb}}(p_{\mathrm{reset}}) + \mu_{\mathrm{rel}}^{(F/B)}(p_{\mathrm{reset}}) = \frac{1}{2}p_{\mathrm{reset}} + \frac{1}{2}(1-p_{\mathrm{reset}}) = \frac{1}{2}$.
+  \item[\textup{(c)}] \emph{Memory-conditioned comb obstruction:} Unlike fresh-bath instruments (Theorem~\ref{thm:bidir-rcpl}(b)), full-rank effects do \emph{not} obstruct $\delta_B^{\mathrm{comb}}$ or $\eta_B^{\mathrm{comb}}$ unconditionally---as $U_{\mathrm{dep}}$ demonstrates with full-rank $E_x = \frac{1}{2}\1_2$ yet $\delta_B^{\mathrm{comb}} = \eta_B^{\mathrm{comb}} = 0$. Instead, under two-sided relative memory bounds $\mu_{\mathrm{rel}}^{(F)}, \mu_{\mathrm{rel}}^{(B)} \ge 0$ and the natural diagonal bound $A_{x,x}^{\mathrm{comb}} \le E_x$ (which holds identically from $\sum_y A_{x,y}^{\mathrm{comb}} = E_x$ and $A_{x,y}^{\mathrm{comb}} \ge 0$), any full-rank effect with $\lambda = \lambda_{\min}(E_x)\in(0,1)$ obeys
+  \begin{equation}
+    \delta_B^{\mathrm{comb}} \;\ge\; \max\!\bigl(0,\, 1 - \lambda - \mu_{\mathrm{rel}}^{(B)}\bigr), \qquad
+    \delta_F^{\mathrm{comb}} + \delta_B^{\mathrm{comb}} + \mu_{\mathrm{rel}}^{(F)} + \mu_{\mathrm{rel}}^{(B)} \;\ge\; 1,
+    \label{eq:comb-mem-obs}
+  \end{equation}
+  and whenever $c := 1 - \lambda - \mu_{\mathrm{rel}}^{(B)} > 0$,
+  \begin{equation}
+    \eta_B^{\mathrm{comb}} \;\ge\; \frac{1 - \lambda - \mu_{\mathrm{rel}}^{(B)}}{2 - \lambda - \mu_{\mathrm{rel}}^{(B)}}.
+    \label{eq:comb-eta-mem}
+  \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In \code{ProcessTensorComb.lean} (13 primary theorems plus 8 $\bbZ[\sqrt{2}]$ ring helpers), the exact matrix identities for $U_{\mathrm{dep}}$ and $U_{\mathrm{backflow}}$ in~(a), the quadratic-form triangle inequality in~(b), and the scalar-level algebraic core \code{memory\_conditioned\_comb\_full\_rank\_obstruction} for~(c) (taking the fresh-side lower bounds and memory inequalities as scalar hypotheses) are formally verified; $\delta_B^{\mathrm{comb}} = +\infty$ on $U_{\mathrm{backflow}}$ is inferred from the Lean-checked identity $A_{1,0}^{\mathrm{comb}} = |1\rangle\langle 1| \not\le \delta |0\rangle\langle 0|$ under $\inf\emptyset = +\infty$, and the operator-to-scalar reduction of~(c) is established analytically as follows. Evaluating $\sum_{y\neq x} A_{y,x}^{\mathrm{fresh}} \ge \lambda(\1-E_x)$ on a unit $\lambda$-eigenvector $u$ of $E_x$ together with $|\langle u, (A_B^{\mathrm{comb}} - A_B^{\mathrm{fresh}}) u\rangle| \le \mu_{\mathrm{rel}}^{(B)}\lambda$ yields $\langle u, A_B^{\mathrm{comb}} u\rangle \ge \lambda(1 - \lambda - \mu_{\mathrm{rel}}^{(B)})$, immediately giving $\delta_B^{\mathrm{comb}} \ge \max(0, c)$; combining~(b) with Theorem~\ref{thm:bidir-rcpl}(b) gives $\delta_F^{\mathrm{comb}} + \delta_B^{\mathrm{comb}} + \mu_{\mathrm{rel}}^{(F)} + \mu_{\mathrm{rel}}^{(B)} \ge 1$. When $c > 0$, $\langle u, A_{x,x}^{\mathrm{comb}} u\rangle \le \langle u, E_x u\rangle = \lambda$ implies $\langle u, A_B^{\mathrm{comb}} u\rangle / (\langle u, A_{x,x}^{\mathrm{comb}} u\rangle + \langle u, A_B^{\mathrm{comb}} u\rangle) \ge \lambda c / (\lambda + \lambda c) = c/(1+c)$. On $U_{\mathrm{dep}}$ along reset interpolation, $\lambda = \frac{1}{2}$ and $\mu_{\mathrm{rel}}^{(B)}(p_{\mathrm{reset}}) = \frac{1-p_{\mathrm{reset}}}{2}$ yield $c = \frac{p_{\mathrm{reset}}}{2} = \delta_B^{\mathrm{comb}}(p_{\mathrm{reset}})$, reconciling $\eta_B^{\mathrm{comb}} = 0$ at $p_{\mathrm{reset}} = 0$ identically (verified in Module~S5, Figure~\ref{fig:bidir-comb}d).
+\end{proof}
+
+\begin{remark}[Operational Distinction from Kolmogorov Classicality]
+Milz \emph{et al.}\ \cite{Milz2020PRX} characterized when multi-time statistics of a non-Markovian process admit a classical Kolmogorov representation. Proposition~\ref{prop:process-comb} highlights an orthogonal operational distinction for single-step instrument rigidity: exact comb repeatability ($\delta_{F/B}^{\mathrm{comb}} = 0$ on $U_{\mathrm{dep}}$) can coexist with complete single-step depolarization, while exact single-step projective repeatability ($\delta_{F/B}^{\mathrm{fresh}} = 0$ on $U_{\mathrm{backflow}}$) can coexist with maximal comb contradiction. Inferring single-step pointer rigidity from multi-time comb data via~\eqref{eq:markov-recovery} therefore requires both small comb defects and bounded relative memory $\mu_{\mathrm{rel}}^{(F,B)}$.
+\end{remark}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig3_bidirectional_rcpl_comb.pdf}
+\caption{\textbf{Operational core: bidirectional rigidity, $d\le M$ obstruction, and Markov recovery (Theorems~\ref{thm:forward-rcpl}--\ref{thm:bidir-rcpl}, Proposition~\ref{prop:process-comb}, Modules~S3--S5).} (a)~Forward-only $\bbC^3$ flooding ($4/(2+\varepsilon)\to 2$) versus $2\sqrt{2\delta_F}$ saturation and Theorem~\ref{thm:bidir-rcpl}(a) bound ($\tau=1/2$). (b)~Additive lower bound $\delta_F+\delta_B=1$ (tight across $d=M\ge 2$, Theorem~\ref{thm:bidir-rcpl}(c)) with analytic saturation points ($\lambda, 1-\lambda$), 4,000 supplementary non-PVM trials ($M\in\{3,4,5\}$ plotted), and continuous $d=M+1$ ($d=4, M=3$) family reaching $(0,0)$. (c)~Rare-branch uniformity ($p_0\in[10^{-6},0.5]$, $\theta=0.1$) with $\tau$-tradeoff inset ($\tau_{\mathrm{opt}}=0.075$). (d)~Bath-reset saturation on $U_{\mathrm{dep}}$ ($\delta_{F/B}^{\mathrm{comb}}+\mu_{\mathrm{rel}}^{(F/B)}\equiv\frac{1}{2}$).}
+\label{fig:bidir-comb}
+\end{figure}
+
+\section{Fixed-Background Non-Abelian Ward--EOM Identity, BMN Gap Dichotomy, and Tachyons}
+\label{sec:ward-eom}
+
+We now turn to the fixed-background supersymmetric matrix-model realizations (Pillar~A). Consider $U(N)$ supersymmetric Yang--Mills (SYM) matrix quantum mechanics in $D\in\{2,3,5,9\}$ spatial dimensions with coupling $g > 0$ and $n_F = 2(D-1) \in \{2,4,8,16\}$ real Majorana spinor components per gauge generator \cite{BFSS1997,Taylor2001}, optionally deformed in $D=9$ by the BMN mass parameter $\mu\ge 0$ \cite{BMN2002,DasguptaSheikhJabbariVanRaamsdonk2002}:
+\begin{align}
+  H_{\mathrm{SYM}} &= \Tr\!\left[\frac{1}{2}\sum_{I=1}^{D} (\Pi^I)^2 - \frac{g^2}{4}\sum_{I,J=1}^{D} [X^I, X^J]^2 + \frac{g}{2}\sum_{I=1}^{D} \Psi^\top \gamma^I [X^I, \Psi]\right] + \Delta H_{\mathrm{BMN}}(\mu),
+  \label{eq:H-sym}
+\end{align}
+in canonical normalization ($\hbar=1$, $[X^I]=E^{-1/2}$, $[\Pi^I]=E^{1/2}$, $[g]=E^{3/2}$, $[\Psi]=1$; energy separation $U := gr$ \cite{Itzhaki1998}), subject to the $SU(N)$ Gauss constraint on $\cH_{\mathrm{phys}} = \ker G$:
+\begin{equation}
+  G^A \;=\; \Tr\!\left[T_A\!\left(i\sum_{I=1}^{D} [X^I, \Pi^I] + \frac{1}{2}\sum_{\alpha=1}^{n_F}\{\Psi_\alpha, \Psi_\alpha\}\right)\right] \;=\; 0,
+  \label{eq:gauss-constraint}
+\end{equation}
+where for $D=9$, $\Delta H_{\mathrm{BMN}}(\mu)$ splits coordinates into $SO(3)$ ($i\in\{1,2,3\}$) and $SO(6)$ ($m\in\{4,\dots,9\}$):
+\begin{equation}
+  \Delta H_{\mathrm{BMN}}(\mu) = \Tr\!\left[\frac{\mu^2}{18}\sum_{i=1}^{3}(X^i)^2 + \frac{\mu^2}{72}\sum_{m=4}^{9}(X^m)^2 + \frac{i\mu g}{3}\sum_{i,j,k=1}^{3}\epsilon_{ijk}X^i X^j X^k - \frac{i\mu}{8}\Psi^\top \gamma^{123}\Psi\right].
+  \label{eq:H-bmn}
+\end{equation}
+Partition $N = N_{\mathrm{BH}} + 1$ into an $N_{\mathrm{BH}}\times N_{\mathrm{BH}}$ background cluster block and a $1\times 1$ probe at separation $r > 0$ along $X_{\mathrm{sep}}$ ($X_{\mathrm{sep}}=X^1$ in massless SYM; $X_{\mathrm{sep}}=X^9$ for $SO(6)$-axis BMN and $X^1$ for $SO(3)$-axis BMN):
+\begin{equation}
+  X_{\mathrm{sep}} = \begin{pmatrix} 0 & W_{\mathrm{sep}} \\ W_{\mathrm{sep}}^\dagger & r \end{pmatrix}, \qquad
+  X^a = \begin{pmatrix} A^a & W^a \\ (W^a)^\dagger & 0 \end{pmatrix} \quad (a \neq \mathrm{sep}), \qquad
+  \Psi = \begin{pmatrix} \Theta & \psi \\ \psi^\dagger & \theta \end{pmatrix}.
+  \label{eq:block-split}
+\end{equation}
+Stacking the $n_W = (D-1)N_{\mathrm{BH}}$ transverse complex string columns into $W = (W^a)_{a\neq\mathrm{sep}}$ and setting $\cA := (A^a)_{a\neq\mathrm{sep}}$, linearizing~\eqref{eq:gauss-constraint} in the gauge $W_{\mathrm{sep}} = 0$ (where the bosonic momentum constraint is $i(-r\Pi_{W_{\mathrm{sep}}} + \sum_a A^a \Pi_{W^a}) = 0$) eliminates $\Pi_{W_{\mathrm{sep}}} = +r^{-1}\cA\Pi_W$, inducing the kinetic metric and Gauss-eliminated potential Hessian
+\begin{equation}
+  K_c \;=\; \1_{n_W} + \frac{1}{r^2}\cA^\dagger \cA \;\ge\; \1_{n_W}, \qquad
+  V_c^{\mathrm{tot}} \;=\; V_c^{\mathrm{BFG}} - g^2 \cA^\dagger \cA,
+  \label{eq:Kc-Vc-def}
+\end{equation}
+where $(V_c^{\mathrm{BFG}})_{ab} = g^2\delta_{ab}(r^2\1 + \sum_c (A^c)^2) + 2g^2[A^a, A^b] + (\Delta V_{\mathrm{BMN}})_{ab}$ is the covariant Background-Field-Gauge (BFG) Hessian \cite{DeWitt1967,KabatLifschytz1998}.
+
+For massless SYM along any separation axis and for BMN along an $SO(6)$ separation axis ($X_{\mathrm{sep}} = X^9$, where there is no longitudinal--transverse Myers Hessian cross-coupling), differentiating the $U(N_{\mathrm{BH}}+1)$ gauge-invariance identity $\sum_I \Tr(E^I(X)\,i[\Lambda, X^I]) \equiv 0$ (where $E^I := \partial V/\partial X^I$) with respect to transverse fluctuations $W$ at $W_{\mathrm{sep}}=0$ (complete index-explicit derivation, including the real-part/`+ h.c.` extraction step and cancellation of $E_{\mathrm{sep}}^{\mathrm{probe}} = (\mu/6)^2 r$ from transverse variations, in Appendix~\ref{app:ward-derivation}) yields the finite-dimensional Hamiltonian realization of Nielsen/DeWitt off-shell gauge dependence \cite{DeWitt1967,Nielsen1975}:
+\begin{equation}
+  V_c^{\mathrm{tot}}\cA^\dagger \;=\; g^2 r^2 \cA^\dagger + E_{\mathrm{op}}^\dagger,
+  \label{eq:ward-eom-pre}
+\end{equation}
+where $E_{\mathrm{op}} := (E_a^{\mathrm{BG}})_{a\neq\mathrm{sep}}$ collects the static transverse background EOM residuals $E_a^{\mathrm{BG}} = g^2\sum_b [A^b,[A^b,A^a]] + m_a^2 A^a + ig\mu\sum_{b,c}\epsilon_{abc}A^b A^c$. (Along an $SO(3)$ separation axis in BMN, e.g.\ $X_{\mathrm{sep}}=X^1$ with $A^2 = a \neq 0, A^3 = 0$, the Myers term $i\mu g\Tr X^1[X^2,X^3]$ adds a longitudinal--transverse Hessian coupling $(V_c^{\mathrm{tot}}\cA^\dagger)_3 = -i\mu g r a$ outside~\eqref{eq:ward-eom-pre}; Theorem~\ref{thm:ward-eom}(d)'s $SO(3)$ fermion-gap comparison is independent of~\eqref{eq:ward-eom-pre}.) Here transverse background on-shellness ($E_{\mathrm{op}} = 0$) is distinct from full static probe equilibrium (for $SO(6)$-axis BMN at $r > 0$, $E_{\mathrm{sep}}^{\mathrm{probe}} = (\mu/6)^2 r \neq 0$ drops out of~\eqref{eq:ward-eom-pre}). When $E_{\mathrm{op}}\neq 0$, neither $E_0(K_c V_c^{\mathrm{tot}})$ nor $E_0(V_c^{\mathrm{BFG}})$ is independently gauge-invariant; Eq.~\eqref{eq:ward-eom-pre} quantifies the \emph{off-shell Gauss--BFG scheme discrepancy} and identifies $E_{\mathrm{op}}=0$ as the coincidence condition.
+
+\begin{theorem}[Non-Abelian Ward--EOM Identity, BMN Gap Dichotomy, and Sylvester Tachyons]
+\label{thm:ward-eom}
+Let $g > 0$, $r > 0$, $K_c = \1 + r^{-2}\cA^\dagger\cA$, and $V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}} - g^2\cA^\dagger\cA$, with Hermitian $V_c^{\mathrm{tot}}, V_c^{\mathrm{BFG}}$ obeying~\eqref{eq:ward-eom-pre} (realized by massless SYM along any axis and by BMN along an $SO(6)$ separation axis). Then:
+\begin{enumerate}
+  \item[\textup{(a)}] \emph{Algebraic $K_c V_c^{\mathrm{tot}}$ and commutator identities:}
+  \begin{equation}
+    K_c V_c^{\mathrm{tot}} \;=\; V_c^{\mathrm{BFG}} + \frac{1}{r^2}\cA^\dagger E_{\mathrm{op}}, \qquad
+    [K_c, V_c^{\mathrm{tot}}] \;=\; \frac{1}{r^2}\bigl(\cA^\dagger E_{\mathrm{op}} - E_{\mathrm{op}}^\dagger \cA\bigr).
+    \label{eq:KV-exact}
+  \end{equation}
+  \item[\textup{(b)}] \emph{On-shell coincidence vs.\ non-sufficiency of $[K_c, V_c^{\mathrm{tot}}] = 0$:} Whenever $E_{\mathrm{op}}=0$ (including commuting massless BFSS backgrounds and on-shell BMN fuzzy spheres, whether 1/2-BPS or unstable non-BPS saddles), $K_c V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}}$ and $[K_c, V_c^{\mathrm{tot}}]=0$ hold to all orders in $1/r$. Conversely, if $E_{\mathrm{op}} = c\cA$ ($c\in\bbR\setminus\{0\}, \cA\neq 0$), then $[K_c, V_c^{\mathrm{tot}}]=0$ identically while $K_c V_c^{\mathrm{tot}} - V_c^{\mathrm{BFG}} = (c/r^2)\cA^\dagger\cA \neq 0$.
+  \item[\textup{(c)}] \emph{Off-shell Yang--Mills Frobenius trace positivity:} On Hermitian matrices $A^a$ with massless residual $E_a^{\mathrm{YM}} = g^2\sum_b [A^b,[A^b,A^a]]$,
+  \begin{equation}
+    \mathrm{Re}\Tr\!\left(\cA^\dagger E_{\mathrm{op}}^{\mathrm{YM}}\right) \;=\; g^2 \sum_{a,b}\normF{[A^a, A^b]}^2 \;\ge\; 0,
+    \label{eq:ym-frob-pos}
+  \end{equation}
+  vanishing iff $[A^a, A^b]=0$ for all $a,b$. At large $r$, degenerate leading modes $g^2 r^2$ yield a positive $\cO(r^{-3})$ off-shell Gauss--BFG zero-point discrepancy $E_0(K_c V_c^{\mathrm{tot}}) - E_0(V_c^{\mathrm{BFG}}) \simeq \frac{1}{2gr^3}\mathrm{Re}\Tr(\cA^\dagger E_{\mathrm{op}}^{\mathrm{YM}}) > 0$.
+  \item[\textup{(d)}] \emph{BMN $SO(6)/SO(3)$ fermion-gap dichotomy:} For Hermitian $M_F = gr\,\Gamma_1 + B$ with $\Gamma_1^2=\1$, whenever $\{\Gamma_1, B\}=0$ (all massless BFSS backgrounds and $SO(6)$-axis BMN), $M_F^2 = g^2 r^2\1 + B^2 \ge g^2 r^2\1$ forbids fermion zero modes for all $r > 0$. Along an $SO(3)$ axis in BMN ($[\gamma^1, i\gamma^{123}]=0$), the point-cluster operator $M_F = gr\,\gamma^1 + \frac{\mu}{4}i\gamma^{123}$ hits an exact fermion zero mode at $r = \mu/(4g)$.
+  \item[\textup{(e)}] \emph{Sylvester congruence invariance of bosonic tachyonic thresholds:} Since $K_c \ge \1$ is strictly positive definite, $K_c^{1/2} V_c^{\mathrm{tot}} K_c^{1/2}$ is congruent to $V_c^{\mathrm{tot}}$ and shares its exact negative inertia index; whenever $E_{\mathrm{op}}=0$, the tachyonic threshold $r_{\mathrm{tach}}$ coincides identically between $V_c^{\mathrm{tot}}$ and $V_c^{\mathrm{BFG}}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Taking the adjoint of~\eqref{eq:ward-eom-pre} gives $\cA V_c^{\mathrm{tot}} = g^2 r^2\cA + E_{\mathrm{op}}$; left-multiplying by $r^{-2}\cA^\dagger$ and adding $V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}} - g^2\cA^\dagger\cA$ yields~\eqref{eq:KV-exact}. Parts~(b)--(e) follow by direct matrix algebra, trace cyclicity on $C_{ab} = [A^a, A^b] = -C_{ab}^\dagger$, expansion of $(gr\Gamma_1+B)^2$, and invertibility of $K_c^{1/2}$ (with algebraic cores given~\eqref{eq:ward-eom-pre} verified in \code{WardEOMIdentity.lean}, 15 declarations).
+\end{proof}
+
+Module~S1 verifies Theorem~\ref{thm:ward-eom} directly against complete polarization finite-difference Hessians extracted from~\eqref{eq:H-sym}--\eqref{eq:H-bmn} (relative Frobenius error $\le 5.44\times 10^{-14}$ even on random off-shell $D=9$ BMN backgrounds; Figure~\ref{fig:ward-bmn}, detailed tables in Appendix~\ref{app:ward-derivation}):
+(i)~on commuting BPS backgrounds ($D\in\{2,3,5,9\}$), $K_c V_c^{\mathrm{tot}}$ restores exact bosonic--fermionic zero-point cancellation ($<10^{-12}$), whereas omitting $K_c$ gives a spurious $-0.4000$ attraction;
+(ii)~on a static $D=9, j=1$ fuzzy sphere, the off-shell BFSS Gauss--BFG scheme discrepancy decays with slope $-2.981$ ($\cO(r^{-3})$), whereas turning on BMN mass ($\mu=3, g=1$, $SO(6)$ axis) restores $K_c V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}}$ to $\le 5.68\times 10^{-14}$ on both the 1/2-BPS sphere and the unstable non-BPS saddle ($r=0$ 1/2-BPS cancellation with the BFG ghost holds to $7.11\times 10^{-15}$), while the commuting off-shell control has $\|[K_c,V_c^{\mathrm{tot}}]\|_F=0$ yet $|\Delta E_0|=7.70\times 10^{-3}$;
+(iii)~at $\mu=3, g=1$, the $SO(6)$ fermion gap stays $\ge gr$ while the $SO(3)$ gap vanishes at $r=0.75$ (point cluster) and $r=1.75$ ($j=1$ sphere);
+(iv)~tachyonic thresholds ($r_{\mathrm{tach}}=\sqrt{j}$ for the two-matrix flux family and $r_{\mathrm{tach}}=1.000$ for the three-matrix $D=5, j=1/2$ Pauli sphere $A_i=2J_i$) match identically across $V_c^{\mathrm{BFG}}$ and $K_c^{1/2}V_c^{\mathrm{tot}}K_c^{1/2}$; and
+(v)~a 4th-order Yoshida symplectic $D=3$ background integration ($T=200$, $\max|\Delta E|=3.18\times 10^{-7}$) confirms the Virial--Ward balance $\langle 2T_{\mathrm{bg}}\rangle \approx \langle\Tr(A^a E_a^{\mathrm{YM}})\rangle$ ($0.38\%$ finite-$T$ difference), alongside a Class~(A) 1-loop Schwinger velocity baseline ($D=3,5,9$, matching $-\frac{3}{4}v^2/r^3, -\frac{1}{2}v^2/r^3, -\frac{15}{16}v^4/r^7$ to $\le 0.13\%$).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig1_ward_bmn_tachyon.pdf}
+\caption{\textbf{Ward--EOM identity, BMN gap dichotomy, Sylvester tachyons, and Virial--Ward audit (Theorem~\ref{thm:ward-eom}, Module~S1).} (a)~Off-shell $D=9$ BFSS Gauss--BFG discrepancy (slope $-2.98$) vs.\ on-shell $SO(6)$-axis BMN restoration ($\le 5.7\times 10^{-14}$) and commuting off-shell control. (b)~BMN fermion gap ($\mu=3, g=1$): $SO(6)$ protected $\ge gr$ vs.\ $SO(3)$ zero crossings at $r=0.75$ and $1.75$. (c)~Sylvester-invariant bosonic tachyonic thresholds ($r_{\mathrm{tach}}=\sqrt{j}$ for the two-matrix flux family; $1.00$ for the $D=5, j=1/2$ Pauli sphere). (d)~$D=3$ Yoshida symplectic Virial--Ward convergence ($T=200$).}
+\label{fig:ward-bmn}
+\end{figure}
+
+\section{Zero-Force BPS Background D0-Brane Cluster Overlap and Canonical 't~Hooft Regimes}
+\label{sec:fermion-tilt}
+
+On any commuting zero-temperature BPS background D0-brane cluster $A^a = \mathrm{diag}(x_1^a,\dots,x_{N_{\mathrm{BH}}}^a)$ with equal transverse radii $\|\mathbf{x}_i\| = R_{\mathrm{BH}}$ (retaining the subscript $\mathrm{BH}$ solely for notational continuity with companion preprints; a commuting BPS cluster is a zero-temperature supersymmetric benchmark, not a thermal black hole), exact zero-point cancellation $E_0^{\mathrm{BPS}}(r) \equiv 0$ holds because \emph{both} Theorem~\ref{thm:ward-eom}(b) equates $K_c V_c^{\mathrm{tot}} = V_c^{\mathrm{BFG}}$ on-shell \emph{and} BPS supersymmetry enforces bosonic--fermionic frequency degeneracy $\omega_B = \omega_F = g\sqrt{r^2+R_{\mathrm{BH}}^2}$. Nevertheless, the off-diagonal fermionic mass operator
+\begin{equation}
+  M_F(r) \;=\; g r\,\gamma^1\otimes\1_{N_{\mathrm{BH}}} - g\sum_{a=2}^D \gamma^a\otimes A^a
+  \label{eq:MF-bps}
+\end{equation}
+rotates each color's Dirac-sea eigenspace relative to the asymptotic bare reference ($M_F(\infty)\propto\gamma^1\otimes\1$) by $\cos\alpha = Z^{-1/2}$, where $Z(r, R_{\mathrm{BH}}) := 1 + R_{\mathrm{BH}}^2/r^2$ \cite{PedderSonnerTong2008}, giving single-mode squared overlap $p_F^{(1)}(Z) = \frac{1}{2}(1+Z^{-1/2})$. On the same background, each real transverse bosonic oscillator has squeezed width $\omega_{\mathrm{sq}} = Z^{\pm 1/2}gr$, giving Gaussian squared overlap $p_B^{(1,\mathbb{R})}(Z) = 2 Z^{1/4}/(1+Z^{1/2})$ and complex-mode squared overlap $p_B^{(1,\mathbb{C})}(Z) = [p_B^{(1,\mathbb{R})}(Z)]^2$. Operationally, $1 - p_F$ is not a dynamical excitation probability of adiabatic evolution; it measures the \emph{bare-frame reference-dictionary mismatch} incurred when probing strings with an undressed asymptotic projector rather than an adiabatically dressed projector (analogous in form, though distinct in mechanism, to Anderson orthogonality \cite{Anderson1967}).
+
+\begin{theorem}[Zero-Force BPS Cluster Overlap, Global $SO(D)$ Non-Removability, and 't~Hooft Thresholds]
+\label{thm:fermion-tilt}
+Let $Z = 1 + R_{\mathrm{BH}}^2/r^2$ ($r, R_{\mathrm{BH}}, g > 0$) and $D\in\{2,3,5,9\}$ ($D-1$ complex fermionic and $D-1$ complex transverse bosonic modes per color):
+\begin{enumerate}
+  \item[\textup{(a)}] \emph{$g$-independence and large-$N_{\mathrm{BH}}$ orthogonality:} The eigenbasis of $M_F(r)$ is independent of $g>0$, and the multi-mode bare-reference overlap $p_F(r; D, N_{\mathrm{BH}}) = [\frac{1}{2}(1+Z^{-1/2})]^{(D-1)N_{\mathrm{BH}}}$ vanishes exponentially in $N_{\mathrm{BH}}$ at any fixed $r>0$. (For unequal cluster radii $R_i = \|\mathbf{x}_i\|$, the exact overlap generalizes immediately to $\prod_{i=1}^{N_{\mathrm{BH}}}[\frac{1}{2}(1+Z_i^{-1/2})]^{D-1}$ with $Z_i = 1 + R_i^2/r^2$.)
+  \item[\textup{(b)}] \emph{Global $SO(D)$ frame non-removability under centering ($\Tr A^a = 0$):} For any $N_{\mathrm{BH}}\ge 2$ commuting equal-radius cluster obeying $\sum_{i=1}^{N_{\mathrm{BH}}}\mathbf{x}_i = \mathbf{0}$, rotating the asymptotic reference axis $e_1 \mapsto \hat n = (n_1,\mathbf{n}_\perp)\in S^{D-1}$ yields per-color overlaps $a_i(\hat n) = \frac{1}{2}(1 + n_1 c - \delta_i)\ge 0$ ($c=Z^{-1/2}$, $\sum_i\delta_i = 0$) satisfying the AM--GM bound
+  \begin{equation}
+    \prod_{i=1}^{N_{\mathrm{BH}}} a_i(\hat n)^{D-1} \;\le\; \left(\frac{1 + n_1 c}{2}\right)^{\!(D-1)N_{\mathrm{BH}}} \;\le\; \left(\frac{1 + c}{2}\right)^{\!(D-1)N_{\mathrm{BH}}} \;=\; p_F(r; D, N_{\mathrm{BH}}),
+    \label{eq:centered-soD-amgm}
+  \end{equation}
+  with strict inequality for every rotation tilting $e_1$ ($n_1 < 1$; rotations in the $SO(D-1)$ stabilizer of $e_1$ leave $n_1=1$ and $p_F$ unchanged). Without centering, a parallel-shifted background $A^2 = R_{\mathrm{BH}}\1_{N_{\mathrm{BH}}}$ is removed completely by a single global spin rotation $U = e^{-i\alpha\sigma_y/2}$ (restoring overlap~$1$).
+  \item[\textup{(c)}] \emph{Exact exterior crossover roots:} Setting $s = Z^{1/4}$ and $u = s - 1 > 0$, there exists a unique positive root $u_* \in (2, 3)$ of $u_*^3 = 4u_* + 4$ ($u_* \approx 2.38298$, $Z_*^{(\mathbb{R})} := (1+u_*)^4 \approx 130.977$, $r_*/R_{\mathrm{BH}} \approx 0.0877$) such that for all $Z > 1$,
+  \begin{equation}
+    p_F^{(1)}(Z) < p_B^{(1,\mathbb{R})}(Z) \;\Longleftrightarrow\; 4+4u-u^3 > 0 \;\Longleftrightarrow\; Z < Z_*^{(\mathbb{R})}.
+    \label{eq:fermion-dom-boson}
+  \end{equation}
+  For the $1$-to-$1$ complex-mode comparison, setting $w = Z^{1/2} > 1$ yields $(w+1)^3 - 8w^2 = (w-1)(w^2 - 4w - 1)$, so $p_F^{(1)}(Z) < p_B^{(1,\mathbb{C})}(Z)$ holds for all $Z>1$ iff $1 < w < 2 + \sqrt{5}$, i.e., $1 < Z < Z_*^{(\mathbb{C})} = 9 + 4\sqrt{5} \approx 17.9443$ ($r_*/R_{\mathrm{BH}}\approx 0.2429$, overlap $(\sqrt{5}-1)/2$).
+  \item[\textup{(d)}] \emph{Half-overlap scaling and dimension-dependent canonical 't~Hooft thresholds:} At large $N_{\mathrm{BH}}$, $r_{1/2}^{(F)} \sim R_{\mathrm{BH}}\sqrt{(D-1)N_{\mathrm{BH}}/(4\ln 2)}$ and $r_{1/2}^{(B)} \sim R_{\mathrm{BH}}[(D-1)N_{\mathrm{BH}}/(16\ln 2)]^{1/4}$. With canonical effective 't~Hooft coupling $\lambda_{\mathrm{eff}}(r) := g^2 N_{\mathrm{BH}}/(gr)^3 = N_{\mathrm{BH}}/(gr^3)$ and strong-coupling scale $r_{\mathrm{strong}} := (N_{\mathrm{BH}}/g)^{1/3}$ \cite{BFSS1997,Itzhaki1998}, the ratio $\lambda_{\mathrm{eff}}(r_{1/2}^{(F)})/\lambda_{\mathrm{eff}}(r_{1/2}^{(B)}) \sim (c_B/c_F)^3 N_{\mathrm{BH}}^{-3/4}$ is independent of $g > 0$. At fixed $R_{\mathrm{BH}}$, $\lambda_{\mathrm{eff}}^{(F)} \propto N_{\mathrm{BH}}^{-1/2} \to 0$ whereas $\lambda_{\mathrm{eff}}^{(B)} \propto N_{\mathrm{BH}}^{+1/4}\to\infty$. Under the benchmark scale $R_{\mathrm{BH}} = r_{\mathrm{strong}}$ (noting that classical background localization itself faces $\lambda_{\mathrm{eff}}(R_{\mathrm{BH}})=1$ tension at $r = R_{\mathrm{BH}}$), $\lambda_{\mathrm{eff}}(r_{1/2}^{(B)}) < 1$ holds iff $r_{1/2}^{(B)} > R_{\mathrm{BH}}$, which is the exact dimension-dependent threshold
+  \begin{equation}
+    (D - 1)\,N_{\mathrm{BH}} \;>\; m_{\mathrm{crit}}^{\mathrm{bos}} \;:=\; \frac{\ln(1/2)}{\ln\!\bigl[4\sqrt{2}/(1+\sqrt{2})^2\bigr]} \;\approx\; 23.1983,
+    \label{eq:dim-threshold}
+  \end{equation}
+  giving minimum integer $N_{\mathrm{BH}} = 24, 12, 6, 3$ for $D = 2, 3, 5, 9$ (and $292, 146, 73, 37$ for strict perturbative coupling $\lambda_{\mathrm{eff}} < 0.1$; for fermions, $m_{\mathrm{crit}}^{\mathrm{ferm}} \approx 4.3774$ gives $N_{\mathrm{BH}} \ge 5, 3, 2, 1$ for $\lambda_{\mathrm{eff}} < 1$ and $15, 8, 4, 2$ for $\lambda_{\mathrm{eff}} < 0.1$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+In \code{Fermionic\allowbreak DiracTilt.lean} (19 declarations), parts~(a)--(b) (including centered AM--GM~\eqref{eq:centered-soD-amgm}), the full real-mode existence, uniqueness, and bidirectional root equivalence~\eqref{eq:fermion-dom-boson} (\code{exists\_\allowbreak unique\_\allowbreak real\_\allowbreak crossover\_\allowbreak root}, \code{fermionic\_\allowbreak dominates\_\allowbreak bosonic\_\allowbreak root\_\allowbreak iff}), crossover equality at $Z_*^{(\mathbb{C})} = 9+4\sqrt{5}$ (\code{complex\_\allowbreak boson\_\allowbreak crossover\_\allowbreak exact}), and the monomial scaling ratio in~(d) are formally verified; the full-domain complex comparison follows analytically from $(w+1)^3 - 8w^2 = (w-1)(w^2 - 4w - 1)$ ($w = Z^{1/2} > 1$), and Eq.~\eqref{eq:dim-threshold} follows from $[p_B^{(1,\mathbb{C})}(2)]^{(D-1)N_{\mathrm{BH}}} < 1/2$ (both checked in Module~S2).
+\end{proof}
+
+Module~S2 audits Theorem~\ref{thm:fermion-tilt} numerically (Table~\ref{tab:thooft}, Figure~\ref{fig:fermion-tilt}):
+(i)~over $N_{\mathrm{BH}}\in[256, 8192]$ ($D=9, g=1$), fitted exponents are $0.5001$ ($r_{1/2}^{(F)}$) and $0.2543$ ($r_{1/2}^{(B)}$), with exact threshold checks confirming $\lambda_B(N_{\mathrm{BH}}=8) = 3.43, 1.49, 0.720, 0.372$ for $D=2,3,5,9$;
+(ii)~for centered equilateral $N_{\mathrm{BH}}=3$ in $(X^2, X^3)$, an $SO(2)$ stabilizer rotation around $e_1$ ($\psi = 0.7$ rad) preserves the single-factor product $\prod_i a_i = 0.822864$ (full $D=3$ overlap $p_F = (\prod_i a_i)^2 = 0.677105$) identically ($<10^{-14}$), whereas every sampled $e_1$-tilting rotation on the finite angular grid ($\beta \ge 0.05\;\mathrm{rad}$) drops it ($\le 0.821323$ single-factor, $\le 0.674571$ full $D=3$), and a non-commuting $D=5, j=1$ fuzzy sphere gives Slater overlap $0.57190 < 0.57425$ (same-norm commuting control);
+(iii)~in real-time zero-point-cancelled $N_{\mathrm{BH}}=2, D=2$ Krylov infall ($r_0=9.5\to 5.924$, $K_B=4\to 5$, $N_r=301\to 451$, $E_{0,0}\equiv 0$ to $1.56\times 10^{-13}$), physical evolution stays near-adiabatic ($V_u^{\mathrm{dressed\text{-}SUSY}} = 0.00217$ \cite{Smilga2002}), whereas bare-fermion dictionaries exhibit frame mismatch $V_u^{\mathrm{bare\text{-}SUSY}} = 0.03505$ and $V_u^{\mathrm{bos\text{-}sq\text{-}dict}} = 0.03480$ ($16.1\times$ / $16.0\times$ above the equal-rank full-SUSY dressed dictionary; $15.31\times$ above rank-different $V_u^{\mathrm{bare\text{-}bos}} = 0.00229$, where $V_u^{\mathrm{bare\text{-}bos}} - (V_{\mathrm{sq}} + V_{\mathrm{nonad}}) = -4.61\times 10^{-4}$ reflects interference between static squeezing $7.11\times 10^{-4}$ and non-adiabatic excitation $2.04\times 10^{-3}$).
+
+\begin{table}[tbp]
+\centering
+\caption{Canonical 't~Hooft window ($D=9, g=1$, Module~S2, $8N_{\mathrm{BH}}$ complex fermionic vs.\ $8N_{\mathrm{BH}}$ complex bosonic modes): half-overlap radii and $\lambda_{\mathrm{eff}}(r) = N_{\mathrm{BH}}/(gr^3)$ at fixed $R_{\mathrm{BH}}=1$ and $R_{\mathrm{BH}} = r_{\mathrm{strong}} = (N_{\mathrm{BH}}/g)^{1/3}$.}
+\label{tab:thooft}
+\scriptsize
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$N_{\mathrm{BH}}$ & $r_{1/2}^{(F)}/R_{\mathrm{BH}}$ & $r_{1/2}^{(B)}/R_{\mathrm{BH}}$ & $r_{1/2}^{(F)}/r_{1/2}^{(B)}$ & $\lambda_{\mathrm{eff}}^{(F)}$ ($R=1$) & $\lambda_{\mathrm{eff}}^{(B)}$ ($R=1$) & $\lambda_{\mathrm{eff}}^{(F)}$ ($r_{\mathrm{str}}$) & $\lambda_{\mathrm{eff}}^{(B)}$ ($r_{\mathrm{str}}$) \\
+\midrule
+2    & 2.271   & 0.875 & 2.60$\times$  & $1.71\times 10^{-1}$ & 2.985  & $8.54\times 10^{-2}$ & 1.493 \\
+8    & 4.739   & 1.391 & 3.41$\times$  & $7.52\times 10^{-2}$ & 2.973  & $9.39\times 10^{-3}$ & 0.372 \\
+32   & 9.576   & 2.079 & 4.61$\times$  & $3.64\times 10^{-2}$ & 3.563  & $1.14\times 10^{-3}$ & 0.111 \\
+128  & 19.202  & 3.019 & 6.36$\times$  & $1.81\times 10^{-2}$ & 4.650  & $1.41\times 10^{-4}$ & 0.0363 \\
+512  & 38.428  & 4.327 & 8.88$\times$  & $9.02\times 10^{-3}$ & 6.320  & $1.76\times 10^{-5}$ & 0.0123 \\
+2048 & 76.868  & 6.159 & 12.48$\times$ & $4.51\times 10^{-3}$ & 8.764  & $2.20\times 10^{-6}$ & 0.00428 \\
+8192 & 153.742 & 8.739 & 17.59$\times$ & $2.25\times 10^{-3}$ & 12.274 & $2.75\times 10^{-7}$ & 0.00150 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig2_fermion_tilt_susy_infall.pdf}
+\caption{\textbf{Zero-force BPS cluster overlap, canonical 't~Hooft regimes, and real-time infall (Theorem~\ref{thm:fermion-tilt}, Module~S2).} (a)~$r_{1/2}^{(F)}\propto N_{\mathrm{BH}}^{0.500}$ vs.\ $r_{1/2}^{(B)}\propto N_{\mathrm{BH}}^{0.254}$. (b)~Canonical $\lambda_{\mathrm{eff}}(r_{1/2}) = N_{\mathrm{BH}}/(g r_{1/2}^3)$ ($g=1$). (c)~Single-mode exterior dominance across $1 < Z < Z_*^{(\mathbb{R})}\approx 131.0$ (shaded) and $Z_*^{(\mathbb{C})}=9+4\sqrt{5}$. (d)~Real-time $N_{\mathrm{BH}}=2, D=2$ zero-force infall ($r_0=9.5\to 5.924$, bare vs.\ dressed dictionaries).}
+\label{fig:fermion-tilt}
+\end{figure}
+
+\section{Cross-Bilinears, Perturbative Bridge, and SYM Benchmarks}
+\label{sec:clifford-gauss}
+
+\subsection{Graded Composite Clifford Algebra and Perturbative Gap-to-Rigidity Bridge}
+\label{sec:clifford-theorem}
+
+On a separated fixed c-number background $X_{\mathrm{sep}} = \mathrm{diag}(0, r)$, the Riesz spectral projection $\theta_\alpha := \Tr(P_O \Psi_\alpha)$ selects the $(N,N)$ probe Majorana spinor generating $\Cl_{n_F}$ ($\{\theta_\alpha,\theta_\beta\} = \delta_{\alpha\beta}\1$; lifting to operator-valued $X_{\mathrm{sep}}$ remains open, Table~\ref{tab:trust}). Eliminating off-diagonal coset gauge fields via~\eqref{eq:gauss-constraint} yields $T_{\mathrm{coset}} = \frac{1}{2r^2}\sum_{A\in\mathrm{coset}} (G_{\mathrm{tot}}^A)^2$, whose pure-fermion $U(2)$ part contains $\frac{1}{2}\sum_{\alpha,\beta} [D_\alpha, D_\beta]\,\psi_\alpha^\dagger\psi_\beta$ ($D_\alpha = \hat\Theta_\alpha - \hat\theta_\alpha$) with
+\begin{equation}
+  \frac{1}{2}[D_\alpha, D_\beta] \;=\; B_{\alpha\beta} + B_{\alpha\beta}^{\mathrm{cluster}} + C_{\alpha\beta}^{\mathrm{op}}, \qquad
+  B_{\alpha\beta} := \frac{1}{2}[\hat\theta_\alpha,\hat\theta_\beta], \qquad
+  C_{\alpha\beta}^{\mathrm{op}} := -(\hat\theta_\alpha\hat\Theta_\beta - \hat\theta_\beta\hat\Theta_\alpha).
+  \label{eq:cross-bilinear-decomp}
+\end{equation}
+Pure-probe bilinears $B_{\alpha\beta}$ commute with probe chirality $\Gamma_5^{\mathrm{probe}}$, whereas $C_{\alpha\beta}^{\mathrm{op}}$ flips both probe and cluster fermion parity simultaneously, conserving total fermion parity $\Gamma_5^{\mathrm{tot}} = \Gamma_5^{\mathrm{probe}}\otimes\Gamma_5^{\mathrm{cluster}}$.
+
+\begin{proposition}[Single-Color Graded Composite Cross-Bilinear Selection Rule]
+\label{prop:clifford-gauss}
+Within the finite-dimensional Clifford and Gauss-bilinear algebra of Eqs.~\eqref{eq:H-sym}--\eqref{eq:gauss-constraint} for a single-color cluster ($N_{\mathrm{BH}}=1$, $U(2)$ gauge group):
+\begin{enumerate}
+  \item[\textup{(a)}] The matrix trace $\Tr(P_O\Psi_\alpha)$ is invariant under simultaneous $U(N)$ conjugation; for $D=3$ ($n_F=4$, $M_\alpha=\sqrt{2}\theta_\alpha$), $\Gamma_5 = -4\theta_0\theta_1\theta_2\theta_3$ satisfies $\Gamma_5^\dagger = \Gamma_5$, $\Gamma_5^2=\1$, $\{\Gamma_5,\theta_\alpha\}=0$, $\Cl_4^0$ is non-commutative, and $[B_{\alpha\beta},\Gamma_5]=0$.
+  \item[\textup{(b)}] \emph{Single-color real-symmetric Dirac-sea selection rule:} For $N_{\mathrm{BH}}=1$ ($4\times 4$ spinor mass matrix $M_F$ in~\eqref{eq:MF-bps}), whenever the background coordinates $A^a\in\bbR$ yield a symmetric Dirac-sea projector $\Pi^\top = \Pi$ on spinor indices, every antisymmetric operator family $O_{\alpha\beta} = -O_{\beta\alpha}$ satisfies $\sum_{\alpha,\beta} \Pi_{\beta\alpha} O_{\alpha\beta} = 0$, so first-order Gauss-induced probe-parity flips vanish inside the Dirac sea.
+  \item[\textup{(c)}] \emph{Operator characterization on $\Cl_4^{\mathrm{probe}}\hat{\otimes}\Cl_4^{\mathrm{cluster}}$:} On $\bbC^4\otimes\bbC^4$ with $\hat M_\alpha = M_\alpha\otimes\1_4$ and $\hat\Theta_\beta = \Gamma_5\otimes M_\beta$ obeying composite $8$-generator CAR, $C_{\alpha\beta}^{\mathrm{op}} = -(\hat M_\alpha\hat\Theta_\beta - \hat M_\beta\hat\Theta_\alpha)$ is probe-odd, cluster-odd, and total-parity-even ($[\Gamma_5^{\mathrm{tot}}, C_{\alpha\beta}^{\mathrm{op}}]=0$). For every $\Pi\in M_4(\bbC)$,
+  \begin{equation}
+    S(\Pi) \;:=\; \sum_{\alpha,\beta} \Pi_{\beta\alpha}\, C_{\alpha\beta}^{\mathrm{op}} \;=\; 0 \;\Longleftrightarrow\; \Pi^\top = \Pi.
+    \label{eq:cross-bilinear-iff}
+  \end{equation}
+  For $\Pi_{\mathrm{exc}} = vv^\dagger$ with $v=(1,i,0,0)^\top/\sqrt{2}$, $S(\Pi_{\mathrm{exc}})$ acts non-trivially inside the physical even-total-parity sector $P_{\mathrm{tot}=+}$, witnessed by
+  \[
+    \langle 2,1|\, P_{\mathrm{probe}=-} P_{\mathrm{tot}=+} S(\Pi_{\mathrm{exc}}) P_{\mathrm{tot}=+} P_{\mathrm{probe}=+} \,|0,3\rangle \;=\; -2 \;\neq\; 0
+  \]
+  (in the $M_\alpha = \sqrt{2}\,\theta_\alpha$ convention $\{M_\alpha, M_\beta\} = 2\delta_{\alpha\beta}\1$; in the physical Majorana normalization $\{\theta_\alpha,\theta_\beta\} = \delta_{\alpha\beta}\1$ this matrix element equals $-1$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+All algebraic statements are formally verified in exact $\bbZ[i]$ arithmetic in \code{Intrinsic\allowbreak Clifford\allowbreak Gauss.lean} (14 primary theorems plus 9 $\bbZ[i]$ ring helpers).
+\end{proof}
+
+\emph{Multi-color scope ($N_{\mathrm{BH}}\ge 2$):} Proposition~\ref{prop:clifford-gauss}(b)--(c) applies strictly to single-cluster-color spinor projectors $\Pi\in M_4(\bbC)$. For $N_{\mathrm{BH}}\ge 2$ colors, the total spin$\otimes$color transpose $\Pi^\top$ is \emph{not} covariant under cluster color-basis rotations $G = \1_{\mathrm{spin}}\otimes U_c$, so $\|\Pi-\Pi^\top\|_F$ is color-gauge-dependent; rather, the multi-color fermionic Gauss operator $V_G = \frac{1}{2}\sum_{i=1}^{N_{\mathrm{BH}}} \{F_i, F_i^\dagger\}$ with off-diagonal generator $F_i := \sum_{\alpha,j}((\Theta_\alpha)_{ij} - \theta_\alpha\delta_{ij})\psi_{\alpha,j}$ contracts at fixed color indices and is governed by the \emph{spin-only partial transpose} $\Pi^{T_{\mathrm{spin}}}$. Because $(G\Pi G^\dagger)^{T_{\mathrm{spin}}} = G\Pi^{T_{\mathrm{spin}}} G^\dagger$, $\Pi^{T_{\mathrm{spin}}}$ transforms \emph{covariantly} under cluster color rotations, so both the vanishing condition $\Pi - \Pi^{T_{\mathrm{spin}}} = 0$ and its unitarily invariant norm $\|\Pi - \Pi^{T_{\mathrm{spin}}}\|_F$ are strictly \emph{color-gauge-invariant}---and generically nonzero even for real-symmetric non-commuting backgrounds (audited directly in Section~\ref{sec:sym-quadriad}).
+
+To clarify precisely which dynamical features of our matrix benchmarks stem from general perturbation theory rather than SYM-specific structure, we formulate the uniformly bounded, basis-invariant perturbative Pillar~A$\to$B scaling proposition:
+
+\begin{proposition}[Uniform Perturbative Gap-to-Rigidity Scaling]
+\label{prop:perturbative-bridge}
+Let $H = \1_S\otimes H_B + \varepsilon V$ act on finite-dimensional $\cH_S\otimes\cH_E$ with binary system projectors $P_0, P_1$ ($P_0 + P_1 = \1_S$) and Hermitian $H_B = \sum_{\nu\ge 1}\Delta_\nu Q_\nu$, where $Q_g := \1_E - \sum_{\nu\ge 1}Q_\nu$ is the zero-energy ground eigenspace projector, $\{Q_\nu\}_{\nu\ge 1}$ are the spectral projectors onto distinct positive bath energies $\Delta_\nu > 0$ with $\Delta_{\min} := \min_\nu\Delta_\nu$ and inter-level spacing $\delta\Delta_{\min} := \min_{\mu\neq\nu}|\Delta_\mu - \Delta_\nu|$ (setting $\delta\Delta_{\min} = \Delta_{\min}$ if only one excited eigenspace exists), and $\rho_E$ is an initial bath state supported inside $\mathrm{ran}(Q_g)$. Consider either \textup{(a)} a \emph{fixed dimensionless family} $H_B = \Delta H_{B0}$ with fixed finite-dimensional $H_{B0}, V, \rho_E, P_0, P_1$ as $\Delta\to\infty$, or \textup{(b)} a \emph{parameter-dependent family} with uniformly bounded $\normOp{V} \le V_{\max}$, uniform spectral bounds $\Delta_{\min}/\Delta_\nu \ge c_{\mathrm{spec}} > 0$ and $\delta\Delta_{\min}/\Delta_{\min} \ge c_{\mathrm{sep}} > 0$. Assume:
+\begin{enumerate}
+  \item[\textup{(i)}] \emph{Ground-manifold selection rule:} $V_{gg} := (P_1\otimes Q_g) V (P_0\otimes Q_g) = 0$ (and hence its adjoint $(P_0\otimes Q_g) V (P_1\otimes Q_g) = 0$);
+  \item[\textup{(ii)}] \emph{Uniform basis-invariant excited-manifold transition:} Defining $L_\nu := (P_0\otimes Q_\nu) V (P_1\otimes Q_\nu) V (P_0\otimes Q_g)$, there exist an excited eigenspace $Q_\nu$, a unit witness $|\psi_0\rangle\in\mathrm{ran}(P_0)$ (or with $0\leftrightarrow 1$), and a family-uniform constant $m_* > 0$ such that
+  \begin{equation}
+    \langle\psi_0|\,\Tr_E\!\left[(\1_S\otimes\rho_E)\, L_\nu^\dagger L_\nu\right]\!|\psi_0\rangle \;\ge\; m_* \;>\; 0
+    \label{eq:prop3-basis-inv}
+  \end{equation}
+  (in regime~\textup{(a)}, any strictly positive value at one $\Delta$ automatically fixes $m_* > 0$ uniformly for all $\Delta$).
+\end{enumerate}
+Then in the perturbative regime $\varepsilon/\Delta_{\min} \ll 1$, $\varepsilon t \ll 1$, $\delta\Delta_{\min} t \gg 1$, and non-nodal $t$ satisfying $|\sin(\Delta_\nu t/2)| \ge c_0 > 0$:
+\begin{align}
+  \delta_F^{\mathrm{fresh}}(t) &\;=\; \cO\!\left(\frac{\varepsilon^2}{\Delta_{\min}^2}\right), \qquad
+  \delta_F^{\mathrm{comb}}(t) \;\le\; \varepsilon^2 \normOp{V}^2 t^2 \quad \text{(unconditional for all $t,\varepsilon,\Delta$)}, \nonumber\\
+  \delta_F^{\mathrm{comb}}(t) &\;\ge\; c(\psi_0, t)\,\varepsilon^2 t^2 - \cO\!\left(\frac{\varepsilon^2 t}{\delta\Delta_{\min}} + \varepsilon^3 t^3\right), \qquad
+  \frac{\delta_F^{\mathrm{comb}}(t)}{\delta_F^{\mathrm{fresh}}(t)} \;=\; \Omega\!\left(\Delta_{\min}^2 t^2\right),
+  \label{eq:prop3-scaling}
+\end{align}
+where $c(\psi_0, t) \ge c_0^2 c_{\mathrm{spec}}^2 m_* / (4 V_{\max}^2) > 0$ and all implied $\cO(\cdot)/\Omega(\cdot)$ constants depend only on $(V_{\max}, c_{\mathrm{spec}}, c_{\mathrm{sep}}, c_0, m_*)$. Over a fixed window $[t_1, t_2]$ satisfying $\varepsilon t_2 \ll 1$, $\delta\Delta_{\min} t_1 \gg 1$, and $\Delta_{\min}(t_2-t_1)\ge 8$, the same $\Omega(\Delta_{\min}^2 t_2^2)$ lower bound holds for the ratio of window-averaged defects $\bar\delta_F^{\mathrm{comb}}/\bar\delta_F^{\mathrm{fresh}}$ (whereas Table~\ref{tab:sym-quadriad} additionally reports the empirical pointwise window median $\mathrm{med}_t[\delta_F^{\mathrm{comb}}(t)/\delta_F^{\mathrm{fresh}}(t)]$). Conversely, when~\textup{(i)} fails with a family-uniform lower bound $\langle\psi_0|\Tr_E[(\1_S\otimes\rho_E) V_{gg}^\dagger V_{gg}]|\psi_0\rangle \ge m_0 > 0$, both $\delta_F^{\mathrm{fresh}}(t)$ and $\delta_F^{\mathrm{comb}}(t)$ scale as $\Theta(\varepsilon^2 t^2)$ with constants depending only on $(V_{\max}, m_0)$, leaving $\delta_F^{\mathrm{comb}}/\delta_F^{\mathrm{fresh}} = \Theta(1)$ independent of $\Delta_{\min}$.
+\end{proposition}
+
+\begin{proof}[Perturbative proof (three-step bounds, audited in Module~S6)]
+(1)~\emph{Exact Duhamel upper bound on $\delta_F^{\mathrm{comb}}(t)$:} Since $H_0 = \1_S\otimes H_B$ commutes with $P_0, P_1$, $(P_0\otimes\1_E)e^{-iH_0 t}(P_1\otimes\1_E) = 0$. By Duhamel's formula $\|U(t) - e^{-iH_0 t}\|_{\mathrm{op}} \le \varepsilon\normOp{V}t$, so $\|(P_0\otimes\1_E)U(t)(P_1\otimes\1_E)\|_{\mathrm{op}} \le \varepsilon\normOp{V}t$. Writing $A_{1,0}^{\mathrm{comb}} = \Tr_E[(\1_S\otimes\rho_E) U^\dagger (P_1\otimes\1_E) U^\dagger (P_0\otimes\1_E) U (P_1\otimes\1_E) U]$ and using $(P_1\otimes\1_E) U^\dagger (P_0\otimes\1_E) U (P_1\otimes\1_E) \le \varepsilon^2\normOp{V}^2 t^2 (P_1\otimes\1_E)$ gives $A_{1,0}^{\mathrm{comb}} \le \varepsilon^2\normOp{V}^2 t^2 E_1$ (and identically for $0\leftrightarrow 1$), hence $\delta_F^{\mathrm{comb}}(t) \le \varepsilon^2\normOp{V}^2 t^2$ unconditionally.
+
+(2)~\emph{Schrieffer--Wolff upper bound on $\delta_F^{\mathrm{fresh}}(t)$:} Define the bounded reduced resolvent $R := \sum_{\mu\ge 1}\Delta_\mu^{-1} Q_\mu$ ($\normOp{R} = 1/\Delta_{\min}$) and anti-Hermitian generator $S := \varepsilon(RVQ_g - Q_gVR)$ ($\normOp{S} \le \varepsilon\normOp{V}/\Delta_{\min}$). Conjugation \cite{BravyiDiVincenzoLoss2011} gives
+\[
+  e^S H e^{-S} \;=\; H_0 + \varepsilon Q_g V Q_g + \varepsilon (\1-Q_g)V(\1-Q_g) + \cO\!\left(\frac{\varepsilon^2\normOp{V}^2}{\Delta_{\min}}\right).
+\] By condition~(i), $H_0 + \varepsilon Q_g V Q_g$ is block-diagonal in $(P_0, P_1)$ on $\mathrm{ran}(Q_g)$, so its unitary propagator preserves $P_0\otimes Q_g$ identically. Transforming back by $e^{\pm S}$ gives
+\[
+  \|(P_1\otimes\1_E)U(t)(P_0\otimes Q_g)\|_{\mathrm{op}}
+  \;\le\; \frac{2\varepsilon\normOp{V}}{\Delta_{\min}} + \cO\!\left(\frac{\varepsilon^2\normOp{V}^2 t}{\Delta_{\min}} + \frac{\varepsilon^2\normOp{V}^2}{\Delta_{\min}^2}\right),
+\]
+whence $P_0 E_1 P_0 \le C_{\mathrm{SW}}^2 P_0$ (writing $C_{\mathrm{SW}} := \|(P_1\otimes\1_E)U(t)(P_0\otimes Q_g)\|_{\mathrm{op}}$, and $0\leftrightarrow 1$), giving $A_{0,1}^{\mathrm{fresh}} = \cI_0^\dagger(P_0 E_1 P_0) \le \|P_0 E_1 P_0\|_{\mathrm{op}} E_0$ on the Section~\ref{sec:process-comb} evolve-then-project protocol and therefore $\delta_F^{\mathrm{fresh}}(t) = \cO(\varepsilon^2 V_{\max}^2/\Delta_{\min}^2)$ uniformly over all probe inputs whenever $\varepsilon t \ll 1$.
+
+(3)~\emph{Uniform witness lower bound on $\delta_F^{\mathrm{comb}}(t)$ (no global $\lambda_{\min}(E_1)>0$ assumed):} Write $\rho_E = \sum_j w_j |g_j\rangle\langle g_j|$ ($|g_j\rangle\in\mathrm{ran}(Q_g)$). On the witness $|\psi_0\rangle\in\mathrm{ran}(P_0)$ from~(ii), first-order Dyson expansion eliminates $|1, g_j\rangle$ by~(i) and leaves
+\[
+  (P_1\otimes\1_E) U(t)|\psi_0, g_j\rangle \;=\; -\varepsilon\sum_{\mu\ge 1}\frac{1 - e^{-i\Delta_\mu t}}{\Delta_\mu} (P_1\otimes Q_\mu) V |\psi_0, g_j\rangle + \cO\!\left(\frac{\varepsilon^2 V_{\max}^2 t}{\Delta_{\min}} + \frac{\varepsilon^2 V_{\max}^2}{\Delta_{\min}^2}\right).
+\]
+By Step~(2) (or $\{Q_\mu\}$-orthogonality in the Dyson sum), $\langle\psi_0|E_1(t)|\psi_0\rangle \le C_{\mathrm{SW}}(t)^2 \le \frac{4\varepsilon^2 V_{\max}^2}{\Delta_{\min}^2}(1 + \cO(\varepsilon t + \varepsilon/\Delta_{\min})) =: D_{\max}(t)$ for every~$t$, and $\langle\psi_0|E_1(t)|\psi_0\rangle > 0$ at non-nodal~$t$. Applying $(P_0\otimes\1_E)U(t)$ a second time drives the intra-eigenspace resonant transition inside $Q_\nu$ with amplitude $(-i\varepsilon t)e^{-i\Delta_\nu t}(P_0\otimes Q_\nu)V(P_1\otimes Q_\nu)$ (while inter-eigenspace $\mu\neq\nu$ transitions remain $\cO(\varepsilon V_{\max}/\delta\Delta_{\min})$). By~\eqref{eq:prop3-basis-inv}, the numerator $\langle\psi_0|A_{1,0}^{\mathrm{comb}}(t)|\psi_0\rangle$ is bounded below by $\frac{4\sin^2(\Delta_\nu t/2)}{\Delta_\nu^2}\,\varepsilon^4 t^2 m_*$ minus $\cO(\varepsilon^4 t/(\Delta_{\min}^2\delta\Delta_{\min}) + \varepsilon^5 t^3/\Delta_{\min}^2)$. From the defining Loewner bound $A_{1,0}^{\mathrm{comb}}(t) \le \delta_F^{\mathrm{comb}}(t) E_1(t)$, we obtain $\delta_F^{\mathrm{comb}}(t) \ge \langle\psi_0|A_{1,0}^{\mathrm{comb}}(t)|\psi_0\rangle / D_{\max}(t)$, cancelling $\varepsilon^2/\Delta_{\min}^2$ uniformly with leading constant at least $c_0^2 c_{\mathrm{spec}}^2 m_* /\allowbreak (4 V_{\max}^2)$ (absorbing the $1 + \cO(\varepsilon t + \varepsilon/\Delta_{\min})$ factor) without assuming global full rank of $E_1$, establishing~\eqref{eq:prop3-scaling}. On a window $[t_1, t_2]$ with $\varepsilon t_2 \ll 1$, $\delta\Delta_{\min} t_1 \gg 1$, and $\Delta_{\min}(t_2 - t_1) \ge 8$, replacing $D_{\max}(t)$ by the uniform ceiling $D_{\max} := D_{\max}(t_2)$ gives $\delta_F^{\mathrm{comb}}(t) \ge \langle\psi_0|A_{1,0}^{\mathrm{comb}}(t)|\psi_0\rangle / D_{\max}$ for every $t\in[t_1, t_2]$. Integrating directly over $[t_1, t_2]$ and noting that on $[(t_1+t_2)/2, t_2]$ both $t^2 \ge t_2^2/4$ and $\frac{2}{t_2-t_1}\int_{(t_1+t_2)/2}^{t_2} 4\sin^2(\Delta_\nu t/2)\,dt \ge 1$ (since $\Delta_\nu(t_2-t_1) \ge \Delta_{\min}(t_2-t_1) \ge 8$) gives $\frac{1}{t_2-t_1}\int_{t_1}^{t_2} 4\sin^2(\Delta_\nu t/2)\,t^2\,dt \ge t_2^2/8$. Hence $\bar\delta_F^{\mathrm{comb}} = \Omega(\varepsilon^2 t_2^2)$, which divided by Step~(2)'s uniform bound $\bar\delta_F^{\mathrm{fresh}} = \cO(\varepsilon^2 V_{\max}^2/\Delta_{\min}^2)$ yields $\bar\delta_F^{\mathrm{comb}}/\bar\delta_F^{\mathrm{fresh}} = \Omega(\Delta_{\min}^2 t_2^2)$. Failure of~(i) with uniform $m_0 > 0$ opens a direct $\Theta(\varepsilon t)$ flip inside $Q_g$, making both defects $\Theta(\varepsilon^2 t^2)$ and their ratio $\Theta(1)$.
+\end{proof}
+
+\emph{Necessity of both eigenspace projection and uniform transition strength ($m_* > 0$):} Two distinct obstructions demonstrate why both features of~\eqref{eq:prop3-basis-inv} are indispensable:
+(1)~\emph{Degenerate eigenspaces:} Checking~\eqref{eq:prop3-basis-inv} on individual eigenvectors inside a degenerate eigenspace fails. On $\bbC^2_S\otimes\bbC^3_E$ with $H_B = \Delta(|a\rangle\langle a| + |b\rangle\langle b|)$ and $V = \sigma_x\otimes(|a\rangle\langle g| + |g\rangle\langle a| + |b\rangle\langle b|)$, $|n\rangle = (|a\rangle+|b\rangle)/\sqrt{2}$ has $\|P_0 V_{nn} P_1 V_{ng} P_0\| = 1/(2\sqrt{2}) > 0$, yet the eigenspace product $(P_0\otimes Q_\Delta)V(P_1\otimes Q_\Delta)V(P_0\otimes Q_g)$ vanishes identically, forcing $\delta_F^{\mathrm{comb}}(t) = \delta_F^{\mathrm{fresh}}(t) = \frac{4\varepsilon^2}{\Delta^2+4\varepsilon^2}\sin^2(\frac{t}{2}\sqrt{\Delta^2+4\varepsilon^2})$ and ratio $\equiv 1$ at all non-nodal~$t$ (verified to $10^{-11}$ in Module~S6 across $\Delta/\pi\in\{9,31,101\}$).
+(2)~\emph{Non-uniform families:} Pointwise nonvanishing of~\eqref{eq:prop3-basis-inv} at each $\Delta$ without a uniform lower bound $m_* > 0$ also fails to imply $\Omega(\Delta_{\min}^2 t^2)$ growth. In Module~S6, both a $4$-dimensional vanishing-coupling family ($H_B=\mathrm{diag}(0,\Delta)$, $V=\sigma_x\otimes B_\eta$ with $B_\eta = \bigl(\begin{smallmatrix} 0 & \sqrt{1-\eta} \\[2pt] \sqrt{1-\eta} & \eta \end{smallmatrix}\bigr)$, $\eta=\Delta^{-2}$, $\|V\|_{\mathrm{op}}=1$, $\varepsilon=\Delta^{-1}$, $t=1$) and a $6$-dimensional non-degenerate rotating-eigenbasis family ($H_B = \Delta|a_\theta\rangle\langle a_\theta| + 2\Delta|b_\theta\rangle\langle b_\theta|$ with $|a_\theta\rangle = \cos\theta|a\rangle + \sin\theta|b\rangle$ and $|b_\theta\rangle = -\sin\theta|a\rangle + \cos\theta|b\rangle$, fixed $V$ above, $\theta = \Delta^{-3/2}$, $\varepsilon=\Delta^{-1}$, $t=1$) satisfy~\textup{(i)} and pointwise~\textup{(ii)} at every $\Delta$, yet along these non-nodal sequences their comb/fresh ratios converge straight to unity ($1.018 \to 1.005 \to 1.0016 \to 1.0005$ across $\Delta/\pi\in\{9,31,101,301\}$ in 4D, and $1.00065 \to 1.00005 \to 1.000005$ across $\Delta/\pi\in\{9,31,101\}$ in 6D, contrasted with fixed $\theta=0.45$ growing $10.9\times \to 106.9\times \to 1{,}113\times$).
+
+\emph{Analytical verification of uniform $m_* = 3$ for Model~1 across all $r>0$:} In Model~1 ($\rho_E(r) = (\1_4/4)\otimes|\Omega(r)\rangle\langle\Omega(r)|$, particle--hole gap $\Delta(r) = 2g\sqrt{r^2 + 0.52} \simeq 2gr$ with $a_2=0.6, a_3=0.4$ giving $a_2^2+a_3^2=0.52$), the quartic Gauss interaction $H_{4F} = \frac{1}{2}((G_F^1)^2 + (G_F^2)^2)$ is built from $G_{12}^{\mathrm{coset}} = (G_F^1 - i G_F^2)/\sqrt{2} = \sum_{\alpha=0}^3 (\Theta_\alpha - \theta_\alpha)\psi_\alpha$, which---together with probe chirality $\Gamma_5 = -4\theta_0\theta_1\theta_2\theta_3$---is invariant under simultaneous $SO(4)$ spinor rotations. Because the normalized mass matrix $\hat M_F(r) = M_F(r)/(g\sqrt{r^2+0.52})$ is real symmetric with eigenvalues $(+1,+1,-1,-1)$, there exists an explicit $O(r)\in SO(4)$ satisfying $\hat M_F(r) = O(r)\gamma^1 O(r)^\top$; its unitary Fock lift maps $(Q_g(r), Q_{1\text{-ph}}(r), \rho_E(r))$ onto the $r\to\infty$ limit while leaving $H_{4F}$ and $(P_{\mathrm{even}}, P_{\mathrm{odd}})$ invariant. Consequently, both $\|L_{1\text{-ph}}(r)\|_{\mathrm{op}} \equiv 2\sqrt{2} \approx 2.8284$ and the bath-weighted spectrum $\Spec(\Tr_E[(\1_4\otimes\rho_E(r))\,L_{1\text{-ph}}(r)^\dagger L_{1\text{-ph}}(r)]) \equiv (0,0,3,3)$ ($m_* \equiv 3 > 0$) are \emph{strictly constant for every $r>0$} (confirmed numerically in Module~S6 across $r\in\{3,5,12,20,40,80,200,\infty\}$). Thus Model~1 satisfies the uniform transition bound $m_* \equiv 3$ of Proposition~\ref{prop:perturbative-bridge}\textup{(b)} for every $r>0$. In the large-$r$ perturbative regime ($\varepsilon = r^{-2}$, $\Delta(r)\simeq 2gr$), Proposition~\ref{prop:perturbative-bridge} yields $\delta_F^{\mathrm{fresh}}(t) = \cO(r^{-6})$, $\delta_F^{\mathrm{comb}}(t) = \Theta(t^2 r^{-4})$, and $\delta_F^{\mathrm{comb}}(t)/\delta_F^{\mathrm{fresh}}(t) = \Omega(t^2 r^2)$ under the non-nodal condition (and the corresponding $\Omega(r^2 t_2^2)$ lower bound for the continuous window-averaged ratio $\bar\delta_F^{\mathrm{comb}}/\bar\delta_F^{\mathrm{fresh}}$ whenever $\Delta(r)(t_2-t_1)\ge 8$; along exact nodal sequences $r_n=\sqrt{(n\pi/(gt))^2-0.52}$, or simultaneously across the $21$-point grid $t_j=(5+j)/10$ at $r_n=\sqrt{(10\pi n/g)^2-0.52}$ (where $\Delta(r_n)=20\pi n$), first-order fresh amplitudes vanish and $\delta_F^{\mathrm{fresh}}$ decays faster as $\cO(r_n^{-10})$, highlighting the distinction between continuous window averages and finite-grid medians). This confirms that the $\Omega(t^2 r^2)$ enhancement is a \emph{general uniform selection-rule plus growing-gap effect} instantiated organically by single-color SYM Dirac-sea symmetry rather than a feature unique to SYM.
+
+\subsection{Fixed-Background SYM Benchmarks vs.\ Selection-Rule-Matched Random Control}
+\label{sec:sym-quadriad}
+
+Module~S6 audits four reduced fixed-background gauged SYM-inspired Hamiltonians (truncation caveats: Models~1--3 have $N_{\mathrm{BH}}=1$, Model~1 omits bosonic strings, all four hold $X_{\mathrm{sep}}$ fixed as a c-number) alongside a \emph{20-seed selection-rule-matched versus generic random control} (Figure~\ref{fig:sym-backflow} and Table~\ref{tab:sym-quadriad}). To avoid time-grid selection bias, Table~\ref{tab:sym-quadriad} reports \emph{pre-specified dense-window medians and interquartile ranges (IQRs)} over $21$ uniform points in $t\in[0.5, 2.5]$ (41 points for the 20-seed control), with the legacy 3-point grid $t\in\{1.1,1.7,2.3\}$ retained in Appendix~\ref{app:ward-derivation} for comparison.
+
+\emph{Numerical diagnostic scope and aggregate verification:} All Loewner ratios $\delta = \inf\{\delta\ge 0: A\le\delta E\}$ in Modules~S3--S6 are computed by a power-of-$2$ pre-scaled, scale-invariant numerical estimator (\code{certify\_loewner\_ratio}, overflow/underflow-safe across $[2^{-1074}, \mathrm{DBL\_MAX}]$) separating analytical exact-support mode from numerical eigendecomposition mode. In numerical mode, eigenvalues of $E$ at or below $\mathrm{tol}\cdot\|E\|_{\mathrm{op}}$ ($\mathrm{tol}=10^{-12}$) are classified as \emph{unresolved}: strictly positive unresolved directions (down to $2^{-52}, 2^{-50}$) are retained with status \code{indeterminate\_rank}, and unbounded leakage on non-positive directions returns \code{indeterminate\_unbounded}. In exact-support mode, the known kernel block is extracted directly from unscaled $A$ and independently power-of-$2$ pre-scaled (preserving scale invariance across common binary64 factors $s\in[1,2^{1023}]$), returning \code{certified\_infinite} \emph{only} for analytically empty support with $A>0$ or kernel leakage exceeding exact relative tolerance (scale-invariant below $10^{-30}$); sub-threshold positive kernel leaks (including $2^{-54}$) return \code{indeterminate\_kernel}, and loss of float64 positivity inside a non-empty support block (e.g.\ $\det = 2^{-56}$) returns \code{indeterminate\_support\_rank} (\code{overflow\_infinite} flags output-scale float64 overflow, possible for finite ratios near $\mathrm{DBL\_MAX}$, distinct from analytically certified kernel divergence \code{certified\_infinite}). Scalar wrappers separate diagnostics from certification: \code{generalized\_\allowbreak max\_\allowbreak ratio} returns \code{NaN} on \code{indeterminate\_\allowbreak kernel}, \code{indeterminate\_\allowbreak support\_\allowbreak rank}, \code{indeterminate\_\allowbreak underflow}, and \code{indeterminate\_\allowbreak nonfinite} by default (and on \emph{all} \code{indeterminate*} when \code{strict\_\allowbreak status=True}); \code{floor\_\allowbreak regularized\_\allowbreak loewner\_\allowbreak ratio} returns \code{NaN} on all \code{indeterminate*} and bound-inversion statuses; and multi-branch aggregators propagate \code{NaN} invariantly under outcome-label permutation while tracking per-branch statuses. The floor-regularized S-lemma solver uses exact power-of-$2$ pre-scaling, entrywise off-diagonal checks, exact rational (\code{Fraction}) Charnes--Cooper with tightest outward binary64 enclosure on exact-diagonal pairs, Sterbenz-exact shifted differences $D_E = H_E - p_{\min}\1$ (gating \code{zero\_A} on certified feasibility and rejecting non-finite/$p_{\min}<0$ inputs), geometric bracketing with dimensionless \code{rel\_gap}, Hellmann--Feynman primal refinement, outward-safe universal caps, and \code{Fraction}-backed directed outward binary64 scaling with post-scaling $\mathrm{rel\_gap}\le 10^{-6}$ certification gating across \emph{all} non-diagonal boundary (1D exact rational / multi-D one-sided \code{eigh} margins on diagonal $E$), unconstrained, and interior paths (ensuring basis-consistent outward enclosure and indeterminate/\code{NaN} gating down to subnormals $4w/3, 8w/3, 16w/3$ at $w=2^{-1074}$). Both \code{eval\_\allowbreak comb\_\allowbreak full} and \code{eval\_\allowbreak floor\_\allowbreak rigidity\_\allowbreak sweep} use bucketed exponent-scaled Hermitian accumulators preserving positive weights across degenerate-subspace rotations down to $2^{-1074}$ on explicit \code{bath\_\allowbreak ensemble} inputs and exact diagonal baths. Separately, \code{eval\_\allowbreak comb\_\allowbreak full} certifies exact binary-rational rank-1 pure states via \code{Fraction}, while general non-diagonal baths without \code{bath\_\allowbreak ensemble} stay bounded by float64 \code{eigh} ($\sim 10^{-16}$) and flag \code{bath\_\allowbreak rank\_\allowbreak unresolved=True} (marking finite retrodiction outputs uncertified diagnostics when active-subblock eigenvalues lie within $10^{-12}w_{\max}$, incl.\ uncertified near-pure candidates). The retrodiction diagnostics \code{comb\_\allowbreak eta\_\allowbreak B\_\allowbreak uniform\_\allowbreak prior} and \code{comb\_\allowbreak eta\_\allowbreak B\_\allowbreak worst} combine exponent-normalized accumulation, tropical max-plus exponent propagation (excluding only true structural zeros with no nonzero path at any scale and propagating \code{NaN}/unresolved to \emph{both} metrics upon float64 cancellation or multi-factor subnormal amplitude loss), per-column-scaled common-exponent $(N_z,D_z)$ reconstruction, and strict enforcement of $0\le\bar\eta_B\le\eta_B^{\mathrm{worst}}\le 1$ on finite outputs; transparently, cancellation detection certifies denominator reliability ($d_z>0$) rather than relative accuracy on vanishingly small numerators atop $\cO(1)$ denominators. Regression suites pass across Modules~S3 (16 Loewner cases incl.\ $10^{-50}$, $s\in[1,2^{1023}]$, and coexisting $2^{1022}/2^{-1074}$ exact-support scale invariance, $2^{1030}$/$2^{-1100}$ overflow/underflow, indefinite $\sigma_x$), S4 (scale, 1D/multi-D non-diagonal boundary $1/3$, rotated/interior subnormals $4w/3, 8w/3, 16w/3$, Pauli $4/3$, near-edge $10^{-12}$, multi-scale $2^{-536}/2^{-1000}$ edges, \code{NaN}/infeasible), and S5 (tiny-weight diagonal baths, 32D $w=2^{-120}$ \& structural zeros, 64D cancellation, 192D $w=2^{-1074}$ $H_4/2$ two-metric invariance, App.~C $d_1=3\cdot 2^{-2151}$ subnormal-path underflow, dyadic pure $J_4/4$, near-pure rank-2 \code{bath\_\allowbreak rank\_\allowbreak unresolved}). Across all $142{,}372$ well-resolved Loewner evaluations executed in Module~S6, the pre-truncation minimum eigenvalue ratio across every call is $\lambda_{\min}(E)/\lambda_{\max}(E) \ge 5.00\times 10^{-12} > 10^{-12}$ ($142{,}042$ \code{numerical\_finite}, $330$ \code{ill\_conditioned}, \textbf{0} unresolved, \textbf{0} rank-truncated, \textbf{0} indeterminate calls, worst mixed residual $\varepsilon_{\mathrm{num}} \le 4.27\times 10^{-14}$).
+
+\begin{table}[tbp]
+\centering
+\caption{Pre-specified dense-window ($t\in[0.5, 2.5]$) medians and IQRs for fixed-background SYM Models~1--4 (21-pt grid; Model~4 projected onto the residual gauge-neutral singlet subspace) and 20-seed selection-rule-matched vs.\ generic random controls (41-pt grid, $\varepsilon=0.05$, Module~S6). Here ``Pt.\ med.\ ratio'' denotes the median of the pointwise comb/fresh ratio $\delta_F^{\mathrm{cb}}(t)/\delta_F^{\mathrm{fr}}(t)$ across the time grid (not the quotient of separate medians).}
+\label{tab:sym-quadriad}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.20cm}rrrrrrr@{}}
+\toprule
+\textbf{Model / Control (Config)} & $r/\Delta$ & $\mathrm{med}(\delta_F^{\mathrm{fr}})$ & $\mathrm{med}(\delta_F^{\mathrm{cb}})$ & \textbf{Pt.\ med.\ ratio} & \textbf{Ratio IQR} & $\mathrm{med}(\delta_B^{\mathrm{cb}})$ & $\mathrm{med}(\eta_B^{\mathrm{cb}})$ \\
+\midrule
+Mod.~1: $U(2),D{=}3$ pure-F (256D) & $r{=}3$  & $1.34\text{e-}3$ & $4.51\text{e-}2$ & 43.9$\times$ & $[18.9, 95.2]$ & 1.029 & 0.514 \\
+Mod.~1: $U(2),D{=}3$ pure-F (256D) & $r{=}20$ & $1.64\text{e-}8$ & $2.12\text{e-}5$ & \textbf{2,028$\times$} & $[539, 3{,}386]$ & 0.999 & 0.500 \\
+\addlinespace[1.5pt]
+Mod.~2: $U(2),D{=}2$ BF ($\Lambda_B{=}4$, 240D) & $r{=}10$ & $2.32\text{e-}4$ & 0.2046 & 881.7$\times$ & $[618, 1{,}428]$ & 1.025 & 0.551 \\
+Mod.~2: $U(2),D{=}2$ BF ($\Lambda_B{=}4$, 240D) & $r{=}20$ & $3.43\text{e-}5$ & 0.1074 & \textbf{5,132$\times$} & $[1{,}399, 7{,}265]$ & 0.993 & 0.524 \\
+\addlinespace[1.5pt]
+Mod.~3: $U(2),D{=}3$ non-Ab.\ ($\Lambda_B{=}3$, 1600D) & $r{=}3$  & $4.48\text{e-}2$ & 0.5753 & 14.0$\times$ & $[10.1, 15.8]$ & 1.379 & 0.773 \\
+Mod.~3: $U(2),D{=}3$ non-Ab.\ ($\Lambda_B{=}3$, 1600D) & $r{=}10$ & $1.01\text{e-}3$ & 0.4596 & 443.1$\times$ & $[353, 609]$ & 1.051 & 0.623 \\
+Mod.~3: $U(2),D{=}3$ non-Ab.\ ($\Lambda_B{=}3$, 1600D) & $r{=}20$ & $1.32\text{e-}4$ & 0.3279 & \textbf{3,087$\times$} & $[1{,}196, 3{,}910]$ & 1.036 & 0.558 \\
+\addlinespace[1.5pt]
+Mod.~4: $U(3),D{=}2$ neutral ($R{=}0$, 512D)$^\ddagger$ & $r{=}5$ & $5.88\text{e-}5$ & $1.41\text{e-}4$ & 2.51$\times$ & $[2.38, 2.61]$ & 1.000 & 0.500 \\
+Mod.~4: $U(3),D{=}2$ neutral ($R{=}1$, 512D)$^\ddagger$ & $r{=}5$ & $5.24\text{e-}5$ & $4.46\text{e-}4$ & 8.51$\times$ & $[5.37, 53.2]$ & 1.000 & 0.500 \\
+\addlinespace[1.5pt]
+\textbf{20-seed Generic} ($\langle g|B|g\rangle\neq 0$) & $\Delta{=}8$  & $3.82\text{e-}4$ & $7.71\text{e-}4$ & 1.85$\times$ & $[1.01, 7.89]^\dagger$ & --- & --- \\
+\textbf{20-seed Generic} ($\langle g|B|g\rangle\neq 0$) & $\Delta{=}32$ & $3.71\text{e-}4$ & $5.98\text{e-}4$ & \textbf{1.63$\times$} & $[1.00, 6.10]^\dagger$ & --- & --- \\
+\textbf{20-seed Matched} ($\langle g|B|g\rangle{=}0$) & $\Delta{=}8$  & $1.19\text{e-}5$ & $5.85\text{e-}4$ & 39.1$\times$ & $[17.6, 110]^\dagger$ & --- & --- \\
+\textbf{20-seed Matched} ($\langle g|B|g\rangle{=}0$) & $\Delta{=}32$ & $8.74\text{e-}7$ & $4.33\text{e-}4$ & \textbf{490.6$\times$} & $[229, 1{,}419]^\dagger$ & --- & --- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{0.95\textwidth}\tiny
+$^\dagger$For 20-seed controls, bracketed intervals denote the 10\%--90\% inter-seed quantile band across the 20 independent realizations.
+$^\ddagger$Model~4 bath projected onto the residual gauge-neutral singlet kernel ($16/256$ at $R{=}0$, $40/256$ at $R{=}1$); unprojected bath gives $1.76\times$ / $6.93\times$.
+\end{minipage}
+\end{table}
+
+Five main conclusions emerge from Module~S6:
+\begin{enumerate}
+  \item \emph{Single-color projector symmetry vs.\ multi-color spin-partial-transpose Gauss transitions (Proposition~\ref{prop:clifford-gauss}):} In single-color Model~1 (256D $U(2), D=3$, $SU(2)$ Lie error $1.07\times 10^{-14}$), the real-symmetric background yields Dirac-sea flip norm $\|P_{\mathrm{odd}} P_{\mathrm{vac}} H_{4F} P_{\mathrm{vac}} P_{\mathrm{even}}\| = 1.33\times 10^{-15}$ versus $5.657$ in the $1$-particle-hole excited manifold. Proposition~\ref{prop:clifford-gauss}(c)'s single-color $4\times 4$ criterion is $\Pi^\top = \Pi$: a commuting non-real Hermitian term ($5\gamma^1 + 0.5i\gamma^2\gamma^3$, below the gap) preserves $\|\Pi-\Pi^\top\|_F = 1.21\times 10^{-16}$, whereas $\delta M_F = i\gamma^1\gamma^2$ ($\kappa=1.0$) yields $\|\Pi-\Pi^\top\|_F = 0.3873$ and directly opens a Dirac-sea flip of $0.5477 > 0$. In single-color $D=9$ BMN, the physical mass $M_F = gr\gamma^9 + \frac{i\mu}{4}\gamma^{123}$ ($r=5, \mu=3, g=1$, $16\times 16$ spinor, anticommuting with $\gamma^9$) breaks spinor symmetry ($\|\Pi-\Pi^\top\|_F = 0.5934$; note that the Lean-verified cross-bilinear in~\eqref{eq:cross-bilinear-iff} is $4\times 4$, while $D=9$ requires its $16\times 16$ spinor counterpart). Crucially, for \emph{multi-color} backgrounds ($N_{\mathrm{BH}}\ge 2$), total spin$\otimes$color transpose $\|\Pi-\Pi^\top\|_F$ is \emph{color-gauge-dependent}: on a two-component $(J^y, J^z)$ $D=3, j=1$ fuzzy-sphere background ($M = 5\gamma^1\otimes\1_3 - \gamma^2\otimes J^y - \gamma^3\otimes J^z$), $\|\Pi-\Pi^\top\|_F = 0.5469$ in the standard basis drops to $2.10\times 10^{-15}$ under the cluster color rotation $U_c = \exp(i\pi J^z/2)$, whereas the \emph{color-gauge-invariant norm} $\|\Pi - \Pi^{T_{\mathrm{spin}}}\|_F = 0.05339$ of the covariant spin-only partial transpose is strictly invariant. Moreover, even a \emph{real-symmetric} non-commuting $2$-color background ($N_{\mathrm{BH}}=2, A^2=\sigma_x, A^3=\sigma_z, r=5$, mass matrix $M_F = r\gamma^1\otimes\1_2 - \gamma^2\otimes\sigma_x - \gamma^3\otimes\sigma_z$ in $H_F^{\mathrm{off}} = -\psi^\dagger M_F\psi$, Dirac-sea occupancy projector $C := \sum_{E_\lambda>0}|\lambda\rangle\langle\lambda|$) has total $\|C-C^\top\|_F = 0$ identically, yet nonzero spin-only partial transpose $\|C-C^{T_{\mathrm{spin}}}\|_F = \sqrt{2}(1 - 5/\sqrt{29}) = 0.10115$, which opens a genuine physical even-total-parity, zero-relative-$U(1)$-charge ($N_{\mathrm{off}}=4$) fermionic Gauss matrix element ($-0.02529$, or $-0.001011$ with $r^{-2}$, evaluated directly in the $18$-mode Fock space between the $10$-mode diagonal + $8$-mode off-diagonal basis states $|0000000000\rangle_{\mathrm{diag}}\otimes|\Omega_{\mathrm{sea}}\rangle$ and $|0100000001\rangle_{\mathrm{diag}}\otimes|\Omega_{\mathrm{sea}}\rangle$ flipping one probe and one cluster mode; commuting $A^2=A^3=\sigma_z$ gives $-4.7\times 10^{-19}$).
+  \item \emph{Distinguishing Gauss selection rules, Yukawa transitions, residual neutrality, and general gap scaling (Proposition~\ref{prop:perturbative-bridge}):} In Model~1 (pure-fermion Gauss coset), dense-window medians follow slopes $-5.94$ (fresh) and $-4.04$ (comb), matching Proposition~\ref{prop:perturbative-bridge}. In Models~2 and~3 (dynamical bosonic strings $W^{2,3}$, quartic $[X^2,X^3]^2$, Yukawa, and $Q_{\mathrm{tot}}=0$ Gauss up to $\dim 1600$ at $\Lambda_B=3$, with $\Lambda_B=2\to 3$ agreement $\le 1.6\%$ at $r\ge 10$ on 21-point medians [$\le 0.41\%$ at $r=20$; $4.6\text{--}7.2\%$ at strongly coupled $r=3$, and $\le 1.9\%$ across $r\in[3,20]$ on 3-point averages]), first-order \emph{Yukawa} boson+fermion pair creation dominates the absolute amplitude (turning off Yukawa at $r=10, \Lambda_B=2$ lowers $\delta_F^{\mathrm{comb}}$ by $79\times$ and $\delta_F^{\mathrm{fresh}}$ by $155\times$, raising the ratio from $336.5\times$ to $659.2\times$). In Model~4 (512D $U(3), D=2$), projecting the initial bath onto the physical residual gauge-neutral singlet subspace ($16/256$ kernel for unbroken $U(2)$ at $R=0$, unprojected weight $0.25$; $40/256$ kernel for unbroken $U(1)^2$ at $R=1$, unprojected weight $0.50$) raises the $r=5$ median ratio from $2.51\times$ ($R=0$) to $8.51\times$ ($R=1$), reinforcing the unprojected trend ($1.76\times\to 6.93\times$). Most decisively, the 20-seed random control ($H = \1_2\otimes\Delta H_{B0} + \varepsilon\sigma_x\otimes B$, $\varepsilon=0.05$, $\Delta\in\{1,\dots,32\}$; Figure~\ref{fig:sym-backflow}b) starts from identical raw Hermitian draws $B_{\mathrm{raw}}$ per seed, floors $|B_{gg}|<0.25$ to $0.5$ in the generic ensemble (triggered in $1/20$ seeds), and normalizes each $B$ by its operator norm: zeroing $\langle g|B|g\rangle = 0$ turns a flat generic ratio ($1.63\times$ at $\Delta=32$, slope $-0.19$) into a $\Delta^2$-growing ratio ($490.6\times$ at $\Delta=32$, fresh slope $-2.07$, comb plateau $4.33\times 10^{-4}$, finite-interval log-log slopes $+1.82$ across the 3 points $\Delta\in\{8,16,32\}$ and $+1.90$ across the 2 points $\{16,32\}$; normalizing both ensembles by the same common raw norm gives $490.7\times$ and slope $+1.82$).
+  \item \emph{Memory-conditioned comb interpretation (Proposition~\ref{prop:process-comb}(c)):} Across Models~1--4, $\eta_B^{\mathrm{comb}}$ sits near $\frac{1-\lambda}{2-\lambda} \lesssim \frac{1}{2}$ (e.g., $0.491$ at Model~1 $r=3$ and $0.473$ in Model~3 Yukawa-off on the 3-pt grid, where finite $\lambda$ and bath memory $\mu_{\mathrm{rel}}^{(B)}$ place the Proposition~\ref{prop:process-comb}(c) floor strictly below $1/2$). Direct evaluation of $\mu_{\mathrm{rel}}^{(B)}$ in Model~1 at $t=1.7$ confirms the mechanism quantitatively: at $r=3$, $\mu_{\mathrm{rel}}^{(B)} = 0.393$ yields Proposition~\ref{prop:process-comb}(c) lower bound $0.377 \le \eta_B^{\mathrm{comb}} = 0.596$; at $r=20$, bath memory falls to $\mu_{\mathrm{rel}}^{(B)} = 0.00748$, pushing the bound tightly up to $0.498 \le \eta_B^{\mathrm{comb}} = 0.502$. Unconditional additive joint errors remain nearly equal ($\varepsilon_{\mathrm{joint}}^{\mathrm{comb}}/\varepsilon_{\mathrm{joint}}^{\mathrm{fresh}} \in [1.01, 1.14]$ at $r=20$).
+  \item \emph{Parity-superselection floor-protected rigidity sweep across Models~1--3 (Theorem~\ref{thm:bidir-rcpl}(e)):} On the pure evolve-then-project readout $\cI_x^{\mathrm{EP}}(\rho) = P_x\cE(\rho)P_x$, across all $315$ audited $(\mathrm{model}, r, t)$ window pairs ($7$ radii in Model~1, $4$ radii in Model~2 at $\Lambda_B=4$, and $4$ radii in Model~3 at $\Lambda_B=2$, each over $21$ times in $t\in[0.5,2.5]$), $E_x$ not only commutes with $P_x$ but also satisfies $E_x|_{P_x} > \frac{1}{2}P_x$ and $E_x|_{\1-P_x} \le \frac{1}{2}(\1-P_x)$ with minimum spectral margin $0.420$ (verified directly in Module~S6), forcing $P_x^{(1/2)} = P_x$ and $\|\hat\sigma_0^{\mathrm{EP}}-\hat\phi_0^{\mathrm{EP}}\|_1 = 0$ on the audited window. (This time-range restriction is essential: at strongly coupled long time $t=100$ in Model~3 at $r=3, \Lambda_B=2$, $\Spec(E_0) = \{0.968, 0.968, 0.983, 0.989\} > \frac{1}{2}$, so $P_0^{(1/2)} = \1_4 \neq P_0$ and the EP trace distance on $\1_4/4$ becomes $0.0462 > 0$.) To test Theorem~\ref{thm:bidir-rcpl}(e) non-trivially on the audited window while respecting fermion parity superselection \cite{Friis2016} (avoiding unphysical even--odd coherences and eigenvector-phase ambiguity), we evaluate the symmetric evolve--project--evolve (EPE) instrument $\cI_x^{\mathrm{EPE}}(\rho) =$ $\Tr_E[U(t/2)(P_x\otimes\1)U(t/2)(\rho\otimes\rho_E)U(t/2)^\dagger(P_x\otimes\1)U(t/2)^\dagger]$ on canonical parity-commuting block-diagonal inputs $\rho_{\mathrm{SS}}(p) = c\,\frac{P_0}{\Tr P_0} + (1-c)\,\frac{P_1}{\Tr P_1}$ ($\|P_0\rho_{\mathrm{SS}}P_1\|_F = 0$) spanning $p_{\min}\in\{0.05, 0.10, 0.25, 0.50\}$ across Models~1, 2 ($\Lambda_B=4$), and~3 ($\Lambda_B=2$) at $t=1.7$ (Figure~\ref{fig:sym-backflow}c; $\tau_{\mathrm{opt}}$ bounds are verified against the LHS at the same $\tau_{\mathrm{opt}}$, where $P_0^{(\tau_{\mathrm{opt}})} = P_0^{(1/2)}$ on every point). Actual normalized trace distance is strictly nonzero and bounded cleanly at every point ($p_{\min}=0.25$: Model~1 $r=3\to 20$ gives actual $9.77\times 10^{-4}\to 5.80\times 10^{-8}$ vs.\ bound $0.181\to 1.36\times 10^{-3}$; Model~2 gives $1.22\times 10^{-2}\to 1.35\times 10^{-4}$ vs.\ $0.980\to 6.32\times 10^{-2}$; Model~3 gives $0.116\to 6.59\times 10^{-4}$ vs.\ $2.31\to 0.130$). Note transparently that at strongly coupled Model~3 $r=3$, the upper bound $2.31$ exceeds the trivial trace-distance maximum~$2$ (becoming non-trivial at $r\ge 5$), while at weak coupling the square-root gentle-measurement term makes the bound conservative by $10^3$--$2.4\times 10^4\times$ (growing as $(\varepsilon_F/p_{\min})^{-1/2}$).
+  \item \emph{Matched-time and matched-window floor-regularized S-lemma check plus direct post-selected bath audit (Eq.~\eqref{eq:floor-reg-def}):} Imposing a fixed probability floor $p_{\min}\in\{10^{-2}, 10^{-3}\}$ in Model~1 via our doubly scale-normalized one-sided primal--dual S-lemma solver (one-sided certified relative primal--dual gap $\le 1.5\times 10^{-10}$ at $t=1.7$ [$\le 1.5\times 10^{-11}$ at $p_{\min}=10^{-2}$] and $\le 1.3\times 10^{-10}$ across all 21 window times) reveals that once $\lambda_{\min}(E_0) \ll p_{\min}$, the regularized comb/fresh ratio drops back near unity under \emph{matched} time and window comparisons: at single time $t=1.7$, $r=3\to 20$ gives $\delta_{F,\mathrm{reg}}^{\mathrm{comb}}/\delta_{F,\mathrm{reg}}^{\mathrm{fresh}} = 41.11\times \to 8.11\times \to 1.21\times \to 1.035\times$ at $p_{\min}=10^{-3}$ (unrestricted $t=1.7$ ratio at $r=20$ is $3{,}386\times$; regularized comb $8.283\times 10^{-9}$ vs.\ fresh $8.006\times 10^{-9}$; at $p_{\min}=10^{-2}$, $1.010\times$; note that at strongly coupled $r=3$, the $p_{\min}=10^{-3}$ ratio stays $41.11\times$). Across the \emph{matched 21-point dense window} ($t\in[0.5, 2.5]$) at $r=20$, the pointwise ratio median drops from $2{,}028\times$ (IQR $[539, 3{,}386]$) unrestricted to $1.022\times$ (IQR $[1.009, 1.035]$) at $p_{\min}=10^{-3}$ and $1.001\times$ (IQR $[0.998, 1.005]$) at $p_{\min}=10^{-2}$. Direct inspection of the post-selected bath state on the worst-case comb maximizing input at $t=1.7$ confirms the mechanism quantitatively: at $r=20$ (branch-$0$ probability $8.006\times 10^{-9}$), the post-selected bath weight inside the $1$-particle-hole excited eigenspace is $0.9999999959$ (with Dirac-sea ground weight zero within numerical precision, $\approx 2.3\times 10^{-18}$, and the remaining $4.1\times 10^{-9}$ in the $2$-particle-hole sector; at $r=3$, the $1$-particle-hole weight is $0.9987$). On the audited weak-coupling Model~1 regime ($r=20$), large unrestricted worst-case ratios are therefore driven by rare post-selected excited-bath branches rather than bounded-probability inputs.
+\end{enumerate}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig4_sym_benchmarks_controls.pdf}
+\caption{\textbf{Fixed-background SYM benchmarks, selection-rule control, and floor-protected rigidity bridge (Propositions~\ref{prop:clifford-gauss}--\ref{prop:perturbative-bridge}, Module~S6).} (a)~Models~1 and~3 pre-specified dense-window ($t\in[0.5,2.5]$) medians plus Yukawa-off $r=10$ (3-pt). (b)~20-seed selection-rule-matched ($\langle g|B|g\rangle=0$, 3-pt tail slope $+1.82$, ratio $491\times$ at $\Delta=32$) vs.\ generic ($\langle g|B|g\rangle\neq 0$, flat $1.63\times$) random control with 10\%--90\% bands. (c)~Floor-protected rigidity bridge across Models~1--3 on the symmetric EPE readout using parity-superselection-consistent inputs $\rho_{\mathrm{SS}}$ ($p_{\min}=0.25, t=1.7$; dotted line marks trivial trace-distance maximum~$2$; bounds are valid everywhere but conservative by $10^3$--$2.4\times 10^4\times$ at weak coupling due to square-root scaling). (d)~Model~1 time profile ($r=5$): coherent $t^{1.94}$ comb growth vs.\ off-resonant fresh oscillations.}
+\label{fig:sym-backflow}
+\end{figure}
+
+\section{Verification Scope, Formal-to-Claim Boundary, and Open Frontiers}
+\label{sec:trust-boundary}
+
+\subsection{Scope of Lean 4.36.0 Formalization and Python Audits}
+\label{sec:audit-table}
+
+Table~\ref{tab:trust} maps every theorem and benchmark in this paper to its Lean~4.36.0 coverage (\code{OSTQD\_SUSY\_RCPL}, \textbf{148} audited public declarations in \code{AxiomCheck.lean}: 131 primary theorems/lemmas plus 17 $\bbZ[\sqrt{2}]/\bbZ[i]$ ring-homomorphism helpers, \textbf{0} unaudited public theorems/lemmas, standard axioms \code{[propext, Classical.choice, Quot.sound]} only, 0 \code{sorry} or forbidden tokens), standalone Python numerical audit (\code{verify\_\allowbreak susy\_\allowbreak matrix\_\allowbreak rcpl.py}, 8,167 serialized numeric fields, 395 static \code{assert} checks, pinned in \code{requirements-lock.txt}, seed \code{20261130}, deterministic same-environment SHA-256 \code{096d1bdf221e...98d2c048d6} across consecutive single-threaded runs---certifying computational determinism rather than independent mathematical proof), unformalized bridges, and open physical frontiers.
+
+Substantive operator theorems built atop Mathlib's spectral theorem (\code{Spectral\allowbreak TraceNorm}, \code{Forward\allowbreak RelativeCPL}, \code{Bidirectional\allowbreak Rigidity}, e.g.\ \code{norm\_\allowbreak subunit\_\allowbreak effect\_\allowbreak obstruction} and \code{exact\_\allowbreak d\_\allowbreak le\_\allowbreak M\_\allowbreak additive\_\allowbreak collapse}), $\bbZ[\sqrt{2}]$ $10\times 10$ $U_{\mathrm{dep}}$ and $4\times 4$ $U_{\mathrm{backflow}}$ matrix identities (\code{Process\allowbreak TensorComb}), full-domain real crossover root equivalence and centered AM--GM (\code{Fermionic\allowbreak DiracTilt}), and $16\times 16$ $\bbZ[i]$ graded composite Clifford CAR (\code{Intrinsic\allowbreak CliffordGauss}) are explicitly separated from lightweight algebraic cores or assumed hypotheses: specifically, \code{WardEOM\allowbreak Identity.lean} takes Eq.~\eqref{eq:ward-eom-pre} as hypothesis \code{hWard} (while Appendix~\ref{app:ward-derivation} and Module~S1 establish the action-to-Hessian derivation), \code{memory\_\allowbreak conditioned\_\allowbreak comb\_\allowbreak full\_\allowbreak rank\_\allowbreak obstruction} in \code{Process\allowbreak TensorComb.lean} is a scalar-level algebraic core taking fresh-side lower bounds and memory inequalities as hypotheses, \code{sylvester\_\allowbreak negative\_\allowbreak direction\_\allowbreak iff} formalizes negative-direction existence equivalence (full inertia count is checked in Module~S1), and \code{complex\_\allowbreak boson\_\allowbreak crossover\_\allowbreak exact} proves crossover equality at $Z_*^{(\mathbb{C})}$ (full-domain comparison follows analytically from $(w+1)^3-8w^2=(w-1)(w^2-4w-1)$ and is checked in Module~S2).
+
+\begin{table}[tbp]
+\centering
+\caption{Claim-by-claim verification scope: Lean~4.36.0 (148 audited public declarations = 131 primary + 17 ring helpers), Python audits, unformalized bridges, and open frontiers.}
+\label{tab:trust}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.45cm}>{\raggedright\arraybackslash}p{3.85cm}>{\raggedright\arraybackslash}p{0.95cm}>{\raggedright\arraybackslash}p{4.15cm}>{\raggedright\arraybackslash}p{4.1cm}@{}}
+\toprule
+\textbf{Result} & \textbf{Lean 4.36.0 Scope (148 Decls)} & \textbf{Py.} & \textbf{Unformalized Bridges \& Numerical Scope} & \textbf{Open Physical / Continuum Frontiers} \\
+\midrule
+Thm~\ref{thm:forward-rcpl} & \code{SpectralTraceNorm} (31) + \code{ForwardRelativeCPL} (16): \code{spectralIndicator}, \code{hermTraceNorm}/\code{hermSign}, gentle measurement, uniform localization, $M>d$ bound, replacer floor, concrete $\bbC^3$ flooding. & S3 & Finite-dimensional $M_d(\bbC)$ scope; analytic trine saturation; 500-trial check; 16-case Loewner regression suite (incl.\ $\det=2^{-56}$ support rank, $10^{-50}$ \& $2^{1023}$ scale invariance, overflow/underflow \& wrapper checks). & Type~II/III von Neumann spectral-indicator localization \cite{Witten2022Crossed,CLPW2023}; Fewster--Verch causal measurement gluing \cite{FewsterVerch2020}. \\
+\addlinespace[1.5pt]
+Thm~\ref{thm:bidir-rcpl} & \code{BidirectionalRigidity} (23): Schatten-$1$ rigidity, floor-protected rigidity, full-rank obstruction, \code{norm\_\allowbreak subunit\_\allowbreak effect\_\allowbreak obstruction}, \code{exact\_\allowbreak d\_\allowbreak le\_\allowbreak M\_\allowbreak additive\_\allowbreak collapse} ($\delta_F+\delta_B\ge 1$), $\bbC^3$ $2\sqrt{2\delta_F}$ saturation. & S4 & $d=M+1$ continuous families ($M=3,4$); analytic $d=M$ saturation ($M=2..6$); PVM discontinuity vs.\ floor continuity \& near-degenerate boundary/infeasible regressions; 4,000 supplementary trials. & General $(\delta_F,\delta_B)$ Pareto frontiers for $d > M$; single-trial outcome actualization under Gisin no-signaling walls \cite{Gisin1990,Oppenheim2023PRX}. \\
+\addlinespace[1.5pt]
+Prop.~\ref{prop:process-comb} & \code{ProcessTensorComb} (13 + 8 $\bbZ[\sqrt{2}]$): $10\times 10$ $U_{\mathrm{dep}}$, $4\times 4$ $U_{\mathrm{backflow}}$ matrix identities, Markov recovery, scalar algebraic core \code{memory\_\allowbreak conditioned\_\allowbreak comb\_\allowbreak full\_\allowbreak rank\_\allowbreak obstruction}. & S5 & Two-step combs ($k=2$); operator-to-scalar reduction of Prop.~\ref{prop:process-comb}(c); $\delta_B^{\mathrm{comb}}=+\infty$ on $U_{\mathrm{backflow}}$ under $\inf\emptyset=+\infty$; bath-reset interpolation $p_{\mathrm{reset}}\in[0,1]$; tiny-weight mixed-bath regression. & Multi-step ($k\ge 3$) process-tensor rigidity; continuous-time open QFT combs \cite{MilzModi2021,Pechukas1994}. \\
+\addlinespace[1.5pt]
+Thm~\ref{thm:ward-eom} & \code{WardEOMIdentity} (15): algebraic consequences of assumed \code{hWard} Eq.~\eqref{eq:ward-eom-pre} ($K_c\ge\1$, $K_c V_c^{\mathrm{tot}}$, on-shell coincidence, commuting witness, YM trace sign, BMN gap dichotomy, Sylvester negative-direction existence iff). & S1 & Action-to-Hessian derivation for massless SYM \& $SO(6)$ BMN (Appendix~\ref{app:ward-derivation}; full Hessians $\le 5.44\times 10^{-14}$); full Sylvester inertia count; $r=0$ BMN ghost; Yoshida Virial--Ward; Class~(A) Schwinger baseline. & Multi-loop non-perturbative backreaction; $SO(3)$-axis Myers cross-couplings; dynamical tachyon condensation \cite{KabatLifschytz1998,BerensteinTrancanelli2011}. \\
+\addlinespace[1.5pt]
+Thm~\ref{thm:fermion-tilt} & \code{FermionicDiracTilt} (19): centered AM--GM non-removability, full root existence/uniqueness/iff for $Z_*^{(\mathbb{R})}$, crossover equality at $Z_*^{(\mathbb{C})}=9+4\sqrt{5}$, monomial scaling ratio. & S2 & Quadratic adiabatic reduction; asymptotic roots; analytic complex crossover $(w-1)(w^2-4w-1)$; dimension-dependent thresholds ($D\in\{2,3,5,9\}$); $D=5$ Slater overlap; $N_{\mathrm{BH}}=2, D=2$ Krylov infall. & Strong-coupling interior at $r\lesssim r_{\mathrm{strong}}$; finite-temperature $R_{\mathrm{BH}}(T)$; dynamical $D=9$ multi-color evaporation \cite{BFSS1997,HartnollLiu2025}. \\
+\addlinespace[1.5pt]
+\mbox{Props~\ref{prop:clifford-gauss}--\ref{prop:perturbative-bridge}} & \code{IntrinsicCliffordGauss} (14 + 9 $\bbZ[i]$): single-color $16\times 16$ graded composite $\Cl_4\hat\otimes\Cl_4$ CAR, $S(\Pi)=0\iff\Pi^\top=\Pi$, even-sector witness; trace cyclicity. & S6 & Fixed c-number $X_{\mathrm{sep}}$; multi-color spin partial transpose \& 2-color 18-mode Fock witness; uniform Prop.~\ref{prop:perturbative-bridge}, 4D/6D counterexamples, Model~1 $m_*\equiv 3$; Models~1--4 (neutral Mod.~4, 315-pair EP + $t=100$, parity-SS EPE, matched 21-pt S-lemma, 20-seed control; 142,372 calls). & Operator-valued Riesz $P_O$; thermodynamic large-$N_{\mathrm{BH}}\to\infty$ bath limit; dynamical $X_{\mathrm{BH}}^I(t)$ backreaction and non-isometric interior codes \cite{Akers2024}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cautious Outlook}
+\label{sec:qg-lessons}
+
+The results proved here are finite-dimensional instrument theorems (Pillar~B) and fixed-background matrix-model analyses (Pillars~A and~A$\times$B); they do not solve black-hole evaporation or non-perturbative quantum gravity. In particular, our matched primal--dual S-lemma checks on Model~1 at $r=20$ demonstrate that imposing a fixed probability floor ($p_{\min}=10^{-3}$) reduces the comb/fresh ratio from $2{,}028\times$ to $1.022\times$ on the 21-point window median (and from $3{,}386\times$ to $1.035\times$ at $t=1.7$, while strongly coupled $r=3$ remains $41.11\times$ at $t=1.7$), confirming alongside direct post-selected bath weights ($0.9999999959$ excited) that large unrestricted weak-coupling worst-case ratios are dominated by rare post-selected excited-bath branches rather than bounded-probability regimes. Three concrete next-stage directions follow directly from our verified boundaries:
+(1)~extending the $1\le d\le M$ additive obstruction and floor-protected continuity to infinite-dimensional gravitational algebras---specifically semifinite Type~II factors (via faithful normal semifinite traces) and Type~III factors (via predual state norms or their semifinite modular crossed-product cores) \cite{Witten2022Crossed,CLPW2023};
+(2)~testing whether bare-versus-dressed fermionic dictionary mismatch persists under dynamical finite-temperature multi-color clusters ($R_{\mathrm{BH}}(T)$, dynamical $X_{\mathrm{BH}}^I(t)$) where classical background localization at $r\sim r_{\mathrm{strong}}$ breaks down; and
+(3)~testing in a large-$N_{\mathrm{BH}}\to\infty$ bath limit whether the closed-bath excited-state resonance of Proposition~\ref{prop:perturbative-bridge} thermalizes into irreversible non-Markovian comb memory or washes out once individual bath modes delocalize.
+
+\section{Author Contributions, Acknowledgments, and AI Disclosure}
+\label{sec:ai-disclosure}
+
+This work is a human-directed collaborative study with transparent disclosure of human and AI roles. The human author (Yohtaro Soga) conceived the OSTQD research program, specified the scientific requirements (eliminating random-matrix baths, requiring supersymmetric gauge actions, demanding direct Lean~4 formalization of spectral-indicator and Schatten-$1$ bridges, and requiring external and internal peer-review audits), directed every exploration and revision cycle, and personally verified the mathematical definitions, theorem statements, physical scoping and boundary conditions, reviewer-identified corrections and counterexamples (including the $d\le M$ additive obstruction, memory-conditioned comb bound, PVM discontinuity analysis, basis-invariant degenerate-subspace condition, and selection-rule-matched control framing), and the formal-to-claim boundaries in Table~\ref{tab:trust}. AI research assistance (Antigravity / Gemini) performed literature verification, analytical derivations, Lean~4.36.0 proof engineering (\code{OSTQD\_SUSY\_RCPL}), standalone Python verification and figure generation (\code{verify\_susy\_matrix\_rcpl.py}), and LaTeX drafting. The 148 public declarations in Table~\ref{tab:trust} were checked independently by the Lean~4.36.0 kernel (standard axioms only, 0 \code{sorry} or forbidden tokens), and the 8,167 serialized numerical fields were verified by consecutive deterministic single-threaded Python runs.
+
+\paragraph*{Acknowledgments.}
+The author thanks the anonymous referees for incisive comments and constructive counterexamples that substantially strengthened this manuscript, including suggesting the $1 \le d \le M$ additive conjecture and its $d=M$ saturation family, proposing the selection-rule-matched random control, identifying the degenerate-subspace and non-uniformity counterexamples to earlier formulations of Proposition~\ref{prop:perturbative-bridge}, pointing out the $SO(3)$-axis BMN Myers coupling, residual gauge-neutrality, fermion-parity-superselection, multi-color spin partial transpose, and long-time EP boundaries in Sections~\ref{sec:ward-eom} and~\ref{sec:clifford-gauss}, suggesting the matched-window floor comparison, and diagnosing subtle edge cases in the numerical Loewner, mixed-bath, and floor-regularized S-lemma routines.
+
+\appendix
+
+\section{Explicit \texorpdfstring{$10\times 10$}{10x10} Witness Unitary \texorpdfstring{$U_{\mathrm{dep}}$}{U\_dep} (Proposition~\ref{prop:process-comb})}
+\label{app:udep}
+
+In the product basis $|s, e\rangle$ ($s\in\{0,1\}$, $e\in\{0,1,2,3,4\}$, linear index $k = 5s + e \in \{0,\dots,9\}$) on $\bbC^2_S\otimes\bbC^5_E$ with $\rho_E = |0\rangle\langle 0|$ and $P_s = |s\rangle\langle s|$, the real orthogonal $10\times 10$ unitary $U_{\mathrm{dep}}$ (verified in exact $\bbZ[\sqrt{2}]$ arithmetic in \code{ProcessTensorComb.lean}) acts as
+\begin{align*}
+  U_{\mathrm{dep}}|0,0\rangle &= \frac{|0,1\rangle + |1,2\rangle}{\sqrt{2}}, &
+  U_{\mathrm{dep}}|1,0\rangle &= \frac{|0,3\rangle + |1,4\rangle}{\sqrt{2}}, \\
+  U_{\mathrm{dep}}|0,2\rangle &= \frac{|0,1\rangle - |1,2\rangle}{\sqrt{2}}, &
+  U_{\mathrm{dep}}|0,4\rangle &= \frac{|0,3\rangle - |1,4\rangle}{\sqrt{2}}, \\
+  U_{\mathrm{dep}}|0,1\rangle &= |0,0\rangle, \quad
+  U_{\mathrm{dep}}|0,3\rangle = |0,2\rangle, &
+  U_{\mathrm{dep}}|1,1\rangle &= |0,4\rangle, \quad
+  U_{\mathrm{dep}}|1,2\rangle = |1,0\rangle, \\
+  U_{\mathrm{dep}}|1,3\rangle &= |1,3\rangle, \quad
+  U_{\mathrm{dep}}|1,4\rangle = |1,1\rangle.
+\end{align*}
+Direct inspection verifies $U_{\mathrm{dep}}^\dagger U_{\mathrm{dep}} = U_{\mathrm{dep}} U_{\mathrm{dep}}^\dagger = \1_{10}$, single-step Kraus operators $K_{0,1}=\frac{1}{\sqrt{2}}|0\rangle\langle 0|$, $K_{0,3}=\frac{1}{\sqrt{2}}|0\rangle\langle 1|$, $K_{1,2}=\frac{1}{\sqrt{2}}|1\rangle\langle 0|$, $K_{1,4}=\frac{1}{\sqrt{2}}|1\rangle\langle 1|$ giving complete depolarization $\Phi(\rho) = \frac{1}{2}\Tr(\rho)\1_2$ ($\delta_F^{\mathrm{fresh}}=\delta_B^{\mathrm{fresh}}=\frac{1}{2}$), and second-step images $U_{\mathrm{dep}}|0,1\rangle = |0,0\rangle, U_{\mathrm{dep}}|0,3\rangle = |0,2\rangle \in P_0$ and $U_{\mathrm{dep}}|1,2\rangle = |1,0\rangle, U_{\mathrm{dep}}|1,4\rangle = |1,1\rangle \in P_1$, forcing $(P_y\otimes\1_5) U_{\mathrm{dep}}(P_x\otimes\1_5) U_{\mathrm{dep}}(\1_2\otimes|0\rangle) = 0$ for $x\neq y$ ($\delta_F^{\mathrm{comb}} = \delta_B^{\mathrm{comb}} = \eta_B^{\mathrm{comb}} = 0$).
+
+\section{Index-Explicit Ward--EOM Derivation and High-Precision Numerical Supplements}
+\label{app:ward-derivation}
+
+\subsection{Index-Explicit Derivation of the Ward--EOM Identity (Theorem~\ref{thm:ward-eom})}
+
+Let $V(X) = V_{\mathrm{YM}}(X) + \Delta V_{\mathrm{BMN}}(X)$ be the full bosonic potential of Eqs.~\eqref{eq:H-sym} and~\eqref{eq:H-bmn} on Hermitian $(N_{\mathrm{BH}}+1)\times(N_{\mathrm{BH}}+1)$ matrices $X^I$, with matrix gradient $E^I(X) := \partial V/\partial X^I$ defined via $\delta V = \sum_{I=1}^D \Tr(E^I(X)\,\delta X^I)$ for all Hermitian $\delta X^I$. Because $V(e^{is\Lambda} X e^{-is\Lambda}) \equiv V(X)$ for every Hermitian $\Lambda$, differentiating at $s=0$ yields the exact identity
+\begin{equation}
+  F(X; \Lambda) \;:=\; \sum_{I=1}^D \Tr\!\left(E^I(X)\,i[\Lambda, X^I]\right) \;\equiv\; 0.
+  \label{eq:app-gauge-id}
+\end{equation}
+Choose the Hermitian off-diagonal generator $\Lambda(\eta) = \bigl(\begin{smallmatrix} 0 & -i\eta \\ i\eta^\dagger & 0 \end{smallmatrix}\bigr)$ ($\eta\in\bbC^{N_{\mathrm{BH}}}$) and evaluate the block background $X^{(0)}$ of Eq.~\eqref{eq:block-split} (massless SYM with $X_{\mathrm{sep}}=X^1$, or $SO(6)$-axis BMN with $X_{\mathrm{sep}}=X^9$ where the $SO(3)$ Myers cubic does not couple to $X^9$). Computing the commutators at $X^{(0)}$ gives
+\begin{equation}
+  i[\Lambda(\eta), X_{\mathrm{sep}}^{(0)}] = \begin{pmatrix} 0 & r\eta \\ r\eta^\dagger & 0 \end{pmatrix}, \qquad
+  i[\Lambda(\eta), X^{a,(0)}] = \begin{pmatrix} 0 & -A^a\eta \\ -\eta^\dagger A^a & 0 \end{pmatrix} \quad (a\neq\mathrm{sep}),
+  \label{eq:app-delta-lambda}
+\end{equation}
+while the background gradients are block diagonal: $E_{\mathrm{sep}}(X^{(0)}) = \mathrm{diag}(0, E_{\mathrm{sep}}^{\mathrm{probe}})$ ($E_{\mathrm{sep}}^{\mathrm{probe}} = m_{\mathrm{sep}}^2 r$) and $E_a(X^{(0)}) = \mathrm{diag}(E_a^{\mathrm{BG}}, 0)$. Now take the first variation of~\eqref{eq:app-gauge-id} along an arbitrary transverse off-diagonal perturbation $\delta_\perp X^a = \bigl(\begin{smallmatrix} 0 & W^a \\ (W^a)^\dagger & 0 \end{smallmatrix}\bigr)$ while holding $\delta_\perp X_{\mathrm{sep}} = 0$:
+\begin{equation}
+  \sum_{I=1}^D \Tr\!\left(\delta_\perp E^I \cdot i[\Lambda(\eta), X^{I,(0)}]\right)
+  + \sum_{I=1}^D \Tr\!\left(E^I(X^{(0)}) \cdot i[\Lambda(\eta), \delta_\perp X^I]\right) \;=\; 0.
+  \label{eq:app-var-id}
+\end{equation}
+We evaluate every block explicitly:
+\begin{enumerate}
+  \item \emph{Probe-residual cancellation:} Since $\delta_\perp X_{\mathrm{sep}} = 0$, the $I=\mathrm{sep}$ term in the second sum vanishes identically, so $E_{\mathrm{sep}}^{\mathrm{probe}} = (\mu/6)^2 r$ drops out completely.
+  \item \emph{First sum ($I=\mathrm{sep}$):} From $-\frac{g^2}{2}\sum_a \Tr([X_{\mathrm{sep}}, X^a]^2) \supset g^2\sum_a \|A^a W_{\mathrm{sep}} + r W^a\|^2$ (and zero BMN mass or Myers cross-coupling between $W_{\mathrm{sep}}=W^9$ and $W^a$), the quadratic cross-term in $W_{\mathrm{sep}}^\dagger$ and $W^a$ is $g^2 r \sum_a W_{\mathrm{sep}}^\dagger A^a W^a + \mathrm{h.c.}$, giving the $(01)$ block $\delta_\perp E_{\mathrm{sep}}|_{01} = g^2 r \sum_a A^a W^a = g^2 r \cA W$ and $(10)$ block $(\delta_\perp E_{\mathrm{sep}}|_{01})^\dagger$. Contracting with~\eqref{eq:app-delta-lambda} gives
+  \[
+    \Tr\!\left(\delta_\perp E_{\mathrm{sep}}\, i[\Lambda(\eta), X_{\mathrm{sep}}^{(0)}]\right)
+    = r\eta^\dagger (g^2 r\cA W) + (g^2 r\cA W)^\dagger (r\eta)
+    = g^2 r^2 \eta^\dagger \cA W + \mathrm{h.c.}
+  \]
+  \item \emph{First sum ($I=a\neq\mathrm{sep}$):} By definition of the transverse Hessian at $W_{\mathrm{sep}}=0$, the quadratic potential is $\sum_{a,b} (W^a)^\dagger (V_c^{\mathrm{tot}})_{ab} W^b$, so $\delta_\perp E_a|_{01} = (V_c^{\mathrm{tot}} W)_a$. Contracting with~\eqref{eq:app-delta-lambda} gives
+  \[
+    \sum_a \Tr\!\left(\delta_\perp E_a\, i[\Lambda(\eta), X^{a,(0)}]\right)
+    = -\sum_a \eta^\dagger A^a (V_c^{\mathrm{tot}} W)_a + \mathrm{h.c.}
+    = -\eta^\dagger \cA V_c^{\mathrm{tot}} W + \mathrm{h.c.}
+  \]
+  \item \emph{Second sum ($I=a\neq\mathrm{sep}$):} Direct block multiplication gives $i[\Lambda(\eta), \delta_\perp X^a]_{00} = \eta (W^a)^\dagger + W^a \eta^\dagger$, whose trace against the Hermitian $(00)$ block $E_a^{\mathrm{BG}}$ is
+  \[
+    \sum_a \Tr\!\left(E_a^{\mathrm{BG}}(\eta (W^a)^\dagger + W^a \eta^\dagger)\right)
+    = \sum_a \eta^\dagger E_a^{\mathrm{BG}} W^a + \mathrm{h.c.}
+    = \eta^\dagger E_{\mathrm{op}} W + \mathrm{h.c.}
+  \]
+\end{enumerate}
+Summing all terms in~\eqref{eq:app-var-id} yields $2\,\mathrm{Re}\bigl[\eta^\dagger(g^2 r^2\cA - \cA V_c^{\mathrm{tot}} + E_{\mathrm{op}})W\bigr] = 0$ for all $\eta\in\bbC^{N_{\mathrm{BH}}}$ and $W\in\bbC^{n_W}$. Replacing $\eta\mapsto i\eta$ simultaneously forces $2\,\mathrm{Im}\bigl[\eta^\dagger(g^2 r^2\cA - \cA V_c^{\mathrm{tot}} + E_{\mathrm{op}})W\bigr] = 0$, hence $\cA V_c^{\mathrm{tot}} = g^2 r^2\cA + E_{\mathrm{op}}$ identically as a complex matrix equation; taking the Hermitian adjoint (with Hermitian $V_c^{\mathrm{tot}}$) yields Eq.~\eqref{eq:ward-eom-pre}.
+
+\subsection{High-Precision Numerical Supplements and Legacy 3-Point Grid Comparison}
+
+\emph{Module~S1 precision checks:} Full-matrix Richardson polarization Hessian residuals: $1.91\times 10^{-16}$ ($D=3, j=1$ YM), $3.08\times 10^{-15}$ (off-shell $N_{\mathrm{BH}}=2, D=4$ YM, $g=1.3, r=2.7$), $2.34\times 10^{-15}$ ($D=9, j=1$ BMN), and $5.44\times 10^{-14}$ (off-shell $N_{\mathrm{BH}}=2, D=9$ BMN, $g=1.2, r=3.1, \mu=2.4$, with Eq.~\eqref{eq:KV-exact} verified directly on $V_{\mathrm{FD}}$ to $\le 1.62\times 10^{-11}$). On-shell BMN $r=5$: $|\Delta E_0| = 1.42\times 10^{-14}$ on both 1/2-BPS ($c=1$) and unstable saddle ($c=1/2$, $\|r^{-2}\cA^\dagger E_{\mathrm{op}}\|_F = 8.96\times 10^{-18}$); off-shell BFSS $j=1$ discrepancy drops from $0.1833$ ($r=3$) to $1.397\times 10^{-4}$ ($r=35$). Yoshida Virial--Ward ($T=200$, $\Delta t=5\times 10^{-4}$, 400,000 steps): $\langle 2T_{\mathrm{bg}}\rangle = 2.7465$ vs.\ $\langle\Tr(A^a E_a^{\mathrm{YM}})\rangle = 2.7570$ (exact Virial+boundary residual $1.22\times 10^{-5}$).
+
+\emph{Module~S6 legacy 3-point grid ($t\in\{1.1,1.7,2.3\}$) and cutoff/floor supplements:} Table~\ref{tab:app-s6-legacy} archives the legacy 3-point averages alongside Model~1's floor-regularized S-lemma scan and Model~2's $\Lambda_B = 1\text{--}4$ convergence (top-shell bosonic weight at $r=10$: $9.56\times 10^{-4}\to 2.40\times 10^{-9}$, and $3.49\times 10^{-11}$ at $r=20, \Lambda_B=4$; Model~3 $\Lambda_B=3$ top-shell weight $2.56\times 10^{-8}$ at $r=20$, quartic ablation at $r=3, \Lambda_B=3$ shifts $\delta_F^{\mathrm{fresh}}$ by $+6.13\%$ from $3.79\times 10^{-2}$ to $4.02\times 10^{-2}$).
+
+\begin{table}[tbp]
+\centering
+\caption{Legacy 3-point grid ($t\in\{1.1,1.7,2.3\}$) comparison for Models~1--4 and Model~1 floor-regularized S-lemma scan ($t=1.7$, Module~S6).}
+\label{tab:app-s6-legacy}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.05cm}rrrrrrrr@{}}
+\toprule
+\textbf{Model (Legacy 3-pt Grid)} & $r$ & $\delta_F^{\mathrm{fr}}$ & $\delta_F^{\mathrm{cb}}$ & \textbf{Ratio} & $\delta_B^{\mathrm{cb}}$ & $\eta_B^{\mathrm{cb}}$ & $\varepsilon_{\mathrm{joint}}^{\mathrm{fr}}$ & $\varepsilon_{\mathrm{joint}}^{\mathrm{cb}}$ \\
+\midrule
+Mod.~1: 256D $U(2),D{=}3$ pure-F & 3  & $1.18\text{e-}3$ & $5.72\text{e-}2$ & 48.5$\times$ & 0.963 & 0.491 & $1.18\text{e-}3$ & $1.19\text{e-}3$ \\
+Mod.~1: 256D $U(2),D{=}3$ pure-F & 20 & $1.08\text{e-}8$ & $2.94\text{e-}5$ & 2,710$\times$ & 1.006 & 0.501 & $1.08\text{e-}8$ & $1.09\text{e-}8$ \\
+Mod.~2: 240D $U(2),D{=}2$ BF ($\Lambda_B{=}4$) & 10 & $3.92\text{e-}4$ & 0.2657 & 678.7$\times$ & 1.698 & 0.695 & $3.91\text{e-}4$ & $6.39\text{e-}4$ \\
+Mod.~2: 240D $U(2),D{=}2$ BF ($\Lambda_B{=}4$) & 20 & $2.25\text{e-}5$ & 0.1440 & 6,390$\times$ & 3.102 & 0.654 & $2.25\text{e-}5$ & $2.58\text{e-}5$ \\
+Mod.~3: 1600D $U(2),D{=}3$ ($\Lambda_B{=}3$) & 3  & $3.79\text{e-}2$ & 0.6397 & 16.9$\times$ & 1.494 & 0.795 & $3.71\text{e-}2$ & $6.55\text{e-}2$ \\
+Mod.~3: 1600D $U(2),D{=}3$ ($\Lambda_B{=}3$) & 10 & $1.38\text{e-}3$ & 0.4697 & 340.1$\times$ & 2.025 & 0.776 & $1.38\text{e-}3$ & $2.78\text{e-}3$ \\
+Mod.~3: 1600D $U(2),D{=}3$ ($\Lambda_B{=}3$) & 20 & $9.26\text{e-}5$ & 0.3357 & 3,625$\times$ & 2.219 & 0.638 & $9.26\text{e-}5$ & $1.04\text{e-}4$ \\
+Mod.~3 ctrl: Yukawa OFF ($\Lambda_B{=}2$) & 10 & $8.93\text{e-}6$ & $5.89\text{e-}3$ & 659.2$\times$ & 0.899 & 0.473 & $8.93\text{e-}6$ & $8.08\text{e-}6$ \\
+Mod.~4: 512D $U(3),D{=}2$ neutral ($R{=}0$) & 5  & $7.40\text{e-}5$ & $1.92\text{e-}4$ & 2.60$\times$ & 1.000 & 0.500 & $7.40\text{e-}5$ & $7.40\text{e-}5$ \\
+Mod.~4: 512D $U(3),D{=}2$ neutral ($R{=}1$) & 5  & $5.25\text{e-}5$ & $5.67\text{e-}4$ & 10.8$\times$ & 1.001 & 0.500 & $5.25\text{e-}5$ & $5.26\text{e-}5$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}
+\begin{minipage}{0.92\textwidth}\scriptsize
+\textbf{Model~1 Primal--Dual Floor-Regularized S-Lemma Check (Module~S6):} At single time $t=1.7$ (one-sided certified gap $\le 1.5\times 10^{-10}$, $\le 1.5\times 10^{-11}$ at $p_{\min}=10^{-2}$), across $r=3, 5, 12, 20$, $\mathrm{ratio}_{\mathrm{reg}}(p_{\min}=10^{-3}) = 41.1\times, 8.11\times, 1.21\times, 1.035\times$ (vs.\ unrestricted $t=1.7$ ratio $3{,}386\times$ at $r=20$) and $\mathrm{ratio}_{\mathrm{reg}}(p_{\min}=10^{-2}) = 6.68\times, 1.83\times, 1.02\times, 1.010\times$. Over the matched 21-point window $t\in[0.5,2.5]$ at $r=20$ (gap $\le 1.3\times 10^{-10}$), the pointwise ratio median drops from $2{,}028\times$ unrestricted to $1.022\times$ (IQR $[1.009,1.035]$) at $p_{\min}=10^{-3}$ and $1.001\times$ (IQR $[0.998,1.005]$) at $p_{\min}=10^{-2}$. Unprojected Model~4 3-pt ratios are $1.77\times$ ($R=0$) and $8.68\times$ ($R=1$).
+\end{minipage}
+\end{table}
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}
