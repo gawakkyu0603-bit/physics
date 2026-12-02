@@ -1,0 +1,36 @@
+<article lang="en">
+<header class="article-header">
+<h1>Choosing photon-number amplitudes for a binary optical test</h1>
+<p class="lead">The two hypotheses produce a pure joint state or a product of its reference marginal and a thermal state. This simple pair turns a measurement problem on infinitely many photon numbers into a finite optimization.</p>
+</header>
+<aside class="tldr" id="pc384-student-tldr">
+<h2>TL;DR</h2>
+<p>At equal priors and positive finite signal budget, the optimal signal probabilities are unique and occupy consecutive numbers from zero through a finite cutoff. Vacuum and one photon suffice at every positive temperature when the mean budget is at most one third, or up to \(n/(n+2)\) total photons for \(n\) parallel uses.</p>
+</aside>
+<section id="pc384-student-channel">
+<h2>Translate the optical model into two density operators</h2>
+<p>Write \(r=\bar n/(1+\bar n)\) where \(\bar n&gt;0\) is the thermal mean photon number. The bath probabilities are \(q_m=(1-r)r^m\). For a pure input \(|\psi\rangle\), the identity returns \(|\psi\rangle\langle\psi|\). The replacer returns \(\rho_R\otimes\tau\), retaining only the reference marginal. The trace distance \(\lambda\) gives the minimum equal-prior decision error \((1-\lambda)/2\). Only signal energy is counted, in units of one photon of the chosen mode. <a href="{{PAPER_PDF}}#page=1">Channel endpoints, bath convention and budget, p. 1</a></p>
+</section>
+<section id="pc384-student-optimizer">
+<h2>Use the reference to record photon number coherently</h2>
+<p>For a number-correlated input the state vector is \(\sum_m\sqrt{p_m}|m\rangle_R|m\rangle_S\), with \(\sum_m mp_m\le E\). The difference between its two outputs has at most one positive eigenvalue, since away from the pure vector only the negative term contributes. The eigenvalue equation reduces to</p>
+<div class="equation">\[\sum_{m\ge0}\frac{p_m}{\lambda+q_mp_m}=1.\]</div>
+<p>At a fixed positive \(\lambda\) each summand is strictly concave in \(p_m\). Applying this fact first to a general signal basis shows that a number-correlated probe attains the optimum. Applying it again at the best root gives uniqueness of the probability distribution. A positive energy multiplier makes the marginal cost increase with photon number. Once an index becomes inactive, every larger one is inactive too. The optimal distribution uses exactly the budget. <a href="{{PAPER_PDF}}#page=2">Secular equation and the joint receiver, p. 2</a> · <a href="{{PAPER_PDF}}#page=3">Optimality and stopping condition, p. 3</a></p>
+</section>
+<section id="pc384-student-example">
+<h2>Calculate the error for a one-photon bath</h2>
+<p>Set \(\bar n=1\), so \(r=1/2\), \(q_0=1/2\), \(q_1=1/4\). At \(E=1/3\), take \(p_0=2/3,p_1=1/3\). Substituting these two terms gives</p>
+<div class="equation">\[\frac{2/3}{\lambda+1/3}+\frac{1/3}{\lambda+1/12}=1,\qquad P_{\rm err}\simeq0.11754549.\]</div>
+<p>Solving this quadratic provides the performance of that input. Showing it beats every higher-photon alternative requires one additional inequality at the first inactive index, two. The condition holds at \(E=1/3\) for every positive temperature. At this bath the equality point is about 0.437913. For any fixed \(1/3&lt;E&lt;1\), sufficiently hot baths eventually favor higher numbers. At larger budgets the two monotone scalar searches in the paper give the cutoff. <a href="{{PAPER_PDF}}#page=2">Search equations, p. 2</a> · <a href="{{PAPER_PDF}}#page=3">Inactive-index inequality, pp. 3–4</a></p>
+</section>
+<section id="pc384-student-extensions">
+<h2>Compare parallel signals and unequal priors</h2>
+<p>For \(n\) simultaneous uses, group configurations by their total photon number \(j\). Each configuration in a shell has the same thermal probability and energy cost. Strict concavity distributes the optimum equally within a shell. In the zero- and one-photon regime, vacuum has weight \(1-E\) and each of the \(n\) one-photon configurations has weight \(E/n\). The sharp temperature-uniform threshold is \(E=n/(n+2)\) for the entire block. A two-use block at \(r=1/2,E=1/2\) gives an error of 0.03796627.</p>
+<p>For one use with unequal positive prior probabilities, the optimal distribution remains finite and begins with vacuum. Its numerical probabilities and error change. The one-third threshold derived above uses equal priors. <a href="{{PAPER_PDF}}#page=4">Prior weights and shell multiplicities, pp. 4–5</a></p>
+</section>
+<section id="pc384-student-checks">
+<h2>Reproduce the decision error and delimit the claim</h2>
+<p>Direct diagonalization of the returned-state difference checks the receiver, and a constrained search over probabilities checks the optimizer on finite examples. A two-mode squeezed vacuum has infinite number support for positive energy, which excludes it from the pure optimizers here. Interior transmissivities, adaptive multi-use optimality and interior parameter-estimation precision require further analysis. <a href="{{PAPER_PDF}}#page=5">Parallel sharpness and verification, p. 5</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc384/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/24">Physics Commons submission #24</a></p>
+</section>
+</article>

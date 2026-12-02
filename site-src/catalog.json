@@ -12,6 +12,15 @@
       "summary": {
         "en": "Research on quantum theory, gravitation, spacetime, and quantum information."
       }
+    },
+    {
+      "slug": "openrsi-physics",
+      "name": {
+        "en": "OpenRSI-Physics series"
+      },
+      "summary": {
+        "en": "Partial results submitted by Yohtaro Soga to Physics Commons. Each paper links its proof, reproducibility files and official submission."
+      }
     }
   ],
   "papers": [
@@ -340,6 +349,375 @@
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc268",
+      "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",
+      "short_title": "PC-268",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "For two qubits, the least relative entropy of entanglement compatible with a measured negativity is known exactly. At positive negativity, the minimizing states have maximally mixed local marginals."
+      },
+      "scope": {
+        "en": [
+          "The result concerns the minimum of the single-copy relative entropy over all two-qubit states at a given negativity. It also gives a stronger bound for some states from their partial-transpose eigenvector."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc268-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc268.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication/paper/main.pdf",
+          "sha256": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
+          "page_count": 3
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc268.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication/PC-268-reproducibility.zip",
+          "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
+        }
+      ],
+      "hero_figure": "pc268-negativity-bounds"
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc268-upper",
+      "title": "PC-268 · Maximum two-qubit entanglement at fixed negativity",
+      "short_title": "PC-268 upper envelope",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "Pure states attain the exact maximum near a Bell pair. At the opposite endpoint the upper curve has a definite initial slope over all two-qubit states."
+      },
+      "scope": {
+        "en": [
+          "The Bell-normalized negativity interval from 15/16 to one is covered exactly. The initial slope at zero is 1/ln(4) in bits. The maximizing curve at intermediate positive negativity remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc268/upper-envelope/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/21",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc268-upper-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc268-upper.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/upper-envelope/github-publication/paper/main.pdf",
+          "sha256": "e37db9262da540aee0745c10149cccf3f8cae568d07b36243fc6a54265d92ccb",
+          "page_count": 7
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc268-upper.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/upper-envelope/github-publication/PC-268-upper-reproducibility.zip",
+          "sha256": "d629712382f065d239ef569ae4e4bae69640fc77da46060f8d5d5322ca0ea18c"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc349",
+      "title": "PC-349 · Inferring work and heat from local measurements",
+      "short_title": "PC-349",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "Local binary measurements give an unbiased estimate of the inclusive work characteristic function. The joint work–heat statistics depend on the order of endpoint measurements."
+      },
+      "scope": {
+        "en": [
+          "The finite-dimensional system and reservoir start in the specified global preparation. The heat convention uses the Hamiltonian of mean force at a fixed temperature. The paper gives a local test for the commutation condition on the work marginal."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc349/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/20",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc349-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc349.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc349/github-publication/paper/main.pdf",
+          "sha256": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0",
+          "page_count": 11
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc349.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc349/github-publication/PC-349-reproducibility.zip",
+          "sha256": "9e3d965a0cd663c4ef75256e9ae6aeea320a7fea4c79872e0699278e6a3f0f52"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc384",
+      "title": "PC-384 · Optimal photon-number support in thermal optical discrimination",
+      "short_title": "PC-384",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "For a perfect return versus thermal replacement, the optimal pure probe has a unique signal distribution beginning at vacuum. Sharp energy thresholds specify when at most one signal photon suffices."
+      },
+      "scope": {
+        "en": [
+          "Both thermal occupancy and the finite signal-energy budget are positive. With equal priors the temperature-uniform threshold is 1/3 for one use and n/(n+2) for n parallel uses. Adaptive multiple uses and interior transmissivities remain open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc384/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/24",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc384-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc384.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc384/github-publication/paper/main.pdf",
+          "sha256": "54c10e52e80d48979b7181f149764fa66a6724dbac6683e6c041f67abd81c528",
+          "page_count": 5
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc384.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc384/github-publication/PC-384-reproducibility.zip",
+          "sha256": "618dc64e9625a3da347b13bb421c593b1a094efcdf001163cd54b42ce9bffe12"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc418",
+      "title": "PC-418 · Local spin anisotropy at matched thermal energy",
+      "short_title": "PC-418",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "Within one nonstationary state of a spin ladder, same-rung and neighboring-rung spin anisotropies decay with different powers of system size."
+      },
+      "scope": {
+        "en": [
+          "At a matched finite positive temperature, the same-rung quadrupole scales as the inverse square root of the ladder length. Its average across four neighboring-rung pairs scales as the inverse length. The family is exponentially rare even in the matched energy and total-spin shell."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/22",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc418-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc418.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication/paper/main.pdf",
+          "sha256": "d51a118ddf89fa8ec979d46b1f4d4a19a465d8b39ff12a3d3fa99cbe6ca35c5f",
+          "page_count": 8
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc418.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication/PC-418-reproducibility.zip",
+          "sha256": "44c21247a9883032243c1106cd2b16ddce7cf7cf27c796a029d8aa2736669205"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc631",
+      "title": "PC-631 · Bath-temperature dependence of energy correlations in a harmonic chain",
+      "short_title": "PC-631",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "A finite-chain identity transfers a two-site energy covariance from one pair of bath temperatures to another. At separated bulk points the two normalized covariances approach one another."
+      },
+      "scope": {
+        "en": [
+          "The chain has fixed endpoints and stochastic swaps of adjacent momenta. The pointwise temperature comparison holds for fixed positive mechanical parameters. The reference-temperature limit, its spatial kernel and the universal amplitude are open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/17",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc631-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc631.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication/paper/main.pdf",
+          "sha256": "8e4234869620b870ea977599178b97c27b69691157bb5a6a4259c5afb9532a3c",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc631.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication/PC-631-reproducibility.zip",
+          "sha256": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc676",
+      "title": "PC-676 · Minimum-work motion of a position-constrained harmonic trap",
+      "short_title": "PC-676",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "A single scalar equation constructs an optimal translation for every duration and any compact set of admissible trap centers. Inaccessible gaps can impose a positive cost even for very slow motion."
+      },
+      "scope": {
+        "en": [
+          "The derivation assumes one-dimensional overdamped dynamics with constant stiffness and mobility and an initially equilibrated particle. Under the stated endpoint conditions the gap lengths determine the long-duration finite-time optimum."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc676-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc676.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication/paper/main.pdf",
+          "sha256": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60",
+          "page_count": 5
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc676.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication/PC-676-reproducibility.zip",
+          "sha256": "1a1f234f15be88bfd8292bc35e1cf180fa3bde3f6bb2ce4a0a407c2ca1ba1f43"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc677",
+      "title": "PC-677 · Dissipation in six-color Brownian passage records",
+      "short_title": "PC-677",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "A detector on a driven Brownian ring can hide time asymmetry to any prescribed passage depth even though its complete record retains the microscopic entropy production rate."
+      },
+      "scope": {
+        "en": [
+          "Short timed records admit a reversible realization when a hidden rotor is allowed. The complete record and the drift-constrained Brownian family give sharper conclusions under their respective assumptions."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication",
+      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc677-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc677.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication/paper/main.pdf",
+          "sha256": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c",
+          "page_count": 5
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc677.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication/PC-677-reproducibility.zip",
+          "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
+        }
+      ]
     }
   ],
   "languages": [

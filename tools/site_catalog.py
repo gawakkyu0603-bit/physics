@@ -240,6 +240,11 @@ def normalize_catalog(data):
             raise CatalogError(f'{label}: field is not registered')
         if not isinstance(paper.get('title'), str) or not paper['title'].strip():
             raise CatalogError(f'{label}.title must be a nonempty string')
+        if 'submission_url' in paper:
+            address = paper['submission_url']
+            parts = urlsplit(address) if isinstance(address, str) else None
+            if parts is None or parts.scheme != 'https' or not parts.hostname or parts.username or parts.password:
+                raise CatalogError(f'{label}.submission_url must be an absolute HTTPS address without credentials')
         version = paper.get('version')
         if isinstance(version, bool) or not isinstance(version, (str, int)) or not str(version).strip():
             raise CatalogError(f'{label}.version must be a nonempty string or integer')

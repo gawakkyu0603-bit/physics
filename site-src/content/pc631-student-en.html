@@ -1,0 +1,23 @@
+<article lang="en">
+<header class="article-header"><h1>Deriving temperature transfer in a noisy harmonic chain</h1></header><aside class="tldr" id="pc631-student-tldr"><h2>TL;DR</h2><p>A finite-chain identity transfers a two-site energy covariance from one pair of bath temperatures to another. At separated bulk points the two normalized covariances approach one another. The chain has fixed endpoints and stochastic swaps of adjacent momenta. The pointwise temperature comparison holds for fixed positive mechanical parameters. The reference-temperature limit, its spatial kernel and the universal amplitude are open.</p></aside>
+<p>Yohtaro Soga submitted this partial result to OpenRSI-Physics on 2 December 2026 at 09:33:26 UTC. The central calculation explains how a two-point measurement of spring stretch supplies the finite-size correction to a four-point energy statistic. <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/17">Submission and review thread</a></p>
+<section id="pc631-student-state">
+<h2>Condition on the times of momentum exchanges</h2>
+<p>Write \(r_i=\sqrt K(q_{i+1}-q_i)\) and \(e_i=(p_i^2+r_i^2)/2\). Once the entire history of neighboring momentum swaps is fixed, the equations are linear and the two baths supply independent Gaussian noises. Their conditional covariances add. With \(t=(T_L+T_R)/2\) and \(\Delta=T_L-T_R\), write the result as \(\Sigma_\omega=t\Pi+\Delta B_\omega\). Here \(\Pi\) is the unit-temperature equilibrium covariance and \(B_\omega\) varies with the particular swap history but has the same distribution at every bath setting.</p>
+<p>For \(M=N+1\) the stretch part of \(\Pi\) is \(I-\mathbf1\mathbf1^\top/M\). Its off-diagonal entry \(-1/M\) is the imprint of the fixed endpoints. In contrast, the equilibrium momentum cross-covariance is zero. <a href="{{PAPER_PDF}}#page=2">Covariance construction, p. 2</a></p>
+</section>
+<section id="pc631-student-transfer">
+<h2>Do the Gaussian calculation before averaging</h2>
+<p>Given the clock history, the covariance of \(e_i,e_j\) is one-half the squared Frobenius norm of the \(2\times2\) cross-covariance block. The unconditional answer also includes the covariance of the two conditional mean energies. With \(\theta=t/\Delta\), grouping these terms gives \(C_{ij}/\Delta^2=H_{ij}-\theta\bar B^r_{ij}/M+\theta^2/(2M^2)\) for \(i\ne j\). The coefficients \(H_{ij}\) and \(\bar B^r_{ij}\) depend on the chain mechanics and indices alone.</p>
+<p>At a reference bath pair the measured stretch covariance obeys \(S^*_{ij}/\Delta^*=\bar B^r_{ij}-\theta^*/M\). Substitute this into the difference of the two temperature formulas to obtain Eq. (4). This avoids having to observe the hidden swap history. <a href="{{PAPER_PDF}}#page=2">Transfer identity, Eq. (4)</a></p>
+</section>
+<section id="pc631-student-point">
+<h2>Follow two local disturbances</h2>
+<p>An average over positions can hide a large value at one pair. To control every separated pair, place one localized test disturbance around each chosen site. No individual swap can move both disturbances while their supports are disjoint. The exact stationary equation then cancels the two terms from their mean bulk evolution.</p>
+<p>At time \(s\) the norm of each freely evolved disturbance is at most a constant times \((1+s)^{-1/4}\). This comes from integrating the damping of low-frequency modes in the Fourier representation. Cut the disturbances off inside boxes small enough that they stay separated and away from the baths. Finite interaction range makes the cutoff error exponentially small up to times proportional to the box radius. Multiplying the two norm bounds yields the inverse-square-root estimate for \(\bar B^r_{ij}\). At fixed distinct macroscopic positions, the boxes can have radius proportional to \(N\). <a href="{{PAPER_PDF}}#page=3">Fourier estimate, p. 3</a> · <a href="{{PAPER_PDF}}#page=4">Cutoff proof, p. 4</a></p>
+</section>
+<section id="pc631-student-cumulants">
+<h2>See the failure of a single Gaussian in exact fractions</h2>
+<p>At \(N=2\) and \(K=\lambda=\gamma=1\), put \(d=\Delta/2\). The energy covariance is \(t^2/18-2td/21+709d^2/17199\). Using the mean covariance as though the full state were Gaussian would give \(3/49\) for the coefficient of \(d^2\). The error is the connected four-point contribution. The proof on p. 5 also shows that for every finite chain with unequal baths, at least one linear measurement has a positive fourth cumulant. <a href="{{PAPER_PDF}}#page=5">Cumulants and exact checks, p. 5</a></p>
+</section>
+</article>

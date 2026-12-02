@@ -1,0 +1,37 @@
+<article lang="en">
+<header class="article-header">
+<h1>From delayed local drives to work and heat statistics</h1>
+<p class="lead">The Fourier transform of work turns an inaccessible total-energy experiment into a comparison of two evolution histories.</p>
+</header>
+<aside class="tldr" id="pc349-student-tldr">
+<h2>TL;DR</h2>
+<p>The Hamiltonians along the two histories differ only on the subsystem the experimenter controls. Randomly timed signed projective readouts reproduce this difference on average. The same construction, with additional insertions, yields one ordered joint law of global work and local mean-force heat. Other orders can disturb the work marginal; the paper gives a test for that disturbance.</p>
+</aside>
+<section id="pc349-student-overlap">
+<h2>Derive the work characteristic function</h2>
+<p>Write the total Hamiltonian as \(H(t)=G+h(t)\otimes I_R\), with \(G\) fixed and the system drive \(h\) known. In a total-energy two-point measurement, \(W=E_m^f-E_n^i\). Summing the probabilities with phase \(e^{isW/\hbar}\) gives</p>
+<div class="equation">\[\chi(s)=\operatorname{Tr}\!\left[e^{isH_f/\hbar}Ue^{-isH_i/\hbar}\rho U^\dagger\right].\]</div>
+<p>Here \(s\) has units of time; \(sW/\hbar\) is dimensionless. The initial state must commute with \(H_i\), as a joint Gibbs state does. Extend the chosen schedule by its endpoint values. A delayed drive then generates \(Ue^{-isH_i/\hbar}\) and the early drive generates \(e^{-isH_f/\hbar}U\). Their cross term has trace \(\chi(s)\). No weak-coupling expansion is involved. <a href="{{PAPER_PDF}}#page=1">Model and reference work, pp. 1–2</a></p>
+</section>
+<section id="pc349-student-sampling">
+<h2>How binary measurements reproduce the cross term</h2>
+<p>Call the difference between the two schedules \(D\), with spectral midpoint \(m\) and half-width \(r\). Their average generates an ordinary commutator. The difference contributes the anticommutator \(-i\{D,X\}/(2\hbar)\) to the evolution of the cross term \(X\). For a binary observable \(F=P_+-P_-\), weighting its two Lüders updates by their signs gives \(P_+XP_+-P_-XP_-=\{F,X\}/2\). A uniformly chosen spectral threshold turns the average of such \(F\)'s into \((D-mI)/r\) where \(r&gt;0\).</p>
+<p>A classical Poisson clock of rate \(r/\hbar\) supplies the times in the time-ordered integral. Let \(\Gamma=\int r\,dt/\hbar\), \(\phi=\int m\,dt/\hbar\), and \(J\) be the number of events. For measured signs \(\epsilon_j\), the score and its exact mean-square error in \(N\) independent trials are</p>
+<div class="equation">\[Z=e^{\Gamma-i\phi}(-i)^J\prod_{j=1}^{J}\epsilon_j,\qquad \mathbb E|\overline Z-\chi|^2=\frac{e^{2\Gamma}-|\chi|^2}{N}.\]</div>
+<p>The expected number of readouts per trial is \(\Gamma\). In the simulated quench it was 0.96655 against a prediction of 0.966. Individual Poisson events may come very close together, a practical timing demand even with fewer than one event on average. <a href="{{PAPER_PDF}}#page=2">Signed updates and proof, pp. 2–3</a> · <a href="{{PAPER_PDF}}#page=5">Quench check, p. 5</a></p>
+</section>
+<section id="pc349-student-resolution">
+<h2>Choose an energy resolution</h2>
+<p>A Gaussian energy filter of width \(\sigma\) corresponds to a Gaussian distribution of delays with standard deviation \(\hbar/\sigma\). Multiplying the score by the appropriate energy phase and averaging gives the weight of a unit-height Gaussian centered at the requested energy. For cyclic driving the integrated rate stays bounded at long delays; the laboratory duration per measurement still grows as \(\tau+|s|\). A time cutoff trades run time against a calculable bias. <a href="{{PAPER_PDF}}#page=3">Cyclic and noncyclic schedules, pp. 3–4</a></p>
+</section>
+<section id="pc349-student-heat">
+<h2>Build a positive joint distribution with a stated order</h2>
+<p>At a fixed inverse temperature \(\beta\), the reduced Gibbs state determines the local Hamiltonian of mean force up to an energy offset. The difference of the endpoint offsets is fixed by an independently calibrated free-energy difference. With mean-force labels \(a,b\), set \(Q=(u^f_b-u^i_a)-W\). Positive probabilities come from a sequence of four projective readings: one local and one global at each end. The outer-global arrangement reads global energy, local energy, drives the system, then reads local energy and global energy. The other three arrangements can give different laws.</p>
+<p>The outer-global law has a local estimator using phase kicks and the midpoint scheme. The others can require dephasing in a total-energy basis, which a randomized hold can approximate. In general, retaining the original work marginal for every composite evolution imposes endpoint commutation conditions. Grouping equal work gaps gives an exact test for one chosen evolution. <a href="{{PAPER_PDF}}#page=5">Calibration and ordering, pp. 5–6</a> · <a href="{{PAPER_PDF}}#page=7">Holds and commutation theorem, pp. 7–8</a></p>
+</section>
+<section id="pc349-student-witness">
+<h2>Use an idle pair of spins to test measurement disturbance</h2>
+<p>For \(H=vZ_S+gX_SX_R\), the reduced Gibbs state selects a \(Z_S\) readout, which fails to commute with the interaction when \(g\ne0\). Under an idle protocol the original work is identically zero, yet the global-outer law has nonzero work with probability 0.344984 in the example. The exponential work average can still satisfy Jarzynski's equality, so agreement on that single average does not determine the distribution.</p>
+<p>Choose one of \(k\) local energy projectors at random, measure the corresponding binary observable twice, and draw the hold uniformly on \([0,T]\). The mean score is \(M_T=(k/2)\Pr(\text{disagreement})\). For the reported two-spin parameters at \(T=0.75\), this gives 0.135603. In the exact model \(M_T=0\) identifies commutation; with finitely many trials the absence of mismatches yields a confidence bound. <a href="{{PAPER_PDF}}#page=8">Two spins and the witness, pp. 8–10</a> · <a href="{{PAPER_PDF}}#page=11">Qutrit control and scope, p. 11</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/20">Physics Commons #20</a></p>
+</section>
+</article>

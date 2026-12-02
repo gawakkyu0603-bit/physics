@@ -1,0 +1,34 @@
+<article lang="en">
+<header class="article-header">
+<h1>Can a dim flash tell a perfect return from thermal light?</h1>
+<p class="lead">Imagine a device whose setting is hidden. In one setting it returns the light you send. In the other it discards your light and emits thermal light. What should you send when the average number of signal photons is tightly limited?</p>
+</header>
+<aside class="tldr" id="pc384-general-tldr">
+<h2>TL;DR</h2>
+<p>If the two settings are equally likely, a coherent preparation with only zero and one signal photon is optimal up to an average of one third of a photon, at every positive bath temperature. A reference kept in the laboratory makes a joint measurement possible. At any finite budget the best pure preparation uses only a finite list of photon numbers.</p>
+</aside>
+<section id="pc384-general-apparatus">
+<h2>How could sending vacuum help?</h2>
+<p>The budget counts photons entering the device. A reference system stays with the observer. The observer can prepare a joint state in which vacuum in the signal is paired with one reference label and one photon is paired with another. The alternatives retain quantum coherence. A perfect return preserves the joint state. Thermal replacement leaves the reference in the laboratory, but breaks its correlations with the incoming signal. A measurement on both systems asks which outcome is more plausible.</p>
+<p>At zero budget the signal must be vacuum. Observing one or more returned photons then identifies the thermal source immediately. Observing vacuum remains ambiguous, since thermal light sometimes contains zero photons. This is why even a vacuum input can carry information about the setting. <a href="{{PAPER_PDF}}#page=1">Model, fixed thermal environment and energy budget, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Optimal joint decision and the vacuum case, p. 2</a></p>
+</section>
+<section id="pc384-general-readout">
+<h2>Follow the signal and the reference</h2>
+<table><caption>Two paths through the apparatus</caption><thead><tr><th scope="col">Hidden setting</th><th scope="col">What reaches the joint receiver?</th></tr></thead><tbody><tr><th scope="row">Perfect return</th><td>The sent signal and the stored reference, still in their original joint state.</td></tr><tr><th scope="row">Complete replacement</th><td>A fresh thermal signal, independent of the stored reference.</td></tr></tbody></table>
+</section>
+<section id="pc384-general-third">
+<h2>What does one third of a photon mean?</h2>
+<p>The fraction is an average over preparations. At the threshold the optimum places probability two thirds on vacuum and one third on one signal photon. The laboratory keeps those two paths coherent and uses the reference in the receiver. For a bath with an average of one photon, the optimal error at this budget is about 11.75%. With vacuum alone at this same temperature it is 25%. These are ideal probabilities for a joint measurement with equal prior chances.</p>
+<p>At that particular bath temperature the two-number preparation remains optimal a little longer, to about 0.438 photons. A single guarantee that covers arbitrarily hot baths can extend only to one third. For any fixed budget above one third and below one photon, a sufficiently hot bath favors including higher photon numbers. <a href="{{PAPER_PDF}}#page=3">Deciding when two numbers suffice, pp. 3–4</a></p>
+</section>
+<section id="pc384-general-many">
+<h2>What changes if several signals travel together?</h2>
+<p>Suppose two uses share the same unknown setting and you measure both returns with one reference. Up to half a photon of total mean energy, the optimal joint input uses vacuum or one photon across the two signals. At the boundary the probabilities are one half for vacuum and one quarter for each possible location of the photon. More generally the corresponding total budget for any fixed number of parallel uses is the number of uses divided by that number plus two.</p>
+<p>With a higher budget the paper gives a way to find how many photon numbers the best preparation uses and their probabilities. For one use, even when the two hypotheses have unequal positive prior chances, the optimal list still begins with vacuum and ends after finitely many numbers. <a href="{{PAPER_PDF}}#page=4">Unequal prior chances and parallel uses, pp. 4–5</a></p>
+</section>
+<section id="pc384-general-test">
+<h2>How were the preparation and receiver checked?</h2>
+<p>The calculations compare the predicted error against matrix diagonalization and searches over photon probabilities. For two parallel uses, the example above at a bath average of one photon gives an error of about 3.80%. It assumes access to an ideal joint measurement and a noiseless reference. It considers a perfect return and complete replacement. Partial transmission, estimating an unknown transmissivity and the possible advantage of changing later signals after measuring earlier ones remain open in this work. <a href="{{PAPER_PDF}}#page=5">Parallel threshold, scope and checks, p. 5</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc384/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/24">Physics Commons submission #24</a></p>
+</section>
+</article>

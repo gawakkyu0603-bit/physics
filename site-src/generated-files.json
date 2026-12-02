@@ -32,9 +32,254 @@
       "sha256": "65f6062b73d0eb76a2e66e5c5cc2285a5ec7e964129f68df415951d74fd594ab"
     },
     {
+      "path": "downloads/pc268-upper.pdf",
+      "role": "document",
+      "sha256": "e37db9262da540aee0745c10149cccf3f8cae568d07b36243fc6a54265d92ccb"
+    },
+    {
+      "path": "downloads/pc268-upper.zip",
+      "role": "document",
+      "sha256": "d629712382f065d239ef569ae4e4bae69640fc77da46060f8d5d5322ca0ea18c"
+    },
+    {
+      "path": "downloads/pc268.pdf",
+      "role": "document",
+      "sha256": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549"
+    },
+    {
+      "path": "downloads/pc268.zip",
+      "role": "document",
+      "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
+    },
+    {
+      "path": "downloads/pc349.pdf",
+      "role": "document",
+      "sha256": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0"
+    },
+    {
+      "path": "downloads/pc349.zip",
+      "role": "document",
+      "sha256": "9e3d965a0cd663c4ef75256e9ae6aeea320a7fea4c79872e0699278e6a3f0f52"
+    },
+    {
+      "path": "downloads/pc384.pdf",
+      "role": "document",
+      "sha256": "54c10e52e80d48979b7181f149764fa66a6724dbac6683e6c041f67abd81c528"
+    },
+    {
+      "path": "downloads/pc384.zip",
+      "role": "document",
+      "sha256": "618dc64e9625a3da347b13bb421c593b1a094efcdf001163cd54b42ce9bffe12"
+    },
+    {
+      "path": "downloads/pc418.pdf",
+      "role": "document",
+      "sha256": "d51a118ddf89fa8ec979d46b1f4d4a19a465d8b39ff12a3d3fa99cbe6ca35c5f"
+    },
+    {
+      "path": "downloads/pc418.zip",
+      "role": "document",
+      "sha256": "44c21247a9883032243c1106cd2b16ddce7cf7cf27c796a029d8aa2736669205"
+    },
+    {
+      "path": "downloads/pc631.pdf",
+      "role": "document",
+      "sha256": "8e4234869620b870ea977599178b97c27b69691157bb5a6a4259c5afb9532a3c"
+    },
+    {
+      "path": "downloads/pc631.zip",
+      "role": "document",
+      "sha256": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f"
+    },
+    {
+      "path": "downloads/pc676.pdf",
+      "role": "document",
+      "sha256": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60"
+    },
+    {
+      "path": "downloads/pc676.zip",
+      "role": "document",
+      "sha256": "1a1f234f15be88bfd8292bc35e1cf180fa3bde3f6bb2ce4a0a407c2ca1ba1f43"
+    },
+    {
+      "path": "downloads/pc677.pdf",
+      "role": "document",
+      "sha256": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c"
+    },
+    {
+      "path": "downloads/pc677.zip",
+      "role": "document",
+      "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
+    },
+    {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "3eef903dd4f826c11b47ca695a898bda473ecf8219751928a708a13effc3281f"
+      "sha256": "c9b98b426b680d91338a49acec72eee044bb4cb3cd036205a67fa6a6f9107c4d"
+    },
+    {
+      "path": "en/openrsi-physics/index.html",
+      "role": "page",
+      "sha256": "67d07a9dd162aee95cbe1e016d114f82e6ee522d71225139a483696ce9f3406c"
+    },
+    {
+      "path": "en/openrsi-physics/pc268-upper/expert.html",
+      "role": "page",
+      "sha256": "728191ba50d0c3256281737140f29e4e0f65c12afd78728a7e7a4417b8487ea0"
+    },
+    {
+      "path": "en/openrsi-physics/pc268-upper/general.html",
+      "role": "page",
+      "sha256": "a4e92228be34765f7d6a0bfe6a2d0e34b2332cd6df9fa50cb91eb1f10d89953c"
+    },
+    {
+      "path": "en/openrsi-physics/pc268-upper/index.html",
+      "role": "page",
+      "sha256": "cc077e1fbff872ba7faf0ac709789ff75c750aa04bcefd0d4a653e7a01565708"
+    },
+    {
+      "path": "en/openrsi-physics/pc268-upper/student.html",
+      "role": "page",
+      "sha256": "c7293265eb6d223c48e5dae1abe674b483ec411bacc595deba7bbe39bcdb7904"
+    },
+    {
+      "path": "en/openrsi-physics/pc268/expert.html",
+      "role": "page",
+      "sha256": "93715d092589119cc79e8f29b4c59ece4ec54ed3f5272b5dbb632d65a85eb697"
+    },
+    {
+      "path": "en/openrsi-physics/pc268/general.html",
+      "role": "page",
+      "sha256": "8b05839b0b8ac334d905822f4524908673ab96862fd81d134b8ce894e34a0c2b"
+    },
+    {
+      "path": "en/openrsi-physics/pc268/index.html",
+      "role": "page",
+      "sha256": "bbf5e8130419b972726bf0691085c5d73cdaf1bd0ad71f13a22ad177a2457832"
+    },
+    {
+      "path": "en/openrsi-physics/pc268/student.html",
+      "role": "page",
+      "sha256": "a940198b0b6705cb920cfd9192df0382c4b16e656d4f9fbd5a1ec8d82f2012ee"
+    },
+    {
+      "path": "en/openrsi-physics/pc349/expert.html",
+      "role": "page",
+      "sha256": "4a5d42137a078e548d150c74cb3270eb13eb597d216ddc394bc1ee432e735abd"
+    },
+    {
+      "path": "en/openrsi-physics/pc349/general.html",
+      "role": "page",
+      "sha256": "ef291be31568f40a932775c7bb9b2e91719fcdb9d4be849c9d13a6b0a8e9bd42"
+    },
+    {
+      "path": "en/openrsi-physics/pc349/index.html",
+      "role": "page",
+      "sha256": "3ecd9524a65f1ff8de31da9fb901c4d0b959213a60f7e5f55aa30fd2dd85f566"
+    },
+    {
+      "path": "en/openrsi-physics/pc349/student.html",
+      "role": "page",
+      "sha256": "be2b70fa2c6670583be0936f78ad970e54e8df32e5b62e0e87b1601ce6426445"
+    },
+    {
+      "path": "en/openrsi-physics/pc384/expert.html",
+      "role": "page",
+      "sha256": "3e7c73f0f3f91dedf61f14a80dfd994ec4de169384bbdfe890364cce0d3209f9"
+    },
+    {
+      "path": "en/openrsi-physics/pc384/general.html",
+      "role": "page",
+      "sha256": "5da5a33e8da6771aa2f4feb2bb055553fc52eb233c0c8026e1ac8e73e8480110"
+    },
+    {
+      "path": "en/openrsi-physics/pc384/index.html",
+      "role": "page",
+      "sha256": "c4200de26b17702e970f87a6a6d9c43fe06c33f3bc14056e383acc4a8df4c831"
+    },
+    {
+      "path": "en/openrsi-physics/pc384/student.html",
+      "role": "page",
+      "sha256": "8fb97b1bc66c04f3a71cbc06615cd38da45b19265b73f3ef680a8a181db1c196"
+    },
+    {
+      "path": "en/openrsi-physics/pc418/expert.html",
+      "role": "page",
+      "sha256": "a85b7cececd5d91c558b654c0bb8a921704799b70dc20ee56f32ea131455daf0"
+    },
+    {
+      "path": "en/openrsi-physics/pc418/general.html",
+      "role": "page",
+      "sha256": "09610e7aade0cbbb327494188e60b73c32a491a02f9af2ee36a95112c5ccad93"
+    },
+    {
+      "path": "en/openrsi-physics/pc418/index.html",
+      "role": "page",
+      "sha256": "980f52b93445588db219b996a8ef056c4c8596e79e7fcf85bfb425f27ff86f32"
+    },
+    {
+      "path": "en/openrsi-physics/pc418/student.html",
+      "role": "page",
+      "sha256": "ec13077b23402092ff79f078f02911dc387d40a9e419e3f91549f72d13c54d00"
+    },
+    {
+      "path": "en/openrsi-physics/pc631/expert.html",
+      "role": "page",
+      "sha256": "b74c14f7d739bd40c79383e1e9379500faa589bb74fbf411da2838cd79ad474c"
+    },
+    {
+      "path": "en/openrsi-physics/pc631/general.html",
+      "role": "page",
+      "sha256": "a5b154865d4cbcb313e1ceb927733302f70952e9ef139c934502f871cb60f00a"
+    },
+    {
+      "path": "en/openrsi-physics/pc631/index.html",
+      "role": "page",
+      "sha256": "2f0f331984023f49f056411946ee9609810bf4438b52344439c8c6c06f951049"
+    },
+    {
+      "path": "en/openrsi-physics/pc631/student.html",
+      "role": "page",
+      "sha256": "9bf1317ad0c9a86953fe6b109dbb3131790a3cc3a5aab337ccc42d3b5b1514a7"
+    },
+    {
+      "path": "en/openrsi-physics/pc676/expert.html",
+      "role": "page",
+      "sha256": "461d1ca9d4c51c7c504b3919c0a3be8d0de0cfb77f7b6c5502151c22977467fa"
+    },
+    {
+      "path": "en/openrsi-physics/pc676/general.html",
+      "role": "page",
+      "sha256": "b33f9a0afeb4f33c140f9a784075abb7e98e86a77838dd3d7d6e429ea58a5b84"
+    },
+    {
+      "path": "en/openrsi-physics/pc676/index.html",
+      "role": "page",
+      "sha256": "08c128cd038210891ac864c3c286d1f4de01b1ab00690e408361179c66ea8fe4"
+    },
+    {
+      "path": "en/openrsi-physics/pc676/student.html",
+      "role": "page",
+      "sha256": "abd3623e9b4e19b1b4070e5150a1b30f1f691c0900690c5e368203ea3a1d868f"
+    },
+    {
+      "path": "en/openrsi-physics/pc677/expert.html",
+      "role": "page",
+      "sha256": "824853fc3d9f3700745fd53cdaf2cd2027bff79bb09d9422f12254a74623bed0"
+    },
+    {
+      "path": "en/openrsi-physics/pc677/general.html",
+      "role": "page",
+      "sha256": "0fd13ecb5d489a191a7ddcacc9c45c432e592c65eafec5e19897b5c187467983"
+    },
+    {
+      "path": "en/openrsi-physics/pc677/index.html",
+      "role": "page",
+      "sha256": "8be9216499b41a0158ed6c77e6d879e0c550f1db0db58fc226d14dbff0d6074f"
+    },
+    {
+      "path": "en/openrsi-physics/pc677/student.html",
+      "role": "page",
+      "sha256": "e44720403e9d040451d32015508cddab49bb3928ecfbcbd9a26c19917b176b74"
     },
     {
       "path": "en/quantum-gravity/index.html",
@@ -164,12 +409,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "dd58238e4e0a5cef82ed6881f5fc7745a765dc1da7e97fd1200ca94cade974c3"
+      "sha256": "ba8cf56c432880e30253b4a9ad028965401f429566935b8a5cbd7dc37d6f97d1"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "562ec461f5e521419ae2400813188e8dffc082a0278898456bfe5b087a10ab72"
+      "sha256": "6b93cf2be77c9e5e9bde4d5a2accbf00ef24902f3de4ae8567ac370a22bcc792"
     }
   ]
 }

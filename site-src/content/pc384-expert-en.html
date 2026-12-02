@@ -1,0 +1,34 @@
+<article lang="en">
+<header class="article-header">
+<h1>From the Helstrom root to a finite-support optical extremizer</h1>
+<p class="lead">For the identity–thermal-replacer pair, the difference of the outputs of a pure probe is a rank-one positive perturbation of a negative operator. Strict concavity at its optimal positive root resolves an endpoint ambiguity in the earlier stationary equations.</p>
+</header>
+<aside class="tldr" id="pc384-expert-tldr">
+<h2>TL;DR</h2>
+<p>For \(0&lt;r&lt;1\) and every finite positive signal budget, the pure one-use optimum has a unique Fock-diagonal marginal on \(\{0,\ldots,M\}\) for any positive priors. Equal priors admit two scalar monotone searches for the entire optimum and a sharp temperature-uniform threshold \(n/(n+2)\) for using only total photon shells zero and one in \(n\) parallel uses.</p>
+</aside>
+<section id="pc384-expert-reduction">
+<h2>Attainment and equality of the number-basis reduction</h2>
+<p>Bradshaw derived the one-use secular and stationary support equations. The present argument proves global optimality, fixes the lower index to zero and characterizes equality. With \(q_m=(1-r)r^m\), let \(s_i,w_i\) be the eigenvalues and signal eigenvectors of the pure probe marginal. The equal-prior output difference has a unique positive eigenvalue. Its resolvent equation involves the row weights \(|\langle m|w_i\rangle|^2\) multiplying \(s_i/(\lambda+q_m s_i)\). Jensen bounds each row by the same function of \(p_m=\langle m|\rho_S|m\rangle\). Strictness holds unless every \(|m\rangle\) belongs to a single marginal eigenspace. Thus every optimal pure input is an idler isometry of the twin-number purification, including degenerate marginal spectra. <a href="{{PAPER_PDF}}#page=1">Relation to the prior stationary calculation, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Resolvent and equality conditions, pp. 2–3</a></p>
+</section>
+<section id="pc384-expert-kkt">
+<h2>Certify the infinite-dimensional maximizer</h2>
+<p>The positive-energy probability simplex is compact in \(\ell^1\) by its uniform tail bound. At the optimal positive root maximize \(F_\lambda(p)=\sum_m p_m/(\lambda+q_mp_m)\), a strictly concave functional. The value rises strictly with budget by transferring a small mass to a high number with smaller thermal weight. A positive budget supergradient exposes the optimizer, with active derivatives \(\lambda/(\lambda+q_mp_m)^2=\alpha+\beta m\) and inactive derivatives \(1/\lambda\le\alpha+\beta m\). Hence \(h_m=u+vm\), with \(v&gt;0\), crosses one after the final occupied index.</p>
+<div class="equation">\[p_m=\lambda\frac{h_m^{-1/2}-1}{q_m}\quad(0\le m\le M),\qquad h_M&lt;1\le h_{M+1}.\]</div>
+<p>The root, normalization and mean constraints reduce to the two monotone scalar searches of the paper. The optimal identity decision projects onto the vector with twin-number coefficients proportional to \(\sqrt{p_m}/(\lambda+q_mp_m)\). <a href="{{PAPER_PDF}}#page=2">Finite equations and search, p. 2</a> · <a href="{{PAPER_PDF}}#page=3">Global upper tangent and support proof, p. 3</a></p>
+</section>
+<section id="pc384-expert-threshold">
+<h2>Check the first inactive shell</h2>
+<p>For a single use with \(0&lt;E&lt;1\), put \(a=q_0(1-E)\), \(b=q_1 E\), and write \(L\) for the two-number secular root. The first inactive index tests whether opening a higher-photon component improves the objective. With \(H(x)=1-(1+x)^{-2}\), the necessary and sufficient inequality is \(H(a/L)\ge2H(b/L)\). It changes sign exactly once in \(E\). At \(E=1/3\) the inequality is strict for \(0&lt;r&lt;1\). Its difference divided by \(1-r\) tends to \(2(1-3E)\) as \(r\uparrow1\). Thus each finite temperature has a larger cutoff, while the uniform one is sharp. <a href="{{PAPER_PDF}}#page=3">Two-number secular root and test, pp. 3–4</a></p>
+</section>
+<section id="pc384-expert-extensions">
+<h2>Resolve small priors and count parallel degeneracies</h2>
+<p>For identity prior \(\pi_I\) and replacement prior \(\pi_R\), some probes have no positive eigenvalue. A feasible \(\{0,j\}\) probe with sufficiently large \(j\) has a zero-limit secular sum \((\pi_I/\pi_R)(q_0^{-1}+q_j^{-1})&gt;1\). The optimum therefore has a positive root. Applying the strict-concavity argument there proves finite contiguous support and uniqueness for one use.</p>
+<p>In the equal-prior parallel case, shell \(j\) contains \(\binom{j+n-1}{n-1}\) configurations with common noise weight \(Q_j=(1-r)^n r^j\). The root equation sums over individual configurations, so the low-budget substitution is \(a=Q_0(1-E), b=Q_1 E/n\). The hot-bath limit of the normalized test difference is \(2(1-E-2E/n)\). The matching uniform guarantee at \(E=n/(n+2)\) gives the sharp total-budget endpoint. <a href="{{PAPER_PDF}}#page=4">Unequal priors and shell reduction, pp. 4–5</a></p>
+</section>
+<section id="pc384-expert-verification">
+<h2>Compare with independent decision calculations</h2>
+<p>The recorded checks compare one-use simplex optimization and direct Helstrom spectra, six parallel examples and four unequal-prior examples. At \(r=0.5\), \(E=0.8\) and one use they give \(M=2\), \(P_{\rm err}=0.0602338276\). At identity prior 0.05, \(r=0.5\), \(E=0.2\), vacuum has zero positive trace, yet the optimum has \(M=5\) and error 0.04723880. Adaptive multi-use strategies can implement the parallel strategy. Whether they improve it, and the corresponding interior-transmissivity discrimination and estimation questions, remain open. <a href="{{PAPER_PDF}}#page=5">Scope and reproducibility, p. 5</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc384/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/24">Physics Commons submission #24</a></p>
+</section>
+</article>

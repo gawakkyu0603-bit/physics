@@ -1,0 +1,66 @@
+<article lang="en">
+<header class="article-header">
+<h1>From one negative eigenvalue to an entanglement bound</h1>
+<p class="lead">Given a density matrix for two qubits, a single eigenvalue is enough to put a sharp lower bound on how distinguishable the state is from every separable preparation.</p>
+</header>
+<aside class="tldr" id="pc268-student-tldr">
+<h2>TL;DR</h2>
+<p>Two qubits with negativity \(\nu\) have at least \(1-h_2(1/2+\nu)\) bits of single-copy relative entropy of entanglement. For each positive \(\nu\), precisely the states whose two individual qubits are maximally mixed attain this minimum. The eigenvector accompanying the negative eigenvalue can raise the lower bound for a particular input. The exact entanglement of an arbitrary input and the largest possible value at fixed negativity remain separate questions.</p>
+</aside>
+<section id="pc268-student-measures">
+<h2>Two ways to quantify a pair of qubits</h2>
+<p>A separable state can be prepared by drawing a classical random label and preparing one local state on each side according to that label. The two measurement results can still be correlated. For example, preparing \(|00\rangle\) or \(|11\rangle\) with equal probabilities produces perfectly matching results in the computational basis. The Bell superposition \((|00\rangle+|11\rangle)/\sqrt{2}\) has the same statistics in that basis, and its coherence can be detected in other bases.</p>
+<p>The relative entropy of entanglement \(E_R\) compares a density matrix \(\rho\) with its closest separable reference \(\sigma\). For one copy, in bits, its definition is</p>
+<div class="equation">\[E_R(\rho)=\min_{\sigma\in\mathrm{Sep}}\operatorname{Tr}\!\left[\rho(\log_2\rho-\log_2\sigma)\right].\]</div>
+<p>The quantity inside the minimum is infinite if the support of \(\sigma\) fails to contain the support of \(\rho\). A different measure, negativity, needs only a matrix calculation. In the product basis, partial transposition on the second qubit exchanges the second pair of indices, giving \((\rho^\Gamma)_{ij,k\ell}=\rho_{i\ell,kj}\). This preserves the trace and Hermiticity. Let \(\nu=(\|\rho^\Gamma\|_1-1)/2\), the sum of the magnitudes of the negative eigenvalues. A product state stays positive under this operation, as does every separable mixture. For two qubits the converse holds as well. Here a Bell state has \(\nu=1/2\). The 2004 and 2008 comparison papers use \(N=2\nu\).</p>
+<p><a href="{{PAPER_PDF}}#page=1">Theorem, p. 1</a></p>
+</section>
+<section id="pc268-student-witness">
+<h2>Use the eigenvector as a measurement</h2>
+<p>For an entangled pair, \(\rho^\Gamma\) has just one negative eigenvalue. To see why, identify a two-qubit vector with its \(2\times2\) coefficient matrix. A product vector has determinant zero. In the span of two independent matrices, some nonzero linear combination has determinant zero, since the determinant is a homogeneous quadratic over the complex numbers. Two eigenvectors with negative eigenvalues would therefore span a space containing a product vector of negative expectation. Yet the expectation of \(\rho^\Gamma\) on a product vector is the expectation of the positive matrix \(\rho\) on another product vector, obtained by conjugating its second factor.</p>
+<p>Let \(v\) be the unit eigenvector of eigenvalue \(-\nu\). The Hermitian observable \(W=(|v\rangle\langle v|)^\Gamma\) has expectation \(-\nu\) in the input state. If \(p,q\) are the squared Schmidt coefficients of \(v\), then \(p+q=1\). In Schmidt bases the eigenvalues of \(W\) are \(p,q,k,-k\), with \(k=\sqrt{pq}\). Measure \(W\) on the input and a separable reference. Call the two distributions of observed eigenvalues \(P\) and \(Q\). Data processing says that their classical relative entropy is a lower bound on the original quantum relative entropy.</p>
+<p>To use the known mean \(-\nu\), reweight an outcome \(w\) by \(e^{-tw}\), where \(t&gt;0\). The normalized reference distribution is \(Q_t(w)=Q(w)e^{-tw}/Z\), with \(Z=\sum_w Q(w)e^{-tw}\). Substitution into the classical relative entropy in natural-log units gives \(D(P\Vert Q)=D(P\Vert Q_t)+t\nu-\ln Z\). The first term is nonnegative. Thus a bound on \(Z=\operatorname{Tr}(\sigma e^{-tW})\) for every separable reference becomes a bound on \(E_R\). This is the measurement argument in manuscript §1.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript §1, witness calculation on p. 2</a></p>
+</section>
+<section id="pc268-student-products">
+<h2>Maximize over product preparations</h2>
+<p>Since \(Z\) is linear in \(\sigma\), its largest separable value is achieved on a pure product state. Put \(A=e^{-tp}\), \(B=e^{-tq}\), \(R=e^{tk}\), and \(C_0=\cosh(tk)\). The middle \(2\times2\) block of \(e^{-tW}\) has diagonal \(C_0\) and off-diagonal \(-\sinh(tk)\). Its other two diagonal entries are \(A,B\).</p>
+<p>For a product amplitude \(a_i b_j\), the four magnitudes satisfy \(|a_0b_0||a_1b_1|=|a_0b_1||a_1b_0|\). This identity lets us compare the two middle populations with the coherence between them using the arithmetic–geometric mean inequality. A proposed bound \(c\) works for every product state precisely when \(c\ge C_0\) and \(R-c\le\sqrt{(c-A)(c-B)}\). The first condition comes from the input \(|01\rangle\). The second can be saturated by matching the two qubits’ population ratios and choosing their relative phases. Solving gives the exact maximum</p>
+<div class="equation">\[M(t)=\max\!\left\{C_0,\frac{R^2-AB}{2R-A-B}\right\},\qquad E_R(\rho)\ge\frac{t\nu-\ln M(t)}{\ln 2}.\]</div>
+<p>The factor \(\ln 2\) converts natural-log units into bits. The two terms in \(M(t)\) matter because a coherent product superposition can give a larger value than the basis state used for the first condition. Manuscript §2 gives both equality conditions.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript §2, p. 2</a></p>
+</section>
+<section id="pc268-student-envelope">
+<h2>Eliminate the unknown Schmidt weights</h2>
+<p>Suppose only \(\nu\) is available. With \(h=2\sqrt{pq}\), \(z=|p-q|\), and \(s=t/2\), the normalization \(p+q=1\) gives \(h^2+z^2=1\). Consequently \(1-h^{2m}\ge z^{2m}\) for every positive integer \(m\). Summing the even powers in the series for \(\cosh\) gives \(\cosh s-\cosh(sh)\ge\cosh(sz)-1\). Substitution in the product-state conditions yields \(M(t)\le\cosh(t/2)\), with strict inequality whenever \(p\ne q\) and \(t&gt;0\).</p>
+<p>It remains to maximize \(t\nu-\ln\cosh(t/2)\), a function of just one variable. In the interior \(0&lt;\nu&lt;1/2\), its derivative vanishes at \(\tanh(t/2)=2\nu\). Substitution gives the lower bound \(1-h_2(F)\) bits, where \(F=1/2+\nu\) and \(h_2(F)=-F\log_2F-(1-F)\log_2(1-F)\). Keeping the measured \(p,q\) and using the same \(t\) gives a strictly larger bound when those weights differ.</p>
+<p>Can any state attain the universal lower bound? Mix the two Bell states \((|00\rangle\pm|11\rangle)/\sqrt{2}\) with weights \(F,1-F\). Its partial transpose has negativity \(F-1/2\). The equally weighted mixture of \(|00\rangle\) and \(|11\rangle\) is separable and has probability \(1/2\) on each of the two occupied Bell vectors. The Bell mixture’s relative entropy with respect to this reference is \(F\log_2(2F)+(1-F)\log_2[2(1-F)]\), exactly the lower bound. This establishes the fixed-negativity minimum in manuscript §3.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript §3, pp. 2–3</a></p>
+</section>
+<section id="pc268-student-equality">
+<h2>Identify every state on the curve</h2>
+<p>Equality at positive interior negativity requires \(p=q=1/2\). In suitable local bases \(W=I/2-P_s\), where \(P_s\) projects onto the singlet. Thus measuring the singlet on \(\rho\) succeeds with probability \(F\). For a product state \(|a,b\rangle\) the singlet probability is \((1-|\langle a|b\rangle|^2)/2\), at most \(1/2\). Comparing binary relative entropies shows that a closest separable reference \(\sigma\) must have singlet probability exactly \(1/2\). The measurement must also preserve the relative entropy of the pair.</p>
+<p>Equality in data processing supplies a recovery map that reconstructs the two states from the binary outcomes. Applying its formula and taking the singlet expectation makes the variance of \(\sqrt{\sigma}\) in the singlet zero. Hence the singlet is an eigenvector of \(\sigma\), with eigenvalue \(1/2\), and \(\rho=2(1-F)\sigma+(2F-1)P_s\). This works for a singular reference because the two measured reference probabilities are both positive. Since the swap is \(I-2P_s\), \(\sigma\) has identical marginals. Each pure-product term in \(\sigma\) achieves singlet overlap \(1/2\), so its two local vectors are orthogonal, and their projectors sum to \(I_2\). The two equal marginals must therefore each be \(I_2/2\). The same holds for \(\rho\).</p>
+<p>Conversely, if both marginals of \(\rho\) equal \(I_2/2\), local rotations diagonalize its real \(3\times3\) Pauli correlation matrix and put the state in a Bell basis. Let its largest Bell probability be \(1/2&lt;F&lt;1\). Its negativity is \(F-1/2\). A separable Bell-diagonal reference assigns \(1/2\) to the dominant component and distributes its remaining \(1/2\) proportionally among the others. This yields \(1-h_2(F)\), including when some components vanish. At \(\nu=0\) all separable states attain zero, including ones with biased marginals. At \(\nu=1/2\) the state has unit overlap with a Bell vector and \(E_R=1\) bit. Manuscript §4 gives the classification.</p>
+<p><a href="{{PAPER_PDF}}#page=3">Manuscript §4, p. 3</a></p>
+</section>
+<section id="pc268-student-example">
+<h2>Work through a noisy Bell pair</h2>
+<p>Prepare \(|\Psi^+\rangle=(|01\rangle+|10\rangle)/\sqrt{2}\) with probability \(2/3\) and \(|00\rangle\) with probability \(1/3\). On \(|00\rangle,|11\rangle\), its partial transpose has the block \(\tfrac13\left(\begin{smallmatrix}1&amp;1\\1&amp;0\end{smallmatrix}\right)\). Its negative eigenvalue is \((1-\sqrt5)/6\), so \(\nu=0.2060113296\). The larger squared Schmidt coefficient of the corresponding eigenvector is \((1+1/\sqrt5)/2\). Using the two bounds and the known expression for this family gives the following values.</p>
+<table>
+<thead><tr><th scope="col">Information used</th><th scope="col">Relative entropy of entanglement</th></tr></thead>
+<tbody>
+<tr><td>Negativity alone</td><td>At least 0.1261819116 bits</td></tr>
+<tr><td>Negativity and eigenvector Schmidt weights</td><td>At least 0.1513230750 bits</td></tr>
+<tr><td>Exact solution for this particular mixture</td><td>0.2516291674 bits</td></tr>
+</tbody>
+</table>
+<p>The eigenvector supplies an extra 0.02514 bits of guaranteed entanglement. The remaining gap is about 0.10031 bits for this example. The original manuscript closes with this calculation. <a href="https://arxiv.org/pdf/quant-ph/0409153">Known expression for this family, Eq. (11)</a></p>
+<p><a href="{{PAPER_PDF}}#page=3">Manuscript example, p. 3</a></p>
+</section>
+<section id="pc268-student-scope">
+<h2>What does the theorem settle?</h2>
+<p>The accompanying programs check the product maximum and test the lower bounds against states with known exact values. The tests include 128 full-rank inputs and 1,007 rank-two mixtures from the same family as the example. The proof supplies the conclusion for every two-qubit density matrix. <a href="{{SOURCE_ROOT}}">Research materials</a></p>
+<p>The Bell-diagonal curve was known, and earlier studies found numerical evidence and stationarity conditions for its role as a minimum. The global bound and the equality argument now show that no two-qubit state lies below it and identify every entangled state on it. The 2008 conjecture also proposed an upper curve. Its proof, and an exact formula for \(E_R\) on arbitrary mixed inputs as requested by Physics Commons PC-268, remain open in this work. The derivation concerns a single pair of qubits. In higher dimensions partial transposition can have several negative eigenvalues and positivity under partial transposition need not imply separability. <a href="{{PAPER_PDF}}">Full manuscript, theorem and §§1–4</a> · <a href="https://arxiv.org/pdf/quant-ph/0409009">2008 comparison paper, Eq. (35)</a></p>
+</section>
+<p><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/4">Physics Commons submission, Issue 4</a></p></article>

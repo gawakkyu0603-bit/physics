@@ -36,6 +36,7 @@ A field has a unique `slug` and English `name` and `summary`. A manuscript entry
 | `languages`, `audiences` | English and the three reading levels: `general`, `student`, `expert`. |
 | `source_path` | Optional original-source directory, relative to the repository root. Required only when an article uses `{{SOURCE_ROOT}}`. |
 | `source_ref`, `release` | Source links use `source_ref`, otherwise the optional release tag, otherwise `main`. A release link appears only when configured. |
+| `submission_url` | Optional HTTPS link to the public filing for this manuscript, shown with its downloadable materials. |
 | `documents` | Optional list of actual downloadable resources. No main PDF, supplement, source archive, or Release is assumed. |
 | `audience_descriptions` | Optional English descriptions for each reading level; neutral defaults apply where absent. |
 | `reading_times` | Optional reading-time estimates by audience. No estimate is displayed when absent. |

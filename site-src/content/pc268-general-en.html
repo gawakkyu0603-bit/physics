@@ -1,0 +1,49 @@
+<article lang="en">
+<header class="article-header">
+<h1>How much entanglement can one number guarantee?</h1>
+<p class="lead">A pair of qubits can share correlations even when each qubit, examined on its own, looks entirely random. That observation helps identify the states that set the lower limit in this paper.</p>
+</header>
+<aside class="tldr" id="pc268-general-tldr">
+<h2>TL;DR</h2>
+<p>Suppose you know one measure of entanglement for a pair of qubits, its <em>negativity</em>. What is the smallest possible value of a second measure, its <em>relative entropy of entanglement</em>? The paper gives the exact minimum for every negativity. For entangled pairs, a state attains this minimum precisely when each qubit gives 50–50 outcomes in every local measurement along a spin axis.</p>
+</aside>
+<section id="pc268-general-measures">
+<h2>Two questions you can ask about one pair</h2>
+<p>Imagine a source that prepares two qubits, one for Alice and one for Bob. A source could choose a pair of local preparations by tossing a shared coin. Repeating this procedure can produce correlations. A state is called <em>separable</em> if some such mixture of independent local preparations can account for it. Entangled states fall outside this set.</p>
+<p>Negativity tests this distinction by a mathematical rearrangement of the table describing the pair, called a partial transpose. For two qubits, a negative eigenvalue of that table certifies entanglement. Its size is the negativity used here. The scale runs from zero for separable states to one half for a Bell pair, a maximally entangled pair of qubits.</p>
+<p>Relative entropy asks a different question. Suppose Alice and Bob repeatedly receive the same preparation. How distinguishable is that preparation from its closest separable explanation? Relative entropy measures distinguishability in bits when the logarithm has base two. Finding the closest explanation usually takes an optimization over many states. Here the aim is a guaranteed minimum using only the negativity.</p>
+<p><a href="{{PAPER_PDF}}#page=1">Theorem, p. 1</a></p>
+</section>
+<section id="pc268-general-envelope">
+<h2>Finding the lowest possible value</h2>
+<p>At a specified negativity, collect all possible two-qubit states and compare their relative entropies of entanglement. The smallest value is called the lower envelope. One family reaches it across the whole range. Start with either of two Bell states that differ by a relative sign. Mix them with probabilities \(F\) and \(1-F\), with \(F\) at least one half. For these mixtures, the negativity is \(F-1/2\). The equal mixture is separable.</p>
+<p>The cost of distinguishing this Bell mixture from its closest separable explanation is the same as that of distinguishing a coin with probability \(F\) of heads from a fair coin. Written in bits, that cost is \(1-h_2(F)\), where \(h_2\) is the uncertainty of one toss. A three-to-one Bell mixture has \(F=0.75\), negativity \(0.25\) and cost about \(0.1887\) bits. The theorem says that every pair with that same negativity requires at least those \(0.1887\) bits.</p>
+<p>The two ends of the curve also have a direct meaning. With zero negativity a separable preparation explains itself exactly. With the largest possible negativity, the pair is a pure Bell state in suitable local bases and the minimum is one bit.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript §3, pp. 2–3</a></p>
+</section>
+<section id="pc268-general-proof">
+<h2>How one measurement can rule out a cheaper explanation</h2>
+<p>The hard part is ruling out a state, among all possible preparations, with a cost below the Bell mixture. The negative eigenvalue comes with a direction in the state description, its eigenvector. From that direction the proof builds a measurement, called an <em>entanglement witness</em>, whose average reading on the input is minus its negativity. Separable preparations always give a nonnegative average.</p>
+<p>Reading out the witness produces ordinary probabilities. Discarding the rest of the information can only make two preparations harder to tell apart, so the distinguishability still visible in these readings gives a lower bound. The proof temporarily gives extra statistical weight to lower readings. It then finds exactly how large the weighted average could be for two independently prepared qubits. A mixture of those preparations obeys the same limit.</p>
+<p>The negative direction has two weights, known as its Schmidt probabilities. Keeping these weights determines the strongest response a separable preparation can give to this particular weighting of the readings. Allowing any pair of Schmidt probabilities gives a common limit. Optimizing the statistical weighting yields the coin formula above. Whenever the two Schmidt probabilities differ, retaining them gives a strictly higher guarantee than the negativity alone.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript §§1–3, p. 2</a></p>
+</section>
+<section id="pc268-general-equality">
+<h2>Which pairs sit exactly on the curve?</h2>
+<p>Look at either qubit of an entangled pair on the curve. Every spin direction gives equally likely outcomes for that qubit alone. This says something about the local measurements while leaving room for strong correlations between Alice and Bob. Choosing suitable local axes describes the joint state as a mixture of the four Bell states. The same criterion works in both directions. Every entangled state with this local randomness attains the minimum at its negativity.</p>
+<p>To see why local randomness is required, the proof asks when the witness measurement keeps all the distinguishability. At equality its two outcomes ask whether the pair is in a particular Bell state, the singlet. The closest separable explanation must pass that singlet test half the time. Exact recovery of the distinguishability from the two outcomes forces that explanation to be symmetric under exchanging Alice and Bob. Its local preparations come in opposite pairs, which average to a completely random qubit on either side. The input inherits that property.</p>
+<p><a href="{{PAPER_PDF}}#page=3">Manuscript §4, p. 3</a></p>
+</section>
+<section id="pc268-general-example">
+<h2>A preparation for which the two guarantees differ</h2>
+<p>Consider a source that sends a Bell pair on two thirds of its trials. On the remaining third it sends both qubits in state zero. This mixture has negativity \(0.2060113\). Three quantities can now be compared on the same scale.</p>
+<div data-figure="pc268-negativity-bounds"></div>
+<p>Negativity alone guarantees \(0.12618\) bits. Keeping the two weights of the negative direction raises that guarantee to \(0.15132\) bits. For this particular family a separate exact calculation is known. It gives \(0.25163\) bits. The gap shows directly how much information even the improved estimate leaves unresolved in this example.</p>
+<p><a href="{{PAPER_PDF}}#page=3">Manuscript example, p. 3</a></p>
+</section>
+<section id="pc268-general-scope">
+<h2>How this result fits the open problem</h2>
+<p>The Bell mixtures and their curve were identified in earlier work. A 2008 paper proposed lower and upper limits and gave numerical and analytical evidence. This manuscript proves the lower limit for all two-qubit states and identifies all entangled pairs that reach it. The numerical programs check examples with known answers. The open questions include the proposed upper limit and a formula that returns the exact relative entropy of entanglement for an arbitrary pair.</p>
+<p>For the measurement argument, read Sections 1–3. Section 4 treats equality, including states described by matrices with zero eigenvalues. The final numerical example gives the values in the figure. <a href="{{PAPER_PDF}}">Read the manuscript</a> · <a href="https://arxiv.org/pdf/quant-ph/0409009">Read the 2008 conjecture, Eq. (35)</a></p>
+</section>
+<p><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/4">Physics Commons submission, Issue 4</a></p></article>

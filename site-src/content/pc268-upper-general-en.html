@@ -1,0 +1,35 @@
+<article lang="en">
+<header class="article-header">
+<h1>How much entanglement can two qubits hide at a fixed negativity?</h1>
+<p class="lead">Suppose two laboratories agree on one number describing a pair of qubits. How different could their answers be if they used a second measure of entanglement?</p>
+</header>
+<aside class="tldr" id="pc268-upper-general-tldr">
+<h2>TL;DR</h2>
+<p>Near a perfectly entangled pair, a pure state gives the largest possible relative entropy of entanglement at a given negativity. At very small negativity, a known mixture grows at the fastest possible initial rate. These results pin down opposite ends of the graph. Its middle is still unknown.</p>
+</aside>
+<section id="pc268-upper-general-model">
+<h2>What do the two numbers tell us?</h2>
+<p>A qubit can be a photon with two possible polarizations. Two photons are separable if they can be described by choosing, with ordinary probabilities, a pair of independently prepared polarization states. Quantum entanglement is what such a description misses. Negativity detects it by transposing the matrix entries belonging to one photon and looking for a negative eigenvalue. The scale here gives a separable pair zero and a Bell pair one.</p>
+<p>Relative entropy asks how well the measured state can be approximated by a separable state. The paper uses logarithms to base two and the usual relative entropy for a single copy. Imagine plotting one dot for every possible two-qubit state. The horizontal coordinate is negativity and the vertical coordinate is relative entropy of entanglement, in bits. A vertical line through the plot selects all states with the same negativity. This paper finds the top of that line in two regimes. <a href="{{PAPER_PDF}}#page=1">Definitions and the endpoint theorem, p. 1</a></p>
+</section>
+<section id="pc268-upper-general-pure">
+<h2>Near the Bell pair, what wins?</h2>
+<p>A pure pair can have a 64% chance of yielding both outcomes zero and a 36% chance of yielding both outcomes one in a suitable basis. The two alternatives occur in a coherent superposition. This gives negativity 0.96 and entanglement about 0.943 bits. The proved interval begins at 15/16, or 0.9375, so this is the largest value any state can reach at 0.96. A statistical mixture with exactly that negativity always gives a smaller value.</p>
+<p>Why can the proof exclude every mixture? High negativity forces most of the probability into a single pure component. The paper builds a separable approximation that also assigns weight to the small remainder. Comparing the information cost with the entropy already present in the mixture gives a strict gap. <a href="{{PAPER_PDF}}#page=1">How much weight can lie outside the leading state, p. 1</a> · <a href="{{PAPER_PDF}}#page=2">Why every mixture loses, p. 2</a></p>
+</section>
+<section id="pc268-upper-general-read-plot">
+<h2>Read three places on the graph</h2>
+<table><caption>Horizontal position and the highest allowed vertical position</caption><thead><tr><th scope="col">Negativity</th><th scope="col">Relative entropy at the upper boundary</th></tr></thead><tbody><tr><th scope="row">0</th><td>0 bits. Every separable state is here.</td></tr><tr><th scope="row">0.96</th><td>About 0.943 bits. Only a pure state can reach it.</td></tr><tr><th scope="row">1</th><td>1 bit, attained by a Bell pair.</td></tr></tbody></table>
+</section>
+<section id="pc268-upper-general-weak">
+<h2>What survives when entanglement is slight?</h2>
+<p>Consider a preparation that usually emits the product state with both qubits zero but sometimes emits a Bell pair with opposite outcomes. The relative entropy of this familiar mixture grows almost in proportion to its negativity near zero. On the graph the limiting slope is about 0.72135 bits per unit of negativity. The research proves that no sequence of two-qubit preparations, even one whose mixture changes with every point, can have a larger limiting ratio. The slope is a statement about vanishing negativity. At a fixed small positive value it supplies an approximation.</p>
+<p>The proof groups states by the direction in which the transposed matrix is negative. Within each group it can replace complicated states by mixtures of simpler ones while keeping the same negativity. Some of these simpler boundary states lie outside the family originally proposed as optimizers. This explains why the middle of the graph still needs a separate argument. <a href="{{PAPER_PDF}}#page=3">Reduction to simpler states, pp. 3–4</a> · <a href="{{PAPER_PDF}}#page=5">The matching mixture and the boundary, pp. 5–6</a></p>
+</section>
+<section id="pc268-upper-general-scope">
+<h2>How can the claims be checked?</h2>
+<p>The accompanying calculations test the separable approximations and the reduction in rank. For the explicit weakly entangled mixture, successive checks approach the predicted slope as the negativity decreases. These examples show how the bounds work in practice. The proof supplies the step from a tested collection to every two-qubit state.</p>
+<p>The exact point where pure states first win, the complete curve below 15/16, and the value of the relative entropy for an arbitrary individual state all remain open here. <a href="{{PAPER_PDF}}#page=7">Literature and reproducibility, p. 7</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc268/upper-envelope/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/21">Physics Commons submission #21</a></p>
+</section>
+</article>

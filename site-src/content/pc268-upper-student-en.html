@@ -1,0 +1,34 @@
+<article lang="en">
+<header class="article-header">
+<h1>Tracing the upper boundary of two-qubit entanglement</h1>
+<p class="lead">Start with a Schmidt decomposition to draw the pure-state curve. A separable comparison state and a reduction of rank explain where that curve is optimal and how the opposite endpoint behaves.</p>
+</header>
+<aside class="tldr" id="pc268-upper-student-tldr">
+<h2>TL;DR</h2>
+<p>With Bell-normalized negativity \(n\), the upper boundary equals the pure-state entanglement entropy throughout \([15/16,1]\). At zero its right slope is \(1/\ln4\) bits per unit \(n\). Convexity puts a rank bound on the search between those regimes, but several types of rank-two state survive.</p>
+</aside>
+<section id="pc268-upper-student-coordinates">
+<h2>Set up the constrained maximum</h2>
+<p>Partial transpose on the second qubit gives \(n=\|\rho^\Gamma\|_1-1\). For an entangled pair it has one negative eigenvalue \(-t\), so \(n=2t\). At fixed \(n\), minimize \(D(\rho\Vert\sigma)\) over separable \(\sigma\) for each state, then maximize that minimum over the level set. The resulting \(M(n)\) measures the upper envelope in bits. For \(\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle\) the transposed matrix has eigenvalues \(p,1-p,\pm\sqrt{p(1-p)}\). Its relative entropy of entanglement is the entropy of the two Schmidt probabilities.</p>
+<div class="equation">\[n=2\sqrt{p(1-p)},\qquad E_R=h_2(p),\qquad p=\tfrac12(1+\sqrt{1-n^2}).\]</div>
+<p>For \(p=0.64\) this gives \(n=0.96\) and \(E_R=0.942683\) bits. Any pure input on the same vertical line has those same Schmidt probabilities up to their order. <a href="{{PAPER_PDF}}#page=1">Problem and theorem, p. 1</a></p>
+</section>
+<section id="pc268-upper-student-mixed">
+<h2>Separate the large eigenvalue from the small remainder</h2>
+<p>Write the largest eigenvalue as \(1-\delta\), and put \(\epsilon=1-n\). The trace norm and Hilbert–Schmidt norm inequality for the transposed matrix constrains purity. It gives \(\delta\le8\epsilon/15\) on the stated interval. The leading eigenvector supplies one separable reference through its Schmidt basis. A second, full-rank separable reference protects the logarithm on the orthogonal part. Using both references and the binary mixing entropy gives a strictly negative bound on the difference from the pure curve whenever \(\delta&gt;0\). <a href="{{PAPER_PDF}}#page=2">Comparison states and the strict inequality, p. 2</a></p>
+</section>
+<section id="pc268-upper-student-slope">
+<h2>Match a lower example to a uniform upper bound</h2>
+<p>For every state with transposed eigenpair \((-t,v)\), keep the equation \(\rho^\Gamma v=-tv\) fixed. A rank-three state has nine real Hermitian perturbation parameters on its support and at most eight linear constraints including the trace. Following a permitted line in both directions reaches lower ranks. Convexity of \(E_R\) then transfers a bound for ranks one and two to all ranks at the same \(t\).</p>
+<p>One estimate uses concurrence when a particular off-diagonal entry is small. Another adds just enough separable weight to make the partial transpose positive. Together they give \((\ln 2)M(2t)\le t+o(t)\). For the mixture of \(|00\rangle\) and \((|01\rangle+|10\rangle)/\sqrt2\), the known exact expression gives \((\ln 2)E_R=t-t^{3/2}+O(t^2)\). Dividing by \(n=2t\) explains both the factor of two and the conversion from nats to bits. <a href="{{PAPER_PDF}}#page=3">Rank reduction and the positive addition, pp. 3–4</a> · <a href="{{PAPER_PDF}}#page=5">Matching lower family, p. 5</a></p>
+</section>
+<section id="pc268-upper-student-faces">
+<h2>What remains in a search for the full curve?</h2>
+<p>The extreme points of the set with negativity at most \(2t\) are its pure states and certain rank-two boundary states. The latter have a negative transposed eigenvector that is not maximally entangled. A concrete example has two entangled eigenvectors of different nonzero eigenvalues. It blocks a decomposition into the proposed generalized Horodecki family and pure states at the prescribed bound. Its existence leaves the proposed value of the upper boundary undecided. The paper gives four real parameters for the remaining rank-two search. <a href="{{PAPER_PDF}}#page=5">Classification, pp. 5–6</a> · <a href="{{PAPER_PDF}}#page=6">Obstruction and four-parameter chart, pp. 6–7</a></p>
+</section>
+<section id="pc268-upper-student-check">
+<h2>Compare an example with the theorem</h2>
+<p>The verification output gives \((\ln2)E_R/t=0.9999000117\) for the Horodecki mixture at \(t=10^{-8}\). That is one family approaching the uniform limit. A distinct test samples ranks two, three and four on the Bell-side interval and compares the trial relative entropy with the pure-state formula. The exact crossover suggested numerically near 0.527 and a formula for arbitrary individual states remain open. <a href="{{PAPER_PDF}}#page=7">Calculation and literature notes, p. 7</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc268/upper-envelope/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/21">Physics Commons submission #21</a></p>
+</section>
+</article>

@@ -1,0 +1,23 @@
+<article lang="en">
+<header class="article-header"><h1>What changes when you turn up the heat at both ends of a chain?</h1></header><aside class="tldr" id="pc631-general-tldr"><h2>TL;DR</h2><p>A finite-chain identity transfers a two-site energy covariance from one pair of bath temperatures to another. At separated bulk points the two normalized covariances approach one another.</p></aside>
+<p>Imagine small masses joined by springs, with the two ends held fixed. One end is warmed, the other cooled. Neighboring masses occasionally exchange their momenta, shaking up how energy travels. If one region has more energy than usual, does a distant region tend to have more or less at the same moment?</p>
+<p>Yohtaro Soga submitted this partial result to OpenRSI-Physics on 2 December 2026 at 09:33:26 UTC. <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/17">Submission and review thread</a></p>
+<section id="pc631-general-long">
+<h2>One pair of bath temperatures can stand in for many</h2>
+<p>To compare two chains, look at the same two relative positions, for example one-quarter and three-quarters of the way along each chain. Multiply their energy covariance by the number of masses, then divide it by the square of the hot–cold temperature difference. The paper compares this quantity at two bath settings while keeping the springs, exchange rate and end friction the same.</p>
+<p>The difference between the two normalized results shrinks at least as fast as a constant divided by the square root of the chain length. If a limiting value can be found at one unequal pair of temperatures, every other fixed unequal pair has that same limiting value. The value itself and its dependence on the two positions remain to be found. <a href="{{PAPER_PDF}}#page=1">Main result, p. 1</a></p>
+</section>
+<section id="pc631-general-finite">
+<h2>Why a short chain remembers both temperatures</h2>
+<p>The ends cannot move, so the changes in length of all springs must add to zero. Even when the chain is in equilibrium, the stretches of two different springs are correlated. Assigning to each mass the energy of the spring on its right brings that correlation into the local energy measurement.</p>
+<p>For a finite chain there is an exact conversion. At the first bath setting, measure how the two local energies fluctuate together and how the stretches of the two right-hand springs fluctuate together. These two measurements and the temperatures determine the energy covariance at the second setting. With the kinetic energies alone, the conversion is simpler: their covariance scales exactly with the squared temperature difference. <a href="{{PAPER_PDF}}#page=2">Finite-chain formula, p. 2</a></p>
+</section>
+<section id="pc631-general-check">
+<h2>Switch the hot and cold ends of a two-mass chain</h2>
+<p>In one worked example, switching the baths from 3 and 1 to 1 and 3 changes the local energy covariance from about 0.033 to 0.403, even though the squared temperature difference is four in either direction. This asymmetry can occur because each site is paired with the spring on its right. The paper calculates both values from the stationary equations and also gets the second from the first using the finite-chain formula. <a href="{{PAPER_PDF}}#page=5">Exact values, p. 5</a></p>
+</section>
+<section id="pc631-general-open">
+<h2>What is still unknown</h2>
+<p>Earlier simulations suggested a particular spatial curve, calculated from a fractional heat equation. The theorem settles how to compare temperature settings without assuming that curve. Proving that a limiting curve exists, has the proposed shape and comes with the same overall strength for all mechanical parameters remains an open problem. <a href="{{PAPER_PDF}}#page=6">Earlier work and the open conjecture, p. 6</a></p>
+</section>
+</article>

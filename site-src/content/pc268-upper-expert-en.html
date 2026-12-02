@@ -1,0 +1,37 @@
+<article lang="en">
+<header class="article-header">
+<h1>Extremizers of the upper REE envelope at fixed negativity</h1>
+<p class="lead">The Bell endpoint requires strict control of the mixed-state deficit. At the separable endpoint the difficulty is obtaining a bound uniform over states whose negative eigenvectors and ranks vary with the level.</p>
+</header>
+<aside class="tldr" id="pc268-upper-expert-tldr">
+<h2>TL;DR</h2>
+<p>For arbitrary two-qubit inputs, the pure-state branch exhausts the maximizers at Bell-normalized \(n\ge15/16\). The optimal first-order coefficient as \(n\downarrow0\) is \(1/\ln4\) in bits. An exposed-face classification restricts the unresolved finite-level maximization to pure states and a four-real-parameter rank-two problem.</p>
+</aside>
+<section id="pc268-upper-expert-theorem">
+<h2>Normalization and the finite interval</h2>
+<p>Define \(n=\|\rho^\Gamma\|_1-1\) and \(M(n)=\max_{n(\rho)=n}\min_{\sigma\in\mathrm{Sep}}D_2(\rho\Vert\sigma)\). Finite-dimensional continuity gives attainment. Let \(g(n)=(\ln2)h_2((1+\sqrt{1-n^2})/2)\). In the decomposition \(\rho=(1-\delta)P_\psi+\delta\omega\) along the leading eigenvector take \(x=n(P_\psi)\), \(\epsilon=1-n\). Purity implies \(\delta\le8\epsilon/15\). The Schmidt-aligned Bell projector gives \(n\ge x-\delta(1+x)\). <a href="{{PAPER_PDF}}#page=1">Normalization, theorem and purity estimate, p. 1</a></p>
+</section>
+<section id="pc268-upper-expert-trial">
+<h2>A strict comparison against every mixed competitor</h2>
+<p>Mix the Schmidt-diagonal comparison state with a full-rank PPT reference having eigenvalues \((2+x)/(2+4x)\) on \(\psi\) and \(x/(2+4x)\) on its complement. Choose the weight of this reference to be \(3\delta/(2\epsilon)\). The support-sensitive cross entropy then competes with the input mixing entropy \(h(\delta)\). Uniformly for \(0&lt;\epsilon\le1/16\),</p>
+<div class="equation">\[(\ln2)E_R(\rho)-g(n)\le\delta\,[2+1/30+\ln(43/336)]&lt;0\qquad(\delta&gt;0).\]</div>
+<p>At \(\epsilon=0\) equality in the purity bound forces rank one. The threshold is sufficient. The strict comparison establishes the full equality class on the interval. <a href="{{PAPER_PDF}}#page=2">Derivation and singular-reference regularization, p. 2</a></p>
+</section>
+<section id="pc268-upper-expert-local">
+<h2>Uniform first order at the PPT boundary</h2>
+<p>Fix \(\rho^\Gamma v=-tv\) with \(t=n/2\). Rank at least three leaves a nontrivial supported traceless Hermitian perturbation preserving this vector equation. After rank reduction, rotate a product kernel direction to \(|01\rangle\), set \(s=|\rho_{00,11}|\), and let \(k\) be the Schmidt product of \(v\). The reduced chart has \(C=2s\) and \(k\le t/s+t^2/s^3\). A positive separable addition dominating the negative projector after transpose costs \(t(1+2k)\) in trace.</p>
+<p>Split at \(s_0=\tfrac12\sqrt{t/L}\), \(L=\ln(1/t)\). Formation entropy handles \(s\le s_0\). The addition handles the complement. For \(L\ge4\),</p>
+<div class="equation">\[(\ln2)M(2t)\le t+4t^{3/2}\sqrt L+16t^{3/2}L^{3/2}.\]</div>
+<p>The standard Horodecki mixture attains \(t-t^{3/2}+O(t^2)\) in nats. This recovers the Miranowicz et al. family calculation and matches the first-order all-state estimate. The coefficient of \(t^{3/2}\) for the full envelope is undetermined. <a href="{{PAPER_PDF}}#page=3">PPT trial, p. 3</a> · <a href="{{PAPER_PDF}}#page=4">Matching estimates and Horodecki example, pp. 4–5</a></p>
+</section>
+<section id="pc268-upper-expert-geometry">
+<h2>What the extreme points exclude</h2>
+<p>For \(0&lt;t&lt;1/2\), the sublevel spectrahedron satisfies \(\rho^\Gamma+tI\succeq0\). Its extreme points consist of the pure members and the rank-two saturated members whose negative eigenvector is not maximally entangled. A saturated state decomposes preserving both \(t\) and \(v\). For maximally entangled \(v\), the concurrence equality and Wootters ensemble give pure endpoints. Convexity guarantees an extreme maximizer and allows higher-rank ties absent a strictness argument.</p>
+<p>The explicit parity-block example at \(t=76/695\) is extreme and is outside the convex hull of pure and generalized Horodecki states within the sublevel. Its eigenvectors explain the obstruction to a convex-hull proof. The product-kernel chart reduces the remaining search, but optimizing the separable reference is still necessary. <a href="{{PAPER_PDF}}#page=5">Extreme-point theorem, pp. 5–6</a> · <a href="{{PAPER_PDF}}#page=6">Counterexample to convex reduction and chart, pp. 6–7</a></p>
+</section>
+<section id="pc268-upper-expert-verification">
+<h2>Reproduce the endpoint checks</h2>
+<p>The three scripts check 655 PPT additions, 1,200 chart instances, 295 decompositions and a separate 3,498-state rank-two sample. Bell-side tests accept 8,468 mixed samples across ranks two to four. These validate specific inequalities and normalization conventions. The proof carries the uniform bounds over the continuum. No formula for interior maximizing states or an arbitrary individual REE follows. <a href="{{PAPER_PDF}}#page=7">Reproducibility and primary literature, p. 7</a></p>
+<p><a href="https://github.com/gawakkyu0603-bit/physics/blob/main/OpenRSI-Physics/physics-commons-pc268/upper-envelope/verification.txt">Recorded calculation output</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/21">Physics Commons submission #21</a></p>
+</section>
+</article>

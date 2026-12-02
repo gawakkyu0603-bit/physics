@@ -203,6 +203,8 @@ def downloads(p,page,lang):
         buttons.append(f'<a class="{style}" href="{url(page,document["path"])}">{ea(document_label(document))}{badge}</a>')
     source=source_url(p,'tree')
     if source:buttons.append(f'<a class="button secondary" href="{ea(source)}">Source files</a>')
+    if p.get('submission_url'):
+        buttons.append(f'<a class="button secondary" href="{ea(p["submission_url"])}">Submission record</a>')
     if p.get('release'):
         release=f"{REPO}/releases/tag/{quote(p['release'],safe='')}"
         buttons.append(f'<a class="button secondary" href="{ea(release)}">Release downloads</a>')

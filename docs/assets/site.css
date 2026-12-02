@@ -23,3 +23,9 @@
 
 /* Research-series navigation; paper sequence is independent of manuscript revisions. */
 .series-nav{margin:2rem 0;padding:1.2rem 1.5rem;background:#f1f6fc;border:1px solid #cbd9eb;border-radius:8px}.series-nav h2{font-size:1.3rem!important;margin:0 0 .75rem!important}.series-list{margin:0;padding-left:1.5rem}.series-list li+li{margin-top:.5rem}.series-list [aria-current="page"]{font-weight:650;color:#35506e}
+
+@media (max-width: 1000px) {
+  .paper-feature { grid-template-columns: minmax(0, 1fr); }
+  .paper-feature .art { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .paper-feature .art .diagram { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; margin: 0; }
+}
