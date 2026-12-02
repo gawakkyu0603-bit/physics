@@ -124,12 +124,12 @@
     {
       "path": "en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html",
       "role": "page",
-      "sha256": "f402ed5db0d1fd164cf4bf6047d89d7f5c5399095f92a33584ae30bd4479f332"
+      "sha256": "05c1f5c782c4500c5925ec2f7becad3ce3a2f9e68c8ba418022c31eb67fe8939"
     },
     {
       "path": "en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html",
       "role": "page",
-      "sha256": "1fb039dd7e13fcee90fe8054368d6125849aff2e5ce828af84978d464122c02e"
+      "sha256": "1909912ce4cec23497aeebace8d8cf66ab191e43898dc0ed1f5fd603d72b7b46"
     },
     {
       "path": "en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html",
@@ -139,7 +139,7 @@
     {
       "path": "en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html",
       "role": "page",
-      "sha256": "018d220b9b0cf8bc67de558a61f8477d19b9f16441b6a8ca8a03599a8d3ac008"
+      "sha256": "077e580ce002472d7fd0c5560ff8eebe5b0cca8d9b757f81ffe889c3dff74d25"
     },
     {
       "path": "en/quantum-gravity/ostqd/expert.html",
