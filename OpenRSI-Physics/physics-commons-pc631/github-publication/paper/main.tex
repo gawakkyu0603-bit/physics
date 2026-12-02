@@ -1,0 +1,360 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs}
+\usepackage[left=25mm,right=25mm,top=22mm,bottom=24mm]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={Bath-temperature transfer for stationary energy correlations in a harmonic momentum-exchange chain},pdfauthor={Yohtaro Soga}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Bath-temperature transfer for stationary energy\\[2pt]
+correlations in a harmonic momentum-exchange chain\par}
+\vspace{7pt}
+{\large Yohtaro Soga}\par
+Independent researcher\par
+\vspace{3pt}
+{\small \SubmissionStatus\\\SubmissionDate\\
+\href{\SubmissionIssue}{Public submission and review record, Issue \#17}}
+\end{center}
+
+\textbf{Abstract.}
+For a chain of $N$ harmonic oscillators with fixed ends, stochastic momentum
+exchanges and two thermal reservoirs, we prove that changing the baths changes
+the normalized covariance $N\Cov(e_i,e_j)/(T_L-T_R)^2$ by at most
+$O(N^{-1/2})$ at each pair of distinct macroscopic interior points.
+An exact finite-chain identity transfers the energy covariance from a single
+reference pair of temperatures using a measured stretch covariance. Its
+pointwise error bound follows from the decay of the mean bulk propagator and
+a finite-range cutoff. Thus a limit at one unequal bath pair would determine
+the temperature dependence at every other fixed unequal pair, at the same
+mechanical parameters. Existence of that limit, the proposed fractional Green
+kernel and its universal amplitude remain open.
+
+\section{The question and the pointwise result}
+Let $q_0=q_{N+1}=0$ and let $q_i,p_i$, $1\le i\le N$, be the displacements
+and momenta of unit-mass oscillators with spring stiffness $K>0$.
+Neighboring momenta swap at independent Poisson rate $\gamma>0$ per bond.
+Each endpoint has Langevin friction $\lambda>0$ and noise intensity
+$2\lambda T_L$ or $2\lambda T_R$, with $k_{\rm B}=1$.
+Write $r_i=\sqrt K(q_{i+1}-q_i)$, $0\le i\le N$, and
+$e_i=(p_i^2+r_i^2)/2$, $1\le i\le N$. This assigns to a particle the spring
+on its right. Put $M=N+1$, $\Delta=T_L-T_R\ne0$, $t=(T_L+T_R)/2$ and
+$\theta=t/\Delta$, with both temperatures positive. Let $C_{ij}=\Cov(e_i,e_j)$
+in the stationary state. Stars denote a second fixed unequal pair of bath
+temperatures at the same $N,K,\lambda,\gamma$.
+
+\textbf{Theorem.}
+Put $\ell=\min(i-1,j-1,N-i,N-j,|i-j|)$. For $i\ne j$ there is a
+constant $c_0=c_0(K,\gamma)$ such that
+\begin{equation}\label{main}
+\left|\frac{NC_{ij}}{\Delta^2}-\frac{NC^*_{ij}}{(\Delta^*)^2}\right|
+\le \frac{c_0 N|\theta-\theta^*|}{2M\sqrt{1+\ell}}+
+ \frac{N|\theta^2-(\theta^*)^2|}{2M^2}.
+\end{equation}
+For $i=\lfloor Nx\rfloor$, $j=\lfloor Ny\rfloor$ and distinct fixed
+$x,y\in(0,1)$, $\ell$ grows proportionally to $N$. The estimate is uniform
+in the common endpoint friction. Constants in the normalized comparison may
+grow as either temperature contrast approaches zero.
+
+\newpage
+\section{One reference temperature pair determines a finite chain}
+The energy vector $z=(p_1,\ldots,p_N,r_0,\ldots,r_N)$ belongs to
+$\sum_{i=0}^N r_i=0$. Its unit-temperature equilibrium Gaussian covariance is
+$\Pi=I_N\oplus(I_M-\mathbf1\mathbf1^\top/M)$. Fix the two-sided Poisson
+history. Let $\Phi(0,s)$ propagate homogeneous data from $s<0$ to time zero.
+An exchange preserves the norm. Between exchanges the squared norm loses
+$2\lambda(p_1^2+p_N^2)$ per unit time. A swap-free unit interval strictly
+contracts every nonzero input: equality would force $p_1=0$ throughout,
+so that $q_1$ is constant and $q_2=2q_1$. Inductively $q_j=jq_1$,
+and the far fixed end forces $q_1=0$. Compactness gives a contraction factor
+below one for each fixed chain. Independent unit intervals are swap-free
+with probability $e^{-(N-1)\gamma}>0$. Infinitely many occur toward the
+past, whence $\Phi(0,s)\to0$ on the physical subspace.
+
+With $u_h$ the end momentum basis vector for bath $h=L,R$, define
+\[
+ Q_h=\int_{-\infty}^0 2\lambda\,\Phi(0,s)u_hu_h^\top\Phi(0,s)^\top\dd s.
+\]
+Their finite-start sum is $\Pi-\Phi(0,s)\Pi\Phi(0,s)^\top$ by conditional
+invariance of the equal-temperature Gibbs state. Each integral is positive
+and increases as its starting time recedes. Their sum is therefore $\Pi$.
+The stationary law conditional on the clocks is centered Gaussian with
+\begin{equation}\label{sigma}
+ \Sigma_\omega=t\Pi+\Delta B_\omega,\qquad
+ B_\omega=(Q_L-Q_R)/2,\qquad \norm{B_\omega}_{\op}\le\tfrac12 .
+\end{equation}
+This construction gives the invariant law and removes dependence on any
+initial condition. The random matrix $B_\omega$ depends on the clock
+history and mechanical parameters alone.
+
+Let $\Sigma_{ij}$ be the $2\times2$ block for $(p_i,r_i),(p_j,r_j)$.
+Conditional Gaussian contraction and total covariance give
+\[
+ C_{ij}=\tfrac12\E\norm{\Sigma_{ij}}_{\rm F}^2+
+ \tfrac14\Cov(\tr\Sigma_{ii},\tr\Sigma_{jj}).
+\]
+For $i\ne j$, the sole nonzero entry of $\Pi_{ij}$ is the stretch covariance
+$-1/M$. Writing $\bar B=\E B$ and superscript $r$ for the stretch block gives
+\begin{equation}\label{decomp}
+ \frac{C_{ij}}{\Delta^2}=H_{ij}-\frac{\theta}{M}\bar B^r_{ij}
+         +\frac{\theta^2}{2M^2},\quad
+ H_{ij}=\tfrac12\E\norm{B_{ij}}_{\rm F}^2+
+       \tfrac14\Cov(\tr B_{ii},\tr B_{jj}).
+\end{equation}
+Since $S^*_{ij}=\E^*(r_i r_j)=\Delta^*(\bar B^r_{ij}-\theta^*/M)$,
+subtracting \eqref{decomp} at the two temperature pairs yields
+\begin{equation}\label{transfer}
+\boxed{\quad
+ \frac{C_{ij}}{\Delta^2}=\frac{C^*_{ij}}{(\Delta^*)^2}
+ -\frac{\theta-\theta^*}{M}\frac{S^*_{ij}}{\Delta^*}
+ +\frac{(\theta-\theta^*)^2}{2M^2}.
+ \quad}
+\end{equation}
+All quantities on the right are ordinary measurements or prescribed
+temperatures. For the kinetic energies alone, the distinct-site equilibrium
+momentum covariance vanishes and both correction terms in
+\eqref{decomp} vanish.
+
+\newpage
+\section{Bulk propagation at two separated sites}
+The mixed term in \eqref{decomp} requires a pointwise estimate. Let
+$D_N=2\bar B$, a contraction on the finite energy-coordinate space.
+On $\mathcal H=\ell^2(\mathbb Z;\mathbb R^2)$ the averaged generator for
+linear observables, in state coordinates, is
+\begin{align*}
+ (Av)_{n,p}&=\sqrt K(v_{n,r}-v_{n-1,r})
+       +\gamma(v_{n+1,p}-2v_{n,p}+v_{n-1,p}),\\
+ (Av)_{n,r}&=\sqrt K(v_{n+1,p}-v_{n,p}).
+\end{align*}
+It is bounded and has range one. Embed finite test vectors $f,g$ into the
+interior of the chain with a one-site margin and with no bond meeting both
+supports. The stationary second-moment equation yields the exact identity
+\begin{equation}\label{bilinear}
+ \langle A^* f,D_N g\rangle+\langle f,D_N A^*g\rangle=0.
+\end{equation}
+Indeed, the extra term in the product rule for a swap is the product of the
+two observable increments. At least one increment vanishes on each bond.
+The boundary noises also contribute zero. This argument applies to each
+thermal covariance and hence to their signed response $D_N$. Test vectors
+represent linear functionals and need not themselves obey the strain constraint.
+
+At frequency $k$, write $u=|\sin(k/2)|$. The bulk Fourier matrix is
+\begin{equation}\label{symbol}
+ A(k)=\begin{pmatrix}
+ -4\gamma u^2 & \sqrt K(1-e^{-ik})\\
+ \sqrt K(e^{ik}-1)&0
+ \end{pmatrix},\qquad
+ \det(\zeta I-A(k))=\zeta^2+4\gamma u^2\zeta+4Ku^2 .
+\end{equation}
+The Hermitian part is nonpositive and both eigenvalues have negative real
+part for $u>0$. Thus $e^{t'A^*}$ converges strongly to zero on $\mathcal H$
+as $t'\to\infty$, by dominated convergence in Fourier space.
+
+\textbf{A qualitative argument.}
+Consider any sequence of pairs with $\ell\to\infty$. Recenter canonical
+basis test vectors at each site. By diagonal extraction along a subsequence,
+all such bilinear entries converge; the resulting bilinear form extends to
+an operator $X$ on $\mathcal H$ of norm at most one. Equation \eqref{bilinear}
+passes to the limit for finite tests, so $AX+XA^*=0$. It follows that
+$X=e^{t'A}Xe^{t'A^*}$ for all $t'\ge0$. Strong stability on the vectors in
+both slots forces $X=0$. This proves qualitative decay of every separated
+entry. To obtain the rate in \eqref{main} we keep track of both the decay and
+the distance for which the supports remain disjoint.
+
+\textbf{Decay of a single coordinate.}
+For $\alpha\in\{p,r\}$ let $h(t')=e^{t'A^*}\delta_{0,\alpha}$. At small
+$u>0$, put $H=A(k)^*+2\gamma u^2 I$. Then $\norm{H}\le C u$ and
+$H^2=-4u^2(K-\gamma^2u^2)I$. The cosine--sine formula gives
+$\norm{e^{t'A(k)^*}}\le C e^{-2\gamma u^2t'}$ there.
+Away from $u=0$ the unit-time semigroup is strictly contractive: an input
+preserving its norm has vanishing momentum component throughout a unit
+interval, and coupling then forces the stretch to vanish. Continuity gives
+a uniform contraction on this compact frequency set. Consequently
+\begin{equation}\label{decay}
+ \norm{h(t')}^2\le C\int_{-\pi}^{\pi}e^{-c \sin^2(k/2)t'}\dd k
+                \le C(1+t')^{-1/2}.
+\end{equation}
+
+\newpage
+\section{Localizing the bulk estimate and proving the theorem}
+Let $P_R$ project onto the sites $|n|\le R$ in the infinite chain. Set
+$h_R=P_Rh$. The cutoff error is a commutator supported at the box boundary:
+\[
+ h_R'-A^*h_R=[P_R,A^*]h,\qquad
+ \norm{[P_R,A^*]h}\le 2\norm A\,\norm{(I-P_{R-1})h}.
+\]
+Since $(A^*)^n$ sends a unit vector at the origin at most $n$ sites away,
+the tail is bounded by $\sum_{n\ge R}(\norm A t')^n/n!$.
+Choose $b>0$ with $e\norm A b<1/2$. For $0\le t'\le bR$ the tail is at most
+$2^{1-R}$ by $n!\ge(n/e)^n$. All constants depend only on $K,\gamma$.
+
+Take $R=\lfloor\ell/4\rfloor$ and first suppose $\ell\ge8$. Place
+$h_R$ at $i$ and another cutoff vector $g_R$ at $j$ with independently chosen
+initial coordinate $\beta$. Their one-step margins stay in the chain.
+No exchange bond meets both supports. In the derivative of
+$\langle h_R,D_Ng_R\rangle$ the $A^*$ terms sum to zero by
+\eqref{bilinear}. Each remaining term is bounded by the cutoff error, since
+$\norm{D_N}\le1$ and both test vectors have norm at most one. The total change
+up to $bR$ is bounded by $CR2^{-R}$. At that time, \eqref{decay} bounds the
+absolute value of the bilinear form by $C(1+bR)^{-1/2}$. At zero it equals
+the desired matrix entry. Enlarging the constant to cover $\ell<8$ proves
+\begin{equation}\label{point}
+ |(D_N)_{i\alpha,j\beta}|\le C(K,\gamma)(1+\ell)^{-1/2},
+ \qquad \alpha,\beta\in\{p,r\}.
+\end{equation}
+Inserting $2\bar B^r_{ij}=(D_N)_{ir,jr}$ into the difference of
+\eqref{decomp} establishes \eqref{main}. This conclusion uses the true
+lattice indices of the two observations.
+
+\textbf{Averaged estimates.}
+For comparison, define the step kernel $\mathcal C_N^\theta$ on cells of side
+$1/N$ by $NC_{ij}/\Delta^2$ off the diagonal and zero on diagonal cells.
+Write $\delta\theta=\theta-\theta^*$, $\delta_2=\theta^2-(\theta^*)^2$ and
+$\mathcal D_N=\mathcal C_N^\theta-\mathcal C_N^{\theta^*}$. Then
+\begin{align}
+ \norm{\mathcal D_N}_{L^2\to L^2}&\le
+ \frac{|\delta\theta|}{M}+\frac{(N-1)|\delta_2|}{2M^2},\nonumber\\
+ \norm{\mathcal D_N}_{L^2([0,1]^2)}&\le
+ \frac{|\delta\theta|\sqrt N}{2M}
+       +\frac{\sqrt{N(N-1)}|\delta_2|}{2M^2}.
+ \label{averaged}
+\end{align}
+In the normalized cell basis the integral operator is represented by the
+matrix of $C_{ij}/\Delta^2$ differences, with the diagonal deleted.
+Removing the diagonal of the principal stretch block of $\bar B$ leaves
+norm at most one and Frobenius norm at most $\sqrt N/2$. The other matrix
+in \eqref{decomp} is the off-diagonal all-ones matrix. These two facts give
+\eqref{averaged}, uniformly in all positive mechanical coefficients.
+Using $\lfloor Nx\rfloor$ and omitting the cell for index zero is a
+compression and preserves both bounds. At distinct mirror bonds $i+j=N$,
+reflection and bath exchange yield $\bar B^r_{ij}=-\bar B^r_{N-i,N-j}=0$
+exactly. Rounding a pair of reflected continuum coordinates need not give
+this exact lattice pairing.
+
+\newpage
+\section{Connected correlations and a two-site countercheck}
+The tilted moment generating function of the linear coordinates follows
+directly from the conditional covariance in \eqref{sigma}:
+\[
+ \log\E e^{u^\top z}=\tfrac t2 u^\top\Pi u+
+       \log\E_\omega e^{(\Delta/2)u^\top B_\omega u}.
+\]
+The bound on $B_\omega$ justifies expansion around the origin. All odd
+cumulants vanish. Each joint cumulant of order $2m\ge4$ is homogeneous of
+degree $m$ in $\Delta$ and independent of the mean bath temperature. Thus
+the connected four-point part of the energy covariance has exact squared
+contrast dependence at every $N$. The residual terms in \eqref{decomp}
+come from the unconditional two-point contractions.
+
+\textbf{The nonequilibrium law is strictly non-Gaussian.}
+For a linear test $u$, the fourth cumulant of $u^\top z$ is
+$3\operatorname{Var}_\omega(u^\top\Sigma_\omega u)$. If the joint law were
+Gaussian then finitely many basis and pairwise-sum tests would force
+$\Sigma_\omega$ to be deterministic. The stationary conditional-covariance
+process would be constant at rational times and, by right continuity,
+constant through both the deterministic flow and every positive-rate swap.
+In ordinary $(q,p)$ coordinates, let $Z=\E(qp^\top)$. The swaps imply all
+columns of $Z$ coincide. Between swaps stationarity of $\E(qq^\top)$
+gives $Z+Z^\top=0$, hence $Z=0$. All momentum variances must equal one
+number $\vartheta$. The two end variances have no-swap derivatives
+$2\lambda(T_L-\vartheta)$ and $2\lambda(T_R-\vartheta)$, which cannot
+both vanish at unequal baths. This proves strict non-Gaussianity for all
+$N\ge2$, $K,\lambda,\gamma>0$, and unequal positive temperatures. At least
+one projection has positive fourth cumulant; its size at large $N$ is a
+separate question.
+
+\textbf{Two finite-chain checks.}
+At $N=2$, $K=\lambda=\gamma=1$, write $d=\Delta/2$. Exact first and second
+moments of $Q_L-Q_R$ give
+\begin{equation}\label{two}
+ C_{12}=\frac{t^2}{18}-\frac{2td}{21}+\frac{709}{17199}d^2 .
+\end{equation}
+The $d^2$ coefficient is $200/2457-691/17199$. The first term is the
+conditional Gaussian contraction; the second is the covariance of the
+conditional local means. Substituting the mean covariance into Wick's
+formula alone would give $3/49$, missing a connected contribution
+$-344/17199$. This example also exhibits the sign change of the mixed
+correction under reservoir exchange.
+
+At $N=2$, $K=1,\lambda=2,\gamma=3$, direct stationary equations for
+second and fourth phase-space monomials give at $(T_L,T_R)=(3,1)$
+$C_{12}=173/5292$ and $S_{12}=-7/18$.
+Exchanging the baths yields $C_{12}=79/196$ by \eqref{transfer}. Direct
+rational solution gives the same result. In both orientations the
+kinetic-energy covariance is $-24107/444528$. The right-hand spring in $e_i$
+enters these finite-chain comparisons.
+
+\newpage
+\section{Relation to earlier results and reproducibility}
+Kundu et al.\ \cite{kundu} proposed that the limit of $NC_{ij}/\Delta^2$ at
+distinct interior points equals $c\,\mathcal L^{-1}(x,y)$. The positive
+operator $\mathcal L$ is associated with the Neumann fractional form with
+weights $(m\pi)^{3/2}$ on cosine modes, restricted to $H^{3/4}(0,1)$
+functions with zero endpoint traces. Their Eq.~(57) and Appendix F compare
+the predicted squared-contrast scaling with simulations, including several
+bath settings. For this fixed-end model, \eqref{main} transfers any
+reference-pair limit to all fixed unequal pairs. It leaves the reference
+limit, Green kernel and universal mechanical-parameter-independent
+amplitude to be determined.
+
+Delfini et al.\ \cite{delfini} derived closed linear two-point equations in
+the same chain and discussed numerical tests of a Gaussian description.
+Lepri et al.\ \cite{lepri} already noted finite-chain deviations from
+Gaussianity and used an off-diagonal square-root scale for stretches in
+a continuum expansion. Their transverse coordinate is
+$|i-j|/\sqrt N$. Our proof bounds a finite-chain response at all separations
+and controls its contribution to a fourth-order observable. Bernardin et
+al.\ \cite{ber} established conditional Gaussian mixtures and a fourth-moment
+inequality for a velocity-flip chain, where bulk momentum can change.
+Kundu, Hirschberg and Mukamel \cite{khm} analyzed covariance and kurtosis
+in a chain with three-momentum collisions and purely kinetic energies.
+Komorowski and Olla \cite{ko} proved an averaged mean-energy limit for a
+superdiffusive chain with free mechanical ends.
+
+The \href{\MaterialsURL}{archived submission materials} contain three independent
+checks of different parts of the argument. \texttt{moment\_check.py} solves the
+microscopic degree-two and degree-four moment equations, exactly at $N=2$;
+the maximum floating-point residual at $N=3,4,5$ was
+$2.67\times10^{-13}$. \texttt{two\_site\_gramian.py} solves ten first and
+55 second response moments in exact arithmetic for \eqref{two}.
+\texttt{separation\_audit.py} checks the separated-support identity in five
+finite chains of lengths up to 40. These computations test finite systems;
+the pointwise limit comparison uses \eqref{decay}--\eqref{point}.
+
+{\small
+\begin{thebibliography}{6}
+\setlength{\itemsep}{1pt}
+\bibitem{kundu} A. Kundu, C. Bernardin, K. Saito, A. Kundu and A. Dhar,
+\href{https://arxiv.org/abs/1808.10870}{Fractional diffusion equation description
+of an open anomalous heat conduction set-up} (2019), Sec.~4.4, App.~F.
+\bibitem{delfini} L. Delfini, S. Lepri, R. Livi and A. Politi,
+\href{https://arxiv.org/abs/0806.4303}{Nonequilibrium invariant measure under heat flow} (2008).
+\bibitem{lepri} S. Lepri, C. Mej\'ia-Monasterio and A. Politi,
+\href{https://arxiv.org/abs/0809.0453}{A stochastic model of anomalous heat transport:
+analytical solution of the steady state} (2009), Sec.~4.2.
+\bibitem{ber} C. Bernardin, V. Kannan, J. L. Lebowitz and J. Lukkarinen,
+\href{https://arxiv.org/abs/1110.5432}{Harmonic systems with bulk noises} (2012),
+Prop.~2 and App.~A.
+\bibitem{khm} A. Kundu, O. Hirschberg and D. Mukamel,
+\href{https://arxiv.org/abs/1510.02264}{Long range correlations in stochastic
+transport with energy and momentum conservation} (2016).
+\bibitem{ko} T. Komorowski and S. Olla,
+\href{https://link.springer.com/article/10.1007/s11040-026-09586-8}{Boundary
+thermalization in superdiffusive energy transport} (2026), Thms.~2.3--2.4.
+\end{thebibliography}
+}
+{\footnotesize Yohtaro Soga is credited as solver. OpenAI Codex assisted with
+derivation, computation, writing and internal adversarial review.}
+\end{document}
