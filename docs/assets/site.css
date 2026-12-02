@@ -29,3 +29,8 @@
   .paper-feature .art { min-width: 0; grid-template-columns: minmax(0, 1fr); }
   .paper-feature .art .diagram { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; margin: 0; }
 }
+
+/* Keep the inline cutoff norm legible within the narrowest reading column. */
+@media (max-width: 360px) {
+  #pc623-expert-static > p:first-of-type > .katex { font-size: .95em; }
+}
