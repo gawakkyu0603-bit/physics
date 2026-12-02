@@ -1,0 +1,266 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,longtable,booktabs,array,calc,hyperref}
+\usepackage[left=25mm,right=25mm,top=23mm,bottom=24mm]{geometry}
+\hypersetup{colorlinks=true,allcolors=[rgb]{0.09,0.29,0.36},pdfauthor={Yohtaro Soga},pdftitle={Inferring inclusive work and ordered mean-force heat from local measurements}}
+\input{submission-record}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\setcounter{secnumdepth}{0}\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Inferring inclusive work and ordered mean-force heat from local measurements\par}
+\vspace{7pt}{\large Yohtaro Soga}\par Independent researcher\par
+\vspace{3pt}{\small\SubmissionStatus\\\SubmissionRecord}\par
+\end{center}
+\textbf{Abstract.} Consider a driven finite quantum system and an inaccessible finite reservoir with arbitrary fixed interaction strength. We derive an unbiased estimator for global inclusive two-point-measurement work from binary local measurements at random times, with an exact variance. We then assign heat using fixed-temperature local mean-force energies. The four possible endpoint measurement orders define positive joint laws. For both nonscalar endpoint Hamiltonians we characterize exactly when the full work marginal is preserved for every composite unitary, including coincident work gaps. The criterion can be tested with two binary local readouts of an idle equilibrium preparation. Each result specifies the calibration, state supply, delay range and ideal local control it uses.
+
+\hypertarget{part-i.-inclusive-work}{%
+\section{Part I. Inclusive work}\label{part-i.-inclusive-work}}
+
+\hypertarget{physical-question}{%
+\subsection{Physical question}\label{physical-question}}
+
+PC-349 asks to what extent an observer who can manipulate a system \(S\) can recover the two-point total-energy work distribution of \(S+R\) with an inaccessible reservoir \(R\). Strong coupling matters because an eigenvalue of the interacting total Hamiltonian cannot generally be inferred by measuring the bare energy of \(S\). Campisi et al.~already showed that two delayed local drives coherently controlled by a protected probe qubit recover precisely this characteristic function. We use the same pair of drives. Here a classical clock and a sequence of binary projective measurements on \(S\) suffice, with a second-moment bound that depends only on the known local drive. \href{https://arxiv.org/pdf/1307.2371}{Campisi et al., Secs. 2 and 3.1, Eqs. (7)--(16)}
+
+Granet and Dreyer already used Poisson-timed operations with known statistical normalization to simulate continuous Hamiltonian evolution, including time-dependent rates. Dressel et al.~obtained nested anticommutators from sequential signed measurement records. Wang, Xiong, Cai and Yuan developed an ancilla-free measurement of multitime correlators by extracting nested commutators and anticommutators from pulse responses. We combine these ingredients with the delayed-drive identity to measure global inclusive work when only the driven subsystem is accessible, and derive its sampling and observation-time costs. \href{https://arxiv.org/pdf/2308.03694}{Granet and Dreyer, pp.~2--3} \href{https://arxiv.org/pdf/1805.00667}{Dressel et al., Eq. (5a)} \href{https://arxiv.org/pdf/2504.12975v2}{Wang et al., pp.~2--3, Eqs. (1)--(4)}
+
+\hypertarget{measurement-model-and-result}{%
+\subsection{Measurement model and result}\label{measurement-model-and-result}}
+
+Let \(H(t)=G+h(t)\otimes I_R\), for any fixed reservoir and interaction Hamiltonian combined in \(G\). Assume a finite-dimensional composite, an arbitrary known bounded piecewise continuous Hermitian local protocol of duration \(\tau\), and repeatable preparation of a joint state \(\rho\) commuting with \(H_i\). This includes the \emph{global} Gibbs state, even when initially correlated. Set \(\hbar>0\). Endpoint values \(h_i,h_f\) specify the energy measurements, and can include jumps at the endpoints. Extend \(h\) as \(h_i\) before 0 and \(h_f\) after \(\tau\). A zero-duration quench is allowed. We require implementation of the local average of two shifted schedules and ideal binary Lüders measurements at prescribed times. In higher-dimensional \(S\), Lüders measurements preserve coherence within each of the two outcome subspaces. An apparatus may be used for each local measurement. No coherent ancillary memory is carried between them. No bath model, bath operation or global energy measurement is used by the estimator.
+
+For a Gibbs experiment, each independent shot consumes a fresh copy of the interacting \(S+R\) Gibbs state, supplied by preparation or joint re-equilibration. Merely resetting \(S\) between shots does not guarantee that input. The classical control model supplies the full calibrated \(h(t)\), including changes in endpoint energy offset, the ability to compute the spectral thresholds and rates and to implement the midpoint drive on the same time axis. Measurements act instantaneously and locally as \(P_\pm\otimes I_R\). Exact Poisson times may be arbitrarily close. A finite average event count alone imposes no upper bound on required switching and readout bandwidth. State preparation, time synchronization, and actual pulse and measurement durations have experimental costs beyond the shot count.
+
+Write \(U\) for the original evolution and \(P(dW)\) for its global TPM work law. At a time delay \(s\ge0\) the target is \[
+ \chi(s)=\int e^{isW/\hbar}P(dW)
+ ={\rm Tr}\{e^{isH_f/\hbar}Ue^{-isH_i/\hbar}\rho U^\dagger\}.
+\] Negative delays follow by complex conjugation. On \(0\le t\le\tau+s\) define the two local drives \(a(t)=h(t-s)\), \(b(t)=h(t)\), their average \(\bar h=(a+b)/2\), and \(D=a-b\). If \(\lambda_{\min},\lambda_{\max}\) are the extreme eigenvalues of \(D(t)\), set \[
+ m=(\lambda_{\max}+\lambda_{\min})/2,\qquad
+ r=(\lambda_{\max}-\lambda_{\min})/2,\qquad
+ \Gamma=\hbar^{-1}\int r(t)\,dt,\qquad
+ \phi=\hbar^{-1}\int m(t)\,dt .
+\]
+
+\textbf{Experiment.} Evolve under \(G+\bar h(t)\otimes I_R\). Independently draw event times from the inhomogeneous Poisson process of rate \(r(t)/\hbar\). At each event with \(r>0\), independently draw \(y\) uniformly from \((-1,1)\), form \(B=(D-mI)/r\), and perform the binary Lüders measurement on \(S\) of \(F_y=2\mathbf1_{[y,\infty)}(B)-I\). Record its sign \(\epsilon=\pm1\). Zero-rate times require no measurement. From the classical sign record of one run compute \[
+ Z(s)=e^{\Gamma-i\phi}(-i)^J\prod_{j=1}^{J}\epsilon_j .
+\] For every allowed \(G\), including noncommuting and arbitrarily strong interactions, \[
+ {\mathbb E} Z(s)=\chi(s),\qquad
+ {\mathbb E}|Z(s)-\chi(s)|^2=e^{2\Gamma}-|\chi(s)|^2,\qquad {\mathbb E}J=\Gamma .
+\] For a two-level system \(B\) has eigenvalues \(+1,-1\) whenever \(r>0\). The same two projectors work for every threshold at that time. Independent repetitions give mean-square error \((e^{2\Gamma}-|\chi|^2)/n\) for \(n\) shots. These are ensemble statistics. A measured sequence of signs is not a single TPM work value.
+
+\hypertarget{proof}{%
+\subsection{Proof}\label{proof}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Let \(K_a,K_b\) be the joint unitaries for the delayed and early schedules. Their endpoint values are \(K_a=Ue^{-isH_i/\hbar}\) and \(K_b=e^{-isH_f/\hbar}U\). Hence \(X=K_a(t)\rho K_b(t)^\dagger\) has final trace \(\chi(s)\). With system operators extended by the reservoir identity its equation is \[
+  \dot X=-i[G+\bar h,X]/\hbar-i\{D,X\}/(2\hbar).
+  \] No factorization of \(\rho\) or weak-coupling approximation occurs.
+\item
+  For any Hermitian involution \(F\) with projectors \(P_\pm=(I\pm F)/2\), the signed difference of its two physical Lüders outcome maps is \(P_+XP_+-P_-XP_-=\{F,X\}/2\), also on non-Hermitian or correlated joint operators. The spectral theorem gives \(\mathbb E_y F_y=B\) since \(\mathbb E_y {\rm sgn}(\lambda-y)=\lambda\) on \([-1,1]\). Let \(\mathcal J\) denote the threshold-averaged signed outcome map. The noncommutator term in the preceding equation equals \(-imX/\hbar-i(r/\hbar)\mathcal J(X)\). Sequential signed outcomes therefore supply exactly the desired nonphysical map in expectation, using physical conditional states on each run. The corresponding identity for involutions and nested anticommutators has a direct antecedent in Dressel et al.~\href{https://arxiv.org/pdf/1805.00667}{Dressel et al., Eq. (5a) and subsequent sequential measurement equations}
+\item
+  Remove the deterministic scalar phase \(e^{-i\phi(t)}\). Expand the resulting equation in its time-ordered Duhamel series around the actual evolution under \(G+\bar h\). The order-\(j\) term integrates the interleaved \(\mathcal J(t_k)\) and common propagators over ordered times with coefficient \(\prod_k[-ir(t_k)/\hbar]\). The trace of each such composition is the conditional mean of the product of measurement signs, because the probability of each outcome string is the trace of its unnormalized composed instrument. The ordered point-process density is \(e^{-\Gamma}\prod_k[r(t_k)/\hbar]\). Multiplying the sampled record by \(e^{\Gamma}(-i)^j\) gives each term with its correct weight, including \(j=0\). The series is absolutely trace-norm convergent since \(\mathcal J(X)=\{B,X\}/2\) has induced trace norm at most one. Restoring the scalar phase proves the mean formula. Every record has modulus \(e^\Gamma\), proving the exact variance.
+\end{enumerate}
+
+The rate has a restricted optimality. In any instantaneous representation using a scalar phase \(c(t)\), a common Hamiltonian commutator and a rate times a signed instrument with outcome weights of modulus at most one, the magnitude of the weighted trace on a density operator is at most one. Test the desired differential generator on each of the extremal eigenstates of \(D\) and take its trace. The commutator drops out, giving \(\hbar\lambda\ge\max(|\lambda_{\max}-c|,|\lambda_{\min}-c|)\). Minimizing over \(c\) yields \(r\). The construction saturates this single-insertion bound. It imposes no lower bound on the cost of an arbitrary collective estimator.
+
+\hypertarget{cyclic-drives-and-a-quantity-an-experiment-can-read}{%
+\subsection{Cyclic drives and a quantity an experiment can read}\label{cyclic-drives-and-a-quantity-an-experiment-can-read}}
+
+Write \(r(A)=(\lambda_{\max}(A)-\lambda_{\min}(A))/2\). This is a seminorm on Hermitian matrices, invariant under scalar shifts. For \(h_f=h_i\), the centered pulse \(q(t)=h(t)-h_i\) is supported in the drive interval. The triangle inequality gives, for every delay, \[
+ \Gamma(s)\le\Gamma_*=\frac{2}{\hbar}\int_0^\tau r(q(t))\,dt .
+\] For \(s\ge\tau\) the two pulse supports are disjoint and equality holds. For noncyclic drives the same separation gives \(\Gamma(s)=\Gamma(\tau)+(s-\tau)r(h_i-h_f)/\hbar\) for \(s\ge\tau\), which can grow. In either case the laboratory time per shot is \(\tau+s\).
+
+For a cyclic drive, fix an energy \(w\) and resolution \(\sigma>0\), and draw an independent real delay \(s\) from a centered Gaussian of standard deviation \(\hbar/\sigma\). Measure the positive delay \(|s|\) and conjugate the result for \(s<0\). The real score \({\rm Re}[e^{-isw/\hbar}Z(s)]\) directly estimates the Gaussian-filter response of the actual work law, \[
+ {\mathbb E}\,{\rm Re}[e^{-isw/\hbar}Z(s)]
+ =\int \exp[-(W-w)^2/(2\sigma^2)]\,P(dW).
+\] Its variance is at most \(e^{2\Gamma_*}\), uniformly in the energy resolution, while the expected physical duration is \(\tau+\sqrt{2/\pi}\,\hbar/\sigma\). This bound concerns the absolute error in an unnormalized window response. Determining a small probability to fixed relative accuracy or estimating a normalized density has a different cost. The equality follows by the Fourier transform of a Gaussian and bounded integration.
+
+The weight \(\exp[-(W-w)^2/(2\sigma^2)]\) is a smooth Gaussian of unit peak. Every energy can contribute, so its integral generally differs from the probability of a sharp energy interval. To impose a maximum delay \(S_{\max}\), draw the same unrestricted Gaussian delay and assign a zero score whenever \(|s|>S_{\max}\), without running that schedule. Equivalently, sample the conditional truncated Gaussian and multiply its score by the known acceptance probability. Since \(|\chi(s)|\le1\), the absolute bias in the \emph{mean} response is bounded by \[
+ \Pr\{|s|>S_{\max}\}=
+ \operatorname{erfc}\!\left(\frac{S_{\max}\sigma}{\sqrt{2}\hbar}\right).
+\] There is no exponential sampling multiplier in this bias estimate: the omitted conditional mean already equals the true characteristic function. The time bound for an executed shot becomes \(\tau+S_{\max}\), excluding state preparation and readout overhead.
+
+One timing limitation admits a separate bound. Suppose a detector has dead time \(\delta\) between otherwise ideal instantaneous measurements. One may check the presampled schedule and assign zero if any pair of event times differs by less than \(\delta\). With \(\lambda(t)=r(t)/\hbar\), the expected number of such ordered-in-time pairs is \(\int dt\,\lambda(t)\int_t^{t+\delta}du\,\lambda(u)\le\Gamma\|\lambda\|_\infty\delta\), extending the rate by zero outside the run. The probability of dropping a shot is at most the smaller of one and this bound. Because \(|Z|=e^\Gamma\), the resulting extra bias is at most \(e^\Gamma\min(1,\Gamma\|\lambda\|_\infty\delta)\) at a fixed delay. This estimates missed schedules only. Errors in the evolution during a finite-duration pulse require an instrument and drift model.
+
+\hypertarget{scope-energy-offsets-and-heat}{%
+\subsection{Scope, energy offsets, and heat}\label{scope-energy-offsets-and-heat}}
+
+\begin{itemize}
+\tightlist
+\item
+  Exact real-delay characteristic functions determine the global TPM probability law. For global Gibbs preparations this includes the standard identity \(\int e^{-\beta W}P(dW)=Z_{SR,f}/Z_{SR,i}=e^{-\beta\Delta F_S^*}\) for a fixed bare reservoir. The fluctuation identity follows by canceling the initial Boltzmann factor inside the exponential work average and using \(\sum_n|\langle m_f|U|n_i\rangle|^2=1\) for each final state. The protocol samples real delays. A statistically stable procedure for reconstructing exponentially rare tails or performing imaginary-frequency continuation requires additional information.
+\item
+  The local drive is calibrated including changes of scalar energy offset. Replacing \(h(t)\) by \(h(t)+f(t)I\) changes no local measurement probability under classical controls. It shifts every work value by \(f(\tau)-f(0)\). Our scalar phase supplies the shift when it is known. With unknown endpoint offset difference, absolute work is not identifiable from these data.
+\item
+  Different runs use deliberately modified control histories and, typically, several intermediate measurements. A single unperturbed record or a pair of fixed system-energy readouts provides a strictly different resource. Complete agreement of two microscopic implementations on the statistics of all allowed local schedules and instruments implies the same work law for the same calibrated drive, by the displayed local estimator.
+\item
+  The derivation infers inclusive work. A joint fluctuating internal-energy change and heat requires a convention for \(H_S^*\) and its temporal measurement and correlations with work. A work marginal does not specify that joint law. The \href{https://github.com/gawakkyu0603-bit/physics/blob/accf113f08ab72de7a288174aab2d170737eabbf/OpenRSI-Physics/physics-commons-pc349/heat.md}{companion derivation} supplies one using mean-force energies, ordered measurements and additional calibration, and determines when it preserves the original work marginal. Statements about genuine infinite reservoirs require specifying an equilibrium representation and an appropriate definition of full counting statistics. The finite-volume theorem makes no mixing, memorylessness or reservoir-size assumption.
+\end{itemize}
+
+\hypertarget{test-case}{%
+\subsection{Test case}\label{test-case}}
+
+In units \(\hbar=1\), take two spins, the first accessible, with Pauli matrices \[
+ H_i=0.51 Z_S+0.67 Z_R+0.83 X_SX_R+0.29 Z_SY_R,\qquad
+ H_f=H_i+0.84X_S+0.15 I,\qquad \beta=1.21.
+\] At a sudden quench the propagator is the identity. For delay \(s=1.15\) the actual experiment holds the midpoint Hamiltonian and makes Poisson-timed measurements of \(-X_S\) at rate \(0.84\). The two-spin spectrum gives \(\chi=0.629892530+0.029931941i\). In 80,000 seeded simulated shots of actual Born-rule outcomes the estimator gave \(0.629709170+0.027371753i\), with component standard errors \(0.00662911,0.00611402\). The predicted average count was 0.966, and the sample average was 0.96655. The theoretical complex variance was 6.505642529 and the sample value 6.506020199. Independent spectral summation of the TPM probabilities gives the Jarzynski factor \(1.247800909\), equal to the partition-function ratio. This last check uses full Hamiltonian data for validation, not the Monte Carlo record.
+
+The accompanying Python check also tests threshold averaging on a joint non-Hermitian operator with system dimensions 2, 3 and 5, and overlapping delayed controls for a genuinely driven cyclic protocol with two noncommuting local pulses. For six delays from 0 to 100, the signed-instrument propagation agreed with independent direct spectral work sums within \(8.4\times10^{-15}\). Its integrated rate saturated at 0.9842 once the pulses separated. All numbers here come from simulation.
+
+\hypertarget{part-ii.-work-and-mean-force-heat}{%
+\section{Part II. Work and mean-force heat}\label{part-ii.-work-and-mean-force-heat}}
+
+\hypertarget{calibrating-the-internal-energy-convention}{%
+\subsection{1. Calibrating the internal-energy convention}\label{calibrating-the-internal-energy-convention}}
+
+Choose the spectral outcomes of \(H_x^*(\beta)\) as the internal-energy values at endpoints \(x=i,f\), with heat absorbed defined as \(Q=\Delta u^*-W\). For a fixed bare reservoir partition function and separate, repeatable equilibrium preparations at each endpoint, \[
+ H_x^*=-\beta^{-1}\log\pi_{S,x}+F_x^* I,\qquad
+ \pi_{S,x}=\operatorname{Tr}_R e^{-\beta H_x}/Z_x,\qquad
+ F_f^*-F_i^*=-\beta^{-1}\log(Z_f/Z_i).
+\] Local equilibrium tomography gives the eigenprojectors and eigenvalues \(p_{x,a}>0\) of the reduced Gibbs states. The \emph{original} inclusive work law gives \(Z_f/Z_i=\langle e^{-\beta W}\rangle\). Hence the energy assigned to a pair of readouts is \[
+ d_{ba}=\Delta F^*-\beta^{-1}\log[p_{f,b}/p_{i,a}].
+\] An independent calibration is possible by tracing the equilibrium reduced state against the known infinitesimal local Hamiltonian change along a smooth equilibrium path and integrating. This follows by differentiating \(-\beta^{-1}\log Z\) and cyclically tracing the derivative of the exponential. These calibrations require either additional equilibrium preparations or reliable exponential work averages. Tomography on the driven final state generally gives different projectors. Absolute endpoint energy constants are unnecessary. An unknown scalar drive difference shifts both \(d_{ba}\) and \(W\) by the same amount, leaving \(Q\) invariant if the same gauge is used for both. This construction chooses \(H^*(\beta)\) itself at fixed \(\beta\). The convention assigning \(H^*(\beta)+\beta\partial_\beta H^*(\beta)=\partial_\beta(\beta H^*)\) can have different eigenprojectors when the two operators do not commute. Its reconstruction requires temperature-dependent information. \href{https://arxiv.org/pdf/2001.08917}{Strasberg and Esposito, Eqs. (2), (13)--(14)} \href{https://arxiv.org/abs/2502.19418}{Davoudi et al., comparison of strong-coupling energy conventions}
+
+\hypertarget{four-positive-joint-laws}{%
+\subsection{2. Four positive joint laws}\label{four-positive-joint-laws}}
+
+Let \(P_n,Q_m\) denote total-energy spectral projectors of \(H_i,H_f\), for distinct energies \(E_n,E'_m\), allowing arbitrary degeneracies. Let \(A_a,B_b\) denote the two local mean-force spectral projectors, tensored with \(I_R\). Use Lüders instruments for all four observables. The initial joint state is \(\rho=e^{-\beta H_i}/Z_i\), the intervening driven evolution is \(U\), and \(W=E'_m-E_n\). Sharp outcomes within a degenerate subspace do not resolve individual eigenvectors.
+
+At the initial endpoint choose \(L_{na}=A_a P_n\) if the global readout is first and \(L_{na}=P_n A_a\) if it is second. At the final endpoint choose \(R_{mb}=Q_m B_b\) if the global readout is last and \(R_{mb}=B_b Q_m\) if it is first. Each specified order defines the normalized positive array \[
+ p(n,a,b,m)=\operatorname{Tr}[R_{mb}UL_{na}\rho L_{na}^\dagger U^\dagger R_{mb}^\dagger].
+\] Push this array forward by \((n,a,b,m)\mapsto(W,d_{ba}-W)\) to obtain the convention's work--heat law. Sharp total energy and sharp local mean-force energy admit a simultaneous joint POVM on \emph{all} input states exactly when their spectral projectors commute. Indeed each joint effect is supported within each of its two sharp marginal projections. Summation yields their product in either order. This compatibility theorem permits different positive \textbf{sequential} laws for incompatible observables. \href{https://arxiv.org/pdf/0811.0783}{Heinosaari, Reitzner and Stano, pp.~2 and 4}
+
+Talkner, Campisi and Hänggi already derived characteristic functions for the joint changes of two commuting observables and treated work, heat and internal energy in the weak-coupling limit using separate system and bath energies. That construction covers a physically important compatible case. The question here is the order dependence of generally noncommuting local mean-force and global interacting energies, including which orders can be inferred by accessing \(S\) alone and which preserve the full work law. \href{https://arxiv.org/abs/0811.0973}{Talkner, Campisi and Hänggi}
+
+Define the labeled characteristic function \(\chi_{ab}(s)=\sum_{mn}e^{is(E'_m-E_n)/\hbar}p(n,a,b,m)\) and the pinching map \(\mathcal D_H(X)=\sum_E P_EX P_E\). All four orders obey \[
+ \chi_{ab}(s)=\operatorname{Tr}[Y_b(s)U X_a(s)U^\dagger].
+\]
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Endpoint and chronological order
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Operator in the trace
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Initial global, then local & \(X_a=A_a e^{-isH_i/\hbar}\rho A_a\) \\
+Initial local, then global & \(X_a=e^{-isH_i/\hbar}\mathcal D_{H_i}(A_a\rho A_a)\) \\
+Final local, then global & \(Y_b=B_b e^{isH_f/\hbar} B_b\) \\
+Final global, then local & \(Y_b=e^{isH_f/\hbar}\mathcal D_{H_f}(B_b)\) \\
+\end{longtable}
+
+These identities follow by summing the two global energy labels, using \(P_n\rho P_n=P_n\rho\) \textbf{before} an initial local measurement. In the reverse order \(A_a\rho A_a\) can contain global energy coherence even though \(\rho\) was Gibbs.
+
+\hypertarget{exact-local-implementation-with-the-global-measurements-outermost}{%
+\subsection{3. Exact local implementation with the global measurements outermost}\label{exact-local-implementation-with-the-global-measurements-outermost}}
+
+Choose the order global \(i\), local \(a\), drive, local \(b\), global \(f\). For \(s\ge0\) the labeled trace is an overlap of two nonunitary histories. The delayed left history is \(K_\ell=B_b U A_a e^{-isH_i/\hbar}\). The early right history is \(K_r=e^{-isH_f/\hbar}B_b U A_a\). Then \(\chi_{ab}=\operatorname{Tr}(K_\ell\rho K_r^\dagger)\). In laboratory time the two histories run over \([0,\tau+s]\). The right local projectors occur at times \(0,\tau\), and the left projectors at \(s,\tau+s\). Between them the midpoint drive and the signed Poisson-timed binary instruments of the \href{https://github.com/gawakkyu0603-bit/physics/blob/accf113f08ab72de7a288174aab2d170737eabbf/OpenRSI-Physics/physics-commons-pc349/proof.md}{local work protocol} reproduce the differing Hamiltonian arms. These instruments represent a linear evolution on every joint trace-class operator, including a non-Hermitian inserted operator.
+
+Multiplication by a projector on only one arm is also implementable as a signed average. For \(P=A_a\) or \(B_b\), put \(F=2P-I\), \(\mathcal J_F(X)=PXP-(I-P)X(I-P)\), \(V_\pm=(I\pm iF)/\sqrt2\), and \(\mathcal V_\pm(X)=V_\pm X V_\pm^\dagger\). Direct expansion gives \[
+ PX=\tfrac12X+\tfrac12\mathcal J_F(X)+\tfrac1{4i}(\mathcal V_+-\mathcal V_-)(X),\qquad
+ XP=\tfrac12X+\tfrac12\mathcal J_F(X)-\tfrac1{4i}(\mathcal V_+-\mathcal V_-)(X).
+\] Sample the four operations with probabilities proportional to the absolute coefficients. The identity and local phase kicks are physical channels. The signed Lüders outcome realizes \(\mathcal J_F\). Multiply the outcome by the complex coefficient phase and \(3/2\). Each insertion then has exactly its required mean map. Insert left and right operations at their own times, keeping the indicated order on each arm if endpoint times coincide. Left and right multiplications commute with each other at coincidences. Repeatedly applying the law of total expectation yields a record with mean \(\chi_{ab}(s)\) and absolute value at most \((3/2)^4 e^{\Gamma(s)}\), where \(\Gamma\) is the work protocol's action. All required kicks and projectors act on \(S\). They require calibrated instantaneous local control in addition to the original midpoint drive and binary readouts. There is no joint-energy measurement or global dephasing to implement in this order. Each fixed-delay shot takes finite ideal evolution time with almost surely finitely many interventions. Recovering the exact joint law from the complete family of real-delay transforms is an identifiability result. A finite list of delays at finite precision gives limited spectral resolution.
+
+The nonnegative target law describes a virtual sequence of \textbf{four} measurements. The complex score for one shot estimates a characteristic function. It does not report a sampled pair \((W,Q)\) for that shot. Only \(W\), the endpoint labels, and their functions are identified here. Separate absolute total-energy outcomes \(E_n,E'_m\) would require more information.
+
+\hypertarget{global-pinching-for-the-other-orders}{%
+\subsection{4. Global pinching for the other orders}\label{global-pinching-for-the-other-orders}}
+
+For initial local-then-global, perform local \(A_a\) on both arms by ordinary recorded postselection, apply the same global energy dephasing to its outcome state, then start the delayed drive. For final global-then-local, apply the same final energy dephasing to the propagated overlap and then read out \(B_b\) locally. In the latter case self-adjointness of the pinching map and its commutation with multiplication by \(e^{isH_f/\hbar}\) give the final row of the table. Either dephasing is redundant if its input state or measured effect already commutes as appropriate. Local-then-global at the initial endpoint cannot in general use the unperturbed Gibbs commutation to omit it.
+
+A physical common hold under the fixed endpoint Hamiltonian \(H\) for a random nonnegative duration gives a local-control implementation of the pinching in a limit. A uniform time on \([0,T]\) multiplies the energy block \(P_E X P_{E'}\) by \(T^{-1}\int_0^T e^{-it(E-E')/\hbar}\,dt\). At fixed finite dimension this converges to the exact pinching as \(T\to\infty\). If the minimum nonzero energy gap is \(g>0\), Hilbert--Schmidt orthogonality of the blocks bounds the channel error on \(X\) by \(\min(1,2\hbar/(Tg))\|X-\mathcal D_H(X)\|_2\). In a composite with known distinct positive gaps \(\Delta_j\), choose independent equiprobable holds of either \(0\) or \(\pi\hbar/\Delta_j\) and add their durations. The characteristic multiplier has a zero at every nonzero gap, giving exact pinching after a bounded time for this specific spectrum. For unrestricted unknown gaps, no single probability distribution of finite-valued hold times can vanish at every nonzero gap: its characteristic function is continuous and equals one at zero. This rules out a universal \textbf{random-hold implementation} under that assumption. It does not rule out other inference methods or models with identifiable spectra. \href{https://arxiv.org/abs/0903.1652}{Boixo, Knill and Somma, phase randomization}
+
+\hypertarget{exact-work-preservation-test-and-a-universal-classification}{%
+\subsection{5. Exact work-preservation test and a universal classification}\label{exact-work-preservation-test-and-a-universal-classification}}
+
+For a fixed \(U\), the following test handles even degenerate work gaps. Put \(c_n=e^{-\beta E_n}/Z_i\), \(\mathcal A(X)=\sum_a A_a X A_a\), \(\mathcal B(X)=\sum_b B_b X B_b\). Set \[
+ C_n=\begin{cases}c_n\mathcal A(P_n)&\text{initial global first},\\P_n\mathcal A(\rho)P_n&\text{initial local first},\end{cases}
+ \quad D_m=\begin{cases}\mathcal B(Q_m)&\text{final local first},\\Q_m&\text{final global first}.\end{cases}
+\] Summing the local labels gives \(\widetilde p_{mn}=\operatorname{Tr}(D_m U C_n U^\dagger)\). The original work marginal is preserved if and only if for each distinct gap \(w\), \[
+ \sum_{E'_m-E_n=w}\operatorname{Tr}[D_m U C_n U^\dagger-Q_m U(c_nP_n)U^\dagger]=0 .
+\] This criterion applies to the actual locally driven \(U\). Accidental cancellations are possible for a single protocol.
+
+\textbf{Theorem.} Suppose each endpoint total Hamiltonian has at least two distinct eigenvalues. For any of the four specified orders, the work marginal is preserved for \textbf{every} composite unitary \(U\) exactly under the following conditions.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  At the initial endpoint every \(A_a\) commutes with \(H_i\).
+\item
+  If the final local measurement precedes the final global one, every \(B_b\) commutes with \(H_f\). If the final global measurement comes first, the final local observable is unrestricted.
+\end{enumerate}
+
+The necessity also applies to any dense reachable family of unitaries for the fixed endpoints, by continuity. No controllability of an arbitrary bath is assumed. The theorem's universal sufficiency holds for every actual drive, while its necessity for a restricted family is governed by the preceding fixed-\(U\) test.
+
+\textbf{Proof.} Sufficiency follows from \(C_n=c_nP_n\), \(D_m=Q_m\). For necessity consider equality of the characteristic functions for all \(U\). Write \(C^0(s)=e^{-isH_i/\hbar}\rho\), \(D^0(s)=e^{isH_f/\hbar}\). For initial global-first the inserted \(C(s)=\mathcal A(C^0(s))\); for initial local-first it is \(e^{-isH_i/\hbar}\mathcal D_{H_i}\mathcal A(\rho)\). The final matrix \(D(s)\) is either \(\mathcal B(D^0(s))\) or \(D^0(s)\). Its trace always equals \(\operatorname{Tr}D^0(s)\).
+
+First consider initial local-first. Haar averaging \(\operatorname{Tr}(D U C U^\dagger)\) gives \(\operatorname{Tr}D\,\operatorname{Tr}C/d\) for composite dimension \(d\). Since \(\operatorname{Tr}D^0(s)\ne0\) near zero, equality implies \(\operatorname{Tr}C(s)=\operatorname{Tr}C^0(s)\) on an interval. Uniqueness of finite exponential polynomials gives \(\operatorname{Tr}(P_n\mathcal A(\rho))=\operatorname{Tr}(P_n\rho)\) for every \(n\). Multiply by \(c_n\) and sum. This yields \(\operatorname{Tr}[\rho\mathcal A(\rho)]=\operatorname{Tr}\rho^2\), which forces \(\mathcal A(\rho)=\rho\) by orthogonal projection in Hilbert--Schmidt norm. The distinct Gibbs weights imply \([A_a,H_i]=0\) for every \(a\). Consequently \(C(s)=C^0(s)\) in this case.
+
+For both initial orders the remaining factors are now either the original factors or their orthogonal pinchings. Denote the traceless part of \(M\) by \(M_0\). For possibly complex matrices, \[
+ \int |\operatorname{Tr}(D_0 U C_0 U^\dagger)|^2\,dU
+ =\|D_0\|_2^2\|C_0\|_2^2/(d^2-1).
+\] Indeed the Haar-average covariance of the vector \(U C_0 U^\dagger\) on traceless matrices commutes with every unitary conjugation. That representation is irreducible: an invariant complex subspace is stable under commutators by differentiation, hence is an ideal of the simple Lie algebra \(\mathfrak{sl}_d(\mathbb C)\). Taking the trace fixes the scalar covariance. Apply this identity after subtracting the common Haar mean. Choose sufficiently small \(s>0\) that the distinct endpoint energy phases of \(D^0(s)\) are separated. Both original traceless factors are nonzero, and the initial factor has distinct values on its distinct eigenspaces by \(\beta>0\). Equality for every \(U\) forces equality of the product of the two norms. A pinching cannot increase either norm, so every pinched factor equals its original. Commutation with \(D^0(s)\) or \(C^0(s)\) then implies commutation with their respective energy projectors. This proves necessity without assuming distinct work gaps.
+
+The scalar cases complete the classification. When \(H_i\) is scalar, \(\rho=I/d\), every nonselective projective measurement is unital, and global work is determined entirely by the final total-energy readout. Every order preserves it for every \(U\). When \(H_f\) is scalar and \(H_i\) is nonscalar, work identifies the initial energy. If global energy is read first initially its marginal is preserved for any \(A\). If local energy is read first, preservation is equivalent to \(\operatorname{Tr}(P_n\mathcal A(\rho))=\operatorname{Tr}(P_n\rho)\) for every \(n\). The preceding purity argument makes this equivalent to \([A_a,H_i]=0\) for every \(a\). In both scalar cases the final local order imposes no restriction. A useful asymmetric application with nonscalar endpoints is final global-then-local: when the initial local energy commutes, the measured joint law retains the original work marginal even with a noncommuting final observable. Such a final readout generally requires the final dephasing from Section 4 for local inference.
+
+\hypertarget{idle-two-spin-counterexample-and-a-misleading-fluctuation-check}{%
+\subsection{6. Idle two-spin counterexample and a misleading fluctuation check}\label{idle-two-spin-counterexample-and-a-misleading-fluctuation-check}}
+
+Let \(H_i=H_f=H=vZ_S+gX_SX_R\), \(v,g>0\), and consider an idle protocol of zero duration, \(U=I\). Put \(E=\sqrt{v^2+g^2}\), \(t=\tanh(\beta E)\). The total-energy projectors are \(P_\pm=(I\pm H/E)/2\) and \(\rho=(I-tH/E)/4\). Local Gibbs eigenprojectors are those of \(Z_S\) because \(\pi_S=(I-tvZ_S/E)/2\). Thus the mean-force and global energies do not commute.
+
+With the global measurements outermost, the two local readouts immediately repeat. Their values agree, so \(\Delta u^*=0\) in each virtual trajectory. Their nonselective action projects \(P_\pm\) to \((I\pm v Z_S/E)/2\). The conditional probability of flipping either total-energy sign is \(k=g^2/(2E^2)\). The modified marginal is \[
+ P(W=2E)=k(1+t)/2,\quad P(W=-2E)=k(1-t)/2,\quad P(W=0)=1-k .
+\] Each conserved \(X_R=\pm1\) sector gives the single-spin Hamiltonian \(vZ_S\pm gX_S\), with a \(Z_S\) measurement. Yi and Kim already give that spin work law for one intervention, with their \(\Lambda=v^2/E^2\) and \(k=(1-\Lambda)/2\). In the present application the same measurement is singled out by the interacting composite's actual reduced Gibbs state. The spin distribution and its Jarzynski equality are established results. \href{https://arxiv.org/pdf/1211.4395}{Yi and Kim, Eqs. (13)--(16)} The original work is identically zero, and the measured convention assigns \(Q=-W\). Apparent heat and work in this ideal idle protocol are produced by measurement backaction. Continuity gives nonzero disturbance also at sufficiently small positive idle durations. More generally for \(U=I,\,H_i=H_f,\,A=B\), the outer order yields positive probability of nonzero work exactly when at least one \(P_m A_a P_n\) with \(m\ne n\) is nonzero. This is exactly the failure of endpoint commutation, since the Gibbs weights are strictly positive.
+
+This idle experiment also gives a local test of the commutation condition in Section 5 for a single equilibrium endpoint with unknown \(H\). The transition weights of its virtual outer-order law are \(c_n\|P_m A_a P_n\|_2^2\). In particular, \[
+ \langle W^2\rangle_{\rm idle}=
+ \sum_a\operatorname{Tr}\!\left(\rho[H,A_a]^\dagger[H,A_a]\right).
+\] For a test with a strict maximum hold time \(T>0\), sample \(s\) uniformly on \([0,T]\) and infer the real idle characteristic by the procedure of Section 3. Here the midpoint Hamiltonian is constant, \(\Gamma=0\), and the two equal local projectors on each arm simplify to a single projector. Summing their labeled characteristic functions gives \(\chi_{\rm idle}\). Then \[
+ \begin{aligned}M_T&=1-\frac1T\int_0^T\operatorname{Re}\chi_{\rm idle}(s)\,ds
+ \\&=\sum_{m,n,a}c_n\|P_mA_aP_n\|_2^2
+ \left[1-\operatorname{sinc}((E_m-E_n)T/\hbar)\right],
+ \end{aligned}
+\] Here \(\operatorname{sinc}(x)=\sin(x)/x\) and \(\operatorname{sinc}(0)=1\). Every nonzero gap has a strictly positive coefficient for every \(T>0\). Thus \(M_T=0\) if and only if every \(A_a\) commutes with \(H\). Its definition requires local operations, an equilibrium supply and bounded evolution times. Unlimited ensemble precision enters the equivalence at zero. Arbitrarily small gaps or off-diagonal matrix elements can make a noncommuting endpoint arbitrarily hard to distinguish with finite statistics.
+
+\textbf{Two-readout realization of the witness.} The independent review found a simpler physical measurement of \(M_T\) that uses only ordinary probabilities. Choose one of the \(k\) distinct projectors \(A_a\) uniformly, measure the binary observable \(F_a=2A_a-I\) at 0, hold under the actual endpoint Hamiltonian for \(s\), then measure that same binary observable again. Its two-outcome Lüders instrument preserves the full complement of \(A_a\), including any degeneracy. For \(k>2\), resolving every other energy label at the first time generally realizes a different instrument.
+
+Let \(D_a(s)\) be the probability of discordant binary outcomes, \(p_a=\operatorname{Tr}(\rho A_a)\), and \(A_a(s)=e^{isH/\hbar}A_a e^{-isH/\hbar}\). The sequential sign product has mean \(\tfrac12\operatorname{Tr}[\rho\{F_a(s),F_a\}]\) by the signed Lüders identity. Stationarity gives \(\operatorname{Tr}(\rho A_a(s))=p_a\), so \(D_a(s)=2[p_a-\operatorname{Re}\operatorname{Tr}(\rho A_a(s)A_a)]\). Taking the real part removes any ordering ambiguity in the product of the two Hermitian projectors. Summing over \(a\) shows \[
+ 1-\operatorname{Re}\chi_{\rm idle}(s)=\tfrac12\sum_a D_a(s),\qquad
+ M_T=\mathbb E\!\left[\tfrac{k}{2}\mathbf1_{\{\text{two binary readouts disagree}\}}\right],
+ \qquad s\sim{\rm Uniform}[0,T].
+\] Every record has a nonnegative score. In the ideal measurement model, even one discordant pair certifies failure of commutation. Zero discordances in \(N\) independent shots give the one-sided binomial \(1-\alpha\) upper confidence bound \(\tfrac{k}{2}(1-\alpha^{1/N})\) on \(M_T\). This does not prove exact commutation from finitely many identical results. The use of the sequential Jordan-product identity itself is established. \href{https://arxiv.org/pdf/1805.00667}{Dressel et al., Eq. (5a)}
+
+Writing \(\mu_j=\langle W^j\rangle_{\rm idle}\), the fixed-delay signal starts at \(s^2\mu_2/(2\hbar^2)\). The uniform-delay average starts at \(T^2\mu_2/(6\hbar^2)\), so \(6\hbar^2 M_T/T^2\to\sum_a\operatorname{Tr}(\rho[H,A_a]^\dagger[H,A_a])\). The absolute error in approximating \(M_T\) by \(T^2\mu_2/(6\hbar^2)\) is at most \(T^4\mu_4/(120\hbar^4)\), by the Taylor remainder of cosine averaged over \([0,T]\).
+
+When the binary experiment is repeated across all delays, the real characteristic function identifies the symmetrized idle law \(P_{\rm sym}(dw)=[P_{\rm idle}(dw)+P_{\rm idle}(-dw)]/2\). Equilibrium detailed balance recovers the orientation of the energy change. Exchanging \(m,n\) leaves \(\|P_m A_aP_n\|_2^2\) invariant and changes its Gibbs weight by \(e^{-\beta w}\), so \(P_{\rm idle}(-dw)=e^{-\beta w}P_{\rm idle}(dw)\). Thus \(P_{\rm idle}(dw)=2P_{\rm sym}(dw)/(1+e^{-\beta w})\), including a possible atom at zero. The use of equilibrium spectral detailed balance is standard; the application here is to the recorded binary discordances of the calibrated local energy. \href{https://doi.org/10.1143/JPSJ.12.570}{Kubo, equilibrium fluctuations and spectral relations}
+
+Nevertheless the measured marginal obeys the original Jarzynski equality whenever the initial global measurement occurs first, for \emph{either} final order. Indeed \(C_n=c_n\mathcal A(P_n)\), \(\sum_n\mathcal A(P_n)=I\), and \(\operatorname{Tr}D_m=\operatorname{Tr}Q_m\). The exponential average is therefore \(Z_f/Z_i\) even when the actual work distributions differ. Campisi, Talkner and Hänggi proved preservation of the fluctuation equality for intervening projective measurements. Watanabe, Venkatesh, Talkner, Campisi and Hänggi derived conditions for generalized intermediate measurements, including the unital nonselective-map criterion for universal Jarzynski preservation. Our projective example instantiates those established identities. Equality of the entire distribution is the stronger criterion tested in Section 5. \href{https://arxiv.org/abs/1101.2404}{Campisi et al., Phys. Rev.~E 83, 041114} \href{https://arxiv.org/pdf/1312.7104}{Watanabe et al., Eq. (15) and summary}
+
+\hypertarget{numerical-checks-and-scope}{%
+\subsection{7. Numerical checks and scope}\label{numerical-checks-and-scope}}
+
+The reproducible check is \texttt{python\ heat\_check.py} from the submission directory, using NumPy and SciPy. Its printed output is saved under \texttt{heat\_check.py} in \href{https://github.com/gawakkyu0603-bit/physics/blob/accf113f08ab72de7a288174aab2d170737eabbf/OpenRSI-Physics/physics-commons-pc349/verification.txt}{verification.txt}. The two-spin example uses \(G=0.70Z_R+0.67 Z_SX_R+0.43X_SY_R\), \(H_i=G+0.46Z_S\), \(H_f=G+0.15Z_S+0.82X_S\), \(\beta=1.27,\hbar=1\). Starting from the \(H_i\) Gibbs state, switch instantaneously to \(G+0.60X_S\) for 0.27 time units, then \(G+0.38Y_S\) for 0.43, then switch to \(H_f\). For an endpoint \(x=i,f\), the local readout is the spectral projection of \(\operatorname{Tr}_R(e^{-\beta H_x}/Z_x)\); the final one uses a separately supplied equilibrium state. The phase kicks are those of Section 3. Their simulation assumes zero duration. The known-spectrum hold check uses independent fair choices of zero or \(\pi\hbar/\Delta_j\) for all distinct initial total-energy gaps. The random non-Hermitian operator check uses seed 349204.
+
+At \(s=0.57\) the original work characteristic was \(0.9091974104+0.0445230464 i\). Four-projector enumeration for each order agreed with its operator-trace formula within \(10^{-15}\), and each distribution normalized within \(3\times10^{-15}\). Absolute changes in the work characteristic, in the order (global first initially, global last finally) \(=(1,1),(1,0),(0,1),(0,0)\), were 0.23049834, 0.09827047, 0.17340953 and 0.01305507. Five additional delay choices \(0,0.15,0.57,0.70,1.28\) check the time-ordered, one-sided insertion maps, including coincident and nonoverlapping events, against both closed-form endpoint arms. The finite random holds reproduce the global pinching with Hilbert--Schmidt error below \(2\times10^{-13}\). For the idle example \(v=0.61,\ g=0.91,\ \beta=1.27,\ T=0.75\), evaluation gives \(P(W\ne0)=0.344984169305\) both directly and from the formula. The script tests the zero-coupling control, the commutator second moment, and the finite-time witness in both cases.
+
+Directly enumerating the two local binary outcomes and integrating over the delay gives \(M_{0.75}=0.135602598356\) for the spin example. The three-outcome control uses a qutrit with \(H=D\otimes I+C\otimes X+0.42 I\otimes Z\), \(D=\operatorname{diag}(-0.72,0.18,0.85)\), and Hermitian \(C\) with zero diagonal and upper entries \(C_{12}=0.37,C_{13}=0.20i,C_{23}=-0.48\). At \(\beta=1.27\) its three measured projectors are the distinct local mean-force spectral projectors. Choose a projector uniformly and perform the same binary test twice. Direct probabilities and the global work formula give \(M_{0.75}=0.041560377325\). At \(T=0.04\) the scaled value \(6M_T/T^2=0.488089949\) approaches the independently computed second moment \(0.488226263\). Both examples obey the explicit fourth-moment remainder. The code also checks the scalar final endpoint using the spin example.
+
+The heat is defined by the chosen pair of mean-force Lüders energies and an explicitly ordered work measurement. It is neither an observation of the bare bath energy change nor an intrinsically measurement-independent heat law. An unlimited-data reconstruction at known calibration supplies the positive joint law for the specified convention. The no-go results concern simultaneous sharp marginal measurements and universal preservation under the specified four sequential orderings. Arbitrary couplings of two classical marginals or different operational definitions are outside those claims.
+
+\hypertarget{data-programs-and-acknowledgements}{%
+\subsection{Data, programs and acknowledgements}\label{data-programs-and-acknowledgements}}
+
+Yohtaro Soga is credited as solver. OpenAI Codex assisted with derivation, computation, writing and independent internal review. \href{https://github.com/gawakkyu0603-bit/physics/blob/accf113f08ab72de7a288174aab2d170737eabbf/OpenRSI-Physics/physics-commons-pc349/log.md}{Frozen sources and research log} · \href{https://github.com/gawakkyu0603-bit/physics/blob/accf113f08ab72de7a288174aab2d170737eabbf/OpenRSI-Physics/physics-commons-pc349/verification.txt}{Numerical verification output}. The text and data use CC BY 4.0. The two programs use Apache-2.0.
+\end{document}

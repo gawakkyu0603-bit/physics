@@ -1,0 +1,38 @@
+verify.py
+Threshold identity on a non-Hermitian system-reservoir operator verified in dimensions 2, 3 and 5.
+cyclic delay 0, integrated rate 0.00000000, discrepancy 4.86e-17
+cyclic delay 0.13, integrated rate 0.24935596, discrepancy 1.25e-16
+cyclic delay 0.62, integrated rate 0.89085561, discrepancy 3.31e-16
+cyclic delay 0.91, integrated rate 0.98420000, discrepancy 2.03e-16
+cyclic delay 2.9, integrated rate 0.98420000, discrepancy 4.06e-16
+cyclic delay 100, integrated rate 0.98420000, discrepancy 8.37e-15
+cyclic Gaussian window, spectral weight 0.874998448, Fourier discrepancy 1.11e-16
+maximum delay 0, absolute cutoff bias 0.874998448, bound 1.000000000
+maximum delay 1.5, absolute cutoff bias 0.220892465, bound 0.307728461
+maximum delay 4.5, absolute cutoff bias 0.000146225, bound 0.002213370
+quench shots 80000, mean event count 0.9665500, theory 0.9660000
+TPM characteristic 0.629892530+0.029931941j, sampled 0.629709170+0.027371753j
+standard errors real/imag [0.00662911 0.00611402], standardized errors [-0.02765994 -0.41874049]
+exact Jarzynski average 1.247800909, partition ratio 1.247800909
+complex variance theory 6.505642529, observed 6.506020199
+
+heat_check.py
+original characteristic 0.909197410410+0.044523046391j, Zf/Zi 1.307313231675
+global-first initial 1, global-last final 1 | total 0.999999999999999 | max label error 1.72e-16 | change in characteristic 0.230498344 | exp-work average 1.307313231675
+global-first initial 1, global-last final 0 | total 0.999999999999999 | max label error 2.96e-16 | change in characteristic 0.098270473 | exp-work average 1.307313231675
+global-first initial 0, global-last final 1 | total 0.999999999999999 | max label error 2.39e-16 | change in characteristic 0.173409528 | exp-work average 1.572363866491
+global-first initial 0, global-last final 0 | total 0.999999999999999 | max label error 9.97e-17 | change in characteristic 0.013055072 | exp-work average 1.398042203904
+outer delayed histories, delay 0, max full-operator discrepancy 1.46e-16
+outer delayed histories, delay 0.15, max full-operator discrepancy 2.14e-16
+outer delayed histories, delay 0.57, max full-operator discrepancy 3.03e-16
+outer delayed histories, delay 0.7, max full-operator discrepancy 2.71e-16
+outer delayed histories, delay 1.28, max full-operator discrepancy 3.99e-16
+one-sided insertion maximum error 8.64e-16
+exact random holds for 4 distinct positive gaps, pinching residual 6.15e-15
+idle v=0.61, g=0.91, beta=1.27, T=0.75: P(nonzero W) 0.344984169305, formula 0.344984169305, E[W^2] 1.656200000000, finite-time witness 0.135602598356
+idle v=0.61, g=0, beta=1.27, T=0.75: P(nonzero W) 0.000000000000, formula 0.000000000000, E[W^2] 0.000000000000, finite-time witness 0.000000000000
+binary discordance score, k=2, T=0.75, mean 0.135602598356, work-spectrum difference 1.67e-16, scaled coefficient 1.446427716, true second moment 1.656200000
+binary discordance score, k=2, T=0.04, mean 0.000441483741, work-spectrum difference 2.76e-17, scaled coefficient 1.655564030, true second moment 1.656200000
+binary discordance score, k=3, T=0.75, mean 0.041560377325, work-spectrum difference 8.33e-17, scaled coefficient 0.443310691, true second moment 0.488226263
+binary discordance score, k=3, T=0.04, mean 0.000130157320, work-spectrum difference 5.31e-18, scaled coefficient 0.488089949, true second moment 0.488226263
+scalar final endpoint, initial local-first versus global-first work total variation 0.304780896

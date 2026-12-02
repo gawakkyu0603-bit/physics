@@ -1,0 +1,11 @@
+{
+  "problem": "PC-349",
+  "scientific_claim": "partial result",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/20",
+  "submitted_at": "2026-12-02T10:06:03Z",
+  "materials_commit": "accf113f08ab72de7a288174aab2d170737eabbf",
+  "primary_pdf_sha256": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0"
+}
