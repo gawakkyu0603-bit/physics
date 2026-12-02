@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How far does a local energy fluctuation reach?</title><style>body{max-width:52rem;margin:3rem auto;padding:0 1.25rem;font:1.1rem/1.6 system-ui,sans-serif;color:#172d35}a{color:#175278}h1,h2{line-height:1.22}math{font-size:1.05em}</style><body><article lang="en">
+  <header class="article-header">
+    <h1>How far does a local energy fluctuation reach?</h1>
+    <p class="lead">Imagine a long row of masses joined by springs, with heat baths at the two ends. If energy at one place fluctuates, could energy far away fluctuate with it? A proposed explanation assigns a number to each pair of positions.</p>
+  </header>
+  <aside class="tldr" id="pc631-continuum-general-tldr">
+    <h2>TL;DR</h2>
+    <p>The paper calculates the continuous function that a heat-transport conjecture uses to predict this pattern. It shows how to evaluate it even at a single source point and proves how quickly a finite calculation approaches it. A second result evaluates an equilibrium transport sum. Connecting the predicted pattern to the fluctuations in a very long chain still requires a microscopic proof.</p>
+  </aside>
+  <section id="pc631-continuum-general-chain">
+    <h2>What is being predicted?</h2>
+    <p>In the chain, neighboring masses randomly exchange momenta while the ends exchange energy with the baths. The covariance of two local energies measures whether departures from their typical values tend to occur together. The conjecture asks about locations that stay a finite fraction of the length apart as more masses are added. Positions are therefore written as fractions from 0 at the left bath to 1 at the right.</p>
+    <p>The predicted shape comes from a response function called a Green kernel. Its value at an observation position and a source position describes how the continuum equation responds to a unit source placed at that point. A source spread over several positions contributes the sum, or integral, of their responses. <a href="../paper/main.pdf#page=1">The physical question and the continuum kernel, p. 1</a></p>
+  </section>
+  <section id="pc631-continuum-general-figure">
+    <h2>Read the two panels of the figure</h2>
+    <p>In the left panel, choose a source height on the vertical axis and move across the horizontal axis to change the observation point. Color encodes the value of the continuum kernel. All four edges have value zero because the response is fixed to zero at both ends, for either argument. Exchanging source and observation leaves the response unchanged.</p>
+    <p>The right panel extracts two horizontal slices. The dashed curve is the response to a source halfway along the chain and reaches about 0.858 at the center. The solid curve comes from a source one quarter of the way along. At observation position three quarters, that response is about 0.279. These are predictions of the mathematical continuum model. The graph was calculated on a 97-by-97 grid using a convergent special-function formula. <a href="../paper/main.pdf#page=3">Figure 1 and the constant-source response, p. 3</a></p>
+  </section>
+  <section id="pc631-continuum-general-modes">
+    <h2>How are both ends held at zero?</h2>
+    <p>The calculation builds shapes out of cosine waves of different wavelengths. A single cosine usually has a nonzero value at an end. The even-numbered waves have the same value at both ends, which a constant offset can cancel. The odd-numbered waves have opposite values at the two ends, so their amplitudes must sum to zero. Enforcing both restrictions gives the response and guarantees that it is unique on the closed interval.</p>
+    <p>Keeping only the first few waves already gives a picture, but the error at the middle decays slowly. With four times as many waves, the leading error there falls by a factor of two. The paper also gives an error guarantee valid for every source and observation point. <a href="../paper/main.pdf#page=2">Finite approximation and the midpoint lower bound, p. 2</a></p>
+  </section>
+  <section id="pc631-continuum-general-transport">
+    <h2>A second question about heat transport</h2>
+    <p>The Green–Kubo relation connects transport to equilibrium fluctuations of current. An earlier study of fractional heat diffusion proposed that two very different spectral expressions give the same number over a range of exponents. The endpoint constraint in the present calculation evaluates the entire sum. At the exponent relevant to this chain the dimensionless value is about 0.41216. This is a separate quantity from either the height or the area of Figure 1. <a href="../paper/main.pdf#page=4">The spectral identity and mode labels, p. 4</a> · <a href="../paper/main.pdf#page=5">Physical exponent and scope, p. 5</a></p>
+  </section>
+  <section id="pc631-continuum-general-checks">
+    <h2>What would verify the chain prediction?</h2>
+    <p>Numerical checks of the continuum calculation solve systems of linear equations with both endpoints fixed. Independent calculations of the transport sum locate its spectral modes and compare their contributions with the closed formula. For the original chain one would still need to show that its stationary energy covariance approaches this shape and determine the factor multiplying it. The earlier submission on changing bath temperatures helps with that comparison. <a href="../paper/main.pdf#page=6">Numerical checks, code and sources, p. 6</a></p>
+    <p><a href="https://github.com/gawakkyu0603-bit/physics/blob/c4fa30b5f8a979bc6ece6b957806603c4e465876/OpenRSI-Physics/physics-commons-pc631/continuum-kernel/verification.md">Numerical methods and checks at source revision c4fa30b5f8a9</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/17#issuecomment-7343813973">Supplement to Physics Commons issue #17, posted 2 December 2026 at 11:21:47 UTC</a></p>
+  </section>
+</article>
+</body></html>

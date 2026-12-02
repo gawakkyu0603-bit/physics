@@ -1,0 +1,13 @@
+Python 3.14.7, NumPy 2.4.2, SciPy 1.17.1
+kernel M= 10 independent=6.66e-16 grid error=0.2531878 bound=0.9086470
+kernel M= 40 independent=6.00e-15 grid error=0.1290035 bound=0.4543235
+kernel M=100 independent=2.18e-14 grid error=0.0838090 bound=0.2873394
+G(1/4,3/4)=0.278982879904 G(1/2,1/2)=0.857804703723
+weak quadrature residual=2.00e-15 integrated continuum kernel=0.331738418626
+ordinary power G_M(1/4,3/4)=0.062498480 exact=0.062500000
+GK beta=0.501 finite err=1.29e-15 finite=0.123919873 infinite=0.001570405 bound=0.247
+GK beta=0.620 finite err=2.80e-15 finite=0.241533388 infinite=0.188267620 bound=0.112
+GK beta=0.750 finite err=7.22e-16 finite=0.430215154 infinite=0.412160704 bound=0.045
+GK beta=1.000 finite err=0.00e+00 finite=0.997467003 infinite=1.000000000 bound=0.0153
+GK beta=1.300 finite err=2.16e-13 finite=2.237926544 infinite=2.249115305 bound=0.0233
+GK beta=1.490 finite err=6.80e-12 finite=3.578535636 infinite=3.596696302 bound=0.0367
