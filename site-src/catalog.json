@@ -508,6 +508,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc306",
+      "title": "PC-306 · Two obstructions to positive coherent information in the dephrasure gap",
+      "short_title": "PC-306",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-02",
+      "summary": {
+        "en": "At every blocklength, mixed computational-basis diagonal inputs have strictly negative coherent information at and above the repetition threshold. A sharp bound also covers logarithmic perturbations of arbitrary quantum inputs."
+      },
+      "scope": {
+        "en": [
+          "The all-length converses and a quantitative input-coherence bound restrict the search for transmission in the gap. The official A/L1 witness validates a control in the known positive region. Positive capacity in the gap remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc306/github-publication",
+      "source_ref": "68cf9bf7d2a9e4cc129249d25788ee8b21aed945",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/30",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc306-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc306.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc306/github-publication/paper/main.pdf",
+          "sha256": "20bdea1fb8e1eefd18edd4fed45e572c3a02bf4a7cb277e1381d1df841e4b196",
+          "page_count": 8
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc306.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc306/github-publication/PC-306-reproducibility.zip",
+          "sha256": "7ff72ae81d9dadcd02f8cf3db60bf630d3c7ac45940746a6794c1fa7e3be427a"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc349",
       "title": "PC-349 · Inferring work and heat from local measurements",
       "short_title": "PC-349",
