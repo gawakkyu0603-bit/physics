@@ -1,0 +1,24 @@
+moment_check.py
+N=2, K=1, lambda=2, gamma=3, exact=True, energy=0, kinetic=0, transfer=0, mirror=0
+N=3, K=4, lambda=1, gamma=2, exact=False, energy=2.1183055309847987e-13, kinetic=9.164891068280667e-14, transfer=2.0961010704922955e-13, mirror=1.1102230246251565e-16
+N=4, K=2, lambda=3, gamma=1, exact=False, energy=8.304468224196171e-14, kinetic=2.2010171463193728e-14, transfer=8.43769498715119e-14, mirror=1.1102230246251565e-16
+N=5, K=3, lambda=2, gamma=4, exact=False, energy=2.666755705149626e-13, kinetic=1.8818280267396403e-14, transfer=2.637889906509372e-13, mirror=1.6653345369377348e-16
+
+two_site_gramian.py
+Dqq [Fraction(2, 7), Fraction(0, 1), Fraction(-2, 7)]
+D_p1p2,p1s2,s1p2,s1s2 0 1/7 -1/7 2/7
+a^2 coefficient 1/18
+a*d coefficient -2/21
+d^2 conditional Wick contribution 200/2457
+d^2 conditional-mean covariance contribution -691/17199
+d^2 full coefficient 709/17199
+d^2 unconditional Wick ansatz 3/49
+d^2 connected four-point correction -344/17199
+
+separation_audit.py
+N    K  lam  gam    max_defect   max_block   opnorm_D
+12 1.00 1.00 1.00 4.510e-16 2.36348e-02 0.906326
+24 1.00 1.00 1.00 4.302e-16 1.62970e-02 0.942365
+40 1.00 1.00 1.00 2.394e-15 5.74482e-03 0.958993
+28 0.40 0.03 2.00 2.633e-16 2.67767e-03 0.250160
+28 4.00 8.00 0.08 6.328e-15 5.96883e-03 0.999113
