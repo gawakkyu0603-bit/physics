@@ -1,0 +1,264 @@
+{
+  "archive": "paper6_susy_matrix_rcpl(20261202-090211).zip",
+  "archive_sha256": "147071724fa251c0085ea91986421ca60cfd581d123cd98ce1ba39e1578e921e",
+  "source_prefix": "paper6_susy_matrix_rcpl/",
+  "destination": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials",
+  "files": [
+    {
+      "sha256": "096d1bdf221eceea6701d0d69f643fffb81ee17276cea70fcb6d9a98d2c048d6",
+      "path": "docs/numerical_verification.json"
+    },
+    {
+      "sha256": "a8cdb1612c0182f8f65b89c58723a497bd22a0aff4ab6000067bdbfb0619a3e0",
+      "path": "lean4/lake-manifest.json"
+    },
+    {
+      "sha256": "0b8a8bb93257649c0b31a26794c71732eb093c2c1381824d497f2c353c336a19",
+      "path": "lean4/lakefile.toml"
+    },
+    {
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "path": "lean4/lean-toolchain"
+    },
+    {
+      "sha256": "9a5feb5592be0877f6d684c989ae71e13cc9460b581bad3358ce443864fd748d",
+      "path": "lean4/OSTQD_SUSY_RCPL.lean"
+    },
+    {
+      "sha256": "29bd9652b52c9fe62dd1453fb15da9175c05f7f6023e599d52691c0d9112c437",
+      "path": "lean4/OSTQD_SUSY_RCPL/AxiomCheck.lean"
+    },
+    {
+      "sha256": "3a7454a632b82519aac9f9007d761607e1b6c42092eeec58e0af96573ebc4914",
+      "path": "lean4/OSTQD_SUSY_RCPL/BidirectionalRigidity.lean"
+    },
+    {
+      "sha256": "49f73048354afd1ffc2ae7e547e7e8fb713c0d70115117b9cd670ed1a8adc4a0",
+      "path": "lean4/OSTQD_SUSY_RCPL/FermionicDiracTilt.lean"
+    },
+    {
+      "sha256": "e75d76db575d082ffca90e8d43bafcc79a6ac1c886bd624e88464cef01bbd3f7",
+      "path": "lean4/OSTQD_SUSY_RCPL/ForwardRelativeCPL.lean"
+    },
+    {
+      "sha256": "1925a7607e06bf0ba2a03a4dd52173a998647e99a63156d034d244ba32472743",
+      "path": "lean4/OSTQD_SUSY_RCPL/IntrinsicCliffordGauss.lean"
+    },
+    {
+      "sha256": "43af191aaeea9a90717c6bed8f904cf96848077d93f4804e831ea30ff3e71582",
+      "path": "lean4/OSTQD_SUSY_RCPL/ProcessTensorComb.lean"
+    },
+    {
+      "sha256": "567fba7a4d9292fb9b33bb832495f6036c443783bb3d788fa96c114dd0b96a0b",
+      "path": "lean4/OSTQD_SUSY_RCPL/SpectralTraceNorm.lean"
+    },
+    {
+      "sha256": "2dfaca220b39c5e531c80d6238311ffcc475fc245d634e573d95fd2026feea1a",
+      "path": "lean4/OSTQD_SUSY_RCPL/WardEOMIdentity.lean"
+    },
+    {
+      "sha256": "4c88337eae115b2dad860a7bbc5f2b2a5f922fc0acaf542a3e33fef764095f69",
+      "path": "lean4/README.md"
+    },
+    {
+      "sha256": "53975fbc385587ef74f70e036d42cccf0cd2c39380ea32e9c663127c48d22682",
+      "path": "lean4/VERIFICATION_LOG.txt"
+    },
+    {
+      "sha256": "5fb834d2cd7dff0371824f6471a95036e738d8ce5f30ccb2aa917e6fbed57982",
+      "path": "paper/figures/fig1_ward_bmn_tachyon.pdf"
+    },
+    {
+      "sha256": "22009e8cbe2fd958d1bcd451f1d4d330a576b972dae2ac8b1021130c3f7f1caf",
+      "path": "paper/figures/fig2_fermion_tilt_susy_infall.pdf"
+    },
+    {
+      "sha256": "e0b6b1faa072bb45220dd87c52e86bf6686c01b67f096d96bb0458ab10805457",
+      "path": "paper/figures/fig3_bidirectional_rcpl_comb.pdf"
+    },
+    {
+      "sha256": "aa008ebc960b183beb706e8487f7f11d5c1933138cef41e460711cea9a2d4f46",
+      "path": "paper/figures/fig4_sym_benchmarks_controls.pdf"
+    },
+    {
+      "sha256": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
+      "path": "paper/main.pdf"
+    },
+    {
+      "sha256": "763bbe36093671555b299facc5bfc4daf8c3a84ff3fc1ef5103c03fa0a55646a",
+      "path": "paper/main.tex"
+    },
+    {
+      "sha256": "32d64303c53de78060d3cf159837ed94a20866e023c5aba751216c973a255a7f",
+      "path": "paper/references.bib"
+    },
+    {
+      "sha256": "4564398a9550977924e288e495d9b97e7f64e89df93621db8be6158de128452a",
+      "path": "PRIOR_ART.md"
+    },
+    {
+      "sha256": "66c6f567a7fda01f8e2afd84248f947f32e71a9c0df8a71933ab7d66d2d417e1",
+      "path": "REVISION_RESPONSE.md"
+    },
+    {
+      "sha256": "8fb2ecd09c2f4ca95423c78f99040201f53ac3901ff328bc129b58bead1d1c2e",
+      "path": "scripts/requirements-lock.txt"
+    },
+    {
+      "sha256": "bd32b133875d445cd780d020add3da70abac2578171da2e2ccece2107c7503e3",
+      "path": "scripts/verify_susy_matrix_rcpl.py"
+    },
+    {
+      "sha256": "a79fa1296a3ea2690d3494912673b6264ec0b750a4ebd43d70646efba63cdf75",
+      "path": "VERIFICATION.md"
+    }
+  ],
+  "exclude": [
+    "REVISION_RESPONSE.md"
+  ],
+  "editorial_replacements": [
+    {
+      "path": "PRIOR_ART.md",
+      "published_sha256": "22522ff1094e2cce0a7ced210392ac84b8624b3d3616a55faf0bbc180038066c",
+      "replacements": [
+        {
+          "old": "provisional PDF",
+          "new": "public PDF",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "paper": {
+    "field": "quantum-gravity",
+    "slug": "ostqd-susy-matrix-rcpl",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-susy-matrix-rcpl",
+    "field": "quantum-gravity",
+    "archive_slug": "bidirectional-relative-cpl-susy-matrix-qrf",
+    "title": "Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations",
+    "author": "Yohtaro Soga",
+    "date": "2026-12-02",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 6,
+    "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials",
+    "content_prefix": "ostqd-susy-matrix-rcpl-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "OSTQD–SUSY Matrix / Relative CPL",
+    "summary": {
+      "en": "The sixth OSTQD study establishes prior-free bidirectional relative repeatability and an additive obstruction for non-projective instruments when d ≤ M, distinguishes fresh and retained baths, and analyzes fixed-background supersymmetric matrix reference frames with controlled finite-bath benchmarks."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Explore reliable rare records, why environmental memory matters, and what supersymmetric reference frames measure."
+      },
+      "student": {
+        "en": "Work through operator inequalities, two-step combs, Ward identities, overlaps and perturbative benchmarks."
+      },
+      "expert": {
+        "en": "Examine sharp witnesses, dimension bounds, formal verification boundaries, gauge covariance and uniform asymptotics."
+      }
+    },
+    "scope": {
+      "en": [
+        "The guides cover Theorems 1–4 and Propositions 1–3, including rare-branch flooding, additive d ≤ M obstruction, memory-conditioned recovery, fixed-background Ward–EOM and overlap results, Clifford selection and controlled numerical tests.",
+        "The finite-dimensional operational theory is not a derivation of quantum gravitational evaporation. Matrix calculations use frozen backgrounds, finite cutoffs and explicit selection-rule hypotheses; a continuum or thermodynamic limit remains open."
+      ]
+    },
+    "hero_figure": "ostqd-susy-matrix-rcpl-overview",
+    "documents": []
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-susy-matrix-rcpl.pdf",
+    "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf",
+    "sha256": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
+    "page_count": 31
+  },
+  "web_figures": [
+    {
+      "id": "ostqd-susy-matrix-rcpl-operational",
+      "source": "paper/figures/fig3_bidirectional_rcpl_comb.pdf",
+      "title": "Bidirectional rigidity and two-step memory",
+      "description": "Original Figure 1: rare-branch flooding, the sharp square-root leading term, the additive obstruction and reset interpolation. Random trials are supplementary checks, not proofs."
+    },
+    {
+      "id": "ostqd-susy-matrix-rcpl-ward",
+      "source": "paper/figures/fig1_ward_bmn_tachyon.pdf",
+      "title": "Ward–EOM relation, fermion gaps and bosonic tachyons",
+      "description": "Original Figure 2: off-shell discrepancy, on-shell restoration, BMN axis dependence and the finite-time virial audit. The Ward identity is restricted to massless SYM and SO(6)-axis BMN."
+    },
+    {
+      "id": "ostqd-susy-matrix-rcpl-overlap",
+      "source": "paper/figures/fig2_fermion_tilt_susy_infall.pdf",
+      "title": "Centered cluster overlap and coupling windows",
+      "description": "Original Figure 3: half-overlap scaling, canonical coupling, crossovers and reduced infall. A reference overlap is not a causal horizon."
+    },
+    {
+      "id": "ostqd-susy-matrix-rcpl-benchmarks",
+      "source": "paper/figures/fig4_sym_benchmarks_controls.pdf",
+      "title": "Reduced SYM benchmarks and matched controls",
+      "description": "Original Figure 4: finite-bath numerical medians, selection-rule control, floor-protected estimates and coherent memory. These are not a thermodynamic evaporation calculation."
+    }
+  ],
+  "readme": "# Research materials\n\n**Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations**\n\nYohtaro Soga · December 2, 2026\n\n[Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript](paper/main.pdf) | 31 pages; 71 cited references. |\n| [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) | Original source and four vector PDF figures. |\n| [Lean project](lean4/README.md) · [Archived verification log](lean4/VERIFICATION_LOG.txt) | 148 audited public declarations, including 17 ring helpers, in the supplied Lean 4.36.0 verification. |\n| [Numerical audit](scripts/verify_susy_matrix_rcpl.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Recorded results](docs/numerical_verification.json) | Modules S1–S6; 8,167 serialized numeric fields, seed 20261130. |\n| [Prior literature](PRIOR_ART.md) · [Verification boundary](VERIFICATION.md) · [SHA-256 checksums](SHA256SUMS) | Attribution, evidence classes, limits, and published byte identities. |\n\n## Reproduction\n\nUse a working copy: the numerical audit regenerates recorded results and figures. Use the pinned environment (the supplied record specifies Python 3.14.7).\n\n```sh\npython -m pip install -r scripts/requirements-lock.txt\nOPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0 python scripts/verify_susy_matrix_rcpl.py\n```\n\nWith elan installed, use the pinned Lean and Mathlib project from `lean4/`:\n\n```sh\nlake exe cache get\nlake build OSTQD_SUSY_RCPL\nlake env lean OSTQD_SUSY_RCPL/AxiomCheck.lean\n```\n\nFrom `paper/`, run `pdflatex main.tex`, `bibtex main`, then two more `pdflatex main.tex` runs. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-susy-matrix-rcpl.pdf). Supplied verification logs are distinguished from independent reproduction. The original manuscript, source and contribution disclosures are retained.\n",
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md",
+      "content": "# Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations\n\nYohtaro Soga · December 2, 2026\n\nThe sixth OSTQD study establishes prior-free bidirectional relative repeatability and an additive obstruction for non-projective instruments when d ≤ M, distinguishes fresh and retained baths, and analyzes fixed-background supersymmetric matrix reference frames with controlled finite-bath benchmarks.\n\n| Result | Scope |\n| --- | --- |\n| Theorems 1–2 | Finite-dimensional CP instruments, uniform rare-branch bounds, sharp square-root witness, additive dimension obstruction, probability floors. |\n| Proposition 1 | Two-step retained versus fresh bath, exact dilations, relative-memory hypotheses. |\n| Theorem 3 | Fixed-background massless SYM and SO(6)-axis BMN Ward–EOM identity; SO(3) fermion comparison is independent. |\n| Theorem 4 | Centered commuting cluster overlaps, exterior crossovers, canonical coupling thresholds and reduced infall. |\n| Propositions 2–3 | Single-color graded Clifford selection, uniformly bounded perturbative families, reduced SYM controls; no continuum evaporation claim. |\n\n[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification boundary](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations (this study)\n\nThe operational proofs and frozen-background realizations are distinct. A causal horizon, dynamical finite-temperature evaporation, continuum extension and irreversible thermodynamic memory remain open.\n"
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/README.md) |",
+      "new": "| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/README.md) |\n| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](cross-perspective-rigidity-matrix-qrf/materials/README.md) |",
+      "new": "| **Paper 5.** [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](cross-perspective-rigidity-matrix-qrf/README.md) | Exact and approximate repeatability, modular Kraus freedom, Gauss-reduced reference frames, dressed codes and finite-bath record tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) · [PDF](cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) · [Research materials](cross-perspective-rigidity-matrix-qrf/materials/README.md) |\n| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
+      "old": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)",
+      "new": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
+      "old": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)",
+      "new": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
+      "old": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)",
+      "new": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
+      "old": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)",
+      "new": "- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)"
+    },
+    {
+      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
+      "old": "- Paper 5: Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks (this study)",
+      "new": "- Paper 5: Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks (this study)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "# Reading-guide coverage",
+      "new": "# Reading-guide coverage\n\n## Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Operational motivation and prior results (§1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-foundation) |\n| Forward localization, dimension and flooding (Theorem 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-forward) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-forward) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-forward) |\n| Bidirectional rigidity, obstruction and floors (Theorem 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-rigidity) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-rigidity) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-rigidity) |\n| Two-step combs, memory and Markov recovery (Proposition 1, Appendix A) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-comb) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-comb) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-comb) |\n| Gauss kinetic metric and Ward–EOM identity (Theorem 3, Appendix B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-ward) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-ward) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-ward) |\n| BPS cluster overlap, crossovers and infall (Theorem 4) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-overlap) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-overlap) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-overlap) |\n| Graded Clifford selection and gap scaling (Propositions 2–3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-selection) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-selection) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-selection) |\n| Four models, matched control, probability floors and numerical methods (§7.2, Appendix B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-benchmarks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-benchmarks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-benchmarks) |\n| Formal scope, evidence, provenance and open frontiers (§§8–9, Appendix C) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-scope) |"
+    }
+  ]
+}
