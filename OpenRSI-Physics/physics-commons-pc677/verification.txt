@@ -1,0 +1,20 @@
+verify.py
+m=3, sites=120, reversible_passage_depths=1..2, first_witness=0132, ratio=27/1, sigma=1.206948960813
+m=4, sites=480, reversible_passage_depths=1..3, first_witness=01201, ratio=81/1, sigma=1.206948960813
+m=5, sites=1920, reversible_passage_depths=1..4, first_witness=012012, ratio=243/1, sigma=1.206948960813
+
+fiber_check.py
+order=3 seed=27 sites=120 longest_mirror_match=7
+order=3 seed=83 sites=120 longest_mirror_match=6
+order=4 seed=27 sites=480 longest_mirror_match=7
+order=4 seed=83 sites=480 longest_mirror_match=7
+order=5 seed=27 sites=1920 longest_mirror_match=11
+order=5 seed=83 sites=1920 longest_mirror_match=10
+
+independent-block-check.py
+m=3, p=2/7, asymmetric KL=0.7501295554, max ratio=125/8, ABA=20/49, reversible mixture checked
+m=3, p=7/10, asymmetric KL=0.6425906973, max ratio=343/27, ABA=21/50, reversible mixture checked
+m=4, p=2/7, asymmetric KL=0.6739946112, max ratio=625/16, ABA=20/49, reversible mixture checked
+m=4, p=7/10, asymmetric KL=0.5700620005, max ratio=2401/81, ABA=21/50, reversible mixture checked
+m=5, p=2/7, asymmetric KL=0.6376148243, max ratio=3125/32, ABA=20/49, reversible mixture checked
+m=5, p=7/10, asymmetric KL=0.5306848915, max ratio=16807/243, ABA=21/50, reversible mixture checked
