@@ -1,0 +1,13 @@
+four positions T=0.15 switch=0 W/k=0.469690055670093
+four positions T=1.35 switch=0.261660713408 W/k=0.334803513176786
+four positions T=5 switch=2.08666071341 W/k=0.225865908997251
+grid check T=1.35 all 4^4 paths: min W/k=0.335138386549985
+T=1E-80 three-point excess=0.250000000000 three-point saving=2.50000000000e-81
+T=7 three-point excess=0.000227970491389 three-point saving=0.249772029509
+T=1000 three-point excess=1.26898972439e-435 three-point saving=0.250000000000
+one interior gap, r=.1: T=6.294462292742191, W/k=0.1846291201783626, floor=.125
+two gaps A, r=.05: T=16.65001812439671, W/k=0.06443174758686337
+two gaps B, r=.05: T=16.65001812439671, W/k=0.06443174758686337
+Translation, rescaling, two-point degeneration and interval merging passed.
+Exact feasible ramp endpoints passed on three translated disjoint geometries.
+Malformed interval-list shapes and boolean endpoint rejected by the CLI.
