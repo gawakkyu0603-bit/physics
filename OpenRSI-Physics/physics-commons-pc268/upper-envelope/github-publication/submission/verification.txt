@@ -1,0 +1,26 @@
+check_asymptotic.py
+PPT trial checks: 655 ; chart checks: 1200 ; decompositions: 295
+maximum reconstruction/eigenvector residuals: 2.13828858169257e-16 1.1522965161687803e-15
+t, Horodecki E_R(nats)/t, [1-E_R(nats)/t]/sqrt(t)
+1e-2, 0.912424473215375566, 0.875755267846244336
+1e-4, 0.990117492328441010, 0.988250767155898992
+1e-8, 0.999900011667499923, 0.999883325000766673
+1e-12, 0.999999000001166667, 0.999998833332500001
+1e-20, 0.999999999900000000, 0.999999999883333333
+1e-32, 0.999999999999999900, 0.999999999999999883
+
+independent_stress.py
+fixed-vector splitting worst barycenter and eigenvector residual 1.409089141946431e-16 6.262904336637799e-16
+random rank-two states 3498 small-t branch counts [975, 878]
+C error, max k/bound, most negative majorization and PPT eigenvalues 3.3306690738754696e-16 0.497576089776624 -4.3338131711392305e-16 0.0
+Horodecki t=1e-8: E_nats/t=0.9999000116675, (E_nats-t)/t^(3/2)=-0.999883325000767
+Horodecki t=1e-16: E_nats/t=0.99999999, (E_nats-t)/t^(3/2)=-0.999999988333333
+Horodecki t=1e-32: E_nats/t=1, (E_nats-t)/t^(3/2)=-1
+Horodecki t=1e-48: E_nats/t=1, (E_nats-t)/t^(3/2)=-1
+
+check_bell_end.py
+acceptance counts in ranks 2,3,4 [2820, 2817, 2831]
+largest computed (trial D-g(n))/delta -1.1354124821646354
+largest analytic bracket on tested states -0.024741854714062775
+largest ((1-delta)g(x)-g(n))/delta 1.3068526132694402
+analytic bracket at 1/16 -0.022577710936308663

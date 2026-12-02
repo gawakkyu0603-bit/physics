@@ -1,0 +1,233 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,longtable,booktabs,array,calc,hyperref}
+\usepackage[left=25mm,right=25mm,top=23mm,bottom=24mm]{geometry}
+\hypersetup{colorlinks=true,allcolors=[rgb]{0.09,0.29,0.36},pdfauthor={Yohtaro Soga},pdftitle={Maximum two-qubit relative entropy of entanglement at fixed negativity}}
+\input{submission-record}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\setcounter{secnumdepth}{0}\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Maximum two-qubit relative entropy of entanglement at fixed negativity\par}
+\vspace{7pt}{\large Yohtaro Soga}\par Independent researcher\par
+\vspace{3pt}{\small\SubmissionStatus\\\SubmissionRecord}\par
+\end{center}
+\textbf{Abstract.} Fix the negativity of a two-qubit system and ask how large its relative entropy of entanglement can be. The proposed boundary changes from mixed states at weak entanglement to pure states near a Bell pair. We prove the exact pure-state boundary on a finite interval and determine the sharp first-order coefficient at the opposite endpoint. Both conclusions range over \textbf{all} density matrices, allowing their eigenvectors and ranks to vary with negativity.
+
+Let \(\Gamma\) denote transposition on the second qubit, and use the Bell-normalized negativity \(n=\|\rho^\Gamma\|_1-1\in[0,1]\) of the 2008 paper. Define
+
+\[M(n)=\max_{\rho:\|\rho^\Gamma\|_1-1=n}\ \min_{\sigma\in{\rm Sep}}
+\operatorname{Tr}\rho(\log_2\rho-\log_2\sigma).\]
+
+The divergence is infinite unless the support of \(\sigma\) contains that of \(\rho\). The function being maximized is the single-copy relative entropy of entanglement in bits. Its finite-dimensional continuity ensures attainment on the compact level set. \href{https://arxiv.org/abs/quant-ph/9910002}{Donald and Horodecki}
+
+\textbf{Theorem.} With \(h_2\) the binary entropy in bits,
+
+\[M(n)=h_2\!\left(\frac{1+\sqrt{1-n^2}}{2}\right)
+\quad(15/16\le n\le1),\qquad
+\lim_{n\downarrow0}\frac{M(n)}n=\frac1{\ln4}.\]
+
+Every maximizing state on \([15/16,1]\) is pure. The number \(15/16\) is an explicit sufficient threshold. The value of \(M(n)\) for \(0<n<15/16\), including the exact transition reported numerically near \(0.527\), remains open in this work. At zero negativity all states are separable and \(M(0)=0\). A formula for the REE of an arbitrary individual two-qubit state also remains open.
+
+\hypertarget{maximum-near-a-bell-pair}{%
+\section{1. Maximum near a Bell pair}\label{maximum-near-a-bell-pair}}
+
+\hypertarget{weight-on-the-dominant-eigenvector}{%
+\subsection{Weight on the dominant eigenvector}\label{weight-on-the-dominant-eigenvector}}
+
+Set \(\epsilon=1-n\) and start with a mixed \(\rho\) and \(0<\epsilon\le1/16\). Write \(\rho=(1-\delta)P_\psi+\delta\omega\) for its spectral decomposition along the largest eigenvalue, with \(\omega\) supported orthogonally to \(\psi\). Hilbert--Schmidt invariance under partial transpose and Cauchy--Schwarz give
+
+\[1-\epsilon+\epsilon^2/4=(\|\rho^\Gamma\|_1/2)^2
+\le\operatorname{Tr}\rho^2
+\le\min\{1-\delta,(1-\delta)^2+\delta^2\}.\]
+
+Consequently \(\delta\le\epsilon\) and \(2\delta(1-\delta)\le\epsilon\). Since \(\delta\le1/16\), this gives \(0<\delta\le8\epsilon/15\le1/30\). Put \(x=n(P_\psi)\). Convexity of \(n\) and \(n(\omega)\le1\) imply \((1-\delta)(1-x)\le\epsilon\). It follows that \(x\ge14/15\).
+
+Choose the Bell projector \(P\) aligned with the Schmidt basis of \(\psi\), so that \(\langle\psi|P|\psi\rangle=(1+x)/2\). Trace-norm duality, with \(\|P^\Gamma\|_\infty=1/2\), gives
+
+\[n\ \ge\ 2\operatorname{Tr}(P\rho)-1\ \ge\ x-\delta(1+x). \tag{1}\]
+
+\hypertarget{cost-of-mixing-two-separable-comparison-states}{%
+\subsection{Cost of mixing two separable comparison states}\label{cost-of-mixing-two-separable-comparison-states}}
+
+The function \(g\) is increasing and 1-Lipschitz. Indeed \(g'(x)=x\,\operatorname{artanh}(u)/u\) for \(u=\sqrt{1-x^2}\), and \(\operatorname{artanh}(u)\le u/\sqrt{1-u^2}\) follows by comparing derivatives from zero. In particular \(\ln2-g(x)\le1-x\), and \(1+x-g(x)\) is bounded above by its value \(2-\ln2\) at one. If \(x\ge n\), (1) now gives \((1-\delta)g(x)-g(n)\le\delta(1+x-g(x))\). For \(x<n\) that difference is nonpositive. Hence
+
+\[(1-\delta)g(x)-g(n)\le(2-\ln2)\delta. \tag{2}\]
+
+Let \(\sigma_0\) be the separable state obtained by removing the off-diagonal terms of \(P_\psi\) in its Schmidt product basis, so \(-\langle\psi|\ln\sigma_0|\psi\rangle=g(x)\). A full-rank comparison state is
+
+\[\sigma_1=a P_\psi+b(I-P_\psi),\qquad
+ a=\frac{2+x}{2+4x},\quad b=\frac{x}{2+4x}.\]
+
+It has trace one. The least eigenvalue of \(P_\psi^\Gamma\) is \(-x/2\), hence \(\sigma_1^\Gamma=bI+(a-b)P_\psi^\Gamma\succeq0\). For two qubits this implies separability. Also \(1/b=4+2/x\le43/7\). With \(\eta=1-x\) one has
+
+\[\ln(2a)=\ln\!\left(\frac{3-\eta}{3-2\eta}\right)\ge\frac{\eta}{3}\]
+
+by integrating the derivative \(3/[(3-\eta)(3-2\eta)]\) from zero. Thus \(-\ln a-g(x)\le(2/3)(1-x)\). Set \(A=2/3\).
+
+For \(0<q\le1\) put \(\sigma=(1-q)\sigma_0+q\sigma_1\). Operator convexity of \(-\ln\) bounds the cross entropy in the principal eigenvector by \(g(x)+qA(1-x)\). This expectation inequality for singular \(\sigma_0\) follows by adding the same positive scalar identity to the two inputs and taking its limit to zero. The cross entropy in \(\omega\) is at most \(\ln((43/7)/q)\) because \(\sigma\succeq qb I\). The entropy of the input satisfies \(S(\rho)=h(\delta)+\delta S(\omega)\ge h(\delta)\) by orthogonal supports. Combining with (2) gives
+
+\[\mathcal E_R(\rho)-g(n)\le(2-\ln2)\delta+A\epsilon q+
+\delta\ln((43/7)/q)-h(\delta). \tag{3}\]
+
+Choose \(q=\delta/(A\epsilon)\le4/5\). The last three terms of (3) sum to
+
+\[\delta+\delta\ln((43/7)A\epsilon)+(1-\delta)\ln(1-\delta)
+\le\delta\ln((43/7)A\epsilon)+\delta^2.\]
+
+At \(\epsilon\le1/16\) and \(\delta\le1/30\) we obtain
+
+\[\mathcal E_R(\rho)-g(n)
+\le \delta\,\left[2+\tfrac1{30}+\ln(43/336)\right]<0. \tag{4}\]
+
+For example, \(e^{2+1/30}<2.72^2(30/29)<336/43\) gives the strict sign. The first inequality uses \(e<2.72\) and \(e^z\le(1-z)^{-1}\) for \(0\le z<1\). At \(\epsilon=0\) the initial purity bound forces \(\delta=0\). For each \(n\) a pure state with that negativity attains \(g(n)\) by the pure-state relative entropy formula. At \(n=1\) it is a Bell state up to local unitaries. \href{https://arxiv.org/abs/quant-ph/9605038}{PPT criterion} · \href{https://arxiv.org/abs/quant-ph/9707035}{Pure-state relative entropy of entanglement}
+
+\hypertarget{initial-slope-near-zero-negativity}{%
+\section{2. Initial slope near zero negativity}\label{initial-slope-near-zero-negativity}}
+
+For this section write \(t=n/2\) and use natural logarithms for the estimates.
+
+\hypertarget{a-negativity-preserving-reduction-to-rank-at-most-two}{%
+\subsection{1. A negativity-preserving reduction to rank at most two}\label{a-negativity-preserving-reduction-to-rank-at-most-two}}
+
+A two-dimensional complex subspace of two qubits contains a product vector (apply the homogeneous determinant to a pencil of two \(2\times2\) coefficient matrices). Since a partial transpose has nonnegative expectation on every product vector, it has at most one negative eigenvalue. Given \(\rho\) with \(\nu=t>0\) and negative eigenvector \(v\), consider the convex affine slice of density operators \(\tau^\Gamma v=-tv\). All states of the slice have exactly that negativity. On the support of a rank-\(r\) member, the real vector space of Hermitian perturbations has dimension \(r^2\). The conditions \(\operatorname{Tr}H=0\) and \(H^\Gamma v=0\) impose at most \(1+1+2\cdot3=8\) real linear equations. For \(r\ge3\) there is a nonzero traceless supported solution. Along this line the interval of positive matrices has finite endpoints on both sides of zero, since the perturbation has both signs. Each endpoint has smaller rank, lies in the same slice, and the original state is their convex combination. Iteration expresses every starting state as a mixture of at most four states of rank at most two, each at the original \(t\). Convexity of \(E_R\) by joint convexity of relative entropy transfers any bound depending only on \(t\) to the starting state. The compact fixed-\(t\) level has a maximizing state by finite-dimensional continuity of \(E_R\) (\href{https://arxiv.org/abs/quant-ph/9910002}{Donald and Horodecki}); taking a supremum instead gives the same argument without an attainment requirement.
+
+\hypertarget{a-physical-separable-trial-state-from-the-negative-vector}{%
+\subsection{2. A physical separable trial state from the negative vector}\label{a-physical-separable-trial-state-from-the-negative-vector}}
+
+Let the unit vector \(v\) in the partially transposed space have Schmidt amplitudes \(u,w\ge0\), \(u^2+w^2=1\), with \(v=u|e_0 f_0\rangle+w|e_1 f_1\rangle\). Complex conjugation on the second qubit means conjugation in the basis used to define \(\Gamma\). Put \(k=uw\) and choose on the physical space the unnormalized positive separable operator
+
+\[J=t(u+w)\left[u|e_0\bar f_0\rangle\langle e_0\bar f_0|+
+w|e_1\bar f_1\rangle\langle e_1\bar f_1|\right].\]
+
+In the two Schmidt product directions, \(J^\Gamma/t-|v\rangle\langle v|\) equals \(uw\begin{pmatrix}1&-1\\-1&1\end{pmatrix}\) and it vanishes on their orthogonal complement. Therefore \(J^\Gamma\succeq t|v\rangle\langle v|\). Since \(\rho^\Gamma+t|v\rangle\langle v|\succeq0\), \(\rho+J\) is positive and PPT. Its normalized version \(\sigma=(\rho+J)/(1+t(1+2k))\) is separable by the two-qubit PPT criterion. Positivity yields \(\rho\preceq \rho+J\). Operator monotonicity of log gives \(\operatorname{Tr}\rho(\ln\rho-\ln(\rho+J))\le0\). For singular inputs apply the log inequality first after adding \(\epsilon I\) to both matrices, then let \(\epsilon\) decrease to zero; the kernel of \(\rho+J\) is contained in the kernel of \(\rho\). The normalized relative entropy therefore satisfies
+
+\[(\ln2)E_R(\rho)\le D_{\rm nat}(\rho\|\sigma)\le
+\ln(1+t(1+2k))\le t(1+2k). \tag{1}\]
+
+This refines the elementary \(2t\) robustness construction of Vidal and Tarrach by choosing the optimal diagonal weights to majorize the negative projector. The combination \(t(1+2k)\) is also the two-qubit binegativity in the normalization of Girard and Gour, as follows from their definition and the single negative eigenvalue. The general comparison with log robustness also follows from max-relative entropy. \href{https://arxiv.org/abs/0803.2770}{Datta, max-relative entropy} · \href{https://arxiv.org/abs/0807.2536}{Datta, log robustness} · \href{https://arxiv.org/pdf/quant-ph/9806094}{Vidal and Tarrach, Appendix C.4} · \href{https://arxiv.org/pdf/1701.02724}{Girard and Gour, definition of binegativity}
+
+\hypertarget{an-eigenvector-estimate-for-states-of-rank-at-most-two}{%
+\subsection{3. An eigenvector estimate for states of rank at most two}\label{an-eigenvector-estimate-for-states-of-rank-at-most-two}}
+
+Their kernel has dimension at least two and therefore contains a product vector. Rotate it to \(|01\rangle\) using local unitaries; in the partially transposed space these act as \(U_A\otimes\bar U_B\), preserving the Schmidt amplitudes of \(v\). In the remaining basis \(00,10,11\) write the positive principal matrix as
+
+\[R=\begin{pmatrix}a&x&y\\ \bar x&b&z\\\bar y&\bar z&c\end{pmatrix},\qquad a+b+c=1.\]
+
+Write \(s=|y|\). We have \(s>0\) for an entangled state in this form: when \(y=0\), positivity of the partial transpose follows directly from the same principal minor conditions as for \(R\). The concurrence in this class is exactly \(2s\). For completeness the spin-flipped matrix \(\tilde\rho=(Y\otimes Y)\bar\rho(Y\otimes Y)\) has \(|10\rangle\) in its kernel, while \(\rho\) has \(|01\rangle\) in its kernel. In the order \(10,00,11,01\) the first column and last row of \(\rho\tilde\rho\) vanish; its central two-dimensional diagonal block is the product of the corresponding principal blocks:
+
+\[\begin{pmatrix}a&y\\\bar y&c\end{pmatrix}
+  \begin{pmatrix}c&y\\\bar y&a\end{pmatrix}.\]
+
+Its eigenvalues are \((\sqrt{ac}\pm s)^2\). Wootters's formula gives \(C=2s\) and
+
+\[(\ln2) E_R(\rho)\le(\ln2) E_F(\rho)
+=h\!\left((1-\sqrt{1-4s^2})/2\right),\tag{2}\]
+
+where \(h(q)=-q\ln q-(1-q)\ln(1-q)\). The upper bound by \(E_F\) follows by convexity and equality to entanglement entropy on pure inputs (the inequality on pure inputs alone follows by taking the Schmidt-diagonal separable trial state). \href{https://arxiv.org/pdf/quant-ph/9709029}{Wootters, Eqs. (8)--(10)}
+
+In the order \(00,01,10,11\), the off-diagonal entries of \(\rho^\Gamma\) connect only to \(|10\rangle\). In row order, the entries of its \(|10\rangle\) column outside that row are \(x,y,\ z\) up to complex conjugation. Consequently the eigenvalue equation for \(-t\) implies
+
+\[|v_{01}|=(s/t)|v_{10}|,\quad
+ |v_{00}|=\frac{|x|}{a+t}|v_{10}|,\quad
+ |v_{11}|=\frac{|z|}{c+t}|v_{10}|.\]
+
+The Schmidt product is \(k=|v_{00}v_{11}-v_{01}v_{10}|\). The positive principal minors give \(|xz|\le b\sqrt{ac}\) and \(\sqrt{ac}\ge s>0\). Thus \(|xz|/((a+t)(c+t))\le b/\sqrt{ac}\le1/s\). Using \(|v_{10}|\le t/s\) from normalization yields
+
+\[ k\le |v_{10}|^2(1/s+s/t)\le \frac{t}{s}+\frac{t^2}{s^3}. \tag{3}\]
+
+\hypertarget{uniform-upper-bound}{%
+\subsection{4. Uniform upper bound}\label{uniform-upper-bound}}
+
+Let \(L=\ln(1/t)\ge4\), \(s_0=\tfrac12\sqrt{t/L}\). If \(s\le s_0\), the argument \(q\) in (2) satisfies \(q\le2s^2\le t/(2L)\). Because \(h(q)\le q(1-\ln q)\) and the right-hand side increases on \([0,1]\),
+
+\[ (\ln2) E_R(\rho)\le \frac{t}{2L}\big(1+L+\ln(2L)\big)\le t.\]
+
+Here \(1+\ln(2L)\le L\) for \(L\ge4\). For \(s\ge s_0\), (3) gives \(k\le2\sqrt{tL}+8\sqrt t\,L^{3/2}\). Inserting this estimate into (1) gives the stated upper estimate. The constants in the split depend only on \(t\). Convex decomposition in Section 1 therefore makes the estimate uniform over all states of all ranks.
+
+\hypertarget{direct-derivation-of-a-matching-lower-example}{%
+\subsection{5. Direct derivation of a matching lower example}\label{direct-derivation-of-a-matching-lower-example}}
+
+Let \(\rho_p=(1-p)P_{00}+pP_+\), where \(P_\pm\) are projectors onto \((|01\rangle\pm|10\rangle)/\sqrt2\). Its negativity \(t\) satisfies \(t(t+1-p)=p^2/4\) and hence \(p=2(\sqrt{t+2t^2}-t)\). Put \(s'=p/2\), \(q'=1-p/2\) and consider the separable trial state with probabilities \(A_0=(q')^2,\ B_0=2q's',\ 0,\ (s')^2\) in the orthonormal order \(00,+,-,11\). Its partial transpose is positive: the \(00,11\) corner has determinant zero, and the other two diagonal entries are \(q's'\ge0\).
+
+For any separable state \(\tau\) write \(A=\langle 00|\tau|00\rangle\), \(B=\operatorname{Tr}(P_+\tau)\). The operator \(H=(1-p)P_{00}/A_0+pP_+/B_0\) obeys
+
+\[ I-H=(|g\rangle\langle g|)^\Gamma+\frac{1-p}{q'}P_-,\qquad
+ |g\rangle=(s'/q')|00\rangle-|11\rangle.\]
+
+Both summands have nonnegative expectation in \(\tau\). Thus \((1-p)A/A_0+pB/B_0\le1\). The scalar tangent bound \(\ln u\le u-1\) implies \((1-p)\ln A+p\ln B\le(1-p)\ln A_0+p\ln B_0\) with the usual support conventions. Data processing for this measurement gives \(D_{\rm nat}(\rho_p\|\tau)\ge(1-p)\ln[(1-p)/A]+p\ln[p/B]\). The commuting separable trial attains the resulting lower bound. The exact value is
+
+\[(\ln2)E_R(\rho_p)=(1-p)\ln(1-p)-(2-p)\ln(1-p/2)
+=p^2/4+p^3/8+O(p^4).\]
+
+As \(p=2\sqrt t-2t+O(t^{3/2})\), substitution gives \(t-t^{3/2}+O(t^2)\). In particular \(M(2t)\) has the claimed asymptotic slope. This computation reproduces the Horodecki expression in the 2008 source. It does not require optimization over the more general GH family.
+
+\hypertarget{extreme-points-at-bounded-negativity}{%
+\section{3. Extreme points at bounded negativity}\label{extreme-points-at-bounded-negativity}}
+
+Write \(\nu(\rho)=n(\rho)/2\), so a Bell state has \(\nu=1/2\). The parameter \(t\) bounds \(\nu\). GH denotes a generalized Horodecki state.
+
+\hypertarget{extreme-point-classification}{%
+\subsection{Extreme-point classification}\label{extreme-point-classification}}
+
+Fix \(0<t<1/2\). The compact convex set \(K_t=\{\rho:\nu(\rho)\le t\}\) has precisely these extreme points:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All pure states in \(K_t\).
+\item
+  All rank-two states with \(\nu(\rho)=t\) whose negative partial-transpose eigenvector is not maximally entangled.
+\end{enumerate}
+
+For every state with \(\nu=t\) and normalized negative eigenvector \(v\), there is a convex decomposition with \textbf{every component at the same \(t\) and the same \(v\)}. If \(v\) is not maximally entangled, the components can all be taken of rank two. If \(v\) is maximally entangled, they can all be taken pure. Hence, for a continuous convex function of a state (in particular single-copy REE), the fixed-\(t\) maximum is attained either at a pure state or at a rank-two state of the second kind. Higher-rank ties are not excluded.
+
+\textbf{Proof.} A two-dimensional complex subspace of two qubits contains a product vector by the zero of the determinant pencil on the complex projective line. A partial transpose is nonnegative on product vectors, hence has at most one negative eigenvalue. Thus \(K_t\) is the spectrahedron \(\rho\succeq0,\ \operatorname{Tr}\rho=1,\ \rho^\Gamma+tI\succeq0\). At a state with \(\nu=t\), equality on \(v\) exposes the face
+
+\[F_{t,v}=\{\rho\succeq0:\ \operatorname{Tr}\rho=1,\ \rho^\Gamma v=-tv\}.\]
+
+Every state of this affine slice has negativity exactly \(t\). If a boundary point in this face is decomposed into states in \(K_t\), the positive matrices \(\rho_j^\Gamma+tI\) have zero expectation on \(v\) and hence annihilate \(v\). This proves inheritance by the components.
+
+On the support of a rank-\(r\) slice member the space of Hermitian perturbations has real dimension \(r^2\). The equations \(\operatorname{Tr}H=0\) and \(H^\Gamma v=0\) impose at most eight real conditions, since the \(v\)-component is real and the three orthogonal components are complex. For \(r\ge3\) there is a nonzero supported perturbation. Both signs preserve positivity for sufficiently small size. The trace is zero, so the allowed interval has finite endpoints of both signs, at each of which the rank drops. The original state is a mixture of the endpoints with the same \((t,v)\). Iteration gives rank at most two, with at most four components starting at rank four. This is the usual supported-perturbation argument for spectrahedra applied to an exact negativity face.
+
+Every two-qubit pure entangled state has a maximally entangled negative partial-transpose eigenvector, as follows in its Schmidt basis. If \(v\) is not maximally entangled, its slice contains no pure points. Every rank-two point of this slice is extreme: otherwise a two-sided perturbation on its support would reach rank-one endpoints. If \(v\) is maximally entangled, the Verstraete--Audenaert--Dehaene--De Moor equality criterion gives \(C(\rho)=2t\). Wootters's optimal pure-state ensemble has every normalized component at that same concurrence. Each pure member therefore has negativity \(t\), and face inheritance gives the common \(v\). Finally if \(\nu(\rho)<t\) and \(\rho\) is mixed, any nonzero traceless perturbation on its support gives a small feasible segment by continuity. Pure states are extreme among all density matrices. At \(t=0\) the set is separable and its extreme points are pure product states. At \(t=1/2\) the sublevel is the entire state space.
+
+In particular, on the entire class with maximally entangled \(v\) the pure-state value \(h_2((1+\sqrt{1-4t^2})/2)\) is the upper bound attained by pure states. This last conclusion also follows directly from the known concurrence criterion and \(E_R\le E_F\).
+
+\hypertarget{a-barrier-to-further-reduction-by-convexity}{%
+\subsection{A barrier to further reduction by convexity}\label{a-barrier-to-further-reduction-by-convexity}}
+
+Put \(|e\rangle=(3|00\rangle+4|11\rangle)/5\), \(|o\rangle=(|01\rangle-|10\rangle)/\sqrt2\), and \(\rho=(55|e\rangle\langle e|+84|o\rangle\langle o|)/139\). Direct substitution gives \(v=(6|00\rangle+5|11\rangle)/\sqrt{61}\) and \(t=76/695\). This state is extreme in \(K_t\). Both distinct nonzero eigenvalues have entangled eigenvectors, so it is not locally unitarily equivalent to a mixed GH state, which has a product eigenvector. It is therefore outside the convex hull of pure and GH states of negativity at most \(t\). This parity-block family already appears in \href{https://arxiv.org/pdf/1701.02724}{Girard and Gour, Eq. (10)}. The exposed-face argument shows why the example obstructs a convex-decomposition reduction to GH states. Its REE need not exceed the conjectured bound.
+
+\hypertarget{four-real-parameters-for-the-remaining-maximization}{%
+\subsection{Four real parameters for the remaining maximization}\label{four-real-parameters-for-the-remaining-maximization}}
+
+Every rank-two state has a two-dimensional kernel and hence a product kernel vector. Send one such vector to \(|01\rangle\) by local unitaries. The remaining three-by-three principal matrix in the order \(00,10,11\) is
+
+\[R=\begin{pmatrix}a&x&y\\\bar x&b&z\\\bar y&\bar z&c\end{pmatrix},
+\qquad a+b+c=1,\quad\det R=0.\]
+
+For \(t>0\), the Schur complement for the arrowhead \(\rho^\Gamma+tI\), centered at \(|10\rangle\), reads
+
+\[ b+t=\frac{|x|^2}{a+t}+\frac{|y|^2}{t}+\frac{|z|^2}{c+t}.\]
+
+Thus \(a,c,X=|x|^2,Z=|z|^2\) determine \(Y=|y|^2\) and \(b\). Positive negativity and positivity imply \(Y>0\): if \(y=0\), the determinants of the potentially nontrivial three-dimensional blocks of \(\rho\) and its partial transpose both reduce to \(abc-cX-aZ\), and their lower-order principal minor conditions agree. The nonnegative principal minors require \(X\le ab\), \(Y\le ac\), \(Z\le bc\). For \(XYZ>0\), rank two fixes the only local-phase invariant:
+
+\[\cos\arg(xz\bar y)=\frac{aZ+bY+cX-abc}{2\sqrt{XYZ}}.\]
+
+These inequalities with nonnegative diagonals, normalisation, cosine in \([-1,1]\) and a nonzero second minor give precisely rank-two physical states at the specified negativity. If one modulus vanishes use \(abc-aZ-bY-cX=0\) instead. Diagonal local unitaries can remove two phases. The two possible signs of the remaining angle give conjugate states, whose REEs agree. A product kernel vector need not be unique, so the chart can repeat an orbit. GH states occur at \(X=Z=0,\ Y=ac\). Controlling the minimization over closest separable states in this four-variable chart remains necessary.
+
+The \href{https://github.com/gawakkyu0603-bit/physics/blob/a636c21751a399fc82761b36fa62c02f292aabc5/OpenRSI-Physics/physics-commons-pc268/upper-envelope/literature.md}{literature comparison} identifies the prior rank-reduction and concurrence results. The explicit fiber classification is supplementary to the two envelope bounds.
+
+\hypertarget{literature-and-reproducibility}{%
+\section{Literature and reproducibility}\label{literature-and-reproducibility}}
+
+Miranowicz et al.~gave necessary stationarity conditions and numerical evidence for the proposed global envelope, as well as the small-negativity series for the standard Horodecki state. The fixed-family series gives the attainable side of our limiting result. The uniform bound and the interval of strict mixed-state exclusion concern all density operators. \href{https://arxiv.org/pdf/quant-ph/0409009}{Original proposal, Eqs. (35)--(36)} · \href{https://github.com/gawakkyu0603-bit/physics/blob/a636c21751a399fc82761b36fa62c02f292aabc5/OpenRSI-Physics/physics-commons-pc268/upper-envelope/literature.md}{Full source comparison}
+
+Three independent calculations check complex Schmidt-basis transformations, fixed-negativity faces and the Bell-side trial states. The last test includes 8,468 admissible mixed states of ranks two, three and four. Two high-precision calculations check the normalization and the known Horodecki expansion. \href{https://github.com/gawakkyu0603-bit/physics/blob/a636c21751a399fc82761b36fa62c02f292aabc5/OpenRSI-Physics/physics-commons-pc268/upper-envelope/log.md}{Research log} · \href{https://github.com/gawakkyu0603-bit/physics/blob/a636c21751a399fc82761b36fa62c02f292aabc5/OpenRSI-Physics/physics-commons-pc268/upper-envelope/verification.txt}{Recorded output}
+
+The lower envelope for the same question was previously submitted in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/4}{Physics Commons Issue 4}. Yohtaro Soga is credited as solver. OpenAI Codex assisted with derivation, computation, drafting and independent internal review. Text and data use CC BY 4.0. The verification programs use Apache-2.0.
+\end{document}
