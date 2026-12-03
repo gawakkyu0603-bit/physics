@@ -1,0 +1,165 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,microtype,xcolor}
+\geometry{left=25mm,right=25mm,top=23mm,bottom=23mm}
+\definecolor{linkblue}{RGB}{21,72,86}
+\usepackage[colorlinks=true,allcolors=linkblue]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={Monotonicity of the Ising heat-bath spectral gap on bridge edges},
+  pdfauthor={Yohtaro Soga},pdfsubject={A partial result for Physics Commons PC-651}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathcal E}
+\newcommand{\go}{\gamma_{\mathrm o}}
+\newcommand{\refnacu}{\href{https://arxiv.org/pdf/math/0305056}{Nacu [1]}}
+\newcommand{\refbkmp}{\href{https://arxiv.org/pdf/math/0308284}{Berger et al.\ [2]}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Monotonicity of the Ising heat-bath\\[2pt] spectral gap on bridge edges\par}
+\vspace{6pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small \RecordLine}
+\end{center}
+
+\textbf{Abstract.} Strengthening a single ferromagnetic bond changes both the equilibrium distribution and the spin-update rates. We prove that strengthening a bridge in a finite zero-field graph decreases the spectral gap weakly, and strictly when the positive bonds connect the graph. This orders two arbitrary bond strengths on every weighted tree. For an edge on a cycle we obtain interval superlevel sets. The remaining all-graph conjecture is equivalent to comparing each coupling with its deleted-edge value. The tree result also orders the temperature-dependent relaxation exponent of the free regular tree.
+
+\section{The comparison}
+Let \(G=(V,E)\) be finite and simple, with nonempty vertex set and free spins \(\sigma\in\{-1,1\}^{V}\). The Gibbs law has mass proportional to
+\[
+     \exp\!\left(\sum_{xy\in E}J_{xy}\sigma_x\sigma_y\right).
+\]
+Each vertex rings independently at rate one and resamples its spin from equilibrium conditioned on the other spins. Write \(L\) for the generator and \(\gamma\) for the smallest positive eigenvalue of \(-L\). The slowest relaxation time is \(1/\gamma\).
+
+\textbf{Theorem.} Fix finite nonnegative couplings off one edge \(e\). If deleting \(e\) disconnects its ends, then
+\[
+       \gamma(J_2)\leq\gamma(J_1)\qquad (0\leq J_1\leq J_2).
+\]
+For \(J_1<J_2\) this inequality is strict whenever the graph of positive bonds at \(J_2\) is connected. The weak comparison allows isolated spins, vanishing couplings and disconnected components. It also holds when \(e\) becomes a bridge after fixed zero-strength bonds are discarded.
+
+Every edge of a tree is a bridge. The comparison therefore holds one edge at a time on an inhomogeneous tree, including a branching tree with different couplings on its incident edges.
+
+\newpage
+\section{The equilibrium coordinate and Dirichlet form}
+For the distinguished edge \(uv\), put \(B(\sigma)=\sigma_u\sigma_v\). Under the Hamiltonian with this edge deleted let \(a,b>0\) be the total unnormalized weights for \(B=+1,-1\), respectively. The conditional laws \(\mu_+\) and \(\mu_-\) inside the two sectors are independent of \(J\). Restoring the edge multiplies the weights by \(e^J\) or \(e^{-J}\), giving
+\[
+       \pi_p=p\mu_++(1-p)\mu_-,
+   \qquad p=\frac{ae^J}{ae^J+be^{-J}},\quad 0<p<1.             \tag{1}
+\]
+The map \(J\mapsto p\) is strictly increasing. Allowing all real \(J\) temporarily makes the entire open interval available. Both conditional laws are invariant under global spin reversal.
+
+Take configurations \(x,y\) differing at one site. Writing \(s=\pi_p(x)\), \(t=\pi_p(y)\), their off-diagonal heat-bath rate from \(x\) to \(y\) is \(t/(s+t)\). Counting each unordered configuration pair once yields
+\[
+ \E_p(f)=\sum_{\{x,y\}:\,d(x,y)=1} h(\pi_p(x),\pi_p(y))
+                  [f(x)-f(y)]^2,\qquad h(s,t)=\frac{st}{s+t}. \tag{2}
+\]
+One way to read its dependence on mass is
+\[
+           h(s,t)=\min_{z\in\mathbb R}\{sz^2+t(1-z)^2\}.
+\]
+Every expression in braces is affine in \((s,t)\). Their infimum is concave. Thus \(\E_p(f)\) is concave in \(p\) for every \emph{fixed} observable.
+
+The strict case can be seen before any eigenvalue calculation. Let \(x,y,u,v>0\), \(0<\lambda<1\), and put \(X=\lambda x+(1-\lambda)u\), \(Y=\lambda y+(1-\lambda)v\). Direct multiplication gives the exact Jensen remainder
+\[
+ h(X,Y)-\lambda h(x,y)-(1-\lambda)h(u,v)
+   =\frac{\lambda(1-\lambda)(xv-uy)^2}
+          {(x+y)(u+v)(X+Y)}.                                  \tag{3}
+\]
+It is positive exactly when the mass ratios differ. This two-state identity is among the scalar statements checked in Lean.
+
+\newpage
+\section{The slow mode and a cut symmetry}
+Let \(R\sigma=-\sigma\). An odd function \(f\) satisfies \(f(R\sigma)=-f(\sigma)\). Its equilibrium mean is zero at every \(p\), and its variance is the affine quantity \(N_p(f)=\sum_x\pi_p(x)f(x)^2\). Write \(\go(p)\) for the least value of \(\E_p(f)/N_p(f)\) over nonzero odd functions. For every real \(c\),
+\[
+  \{p:\go(p)\ge c\}
+     =\bigcap_{\substack{f\ne0\\f\ {\rm odd}}}
+           \{p:\E_p(f)-cN_p(f)\ge0\}.                         \tag{4}
+\]
+Each set on the right is an interval by concavity. This proves quasiconcavity of the odd-sector gap, even when the varied coupling is negative.
+
+\textbf{Identification of the gap.} At nonnegative couplings the random-site operator \(P=|V|^{-1}\sum_x K_x\), with \(K_x\) denoting conditional resampling, preserves increasing functions. The lemma of Peres in \refnacu, Lemma 3, gives a nonconstant increasing eigenfunction \(g\) for its second-largest eigenvalue. To see the mechanism, the indicators of principal upper sets span the functions on the configuration cube. Some increasing function has a nonzero projection on this eigenspace. Center it and iterate \(P\), normalizing by the corresponding power of the second eigenvalue. Each \(K_x\) is an orthogonal projection in \(L^2(\pi_p)\), so the spectrum of \(P\) is nonnegative. The limit is a nonzero increasing eigenfunction. If the second eigenvalue is zero, any centered increasing spin serves.
+
+Since \(R\) commutes with \(P\), the function \(f=g-g\circ R\) belongs to the same eigenspace and is odd. Its value at all-plus is positive because a nonconstant increasing \(g\) separates the two extrema. Now \(-L=|V|(I-P)\). Hence \(\gamma(J)=\go(p(J))\) for \(J\ge0\).
+
+\textbf{Bridge reflection.} Delete \(uv\) and flip all spins on the component containing \(u\). This bijection preserves the remaining Hamiltonian, commutes with \(R\), interchanges the two alignment sectors and preserves adjacency of configurations. In (1), \(a=b\). The two odd-sector dynamics at \(p\) and \(1-p\) are conjugate. For \(1/2\le p_1\le p_2<1\), both endpoints of \([1-p_2,p_2]\) attain \(\go(p_2)\). Equation (4) gives \(\go(p_1)\ge\go(p_2)\). This proves the weak comparison without applying ferromagnetic attractiveness to a negative bond.
+
+\begin{center}
+\setlength{\unitlength}{1mm}
+\newcommand{\twoblocks}[1]{%
+ \put(3,14){\line(0,-1){10}}\put(5,15){\line(2,-1){10}}\put(5,3){\line(2,1){10}}%
+ \put(21,9){\color{linkblue}\linethickness{0.7mm}\line(1,0){9}}%
+ \put(36,10){\line(2,1){10}}\put(36,8){\line(2,-1){10}}\put(48,14){\line(0,-1){10}}%
+ \put(3,17){\makebox(0,0){\(#1\)}}\put(3,1){\makebox(0,0){\(#1\)}}%
+ \put(18,9){\makebox(0,0){\(#1\)}}\put(33,9){\makebox(0,0){\(+\)}}%
+ \put(48,17){\makebox(0,0){\(+\)}}\put(48,1){\makebox(0,0){\(+\)}}}
+\begin{picture}(125,20)
+\put(0,0){\twoblocks{+}}\put(55,9){\vector(1,0){12}}\put(74,0){\twoblocks{-}}
+\end{picture}
+\par\small A pair of triangles joined by a bridge. Reversing all three spins on the left changes only the product across the highlighted bond.
+\end{center}
+
+\newpage
+\section{Strictness and the role of connectivity}
+Suppose the positive bonds connect the graph at an interior strength \(J_1>0\). Choose the increasing odd gap eigenfunction \(f\) at this parameter. It changes across a heat-bath fiber at each vertex. Here is a local proof of the property needed for strictness.
+
+If \(f\) were independent of the spin at \(u\), change only this spin from minus to plus. In the eigenvalue equation \(Lf=-\gamma f\), the right side would stay fixed. For a neighbour \(x\) the change on the left would be the change of the plus-update probability at \(x\) times \(f(x+)-f(x-)\), with the other spins fixed. Ferromagnetic increase makes every term nonnegative. For a positive bond \(ux\) the probability change is strictly positive at every configuration. Since their sum vanishes, \(f\) must also be independent of every positive neighbour of \(u\). Repeating along positive edges would force \(f\) to be constant.
+
+Choose a fiber at endpoint \(u\) with a nonzero difference of \(f\). Its configuration masses in (2) have the form \(pA,(1-p)B\), with \(A,B>0\). Along that fiber
+\[
+   \frac{d^2}{dp^2}h\big(pA,(1-p)B\big)
+      =-\frac{2A^2B^2}{[pA+(1-p)B]^3}<0.
+\]
+Thus the fixed-function Dirichlet form of this minimizer is strictly concave. At the endpoints \(1-p_2,p_2\) of the bridge interpolation, \(\E_p(f)-\go(p_2)N_p(f)\ge0\). At the interior \(p_1\) it is strictly positive. Dividing by \(N_{p_1}(f)>0\) gives \(\gamma(J_1)>\gamma(J_2)\). For \(J_1=0<J_2\), first apply weak monotonicity to any intermediate strength and then strict monotonicity from there to \(J_2\).
+
+\textbf{Equality on a disconnected graph.} A dimer with coupling \(J\) has rate-one gap \(1-\tanh J\). For two independent dimers, one fixed at strength 2 and one varied at \(J\), the product gap is
+\[
+             \min\{1-\tanh 2,\;1-\tanh J\}.
+\]
+The fixed dimer controls the slowest mode throughout \(0\le J\le2\). This gives a plateau in the full gap even though the varied dimer slows strictly.
+
+\newpage
+\section{Tree exponent and the remaining all-graph question}
+\textbf{Regular trees.} Consider the finite free rooted \(b\)-ary tree of depth \(n\) at uniform inverse temperature \(\beta\). To compare two temperatures, first increase a single coupling, then repeat over all the tree edges. Each step weakly increases \(\tau_2=1/\gamma\). Therefore
+\[
+     \ell_b(\beta)=
+       \lim_{n\to\infty}\frac{\log\tau_2(n,b,\beta)}{n}
+              \quad\hbox{is nondecreasing in \(\beta\)}.         \tag{5}
+\]
+The existence of the limit is the input from Theorem 1.4(i) of \refbkmp. Here the denominator is tree depth. Taking limits of the finite-volume inequalities answers their Section 6, Problem 2. Equation (5) determines an ordering of exponents and gives no value for the exponent itself.
+
+\textbf{Arbitrary edges.} The alignment interpolation and (4) continue to apply if \(uv\) is on a cycle. For \(0\le J_1<J_2<J_3\) they give
+\[
+           \gamma(J_2)\ge\min\{\gamma(J_1),\gamma(J_3)\}.       \tag{6}
+\]
+When the positive bonds connect the graph at \(J_2\), the strict argument on page 4 applies to the minimizing observable there, so (6) is strict. On a nonbridge the two endpoint values need not coincide under reflection. In particular an initial increase is consistent with (6).
+
+This leaves a specific deletion comparison. For every possible set of fixed ferromagnetic bonds, one would need to show \(\gamma(0)\ge\gamma(J)\) for all \(J\ge0\). Equation (6), used at \(0<s<J\), would then give \(\gamma(s)\ge\gamma(J)\). Conversely, the full monotonicity conjecture implies this deletion comparison directly.
+
+\textbf{Prior bridge result.} In \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/34}{Physics Commons Issue \#34}, Mike N.\ bounded the gap after two components are joined by their initially absent bridge, with a quantitative deficit under the stated hypotheses. The fixed version of \href{https://github.com/mnewlin/physics-commons-pc651/blob/c7273826c8d430420bfa74aa0960ad791a6cef6f/PROOFS.md}{Theorem 3} compares with \(J=0\). The present result orders the actual gaps at two arbitrary positive strengths. The earlier uniform-star theorem changes all couplings simultaneously; its heterogeneous-star comparison uses alternating block updates.
+
+\newpage
+\section{Checks, formal scope and sources}
+Full diagonalization and restriction to the odd sector give the following rate-one gaps at the endpoints of 19 sampled strengths per graph.
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule Varied edge & \(\gamma(0)\) & \(\gamma(2.25)\)\\\midrule
+Bridge in a branching tree & 0.199500978 & 0.019271531\\
+Bridge joining two cycles & 0.095324601 & 0.015930913\\
+Edge on a cycle & 0.185077188 & 0.012598583\\\bottomrule
+\end{tabular}
+\end{center}
+The separate enumeration built the generator from local conditional fields. Across 49 graphs, 450 coupling sweeps and 8,550 spectra it included 110 bridge sweeps. The largest numerical residual across the comparisons was \(2.75\times10^{-15}\). On a triangle with other bonds \(0.8,0.9\), the odd gaps at \(J=-0.7,+0.7\) were \(0.44905509,0.07822153\), respectively. The missing reflection symmetry on a nonbridge is visible even in this small system.
+
+The scoped file \texttt{BridgeCore.lean} typechecks five scalar lemmas in Lean 4.35.0 with the official mathlib revision. They cover (3), concavity with strict inequality for nonproportional mass pairs, and the weak and strict interval-order statements. The full conjecture remains open. The bridge theorem is proved analytically here. In the local official comparator run the result was \texttt{valid=false} because the general \texttt{Solution.lean} was absent. \SourceLine
+
+\textbf{References}
+
+{\small
+[1] \c S. Nacu, \href{https://arxiv.org/pdf/math/0305056}{Glauber Dynamics on the Cycle Is Monotone}, \emph{Probab.\ Theory Relat.\ Fields} 127 (2003), 177--185. Theorem 1 treats cycles and Lemma 3 gives the increasing eigenfunction on finite graphs.
+
+[2] N. Berger, C. Kenyon, E. Mossel and Y. Peres, \href{https://arxiv.org/pdf/math/0308284}{Glauber Dynamics on Trees and Hyperbolic Graphs}, \emph{Probab.\ Theory Relat.\ Fields} 131 (2005), 311--340. Theorem 1.4(i) and Section 6, Problem 2.
+
+[3] V. Kargin, \href{https://doi.org/10.1016/j.spl.2011.03.001}{Relaxation time is monotone in temperature in the mean-field Ising model} (2011). T. Shirai, \href{https://doi.org/10.3792/pjaa.86.33}{A remark on monotonicity for the Glauber dynamics on finite graphs} (2010), on fixed-time spin expectations.
+
+The manuscript and data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. OpenAI Codex assisted with derivation, source checks, programming, drafting and adversarial review.}
+\end{document}
