@@ -1,0 +1,12 @@
+{
+  "event": "submitted",
+  "problem": "PC-268",
+  "edition": "regularized-negativity",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4#issuecomment-7383574966",
+  "submitted_at": "2026-12-03T15:41:39Z",
+  "materials_commit": "32f5ca5f4a5c26c9dc13baac4b2d6fcfa0d919f5",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/32f5ca5f4a5c26c9dc13baac4b2d6fcfa0d919f5/OpenRSI-Physics/physics-commons-pc268/regularized-negativity",
+  "primary_pdf_sha256": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394"
+}

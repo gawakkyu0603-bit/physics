@@ -1,0 +1,7 @@
+{
+  "random_complex_full_rank_states": 96,
+  "random_measurement_test_directions": 388,
+  "max_quadrature_difference": 6.639732002106175e-16,
+  "max_optimum_value_difference": 4.2327252813834093e-16,
+  "explicit_full_rank_example": true
+}

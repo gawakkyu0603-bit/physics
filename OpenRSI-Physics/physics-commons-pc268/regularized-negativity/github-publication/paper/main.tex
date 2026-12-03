@@ -1,0 +1,174 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,geometry,xcolor,fancyhdr}
+\usepackage[hidelinks,pdfencoding=auto]{hyperref}
+\geometry{a4paper,inner=23mm,outer=23mm,top=23mm,bottom=22mm}
+\definecolor{ink}{HTML}{154F60}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{ink}{OpenRSI-Physics PC-268 \(\cdot\) Analytical supplement}}\rhead{\small Yohtaro Soga}\cfoot{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\partpage}[2]{\clearpage\pdfbookmark[0]{#1}{page#2}{\Large\bfseries\color{ink}#1\par}\smallskip}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ket}[1]{|#1\rangle}\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\op}[1]{\ket{#1}\bra{#1}}\newcommand{\hbin}{h_2}
+\newcommand{\openfile}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/32f5ca5f4a5c26c9dc13baac4b2d6fcfa0d919f5/OpenRSI-Physics/physics-commons-pc268/regularized-negativity/#1}{#2}}
+\hypersetup{pdftitle={Relative entropy at fixed two-qubit negativity under regularization and measurement},pdfauthor={Yohtaro Soga}}
+\begin{document}
+\pdfbookmark[0]{Relative entropy at fixed negativity}{page1}
+{\LARGE\bfseries\color{ink} Relative entropy at fixed two-qubit negativity under regularization and measurement\par}
+\smallskip Yohtaro Soga \hfill Independent researcher\par
+Submitted to OpenRSI-Physics on 2026-12-03 15:41:39 UTC. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/4\#issuecomment-7383574966}{Supplement on Issue 4} \(\cdot\) \href{https://github.com/gawakkyu0603-bit/physics/tree/32f5ca5f4a5c26c9dc13baac4b2d6fcfa0d919f5/OpenRSI-Physics/physics-commons-pc268/regularized-negativity}{Filed originals}\par
+
+Knowing one entanglement measure rarely determines another for a mixed state. In PC-268 the measured input is the negativity of two qubits; the target is their relative entropy of entanglement. The original submission identified the sharp lower envelope for one pair. This supplement asks whether a comparison state shared across many copies can take a state down to that envelope, and how much an unrestricted measurement on just one copy can see.
+
+Write \(\Gamma\) for partial transposition on Bob's laboratory, \(\nu(\rho)=(\|\rho^\Gamma\|_1-1)/2\), and
+\[
+F=\tfrac12+\nu,\qquad f(\nu)=1-\hbin(F),\qquad
+\hbin(x)=-x\log_2x-(1-x)\log_2(1-x).
+\]
+For bases in the support of a positive comparison operator, use the ordinary trace formula \(D_2(\rho\|\tau)=\Tr\rho(\log_2\rho-\log_2\tau)\). It is infinite when the reference misses occupied support. Minimization over \(\tau\ge0\) with \(\|\tau^\Gamma\|_1\le1\) gives \(R\), the Rains relative entropy. Restricting to normalized PPT or separable references gives \(E_{\rm PPT}\) or \(E_R\). Regularization takes \(\lim_{k\to\infty}E(\rho^{\otimes k})/k\).
+
+\textbf{Results.} For arbitrarily correlated pairs with marginal negativities \(\nu_i\), the sharp joint lower bound for all three measures and their regularizations is \(\sum_i f(\nu_i)\). For strictly interior \(\nu_i\), a supported PPT reference describes every finite Rains or PPT equality state (p.~3). For an individual pair of positive negativity repeated independently, regularized equality holds exactly for states locally equivalent to Bell-diagonal states (pp.~4--5). With one copy and arbitrary POVMs the complete equality class is larger: the negative eigenvector of \(\rho^\Gamma\) must be maximally entangled (p.~6). A full-rank example separates the tests (p.~7).
+
+The \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/4\#issuecomment-7379776037}{maintainer's AI-checked acceptance} applies to the original single-copy lower bound. The upper-envelope contribution is recorded separately in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/21}{Issue 21}. This supplement concerns lower bounds.
+
+\partpage{A bound from disjoint marginals}{2}
+Let \(\Omega\) act on \(m\) qubit pairs across the cut \(A_1\cdots A_m:B_1\cdots B_m\). For a non-PPT marginal \(\rho_i\), let \(v_i\) be a unit negative eigenvector of \(\rho_i^\Gamma\). There is exactly one negative eigenvalue, since a two-dimensional subspace of two qubits contains a product vector and every product expectation is nonnegative. Put \(W_i=(\op{v_i})^\Gamma\), so \(\Tr\rho_iW_i=-\nu_i\). Set \(t_i=0\) at zero negativity.
+
+Measure the commuting witnesses and tilt the measured law of \(\tau\) by \(X=\bigotimes_i e^{-t_iW_i}\), \(t_i\ge0\). Positivity of classical divergence, data processing, and trace duality after transposition yield
+\[
+(\ln2)D_2(\Omega\|\tau)\ \ge\ \sum_i t_i\nu_i-\ln\Tr\tau X
+\ \ge\ \sum_i\bigl[t_i\nu_i-\ln\|(e^{-t_i W_i})^\Gamma\|_\infty\bigr].
+\]
+These steps allow subnormalized references and correlations between the outcomes.
+
+In Schmidt coordinates \(v=\sqrt p\ket{00}+\sqrt q\ket{11}\), \(p+q=1\), let \(z=p-q,\ h=2\sqrt{pq},\ s=t/2,\ c=\cosh s\). The transposed exponential has two singleton eigenvalues \(\cosh(sh)\); its remaining block is
+\[
+M=\begin{pmatrix} A&-\sinh(sh)\\-\sinh(sh)&B\end{pmatrix},
+\qquad A=e^{-s(1+z)},\quad B=e^{-s(1-z)} .
+\]
+The trace is positive, so the eigenvalue with largest absolute value is the upper one. The diagonal of \(cI-M\) is nonnegative. Using \(z^2+h^2=1\) gives \(\cosh(2s)-\cosh(2sh)\ge\cosh(2sz)-1\) termwise. Therefore
+\[
+\det(cI-M)=\tfrac12[\cosh(2s)-\cosh(2sh)]-(1+e^{-2s})(\cosh(sz)-1)
+\ \ge\ (\cosh(sz)-1)(\cosh(sz)-e^{-2s}).
+\]
+The norm is at most \(\cosh(t/2)\), strictly less for \(t>0\) and \(p\ne q\). Optimizing gives \(t=\ln[(1+2\nu)/(1-2\nu)]\), with the endpoint obtained by a limit. The resulting sum in bits is \(\sum_i f(\nu_i)\). Products of rank-two Bell-diagonal states with weights \(1/2\pm\nu_i\) attain equality against equal mixtures of those two Bell states. The same comparison works on every tensor power.
+
+For separable references the one-site product support can replace the norm in the bound. A local phase makes the exponential entrywise nonnegative. Cauchy--Schwarz on the other positive factors then proves multiplicativity even for entanglement internal to each laboratory. The exact Schmidt-dependent expression and an alternative proof from prior support theorems are in the \openfile{proof.md}{marginal proof} and \openfile{literature.md}{literature comparison}.
+
+\partpage{All finite equality states}{3}
+Assume \(0<\nu_i<1/2\). At equality the strict single-site bound forces each \(v_i\) to be maximally entangled. In appropriate local frames \(v_i=\Phi^+=(\ket{00}+\ket{11})/\sqrt2\), \(P_i\) is the singlet projector, and \(W_i=I/2-P_i\). Write
+\[
+F_i=\tfrac12+\nu_i,\quad r_i=F_i/(1-F_i),\quad
+T=\bigotimes_i[I+(r_i-1)P_i],\quad Z=\prod_i(1+r_i)/2 .
+\]
+\textbf{Classification.} Choose any normalized PPT state \(\tau\) satisfying
+\[
+\supp\tau^\Gamma\subseteq\bigotimes_i v_i^\perp,\qquad [\tau,T]=0.
+\]
+Then \(\Omega=\tau T/Z\) has exactly the given marginal negativities and attains the sharp Rains and PPT bounds. This construction gives every minimizer. The separable-reference case has the same description with a separable \(\tau\).
+
+\textbf{Necessity.} Compactness gives an optimizing Rains reference. Equality requires \(\Tr\tau T=Z=\|T^\Gamma\|_\infty\). Each transposed local factor has eigenvalues \((1+r_i)/2\) on \(v_i^\perp\) and \((3-r_i)/2\) on \(v_i\); only the first has maximal modulus. Hölder saturation forces \(\tau^\Gamma\) positive, trace one and supported on the stated tensor space.
+
+For every subset \(J\), \(\Tr\tau\prod_{j\in J}P_j=2^{-|J|}\). Thus measuring all \(P_i\) gives a uniform law on the success bits \(x\). The optimal tilted law on \(\Omega\) has relative density \(T_x/Z\), where \(T_x\) is the corresponding eigenvalue. Equality in data processing gives the Petz recovery formula \(\Omega=\sqrt\tau T\sqrt\tau/Z\), including for singular \(\tau\) because the classical reference has full support. The measured \(T\)-moment then yields
+\[
+0=\Tr\tau T^2-\Tr\sqrt\tau T\sqrt\tau T
+  =\tfrac12\|[\sqrt\tau,T]\|_2^2 .
+\]
+\textbf{Sufficiency.} For the commuting tilt the measured joint law factors with success probabilities \(F_i\), and the trace divergence is exactly \(\sum_i f(\nu_i)\). The fidelity witness ensures the true marginal negativities are at least the designated values. Applying the marginal bound to those actual values forces equality at every site. Commutation with \(\log T=\sum_i(\ln r_i)P_i\) implies \([\Omega_i,P_i]=0\) by partial trace. Swap invariance gives equal local Bloch vectors; the negative-vector eigenvalue equation gives opposite vectors. Hence both vanish. The argument applies even when the eigenvalues of \(T\) repeat. \openfile{finite-equality.md}{Complete finite proof.}
+
+\partpage{The two-copy variational derivative}{4}
+For a repeated single-pair input the nonmaximal Schmidt case already gives a fixed gap per copy (p.~2). In the remaining case put \(v=\Phi^+\) and \(P=\op{s}\), \(s=(\ket{01}-\ket{10})/\sqrt2\). Then \(W=I/2-P\) and \(\Tr\rho P=F=1/2+\nu\). The \(\rho^\Gamma v=-\nu v\) equation in Pauli coordinates gives \(\mathbf b=-\mathbf a\) for the local Bloch vectors and \(C=C^t\) for the real correlation matrix. If \(\mathbf a=0\), local proper rotations diagonalize \(C\), giving a Bell-diagonal state.
+
+Otherwise rotate both axes to align \(\mathbf a\) with \(z\), then average over simultaneous \(z\) rotations. This local-unitary mixture preserves the negativity and contracts each relative-entropy measure. Its output has real matrix
+\[
+\rho_0=\begin{pmatrix}a&0&0&0\\0&b&-j&0\\0&-j&c&0\\0&0&0&a\end{pmatrix},
+\quad j=a+\nu,\quad b+c=1-2a,\quad d=(b-c)/2=|\mathbf a|/2>0 .
+\]
+For \(r=F/(1-F)>1\) take \(T=I+(r-1)P\), \(Y_0=T\otimes T\), \(\rho_2=\rho_0\otimes\rho_0\). Every positive two-copy test \(Y\) satisfies
+\[
+2(\ln2)R^\infty(\rho_0)\ \ge\ 
+\Phi(Y)=\Tr\rho_2\log Y-\log\|Y^\Gamma\|_\infty .
+\]
+Measuring \(Y\) proves the estimate for a two-copy block. The tensor product of this same test over independent blocks multiplies the moment bound, so the per-copy bound persists at the regularized limit.
+
+Put \(t_0=(\ket{01}+\ket{10})/\sqrt2\), \(u=(\ket{00}-\ket{11})/\sqrt2\), \(K=\ket{s}\bra{t_0}\), and \(G=\ket{uu}\bra{vv}+\ket{vv}\bra{uu}\). The cross-block part of \(\rho_0\) is \(d(K+K^\dagger)\). The Fr\'echet derivative \(H=D\log_T[\rho_0]\) obeys \(H^\Gamma v=0\); also \(K^\Gamma v=u/2\) and \((K^\dagger)^\Gamma v=-u/2\). Only terms off diagonal on \emph{both} factors survive in the comparison with \(H\otimes H\). For \(K\otimes K\) and its adjoint the divided difference is \(2\ln r/(r^2-1)\) between \(r^2,1\). For opposite orientations it is \(1/r\) at the repeated eigenvalue \(r\). Consequently
+\[
+\left.\frac{d}{d\epsilon}\Tr\rho_2\log(Y_0-\epsilon G^\Gamma)\right|_0
+=L=d^2\left(\frac1r-\frac{2\ln r}{r^2-1}\right)>0 ,
+\]
+since \(\sinh(\ln r)>\ln r\). The comparison with the norm term is essential.
+
+\partpage{A strict gain that survives regularization}{5}
+Let \(c_0=(r+1)/2,\ q_0=(3-r)/2\). The top absolute eigenvalue of \(Y_0^\Gamma\) is \(A=c_0^2\). The perturbation couples \(\ket{uu}\), with eigenvalue \(A\), only to \(\ket{vv}\), with eigenvalue \(B=q_0^2\). Their gap is \(\Delta=A-B=2(r-1)>0\). With \(Y=Y_0-\epsilon G^\Gamma\), elementary diagonalization gives
+\[
+\|Y^\Gamma\|_\infty
+=A+\tfrac12\!\left(\sqrt{\Delta^2+4\epsilon^2}-\Delta\right)
+\le A+\epsilon^2/\Delta .
+\]
+All other eigenvalues retain their original values and the changed block has positive trace. Hence the logarithmic cost in the norm is at most \(\epsilon^2/(\Delta A)\), even for \(q_0\le0\).
+
+Partial transposition preserves the Hilbert--Schmidt norm, so \(\|G^\Gamma\|_\infty\le\sqrt2\). For \(|\epsilon|\le1/(2\sqrt2)\) we have \(Y\ge I/2\). Twice differentiating the integral formula for the log bounds the second derivative in norm by
+\[
+2\|G^\Gamma\|_\infty^2\int_0^\infty(1/2+s)^{-3}ds\le8.
+\]
+Its Taylor remainder in the trace expectation costs at most \(4\epsilon^2\). At zero, \(\Phi(Y_0)=2(\ln2)f(\nu)\). Thus
+\[
+\Phi(Y)-\Phi(Y_0)\ge L\epsilon-K_0\epsilon^2,\qquad
+K_0=4+\frac1{\Delta A}.
+\]
+The choice \(\epsilon=L/(2K_0)\le1/32\) yields
+\[
+\boxed{\displaystyle R^\infty(\rho)-f(\nu)\ \ge\
+\frac{L^2}{8 K_0\ln 2}>0.}
+\]
+This explicit bound is for the branch with maximally entangled negative eigenvector and nonzero polarization. For unequal Schmidt weights the strict single-site spectral bound supplies the gap.
+
+Bell-diagonal states with largest weight \(F\) admit a commuting separable comparison with weight \(1/2\) at the largest component and weights proportional to the other original probabilities. It attains \(f(\nu)\) at every power. Thus the only regularized minima for each of the three measures at \(0<\nu<1/2\) have both marginals maximally mixed. At \(\nu=0\) every two-qubit state in that level set is separable; at \(\nu=1/2\) only Bell states up to local unitaries occur.
+
+For a correlated input that attains its regularized marginal sum, this test on two copies of any one reduction forces that reduction to be locally Bell-diagonal. The classification proved on pp.~4--5 concerns an individual repeated pair. \openfile{regularized-equality.md}{Detailed derivative and remainder.}
+
+\partpage{Optimizing all one-copy measurements}{6}
+Write \(D_M\) for the supremum of the classical relative entropy over every one-copy POVM on both qubits. Minimizing \(D_M\) over the same reference sets gives one-copy measured analogues of \(R,E_{\rm PPT},E_R\). For \(0<\nu<1/2\) each equals \(f(\nu)\) \emph{exactly when} the negative eigenvector of \(\rho^\Gamma\) is maximally entangled. This known state class also satisfies \(2\nu=\) concurrence. The single-site spectral measurement on p.~2 proves necessity.
+
+For sufficiency, choose the same canonical frame, with \(S=I-2P\) the swap and \(Q=I-P\). Set
+\[
+Z=(1+r)/2,\qquad X=(Q+rP)/Z,\qquad \chi=\ln r/(r-1).
+\]
+A separable optimal reference is
+\[
+\tau=D\log_X[\rho]=Z\bigl(Q\rho Q+(F/r)P+\chi(P\rho Q+Q\rho P)\bigr).
+\]
+The derivative is a positive map by its integral of resolvent sandwiches. Its trace is \(Z(1-F+F/r)=1\). Row vectorization gives \(Y^\Gamma v=\mathrm{vec}(\Tr_B(YS))/\sqrt2\). Inserting \(Y=\rho\) yields \(\Tr_B(\rho S)=-\nu I\). Its Hermitian and anti-Hermitian parts give
+\[
+\Tr_B(Q\rho Q)=\tfrac{1-F}{2}I,\qquad
+\Tr_B(P\rho Q-Q\rho P)=0 .
+\]
+Since \(F/r=1-F\), substitution shows \(\tau^\Gamma v=0\). A further negative eigenvector would span with \(v\) a two-dimensional complex subspace containing a product vector. That vector would have a nonzero component along the negative eigenvector, as \(v\) is maximally entangled. Its negative expectation contradicts positivity of \(\tau\) on partially conjugated product vectors. Hence \(\tau\) is PPT and separable.
+
+In nats the variational formula over every measurement is
+\[
+D_M^{\rm nat}(\rho\|\tau)=\sup_{Y>0}
+\bigl\{\Tr\rho\log Y+1-\Tr\tau Y\bigr\}.
+\]
+The concave objective has derivative zero at \(X\) by the definition of \(\tau\). Its value there is \(F\ln(2F)+(1-F)\ln(2-2F)=(\ln2)f(\nu)\). The positive definiteness required for the logarithmic test operator holds even for singular \(\rho,\tau\). This completes the measured classification. \openfile{measured-equality.md}{Full proof and example.}
+
+\partpage{A full-rank example, sources and reproduction}{7}
+Take \(\rho\) with diagonal \((1/8,13/32,11/32,1/8)\) and only off-diagonal entries \(\rho_{01,10}=\rho_{10,01}=-1/4\). It is positive definite, has \(\nu=1/8\), \(r=5/3\), and opposite nonzero local polarizations. In the basis \((s,t_0,00,11)\), the measured reference from p.~6 is
+\[
+\tau=\begin{pmatrix}
+1/2&\ln(5/3)/16&0&0\\ \ln(5/3)/16&1/6&0&0\\
+0&0&1/6&0\\0&0&0&1/6
+\end{pmatrix}.
+\]
+The optimized one-copy value is exactly \(1-\hbin(5/8)\). The p.~5 estimate gives a strict two-copy improvement on the same input. It is the use of a joint two-copy test that permits the improvement here.
+
+\textbf{Prior work and scope.} The Bell-diagonal curve appears in the \href{https://arxiv.org/abs/quant-ph/0409153}{Miranowicz--Grudka comparison} and in the \href{https://arxiv.org/abs/quant-ph/0409009}{fixed-negativity problem}. The accepted single-pair proof precedes this supplement. The value inequality can also be assembled from the qubit majorant of \href{https://arxiv.org/abs/quant-ph/0303007}{Verstraete and Verschelde}, the Rains support dual of \href{https://arxiv.org/abs/2502.15659}{Fang, H.~Fawzi and O.~Fawzi}, and the measured variational formula of \href{https://arxiv.org/abs/1512.02615}{Berta, Fawzi and Tomamichel}. Related tensor and Bell-diagonal attainability results are given by \href{https://arxiv.org/abs/1002.2511}{Zhu, Chen and Hayashi} and \href{https://arxiv.org/abs/2211.12804}{Rubboli and Tomamichel}. The concurrence equivalence is \href{https://doi.org/10.1088/0305-4470/34/47/329}{Verstraete et al., Theorem 2}. The finite equality proof uses \href{https://arxiv.org/abs/quant-ph/0209053}{Petz recovery}. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/83}{Issue 83} treats a different boundary expansion. A general state-by-state formula and the intermediate upper envelope remain open.
+
+\textbf{Proof and calculation archive.} The reproducibility folder contains the four detailed manuscripts, the original independent review, literature comparison, research log, four checks and their outputs. Execute from \texttt{filed-sources/} with Python 3 and NumPy:
+{\small\begin{verbatim}
+python -B stress.py                 python -B strictness.py
+python -B rotated_two_copy.py       python -B verify_measured_equality.py
+\end{verbatim}}
+The two columns list four separate commands. Floating-point rounding may change final printed digits. \openfile{README.md}{Source index} \(\cdot\) \openfile{literature.md}{full bibliography and priority scope} \(\cdot\) \openfile{independent-review.md}{independent review}. OpenAI Codex assisted with derivation, adversarial review and numerical verification. Text and original output data are CC BY 4.0. Code is Apache-2.0.
+\end{document}

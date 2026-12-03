@@ -1,0 +1,9 @@
+# Research and verification log
+
+4 December 2026 JST. The starting point was the spectral witness from the accepted lower-envelope submission and the distinct upper-envelope result. The public PC-268 issue list also contained a third-party near-boundary expansion, which is cited in the paper. The initial many-pair question allowed arbitrary correlations across the designated pairs and arbitrary entanglement inside either side of the laboratory bipartition.
+
+After deriving a multiplicative separable support and an explicit Rains-witness norm estimate, the team compared the value proof with the earlier teleportation and Rains-support dualities. The affirmative statement was then narrowed to the precise marginal aggregate and its attaining cases. Analysis of a positive tilt and its measurement gave the finite correlated equality condition. The first off-diagonal single-copy test loses the distinction between polarized and unpolarized inputs in the maximally entangled negative-vector branch. A two-copy perturbation supplies a positive linear gain where the norm penalty starts at second order. The measured comparison was separately solved on that branch using an explicit separable optimizer.
+
+Deterministic seeded matrix tests evaluate 13,064 spectral parameter points, 5,000 comparisons of each of two grouped reference types, and 600 correlated inputs. Four two-copy examples compare full matrix divided differences and actual finite perturbations with the analytical constants. Separate rotated-frame and measured-optimizer checks stress local complex bases and the Fréchet derivative. Code, numeric outputs and their mathematical limits are listed in the [README](README.md).
+
+The supplement reports analytical results and internal independent checks. The previous acceptance belongs to the [one-copy result in Issue #4](https://github.com/OpenRSI-Foundation/physics-commons/issues/4#issuecomment-7379776037).

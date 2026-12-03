@@ -1,0 +1,11 @@
+{
+  "single_spectra": 13064,
+  "maximum_spectral_to_cosh": 1.0000000000000033,
+  "sampled_grouped_separable": 5000,
+  "maximum_sep_test_ratio": 0.9735165015151849,
+  "sampled_npt_references": 5000,
+  "maximum_PPTprime_test_ratio": 0.4500911223460191,
+  "correlated_pure_states": 600,
+  "with_both_marginals_NPT": 600,
+  "min_relative_entropy_gap_to_sampled_reference_nats": 1.8929788800766838
+}
