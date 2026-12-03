@@ -1,0 +1,12 @@
+PC-322 finite proof verifier, Python 3.14.7, 3 December 2026
+python -B check_result.py
+Exactly zero one-outsider and 24 two-outsider candidates; one signed-permutation orbit.
+irreducible-33.json 51 rays 145 edges 27 triads 153 checked colorings 142993 hitting subproblems
+pair-30.json 51 rays 145 edges 27 triads 129 checked colorings 94290 hitting subproblems
+34 distinct rays, 80 orthogonal pairs, 19 triples, 34 successful deletion colorings.
+Squared overlap 1/14 rules out every common orthogonal or unitary embedding in the height-two pool.
+
+Unmodified PC-322 V2 task-specific checker, isolated Linux wrapper, SymPy 1.12
+{"valid": true, "level": "A", "milestone": "L1", "score": 34, "objective": 34, "improves_record": false, "message": "Verified 3D real Kochen-Specker ray set with 34 distinct rays (80 orthogonal pairs, 19 orthogonal triples); record is 31 (improves_record=False)."}
+Harbor wrapper:
+{"reward": 34.0, "valid": 1, "milestone": "L1", "score": 34.0}

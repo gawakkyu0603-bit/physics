@@ -1,0 +1,126 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,geometry,booktabs,microtype,xcolor}
+\geometry{left=25mm,right=25mm,top=22mm,bottom=22mm}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={The smallest critical Kochen-Specker set two rays outside the Conway-Kochen alphabet},pdfauthor={Yohtaro Soga}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ray}[1]{\langle #1\rangle}
+\newcommand{\filelink}[2]{\href{https://github.com/gawakkyu0603-bit/physics/blob/\MaterialsCommit/OpenRSI-Physics/physics-commons-pc322/#1}{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The smallest critical Kochen--Specker set two rays outside the Conway--Kochen alphabet\par}
+\vspace{5pt}{\large Yohtaro Soga}\par Independent researcher\par{\small\RecordLine}
+\end{center}
+
+\textbf{Abstract.} We determine how many rays a vertex-critical three-dimensional Kochen--Specker configuration needs when exactly two directions fall outside the 49-ray integer pool of coordinate height two. The sharp minimum is 34, even after optimizing the common frame. The two outside rays in a critical set must form one of 24 pairs, all equivalent under signed coordinate permutations. Explicit colorings certify the lower bound on the resulting 51-ray host. Integer coordinates attain it.
+
+\section{Which configurations are being minimized?}
+A ray is a one-dimensional subspace. For finite \(S\subset\mathbb{RP}^2\), a coloring assigns \(c:S\to\{0,1\}\) such that
+\[
+ c(u)+c(v)\le1\quad(u\perp v),\qquad
+ c(u)+c(v)+c(w)=1\quad(u,v,w\text{ pairwise orthogonal}).
+\]
+\(S\) is a Kochen--Specker (KS) set if it admits no coloring. It is vertex-critical if deleting any one ray makes it colorable. Let
+\[
+ P=\{\ray v: v\in\Z^3\setminus\{0\},\ \max_i |v_i|\le2\},\qquad
+ \delta(S)=\min_{U\in O(3)}|S\setminus UP|.
+\]
+The 49-element pool contains the classic 31-ray Conway--Kochen construction.
+
+\textbf{Theorem.} No vertex-critical set has exactly one ray outside \(P\). For critical sets with exactly two outside rays, the least cardinality is 34. The same sharp minimum holds among critical sets with \(\delta(S)=2\). Every KS set of at most 30 rays must have at least three rays outside every rotated copy of \(P\). The unrestricted real minimum is between 25 and 31.
+
+\newpage
+\section{An exterior ray is forced by two internal neighbors}
+Take a vertex-critical set \(S\) and one of its rays \(x\). For the deletion \(S\setminus\{x\}\), at least one coloring exists. Suppose \(x\) belongs to no complete orthogonal triple. Assigning \(c(x)=0\) then preserves every incident pair inequality. It gives a coloring of \(S\), contradicting criticality.
+
+Now suppose \(x\) has exactly two orthogonal neighbors. The complete-triple property implies that these neighbors \(v,w\) are perpendicular to each other. The pair constraint gives \(c(v)+c(w)\le1\) in the coloring of the deletion. Set
+\[
+ c(x)=1-c(v)-c(w).
+\]
+This restores the unique complete triple containing \(x\) and respects both its incident edges. Again this would color all of \(S\). Degrees zero and one cannot support a complete triple. Thus every vertex of a critical set has degree at least three and belongs to a complete triple.
+
+With at most two exterior rays, an exterior ray can have at most one other exterior neighbor. It must be orthogonal to two distinct internal rays \(p,q\in P\). Since their representatives are independent in three dimensions, their common perpendicular is the ray with representative \(p\times q\). This reduces a continuum of potential directions to a finite geometric list:
+\[
+ C=\{\ray{p\times q}:p,q\in P,\ p\ne q\}\setminus P .
+\]
+Here \(p,q\) in a cross product denote any nonzero representatives. The list obtained is independent of their scaling. Integer representatives permit exact computation. Divide all three entries of each cross product by their common gcd, then choose the sign giving a positive first nonzero entry.
+
+\textbf{Complex rays.} For the Hermitian inner product on \(\CC^3\), two independent real internal representatives give a two-equation system with real coefficients. Its complex kernel is the complex span of the same real cross product. Therefore the geometric reduction also applies to \emph{vertex-critical sets with at most two outsiders} in complex projective space. Noncritical configurations may have arbitrary additional nonreal rays. The registered PC-322 construction checker uses real rays.
+
+\newpage
+\section{The single orbit of exterior pairs}
+For \(u\in C\), write \(N_u=\{p\in P:p\perp u\}\) and let \(T_u\) assert that \(N_u\) contains an orthogonal pair. A lone outsider must satisfy \(\lvert N_u\rvert\ge3\) and \(T_u\). The exact list has 300 exterior candidates and no candidate meeting both tests.
+
+For two distinct candidates \(u,v\in C\), put \(e=1\) if \(u\perp v\) and \(e=0\) otherwise. The necessary tests for each \(w\in\{u,v\}\) are
+\[
+ |N_w|+e\ge3,\qquad T_w\ \text{or}\
+       \big(e=1\ \text{and}\ N_u\cap N_v\ne\varnothing\big).
+\]
+Indeed, a complete triple through \(w\) has either two internal rays or one internal ray and the other outsider. These tests use the entire host \(P\) and therefore retain all pairs that could pass for any subset of the host.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}\toprule
+Finite search or certificate object & Count\\\midrule
+Internal projective rays after primitive reduction & 49\\
+Exterior candidates forced by two internal rays & 300\\
+Unordered exterior pairs examined & 44,850\\
+Pairs surviving both tests at both vertices & 24\\
+Orbits under signed coordinate permutations & 1\\
+Orthogonal pairs / triples in the resulting host & 145 / 27\\
+\bottomrule\end{tabular}
+\end{center}
+A representative pair and its associated host are
+\[
+ a=(1,-3,-2),\qquad b=(4,2,-1),\qquad Q=P\cup\{\ray a,\ray b\}.
+\]
+The projective directions of \(a,b\) are distinct and orthogonal. Signed coordinate permutations preserve \(P\) and all its orthogonalities. Enumerating their action and testing equality with the set of 24 surviving pairs proves exhaustiveness of this single host.
+
+A separate reviewer rebuilt \(C\) by scanning all primitive integer directions with maximum entry from three to eight. The upper limit follows from the \(2\times2\) minors in a cross product of two vectors of height at most two. This alternative enumeration gave the same candidates and orbit. \filelink{check_result.py}{Geometric checker} and \filelink{independent-review.md}{independent audit}.
+
+\newpage
+\section{Coloring certificates for two cardinality bounds}
+One certificate row gives a set \(D\subset Q\) of omitted directions and the set \(I\) of directions assigned one in a coloring of \(Q\setminus D\). Check directly from the coordinates that \(I\) contains no orthogonal pair and meets every complete triple in \(Q\setminus D\) exactly once. This coloring restricts to every subset of \(Q\setminus D\). Thus every uncolorable \(S\subseteq Q\) meets \(D\).
+
+\textbf{The conditional certificate.} If both exterior rays are indispensable, the internal portion of \(S\) is colorable. There are 153 verified rows. First select both outsiders; omit cuts \(D\) already hit. With budget 31 internal picks remaining, branch on one unhit cut at a time, making one branch per possible member picked from the cut. Each solution hits the chosen cut, so these branches cover it. When all cuts are hit, test whether the selected portion inside \(P\) is colorable. If it is already uncolorable, every larger selected portion is uncolorable as well.
+
+The pair clauses for testing this last condition are \(\neg u\lor\neg v\), and the triple clauses are \(u\lor v\lor w\), all for retained rays. A branching search on a shortest remaining clause decides the finite formula. The supplied program certifies that no admissible hit fits the budget. Its recursion visits 142,993 cached hitting subproblems. This excludes all critical configurations of 33 rays or fewer with both outsiders. \filelink{irreducible-33.json}{153 colorings}.
+
+\textbf{The unconditional certificate.} A second family of 129 verified rows rules out every hitting set of size at most 30, with no forced rays and no extra colorability requirement. It takes 94,290 cached subproblems. Now take a vertex-critical subset of any hypothetical KS set of size at most 30 having at most two outsiders. The subset is either internal to \(P\) or lies in a symmetry image of \(Q\). The one-outsider case was eliminated on page 3. The unconditional certificate rules out both remaining cases. \filelink{pair-30.json}{129 colorings}.
+
+The search used a SAT optimizer to generate the cuts. The final check requires only the explicit cuts, the coordinate-derived orthogonality constraints and the Python standard library. The reviewer separately checked the same cuts by a CaDiCaL encoding using sequential counters.
+
+\newpage
+\section{A critical witness and a frame invariant}
+Take the 34 primitive integer representatives below. Each column is read top to bottom. Signed multiples represent the same ray.
+\input{witness-table}
+
+Their exact graph has 80 orthogonal pairs and 19 complete orthogonal triples. The coloring clauses have no solution, whereas each of the 34 single-ray deletions admits a coloring. The final two directions are \(a\) and \(b\). Thus all rays are essential and the 34-ray lower bound with two outsiders is attained. \filelink{rays.json}{Machine-readable witness}.
+
+Could a different frame move all 34 directions back into \(P\)? For any pair of directions their normalized squared overlap is invariant:
+\[
+ J(u,v)=\frac{|u\cdot v|^2}{(u\cdot u)(v\cdot v)}.
+\]
+The squared lengths of primitive internal representatives are \(1,2,3,5,6,9\). No reduced denominator of an internal overlap is divisible by seven. Yet the witness contains \(e_1=(1,0,0)\) and \(a=(1,-3,-2)\) with \(J(e_1,a)=1/14\). Hence no common orthogonal or unitary change of frame puts the witness wholly inside \(P\). Part (i) of the theorem rules out a one-outsider frame. Consequently the minimum number of outsiders for the witness is exactly two.
+
+\newpage
+\section{Prior bounds and verification records}
+The unrestricted upper bound of 31 is due to Conway and Kochen. Arends gives explicit coordinates in \S7.3. Kernaghan's revised classification includes alphabets with two or three nonzero coordinate magnitudes and reports Lean-certified minima for six pools. The known internal minimum in \(P\) is 31. The additional hypothesis here bounds the count of exterior rays, whose directions begin completely unrestricted. \href{https://www.cs.ox.ac.uk/people/joel.ouaknine/download/arends09.pdf}{Arends, \S7.3} and \href{https://arxiv.org/abs/2603.16988v10}{Kernaghan, revised manuscript}.
+
+Li, Bright, Trandafir, Cabello and Ganesh obtain 33 for configurations required to contain a prescribed 25-ray extension of the Yu--Oh set. Li and Ganesh report that every real three-dimensional KS set has at least 25 rays. The present 34-ray construction certifies the distinct, restricted optimum. Its abstract orthogonality graph has not been compared for isomorphism against every known 34-ray construction. \href{https://arxiv.org/abs/2604.19947}{Restricted-core result} and \href{https://arxiv.org/abs/2611.35799}{unrestricted lower bound}.
+
+\textbf{Reproducibility.} In the expanded archive enter \texttt{filed-sources/} and run \texttt{python -B check\_result.py}. The program reconstructs the rays, verifies the orbit, validates all 282 supplied colorings, checks both lower-bound certificates, and solves the witness and the 34 vertex deletions. An independent reviewer also checked the geometry by primitive-height enumeration and both cardinality bounds in a separate Boolean formulation. \filelink{verification.txt}{Reference output} and \filelink{independent-review.md}{independent review}.
+
+\textbf{Official construction check.} With \texttt{rays.json} at the root of the submitted-form material, the unmodified local V2 wrapper returned level A, milestone L1, score and objective 34, and no improvement over the official record of 31. This check verifies the witness. The sharp restricted lower bound and frame comparison use the additional proof and certificates. The \href{\PrimaryURL}{fixed primary materials} include the computational evidence.
+
+Yohtaro Soga, Independent researcher. OpenAI Codex assisted with the derivation, research, drafting, programming and independent adversarial review. Text and data use \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The programs use the \filelink{LICENSE-APACHE-2.0.txt}{Apache License, Version 2.0}.
+\end{document}
+

@@ -1,0 +1,11 @@
+{
+  "problem": "PC-322",
+  "scientific_claim": "analytical and exact computational partial solution",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/126",
+  "submitted_at": "2026-12-03T09:35:09Z",
+  "materials_commit": "652bed2543b5dbb5fe497d2faaa3afa05ea758ab",
+  "primary_pdf_sha256": "d38a237ace4a6c768cd310c768a1176af5b8a1862bb29e33c237f4c7b4d8dc82"
+}
