@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 100,
-    "article_pages": 72,
-    "local_links": 3142,
-    "paper_source_links": 146,
+    "html_pages": 104,
+    "article_pages": 75,
+    "local_links": 3284,
+    "paper_source_links": 153,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -37,6 +37,8 @@
       "downloads/pc384-adaptive.zip": "ecf3e3f63ec2e0bfaadfcdc9f64f71cb489dc4e8d37389589a06a73f05c7d424",
       "downloads/pc418.pdf": "d51a118ddf89fa8ec979d46b1f4d4a19a465d8b39ff12a3d3fa99cbe6ca35c5f",
       "downloads/pc418.zip": "44c21247a9883032243c1106cd2b16ddce7cf7cf27c796a029d8aa2736669205",
+      "downloads/pc621.pdf": "7523c685dd94677277fba1a44a1d3d9e219c85abd255952ccf8ba25cd64aee9c",
+      "downloads/pc621.zip": "f39140d877552984aab827a4e2356f1a19adf10bdb47e2b3dbab5883eb5d4b4c",
       "downloads/pc623.pdf": "83ac5df0be50bc6e9fbcc4d286a89787d47342cf7af2f6e0c1067bcce981d8c3",
       "downloads/pc623.zip": "ede9ef37fa44c8d495262142fd7afeb602a2bb86ceb9715160cca8ff88755b39",
       "downloads/pc631.pdf": "8e4234869620b870ea977599178b97c27b69691157bb5a6a4259c5afb9532a3c",
@@ -285,6 +287,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/pc621/v1/main": {
+        "path": "downloads/pc621.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc621/v1/reproducibility": {
+        "path": "downloads/pc621.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/pc623/v1/main": {
         "path": "downloads/pc623.pdf",
         "identity": "verified",
@@ -482,6 +500,7 @@
       "openrsi-physics/pc384": "1",
       "openrsi-physics/pc384-adaptive": "1",
       "openrsi-physics/pc418": "1",
+      "openrsi-physics/pc621": "1",
       "openrsi-physics/pc623": "1",
       "openrsi-physics/pc631": "1",
       "openrsi-physics/pc651": "1",
@@ -492,8 +511,8 @@
       "openrsi-physics/problem-5-hubbard-encoding": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 102,
-    "sitemap_urls": 100
+    "hreflang_links": 106,
+    "sitemap_urls": 104
   },
   "error_count": 0,
   "errors": []

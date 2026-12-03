@@ -830,6 +830,53 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc621",
+      "title": "PC-621 · Quantitative Griffiths inequalities for paths in classical rotor networks",
+      "short_title": "PC-621",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "For products of spin alignments measured along paths, one-dimensional bond moments give an explicit covariance bound and conditions for strict positivity."
+      },
+      "scope": {
+        "en": [
+          "On a tree, paths within each of two families are edge-disjoint, while paths from opposite families may overlap. An exact two-state expression also applies when a finite two-terminal ferromagnetic network replaces each tree edge and observations use its terminals.",
+          "For ordinary tree interactions, zonal spherical harmonics admit an exact product formula when the graph of path overlaps is a forest. The official problem for arbitrary finite graphs and products remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc621/github-publication",
+      "source_ref": "f3cd577a619b109473214abf240f364ca7928202",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/143",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc621-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc621.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc621/github-publication/paper/main.pdf",
+          "sha256": "7523c685dd94677277fba1a44a1d3d9e219c85abd255952ccf8ba25cd64aee9c",
+          "page_count": 9
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc621.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc621/github-publication/PC-621-reproducibility.zip",
+          "sha256": "f39140d877552984aab827a4e2356f1a19adf10bdb47e2b3dbab5883eb5d4b4c"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc623",
       "title": "PC-623 · Local escape from a time-dependent Schrödinger barrier",
       "short_title": "PC-623",
