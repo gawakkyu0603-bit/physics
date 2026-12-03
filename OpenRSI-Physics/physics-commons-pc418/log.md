@@ -20,18 +20,20 @@ Separate internal scientific examination prompted several refinements:
 The [verification program](verify.py) reproduces the spin-projector traces, a full physical-space operator compression, an energy-matched Gibbs calculation at both detunings, simultaneous time averaging on a pure state, the shell trial-state arithmetic, and the symmetry-resolved gap-ratio calculation. Its [raw output](verification.txt) is included. All simulated values are finite-system calculations.
 
 - For five rungs the largest full intertwining residual was $1.70\times10^{-15}$. The three-rung mixing term changed triplet number and commuted with total spin.
-- Full six-rung Gibbs diagonalization at $k=2$ returned $\beta=0.458908375$ and $0.504537093$ for detunings zero and $0.10$. The calculated thermal quadrupole had absolute value below $10^{-15}$ in both cases. These two numbers refer to six rungs.
+- The separate equal-amplitude preparation check by full, zero-field six-rung Gibbs diagonalization at $k=2$ returned $\beta=0.458908375$ and $0.504537093$ for detunings zero and $0.10$. The calculated thermal quadrupole had absolute value below $10^{-15}$ in both cases. These two numbers refer to six rungs.
 - The shell counting example with $L=65536$ evaluates a combinatorial formula. The full physical ladder at that size was not diagonalized.
 
 ### Time averages across system sizes
 
 At detuning $0.10$ and fixed $k=3$, the verification program constructs a nonstationary pure vector in each positional band and explicitly projects it onto all distinct energy eigenspaces. Both time averages in each row come from the same vector. Degeneracies are kept inside each spectral projector. An independent implementation reproduced the two averages to absolute error below $6\times10^{-17}$ against their exact values.
 
-| Rungs $L$ | Band dimension | Distinct energies | Energy variance | Rung time average | Neighbor time average |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 7 | 35 | 20 | 5.275551600 | −0.171428571 | −0.057142857 |
-| 8 | 56 | 35 | 5.694566122 | −0.150000000 | −0.042857143 |
-| 9 | 84 | 47 | 5.989776830 | −0.133333333 | −0.033333333 |
+| Rungs $L$ | Band dimension | Distinct energies | Target mean energy $E_*$ | Matched $\beta$ sign | Energy variance | Rung time average | Neighbor time average |
+| ---: | ---: | ---: | ---: | :---: | ---: | ---: | ---: |
+| 7 | 35 | 20 | 2.107000000 | negative | 5.275551600 | −0.171428571 | −0.057142857 |
+| 8 | 56 | 35 | 1.848857143 | negative | 5.694566122 | −0.150000000 | −0.042857143 |
+| 9 | 84 | 47 | 1.655250000 | negative | 5.989776830 | −0.133333333 | −0.033333333 |
+
+The comparator is the **full zero-field Gibbs ensemble** on all $4^L$ physical states. The fixed-spin, fixed-magnetization shell counts states when bounding the fraction occupied by the constructed family. For this dephasing preparation, $E_*=\lambda k+(J_1+J_2)k(k-1)/(L-1)$, while $E_{\beta=0}=3\lambda L/4$. Since $d\langle H_\lambda\rangle_\beta/d\beta=-\operatorname{Var}_\beta H_\lambda<0$, all three rows, including the eight-rung example, have negative matched inverse temperature. The finite positive limiting inverse temperature is a large-size result along $k\asymp\sqrt L$.
 
 For the sequence $k=\sqrt L$, the next table evaluates the exact finite-size expressions algebraically. Multiplication by $\sqrt L$ on the rung and by $L$ on the neighboring rungs makes the two powers visible. The last column gives the prior exact trace of the two-spin anisotropy over the full fixed sector $s=k,m=0$. Each rescaled column tends to $-1/4$ for this sequence, although its unscaled decay powers differ. These rows use no spectral diagonalization.
 

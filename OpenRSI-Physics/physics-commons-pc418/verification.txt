@@ -2,11 +2,11 @@ sector N=8, s=2, m=0, rank 20, direct quadrupole -0.1071428571
 sector N=8, s=2, m=2, rank 20, direct quadrupole 0.1071428571
 physical L=5, k=2, maximal SU(2) commutator 1.56e-16, number commutator 2.44948974, band residual 6.68e-16, rung/pair residuals 1.33e-15/5.55e-16
 physical L=5, k=3, maximal SU(2) commutator 1.56e-16, number commutator 2.44948974, band residual 1.70e-15, rung/pair residuals 1.36e-15/7.69e-16
-full thermal L=6, k=2, detuning=0.00, E_in=-3.981200000, beta=0.458908375, Gibbs quadrupole=-6.98e-17, centered pressure/rung=0.164955569, lower bound=0.009871730
-full thermal L=6, k=2, detuning=0.10, E_in=-3.781200000, beta=0.504537093, Gibbs quadrupole=-8.76e-17, centered pressure/rung=0.195146290, lower bound=0.011932391
-two-observable pure input L=7, k=3, detuning=0.10, levels=20, energy variance=5.275551600, time-averaged rung=-0.171428571, neighbor=-0.057142857
-two-observable pure input L=8, k=3, detuning=0.10, levels=35, energy variance=5.694566122, time-averaged rung=-0.150000000, neighbor=-0.042857143
-two-observable pure input L=9, k=3, detuning=0.10, levels=47, energy variance=5.989776830, time-averaged rung=-0.133333333, neighbor=-0.033333333
+equal-amplitude check, full zero-field Gibbs L=6, k=2, detuning=0.00, E_in=-3.981200000, beta=0.458908375, Gibbs quadrupole=-6.98e-17, centered pressure/rung=0.164955569, lower bound=0.009871730
+equal-amplitude check, full zero-field Gibbs L=6, k=2, detuning=0.10, E_in=-3.781200000, beta=0.504537093, Gibbs quadrupole=-8.76e-17, centered pressure/rung=0.195146290, lower bound=0.011932391
+two-observable pure input L=7, k=3, detuning=0.10, levels=20, target mean energy=2.107000000, full zero-field beta sign=negative, energy variance=5.275551600, time-averaged rung=-0.171428571, neighbor=-0.057142857
+two-observable pure input L=8, k=3, detuning=0.10, levels=35, target mean energy=1.848857143, full zero-field beta sign=negative, energy variance=5.694566122, time-averaged rung=-0.150000000, neighbor=-0.042857143
+two-observable pure input L=9, k=3, detuning=0.10, levels=47, target mean energy=1.655250000, full zero-field beta sign=negative, energy variance=5.989776830, time-averaged rung=-0.133333333, neighbor=-0.033333333
 shell trial count L=65536, k=256, cells=9251, adjacent pairs=937, mean energy difference=1.062000, log trial count=3029.118, log embedded dimension=1671.375
 exact formula L=16, k=4, sqrt(L)*rung -0.35714286, L*inter -0.28571429, L*full-sector -0.32258065
 exact formula L=64, k=8, sqrt(L)*rung -0.30000000, L*inter -0.26666667, L*full-sector -0.28346457

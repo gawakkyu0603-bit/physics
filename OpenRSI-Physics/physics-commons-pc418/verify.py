@@ -219,7 +219,7 @@ def thermal_check(length=6, particles=2, detuning=0.0):
     pressure = np.log(np.exp(-beta*(energies-center)).mean())/length
     lower = 3*t[0]**2*beta**2/64
     assert pressure+1e-12 >= -beta*trial_energy-entropy_cost >= lower-1e-12
-    print(f"full thermal L={length}, k={particles}, detuning={detuning:.2f}, E_in={target:.9f}, beta={beta:.9f},"
+    print(f"equal-amplitude check, full zero-field Gibbs L={length}, k={particles}, detuning={detuning:.2f}, E_in={target:.9f}, beta={beta:.9f},"
           f" Gibbs quadrupole={q_thermal:.2e}, centered pressure/rung={pressure:.9f}, lower bound={lower:.9f}")
 
 
@@ -262,11 +262,18 @@ def two_local_means(length=7, particles=3, detuning=0.10):
         average_b += np.dot(b,abs(projected)**2)
     variance = np.linalg.norm(h@psi)**2 - np.vdot(psi,h@psi).real**2
     assert variance>1e-6
+    energy = np.vdot(psi,h@psi).real
+    band_trace = detuning*particles + (1.137+0.67)*particles*(particles-1)/(length-1)
+    zero_beta_mean = 3*detuning*length/4
+    np.testing.assert_allclose([energy, np.trace(h).real/len(basis)], band_trace, atol=1e-12, rtol=0)
+    # The mean energy of the full zero-field Gibbs ensemble decreases strictly with beta.
+    beta_sign = "negative" if band_trace>zero_beta_mean else ("positive" if band_trace<zero_beta_mean else "zero")
     np.testing.assert_allclose([np.vdot(psi,psi),average_a,average_b],
                                [1,f*particles/length,f*particles*(particles-1)/(length*(length-1))],
                                rtol=0,atol=1e-12)
     print(f"two-observable pure input L={length}, k={particles}, detuning={detuning:.2f},"
-          f" levels={len(groups)}, energy variance={variance:.9f},"
+          f" levels={len(groups)}, target mean energy={energy:.9f}, full zero-field beta sign={beta_sign},"
+          f" energy variance={variance:.9f},"
           f" time-averaged rung={average_a:.9f}, neighbor={average_b:.9f}")
 
 
@@ -288,6 +295,14 @@ def shell_check(length=65536, detuning=0.10, j1=1.137):
           f" log embedded dimension={log_choose(length,k):.3f}")
 
 if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dephasing-only", action="store_true",
+                        help="verify only the three dephasing rows and their matched beta signs")
+    if parser.parse_args().dephasing_only:
+        for length in (7, 8, 9):
+            two_local_means(length, particles=3)
+        raise SystemExit(0)
     trace_check()
     full_check(5,2)
     full_check(5,3)
