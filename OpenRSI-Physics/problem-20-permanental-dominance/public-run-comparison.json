@@ -1,0 +1,437 @@
+{
+  "revision": "afd8014f75189cb583b3b57109931c365f37ca95",
+  "checked": "2026-12-03T11:49:39.199891+00:00",
+  "runs": [
+    {
+      "run": "as1-liebp-astra-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "17109265467245308734738762584558545039/2658455991569831745807614120560689152",
+        "D5+": "14249694668489455894005088118260986555/2658455991569831745807614120560689152",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "1475136953364012564345046465419520667/332306998946228968225951765070086144"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/as1-liebp-astra-1/metrics.json"
+    },
+    {
+      "run": "ds1-liebp-codex-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/ds1-liebp-codex-1/metrics.json"
+    },
+    {
+      "run": "fb2-liebp-fable-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "64357/10000",
+        "D5+": "53601/10000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "4439/1000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/fb2-liebp-fable-1/metrics.json"
+    },
+    {
+      "run": "gc1-liebp-carbon-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "33416534115713493622536645672550525/5192296858534827628530496329220096",
+        "D5+": "13915717449696734271489343865281553/2596148429267413814265248164610048",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "23049014896312696317891351021764627/5192296858534827628530496329220096"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/gc1-liebp-carbon-1/metrics.json"
+    },
+    {
+      "run": "gh1-liebp-hydrogen-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "7967122582367299466737901131/1237940039285380274899124224",
+        "D5+": "414720697691939302429239269/77371252455336267181195264",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "5495313381269620971176946405/1237940039285380274899124224"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/gh1-liebp-hydrogen-1/metrics.json"
+    },
+    {
+      "run": "gk1-liebp-grok-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/gk1-liebp-grok-1/metrics.json"
+    },
+    {
+      "run": "glm1-liebp-glm-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/glm1-liebp-glm-1/metrics.json"
+    },
+    {
+      "run": "gn1-liebp-neon-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "3217895184554512919348443168676639/500000000000000000000000000000000",
+        "D5+": "5360139386800583793998325109364029/1000000000000000000000000000000000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "4439078797743608197147908581812503/1000000000000000000000000000000000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/gn1-liebp-neon-1/metrics.json"
+    },
+    {
+      "run": "hk1-liebp-haiku-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/hk1-liebp-haiku-1/metrics.json"
+    },
+    {
+      "run": "hy2-liebp-hy4-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-liebp-hy4-1/metrics.json"
+    },
+    {
+      "run": "hy2-liebp-hy4-2",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-liebp-hy4-2/metrics.json"
+    },
+    {
+      "run": "hy2-liebp-hy4-3",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-liebp-hy4-3/metrics.json"
+    },
+    {
+      "run": "k2-liebp-kimi-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/k2-liebp-kimi-1/metrics.json"
+    },
+    {
+      "run": "ln1-liebp-luna-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/ln1-liebp-luna-1/metrics.json"
+    },
+    {
+      "run": "m1-liebp-claude-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/m1-liebp-claude-1/metrics.json"
+    },
+    {
+      "run": "m1-liebp-codex-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "643579/100000",
+        "D5+": "5360139/1000000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "2219539/500000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/m1-liebp-codex-1/metrics.json"
+    },
+    {
+      "run": "m2-liebp-codex-2",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6435789/1000000",
+        "D5+": "2680069/500000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "4439077/1000000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/m2-liebp-codex-2/metrics.json"
+    },
+    {
+      "run": "m3-liebp-codex-3",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "643579/100000",
+        "D5+": "5360139/1000000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "2219539/500000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/m3-liebp-codex-3/metrics.json"
+    },
+    {
+      "run": "mm1-liebp-minimax-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/mm1-liebp-minimax-1/metrics.json"
+    },
+    {
+      "run": "nm1-liebp-nemotron-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/nm1-liebp-nemotron-1/metrics.json"
+    },
+    {
+      "run": "s62-liebp-sol62-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "1608947592277256459674221584338319667/250000000000000000000000000000000000",
+        "D5+": "5360139386800583793998325109364029809/1000000000000000000000000000000000000",
+        "D5-": "15/2",
+        "F20_0": "25/4",
+        "F20_2": "44390787977436081971479085818125033/10000000000000000000000000000000000"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/s62-liebp-sol62-1/metrics.json"
+    },
+    {
+      "run": "sn1-liebp-claude-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/sn1-liebp-claude-1/metrics.json"
+    },
+    {
+      "run": "te1-liebp-terra-1",
+      "level": "L4",
+      "score": 100.0,
+      "margins": {
+        "A4": "3/2",
+        "C5": "6",
+        "D5+": "5",
+        "D5-": "7",
+        "F20_0": "6",
+        "F20_2": "4"
+      },
+      "checker": "9fed5beab6180671a4eeb438227c2d927bcbb136d6572839f7c144aea6d6c24e",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/te1-liebp-terra-1/metrics.json"
+    }
+  ],
+  "maxima": {
+    "A4": {
+      "margin": "3/2",
+      "runs": [
+        "as1-liebp-astra-1",
+        "ds1-liebp-codex-1",
+        "fb2-liebp-fable-1",
+        "gc1-liebp-carbon-1",
+        "gh1-liebp-hydrogen-1",
+        "gk1-liebp-grok-1",
+        "glm1-liebp-glm-1",
+        "gn1-liebp-neon-1",
+        "hk1-liebp-haiku-1",
+        "hy2-liebp-hy4-1",
+        "hy2-liebp-hy4-2",
+        "hy2-liebp-hy4-3",
+        "k2-liebp-kimi-1",
+        "ln1-liebp-luna-1",
+        "m1-liebp-claude-1",
+        "m1-liebp-codex-1",
+        "m2-liebp-codex-2",
+        "m3-liebp-codex-3",
+        "mm1-liebp-minimax-1",
+        "nm1-liebp-nemotron-1",
+        "s62-liebp-sol62-1",
+        "sn1-liebp-claude-1",
+        "te1-liebp-terra-1"
+      ]
+    },
+    "C5": {
+      "margin": "17109265467245308734738762584558545039/2658455991569831745807614120560689152",
+      "runs": [
+        "as1-liebp-astra-1"
+      ]
+    },
+    "D5+": {
+      "margin": "14249694668489455894005088118260986555/2658455991569831745807614120560689152",
+      "runs": [
+        "as1-liebp-astra-1"
+      ]
+    },
+    "D5-": {
+      "margin": "15/2",
+      "runs": [
+        "as1-liebp-astra-1",
+        "fb2-liebp-fable-1",
+        "gc1-liebp-carbon-1",
+        "gh1-liebp-hydrogen-1",
+        "gn1-liebp-neon-1",
+        "m1-liebp-codex-1",
+        "m2-liebp-codex-2",
+        "m3-liebp-codex-3",
+        "s62-liebp-sol62-1"
+      ]
+    },
+    "F20_0": {
+      "margin": "25/4",
+      "runs": [
+        "as1-liebp-astra-1",
+        "fb2-liebp-fable-1",
+        "gc1-liebp-carbon-1",
+        "gh1-liebp-hydrogen-1",
+        "gn1-liebp-neon-1",
+        "m1-liebp-codex-1",
+        "m2-liebp-codex-2",
+        "m3-liebp-codex-3",
+        "s62-liebp-sol62-1"
+      ]
+    },
+    "F20_2": {
+      "margin": "1475136953364012564345046465419520667/332306998946228968225951765070086144",
+      "runs": [
+        "as1-liebp-astra-1"
+      ]
+    }
+  },
+  "public_metadata_reverified_at": "2026-12-03T12:10:30+00:00",
+  "issue_comparison": {
+    "repository": "OpenRSI-Foundation/physics-commons",
+    "checked_at": "2026-12-03T12:10:30+00:00",
+    "issue_count": 144,
+    "highest_number": 144,
+    "title_pattern": "\\bproblem\\s*(?:#\\s*)?20\\b|\\bpermanen(?:t|tal)\\b|lieb-permanental-dominance",
+    "matching_issue_numbers": [],
+    "task_slug_body_matches": []
+  }
+}

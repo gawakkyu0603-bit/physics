@@ -1,0 +1,89 @@
+{
+  "C5": {
+    "dual": {
+      "file": "C5-ceiling.json",
+      "sha256": "e5d2945aad6f91c51f5afd9a97c12a83005ce2eb0caf640c3b5781f6a60a070c",
+      "case": "C5",
+      "rank": 16,
+      "moment_count": 81,
+      "squarefree_upper": "6435824435/1000001601"
+    },
+    "certificate": {
+      "file": "C5-lift012.json",
+      "sha256": "21e96ec9a89bbaf3db7fa3e1902e938e76d345a5a5dda91b08744e6ced561660",
+      "case": "C5",
+      "margin": "163708069/25000000",
+      "degrees": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "basis_size": 54,
+      "rank": 54,
+      "coefficient_slots": 375
+    },
+    "improvement_on_ceiling": "2812720221618469/25000040025000000",
+    "physical_upper": "8601505265236519601388307/1313543260748543842332050",
+    "bracket_width": "17316107660893746253771/656771630374271921166025000000",
+    "upper_examples_sha256": "0299a1ab781032aa878ac6849bd70830f5438590d77d06859c388ceb454e27fb"
+  },
+  "D5+": {
+    "dual": {
+      "file": "D5plus-ceiling.json",
+      "sha256": "4fcef48eea80865cefcb970617a149339b75b471445e6935a84c1b0be6ca2fd4",
+      "case": "D5+",
+      "rank": 16,
+      "moment_count": 81,
+      "squarefree_upper": "5360171226/1000001599"
+    },
+    "certificate": {
+      "file": "D5plus-lift012.json",
+      "sha256": "b787797d9b98e4146a2d0ab25d840b8100222449b661c281195880fb6a085998",
+      "case": "D5+",
+      "margin": "557252943/100000000",
+      "degrees": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "basis_size": 54,
+      "rank": 54,
+      "coefficient_slots": 375
+    },
+    "improvement_on_ceiling": "21236711447455857/100000159900000000",
+    "physical_upper": "92543129902605417123544585/16607023902175674387380473",
+    "bracket_width": "46301803056976967860017961/1660702390217567438738047300000000",
+    "upper_examples_sha256": "0299a1ab781032aa878ac6849bd70830f5438590d77d06859c388ceb454e27fb"
+  },
+  "F20_2": {
+    "dual": {
+      "file": "F20_2-ceiling.json",
+      "sha256": "ba60414f986dff54a534c69f7bc97ecb2d48706f0158fbfbb6e3803f973307da",
+      "case": "F20_2",
+      "rank": 16,
+      "moment_count": 81,
+      "squarefree_upper": "22195565/5000008"
+    },
+    "certificate": {
+      "file": "F20_2-lift012.json",
+      "sha256": "718ffc8bbb4d31b03555fc29b999c4541a7fe7c630f5a5e45804d211315c0421",
+      "case": "F20_2",
+      "margin": "483566567/100000000",
+      "degrees": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "basis_size": 54,
+      "rank": 54,
+      "coefficient_slots": 375
+    },
+    "improvement_on_ceiling": "24785025441567/62500100000000",
+    "physical_upper": "10940341706924848103194977/2262427224281767710589682",
+    "bracket_width": "2379605678909097814819153/113121361214088385529484100000000",
+    "upper_examples_sha256": "0299a1ab781032aa878ac6849bd70830f5438590d77d06859c388ceb454e27fb"
+  }
+}
