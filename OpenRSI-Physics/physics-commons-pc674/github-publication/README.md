@@ -10,7 +10,7 @@ If a stationary planar gas of noncolliding hard disks with the stated speed and 
 
 - [Paper](paper/main.pdf) and [typesetting instructions](paper/BUILD.md).
 - [Original analytical proof](filed-sources/proof.md), [prior work](filed-sources/literature.md), [independent review](filed-sources/independent-review.md), and [verification log](filed-sources/log.md).
-- [General](reading-guides/pc674-general-en.html), [student](reading-guides/pc674-student-en.html) and [expert](reading-guides/pc674-expert-en.html) guide sources for the series website. Their paper-link templates are resolved by the site's build.
+- [General](reading-guides/pc674-general-en.html), [student](reading-guides/pc674-student-en.html) and [expert](reading-guides/pc674-expert-en.html) reading guides. Each opens offline and links to the corresponding pages of the included paper.
 - [Submission record](submission-record.json) and [SHA-256 file manifest](SHA256SUMS). The original files under filed-sources are byte-identical to the pinned public revision.
 
 ## Reproduce the finite checks
