@@ -363,7 +363,8 @@
       },
       "scope": {
         "en": [
-          "The result concerns the minimum of the single-copy relative entropy over all two-qubit states at a given negativity. It also gives a stronger bound for some states from their partial-transpose eigenvector."
+          "The result concerns the minimum of the single-copy relative entropy over all two-qubit states at a given negativity. It also gives a stronger bound for some states from their partial-transpose eigenvector.",
+          "The supplement identifies the single-pair minimizers after regularization and the states that reach the minimum after one unrestricted measurement. For finitely many correlated pairs with interior marginal negativities, it also characterizes equality in the unregularized bound."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication",
@@ -393,10 +394,25 @@
           "path": "downloads/pc268.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication/PC-268-reproducibility.zip",
           "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
+        },
+        {
+          "id": "regularized",
+          "label": "Regularized and measured supplement",
+          "path": "downloads/pc268-regularized.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/regularized-negativity/github-publication/paper/main.pdf",
+          "sha256": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
+          "page_count": 7
+        },
+        {
+          "id": "regularized-archive",
+          "label": "Supplement reproducibility archive",
+          "path": "downloads/pc268-regularized.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/regularized-negativity/github-publication/PC-268-regularized-reproducibility.zip",
+          "sha256": "2d35fb1e32df6d3d206dbdcb26e0bb884d3cfb27c74eae66d250a03a12b21795"
         }
       ],
       "hero_figure": "pc268-negativity-bounds",
-      "downloads_intro": "OpenRSI-Physics accepted this lower-bound result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision."
+      "downloads_intro": "OpenRSI-Physics accepted this lower-bound result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision. The regularized and measured results were submitted separately as a supplement to Issue #4."
     },
     {
       "field": "openrsi-physics",

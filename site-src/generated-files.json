@@ -32,6 +32,16 @@
       "sha256": "65f6062b73d0eb76a2e66e5c5cc2285a5ec7e964129f68df415951d74fd594ab"
     },
     {
+      "path": "downloads/pc268-regularized.pdf",
+      "role": "document",
+      "sha256": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394"
+    },
+    {
+      "path": "downloads/pc268-regularized.zip",
+      "role": "document",
+      "sha256": "2d35fb1e32df6d3d206dbdcb26e0bb884d3cfb27c74eae66d250a03a12b21795"
+    },
+    {
       "path": "downloads/pc268-upper.pdf",
       "role": "document",
       "sha256": "e37db9262da540aee0745c10149cccf3f8cae568d07b36243fc6a54265d92ccb"
@@ -344,22 +354,22 @@
     {
       "path": "en/openrsi-physics/pc268/expert.html",
       "role": "page",
-      "sha256": "45674a94da9d6831da73f49a216b775af03dfdd53ab50dac7614e8383010c85d"
+      "sha256": "67356afe1d7b2a7aba9b3ce4993088657a13bc4e69c3b73dc51485a411c3d9bd"
     },
     {
       "path": "en/openrsi-physics/pc268/general.html",
       "role": "page",
-      "sha256": "7ffe1a3c2ad88f9188cbef6058331cbf57069a3ab3a575c1d2499ff702adb041"
+      "sha256": "e9c75ea55e008dabd335d2f6ae458e767b8ab0aae40c3fbf0b64adccc62dc2ec"
     },
     {
       "path": "en/openrsi-physics/pc268/index.html",
       "role": "page",
-      "sha256": "a3abdfe00f98fe841b36e3fc56b8e2e8123db8fafb0cd287145c7fe5cc66f52a"
+      "sha256": "3f5c1e76920f88c2c32a35d6c0457315952b71f72df93f2f164ebbcc17c76e05"
     },
     {
       "path": "en/openrsi-physics/pc268/student.html",
       "role": "page",
-      "sha256": "e0be38ca71b8d3054515554a8badc4e0b69a27a03b1238b7268f030227c9c064"
+      "sha256": "a5440e625ad7792761a025d0b0830a611ae029a49e29c3565d62699e4cdc3d94"
     },
     {
       "path": "en/openrsi-physics/pc273/expert.html",
