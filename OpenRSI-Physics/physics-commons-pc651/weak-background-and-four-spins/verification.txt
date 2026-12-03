@@ -1,0 +1,59 @@
+PC-651 | Weak backgrounds and four spins | local reproduction record, 3 December 2026
+
+Floating-point environment: Python 3.14.7, NumPy 2.4.2 and SciPy 1.17.1
+Symbolic/high-precision environment: Python 3.12.3, SymPy 1.13.1, mpmath 1.3.0
+
+> python -B verify_weak.py
+K4 minus one bond limit -0.378732187 guaranteed range below 0.019331367 predicted slope correction 0.70039717 observed at t=.001 0.7044462
+weakly coupled triangles limit -0.184751855 guaranteed range below 9.0447869e-06 predicted slope correction 0.11327631 observed at t=.001 0.11381199
+strong triangle with a weak tail limit -0.000225700851 guaranteed range below 1.5193585e-05 predicted slope correction -0.00075570675 observed at t=.001 -0.00075480641
+Random ensembles, 700 samples: {'positive_above_1e-8': 0, 'negative_below_minus_1e-8': 688, 'within_1e-8': 12, 'unresolved_gap_separation': 0} largest reported slope: -4.892991632081851e-13
+Exit code 0
+
+> python -B review_weak.py
+K4-e limiting slope and quadratic correction: -0.37873218748183351324 0.70039716907276515036
+t 0.001 derivative -0.3787314830356850253 quadratic coefficient 0.7044461484878983
+t 0.0001 derivative -0.3787321804738079455 quadratic coefficient 0.7008025567698702
+t 0.00001 derivative -0.378732187411789742 quadratic coefficient 0.7004377127246008
+Sufficient upper bound at t=1/100: 0.186042552082349054
+Exit code 0
+
+> python -B two_parameter.py
+degrees [(4, 8, 3), (3, 8, 3)]
+Seven explicit low-degree factors, all nonvanishing on the open square.
+Residual bidegree (32,14): 467 positive coefficients, 28 zeros; maximum = 3374138455351296
+Exit code 0
+
+> python -B review_k4.py
+All 128 entries in the two 16-state intertwining identities vanish over Q(x,y).
+Characteristic and physical-derivative degrees: 4 3
+resultant factor 0 1 multiplicity 1 nonzero lifted coeffs 2 coefficient range 1 2
+resultant factor 0 1 multiplicity 2 nonzero lifted coeffs 1 coefficient range 0 1
+resultant factor 1 0 multiplicity 6 nonzero lifted coeffs 1 coefficient range 0 1
+resultant factor 1 0 multiplicity 4 nonzero lifted coeffs 1 coefficient range -1 0
+resultant factor 1 0 multiplicity 4 nonzero lifted coeffs 2 coefficient range 1 2
+resultant factor 2 1 multiplicity 1 nonzero lifted coeffs 4 coefficient range 0 2
+resultant factor 2 1 multiplicity 1 nonzero lifted coeffs 6 coefficient range 1 2
+resultant factor 32 14 multiplicity 1 nonzero lifted coeffs 467 coefficient range 0 3374138455351296
+Negative physical deletion slope certified at x=y=1/2; no resultant zero throughout open square.
+Exit code 0
+
+> python -B verify_k4.py
+H0 Matrix([[2*x**2*(2*x**3 + x + 1)/((x + 1)*(x**2 + 1)*(x**2 - x + 1)), -2*x**3/((x + 1)*(x**2 - x + 1)), -2*x**2/(x**2 + 1), 0], [-1/((x + 1)*(x**2 - x + 1)), (2*x**3 - x**2 + x + 2)/((x + 1)*(x**2 - x + 1)), 0, -x/(x + 1)], [-1/(x**2 + 1), 0, (3*x + 1)/(x + 1), x**2/(x**2 + 1)], [0, -2/(x + 1), 2/(x**2 + 1), 2*(x**2 + x + 2)/((x + 1)*(x**2 + 1))]])
+p 1 [(4, 8, 1)]
+q [(3, 8, 1)]
+factor 1 4 roots in [0,1] 1 coeff x - 1
+factor 1 4 roots in [0,1] 0 coeff x + 1
+factor 1 6 roots in [0,1] 1 coeff x
+factor 2 1 roots in [0,1] 0 coeff x**2 - x + 1
+factor 34 1 roots in [0,1] 0 coeff 51*x**34 + 115*x**33 + 290*x**32 + 4875*x**31 + 1397*x**30 + 29818*x**29 + 19679*x**28 + 103309*x**27 + 110481*x**26 + 261040*x**25 + 366483*x**24 + 533719*x**23 + 834197*x**22 + 948294*x**21 + 1301655*x**20 + 1485969*x**19 + 1494535*x**18 + 1785402*x**17 + 1494535*x**16 + 1485969*x**15 + 1301655*x**14 + 948294*x**13 + 834197*x**12 + 533719*x**11 + 366483*x**10 + 261040*x**9 + 110481*x**8 + 103309*x**7 + 19679*x**6 + 29818*x**5 + 1397*x**4 + 4875*x**3 + 290*x**2 + 115*x + 51
+disc 1 2 roots 0 coeff x + 1
+disc 1 4 roots 1 coeff x - 1
+disc 2 4 roots 0 coeff x**2 + 1
+disc 34 1 roots 0 coeff -
+rational check x=1/2 [((133/466, 2/7), 1), ((127/89, 137/96), 1), ((181/80, 43/19), 1), ((111/32, 170/49), 1)]
+Exit code 0
+
+With --output recomputed.json the fresh weak-background result was byte-identical to numerical-results.json (SHA-256 71958f777fe03239385526ad0a9238beb4f99f6f6a81a326dcd1a6e72e99c6be).
+
+The official PC-651 checker was run locally against this analytical supplement. Its JSON returned valid=false, level=null, milestone=null, score=null, with missing Solution.lean. Its single registered target asks for the universal all-graphs monotonicity theorem.

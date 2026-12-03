@@ -1,0 +1,186 @@
+{
+  "hand": {
+    "K4 minus one bond": {
+      "perron_slope": -0.3787321874818336,
+      "adjacency_gap": 2.561552812808828,
+      "sufficient_threshold": 0.01933136737566242,
+      "cubic_gap_coefficient": 5.0068140630752715,
+      "quadratic_slope_coefficient": 0.7003971690727648,
+      "values": [
+        {
+          "t": 0.0001,
+          "gap": 0.9997438447237266,
+          "cluster_separation": 0.0002561552762728736,
+          "slope": -0.37873218047376234,
+          "finite_difference": -0.3844718637791011
+        },
+        {
+          "t": 0.001,
+          "gap": 0.9974384521959321,
+          "cluster_separation": 0.002561547804068365,
+          "slope": -0.37873148303563714,
+          "finite_difference": -0.3793024791476362
+        },
+        {
+          "t": 0.01,
+          "gap": 0.9743894967892621,
+          "cluster_separation": 0.02561050321073699,
+          "slope": -0.378658149291405,
+          "finite_difference": -0.3787151109713171
+        },
+        {
+          "t": 0.1,
+          "gap": 0.7489063649122831,
+          "cluster_separation": 0.2510936350877162,
+          "slope": -0.3683681053476623,
+          "finite_difference": -0.3683727639147704
+        },
+        {
+          "t": 0.5,
+          "gap": 0.13852865476348242,
+          "cluster_separation": 0.8614713452365176,
+          "slope": -0.14467260165510298,
+          "finite_difference": -0.14467185703859187
+        },
+        {
+          "t": 1.0,
+          "gap": 0.009773914811876104,
+          "cluster_separation": 0.9902260851881244,
+          "slope": -0.014257697204660405,
+          "finite_difference": -0.014257577798416908
+        },
+        {
+          "t": 2.0,
+          "gap": 2.9660325600618242e-05,
+          "cluster_separation": 0.999970339674399,
+          "slope": -4.951582695052133e-05,
+          "finite_difference": -4.9515405399605564e-05
+        }
+      ]
+    },
+    "weakly coupled triangles": {
+      "perron_slope": -0.1847518552877724,
+      "adjacency_gap": 0.002403700841169254,
+      "sufficient_threshold": 9.044786929143618e-06,
+      "cubic_gap_coefficient": 2.6667378572701255,
+      "quadratic_slope_coefficient": 0.11327630977480158,
+      "values": [
+        {
+          "t": 4.522393464571809e-06,
+          "gap": 0.9999909542988827,
+          "cluster_separation": 1.0870481514935193e-08,
+          "slope": -0.18475185311164644,
+          "finite_difference": -0.5170623822214893
+        },
+        {
+          "t": 0.001,
+          "gap": 0.9979998005198705,
+          "cluster_separation": 2.4036927117609963e-06,
+          "slope": -0.18475174147578,
+          "finite_difference": -0.2927184269196914
+        },
+        {
+          "t": 0.01,
+          "gap": 0.9800006448500084,
+          "cluster_separation": 2.4028868290448813e-05,
+          "slope": -0.18473990300961274,
+          "finite_difference": -0.21227081780095244
+        },
+        {
+          "t": 0.1,
+          "gap": 0.8026046092887751,
+          "cluster_separation": 0.00023230477906244218,
+          "slope": -0.18300386537849966,
+          "finite_difference": -0.18609611203146412
+        },
+        {
+          "t": 0.5,
+          "gap": 0.23834109383008123,
+          "cluster_separation": 0.0005499300073794899,
+          "slope": -0.11425936505997644,
+          "finite_difference": -0.1145912845446073
+        },
+        {
+          "t": 1.0,
+          "gap": 0.035944636243855896,
+          "cluster_separation": 0.00019734643526168882,
+          "slope": -0.02390927779700054,
+          "finite_difference": -0.023939756635393824
+        },
+        {
+          "t": 2.0,
+          "gap": 0.0006695945635346852,
+          "cluster_separation": 7.613897190680971e-06,
+          "slope": -0.0004741659977784954,
+          "finite_difference": -0.0004744576605729411
+        }
+      ]
+    },
+    "strong triangle with a weak tail": {
+      "perron_slope": -0.00022570085130932141,
+      "adjacency_gap": 2.291114208990824,
+      "sufficient_threshold": 1.5193585474329523e-05,
+      "cubic_gap_coefficient": 5.412670323778556,
+      "quadratic_slope_coefficient": -0.0007557067549884632,
+      "values": [
+        {
+          "t": 7.5967927371647615e-06,
+          "gap": 0.9999808797831677,
+          "cluster_separation": 1.7405119780211642e-05,
+          "slope": -0.0002257008652603587,
+          "finite_difference": -0.18944337971671385
+        },
+        {
+          "t": 0.001,
+          "gap": 0.9974831252639883,
+          "cluster_separation": 0.002291108811303677,
+          "slope": -0.00022570160611573575,
+          "finite_difference": -0.0016508932332293111
+        },
+        {
+          "t": 0.01,
+          "gap": 0.974836610280264,
+          "cluster_separation": 0.022905746933795323,
+          "slope": -0.00022577566868486887,
+          "finite_difference": -0.0003681845828218399
+        },
+        {
+          "t": 0.1,
+          "gap": 0.7535896299759566,
+          "cluster_separation": 0.2238660670672421,
+          "slope": -0.00023236439041113277,
+          "finite_difference": -0.00024551696231611686
+        },
+        {
+          "t": 0.5,
+          "gap": 0.1516486664165726,
+          "cluster_separation": 0.7437871501483844,
+          "slope": -0.00024412995038741725,
+          "finite_difference": -0.00024466618731011636
+        },
+        {
+          "t": 1.0,
+          "gap": 0.013461988572899769,
+          "cluster_separation": 0.8074589315539593,
+          "slope": -0.00010761865671427007,
+          "finite_difference": -0.00010763712750966324
+        },
+        {
+          "t": 2.0,
+          "gap": 8.00485470104027e-05,
+          "cluster_separation": 0.7104997502138582,
+          "slope": -4.3314487424006565e-06,
+          "finite_difference": -4.331486295398694e-06
+        }
+      ]
+    }
+  },
+  "random": {
+    "positive_above_1e-8": 0,
+    "negative_below_minus_1e-8": 688,
+    "within_1e-8": 12,
+    "unresolved_gap_separation": 0
+  },
+  "samples": 700,
+  "max_resolved_numerical_slope": -4.892991632081851e-13
+}
