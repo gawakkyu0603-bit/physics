@@ -1,0 +1,15 @@
+{
+  "half_height": "7/4",
+  "upper_pair_mass": "1",
+  "center_a_b_massA_massB": [
+    "199412623481/800000000000",
+    "83679122099193/100000000000000",
+    "1648946543337/50000000000000",
+    "4096505889467/100000000000000"
+  ],
+  "radius_each_coordinate": "1/100000000",
+  "exact_rational_interval_krawczyk": true,
+  "maximum_centered_image_radius_divided_by_input_radius_less_than": "1/10000",
+  "approximate_image_radius_ratio_for_orientation": 1.4283278800809519e-06,
+  "three_distinct_positive_mass_values": true
+}

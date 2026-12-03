@@ -1,0 +1,18 @@
+3 December 2026 UTC. Local checks on the materials in this directory.
+
+CPython 3.14.7, Windows. reproduce.py generated all JSON inputs/results in a clean temporary directory and compared their parsed values with the archived copies. The pinned SHA-256 was checked before invoking the official verifier.
+
+$ python -B reproduce.py --checker /path/to/tasks/central-configurations-n8/tests/check.py
+Reproduced transverse-lemma-check.json
+Reproduced four-collinear-certified.json
+Reproduced submission/ccs.json
+Official verdict reproduced {"valid": true, "level": "A", "milestone": "L0", "score": 1.5, "certified": 1, "complete": false, "records_version": "22c4aadc39e9", "message": "n = 8: 1 distinct CCs certified out of 1 boxes; using built-in records (records file not present); 0.0s"}
+
+The standard-library certificate used rational intervals on the four-variable box. The maximum of the sum of normalized center shift and interval derivative row bound was less than 1/10000. Its numerical display is 1.4283278800809519e-06. The three mass values are ordered 0<A<B<1 by interval endpoint comparisons.
+
+CPython 3.12.3, Linux/WSL. mpmath 1.3.0.
+$ python3 -B central34_interval_review.py
+Independent upper endpoints of centered-row image radius / input radius:
+[1.2872473507168835e-06, 9.39557687147929e-07, 6.10908379615488e-07, 7.822709476912473e-07]
+
+The eight-body verdict concerns existence and local uniqueness in the submitted equal-mass box. The independent six-body calculation uses unequal masses to certify sharpness of the analytic theorem.

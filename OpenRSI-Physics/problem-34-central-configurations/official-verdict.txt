@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L0", "score": 1.5, "certified": 1, "complete": false, "records_version": "22c4aadc39e9", "message": "n = 8: 1 distinct CCs certified out of 1 boxes; using built-in records (records file not present); 0.0s"}
