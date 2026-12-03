@@ -1,0 +1,15 @@
+{
+  "input_sha256": "ae527b7ff599a63dba220aad384ddc0375072f2f1ffefd6ba48e64ca8bbe3c03",
+  "weights": [
+    "294859/939847680",
+    "1031/78320640",
+    "39383/52213760",
+    "853/29370240"
+  ],
+  "lcm_denominators": 939847680,
+  "permutations": 720,
+  "coefficient_slots": 4096,
+  "coefficients_with_nonzero_discrepancy": 0,
+  "nonzero_graph_pair_aggregates": 254775,
+  "method": "exact orbit aggregation and signed monomial expansion of MPX cubic web pairs"
+}

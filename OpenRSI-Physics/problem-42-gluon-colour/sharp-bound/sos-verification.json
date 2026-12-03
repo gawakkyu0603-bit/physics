@@ -1,0 +1,20 @@
+{
+  "denominator": 939847680,
+  "chirality_grid": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "independent_variables": 6,
+  "degree_bound_per_variable": 3,
+  "grid_points": 4096,
+  "orbit_permutations": 720,
+  "positive_weights": [
+    "294859/939847680",
+    "1031/78320640",
+    "39383/52213760",
+    "853/29370240"
+  ],
+  "max_absolute_discrepancy": 0
+}

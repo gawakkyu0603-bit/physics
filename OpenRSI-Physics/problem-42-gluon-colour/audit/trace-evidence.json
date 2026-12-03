@@ -1,0 +1,30 @@
+{
+  "chart": [
+    "0",
+    "infinity",
+    "1",
+    "x",
+    "y",
+    "z"
+  ],
+  "independent_trace_words_per_ddm_column": 16,
+  "colors_symbolic_variable": "N",
+  "diagonal": [
+    0,
+    -16,
+    16
+  ],
+  "su3_color_matrix_diagonal": 10368,
+  "leading_unoriented_count": 60,
+  "leading_prefactor": "2*N^4*(N^2-1)",
+  "determinant_prefactor": "24*N^2*(N^2-1)",
+  "su3_leading_prefactor": 1296,
+  "su3_determinant_prefactor": 1728,
+  "squared_determinant_monomials": 380,
+  "residual_polynomial_monomials_by_N_power": [
+    0,
+    0,
+    0
+  ],
+  "sha256_integer_matrix_coefficients": "13342d54971e91e04d9801da59739b664706f7ee7c9b4e0681703d2dc6cccdd7"
+}

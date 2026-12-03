@@ -1,0 +1,27 @@
+{
+  "generated": {
+    "n5.slp": {
+      "instructions": 90,
+      "sha256": "73cb22228c27f3086b942e91dbec59e7e25ee1cbb7509ccefd7f4984a32d9749"
+    },
+    "n6.slp": {
+      "instructions": 4038,
+      "sha256": "c97a06c73f316a85aa342ba008977aa9da427c0fd7798253af1a1bc546306c0a"
+    }
+  },
+  "official_checker_sha256": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+  "official_local_result": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 41.9789,
+    "cost_n6": 4038,
+    "cost_n5": 90,
+    "track_scores": {
+      "n6": 33.442,
+      "n5": 76.127
+    },
+    "records_version": "732569e3ac6c",
+    "message": "n6.slp correct, 4038 operations (degree bound 687594512); n5.slp correct, 90 operations (degree bound 20) | track scores n6 33.4420, n5 76.1270 | 2.6s | using built-in records (records file not present)"
+  }
+}

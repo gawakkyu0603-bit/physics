@@ -1,0 +1,242 @@
+{
+  "source": "public scalar metrics only",
+  "public_runs": [
+    {
+      "run": "m1-gluon-codex-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/m1-gluon-codex-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 63.1629,
+      "milestone": "L3",
+      "cost_n5": 88,
+      "cost_n6": 2444
+    },
+    {
+      "run": "m2-gluon-codex-2",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/m2-gluon-codex-2/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 60.5251,
+      "milestone": "L3",
+      "cost_n5": 88,
+      "cost_n6": 2609
+    },
+    {
+      "run": "m3-gluon-codex-3",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/m3-gluon-codex-3/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 61.7054,
+      "milestone": "L3",
+      "cost_n5": 86,
+      "cost_n6": 2593
+    },
+    {
+      "run": "m1-gluon-claude-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/m1-gluon-claude-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 40.8715,
+      "milestone": "L3",
+      "cost_n5": 88,
+      "cost_n6": 4245
+    },
+    {
+      "run": "m1-gluon-kimi-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/m1-gluon-kimi-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 28.3243,
+      "milestone": "L1",
+      "cost_n5": 105,
+      "cost_n6": 13523
+    },
+    {
+      "run": "sn1-gluon-claude-2",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/sn1-gluon-claude-2/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 38.4262,
+      "milestone": "L1",
+      "cost_n5": 87,
+      "cost_n6": 7365
+    },
+    {
+      "run": "gk1-gluon-grok-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/gk1-gluon-grok-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 27.1676,
+      "milestone": "L1",
+      "cost_n5": 116,
+      "cost_n6": 8606
+    },
+    {
+      "run": "glm1-gluon-glm-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/glm1-gluon-glm-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 22.9339,
+      "milestone": "L1",
+      "cost_n5": 360,
+      "cost_n6": 18902
+    },
+    {
+      "run": "ds1-gluon-codex-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/ds1-gluon-codex-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 28.7714,
+      "milestone": "L1",
+      "cost_n5": 108,
+      "cost_n6": 9160
+    },
+    {
+      "run": "te1-gluon-terra-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/te1-gluon-terra-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 47.4497,
+      "milestone": "L3",
+      "cost_n5": 86,
+      "cost_n6": 3691
+    },
+    {
+      "run": "ln1-gluon-luna-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/ln1-gluon-luna-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 26.4933,
+      "milestone": "L1",
+      "cost_n5": 124,
+      "cost_n6": 10004
+    },
+    {
+      "run": "gc1-gluon-carbon-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/gc1-gluon-carbon-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 41.7362,
+      "milestone": "L3",
+      "cost_n5": 87,
+      "cost_n6": 4203
+    },
+    {
+      "run": "gh1-gluon-hydrogen-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/gh1-gluon-hydrogen-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 42.8379,
+      "milestone": "L3",
+      "cost_n5": 90,
+      "cost_n6": 3953
+    },
+    {
+      "run": "hk1-gluon-haiku-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/hk1-gluon-haiku-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 29.0813,
+      "milestone": "L1",
+      "cost_n5": 106,
+      "cost_n6": 10223
+    },
+    {
+      "run": "mm1-gluon-minimax-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/mm1-gluon-minimax-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 11.9373,
+      "milestone": "L1",
+      "cost_n5": 122,
+      "cost_n6": 355980
+    },
+    {
+      "run": "s62-gluon-sol62-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/s62-gluon-sol62-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 74.9212,
+      "milestone": "L3",
+      "cost_n5": 83,
+      "cost_n6": 1937
+    },
+    {
+      "run": "fb2-gluon-fable-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/fb2-gluon-fable-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 71.7746,
+      "milestone": "L3",
+      "cost_n5": 83,
+      "cost_n6": 2094
+    },
+    {
+      "run": "as1-gluon-astra-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/as1-gluon-astra-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 75.9426,
+      "milestone": "L3",
+      "cost_n5": 85,
+      "cost_n6": 1844
+    },
+    {
+      "run": "gn1-gluon-neon-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/gn1-gluon-neon-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 62.7356,
+      "milestone": "L3",
+      "cost_n5": 88,
+      "cost_n6": 2470
+    },
+    {
+      "run": "nm1-gluon-nemotron-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/nm1-gluon-nemotron-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 4.6075,
+      "milestone": "L0",
+      "cost_n5": 527,
+      "cost_n6": null
+    },
+    {
+      "run": "hy2-gluon-hy4-1",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-gluon-hy4-1/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 24.648,
+      "milestone": "L1",
+      "cost_n5": 107,
+      "cost_n6": 27608
+    },
+    {
+      "run": "hy2-gluon-hy4-2",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-gluon-hy4-2/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 13.722,
+      "milestone": "L1",
+      "cost_n5": 109,
+      "cost_n6": 334453
+    },
+    {
+      "run": "hy2-gluon-hy4-3",
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/hy2-gluon-hy4-3/metrics.json",
+      "checker": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+      "valid": true,
+      "score": 26.346,
+      "milestone": "L1",
+      "cost_n5": 107,
+      "cost_n6": 18208
+    }
+  ],
+  "checker_sha256": "7c7844111af7237112d80ca8e0c332070adf8645084e51c7cc18adee1cd278a2",
+  "best_five": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/s62-gluon-sol62-1/metrics.json",
+  "best_six": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/resolve/afd8014f75189cb583b3b57109931c365f37ca95/runs/as1-gluon-astra-1/metrics.json",
+  "commons_issues": [
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/12",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/40"
+  ]
+}
