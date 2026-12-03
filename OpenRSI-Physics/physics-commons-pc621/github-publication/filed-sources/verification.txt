@@ -1,0 +1,73 @@
+PC-621 reproducibility run
+Run completed 2026-12-03 11:29:52 UTC.
+CPython 3.14.7, Windows AMD64.
+NumPy 2.4.2; SciPy 1.17.1.
+Each command below was executed from the materials folder and exited with code 0.
+The rational controls use fractions. Floating-point lines report numerical comparisons.
+
+python -B tree_moments.py
+{'mean_f': '0.0000072980273472702973148895209035280569651988465866187348016104570039', 'mean_g': '0.0000072980273472702973148895209035280569651988465866187348016104570039', 'joint': '0.037038306416540912320068021823775184040033241121617289720657115348', 'cov': '0.037038306363279709158562889022933335726244939275295049076177003416', 'lower': '0.012516934476451510180534098787079064323176814744256100142765867883', 'free_components': '1'}
+
+python -B check_tree_moments.py
+{
+  "exact_rational_physical_cases": 56,
+  "exact_kernel": "1+c*dot on each edge",
+  "exact_chain_edges": 1500,
+  "exact_chain_joint": "1/3",
+  "exponential_star_covariance": "0.037038306363279709158562889022933335726244939275295049076177003415",
+  "exponential_star_lower": "0.012516934476451510180534098787079064323176814744256100142765867883",
+  "exponential_tree_cases": 2200,
+  "strictly_positive": 1083,
+  "predicted_zero": 1117,
+  "positive_angular_remainders": 446,
+  "max_free_components": 5
+}
+
+python -B pc621-independent-check.py
+crossed-star n= 3 cov= ['0.0370382974477', '0.0370383152782'] bound= ['0.0125169344764', '0.0125169344765']
+crossed-star-with-bonds n= 5 cov= ['8.84881208012e-06', '8.84920631719e-06'] bound= ['6.13474370294e-06', '6.13474370296e-06']
+crossed-chain-zero-J n= 7 cov= ['0.00291545189504', '0.00291545189504'] bound= ['0.00291545189504', '0.00291545189504']
+zero-edge-odd n= 4 cov= ['-1.39278177582e-11', '1.39278177582e-11'] bound= ['0', '0']
+disjoint-through-center n= 3 cov= ['-8.64662105705e-09', '8.64453629309e-09'] bound= ['-2.61671966488e-17', '2.61671966488e-17']
+odd-bond-powers n= 3 cov= ['0.110931912386', '0.11093191242'] bound= ['0.110931912386', '0.11093191242']
+
+python -B check_terminal_blocks.py
+physical Gibbs [370363824032, 370400947142] / 10^13
+terminal transfer [370382385197, 370382386100] / 10^13
+longitudinal lower bound [125130403389, 125130403845] / 10^13
+angular increment [245251981808, 245251982256] / 10^13
+
+python -B pc621-decorated-check.py
+Wheatstone 3 [(1.0071109065, 1.0071109943), (1.0137088754, 1.0137089632), (1.0203401207, 1.0203402085), (1.0270047754, 1.0270048632), (1.0337029729, 1.0337030608)]
+ratio at r=1/2 and 1 1.0131160053360122 1.0264042183656268
+disconnected positive subgraph: only constant coefficients through degree 9 3
+Wheatstone 5 [(1.0042705836, 1.0042706714), (1.0081141975, 1.0081142853), (1.0119702102, 1.011970298), (1.0158386559, 1.0158387438), (1.0197195691, 1.0197196569)]
+ratio at r=1/2 and 1 1.0076621973395858 1.015383201032234
+disconnected positive subgraph: only constant coefficients through degree 9 5
+
+python -B path-harmonics/independent-sphere-check.py
+zero-J degree-three forest joint [0.00390625, 0.00390625] forest_product [0.00390625, 0.00390625] covariance [0.00390625, 0.00390625]
+heterogeneous split-interval forest joint [4.16857800274324e-05, 4.1685832472020644e-05] forest_product [4.168580624993664e-05, 4.1685806249936644e-05] covariance [4.168578002743218e-05, 4.168583247202077e-05]
+different degrees on one shared segment joint [0.005820809157979519, 0.005820809449332231] forest_product [0.005820809303860126, 0.005820809303871753] covariance [0.005819688488122784, 0.0058196887837135974]
+circle harmonics of degrees two and three joint [0.016119136630620715, 0.016119136918489096] forest_product [0.01611913677555553, 0.016119136775578007] covariance [0.016119136370676603, 0.016119136658620522]
+four-cycle failure of factorization joint [0.008, 0.008] forest_product [0.0016, 0.0016] covariance [0.008, 0.008]
+
+python -B path-harmonics/verify_blocks.py
+Bridge (0.3, 0.7, 0.9, 0.2, 0.6): active=True, k(-1)=1.160208907, k(1)=1.609390249
+Bridge (0.3, 0, 0, 0.2, 0.6): active=True, k(-1)=1.080074245, k(1)=1.088474354
+Bridge (0.3, 0, 0, 0.2, 0): active=False, k(-1)=1.02184831, k(1)=1.02184831
+Four triangles: covariance=0.0370805025975, lower=0.0134222773011, error=6.94e-18
+
+python -B path-harmonics/verify_harmonics.py
+degrees=[2, 3] J=[0.6, 1.7, 0.9] mixed=1.97218498397e-05 covariance=1.89335141271e-05 max_error_order12=5.76e-20
+degrees=[2, 2, 2] J=[1.1, 0.75, 2.1, 0.55] mixed=7.94400224539e-05 covariance=7.93620892033e-05 max_error_order12=9.49e-20
+degrees=[2, 3, 1, 2] J=[1.3, 0.95, 2.4, 1.8, 0.78] mixed=7.82929436723e-06 covariance=7.82328391015e-06 max_error_order12=1.69e-21
+degrees=[2, 2, 1, 2] J=[1.3, 0.0, 2.4, 1.8, 0.78] mixed=4.80768289575e-05 covariance=4.80768289575e-05 max_error_order12=4.07e-20
+
+Official Physics Commons task PC-000621 v1.0.0, unmodified local verifier.
+Source: https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/main/tasks/PC-000621
+Checker SHA-256 f00901727183a0c240e2c1ed216b0cd3c5fc1765c76d0b865d5bc2d648e247b4
+python -B <official-task>/tests/verifier/check.py submission
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "missing submission\\Solution.lean"}
+The sole formal target is pc000621_second_griffiths (all finite graphs and all monomials).
+The local checker returned before starting Lean. The analytic restricted statements have no formal score.

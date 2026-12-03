@@ -1,0 +1,328 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,geometry,xcolor,hyperref,booktabs}
+\geometry{left=25mm,right=25mm,top=21mm,bottom=22mm}
+\definecolor{ink}{RGB}{24,68,88}
+\hypersetup{colorlinks=true,allcolors=ink,pdfauthor={Yohtaro Soga},
+ pdftitle={Quantitative Griffiths inequalities for paths in classical rotor networks}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\setcounter{secnumdepth}{1}\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newif\ifpcfiled
+\input{submission-record}
+\newcommand{\recordline}{\ifpcfiled
+  Submitted to \href{\PCSubmissionURL}{OpenRSI-Physics, Issue \#\PCSubmissionIssue} on \PCSubmissionTime.\\
+  \href{\PCMaterialsURL}{Original materials at revision \texttt{\PCMaterialsShort}.}
+  \else Private draft. This manuscript has not been submitted to OpenRSI-Physics.\fi}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Quantitative Griffiths inequalities for paths\\[2pt] in classical rotor networks\par}
+\vspace{7pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small\recordline}\par
+\end{center}
+\begin{abstract}\noindent
+We study products of scalar products between spins in a finite classical
+\(O(n)\) ferromagnet. On a tree, each nonlocal observation is determined by the
+path between its two endpoints. When the paths in each of two products are
+edge-disjoint, we obtain an explicit lower bound for their covariance,
+characterize its zeros and evaluate the joint moment by a two-state recursion.
+Any powers of local bond variables may be included. The same formulas apply when
+each edge is replaced by a finite two-terminal ferromagnetic network, provided
+that observations use the terminal vertices. For ordinary tree interactions we
+obtain a second formula: arbitrary zonal spherical harmonics can be placed on the
+paths if the graph of shared segments is a forest. The joint moment factors over
+those segments and the covariance is nonnegative. These results leave open the
+unrestricted invariant second Griffiths inequality.
+\end{abstract}
+\section{The question and earlier results}
+Consider two monomials in the scalar products of finite unit-vector spins with
+ferromagnetic interactions. Is their covariance nonnegative? A positive answer
+would extend by bilinearity to nonnegative linear combinations of those monomials.
+Simon stated Problem 5C for three-component spins, and Physics Commons PC-621 asks
+for a proof at every spin dimension \(n\ge3\) \cite{simon,pc}. Above the planar case,
+noncommuting rotations obstruct extensions of the strongest known arguments.
+Ginibre's theory covers planar rotors \cite{ginibre}. Herbst proved the general
+invariant monomial inequality when all couplings vanish \cite{herbst}.
+
+The organizers' Frontier 64 report credits an earlier GPT-6.2 Astra run with
+qualitative results on forests, three sites and rank-one blocks. The report
+describes these results as unscored and unaudited \cite{frontier}. Our
+contribution on forests concerns a quantitative lower bound, its equality
+conditions and two exact formulas for specified observables. The first permits
+cycles among overlapping observed paths. The second permits spherical harmonics
+of arbitrary degrees. Its individual observables can have negative ordinary
+monomial coefficients.
+
+Two separate graphs will enter the argument. The interaction tree carries the
+Gibbs couplings; the graph on observed paths records which pairs share an
+interaction edge. A third construction replaces edges of the interaction tree by
+graphs with private interiors. In that construction the observed sites lie on
+the remaining tree of terminals.
+\newpage
+\section{Path monomials and local powers}
+Consider free boundary conditions on a finite tree (or a finite tree carrying the support of all nonzero interactions). For unit spins \(\sigma_v\in S^{n-1}\) and finite \(J_e\ge0\), the Gibbs measure relative to independent uniform spins has density proportional to \(\exp(\sum_{e=uv}J_e\sigma_u\cdot\sigma_v)\). The following gives a restricted form of the invariant second Griffiths inequality asked in PC-621. The proof works for \(n\ge2\), including every \(n\ge3\) in that problem.
+
+Let \(Y_e=\sigma_u\cdot\sigma_v\) for tree edges. For a simple path \(P\) of positive length with endpoints \(a,b\), put \(X_P=\sigma_a\cdot\sigma_b\). Consider
+\[
+ F=\prod_eY_e^{a_e}\prod_{P\in\mathcal P}X_P,\qquad
+ G=\prod_eY_e^{b_e}\prod_{Q\in\mathcal Q}X_Q
+\]
+for arbitrary nonnegative integer exponents. Each path family separately is edge-disjoint. Paths in different families may coincide or overlap without restriction, and any paths may meet at a vertex. Length-one factors may always be absorbed in the integer powers. Set
+\(\alpha_e=a_e+\boldsymbol1_{\{e\in\cup\mathcal P\}}\) and \(\beta_e=b_e+\boldsymbol1_{\{e\in\cup\mathcal Q\}}\).
+
+Let \(m_{e,k}=\int_{-1}^1 t^k e^{J_e t}(1-t^2)^{(n-3)/2}dt/\int_{-1}^1 e^{J_e t}(1-t^2)^{(n-3)/2}dt\), so \(m_{e,0}=1\). Then
+\[
+ \operatorname{Cov}(F,G)\ \ge\
+ \prod_e m_{e,\alpha_e+\beta_e}
+ -\left(\prod_e m_{e,\alpha_e}\right)\left(\prod_e m_{e,\beta_e}\right)\ \ge 0. \tag{1}
+\]
+Moreover the left covariance is strictly positive precisely when both of the following conditions hold:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Some edge satisfies \(\alpha_e\beta_e>0\).
+\item
+  Every edge with \(J_e=0\) has \(\alpha_e+\beta_e\) even.
+\end{enumerate}
+
+The two observable families may be added with nonnegative coefficients whenever (1) applies to every cross-pair of monomials. Arbitrary products may reuse the same nonlocal path within one color; such products are beyond the theorem.
+
+\subsection{Independent edge frames}
+
+Root the tree. Sample a Haar orthogonal root frame \(U_o\in O(n)\). For each edge directed away from the root take an independent \(R_e\in O(n)\) with density proportional to \(e^{J_e(R_e)_{00}}\) relative to Haar measure. With \(U_v=U_uR_e\) at the child, set \(\sigma_v=U_v e_0\). Conditioning on a parent frame produces exactly the kernel \(e^{J_e \sigma_u\cdot \sigma_v}\) against surface measure, normalized by a site-independent constant. Multiplying the tree transition kernels verifies the Gibbs law; the spins on adjacent branches are generated independently given their parent.
+
+Thus \(Y_e=(R_e)_{00}\) are independent with the one-variable laws above. Along any path, \(X_P=e_0^T\prod_{e\in P}R_e^{\epsilon_e}e_0\), with \(R_e^{-1}=R_e^T\) for traversal against the root orientation. The telescoping formula follows from \(U_a^TU_b\), so it includes paths passing through a branching point. Indices in every matrix element below refer to the original \(R_e\); traversal in the reverse direction swaps the two indices.
+
+\subsection{First and second entry moments}
+
+Condition on \(Y_e=t\). The distribution is invariant under independent left and right multiplication by \(\operatorname{diag}(1,V)\), \(V\in O(n-1)\). A reflection of one perpendicular row or column shows
+\[
+ \mathbb E[R_{ij}\mid t]=t\,\delta_{i0}\delta_{j0},\quad
+ \mathbb E[R_{ij}R_{kl}\mid t]=\delta_{ik}\delta_{jl}W_{ij}(t).
+\]
+Here \(W_{ij}=\mathbb E[R_{ij}^2\mid t]\). Orthogonality and perpendicular permutation symmetry give
+\[
+ W_{00}=t^2,\quad W_{0b}=W_{a0}=(1-t^2)/(n-1),\quad
+ W_{ab}=(n-2+t^2)/(n-1)^2\quad (a,b>0).
+\]
+In particular these are nonnegative and even. Using \(O(n)\), including reflections, merely supplies auxiliary frames; their spin marginal is the specified spherical model. For \(n=2\) the same formulas apply.
+
+Expand every path matrix product by summing all its intermediate coordinate indices. In \(F\) alone each used path edge is traversed once and every contributing index is zero. Therefore \(\mathbb EF=\prod_e m_{e,\alpha_e}\); similarly \(\mathbb EG=\prod_e m_{e,\beta_e}\). In \(FG\) an edge is crossed zero, one, or two times by path factors. Its integrated entry, including the local power \(Y_e^{a_e+b_e}\), is either zero by reflection, a moment \(m_{e,k}\), or an integral of \(t^kW_{ij}(t)\) against the tilted law. Each is nonnegative. Indeed conditional on \(|t|=r\), the sign has expectation \(\tanh(J_e r)\ge0\). Independence makes every indexed global term nonnegative. The assignment having all coordinate indices zero contributes exactly \(\prod_e m_{e,\alpha_e+\beta_e}\), which proves the first inequality.
+
+For one tilted cosine \(T\), condition on \(r=|T|\). The conditional means of its powers are \(r^k\) for even \(k\) and \(r^k\tanh(Jr)\) for odd \(k\). Both are nondecreasing and nonnegative in \(r\). The conditional covariance of any two powers vanishes unless both are odd, in which case it is \(r^{a+b}\operatorname{sech}^2(Jr)\). The total covariance formula, followed by the Chebyshev association inequality for the scalar radius, gives \(m_{a+b}\ge m_a m_b\). Since all moments are nonnegative, multiplication proves the second inequality in (1).
+
+\subsection{Exact zero cases}
+
+If no edge is used by both sides, \(F\) and \(G\) depend on disjoint families of independent frame increments. If an edge at \(J_e=0\) has \(\alpha_e+\beta_e\) odd, every integral for \(FG\) vanishes on this edge: the parity of its integrand is exactly the sum of the local powers and the traversal count, since two-entry moments are even. At least one of \(\mathbb EF,\mathbb EG\) also vanishes. These are valid zero mechanisms.
+
+Suppose both listed conditions hold. Then every \(m_{e,\alpha_e+\beta_e}>0\). If \((\mathbb EF)(\mathbb EG)=0\), (1) is already strict. Otherwise, on any shared edge at positive coupling, the conditional means for two positive powers are strictly increasing in \(r\), and the radius has a nondegenerate continuous law. At \(J_e=0\), positivity of both individual moments forces both exponents even; their conditional means are again strictly increasing. Thus one factor in the one-variable comparison is strict, and all remaining factors are positive. This proves the characterization.
+
+\subsection{Exact binary transfer formula}
+
+Write \(d_e=a_e+b_e\) and \(\ell_e\in\{0,1,2\}\) for the total number of path traversals. After identifying the two occurrences of each doubly traversed half-edge, create a local graph at each vertex \(v\). The nodes are the incident used half-edges. Whenever a path passes through \(v\), join its entering and exiting half-edges, keeping the two separate joins when the two colors use the same turn. Pin a half-edge to coordinate zero if its path ends at \(v\) or if the edge is singly traversed. Path multiplication identifies indices along each join. The nonzero two-entry moment identifies the coordinate of the two traversals at each end of their common edge. Consequently every local connected component has one common coordinate. The components without any pin are cycles alternating between the two colors, allowing a two-edge cycle formed by the same turn in both colors.
+
+For every unpinned component \(C\), sum a binary label \(s_C=0,1\). Label zero represents the longitudinal coordinate, and label one represents any of the \(n-1\) transverse coordinates; write \(s=0\) for components containing a pin. For a doubly used edge let \(C_v(e),C_w(e)\) be the components at its two ends. Define
+\[
+ U_e=\begin{pmatrix}
+ m_{e,d_e+2}&(m_{e,d_e}-m_{e,d_e+2})/(n-1)\\
+ (m_{e,d_e}-m_{e,d_e+2})/(n-1)&((n-2)m_{e,d_e}+m_{e,d_e+2})/(n-1)^2
+ \end{pmatrix}.
+\]
+The exact joint moment is
+\[
+ \mathbb E FG=
+ \prod_{\ell_e=0}m_{e,d_e}\prod_{\ell_e=1}m_{e,d_e+1}
+ \sum_{s}(n-1)^{\sum_C s_C}
+ \prod_{\ell_e=2}U_e\big(s_{C_v(e)},s_{C_w(e)}\big).
+\]
+Indeed the two-entry moments depend only on whether each end index is longitudinal or transverse; they do not require the index at one end to equal the index at the other. Each transverse local component therefore contributes exactly \(n-1\) choices. The graph whose nodes are local components and whose edges are the doubly traversed physical edges is a forest: any cycle would give a closed trail in the physical tree traversing each of its physical edges at most once. Products contributed by pinned components can be held fixed. Summing each free leaf's two labels inwards gives the exact joint moment in \(O(|V|)\) scalar operations once the local scalar moments and path incidences are given. Constructing path incidences from explicitly listed paths is linear in their total length (at most \(2|E|\) for the two colors).
+
+At finite couplings and \(n\ge3\), every entry of \(U_e\) is strictly positive whenever the required parity condition holds at zero-coupling edges of multiplicity two. This follows immediately by integrating the displayed strictly positive even conditional functions on \(0<|t|<1\) with the conditional sign mean. Thus, if the parity condition holds globally, the first inequality in (1) is an equality exactly when there is no unpinned alternating cycle at any vertex. Otherwise at least one assignment with a transverse index contributes strictly above the all-zero lower bound. This equality question concerns the extra angular contribution; the criterion above characterizes the vanishing of the full covariance.
+
+For example, on a four-leaf star take \(F=X_{12}X_{34}\) and \(G=X_{13}X_{24}\), with the indices denoting the four leaves. The center has a single unpinned alternating four-cycle; the leaves are pinned. With optional edge powers as before, the angular increment over the longitudinal term is exactly
+\[
+  (n-1)^{-3}\prod_{i=1}^4(m_{i,d_i}-m_{i,d_i+2}).
+\]
+At \(n=3,\ J_i=0,\ d_i=0\), this gives \(2/81\). The all-zero term is \(1/81\), so the joint moment is \(1/27\), whereas each separate mean is zero. Direct integration against independent sphere spins gives the same number by one trace of four identity matrices divided by \(3^4\).
+
+The finite-coupling crossing has a separate physical-spin verification. Condition on the central spin and let \(P_0\) project onto its span. With local degree \(d_i\), the conditional second-moment tensor at leaf \(i\) is
+\[
+ M_i=\mathbb E[Y_i^{d_i}\sigma_i\sigma_i^T\mid\sigma_0]
+ =m_{i,d_i+2}P_0+
+ \frac{m_{i,d_i}-m_{i,d_i+2}}{n-1}(I-P_0).
+\]
+The four observed dot products contract to one trace of the four matrices. Multiplying the commuting projectors gives the longitudinal product plus the displayed increment. The four observable edges on the leaves, together with the interaction star, form exactly the four-wheel \(W_4\); the four observable factors share no center. At \(n=3,\ d_i=0,\ (J_i)=(1/8,1/7,1/6,1/5)\), the covariance is \(0.037038306363279709\ldots\), and its scalar lower bound is \(0.012516934476451510\ldots\). Direct spherical integration with rational Taylor remainders independently encloses these quantities in \([0.0370382974477,0.0370383152782]\) and \([0.0125169344764,0.0125169344765]\), respectively.
+
+\subsection{What breaks at three paths per edge}
+
+The second-moment argument cannot be applied without controlling congestion. In the same conditional frame law,
+\[
+ \mathbb E[R_{i0}R_{ij}R_{0j}\mid R_{00}=t]
+   =-\frac{t(1-t^2)}{(n-1)^2},\qquad i,j>0 .
+\]
+To check it, sum the identity over \(i,j>0\); column orthogonality gives \(\sum_{i>0}R_{i0}R_{ij}=-tR_{0j}\). All \((n-1)^2\) summands have the same expectation by perpendicular permutation symmetry. Hence the third entry moment can be negative at a strictly ferromagnetically favored angle. This is an obstruction to the entrywise proof, not a negative Gibbs covariance.
+
+
+\section{Two-terminal networks on the edges of a tree}
+\textbf{Decorated interaction graphs.} Let \(T\) be a finite tree on distinguished sites. For each skeleton edge \(e=uv\), take any finite graph \(H_e\) with terminals \(u,v\), give its edges finite nonnegative dot-product couplings, and use independent uniform single-spin measures in dimension \(n\ge2\). All vertices of \(H_e\) other than its terminals are private to that block and there are no further interactions. In particular a block can contain cycles or a complete graph of unbounded size. The observed dot products are between distinguished sites. Paths and local powers in the two-family theorem refer to the skeleton. A local skeleton factor is the scalar product of the two terminals of a block, whether or not they carry a direct interaction. Integrating private spins leaves an effective edge density \(k_e(x\cdot y)>0\). Define a block to be active if its terminals are joined by a path all of whose couplings are strictly positive.
+
+The monotonicity of the pinned pair density on arbitrary finite graphs was proved by Cohen-Alloro and Peled for a common monotone potential. Their result includes every spin dimension and gives a non-strict inequality. In three spin dimensions Tomar gives positive coefficients for two-terminal weights in the shifted variable. We include the reflection argument to handle the positive-path strictness test with inhomogeneous couplings and to identify the moments needed by the several-path formula. \href{https://arxiv.org/pdf/1711.00259\#page=5}{Cohen-Alloro and Peled, Theorem 1.3} · \href{https://www.mefyi.com/papers/o3-o4-bond-correlation/}{Tomar, Lemma 3.5 and Proposition 5.4}
+
+\textbf{Endpoint lemma.} The unnormalized two-terminal density \(k(t)\) of any one block is strictly increasing on \([-1,1]\) when the block is active; it is constant otherwise.
+
+Rotation invariance gives dependence only on \(t\). For \(t>t'\), choose \(x,y,y'\) unit with \(x\cdot y=t,\ x\cdot y'=t'\); reflection across the plane with unit normal \(h=(y-y')/|y-y'|\) takes \(y\) to \(y'\). We have \(y\cdot h>0\) and \(x\cdot h>0\). Decompose each spin into its projection \(z_i\) orthogonal to \(h\) and its signed normal coordinate \(\epsilon_i a_i\), \(a_i\ge0\). The terminal projections and absolute coordinates are identical in the two partition functions. For the private spins, after conditioning on the projections (including the absolute coordinates), the reference law gives independent equiprobable signs almost surely. The Boltzmann weight is
+\[
+ e^{\sum_{ij}J_{ij}z_i\cdot z_j}
+ e^{\sum_{ij}J_{ij}a_i a_j\epsilon_i\epsilon_j}.
+\]
+The second factor is a zero-field ferromagnetic Ising model. Its pinned partition functions \(Z_{++},Z_{+-}\) at the two terminals satisfy \(Z_{++}-Z_{+-}=(Z_{\rm Ising}/2)\langle\epsilon_u\epsilon_v\rangle\) with counting measure on signs. Expand each edge exponential as \(\cosh K(1+\epsilon_i\epsilon_j\tanh K)\) with \(K=J_{ij}a_i a_j\). The numerator of the Ising correlation sums nonnegative edge-set weights with odd boundary \(\{u,v\}\), and its denominator sums weights with empty odd boundary. Thus it is strictly positive precisely when the terminals are connected by positive Ising couplings. Almost surely every private \(a_i>0\), and the chosen terminal absolute coordinates are positive. Integration yields the strict comparison. When no positive path joins the terminals the pinned integral factors into independent rotation-invariant parts, so \(k\) is constant. The reflection and embedded Ising idea is classical. \href{https://doi.org/10.1103/PhysRevLett.62.361}{Wolff, Phys. Rev.~Lett. 62, 361}
+
+\textbf{Quantitative consequence.} In the two-family bound and the exact two-state formula, use the block moments
+\[
+ m_{e,d}=
+ \frac{\int_{-1}^{1} t^d k_e(t)(1-t^2)^{(n-3)/2}\,dt}
+ {\int_{-1}^{1} k_e(t)(1-t^2)^{(n-3)/2}\,dt}.
+\]
+Both formulas hold, including arbitrary allowed crossings of paths. Covariance is strictly positive if and only if some skeleton edge is used by both observables (including local powers), and every inactive block carries even total multiplicity. The resulting joint moment needs a linear number of two-state contractions \textbf{after} the moments of the blocks are available. Computing those moments inside an arbitrary interacting block is a separate integration.
+
+To prove the consequence, the skeleton edge frames now have independent densities proportional to \(k_e(o^Tg o)\). Conditional tensor moments at fixed longitudinal entry are unchanged. At \(r=|o^Tg o|\), the conditional sign bias is \((k_e(r)-k_e(-r))/(k_e(r)+k_e(-r))\). It vanishes identically on an inactive block. On an active block it is positive and increasing for \(0<r<1\), because \(k_e(r)/k_e(-r)\) is strictly increasing. This is all that the one-variable covariance and parity arguments use from the exponential density. The radius has full support and the conditional angular coefficients used in the two-state formula stay nonnegative. The proof of the two-family theorem and its strictness criterion therefore applies with the moments above. The harmonic comparison via a mixture of spherical heat kernels was proved for elementary exponential tree edges and has not been used for arbitrary blocks.
+
+\textbf{A general-graph corollary.} In any finite zero-field ferromagnetic rotor graph of dimension \(n\ge2\), let \(X=\sigma_u\cdot\sigma_v\) for two different vertices. For all positive integers \(a,b\), \(\mathrm{Cov}(X^a,X^b)\ge0\). It is strictly positive when \(u,v\) are joined by positive bonds. If they are disconnected in the positive-bond graph, it is strictly positive exactly when \(a+b\) is even. This follows by taking the skeleton to be a single edge. The conclusion covers repeated powers even when one power is even and the other odd. For two odd powers or two even powers simpler one-variable arguments are available. For a multi-observable cyclic example, replace each spoke of the four-leaf crossing example by a triangle with positive couplings and observe the same four leaf pairs. Each two-terminal density is then strictly increasing and the quantitative covariance and the extra transverse term are still exact with the corresponding block moments.
+
+
+\section{Harmonics on a forest of shared paths}
+Let a finite tree carry unit spins in dimension \(n\ge2\), uniform single-site measure and free boundary, with density proportional to \(\prod_e\exp(J_e\,\sigma_u\cdot\sigma_v)\), \(0\le J_e<\infty\). Write \(X_P=\sigma_a\cdot\sigma_b\) for the endpoint spins of a nonempty simple path \(P=[a,b]\). Let \(Z_l\) be the degree-\(l\) spherical zonal polynomial, normalized by \(Z_l(1)=1\). In dimension two use \(Z_l(\cos\theta)=\cos(l\theta)\).
+
+\textbf{Theorem.} Take red and blue path families, each internally edge-disjoint. Form a graph on the paths by joining red and blue paths whenever they share an edge. Suppose this graph is a forest. Decorate each path \(i\) with a nonnegative integer degree \(l_i\). Write \(S_{ij}=P_i\cap P_j\) for the chain of shared edges of adjacent paths. Let \(r_l(J)=I_{\nu+l}(J)/I_\nu(J)\), \(\nu=(n-2)/2\), extended by \(r_0(0)=1,\ r_l(0)=0\) for \(l>0\). Put \(R_l(S)=\prod_{e\in S}r_l(J_e)\). Define \(L_{lkh}\) by \(Z_l Z_k=\sum_h L_{lkh}Z_h\) and \(B_{lk}(S)=\sum_h L_{lkh}R_h(S)\). Then
+\[
+ \mathbb E\prod_i Z_{l_i}(X_{P_i})
+ =\prod_{e\ {\rm used\ just\ by}\ i}r_{l_i}(J_e)
+     \prod_{\{i,j\}\ {\rm adjacent}}B_{l_i l_j}(S_{ij}).
+\]
+The covariance of the red product and the blue product is nonnegative. The conclusion extends to any separately chosen polynomial on each path with nonnegative coefficients in the normalized zonal basis, in particular all powers \(x^d\). Absolutely summable nonnegative zonal expansions follow by uniform approximation.
+
+\textbf{Independent increments and the product formula.} Put \(G=O(n)\), \(o=e_1\), \(K=\{g:go=o\}\). Give each oriented tree edge an independent random matrix with probability density proportional to \(\exp(J_e o^{T}g o)\) relative to Haar measure on \(G\). Include a Haar root frame, and multiply successively along the tree to obtain frames and first columns at vertices. Each child first column, conditional on its parent, has exactly the required single-edge Gibbs transition; the edge normalizer is independent of the parent. Reversing an edge uses its inverse. The endpoint dot product on any path is \(o^T g_P o\) for its oriented word, independent of the root frame. Thus disjoint edge sets give independent path observables even when paths touch at a vertex.
+
+Write \(\phi_l(g)=Z_l(o^Tg o)\). Spherical averaging has the product formula
+\[
+ \int_K \phi_l(a k b)\,dk=\phi_l(a)\phi_l(b).
+\]
+Indeed in the degree-\(l\) spherical harmonic space, \(\phi_l\) is the matrix coefficient of the unit zonal vector; \(K\)-averaging projects onto its one-dimensional span. This applies also to the two-dimensional real circle harmonic space with full \(O(2)\) symmetry. A finite signed \(K\)-bi-invariant block measure therefore convolves with \(\phi_l\) by its scalar \(\int\phi_l\,d\mu\). The one-edge scalar is \(r_l(J)\) by spherical integration of the exponential (Funk--Hecke, or the Gegenbauer integral for \(I_{\nu+l}\)); on the circle this is the Fourier coefficient of \(\exp(J\cos\theta)\).
+
+\textbf{Eliminating paths.} Root each component of the overlap forest at a path. Eliminate from the leaves upward. For a nonroot path \(i\), retain the word on its single interval shared with its parent. Its two exterior arms consist of exclusive edges and disjoint contiguous blocks previously shared with its children. A child of degree \(k\), upon elimination, leaves the weight \(\phi_k(g_S)\) on the product of the edges of its shared block, times the scalar from its own arms. All these blocks and single edges are independent before weighting. Reversal transposes the word, and \(\phi_k(g^{-1})=\phi_k(g)\); the resulting signed measures stay \(K\)-bi-invariant. Integrating either arm multiplies \(\phi_{l_i}\) of the retained word by the product of arm scalars. An exclusive edge contributes \(r_{l_i}(J_e)\). A child block of degree \(k\) contributes \(\int\phi_{l_i}\phi_k\,d\mu_S=B_{l_i k}(S)\), by the product expansion and convolution along the unweighted chain. An empty arm contributes one. At the root integrate all its blocks and edges the same way. Each exclusive edge and each pair block is counted once. A single isolated path obeys the same formula. Two simple paths on a tree have a connected intersection, and distinct neighbors of a path occupy disjoint edge intervals, as required.
+
+\textbf{Scalar comparison.} The coefficients \(L_{lkh}\) are nonnegative: \(Z_l(u\cdot v)\) is a positive definite kernel by the addition formula; its pointwise product with \(Z_k(u\cdot v)\) is positive definite by the tensor product feature representation. Testing that kernel against each degree-\(h\) harmonic gives a nonnegative eigenvalue and hence \(L_{lkh}\ge0\). Evaluation at one gives \(\sum_h L_{lkh}=1\). Writing \(\lambda_h=h(h+n-2)\), the spherical zonal differential equation gives \(Z'_h(1)=\lambda_h/(n-1)\). Differentiation at one yields \(\sum_h L_{lkh}\lambda_h=\lambda_l+\lambda_k\).
+
+Hartman and Watson proved that for fixed \(J>0\), \(I_{\sqrt{s}}(J)\) is completely monotone in \(s\ge0\). Its positive Laplace representation, normalized after translating the argument by \(\nu^2\), gives a random nonnegative time \(A_e\) with \(r_h(J_e)=\mathbb E\exp(-A_e\lambda_h/2)\) since \((\nu+h)^2-\nu^2=\lambda_h\). Use independent times along \(S\) and set \(A=\sum_{e\in S}A_e\). At fixed \(A\), Jensen's inequality for the weights \(L_{lkh}\) gives \(\sum_hL_{lkh}e^{-A\lambda_h/2}\ge e^{-A(\lambda_l+\lambda_k)/2}\). The two decreasing functions \(e^{-A\lambda_l/2}\) and \(e^{-A\lambda_k/2}\) have nonnegative covariance under any probability measure on \(A\). Thus \(B_{lk}(S)\ge R_l(S)R_k(S)\). Couplings that vanish follow by continuity of bounded expectations. All factors in the product are nonnegative. Within a single color the means factor over edges by independence, giving the claimed covariance. Finally \(Z_1(x)=x\) and repeated multiplication has nonnegative coefficients. The bound \(|Z_h(x)|\le1\) follows from its unit-vector representation and justifies the uniform extension.
+
+\textbf{Scope.} In particular, two arbitrary powers of endpoint dot products are allowed on any two tree paths. A chain of overlapping paths of arbitrarily large length and degrees is allowed. The formula requires acyclicity of the graph on observed paths; a four-leaf star can have a four-cycle of path overlaps. The separate first-degree result handles such a cycle. The sphere harmonics, heat mixture and polynomial linearization are classical inputs. The specific finite-forest product formula and its consequence for repeated nonlocal observables are the proposed partial result. The official PC-621 statement permits all couplings and all observables simultaneously.
+
+\href{https://doi.org/10.1214/aop/1176996606}{Hartman and Watson, Annals of Probability 2 (1974)} · \href{https://doi.org/10.1215/S0012-7094-42-00908-6}{Schoenberg, Duke Mathematical Journal 9 (1942)} · \href{https://inspirehep.net/files/cfd18c3557c52d638211e161c15477d1}{Vuillermot, Kunz and Pfister, earlier sufficient conditions for zonal observables}
+
+\section{Numerical and analytic comparisons}
+The four-leaf example can also be tested on a cyclic interaction graph. Take
+\(n=3\) and replace its first spoke by a triangle whose terminal edge has coupling
+\(J_{01}=1/9\); a private spin \(5\) has couplings \(J_{05}=1/10\) and
+\(J_{15}=1/8\). Give the remaining spokes couplings \(1/7,1/6,1/5\).
+Choose the two crossing leaf matchings and set all local exponents to zero.
+Direct integration over spin \(5\) gives the kernel \(k(t)=e^{t/9}\sinh(s)/s\),
+where \(s^2=(1/10)^2+(1/8)^2+2t/80\). Two independent integrations with
+rational Taylor remainders give the following outward enclosures.
+\begin{center}\small
+\begin{tabular}{@{}lcc@{}}\toprule
+Quantity & Lower endpoint & Upper endpoint\\\midrule
+Direct six-site spin covariance & 0.0370363824032 & 0.0370400947142\\
+Covariance from the terminal formula & 0.0370382385197 & 0.0370382386100\\
+Longitudinal lower bound & 0.0125130403389 & 0.0125130403845\\
+Angular contribution & 0.0245251981808 & 0.0245251982256\\\bottomrule
+\end{tabular}
+\end{center}
+The direct six-site enclosure itself lies strictly above the scalar lower bound.
+The positive angular term remains observable after introducing a cycle with
+nonzero, unequal couplings.
+
+The two-state formula was checked by exact Cartesian spherical integration on
+56 small trees with rational kernels \(1+c_eY_e\), whose conditional sign bias is
+\(c_er\). On a separate 1500-edge free chain, two copies of the same end-to-end
+observation gave the exact joint moment \(1/3\) for \(n=3\). A fixed-seed
+test on 2200 exponential-weight trees found 1083 strictly positive covariances,
+1117 predicted zeros, and 446 positive angular remainders. For the higher harmonics
+we used both direct sphere quadrature and rational spherical moment enclosures.
+The distinction between the formula domains is observable already in dimension
+five: on the free four-leaf crossing example the true four-factor moment is
+\(1/125\), whereas the product for an acyclic overlap graph would give \(1/625\).
+
+The proof by embedded Ising signs uses a classical construction \cite{wolff};
+Cohen-Alloro and Peled already prove monotonicity of pinned marginal densities on
+finite graphs for a common monotone potential (\cite{cap}, Theorem 1.3). Tomar
+obtains further two-terminal kernel results in dimension three. His Theorems
+1.1--1.3 bound covariances of two scalar products on specified graph classes,
+and Theorem 3.2 covers products sharing one observed vertex for \(n=3,4\)
+\cite{tomar}. The four observed pairs on the star have no common vertex;
+adjoining their edges gives precisely the four-wheel \(W_4\). The single-pair
+and same-vertex settings thus give direct comparisons. The quantitative crossing
+formula and its exact equality criteria specify which additional terms survive.
+
+Vuillermot, Kunz and Pfister's 1976 meeting contribution states sufficient conditions
+for second inequalities involving zonal spherical functions and announces a
+Heisenberg--Stanley application \cite{vkp}. The one-page abstract gives no
+overlap-forest product identity. The positivity of spherical linearization
+coefficients, spherical convolution, and the heat-time representation are
+established tools \cite{schoenberg,hw,kent}. The overlap formula identifies how
+their one-segment factors combine in a family of several observations.
+Abdesselam studies related non-Abelian inequalities and determinantal limits
+\cite{abd}. Sylvester exhibited a failure of the stronger Ginibre condition
+in higher dimensions \cite{syl}. Lees withdrew a general-looking component
+claim after identifying a faulty bijection \cite{lees}.
+
+\section{Reproducibility and formal scope}
+The materials include the binary evaluator \texttt{tree\_moments.py}, exact
+Cartesian and decimal controls in \texttt{check\_tree\_moments.py}, the physical
+site integrator \texttt{pc621-independent-check.py}, and the network programs
+\texttt{check\_terminal\_blocks.py} and \texttt{pc621-decorated-check.py}.
+The directory \texttt{path-harmonics/} contains
+\texttt{independent-sphere-check.py}, \texttt{verify\_harmonics.py} and
+\texttt{verify\_blocks.py}. Run each Python file from the materials directory,
+preserving its relative path. The complete commands, outputs and verifier
+decision appear in \texttt{verification.txt}. Exact rational tests use the
+standard library. The floating-point checks recorded CPython 3.14.7, NumPy
+2.4.2 and SciPy 1.17.1.
+
+The sole PC-621 formal target requires the invariant covariance inequality for
+all couplings on all finite graphs and every admissible pair of monomials.
+The official verifier's local run returned a missing \texttt{Solution.lean} and
+no score. These restricted results have no separate automated milestone. The
+related Frontier 64 challenge and its upstream issue require a certified
+strictly negative covariance \cite{frontier,chen}. An OpenRSI-Physics
+submission record, when present on the title page, identifies the public filing.
+
+\textbf{Acknowledgments and license.} OpenAI Codex assisted with derivations,
+literature searches, computations, drafting and internal independent reviews.
+The article and data are available under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The verification programs are licensed under
+\href{https://www.apache.org/licenses/LICENSE-2.0}{Apache 2.0}.
+
+\begingroup\small
+\begin{thebibliography}{99}
+\bibitem{simon} B. Simon, \href{https://www.math.caltech.edu/SimonPapers/R27.pdf}{Fifteen problems in mathematical physics}, Problem 5C, p.\ 432.
+\bibitem{pc} OpenRSI Foundation, \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-621}{Physics Commons PC-621: Second Griffiths inequality for invariant observables of \(O(n)\) rotors}.
+\bibitem{ginibre} J. Ginibre, \href{https://doi.org/10.1007/BF01646537}{General formulation of Griffiths' inequalities}, \emph{Commun. Math. Phys.} \textbf{16}, 310--328 (1970).
+\bibitem{herbst} I. Herbst, \href{https://arxiv.org/abs/2209.11850}{Griffiths inequalities for non-interacting rotors} (2022), Theorem 2.1.
+\bibitem{frontier} OpenPhysics-Bench, \href{https://huggingface.co/datasets/OpenPhysics-Bench/frontier-on-rotor-griffiths2/blob/2d5e5cb5229a8ce46d588cfaaef114460d076615/README.md}{Frontier 64, A finite counterexample to invariant rotor correlation positivity}, task card and prior run summary (2026).
+\bibitem{wolff} U. Wolff, \href{https://doi.org/10.1103/PhysRevLett.62.361}{Collective Monte Carlo updating for spin systems}, \emph{Phys. Rev. Lett.} \textbf{62}, 361 (1989).
+\bibitem{cap} O. Cohen-Alloro and R. Peled, \href{https://arxiv.org/abs/1711.00259}{Rarity of extremal edges in random surfaces and other theoretical applications of cluster algorithms}, \emph{Ann. Appl. Probab.} \textbf{30} (2020), Theorem 1.3.
+\bibitem{tomar} T. S. Tomar, \href{https://www.mefyi.com/papers/o3-o4-bond-correlation/}{Positive correlation of bond energies in the \(O(3)\) and \(O(4)\) models} (2026), Theorems 1.1--1.3, 3.2 and Proposition 5.4.
+\bibitem{vkp} P. A. Vuillermot, H. Kunz and Ch.-Ed. Pfister, \href{https://inspirehep.net/files/cfd18c3557c52d638211e161c15477d1}{Correlation inequalities in a class of lattice systems in statistical mechanics}, meeting abstract, p.\ 614 (1976).
+\bibitem{schoenberg} I. J. Schoenberg, \href{https://doi.org/10.1215/S0012-7094-42-00908-6}{Positive definite functions on spheres}, \emph{Duke Math. J.} \textbf{9} (1942).
+\bibitem{hw} P. Hartman and G. S. Watson, \href{https://doi.org/10.1214/aop/1176996606}{Normal distribution functions on spheres and the modified Bessel functions}, \emph{Ann. Probab.} \textbf{2} (1974).
+\bibitem{kent} J. T. Kent, \href{https://doi.org/10.1112/plms/s3-35.2.359}{The infinite divisibility of the von Mises--Fisher distribution for all values of the parameter in all dimensions}, \emph{Proc. London Math. Soc.} \textbf{35} (1977).
+\bibitem{abd} A. Abdesselam, \href{https://arxiv.org/abs/2207.07603}{Non-Abelian correlation inequalities and stable determinantal polynomials} (2022).
+\bibitem{syl} G. S. Sylvester, \href{https://doi.org/10.1007/BF01198120}{The Ginibre inequality}, \emph{Commun. Math. Phys.} \textbf{73}, 105--114 (1980).
+\bibitem{lees} B. Lees, \href{https://arxiv.org/abs/2205.12928}{Griffiths inequalities for the \(O(N)\)-spin model}, withdrawn 31 March 2026.
+\bibitem{chen} K. Chen, \href{https://github.com/QuantumBFS/quantum.harness/issues/250}{Finite counterexample to invariant-observable Griffiths positivity for \(O(n)\) rotors}, quantum.harness Issue 250 (2026).
+\end{thebibliography}\endgroup
+\end{document}

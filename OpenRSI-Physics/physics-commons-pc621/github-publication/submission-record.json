@@ -1,0 +1,12 @@
+{
+  "problem": "PC-621",
+  "scientific_claim": "partial result",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/143",
+  "submitted_at": "2026-12-03T11:42:49Z",
+  "materials_commit": "3197ddbd54c328e4e8ee423a80841226963b51e1",
+  "primary_pdf_sha256": "7523c685dd94677277fba1a44a1d3d9e219c85abd255952ccf8ba25cd64aee9c",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/3197ddbd54c328e4e8ee423a80841226963b51e1/OpenRSI-Physics/physics-commons-pc621"
+}
