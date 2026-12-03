@@ -272,6 +272,16 @@
       "sha256": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e"
     },
     {
+      "path": "downloads/problem-34-central-configurations.pdf",
+      "role": "document",
+      "sha256": "70967384e5f61cfbd6ff8406464ab8241b80a519b4f91e4ba34763ddc9ceaed5"
+    },
+    {
+      "path": "downloads/problem-34-central-configurations.zip",
+      "role": "document",
+      "sha256": "43420b7b6e1be2f88428a268e1ad91aafa6f2f0916349e94938829aa2116e2d1"
+    },
+    {
       "path": "downloads/problem-5-hubbard-encoding.pdf",
       "role": "document",
       "sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38"
@@ -294,12 +304,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "a96b611ccb647ca01956fede998cccb324515b2f9c721ae810bdd9b33daf86a5"
+      "sha256": "bf6c6d98eec83ef32c3cbccb1444504ea03551eb4886fc3512fbb8d03915707a"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "bac4a5e1f5fd4a3dcbe80f0155ad173dcf94a91fa11986d73de31c02a1f2cf0e"
+      "sha256": "091a089d735be6d105c0ee108bdaaa60db4e32c44b315e1fa612e318898c5899"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -702,6 +712,26 @@
       "sha256": "ad065a85003a9cce7dd760f81df84430bbb27470280717ebdd90eaaca35a4218"
     },
     {
+      "path": "en/openrsi-physics/problem-34-central-configurations/expert.html",
+      "role": "page",
+      "sha256": "43a64571a49e93a2c60dc4bc3e058e04db7783f95f6690ead48cc164d86f32b9"
+    },
+    {
+      "path": "en/openrsi-physics/problem-34-central-configurations/general.html",
+      "role": "page",
+      "sha256": "c5bceef6900f0e4468c5dbe3cc911f5386205ba5e3b6a87a50694f0fa46f4414"
+    },
+    {
+      "path": "en/openrsi-physics/problem-34-central-configurations/index.html",
+      "role": "page",
+      "sha256": "86220de1b67014d9ad55bf8174ee803029347de8cc3337a8f318606675d3a28b"
+    },
+    {
+      "path": "en/openrsi-physics/problem-34-central-configurations/student.html",
+      "role": "page",
+      "sha256": "a0faefd412766397d0829ecce3ac98d6d1f1246bb214e37316c601d4a97fdbb5"
+    },
+    {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/expert.html",
       "role": "page",
       "sha256": "9678ef7acc92b0c7dc9191a6fda58ace0ff5bb3012c17eb76252146e2761bcbe"
@@ -869,12 +899,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "e4fb656b5c866bc6c87192a40014e33d1ff7fbd2549665bed2c07bc28b6dba6c"
+      "sha256": "00565dc90ff4433cc25a6b1beb868f8d98bd440ea5222a3c1241d64435ceb8bb"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "cfb27ef8b73d197c39bee981fa420cdd55a5d57e547ad5525a4998c37d1360a4"
+      "sha256": "74e2d0da543307594de57be9ec67c561af9aa3b1feb73da0768a862d91230418"
     }
   ]
 }

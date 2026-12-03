@@ -728,6 +728,33 @@
     "tables": 0,
     "h2_sections": 7
   },
+  "en/openrsi-physics/problem-34-central-configurations/general.html": {
+    "source_text_characters_including_tex": 2319,
+    "source_words_including_tex": 382,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-34-central-configurations/student.html": {
+    "source_text_characters_including_tex": 2621,
+    "source_words_including_tex": 399,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-34-central-configurations/expert.html": {
+    "source_text_characters_including_tex": 2754,
+    "source_words_including_tex": 387,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
   "en/openrsi-physics/problem-63-arboreal-gas/general.html": {
     "source_text_characters_including_tex": 2063,
     "source_words_including_tex": 345,

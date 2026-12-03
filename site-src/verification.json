@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 116,
-    "article_pages": 84,
-    "local_links": 3686,
-    "paper_source_links": 174,
+    "html_pages": 120,
+    "article_pages": 87,
+    "local_links": 3810,
+    "paper_source_links": 181,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -65,6 +65,8 @@
       "downloads/problem-17-kuramoto.zip": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d",
       "downloads/problem-20-permanental-dominance.pdf": "694ba5d50d8e08794013824beeaee242c3b4d3e87a735562829636eaa68a763b",
       "downloads/problem-20-permanental-dominance.zip": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e",
+      "downloads/problem-34-central-configurations.pdf": "70967384e5f61cfbd6ff8406464ab8241b80a519b4f91e4ba34763ddc9ceaed5",
+      "downloads/problem-34-central-configurations.zip": "43420b7b6e1be2f88428a268e1ad91aafa6f2f0916349e94938829aa2116e2d1",
       "downloads/problem-63-arboreal-gas.pdf": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493",
       "downloads/problem-63-arboreal-gas.zip": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
     },
@@ -517,6 +519,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/problem-34-central-configurations/v1/main": {
+        "path": "downloads/problem-34-central-configurations.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-34-central-configurations/v1/reproducibility": {
+        "path": "downloads/problem-34-central-configurations.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/problem-63-arboreal-gas/v1/main": {
         "path": "downloads/problem-63-arboreal-gas.pdf",
         "identity": "verified",
@@ -565,11 +583,12 @@
       "openrsi-physics/problem-5-hubbard-encoding": "1",
       "openrsi-physics/problem-17-kuramoto": "1",
       "openrsi-physics/problem-20-permanental-dominance": "1",
+      "openrsi-physics/problem-34-central-configurations": "1",
       "openrsi-physics/problem-63-arboreal-gas": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 118,
-    "sitemap_urls": 116
+    "hreflang_links": 122,
+    "sitemap_urls": 120
   },
   "error_count": 0,
   "errors": []

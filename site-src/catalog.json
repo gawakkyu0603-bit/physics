@@ -1389,6 +1389,53 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "problem-34-central-configurations",
+      "title": "OpenPhysics-Bench Problem 34 · Five collinear bodies force a reflection in central configurations with two bodies off the line",
+      "short_title": "OpenPhysics-Bench Problem 34",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "Five bodies on an occupied line force a reflection if precisely two bodies lie outside it. A six-body example proves sharpness for positive Newtonian masses."
+      },
+      "scope": {
+        "en": [
+          "Reflection across the occupied line exchanges two equal external masses. Four collinear sites do not force this symmetry when positive Newtonian masses vary.",
+          "The eight-equal-mass benchmark control certifies one known class, A/L0 and 1.5 points. The global count is open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-34-central-configurations/github-publication",
+      "source_ref": "0a32559251797ed085d73442e33c1d6e3f6b8646",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/157",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-34-central-configurations-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-34-central-configurations.pdf",
+          "source_path": "OpenRSI-Physics/problem-34-central-configurations/github-publication/paper/main.pdf",
+          "sha256": "70967384e5f61cfbd6ff8406464ab8241b80a519b4f91e4ba34763ddc9ceaed5",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-34-central-configurations.zip",
+          "source_path": "OpenRSI-Physics/problem-34-central-configurations/github-publication/Problem-34-central-configurations-reproducibility.zip",
+          "sha256": "43420b7b6e1be2f88428a268e1ad91aafa6f2f0916349e94938829aa2116e2d1"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "problem-63-arboreal-gas",
       "title": "OpenRSI-Physics Frontier Problem 63 · Sharp Rayleigh-difference bounds for weighted wheel forests",
       "short_title": "OpenRSI-Physics Frontier Problem 63",
