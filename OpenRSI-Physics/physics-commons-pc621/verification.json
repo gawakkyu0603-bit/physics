@@ -1,0 +1,13 @@
+{
+  "exact_rational_physical_cases": 56,
+  "exact_kernel": "1+c*dot on each edge",
+  "exact_chain_edges": 1500,
+  "exact_chain_joint": "1/3",
+  "exponential_star_covariance": "0.037038306363279709158562889022933335726244939275295049076177003415",
+  "exponential_star_lower": "0.012516934476451510180534098787079064323176814744256100142765867883",
+  "exponential_tree_cases": 2200,
+  "strictly_positive": 1083,
+  "predicted_zero": 1117,
+  "positive_angular_remainders": 446,
+  "max_free_components": 5
+}
