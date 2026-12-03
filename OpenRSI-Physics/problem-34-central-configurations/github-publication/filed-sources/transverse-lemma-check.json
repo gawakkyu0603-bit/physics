@@ -1,0 +1,8 @@
+{
+  "exact_coefficient_evaluations": 125,
+  "all_three_polynomial_identities_verified": true,
+  "degrees_at_most_one_in_each_parameter": true,
+  "tested_sign_changes": true,
+  "positive_peak_value_exceeds_64": true,
+  "middle_value_below_20_rational_square_test": true
+}

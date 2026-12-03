@@ -1,0 +1,13 @@
+{
+  "event": "submitted",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/157",
+  "submitted_at": "2026-12-03T15:13:50Z",
+  "materials_commit": "5eebdf3ae23cffa3433d89e056fcc05a70b88ebc",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/5eebdf3ae23cffa3433d89e056fcc05a70b88ebc/OpenRSI-Physics/problem-34-central-configurations",
+  "problem_number": 34,
+  "problem": "OpenPhysics-Bench Problem 34",
+  "task": "central-configurations-n8",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "primary_pdf_sha256": "70967384e5f61cfbd6ff8406464ab8241b80a519b4f91e4ba34763ddc9ceaed5"
+}

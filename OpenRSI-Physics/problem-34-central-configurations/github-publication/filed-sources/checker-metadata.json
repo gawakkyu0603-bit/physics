@@ -1,0 +1,20 @@
+{
+  "revision": "90e6a6c0e595e4e8cb59c2e56ba37af9d165b251",
+  "files": {
+    "environment/task/task.md": "9a7aeb129054189a63c8945539a0cf73b46d554a08a66ee2baffc059b3989f07",
+    "tests/check.py": "8abf579e8fbd137cfb4220800e167e4e96fe83bd80a7d97a98fce84fcf9162d1",
+    "instruction.md": "d5164f6e5e40d28e483a2b9ef7b027fba517090ceec716706432385c7f91e970"
+  },
+  "source": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench/tree/90e6a6c0e595e4e8cb59c2e56ba37af9d165b251/tasks/central-configurations-n8",
+  "checker_input_sha256": "837ef113260a557b74a3dcbe42fe0a9e6792a924bf5ae63d296317af09943f53",
+  "local_output": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L0",
+    "score": 1.5,
+    "certified": 1,
+    "complete": false,
+    "records_version": "22c4aadc39e9",
+    "message": "n = 8: 1 distinct CCs certified out of 1 boxes; using built-in records (records file not present); 0.0s"
+  }
+}
