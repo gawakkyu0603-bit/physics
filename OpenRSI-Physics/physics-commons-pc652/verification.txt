@@ -1,0 +1,19 @@
+python verify_star_forest.py
+3 spins, 2 edges: sweeps 2, random updates 8, update ratio 0.75000000
+4 spins, 2 edges: sweeps 2, random updates 9, update ratio 0.88888889
+5 spins, 3 edges: sweeps 2, random updates 14, update ratio 0.71428571
+5 spins, 2 edges: sweeps 1, random updates 9, update ratio 0.55555556
+order (0, 1, 2): exact-form residual below 5e-15 at sweeps 3 through 8, theta 0.497607655502
+order (1, 0, 2): exact-form residual below 5e-15 at sweeps 3 through 8, theta 0.497607655502
+order (2, 1, 0): exact-form residual below 5e-15 at sweeps 3 through 8, theta 0.497607655502
+
+python verify_discrete.py
+120 sweep matrices across 30 local orders: maximum probability residual 2.22e-16
+All 23 fixed-step laws satisfy the two-center covariance, bias and variation inequalities.
+Exact one-spin integer lower bounds for n=3,...,10: 2 3 4 4 5 6 6 7
+Rounding inequalities checked at integer budgets below 4n for n=2,...,200.
+
+Official Linux V1 comparator, local run against the analytical package
+{"valid": false, "level": null, "milestone": null, "score": null}
+Reason: missing Solution.lean in the submitted directory.
+Wrapper: {"reward": 0.0, "valid": 0}
