@@ -1,0 +1,11 @@
+{
+  "problem": "PC-652",
+  "scientific_claim": "analytical partial solution",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "materials_commit": "09ebaaebdb5c52b079ff5ece39afe3141fd5d977",
+  "event": "submitted",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/127",
+  "submitted_at": "2026-12-03T09:35:30Z",
+  "primary_pdf_sha256": "4d950a8101f88820543540e3e34616698ff0d710519c5fc3298a7edee946f63a"
+}
