@@ -600,6 +600,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc322",
+      "title": "PC-322 · A sharp 34-ray Kochen–Specker threshold near the Conway–Kochen alphabet",
+      "short_title": "PC-322",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "A vertex-critical Kochen–Specker configuration with exactly two directions outside a fixed 49-ray integer pool requires at least 34 rays. An explicit 34-ray configuration attains the bound."
+      },
+      "scope": {
+        "en": [
+          "The official checker confirms the supplied real-ray configuration at A/L1 in a local run. The lower bound applies to this restricted class. The unrestricted 31-ray construction record remains unchanged."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc322/github-publication",
+      "source_ref": "3c46a5a6717776d297d8f4d744f26eec60da0e18",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/126",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc322-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc322.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc322/github-publication/paper/main.pdf",
+          "sha256": "d38a237ace4a6c768cd310c768a1176af5b8a1862bb29e33c237f4c7b4d8dc82",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc322.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc322/github-publication/PC-322-reproducibility.zip",
+          "sha256": "2ee7246f46783b9df046d587d3b160ed517374636bda8ab7340f83c47ae9fbcb"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc349",
       "title": "PC-349 · Inferring work and heat from local measurements",
       "short_title": "PC-349",
@@ -933,6 +979,52 @@
           "path": "downloads/pc651.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication/PC-651-reproducibility.zip",
           "sha256": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc652",
+      "title": "PC-652 · An eightfold mixing-time bound on star forests",
+      "short_title": "PC-652",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "On any finite disjoint union of Ising stars in zero external field, a fixed update order mixes using at most eight times as many single-site updates as random scan."
+      },
+      "scope": {
+        "en": [
+          "The estimate is uniform in the number of components, the sizes of the stars, the scan order and the finite interaction strengths. The general-graph comparison has a previously reported counterexample."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc652/github-publication",
+      "source_ref": "805aa578b04517874095083795f647371f8e19e9",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/127",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc652-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc652.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc652/github-publication/paper/main.pdf",
+          "sha256": "4d950a8101f88820543540e3e34616698ff0d710519c5fc3298a7edee946f63a",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc652.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc652/github-publication/PC-652-reproducibility.zip",
+          "sha256": "d3d950ce7ff3109430179b58c68e9aaa9fa2bd09f889fdeafec2c649f85cbd6d"
         }
       ]
     },

@@ -92,6 +92,16 @@
       "sha256": "7ff72ae81d9dadcd02f8cf3db60bf630d3c7ac45940746a6794c1fa7e3be427a"
     },
     {
+      "path": "downloads/pc322.pdf",
+      "role": "document",
+      "sha256": "d38a237ace4a6c768cd310c768a1176af5b8a1862bb29e33c237f4c7b4d8dc82"
+    },
+    {
+      "path": "downloads/pc322.zip",
+      "role": "document",
+      "sha256": "2ee7246f46783b9df046d587d3b160ed517374636bda8ab7340f83c47ae9fbcb"
+    },
+    {
       "path": "downloads/pc349.pdf",
       "role": "document",
       "sha256": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0"
@@ -172,6 +182,16 @@
       "sha256": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98"
     },
     {
+      "path": "downloads/pc652.pdf",
+      "role": "document",
+      "sha256": "4d950a8101f88820543540e3e34616698ff0d710519c5fc3298a7edee946f63a"
+    },
+    {
+      "path": "downloads/pc652.zip",
+      "role": "document",
+      "sha256": "d3d950ce7ff3109430179b58c68e9aaa9fa2bd09f889fdeafec2c649f85cbd6d"
+    },
+    {
       "path": "downloads/pc674.pdf",
       "role": "document",
       "sha256": "a791ffa887abbbaaa1be47ba9d7ed1ce76cb645915e2d2e83de52070774de35e"
@@ -204,12 +224,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "2290e2f089cb5b0070c7dd1e28473256570ee6793155b36e9d917eb224dbb72d"
+      "sha256": "abad4497b0ca496d2f3e7f220d499d383b38b39f2905cbb5950567f3b5ca5ba3"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "f62fff89cdfe1ba3edd655d9c2ef43198709a930d93de9cb8d76083cfea37e18"
+      "sha256": "25118e0d420d946cf25147b3cbcef2095a597d83069077b9bee45ac1f62a237a"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -310,6 +330,26 @@
       "path": "en/openrsi-physics/pc306/student.html",
       "role": "page",
       "sha256": "7dfbc70b464646d0744eceadd3824f356c76924856f03e7f8f8231f8b5ca8302"
+    },
+    {
+      "path": "en/openrsi-physics/pc322/expert.html",
+      "role": "page",
+      "sha256": "14f0dc761abfd7f3115a89aa5c10ce4663a16909e316fcb5c48104b298843547"
+    },
+    {
+      "path": "en/openrsi-physics/pc322/general.html",
+      "role": "page",
+      "sha256": "5a9392958b12c06020c05a038788b61c2c72343fbee4fa859bcd0b27fca3c590"
+    },
+    {
+      "path": "en/openrsi-physics/pc322/index.html",
+      "role": "page",
+      "sha256": "dc23b73a1757ddf183da3409805025714780e1bf26c3c9dcabb734cc1f80f08a"
+    },
+    {
+      "path": "en/openrsi-physics/pc322/student.html",
+      "role": "page",
+      "sha256": "495677bc47aeea1663761f464898e282fe02a98f1856e720a137b1c7d45021fa"
     },
     {
       "path": "en/openrsi-physics/pc349/expert.html",
@@ -450,6 +490,26 @@
       "path": "en/openrsi-physics/pc651/student.html",
       "role": "page",
       "sha256": "0b278629f39b78872fef7f9a57e23955a7221194d8dbdebfceddf727925163dd"
+    },
+    {
+      "path": "en/openrsi-physics/pc652/expert.html",
+      "role": "page",
+      "sha256": "9c9fb12791cd28b7efed37469a614953ef5cdc547280b2609fad064def30bd42"
+    },
+    {
+      "path": "en/openrsi-physics/pc652/general.html",
+      "role": "page",
+      "sha256": "45668c5352aadecee0e5af8c26c1e15481c620b5416b19ffbf146f558e21730a"
+    },
+    {
+      "path": "en/openrsi-physics/pc652/index.html",
+      "role": "page",
+      "sha256": "a46f457de592166a0a72c37a1930491abe8c7390b00795e50d01b67597eae387"
+    },
+    {
+      "path": "en/openrsi-physics/pc652/student.html",
+      "role": "page",
+      "sha256": "a4c7823139fda79daee91c5d041ef2424ddfa366a2fd021aac91c6f75f087327"
     },
     {
       "path": "en/openrsi-physics/pc674/expert.html",
@@ -639,12 +699,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "2d2a7217cf21533111c8d2a5c8c20ba23c3700c2d4a4ada0d548864deff14ef8"
+      "sha256": "1ebc939cdb869ab4bb1973e5a611b6d58800b7c1afea7668ec5da37276d7bcb0"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "5a2c172422ea29e13c238c2c8ae414d47c19e37c206080a08e99c9107b1cc4b3"
+      "sha256": "66256ed97310c2d8126443fb645fddbc545c82eac83307358f837c55c0a4aa90"
     }
   ]
 }

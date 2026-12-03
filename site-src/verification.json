@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 88,
-    "article_pages": 63,
-    "local_links": 2726,
-    "paper_source_links": 125,
+    "html_pages": 96,
+    "article_pages": 69,
+    "local_links": 2972,
+    "paper_source_links": 139,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -27,6 +27,8 @@
       "downloads/pc277.zip": "ae94ba35c428b02e31defbb5931dd0ecd5fc522da12a2e4ab9ccd39b6b494e31",
       "downloads/pc306.pdf": "20bdea1fb8e1eefd18edd4fed45e572c3a02bf4a7cb277e1381d1df841e4b196",
       "downloads/pc306.zip": "7ff72ae81d9dadcd02f8cf3db60bf630d3c7ac45940746a6794c1fa7e3be427a",
+      "downloads/pc322.pdf": "d38a237ace4a6c768cd310c768a1176af5b8a1862bb29e33c237f4c7b4d8dc82",
+      "downloads/pc322.zip": "2ee7246f46783b9df046d587d3b160ed517374636bda8ab7340f83c47ae9fbcb",
       "downloads/pc349.pdf": "393919fd6efeb6fce316c685f5638b2dd1df4fa5554fda684ce3697843cc91d0",
       "downloads/pc349.zip": "9e3d965a0cd663c4ef75256e9ae6aeea320a7fea4c79872e0699278e6a3f0f52",
       "downloads/pc384.pdf": "54c10e52e80d48979b7181f149764fa66a6724dbac6683e6c041f67abd81c528",
@@ -43,6 +45,8 @@
       "downloads/pc631-continuum.zip": "46869ac71a140aa9df946b124e2e5f503f7fed713edd58f95b22e59fd2fbd4dc",
       "downloads/pc651.pdf": "45e58a1296ac8f9330478fea9d5189f06dd3b01557bd0ad0572881f9383cf9c3",
       "downloads/pc651.zip": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98",
+      "downloads/pc652.pdf": "4d950a8101f88820543540e3e34616698ff0d710519c5fc3298a7edee946f63a",
+      "downloads/pc652.zip": "d3d950ce7ff3109430179b58c68e9aaa9fa2bd09f889fdeafec2c649f85cbd6d",
       "downloads/pc674.pdf": "a791ffa887abbbaaa1be47ba9d7ed1ce76cb645915e2d2e83de52070774de35e",
       "downloads/pc674.zip": "b17b2b51c8c6dd87abf8863b117cd2ef2c56ac4244a20f48b4e0685c630e3a85",
       "downloads/pc676.pdf": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60",
@@ -195,6 +199,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/pc322/v1/main": {
+        "path": "downloads/pc322.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc322/v1/reproducibility": {
+        "path": "downloads/pc322.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/pc349/v1/main": {
         "path": "downloads/pc349.pdf",
         "identity": "verified",
@@ -323,6 +343,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/pc652/v1/main": {
+        "path": "downloads/pc652.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc652/v1/reproducibility": {
+        "path": "downloads/pc652.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/pc674/v1/main": {
         "path": "downloads/pc674.pdf",
         "identity": "verified",
@@ -387,6 +423,7 @@
       "openrsi-physics/pc273": "1",
       "openrsi-physics/pc277": "1",
       "openrsi-physics/pc306": "1",
+      "openrsi-physics/pc322": "1",
       "openrsi-physics/pc349": "1",
       "openrsi-physics/pc384": "1",
       "openrsi-physics/pc384-adaptive": "1",
@@ -394,13 +431,14 @@
       "openrsi-physics/pc623": "1",
       "openrsi-physics/pc631": "1",
       "openrsi-physics/pc651": "1",
+      "openrsi-physics/pc652": "1",
       "openrsi-physics/pc674": "1",
       "openrsi-physics/pc676": "1",
       "openrsi-physics/pc677": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 90,
-    "sitemap_urls": 88
+    "hreflang_links": 98,
+    "sitemap_urls": 96
   },
   "error_count": 0,
   "errors": []
