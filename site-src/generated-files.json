@@ -314,12 +314,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "c52a6a3927eb3a906a8f1297d2749d90d67ae4ca0b640468b08bc60ca633c66e"
+      "sha256": "f325010363c46cfeaaa4b025f5f811eea97a68f99574cef88c0a93f1edcfbef3"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "cd1562d5612fc73eebcac6abf8269ce3072758e7a06efacf7b276f15cc05dcd9"
+      "sha256": "2d108ade84ef15c89fd54ab673462577b6bcb4e3fbcd63a85bf5a38d8af7244b"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -664,22 +664,22 @@
     {
       "path": "en/openrsi-physics/pc677/expert.html",
       "role": "page",
-      "sha256": "824853fc3d9f3700745fd53cdaf2cd2027bff79bb09d9422f12254a74623bed0"
+      "sha256": "d5c0cb9f8069e17032da79123355d91d7d6ae7db8f915198140e6ccd028133fc"
     },
     {
       "path": "en/openrsi-physics/pc677/general.html",
       "role": "page",
-      "sha256": "0fd13ecb5d489a191a7ddcacc9c45c432e592c65eafec5e19897b5c187467983"
+      "sha256": "1ec83c69ffda5f05afd5c02036e37b5d8c9226c38ad73ae2f284c6d415bf2fd0"
     },
     {
       "path": "en/openrsi-physics/pc677/index.html",
       "role": "page",
-      "sha256": "8be9216499b41a0158ed6c77e6d879e0c550f1db0db58fc226d14dbff0d6074f"
+      "sha256": "a89d642f65dbe221ef3d5f1aaaef91d5e8c42ce85f22054dffc88e20c1ff8810"
     },
     {
       "path": "en/openrsi-physics/pc677/student.html",
       "role": "page",
-      "sha256": "e44720403e9d040451d32015508cddab49bb3928ecfbcbd9a26c19917b176b74"
+      "sha256": "6708c82d0af6a24e19ef51c266d341a50abb5133c5cdf2958382e58190321902"
     },
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/expert.html",
@@ -929,7 +929,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "14b5b6a8598114dd4b72f567b16a4024c707cbbac6050fa74cd97c16e54f40ad"
+      "sha256": "6775d8503d663373a48d331384959269102a3347c1d0719b754ad346d2dad736"
     },
     {
       "path": "sitemap.xml",

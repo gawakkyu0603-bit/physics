@@ -1209,7 +1209,7 @@
       "author": "Yohtaro Soga",
       "date": "2026-12-02",
       "summary": {
-        "en": "A detector on a driven Brownian ring can hide time asymmetry to any prescribed passage depth even though its complete record retains the microscopic entropy production rate."
+        "en": "A detector on a driven Brownian ring can hide time asymmetry to any prescribed passage depth even though its complete record retains the microscopic entropy production rate. OpenRSI-Physics accepted this partial result with the status AI-checked."
       },
       "scope": {
         "en": [
@@ -1218,7 +1218,7 @@
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication",
       "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
-      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13#issuecomment-7381557726",
       "languages": [
         "en"
       ],
@@ -1244,7 +1244,8 @@
           "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication/PC-677-reproducibility.zip",
           "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
         }
-      ]
+      ],
+      "downloads_intro": "OpenRSI-Physics accepted this partial result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision."
     },
     {
       "field": "openrsi-physics",
