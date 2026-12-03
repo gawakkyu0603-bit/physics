@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 96,
     "article_pages": 69,
-    "local_links": 2995,
+    "local_links": 3018,
     "paper_source_links": 139,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -47,6 +47,8 @@
       "downloads/pc651.zip": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98",
       "downloads/pc651-strong-edges.pdf": "a3df8cf6426c583c8ea08d74dda34b633940fe96415c7bc9741bf8270d6e8080",
       "downloads/pc651-strong-edges.zip": "91416f3ea5f5b267e757634b80eae9a20f6803fb50b83f03c7bff8c41aca302e",
+      "downloads/pc651-weak-background-and-four-spins.pdf": "77cbd08e2f7b5e16b92c6d357b4992a274fe52234f440e8b8fb6417ff5c9099a",
+      "downloads/pc651-weak-background-and-four-spins.zip": "6cfc58eea28f3bee5bcfcc1e15d9137ef7fba771ade64fa979ffef2afefe19b4",
       "downloads/pc652.pdf": "4d950a8101f88820543540e3e34616698ff0d710519c5fc3298a7edee946f63a",
       "downloads/pc652.zip": "d3d950ce7ff3109430179b58c68e9aaa9fa2bd09f889fdeafec2c649f85cbd6d",
       "downloads/pc674.pdf": "a791ffa887abbbaaa1be47ba9d7ed1ce76cb645915e2d2e83de52070774de35e",
@@ -355,6 +357,22 @@
       },
       "openrsi-physics/pc651/v1/strong-edges-archive": {
         "path": "downloads/pc651-strong-edges.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc651/v1/weak-background-and-four-spins": {
+        "path": "downloads/pc651-weak-background-and-four-spins.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc651/v1/weak-background-and-four-spins-archive": {
+        "path": "downloads/pc651-weak-background-and-four-spins.zip",
         "identity": "verified",
         "methods": [
           "sha256",

@@ -950,7 +950,8 @@
       "scope": {
         "en": [
           "The gap strictly decreases when the positive interactions connect the graph. The manuscript compares two arbitrary strengths and answers a regular-tree question. Monotonicity on every edge of a general graph remains open.",
-          "A supplement gives a deletion derivative criterion for an individual edge and an explicit finite-volume strong-bond relaxation law. For equally strong disjoint pairs it identifies the whole slow spectrum."
+          "A supplement gives a deletion derivative criterion for an individual edge and an explicit finite-volume strong-bond relaxation law. For equally strong disjoint pairs it identifies the whole slow spectrum.",
+          "A further supplement proves strict one-bond monotonicity on sufficiently weak fixed connected backgrounds, and for either diagonal of a four-spin graph with arbitrary positive equal cross couplings and any finite nonnegative opposite coupling."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication",
@@ -995,6 +996,21 @@
           "path": "downloads/pc651-strong-edges.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc651/strong-edges/github-publication/PC-651-strong-edges-reproducibility.zip",
           "sha256": "91416f3ea5f5b267e757634b80eae9a20f6803fb50b83f03c7bff8c41aca302e"
+        },
+        {
+          "id": "weak-background-and-four-spins",
+          "label": "Weak backgrounds and four spins",
+          "path": "downloads/pc651-weak-background-and-four-spins.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/github-publication/paper/main.pdf",
+          "sha256": "77cbd08e2f7b5e16b92c6d357b4992a274fe52234f440e8b8fb6417ff5c9099a",
+          "page_count": 8
+        },
+        {
+          "id": "weak-background-and-four-spins-archive",
+          "label": "Weak-background and four-spin reproducibility archive",
+          "path": "downloads/pc651-weak-background-and-four-spins.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/github-publication/PC-651-weak-background-and-four-spins-reproducibility.zip",
+          "sha256": "6cfc58eea28f3bee5bcfcc1e15d9137ef7fba771ade64fa979ffef2afefe19b4"
         }
       ]
     },
