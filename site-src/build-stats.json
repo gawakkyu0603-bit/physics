@@ -755,6 +755,33 @@
     "tables": 0,
     "h2_sections": 7
   },
+  "en/openrsi-physics/problem-42-gluon-colour/general.html": {
+    "source_text_characters_including_tex": 2740,
+    "source_words_including_tex": 417,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 10
+  },
+  "en/openrsi-physics/problem-42-gluon-colour/student.html": {
+    "source_text_characters_including_tex": 2471,
+    "source_words_including_tex": 369,
+    "math_expressions": 5,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 10
+  },
+  "en/openrsi-physics/problem-42-gluon-colour/expert.html": {
+    "source_text_characters_including_tex": 2654,
+    "source_words_including_tex": 355,
+    "math_expressions": 5,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 10
+  },
   "en/openrsi-physics/problem-63-arboreal-gas/general.html": {
     "source_text_characters_including_tex": 2063,
     "source_words_including_tex": 345,

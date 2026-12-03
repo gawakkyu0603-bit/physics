@@ -1436,6 +1436,53 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "problem-42-gluon-colour",
+      "title": "OpenPhysics-Bench Problem 42 · Sharp finite-colour bounds and octahedral maximizers for six-gluon MHV scattering",
+      "short_title": "OpenPhysics-Bench Problem 42",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "A determinant square controls the finite-colour correction. At three colours its maximum is one sixth of the leading estimate and is attained exactly by a projective octahedron."
+      },
+      "scope": {
+        "en": [
+          "The upper bound for SU(N) is 3/(2N²). For physical two-incoming MHV scattering with distinct directions, the lower equality is planar.",
+          "The full-helicity benchmark programs use 90 and 4,038 operations. The local official checker returned A/L3 and 41.9789 points."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-42-gluon-colour/github-publication",
+      "source_ref": "2c948d458b68cfe44c85528af8ba3ddae0bf12c0",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/158",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-42-gluon-colour-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-42-gluon-colour.pdf",
+          "source_path": "OpenRSI-Physics/problem-42-gluon-colour/github-publication/paper/main.pdf",
+          "sha256": "fabcee803352e58737ad408d52d5f664508c0fce56b8fec662f20c203262a5fc",
+          "page_count": 9
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-42-gluon-colour.zip",
+          "source_path": "OpenRSI-Physics/problem-42-gluon-colour/github-publication/Problem-42-gluon-colour-reproducibility.zip",
+          "sha256": "9b4b46e5a6cb390557b05082b19fdab9bce0be5d43999f43624c1b67e921f248"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "problem-63-arboreal-gas",
       "title": "OpenRSI-Physics Frontier Problem 63 · Sharp Rayleigh-difference bounds for weighted wheel forests",
       "short_title": "OpenRSI-Physics Frontier Problem 63",

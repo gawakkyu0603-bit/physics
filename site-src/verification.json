@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 120,
-    "article_pages": 87,
-    "local_links": 3810,
-    "paper_source_links": 181,
+    "html_pages": 124,
+    "article_pages": 90,
+    "local_links": 3952,
+    "paper_source_links": 188,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -67,6 +67,8 @@
       "downloads/problem-20-permanental-dominance.zip": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e",
       "downloads/problem-34-central-configurations.pdf": "70967384e5f61cfbd6ff8406464ab8241b80a519b4f91e4ba34763ddc9ceaed5",
       "downloads/problem-34-central-configurations.zip": "43420b7b6e1be2f88428a268e1ad91aafa6f2f0916349e94938829aa2116e2d1",
+      "downloads/problem-42-gluon-colour.pdf": "fabcee803352e58737ad408d52d5f664508c0fce56b8fec662f20c203262a5fc",
+      "downloads/problem-42-gluon-colour.zip": "9b4b46e5a6cb390557b05082b19fdab9bce0be5d43999f43624c1b67e921f248",
       "downloads/problem-63-arboreal-gas.pdf": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493",
       "downloads/problem-63-arboreal-gas.zip": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
     },
@@ -535,6 +537,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/problem-42-gluon-colour/v1/main": {
+        "path": "downloads/problem-42-gluon-colour.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-42-gluon-colour/v1/reproducibility": {
+        "path": "downloads/problem-42-gluon-colour.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/problem-63-arboreal-gas/v1/main": {
         "path": "downloads/problem-63-arboreal-gas.pdf",
         "identity": "verified",
@@ -584,11 +602,12 @@
       "openrsi-physics/problem-17-kuramoto": "1",
       "openrsi-physics/problem-20-permanental-dominance": "1",
       "openrsi-physics/problem-34-central-configurations": "1",
+      "openrsi-physics/problem-42-gluon-colour": "1",
       "openrsi-physics/problem-63-arboreal-gas": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 122,
-    "sitemap_urls": 120
+    "hreflang_links": 126,
+    "sitemap_urls": 124
   },
   "error_count": 0,
   "errors": []

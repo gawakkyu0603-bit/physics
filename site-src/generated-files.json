@@ -282,6 +282,16 @@
       "sha256": "43420b7b6e1be2f88428a268e1ad91aafa6f2f0916349e94938829aa2116e2d1"
     },
     {
+      "path": "downloads/problem-42-gluon-colour.pdf",
+      "role": "document",
+      "sha256": "fabcee803352e58737ad408d52d5f664508c0fce56b8fec662f20c203262a5fc"
+    },
+    {
+      "path": "downloads/problem-42-gluon-colour.zip",
+      "role": "document",
+      "sha256": "9b4b46e5a6cb390557b05082b19fdab9bce0be5d43999f43624c1b67e921f248"
+    },
+    {
       "path": "downloads/problem-5-hubbard-encoding.pdf",
       "role": "document",
       "sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38"
@@ -304,12 +314,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "bf6c6d98eec83ef32c3cbccb1444504ea03551eb4886fc3512fbb8d03915707a"
+      "sha256": "c52a6a3927eb3a906a8f1297d2749d90d67ae4ca0b640468b08bc60ca633c66e"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "091a089d735be6d105c0ee108bdaaa60db4e32c44b315e1fa612e318898c5899"
+      "sha256": "cd1562d5612fc73eebcac6abf8269ce3072758e7a06efacf7b276f15cc05dcd9"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -732,6 +742,26 @@
       "sha256": "a0faefd412766397d0829ecce3ac98d6d1f1246bb214e37316c601d4a97fdbb5"
     },
     {
+      "path": "en/openrsi-physics/problem-42-gluon-colour/expert.html",
+      "role": "page",
+      "sha256": "f9b9f2d45f2455911952f1368c8c00202cbcf9817090dcf6c01e93bda53b371c"
+    },
+    {
+      "path": "en/openrsi-physics/problem-42-gluon-colour/general.html",
+      "role": "page",
+      "sha256": "b0a541d00b73a918c96c8d4af12075be47e9490ef73b8b694376197217df1948"
+    },
+    {
+      "path": "en/openrsi-physics/problem-42-gluon-colour/index.html",
+      "role": "page",
+      "sha256": "328af3cda31252c18d39eefd265bb4daa49f08eef068c2ef4e7ef5ab7ad8f262"
+    },
+    {
+      "path": "en/openrsi-physics/problem-42-gluon-colour/student.html",
+      "role": "page",
+      "sha256": "a6a644bb1c59d097d3343d30cbdddf1826c4cbc7cadc46714960d08ee9bf725d"
+    },
+    {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/expert.html",
       "role": "page",
       "sha256": "9678ef7acc92b0c7dc9191a6fda58ace0ff5bb3012c17eb76252146e2761bcbe"
@@ -899,12 +929,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "00565dc90ff4433cc25a6b1beb868f8d98bd440ea5222a3c1241d64435ceb8bb"
+      "sha256": "14b5b6a8598114dd4b72f567b16a4024c707cbbac6050fa74cd97c16e54f40ad"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "74e2d0da543307594de57be9ec67c561af9aa3b1feb73da0768a862d91230418"
+      "sha256": "507f391a123886922174ae0828e4d909ff565da327a67f4d78255c8069d62c5f"
     }
   ]
 }
