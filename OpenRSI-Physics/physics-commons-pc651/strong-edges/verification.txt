@@ -1,0 +1,28 @@
+PC-651 supplement verification. Run 2026-12-03 UTC
+Python 3.14.7, NumPy 2.4.2, SciPy 1.17.1
+
+> python -B verify.py
+dimer: c0=0.00000000; onset=0.000000; limit=2.00000000; scaled(J=4,6,8)=[1.9993293  1.99998771 1.99999978]
+triangle plus two branches: c0=0.26203530; onset=1.065603; limit=1.16948345; scaled(J=4,6,8)=[1.16495333 1.16940011 1.16948192]
+complete graph minus tested bond: c0=0.92997267; onset=1.825491; limit=0.07256821; scaled(J=4,6,8)=[0.06850172 0.07248919 0.07256676]
+Two strong dimers, signed edges and fields: effective spectrum [1.1100882  4.71801327 5.81453687]
+Maximum scaled slow-mode errors (J=3,4,5,6) [0.07407572 0.01023667 0.00138938 0.00018811]
+path with interior chord: 21 gaps, first=0.16200687, last=0.00957520
+cycle with chord: 21 gaps, first=0.15574600, last=0.00909181
+Exit code 0
+
+> python -B check_exact.py
+One strong bond: c0 = 351/574 gap coefficient = 446/925
+Three strong bonds: 128 harmonic rows and 64 projected entries verified; --- to --+ = 5143/4272
+Exit code 0
+
+> python -B check_derivative.py
+Dimer at deletion: compressed slopes = [-2.  2.]
+Triangle closure: p0=0.625000, dgap/dp=-0.800000, dgap/dJ=-0.375000, finite difference=-0.3749999
+Three-site path: zero first variation, quadratic estimate=-0.56249945
+Disconnected dimers: zero first variation, gaps at J=.1,.6 = [0.5        0.46295043]
+Exit code 0
+
+Official task checker run locally on the proposed supplement directory
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "missing work/pc651-cycle-supplement/public\\Solution.lean"}
+The checker returned normally. Its JSON says valid=false because the general Lean target has no submission in this analytical supplement.
