@@ -1,0 +1,129 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,array,geometry,xcolor,fancyhdr}
+\usepackage[hidelinks,pdfencoding=auto]{hyperref}
+\geometry{a4paper,outer=25mm,inner=25mm,top=23mm,bottom=23mm}
+\definecolor{ink}{HTML}{154F60}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{ink}{OpenPhysics-Bench Problem 20}}\rhead{\small Yohtaro Soga}
+\cfoot{\thepage}\setlength{\headheight}{14pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\sectionpage}[1]{\clearpage{\Large\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\bd}[1]{\textbf{#1}}
+\newcommand{\per}{\operatorname{per}}
+\newcommand{\tr}{\operatorname{tr}}
+\hypersetup{pdftitle={Three quantitative permanental-dominance margins},pdfauthor={Yohtaro Soga}}
+\begin{document}
+{\large\color{ink}\bfseries Three quantitative permanental-dominance margins\par}
+{\LARGE\bfseries Beyond the squarefree certificate bound\par}
+\vspace{4pt}
+Yohtaro Soga \hfill Independent researcher\\
+3 December 2026
+
+\textcolor{ink}{Submitted to OpenRSI-Physics on 2026-12-03 12:33:48 UTC.}\\\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/147}{Official Issue \#147}\quad\href{https://github.com/gawakkyu0603-bit/physics/tree/9b412c4112f15d3d292824cdf7a7e949cad66c88/OpenRSI-Physics/problem-20-permanental-dominance}{Filed original materials}
+
+\bd{Problem and results.} The permanent of a Gram matrix sums contributions from all permutations. For five real unit vectors in the plane, one may compare that number with a sum restricted to a symmetry group, possibly weighting its permutations by signs. We determine narrow, rigorously certified intervals for the smallest possible differences for three such groups. The paired upper and lower certificates test the mathematical minimum from opposite directions.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Index symmetry and character & Lower endpoint & Upper endpoint\\\midrule
+$C_5$, trivial & 6.54832276 & 6.548322786366\\
+$D_5^+$, trivial & 5.57252943 & 5.572529457881\\
+$F20_2$, quadratic & 4.83566567 & 4.835665691036\\\bottomrule
+\end{tabular}
+\end{center}
+The lower endpoints are exact decimals. The displayed upper endpoints round explicit rational values upward. The width of each stated enclosure is below $2.8\times10^{-8}$. The exact minima remain open.
+
+A positive multiplier permits certificates stronger than every polynomial sum of squares for the original four-variable chart at the same margin. We prove that separation with dual linear functionals. The benchmark also accepts six separate certificates in its prescribed bases. Our local six-case run reproduced A/L4 and 100 points. All 23 previously published runs at the comparison revision had already earned this score. That checker tests the six-case input. The three intervals in the table have their own exact verification.
+
+\sectionpage{The groups and the polynomial chart}
+Let $A_{ij}=v_i\cdot v_j$ for five unit vectors in $\mathbb R^2$, indexed by $\mathbb F_5$. A degree-one character $\chi$ of a subgroup $H\le S_5$ gives
+\[
+d_\chi^H(A)=\sum_{\sigma\in H}\chi(\sigma)
+  \prod_{i\in\mathbb F_5}A_{i,\sigma(i)},\qquad
+c_*=\min_{v_i\in S^1}\{\per(A)-d_\chi^H(A)\}.
+\]
+For $C_5$ the subgroup consists of translations $j\mapsto j+b$. For $D_5^+$ include the reflections $j\mapsto-j+b$ as well. Both use the trivial character. For $F20_2$ take the full affine group $j\mapsto aj+b$, $a\ne0$. Use $\chi=+1$ for $a=1,4$ and $\chi=-1$ for $a=2,3$. The character normalizing factor equals one in all three cases.
+
+The minimum is attained by compactness. For arbitrary real positive-semidefinite $A$ of rank at most two, choose planar Gram vectors with those inner products. Scaling vector $i$ by $s_i$ scales every permutation product by $\prod_i s_i^2$. Consequently the lower bound becomes $c_*\prod_i A_{ii}$. A zero vector annihilates each permutation product and the diagonal product, so the inequality holds on that boundary too.
+
+Rotate a nonzero distinguished vector to the horizontal axis. After individual scalings, use $v_0=(1,0)$ and $v_i=(1,x_i)$ for $1\le i\le4$. Put
+\[
+P_0=\per(A(x))-d_\chi^H(A(x)),\quad
+N=\prod_{i=1}^4(1+x_i^2),\quad P_c=P_0-cN.
+\]
+Every slope occurs with degree at most two. If $P_c\ge0$ throughout $\mathbb R^4$, normalization gives the inequality for all configurations in this chart. Vertical directions are limits of nonvertical ones. Continuity of the original Gram expressions extends the bound to them, including collinear configurations. The objects with subscripts $0$ and $c$ are unnormalized polynomials; the physical difference at chart point $x$ is $P_0(x)/N(x)$.
+
+\sectionpage{Three positive-multiplier identities}
+For each lower endpoint use
+\[
+M=(1+x_1^2)(1+x_2^2)(1+x_3^2)>0,\qquad d=(2,2,2,1).
+\]
+Let $z(x)$ list the monomials $x^\beta$ with $0\le\beta_i\le d_i$ in lexicographic order. There are $3^3\cdot2=54$. For each case the accompanying integer and rational data specify a symmetric matrix $Q$ satisfying
+\[
+                 M P_c=z^{\mathsf T}Qz,\qquad Q\succ0.
+\]
+For every exponent $\gamma$, the right-hand coefficient is
+\[
+     \sum_{\alpha+\beta=\gamma} Q_{\alpha\beta}.
+\]
+The independent verifier constructs the left-hand coefficients from the permutations of five labels and the specified group and character. It checks all $5^3\cdot3=375$ possible exponent positions. An exact rational elimination gives 54 positive pivots in each of the three matrices. This certifies positive definiteness; division by the everywhere positive $M$ yields the unrestricted chart inequality. The coefficient and pivot checks together avoid making a positivity claim from rounded numerical eigenvalues.
+
+\bd{Discovery and rational reconstruction.} For a fixed degree box, each Gram entry contributes to exactly one coefficient equation. Reserve one entry per equation and use the common sign reversal of all slopes to split the numerical problem by parity. The search optimized the tentative margin subject to those linear identities and the positive-semidefinite Gram constraint. Moving the margin into the feasible region, rounding free entries and recovering reserved entries by the identities produced the rational certificate. Reconstructing this search is optional for verifying the inequalities: the rational data can be checked directly.
+
+\sectionpage{A ceiling for every unmultiplied sum of squares}
+In the squarefree vector $s(x)=(x^\alpha)_{\alpha\in\{0,1\}^4}$, write $L(x^\gamma)=y_\gamma$ for the 81 provided moments. Define $H_{\alpha\beta}=y_{\alpha+\beta}$. Each $16\times16$ rational matrix $H$ has 16 positive exact pivots. Thus for every positive-semidefinite $G$,
+\[
+ L(s^{\mathsf T}Gs)=\tr(GH)\ge0,\qquad
+ L(N)=\tr(H)>0.
+\]
+Here $N=\sum_\alpha(x^\alpha)^2$. A squarefree certificate for $P_c$ requires $c\le L(P_0)/L(N)$. The three ceilings are
+\begin{center}\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{@{}ll@{}}\toprule
+$C_5$ & $6435824435/1000001601$\\
+$D_5^+$ & $5360171226/1000001599$\\
+$F20_2$ & $22195565/5000008$\\\bottomrule
+\end{tabular}
+\end{center}
+Each rational number is strictly below the corresponding physical lower bound on page 1. The functional separates polynomial certificates from a genuine minimum of the physical quantity.
+
+This also rules out sums of squares in an unrestricted monomial basis for the unmultiplied $P_c$ at the new margins. If some polynomial summand has maximal degree $h>1$ in one particular variable, the coefficient of degree $2h$ in the sum of squares is a sum of squares of nonzero leading coefficient polynomials. It cannot vanish identically over the reals. Since $P_c$ has degree at most two in each variable, every summand must be multilinear. Its monomials already lie in $s$. The dual bound would then apply, which contradicts the stronger certified margin. The argument is specific to this original polynomial chart.
+
+\sectionpage{Upper witnesses and interval widths}
+For the upper half of each enclosure, insert a single configuration into the normalized objective. With $x_0=0$, the four other rational slopes are
+\begin{align*}
+C_5 &: (802/1119,-873/305,873/305,-802/1119),\\
+D_5^+ &: (1479/545,-782/917,-2971/796,791/1149),\\
+F20_2 &: (2981/1164,259/375,-259/375,-2981/1164).
+\end{align*}
+Form the Gram matrix from $(1,x_i)$, sum the permanent over its 120 permutations, subtract the subgroup sum and divide by $N$. This produces the following test values, each at least the true minimum:
+\begin{align*}
+U_{C_5}&=\frac{8601505265236519601388307}{1313543260748543842332050},\\[3pt]
+U_{D_5^+}&=\frac{92543129902605417123544585}{16607023902175674387380473},\\[3pt]
+U_{F20_2}&=\frac{10940341706924848103194977}{2262427224281767710589682}.
+\end{align*}
+Exact rational subtraction from the lower endpoints proves the interval widths. In the cyclic and affine examples the slopes occur in opposite pairs; the dihedral example uses a different configuration. Each witness tests one point. The global lower bound comes from the positive-multiplier identity that applies to every point. The proof uses both data sets and leaves room between their exact values.
+
+\sectionpage{Prior results and reproducibility}
+Lieb posed the broader permanental-dominance question for positive-semidefinite matrices. Earlier work provides zero-margin comparisons, including an earlier rank-two manuscript. The order-four subgroup result and higher-order results on ordinary immanants concern different classes. McBee's later order-five preprint is included for attribution. The three estimates here concern real planar Gram matrices and the stated degree-one subgroups.
+
+The 23 public official verdicts at the checked revision all gave L4 and 100. Their largest squarefree margins for the three cases were approximately 6.435790369109, 5.360139386801 and 4.439078797744. The six-case local original-format input also earned A/L4 and 100, records version \texttt{ea0477310eac}. The stricter dual ceilings on page 4 apply to the entire unmultiplied proof format. No inference about the physical optimum follows from the historical scores alone.
+
+From the archived source folder run the Python standard-library programs
+{\footnotesize
+\begin{verbatim}
+python -B certificates/audit_lifts.py certificates --output audit-local.json
+python -B certificates/audit_negative_controls.py certificates
+\end{verbatim}
+}
+The second command checks six intentionally altered certificate inputs. The official six-case input and exact independent output are preserved alongside the programs. OpenAI Codex assisted Yohtaro Soga in the derivation, literature checks, code, manuscript preparation and independent adversarial audits.
+
+{\small \href{https://www.jstor.org/stable/24901474}{Lieb (1966)};\ 
+\href{https://arxiv.org/abs/2608.21749}{Zeng (2026)};\ 
+\href{https://arxiv.org/abs/2609.13412}{Li (2026)};\ 
+\href{https://github.com/blueberryvertigo/permanent-on-top-rank-two}{Rank-two theorem manuscript};\ 
+\href{https://hexagonmath.org/pdf/2611.01248v1}{McBee (2026)}.\\
+\href{https://openrsi.foundation/openrsi-physics/#task-lieb-permanental-dominance}{Official Problem 20}\quad
+\href{https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/as1-liebp-astra-1/metrics.json}{Published Astra scalar verdict}. Text and original data are CC BY 4.0. Verification code is Apache-2.0.}
+\end{document}

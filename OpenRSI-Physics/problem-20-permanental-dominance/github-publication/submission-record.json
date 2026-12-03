@@ -1,0 +1,13 @@
+{
+  "problem": "OpenPhysics-Bench Problem 20",
+  "problem_number": 20,
+  "task": "lieb-permanental-dominance",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/147",
+  "submitted_at": "2026-12-03T12:33:48Z",
+  "materials_commit": "9b412c4112f15d3d292824cdf7a7e949cad66c88",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/9b412c4112f15d3d292824cdf7a7e949cad66c88/OpenRSI-Physics/problem-20-permanental-dominance",
+  "primary_pdf_sha256": "694ba5d50d8e08794013824beeaee242c3b4d3e87a735562829636eaa68a763b"
+}
