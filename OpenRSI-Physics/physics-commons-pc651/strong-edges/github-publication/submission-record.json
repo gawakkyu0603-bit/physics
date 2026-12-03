@@ -1,0 +1,12 @@
+{
+  "problem": "PC-651",
+  "scientific_claim": "analytical supplement",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/104#issuecomment-7375124130",
+  "submitted_at": "2026-12-03T10:21:51Z",
+  "materials_commit": "7bd27180a9b4a1166540a44af6784353f84cb97f",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/7bd27180a9b4a1166540a44af6784353f84cb97f/OpenRSI-Physics/physics-commons-pc651/strong-edges",
+  "primary_pdf_sha256": "a3df8cf6426c583c8ea08d74dda34b633940fe96415c7bc9741bf8270d6e8080"
+}
