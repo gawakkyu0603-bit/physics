@@ -1,0 +1,8 @@
+Rational two-window minimizations: 2268; maximum squared distance 8311689/8318032 < 1
+Exact sign mean -97/676; max absolute signed covariance 233/676; alpha 69/676
+Rational affine-line transverse projection identities: 1089
+Independent velocity directions, R= 2: formula=0.333333333, grid=0.333312988
+Independent velocity directions, R= 4: formula=0.160861247, grid=0.160888672
+Independent velocity directions, R=16: formula=0.039814686, grid=0.039794922
+Independent velocity directions, R=64: formula=0.009947589, grid=0.009948730
+Translated/rescaled arcsine projection reduces to four checked unit-orbit thresholds
