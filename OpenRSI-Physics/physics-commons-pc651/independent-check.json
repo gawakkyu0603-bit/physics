@@ -1,0 +1,33 @@
+{
+  "graphs": 49,
+  "counts": {
+    "spectra": 8550,
+    "ferromagnetic_equalities": 1706,
+    "lines": 450,
+    "bridge_lines": 110
+  },
+  "maximum_numerical_residuals": {
+    "ferro_odd_full": 1.9984014443252818e-15,
+    "quasiconcavity": 2.581268532253489e-15,
+    "gauge": 2.7478019859472624e-15,
+    "bridge_monotonicity": 1.5543122344752192e-15
+  },
+  "nonbridge_triangle": [
+    {
+      "J": -0.7,
+      "odd": 0.4490550888685325,
+      "gap": 0.44905508886853296
+    },
+    {
+      "J": 0.0,
+      "odd": 0.19489556510120515,
+      "gap": 0.19489556510120506
+    },
+    {
+      "J": 0.7,
+      "odd": 0.07822152584203362,
+      "gap": 0.07822152584203355
+    }
+  ],
+  "random_seed": 6511203
+}
