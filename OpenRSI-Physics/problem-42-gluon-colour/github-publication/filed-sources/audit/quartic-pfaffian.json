@@ -1,0 +1,11 @@
+{
+  "physical_Pfaffian_factor": 2,
+  "matrix_row_order": "(0,infinity,1,-1,z,-z)",
+  "minor_order_in_manuscript": "(-1,z,-z,1)",
+  "minor_in_manuscript": "-4*t*(-T + t)**2",
+  "full_chart_determinant_at_r2": "16*I*e**2*(e - 2*I)",
+  "leading_abs_det_squared": "1024",
+  "abs_V_squared_at_zero": "82944",
+  "sum_60_cyclic_reciprocal_squares_at_zero": "2395/864",
+  "SU3_ratio_quartic_coefficient": "128/21555"
+}

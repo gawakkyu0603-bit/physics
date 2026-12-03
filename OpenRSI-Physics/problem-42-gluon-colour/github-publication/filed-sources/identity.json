@@ -1,0 +1,9 @@
+{
+  "colour_ranks": "polynomial identity in N, coefficients of N^0 through N^6",
+  "DDM_basis": 24,
+  "undirected_cycles": 60,
+  "SU3_leading_cycle_coefficient": 1296,
+  "SU3_determinant_coefficient": 1728,
+  "nonzero_determinant_square_coefficients": 380,
+  "SU3_polynomial_sha256": "f72a288141d3b90c1cd6e412e6b0e3329af5116dfa5fb17caf2225132c5c13cd"
+}

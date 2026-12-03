@@ -1,0 +1,150 @@
+[
+  {
+    "name": "physical strict",
+    "legs": [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "-1"
+      ],
+      [
+        "1",
+        "I"
+      ],
+      [
+        "1",
+        "-I"
+      ]
+    ],
+    "momentum_conserved": true,
+    "minimum_absolute_triple_mass_squared": "4",
+    "rank_spatial_momenta": 3,
+    "squared_determinant": "1048576",
+    "squared_vandermonde": "268435456",
+    "stripped_DDM_SU3": "189/4",
+    "stripped_adjdim_leading_SU3": "81/2",
+    "stripped_correction": "27/4"
+  },
+  {
+    "name": "physical planar",
+    "legs": [
+      [
+        "5",
+        "0"
+      ],
+      [
+        "0",
+        "5"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "-2",
+        "1"
+      ],
+      [
+        "4",
+        "2"
+      ],
+      [
+        "-2",
+        "4"
+      ]
+    ],
+    "momentum_conserved": true,
+    "minimum_absolute_triple_mass_squared": "61",
+    "rank_spatial_momenta": 2,
+    "squared_determinant": "0",
+    "squared_vandermonde": "331776000000000000000000000000",
+    "stripped_DDM_SU3": "843177/2000000000000",
+    "stripped_adjdim_leading_SU3": "843177/2000000000000",
+    "stripped_correction": "0"
+  },
+  {
+    "name": "physical planar after a nonunitary SL2 map",
+    "legs": [
+      [
+        "5",
+        "5*I/2"
+      ],
+      [
+        "0",
+        "5"
+      ],
+      [
+        "1",
+        "2 + I/2"
+      ],
+      [
+        "-2",
+        "1 - I"
+      ],
+      [
+        "4",
+        "2 + 2*I"
+      ],
+      [
+        "-2",
+        "4 - I"
+      ]
+    ],
+    "momentum_conserved": true,
+    "minimum_absolute_triple_mass_squared": "61",
+    "rank_spatial_momenta": 3,
+    "squared_determinant": "0",
+    "squared_vandermonde": "331776000000000000000000000000",
+    "stripped_DDM_SU3": "843177/2000000000000",
+    "stripped_adjdim_leading_SU3": "843177/2000000000000",
+    "stripped_correction": "0"
+  },
+  {
+    "name": "five on a circle and one outside",
+    "legs": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "-1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "1",
+        "I"
+      ]
+    ],
+    "momentum_conserved": false,
+    "minimum_absolute_triple_mass_squared": "0",
+    "rank_spatial_momenta": 3,
+    "squared_determinant": "0",
+    "squared_vandermonde": "2880",
+    "stripped_DDM_SU3": "6300",
+    "stripped_adjdim_leading_SU3": "6300",
+    "stripped_correction": "0"
+  }
+]

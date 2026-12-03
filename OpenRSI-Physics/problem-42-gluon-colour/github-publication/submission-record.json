@@ -1,0 +1,13 @@
+{
+  "event": "submitted",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/158",
+  "submitted_at": "2026-12-03T15:14:27Z",
+  "materials_commit": "1dc3d8798eb812aa255eb741d7b6a4bd4ed5f760",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/1dc3d8798eb812aa255eb741d7b6a4bd4ed5f760/OpenRSI-Physics/problem-42-gluon-colour",
+  "problem_number": 42,
+  "problem": "OpenPhysics-Bench Problem 42",
+  "task": "gluon-amplitude-slp",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "primary_pdf_sha256": "fabcee803352e58737ad408d52d5f664508c0fce56b8fec662f20c203262a5fc"
+}
