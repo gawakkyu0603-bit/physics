@@ -359,7 +359,7 @@
       "author": "Yohtaro Soga",
       "date": "2026-12-02",
       "summary": {
-        "en": "For two qubits, the least relative entropy of entanglement compatible with a measured negativity is known exactly. At positive negativity, the minimizing states have maximally mixed local marginals."
+        "en": "For two qubits, the least relative entropy of entanglement compatible with a measured negativity is known exactly. At positive negativity, the minimizing states have maximally mixed local marginals. OpenRSI-Physics accepted this lower-bound result with the status AI-checked."
       },
       "scope": {
         "en": [
@@ -368,7 +368,7 @@
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication",
       "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
-      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4#issuecomment-7379776037",
       "languages": [
         "en"
       ],
@@ -395,7 +395,8 @@
           "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
         }
       ],
-      "hero_figure": "pc268-negativity-bounds"
+      "hero_figure": "pc268-negativity-bounds",
+      "downloads_intro": "OpenRSI-Physics accepted this lower-bound result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision."
     },
     {
       "field": "openrsi-physics",
