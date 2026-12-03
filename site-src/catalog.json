@@ -508,6 +508,52 @@
     },
     {
       "field": "openrsi-physics",
+      "slug": "pc277",
+      "title": "PC-277 · Fourier measurements and the CGLMP inequality",
+      "short_title": "PC-277",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "For a maximally entangled pair, Fourier measurements remain optimal in an explicit neighborhood on one party even when the other party may use any measurements."
+      },
+      "scope": {
+        "en": [
+          "The local theorem holds in every finite dimension covered by CGLMP. For dimensions nine and above it supplies a neighborhood beyond the previously reported global certificates through dimension eight. Global optimality remains open in general."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc277/github-publication",
+      "source_ref": "4ad7d4099a0e23c925370aad739455b677599983",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/103",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc277-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc277.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc277/github-publication/paper/main.pdf",
+          "sha256": "4973b1a9a49847c7823721fe77bd567745959d94eb88af262dd2fa2c5b8e31d6",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc277.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc277/github-publication/PC-277-reproducibility.zip",
+          "sha256": "ae94ba35c428b02e31defbb5931dd0ecd5fc522da12a2e4ab9ccd39b6b494e31"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
       "slug": "pc306",
       "title": "PC-306 · Two obstructions to positive coherent information in the dephrasure gap",
       "short_title": "PC-306",
@@ -841,6 +887,98 @@
           "path": "downloads/pc631-continuum.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc631/continuum-kernel/github-publication/PC-631-continuum-reproducibility.zip",
           "sha256": "46869ac71a140aa9df946b124e2e5f503f7fed713edd58f95b22e59fd2fbd4dc"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc651",
+      "title": "PC-651 · The Ising heat-bath spectral gap on bridges and trees",
+      "short_title": "PC-651",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "Increasing any bridge coupling slows single-site heat-bath relaxation in a finite zero-field ferromagnet. The result covers trees with unequal couplings."
+      },
+      "scope": {
+        "en": [
+          "The gap strictly decreases when the positive interactions connect the graph. The manuscript compares two arbitrary strengths and answers a regular-tree question. Monotonicity on every edge of a general graph remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication",
+      "source_ref": "3bfafc02479d00d555a923d5b51860c6b9d293be",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/104",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc651-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc651.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication/paper/main.pdf",
+          "sha256": "45e58a1296ac8f9330478fea9d5189f06dd3b01557bd0ad0572881f9383cf9c3",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc651.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication/PC-651-reproducibility.zip",
+          "sha256": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "pc674",
+      "title": "PC-674 · Velocity constraints in a non-colliding gas of disks",
+      "short_title": "PC-674",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "In a hypothetical stationary gas of freely moving hard disks, the distant configuration restricts local velocities to a set of one-particle probability zero."
+      },
+      "scope": {
+        "en": [
+          "The paper gives a lower bound of order one over distance for correlations in two bounded velocity-marked windows. The existence of a gas with all the prescribed properties remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/physics-commons-pc674/github-publication",
+      "source_ref": "7a3dd81f91d9418e34bee86c994b7ccc168a7197",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/105",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "pc674-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/pc674.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc674/github-publication/paper/main.pdf",
+          "sha256": "a791ffa887abbbaaa1be47ba9d7ed1ce76cb645915e2d2e83de52070774de35e",
+          "page_count": 7
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/pc674.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc674/github-publication/PC-674-reproducibility.zip",
+          "sha256": "b17b2b51c8c6dd87abf8863b117cd2ef2c56ac4244a20f48b4e0685c630e3a85"
         }
       ]
     },
