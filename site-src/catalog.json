@@ -812,11 +812,11 @@
       },
       "scope": {
         "en": [
-          "At a matched finite positive temperature, the same-rung quadrupole scales as the inverse square root of the ladder length. Its average across four neighboring-rung pairs scales as the inverse length. The family is exponentially rare even in the matched energy and total-spin shell."
+          "The same-rung quadrupole scales as the inverse square root of ladder length, and its average across four neighboring-rung pairs scales as the inverse length. The reference is the full zero-field Gibbs state. Its matched inverse temperature is negative in the seven-, eight- and nine-rung dephasing examples and approaches a finite positive value along the large-size detuned sequence. The constructed invariant family occupies an exponentially small share of the states in the specified spin, magnetization and energy shell."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication",
-      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "source_ref": "0d7e7524e710b9fc8e7d7606f950a78c67da3349",
       "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/22",
       "languages": [
         "en"
@@ -833,7 +833,7 @@
           "label": "Paper",
           "path": "downloads/pc418.pdf",
           "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication/paper/main.pdf",
-          "sha256": "d51a118ddf89fa8ec979d46b1f4d4a19a465d8b39ff12a3d3fa99cbe6ca35c5f",
+          "sha256": "807937e94f88d606bd91a31e72dc3b89f476af680efdef2811cb716df94f4187",
           "page_count": 8
         },
         {
@@ -841,7 +841,7 @@
           "label": "Reproducibility archive",
           "path": "downloads/pc418.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc418/github-publication/PC-418-reproducibility.zip",
-          "sha256": "44c21247a9883032243c1106cd2b16ddce7cf7cf27c796a029d8aa2736669205"
+          "sha256": "b9272e85eaca475c3d9624d7efc6c1d5fbaed5a8ef75483dcd974142254c183a"
         }
       ]
     },
