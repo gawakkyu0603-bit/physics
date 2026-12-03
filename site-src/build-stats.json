@@ -619,5 +619,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 5
+  },
+  "en/openrsi-physics/problem-5-hubbard-encoding/general.html": {
+    "source_text_characters_including_tex": 2106,
+    "source_words_including_tex": 349,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-5-hubbard-encoding/student.html": {
+    "source_text_characters_including_tex": 2213,
+    "source_words_including_tex": 350,
+    "math_expressions": 8,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-5-hubbard-encoding/expert.html": {
+    "source_text_characters_including_tex": 2162,
+    "source_words_including_tex": 314,
+    "math_expressions": 6,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
   }
 }

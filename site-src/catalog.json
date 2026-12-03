@@ -19,7 +19,7 @@
         "en": "OpenRSI-Physics series"
       },
       "summary": {
-        "en": "Partial results submitted by Yohtaro Soga to Physics Commons. Each paper links its proof, reproducibility files and official submission."
+        "en": "Research submitted by Yohtaro Soga to Physics Commons and OpenPhysics-Bench through OpenRSI-Physics. Each paper links its proof, reproducibility files and official submission."
       }
     }
   ],
@@ -1195,6 +1195,53 @@
           "path": "downloads/pc677.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication/PC-677-reproducibility.zip",
           "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
+        }
+      ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "problem-5-hubbard-encoding",
+      "title": "OpenPhysics-Bench Problem 5 · Exact maximum number of weight-one terms in faithful square Hubbard encodings",
+      "short_title": "OpenPhysics-Bench Problem 5",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "For the open spinful square Hubbard model without ancillas, the maximum number of Hamiltonian terms that can act on just one qubit at once is the floor of eight thirds of the number of lattice sites."
+      },
+      "scope": {
+        "en": [
+          "The theorem covers every faithful Majorana-to-Pauli encoding on exactly two qubits per site and attains the bound by a symplectic construction. At lattice side lengths 8 and 16, at most 170 and 682 terms respectively can have weight one.",
+          "Separate encodings optimized for total weight give 2,108 and 10,090. The latter improves the size-16 table in Issue 43 by four. The public Carbon run attained 10,058 at that size. The exact minimum total cost remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-5-hubbard-encoding/github-publication",
+      "source_ref": "eb9546465c4b9e37f1d76cb953002b881bae1204",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/135",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-5-hubbard-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-5-hubbard-encoding.pdf",
+          "source_path": "OpenRSI-Physics/problem-5-hubbard-encoding/github-publication/paper/main.pdf",
+          "sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-5-hubbard-encoding.zip",
+          "source_path": "OpenRSI-Physics/problem-5-hubbard-encoding/github-publication/Problem-5-Hubbard-reproducibility.zip",
+          "sha256": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
         }
       ]
     }

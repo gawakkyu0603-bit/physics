@@ -242,14 +242,24 @@
       "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
     },
     {
+      "path": "downloads/problem-5-hubbard-encoding.pdf",
+      "role": "document",
+      "sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38"
+    },
+    {
+      "path": "downloads/problem-5-hubbard-encoding.zip",
+      "role": "document",
+      "sha256": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
+    },
+    {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "abad4497b0ca496d2f3e7f220d499d383b38b39f2905cbb5950567f3b5ca5ba3"
+      "sha256": "9fa272cccd951e0071a66e4bb7468ea024cc4e5479f43c9211892c242088fe2e"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "25118e0d420d946cf25147b3cbcef2095a597d83069077b9bee45ac1f62a237a"
+      "sha256": "4b16cd5f486436d7e14f6e1c25e8370e7d1a8c0473fbc716a60c3b56b2480d65"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -592,6 +602,26 @@
       "sha256": "e44720403e9d040451d32015508cddab49bb3928ecfbcbd9a26c19917b176b74"
     },
     {
+      "path": "en/openrsi-physics/problem-5-hubbard-encoding/expert.html",
+      "role": "page",
+      "sha256": "9678ef7acc92b0c7dc9191a6fda58ace0ff5bb3012c17eb76252146e2761bcbe"
+    },
+    {
+      "path": "en/openrsi-physics/problem-5-hubbard-encoding/general.html",
+      "role": "page",
+      "sha256": "bc412fa53172e07c723c9a64405a7c4806a115908e1252712e8a90b1e21d7c2a"
+    },
+    {
+      "path": "en/openrsi-physics/problem-5-hubbard-encoding/index.html",
+      "role": "page",
+      "sha256": "1589f792766d89fbdb7231a1461364533c9b6e9e195ff6ba179aee9699096d23"
+    },
+    {
+      "path": "en/openrsi-physics/problem-5-hubbard-encoding/student.html",
+      "role": "page",
+      "sha256": "432e744592698f345f77062e4657f23f6fea1a8f1f8e6417a44ca296a6c0d89b"
+    },
+    {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
       "sha256": "cd1ebded37f3c1b8af0b34f0efd320ba2a646c80a243a30a21202ba86012ed4e"
@@ -719,12 +749,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "1ebc939cdb869ab4bb1973e5a611b6d58800b7c1afea7668ec5da37276d7bcb0"
+      "sha256": "5e317223d0375c07b6f50a91945ba8dcf1a3368ded702f2ae9c56e88cdbee7ed"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "66256ed97310c2d8126443fb645fddbc545c82eac83307358f837c55c0a4aa90"
+      "sha256": "8eca88da3d86b1ecf346d463215aa71048cc21784b0dc8958724f2c0f477b4ee"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 96,
-    "article_pages": 69,
-    "local_links": 3018,
-    "paper_source_links": 139,
+    "html_pages": 100,
+    "article_pages": 72,
+    "local_links": 3142,
+    "paper_source_links": 146,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -56,7 +56,9 @@
       "downloads/pc676.pdf": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60",
       "downloads/pc676.zip": "1a1f234f15be88bfd8292bc35e1cf180fa3bde3f6bb2ce4a0a407c2ca1ba1f43",
       "downloads/pc677.pdf": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c",
-      "downloads/pc677.zip": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
+      "downloads/pc677.zip": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863",
+      "downloads/problem-5-hubbard-encoding.pdf": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38",
+      "downloads/problem-5-hubbard-encoding.zip": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -442,6 +444,22 @@
           "sha256",
           "source_bytes"
         ]
+      },
+      "openrsi-physics/problem-5-hubbard-encoding/v1/main": {
+        "path": "downloads/problem-5-hubbard-encoding.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-5-hubbard-encoding/v1/reproducibility": {
+        "path": "downloads/problem-5-hubbard-encoding.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
       }
     },
     "configured_languages": [
@@ -470,11 +488,12 @@
       "openrsi-physics/pc652": "1",
       "openrsi-physics/pc674": "1",
       "openrsi-physics/pc676": "1",
-      "openrsi-physics/pc677": "1"
+      "openrsi-physics/pc677": "1",
+      "openrsi-physics/problem-5-hubbard-encoding": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 98,
-    "sitemap_urls": 96
+    "hreflang_links": 102,
+    "sitemap_urls": 100
   },
   "error_count": 0,
   "errors": []

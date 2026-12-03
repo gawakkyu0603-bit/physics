@@ -1,0 +1,17 @@
+<article lang="en"><header class="article-header"><h1>Counting Hubbard terms that act on one qubit</h1></header>
+<aside class="tldr" id="hub5-general-summary"><h2>TL;DR</h2><p>A quantum computer represents electron motion and repulsion with operations on qubits. Each term can act on one or several qubits. The paper asks how many of these terms can all be made as simple as possible in the same representation.</p></aside>
+<section id="hub5-general-p1"><h2>How many terms touch only one qubit?</h2><p>A quantum computer represents electron motion and repulsion with operations on qubits. Each term can act on one or several qubits. The paper asks how many of these terms can all be made as simple as possible in the same representation. <a href="{{PAPER_PDF}}#page=1">Paper, p. 1</a></p>
+</section>
+<section id="hub5-general-p2"><h2>Why three simple operations cannot share a qubit</h2><p>A qubit has three possible nontrivial Pauli axes. In this Hamiltonian there is no trio of terms with the multiplication and commutation pattern of those three axes. At most two selected terms can therefore use the same qubit. <a href="{{PAPER_PDF}}#page=2">Paper, p. 2</a></p>
+</section>
+<section id="hub5-general-p3"><h2>The cost of simplifying a four-factor term</h2><p>An interaction between two electrons at one site involves four Majorana operators. Simplifying it limits the nearby hopping and density terms that can also be made simple. On one site at most two of the three terms can have weight one. <a href="{{PAPER_PDF}}#page=3">Paper, p. 3</a></p>
+</section>
+<section id="hub5-general-p4"><h2>A route through the square</h2><p>A path through two copies of the lattice splits the Majorana labels into short groups. Each three-label group lets two consecutive hopping or density terms become single-qubit operations. This construction achieves the counting bound. <a href="{{PAPER_PDF}}#page=4">Paper, p. 4</a></p>
+</section>
+<section id="hub5-general-p5"><h2>Two different numerical questions</h2><p>A square of side eight can have at most 170 one-qubit terms. The mapping optimized for aggregate cost has 152 instead. The corresponding numbers for a square of side sixteen are 682 and 644. The exact counting formula is \(\lfloor8L^2/3\rfloor\). <a href="{{PAPER_PDF}}#page=5">Paper, p. 5</a></p>
+</section>
+<section id="hub5-general-p6"><h2>Where the result fits</h2><p>Earlier work optimized individual fermionic operators or the total cost of all terms. The public Carbon benchmark has a lower aggregate cost than the tables supplied here. This paper settles the counting question for the specified Hubbard Hamiltonian. <a href="{{PAPER_PDF}}#page=6">Paper, p. 6</a></p>
+<p><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/43">Earlier Issue 43</a> · <a href="https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main/blob/afd8014f75189cb583b3b57109931c365f37ca95/runs/gc1-hub-carbon-1/metrics.json">Carbon run adjudication</a></p>
+<p><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/135">Filed submission</a> · <time datetime="2026-12-03T10:55:48Z">2026-12-03T10:55:48Z</time> · <a href="https://github.com/gawakkyu0603-bit/physics/tree/88bf074acf83f8b96dff6194395157f89c77fb5f/OpenRSI-Physics/problem-5-hubbard-encoding">Original materials</a></p>
+</section>
+</article>
