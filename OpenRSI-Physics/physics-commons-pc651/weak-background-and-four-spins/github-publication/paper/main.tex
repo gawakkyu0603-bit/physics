@@ -1,0 +1,187 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,geometry,hyperref,xcolor}
+\geometry{left=22mm,right=22mm,top=20mm,bottom=21mm}
+\definecolor{ink}{RGB}{23,66,87}
+\hypersetup{colorlinks=true,allcolors=ink,pdfauthor={Yohtaro Soga},pdftitle={Single-bond monotonicity of the Ising heat-bath gap on weak backgrounds and on four spins}}
+\setcounter{secnumdepth}{0}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\input{submission-record}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Single-bond monotonicity of the Ising heat-bath gap\\[2pt] on weak backgrounds and on four spins\par}
+\vspace{6pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small\RecordLine}
+\end{center}
+For any fixed finite connected ferromagnetic profile of sufficiently weak background couplings, strengthening any specified absent bond strictly decreases the actual spectral gap, for every finite strength of that bond. We give an explicit sufficient bound on the background scale and a second-order expansion of the deleted-edge slope. Separately, four spins joined by four equal positive cross bonds can have both diagonals set independently at any finite nonnegative coupling. Strengthening either diagonal, with the other held fixed, strictly decreases the gap. Both contributions use earlier arbitrary-edge quasiconcavity. The universal conjecture on finite ferromagnetic graphs remains open. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/34}{Earlier contribution by Mike N., Issue \#34} / \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104}{Earlier bridge and quasiconcavity theorem, Issue \#104}
+
+\hypertarget{weak-connected-backgrounds}{%
+\subsection{Weak connected backgrounds}\label{weak-connected-backgrounds}}
+
+All finite-volume statements use zero field, free spins, a finite simple graph and rate-one single-site heat-bath clocks. Let \(A=A^T\ge0\) denote an entrywise nonnegative weighted adjacency matrix, with zero diagonal, connected support and zero entry \(A_{uv}\) at the distinct tested endpoints. Write \(E^{uv}\) for the symmetric matrix with unit entries at \(uv,vu\) and zeros elsewhere. The background has couplings \(tA_{ij}\) and the tested edge has strength \(J\). Write \(\gamma(t,J)\) for the spectral gap of the negative generator for \(tA+JE^{uv}\).
+
+\textbf{Theorem 1 (weak heterogeneous background).} For every such background profile \(A\), there is \(t_0(A)>0\) such that, for every \(0<t<t_0(A)\), increasing \textbf{any} tested missing edge from \(J_1\) to \(J_2>J_1\ge0\) strictly decreases the full gap. The number of cycles and the vertex degrees are arbitrary. The value of \(J_2\) can be arbitrarily large and finite. The scale threshold is for the fixed finite profile, and need not be uniform as the dimension or the profile changes. A sufficient condition expressed using only the weighted adjacency matrix is given below.
+
+For the application to an existing bond, delete its coupling first and use that deleted weight profile as \(A\); the hypothesis is on every other coupling. If deleting the bond disconnects its endpoints, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104}{the bridge theorem of Issue \#104} applies at arbitrary background strength. Isolated components elsewhere give a minimum over component gaps and can cause plateaus.
+
+\newpage
+
+\hypertarget{the-weak-background-limit-of-the-deletion-slope}{%
+\section{The weak-background limit of the deletion slope}\label{the-weak-background-limit-of-the-deletion-slope}}
+
+Let \(\rho=\lambda_{\max}(A)\) and choose its positive Euclidean unit Perron vector \(v\). At deletion, \[
+ \lim_{t\downarrow0}\left.\frac{\partial\gamma(t,J)}{\partial J}\right|_{J=0}
+   =-v^TE^{uv}v=-2v_uv_v<0.
+\] The law at \(t=0\) has a highly degenerate gap; choosing one of the two tested spin observables at that point would lose this conclusion. The profile \(A\) resolves the degeneracy in the entire one-spin space.
+
+Work in the finite Euclidean space of functions on spin configurations and conjugate \(-L\) by the diagonal square root of the Gibbs probabilities. Global spin reversal commutes with this similarity. The result \(H(t,J)\) is real symmetric and preserves the pointwise odd subspace. In a fiber of site \(i\), order the points by \(\sigma_i=+1,-1\) and set \(h_i=\sum_j(tA_{ij}+J E^{uv}_{ij})\sigma_j\). The local summand is exactly \[
+ B(h_i)=\frac12\begin{pmatrix}1-\tanh h_i&-\operatorname{sech} h_i\\
+                   -\operatorname{sech} h_i&1+\tanh h_i\end{pmatrix}.
+\] Uniform-measure Walsh characters \(\chi_S=\prod_{j\in S}\sigma_j\) diagonalize \(H(0,0)\) with eigenvalue \(|S|\); take them orthonormal using a common global normalization. On the odd subspace the eigenspace \(P\) for eigenvalue one is the span of the \(n\) one-spin functions, and its complement \(Q\) has spectrum at least three. The first derivative in \(t\) at zero acts by multiplication by \(-\sum_{i<j}A_{ij}\sigma_i\sigma_j\). Its compression to \(P\) is \(-A\). Hence the \(n\) first slopes for the one-spin cluster are the eigenvalues of \(-A\), and the smallest one, \(-\rho\), is simple. On the ferromagnetic half-line the full gap equals the odd gap by the attractive-chain increasing-eigenfunction lemma and odd symmetrization as in \#104. For fixed sufficiently small \(t>0\) the minimizing odd eigenvalue is simple and its normalized vector \(f_t\) converges, up to sign, to \(\sum_i v_i\chi_{\{i\}}\). The block comparison below gives this conclusion directly. At \(t=0\), the \(J\)-derivative is the multiplication operator \(-\sigma_u\sigma_v\); its compression to \(P\) is \(-E^{uv}\). The derivative of the perturbed simple symmetric eigenvalue is \(\langle f_t,\partial_J H(t,0)f_t\rangle\), which converges to the displayed slope.
+
+To propagate the strict sign at deletion, fix this background and put \(g(J)=\gamma(t,J)\). For all sufficiently small \(h>0\), the negative derivative gives \(g(h)<g(0)\). If \(g(J)\ge g(0)\) for any \(J>0\), choose such an \(h<J\). Arbitrary-edge quasiconcavity from the original Issue \#104 would imply \(g(h)\ge\min\{g(0),g(J)\}=g(0)\). Hence \(g(J)<g(0)\) at every positive strength. The positive background connects all sites, so the strict interior three-point inequality applied to \(0<J_1<J_2\) gives \(g(J_1)>g(J_2)\). The expansion is used only at deletion. Finitely many candidate edges give a common sufficient scale for this one fixed profile. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104}{Earlier arbitrary-edge theorem, Issue \#104}
+
+At \(t=0\) itself the isolated tested pair with independent spectators has right derivative \(-1\) at deletion. For a connected background profile with at least three vertices, the small positive-\(t\) slopes instead tend to \(-2v_uv_v>-1\). Positive entries on other vertices give \(2v_uv_v\le v_u^2+v_v^2<1\). This difference comes from splitting the multiple gap at the independent model.
+
+\newpage
+
+\hypertarget{an-explicit-sufficient-scale}{%
+\section{An explicit sufficient scale}\label{an-explicit-sufficient-scale}}
+
+Write \(d_i=\sum_j A_{ij}\), \(E=\tfrac12\sum_i d_i\), \(C=\tfrac14\sum_i d_i^2\) and \(\Delta=\rho-\lambda_2(A)>0\), where \(\lambda_2\) denotes the second \emph{largest algebraic} eigenvalue. Put \(\eta=tE,\ b=2-2\eta,\ D=C+E^2/b\). Sufficient inequalities for a specified \(uv\) are \[
+ \eta<1,\qquad tC<\Delta,\qquad
+ 2\sqrt{\left(\frac{tD}{\Delta-tC}\right)^2+
+         \left(\frac{\eta}{b}\right)^2}
+       +\frac t2(d_u+d_v)<2v_uv_v.                 \tag{1}
+\] Use the smallest margin over the tested pairs for a simultaneous bound. The left side tends to zero for fixed \(A\). If input weights are algebraic, (1) can be certified by algebraic comparisons or outward-rounded enclosures with strict margins.
+
+To see (1), \(\|B'(h)\|=\|B''(h)\|=\operatorname{sech}(h)/2\le1/2\). This follows by differentiating its two real traceless coordinates, proportional to \((-\operatorname{sech}h,-\tanh h)\). Fiber blocks for a fixed site are disjoint. Summing their sitewise norm bounds gives \[
+ \begin{gathered}\|H(t,0)-H(0,0)\|\le\eta,\quad
+ \|H(t,0)-H(0,0)-t\partial_tH(0,0)\|\le Ct^2,\\
+ \|\partial_JH(t,0)-\partial_JH(0,0)\|\le t(d_u+d_v)/2.\end{gathered}
+\] Take a normalized odd gap eigenvector \(f\) with eigenvalue \(\lambda\). Testing the unit vector \(v\) in the one-spin sector yields \(\lambda\le 1-t\rho+Ct^2\), and in any event \(\lambda\le1+\eta\) by norm comparison. The complementary block \(QH(t,0)Q-\lambda I\) is bounded below by \(bI\); the off-diagonal block norm is at most \(\eta\). Elimination gives \(\|Qf\|\le(\eta/b)\|Pf\|\). The reduced matrix on \(P\) at \(\lambda\) differs from \(I-tA\) in norm by at most \(Ct^2+\eta^2/b=t^2D\). For \(\beta=(1-\lambda)/t\ge\rho-tC\), \(\|(A-\beta I)Pf\|\le tD\|Pf\|\). On the complement of \(v\) inside \(P\) the distance from \(\beta\) to the remaining spectrum is at least \(\Delta-tC\). Consequently the sine of the angle from \(f\) to \(v\) is bounded by the square root in (1). An eigenspace of dimension two would contain an \(f\perp v\); (1) rules this out. Finally the trace norm of the difference of two unit-vector projections is twice the sine of their angle, while \(\|\partial_J H(0,0)\|=1\). This bounds the test-eigenvalue derivative by \(-2v_uv_v\) plus the left side of (1), proving strict negativity.
+
+\hypertarget{a-concrete-cyclic-example-beyond-a-deleted-linear-gap-mode}{%
+\subsubsection{A concrete cyclic example beyond a deleted linear gap mode}\label{a-concrete-cyclic-example-beyond-a-deleted-linear-gap-mode}}
+
+On four vertices take all five background bonds of \(K_4\setminus\{12\}\) of equal strength \(t>0\), and vary the sixth \(J_{12}\) from zero to arbitrarily large strength. Its adjacency eigenvalues are \((1+\sqrt{17})/2,0,-1,(1-\sqrt{17})/2\). With \(\rho=(1+\sqrt{17})/2\), the Perron vector has equal entries at the two degree-two endpoints and \(2v_1v_2=4/(4+\rho^2)>1/3\). Here \(E=5,\ C=13/2,\ \Delta=\rho>5/2\). For \(0<t\le1/100\), the two terms under the square root in (1), before squaring, are less than \(1/10\) and \(1/30\) respectively, and \(t(d_1+d_2)/2\le1/50\). The left side is therefore at most \(2\sqrt{1/100+1/900}+1/50<1/3\). This rational range certifies strict monotonicity independently of rounding in the numerical table.
+
+This example, with five equal strictly positive background bonds, cannot be obtained by simply substituting a positive linear gap observable into \#34. In a linear combination of the four spins, updating either degree-three vertex creates a Walsh cubic on its three neighbors with coefficient \((\tanh(3t)-3\tanh t)/4\ne0\). These two cubic monomials are different. Hence any linear eigenfunction must have zero coefficients on both degree-three vertices. Both remaining endpoints have the same conditional mean \(\tfrac12\tanh(2t)(\sigma_3+\sigma_4)\); its coefficient vanishes only if their coefficients sum to zero. There is consequently no nonzero linear eigenfunction with nonnegative coefficients in the deleted graph at any \(t>0\). This distinguishes the mechanism of the present example from the earlier linear-gap sufficient condition.
+
+\newpage
+
+\hypertarget{the-quadratic-correction-to-the-slope}{%
+\section{The quadratic correction to the slope}\label{the-quadratic-correction-to-the-slope}}
+
+A refinement uses the original generator \(K=-L\) without the symmetric similarity, still represented in the uniform-measure Walsh basis. Let \(M=M(b)=A+bE^{uv}\). The perturbation scalar \(b\) here is a dimensionless bond direction, distinct from the block-separation constant in (1). For \(b\) near zero the top eigenvalue of \(M\) stays simple. Write \(\rho(M),v(M)\) for its local eigenvalue and unit eigenvector continuing from the positive Perron vector at \(b=0\), and put \(s_i=\sum_jM_{ij}^2\). Along the weak family with all bonds scaled by \(t\), \[
+ \begin{gathered}\gamma(t,tb)=1-t\rho(M)+t^3 c(M)+O_A(t^4),\\
+ c(M)=\rho(M)\sum_i s_i v_i(M)^2
+       -\frac23\sum_{i,j}v_i(M)M_{ij}^{\,3}v_j(M).\end{gathered}\tag{2}
+\] Here the second argument \(\gamma(t,tb)\) measures the tested bond. For negative \(b\) the notation refers only to the analytic continuation of the odd eigenvalue when needed; the physical full-gap identification in the theorem is ferromagnetic.
+
+Indeed \(K\chi_{\{i\}}=\chi_{\{i\}}-\tanh(t\sum_j M_{ij}\chi_{\{j\}})\). The one-spin block is \(I-tM+t^3B+O(t^5)\), with column \(i\) entries \(B_{ji}=M_{ij}s_i-\tfrac23 M_{ij}^3\). The block from one-spin functions into \(Q\) has order \(t^3\); the reverse block has order at most \(t\), because both sectors are invariant at \(t=0\). The Schur correction at \(\lambda\) near 1 is thus \(O(t^4)\). Write \(\lambda=1+t\mu\) and divide the reduced equation by \(t\). The resulting matrix is jointly analytic in \((t,b,\mu)\) near the simple eigenvalue \(\mu=-\rho(A)\). The simple-root implicit function theorem gives an analytic \(\mu(t,b)\); the \(t^2\) coefficient is \(v^TBv=c(M)\). This proves (2) with a jointly analytic remainder after division by \(t^4\). Consequently \[
+ \left.\partial_J\gamma(t,J)\right|_{0}
+   =-2v_uv_v+t^2\left.\frac{d}{db}c(A+bE^{uv})\right|_{b=0}
+      +O_A(t^3).
+\] In particular, the term linear in background strength in this bond derivative vanishes. The distinction between a joint analytic remainder and merely pointwise \(O(t^4)\) matters for differentiating the estimate.
+
+\newpage
+
+\hypertarget{numerical-stress-tests-and-scope}{%
+\section{Numerical stress tests and scope}\label{numerical-stress-tests-and-scope}}
+
+The accompanying \texttt{verify\_weak.py} assembles the actual odd symmetric heat-bath matrix and its bond derivative directly from the hypercube fibers. The retained data are in \texttt{numerical-results.json}. The following estimates are ordinary floating-point diagnostics, not the logical proof of (1).
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\hline
+Background & Limiting slope & Threshold & Predicted & Observed\\
+\hline
+Unit $K_4-e$ & $-0.378732187$ & $0.019331367$ & $0.70039717$ & $0.70444620$ \\
+Triangles, bridge 0.002 & $-0.184751855$ & $0.00000904479$ & $0.11327631$ & $0.11381199$ \\
+Triangle + weak tail & $-0.000225700851$ & $0.0000151936$ & $-0.00075571$ & $-0.00075481$ \\
+\hline\end{tabular}\end{center}
+
+The threshold approximates the largest (t) satisfying the sufficient inequality for the listed profile. The last two columns give the predicted (t\^{}2) slope coefficient and its observed estimate at (t=10\^{}\{-3\}).
+
+For these examples the program also compares Hellmann--Feynman derivatives with one-sided finite differences; proximity to an eigenvalue crossing can impair the latter. A separate seeded set of 140 heterogeneous connected graphs on 4 through 8 vertices at five background scales gave 700 checked slopes. Of these, 688 were below \(-10^{-8}\) and twelve were within \(10^{-8}\) of zero. None exceeded \(10^{-8}\). The smallest numerical gap separation exceeded the imposed \(10^{-9}\) threshold. These small systems do not determine the sign for arbitrary backgrounds. In particular a narrow bottleneck in \(A\) can make either \(v_uv_v\) or \(\Delta\) very small, shrinking the provable scale in (1).
+
+For the four-vertex graph the separate theorem below removes the restriction on the common fixed background strength. Neither result establishes the unrestricted finite-graph conjecture.
+
+\hypertarget{four-spins-with-independently-chosen-diagonal-couplings}{%
+\subsection{Four spins with independently chosen diagonal couplings}\label{four-spins-with-independently-chosen-diagonal-couplings}}
+
+\textbf{Theorem 2.} On four free spins at zero field and with rate-one heat-bath clocks, give the four edges \(13,14,23,24\) the same coupling \(t>0\). Fix \(J_{34}=K\) at any finite \(K\ge0\). Then increasing \(J_{12}=J\) from any finite \(J_1\ge0\) to any finite \(J_2>J_1\) strictly decreases the full gap. Exchanging the two vertex pairs gives the statement with \(12\) and \(34\) interchanged. In particular, five equal background couplings \(K=t\) obey the comparison at \textbf{every} \(t>0\).
+
+\hypertarget{reduce-the-actual-gap-to-four-coordinates}{%
+\subsubsection{Reduce the actual gap to four coordinates}\label{reduce-the-actual-gap-to-four-coordinates}}
+
+An increasing nonconstant gap eigenfunction exists at every nonnegative set of couplings. Its odd part has different values at the all-plus and all-minus configurations. Averaging over the independent swaps \(1\leftrightarrow2\) and \(3\leftrightarrow4\) retains that difference, commutes with the generator and leaves a gap eigenfunction in the odd pair-symmetric sector. The minimum eigenvalue there is consequently the full gap.
+
+Write \(a=(\sigma_1+\sigma_2)/2\), \(b=(\sigma_3+\sigma_4)/2\). A pair-symmetric function lives on nine states \((a,b)\). An odd one is determined by the representatives \((1,1),(1,0),(0,1),(1,-1)\) and vanishes at \((0,0)\). Define \(x=e^{-2t}, y=e^{-2K},z=e^{-2J}\). If the updating pair has mean \(o\), the other has mean \(k\), and the spin chosen has sign \(s\), there are \(1+os\) such spins. Each flips at rate \(R/(1+R)\) with \[
+ R=d^{s(2o-s)}x^{2sk},\qquad
+ d=z\text{ for pair }12,\qquad d=y\text{ for pair }34 .
+\] Its own mean changes from \(o\) to \(o-s\). These rules specify the four-dimensional matrix \(H\) of the negative generator, using a sign change when the new pair of means is the negative of a representative. They retain both possible signs on a broken pair.
+
+\newpage
+
+\hypertarget{an-exact-sign-certificate-on-an-open-square}{%
+\section{An exact sign certificate on an open square}\label{an-exact-sign-certificate-on-an-open-square}}
+
+First let \(K>0\), so \(0<x,y<1\). At deletion put \(P(\ell)=\det(H(x,y,1)-\ell I)\) and \(Q(\ell)=\partial_z\det(H(x,y,z)-\ell I)|_{z=1}\). In forming these polynomials, one clears the denominators at deletion by multiplying each row of the matrix and its differentiated row by the same scalar. The sum of the four determinants with one differentiated row is therefore multiplied by the same overall scalar as \(P\). Their factors independent of \(\ell\), as well as the denominators, have no zero on the physical open square. The \href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/two_parameter.py}{pair-count implementation} and \href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/bernstein_two.py}{integer sign test} perform these checks.
+
+The primitive \(\ell\)-dependent polynomials have degrees four and three. Their resultant, up to a nonzero constant, is \[
+ (y+1)y^2 x^6(x-1)^4(x+1)^4 (x^2+y)(1+x^2y)\,F(x,y),
+\] where \(F\) has degree 32 in \(x\) and 14 in \(y\). Its raw monomial coefficients have mixed signs. Set \(x=u/(1+u),y=v/(1+v)\). In \[
+ (1+u)^{32}(1+v)^{14}F\!\left(\frac{u}{1+u},\frac{v}{1+v}\right)
+\] the 495 coefficients comprise 467 positive integers and 28 zeros. The largest is \(3374138455351296\). The certificate is reproducible from the four small matrices above. If \(f_{ij}\) are the coefficients of \(F\), the translated coefficient at \(u^h v^k\) is \[
+ \sum_{i\le h,\;j\le k} f_{ij}{32-i\choose h-i}{14-j\choose k-j}.
+\] The constant need not be positive. Since \(u,v>0\), any positive coefficient suffices once the others are nonnegative. Thus \(P\) and \(Q\) have no common root on the open square.
+
+The restriction \(H(x,y,1)\) is reversible in the appropriate weighted inner product and hence diagonalizable. At a repeated eigenvalue its corank after shifting would be at least two. Every first derivative of its determinant would then vanish, contradicting the nonzero resultant. The least eigenvalue at deletion is consequently simple everywhere on this connected square. The implicit derivative with respect to the physical coupling is continuous and nowhere zero because \(dz/dJ=-2\) at deletion.
+
+\newpage
+
+\hypertarget{fix-the-sign-and-propagate-to-arbitrary-strength}{%
+\section{Fix the sign and propagate to arbitrary strength}\label{fix-the-sign-and-propagate-to-arbitrary-strength}}
+
+At \(x=y=1/2\), the characteristic polynomial and its \textbf{physical} \(J\) derivative have respective numerators, both over 675, \[
+ \begin{aligned}
+ 675\ell^4-5025\ell^3+12200\ell^2-10652\ell+2160,\\
+ 1107\ell^3-5925\ell^2+8896\ell-3248 .
+ \end{aligned}
+\] The quartic is positive at zero and negative at \(3/10\). On \([0,3/10]\) both its \(\ell\) derivative and the second polynomial are negative, as one sees by upper bounding their positive nonconstant terms at \(3/10\) and removing their negative quadratic terms. The negative generator is nonnegative, with no zero in the odd sector. Its lowest root thus lies in this interval, and \(\partial_J\gamma=-P_J/P_\ell<0\). Connectedness and nonvanishing fix that sign for the deleted edge for every \(t,K>0\). The strict-negative-slope argument following Theorem 1 then yields strict monotonicity between all finite strengths \(J_1<J_2\). There is no perturbative smallness assumption in this argument. An \href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/review_k4.py}{independent Walsh calculation} reconstructs both the restricted generator and its physical derivative using spin monomials.
+
+At \(K=0\) the \textbf{deleted} positive graph is the four-cycle \(K_{2,2}\). Its gap is attained by a nonnegative spin-linear eigenfunction by Corollary 1.2 of Issue \#34. In this homogeneous four-cycle, \(f=\sum_i\sigma_i\) has eigenvalue \(1-\tanh(2t)\), since each conditional mean is \(\tanh(2t)/2\) times the sum of its two neighboring spins. Corollary 1.1 of \#34 bounds the gap after adding \(J\) above by the deleted one. Taking \(0<J_1<J_2\) in the strict interior three-point comparison of \#104 gives strict decrease. At \(J_1=0\), insert any intermediate positive strength and use the weak deletion comparison followed by the strict interior comparison. Thus the boundary of the square is included for all \(t>0\). At \(t=0\) the two separate dimers instead have gap \(\min\{1-\tanh J,1-\tanh K\}\). For \(K>0\) it is constant on \(0\le J\le K\). This accounts for the strict positive-cross-coupling hypothesis. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/34}{Earlier linear-gap comparison, Issue \#34} / \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104}{Quasiconcavity and strict interior comparison, Issue \#104}
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/literature.md}{Source comparison} / \href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/verification.txt}{Numerical and symbolic verification} / \href{https://github.com/gawakkyu0603-bit/physics/blob/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins/independent-review.md}{Adversarial review}
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104\#issuecomment-7375124130}{Earlier supplementary comment on Issue \#104, edge-deletion derivatives and strong-bond relaxation}
+
+\newpage
+\small
+
+\hypertarget{sources-and-scope}{%
+\section{Sources and scope}\label{sources-and-scope}}
+
+\textbf{The all-graphs question.} Peres's conjecture asks whether increasing one ferromagnetic bond can ever increase the continuous-time heat-bath gap on a finite graph at zero field. Nacu's Theorem 1 proves coordinate monotonicity on inhomogeneous cycles and Lemma 3 gives Peres's increasing gap-eigenfunction statement. The latter is used in both results here. Kargin proves a temperature comparison for the mean-field model. That comparison scales homogeneous couplings together, while the four-site theorem here fixes four equal positive cross couplings and one independently chosen opposite bond, then varies the remaining bond over all finite strengths. \href{https://arxiv.org/pdf/math/0305056}{Nacu, Theorem 1 and Conjecture 2} / \href{https://arxiv.org/abs/1103.0327}{Kargin} / \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-651}{Official PC-651}
+
+\textbf{Earlier Physics Commons results.} Mike N. gave a nonnegative linear-observable comparison in Corollary 1.1, maximum-degree-two results in Corollary 1.2, and a bridge comparison in Theorem 3. Proposition 1 derives the derivative at a simple gap on a connected graph with positive couplings. Theorem 4 exhibits obstructions to controlling the two endpoint contributions separately. In the specific deleted four-site example with five equal, strictly positive background bonds both degree-three updates produce distinct cubic Walsh characters. A nonzero nonnegative spin-linear slow mode is impossible in that example. When the opposite bond is zero, the four-cycle at deletion has a nonnegative linear gap eigenfunction by Corollary 1.2, while Corollary 1.1 bounds the gap after the chord is added. The weak-background proof instead resolves the degenerate one-spin space at the independent model. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/34}{Earlier Issue \#34} / \href{https://github.com/mnewlin/physics-commons-pc651/blob/c7273826c8d430420bfa74aa0960ad791a6cef6f/PROOFS.md}{Pinned propositions and theorems}
+
+Yohtaro Soga's bridge and tree submission established arbitrary-edge quasiconcavity, strict interior comparison under connectedness and an edge-deletion reduction. For the weak-background theorem and the two-parameter interior of the four-spin theorem, a strictly negative initial slope propagates by the three-point comparison to every strength of the tested bond. At zero opposite coupling, the deleted-value comparison from \#34 combines with the same three-point result. This propagation requires no perturbation estimate at large values of that bond. The previous strong-edge supplement concerns a distinct limit with arbitrary fixed background, and a necessary-and-sufficient deleted-eigenspace sign test. The new calculations establish the strictly negative slope in the weak-background regime and on the two-parameter interior. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104}{Earlier Issue \#104} / \href{https://github.com/gawakkyu0603-bit/physics/blob/d93fa5d85ae88a0fd8e537a99d89b9d0b1ac5d75/OpenRSI-Physics/physics-commons-pc651/proof.md}{Pinned original bridge proof}
+
+\textbf{High-temperature dynamics.} Perturbation of the first, one-particle spectral band is established methodology. Minlos studied this band for high-temperature stochastic Ising dynamics. Gianfelice and Isopi analyzed its location for bounded random nearest-neighbor lattice interactions. Their estimates include comparisons to first order at high temperature. Here the weighted adjacency matrix of a fixed arbitrary finite profile resolves the deleted gap degeneracy. This determines a chosen bond derivative, with an explicit finite sufficient scale and a quadratic correction to that derivative. The result concerns the actual ordering of the two gaps even when the tested bond becomes arbitrarily strong. \href{https://math-mprf.org/journal/articles/id760/}{Minlos} / \href{https://arxiv.org/pdf/math/0311108}{Gianfelice and Isopi, §§2--3}
+
+Dyer, Goldberg and Jerrum give conditions for rapid mixing based on matrix norms. Eldan, Koehler and Zeitouni prove a high-temperature spectral Poincaré estimate. Bounds on a gap at fixed parameters do not decide the sign of its derivative. Peres and Winkler's censoring theorem orders update schedules with the equilibrium law fixed. Shirai gives counterexamples for finite-time single-spin expectations, a distinct observable. \href{https://doi.org/10.1214/08-AAP532}{Dyer, Goldberg and Jerrum} / \href{https://arxiv.org/abs/2007.08200}{Eldan, Koehler and Zeitouni} / \href{https://arxiv.org/abs/1112.0603}{Peres and Winkler} / \href{https://doi.org/10.3792/pjaa.86.33}{Shirai}
+
+A search on 3 December 2026 compared these papers and the earlier PC-651 issues. Terms included ``spectral gap'', ``Glauber'', ``single coupling'', ``high temperature'', ``one-particle band'', ``four-spin'' and ``K4''. Searches have finite coverage. We found no statement of either the same fixed-profile all-strength result or the four-site comparison with independently selected diagonal couplings in these sources. The four-site theorem leaves arbitrary unequal cross couplings open. The weak theorem imposes a profile-dependent size condition. The general all-graphs problem remains open.
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/104\#issuecomment-7375124130}{Earlier supplementary comment on Issue \#104, edge-deletion derivatives and strong-bond relaxation}
+
+Yohtaro Soga, Independent researcher. OpenAI Codex assisted with derivations, literature comparison, programming, drafting and independent adversarial review. Text and data under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Programs under the \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache License 2.0}.
+
+\href{https://github.com/gawakkyu0603-bit/physics/tree/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins}{Archived original materials}
+
+\end{document}

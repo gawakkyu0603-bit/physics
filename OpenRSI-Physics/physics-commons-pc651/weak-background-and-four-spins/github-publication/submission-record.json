@@ -1,0 +1,12 @@
+{
+  "problem": "PC-651",
+  "scientific_claim": "analytical supplement",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/104#issuecomment-7375595721",
+  "submitted_at": "2026-12-03T10:40:41Z",
+  "materials_commit": "d6fdc38c23da0d1f32d67390e30f41353f57a88e",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/d6fdc38c23da0d1f32d67390e30f41353f57a88e/OpenRSI-Physics/physics-commons-pc651/weak-background-and-four-spins",
+  "primary_pdf_sha256": "77cbd08e2f7b5e16b92c6d357b4992a274fe52234f440e8b8fb6417ff5c9099a"
+}
