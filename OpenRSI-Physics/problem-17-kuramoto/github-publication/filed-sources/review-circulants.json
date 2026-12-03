@@ -1,0 +1,14 @@
+{
+  "max_n": 48,
+  "parameter_pairs": 98,
+  "enumerated_saturated_graphs": 72478,
+  "ambiguous_candidates_rejected_by_exact_zero": 18,
+  "corrected_cases": [
+    [
+      40,
+      5,
+      24,
+      25
+    ]
+  ]
+}

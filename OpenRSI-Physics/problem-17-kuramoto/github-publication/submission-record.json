@@ -1,0 +1,13 @@
+{
+  "problem": "OpenPhysics-Bench Problem 17",
+  "problem_number": 17,
+  "task": "kuramoto-dense-graphs",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "event": "submitted",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/146",
+  "submitted_at": "2026-12-03T12:33:31Z",
+  "materials_commit": "7580810bf410c86f5e891f5e7cd8d6aa97c36810",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/7580810bf410c86f5e891f5e7cd8d6aa97c36810/OpenRSI-Physics/problem-17-kuramoto",
+  "primary_pdf_sha256": "b3859ff23fcc223fedfef9f408a38d2a36935fec7ccc8fe0010f6f104a9f19dd"
+}
