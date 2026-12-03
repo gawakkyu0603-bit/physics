@@ -27,14 +27,15 @@ with unavailable center positions\par}
 \end{center}
 
 \textbf{Abstract.} A harmonic trap may have to move between separated ranges of
-addressable positions. For any prescribed compact set of allowed positions on
-a line and any positive transfer time, we construct a globally minimum-work
-open-loop protocol. A scalar time equation determines the protocol, and an
+addressable positions. The initial and final centers are the extreme points of a compact set
+$K\subseteq[0,L]$ with $0,L\in K$. At each positive time we construct an
+attaining bounded-variation control. With finitely many switches its value
+is the infimum, also for infinitely many gaps. A scalar time equation determines the protocol, and an
 integral inequality certifies its optimality even against controls that reverse.
 In the slow limit each forbidden gap of length $g$ leaves a work cost $kg^2/2$,
-where $k$ is the stiffness. If a neighborhood of each endpoint is accessible,
+where $k$ is the stiffness and gaps lie within $[0,L]$. If an inward band at each endpoint is accessible,
 the exact finite-time work in a specified slow regime depends only on the gap
-lengths. This is a special case of the arbitrary-potential problem PC-676.
+lengths and accessible length. This is a special case of the arbitrary-potential problem PC-676.
 
 \section{A trap with restricted center positions}
 Let $y$ be the position of an overdamped Brownian particle in potential
@@ -137,7 +138,8 @@ decrease establishes the missing infinite limit and proves uniqueness in
 \eqref{opt}. Inverting the time integral up to $x$ constructs the path.
 Monotonicity of the center proves BV attainment. If controls must consist
 of finitely many smooth pieces and jumps, finite staircases sampled from
-the optimal center converge to it in $L^2$, giving the minimizing limit.
+the optimal center converge in $L^2$. Work continuity gives the same
+infimum, even for infinitely many gaps. Some optima have finitely many switches.
 Finite $K$ itself gives an attained finite staircase.
 
 \textbf{Work at long times.} If the complementary gaps of $K$ in $[0,L]$
@@ -165,7 +167,7 @@ solution of Schmiedl and Seifert~\cite{ss}.
 \newpage
 \section{What depends only on gap lengths}
 Suppose $[0,\epsilon]\cup[L-\epsilon,L]\subseteq K$, with
-$0<\epsilon\le L/2$. Write $A=|K|$ for the Lebesgue length of $K$.
+$0<\epsilon\le L/2$. Write $A=|K|$ for the accessible Lebesgue length within $[0,L]$.
 For $r=\sqrt p\le\epsilon$ and $0<p<P$,
 \begin{align}
  T&=\frac A r-2+2\sum_j\arsinh\!\left(\frac{g_j}{2r}\right),\label{gapT}\\
@@ -251,7 +253,7 @@ points and solves one scalar time equation. The verification script includes
 the unrestricted case, a separately optimized three-jump staircase, a
 four-step exhaustive search allowing reversals, gap relocations, and
 the short- and long-duration numerical limits. These are internal checks.
-The \href{https://github.com/gawakkyu0603-bit/physics/tree/main/OpenRSI-Physics/physics-commons-pc676}{research materials} also include an independent switch-time minimization.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/6a8218c3d427e023aabeff4ff041c9b087c4a40e/OpenRSI-Physics/physics-commons-pc676}{research materials} also include an independent switch-time minimization.
 OpenAI Codex (GPT-6) assisted with derivation, writing, computation and
 internal adversarial review. The original question is
 \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-676}{Physics Commons PC-676}.

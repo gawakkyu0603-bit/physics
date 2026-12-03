@@ -1,5 +1,6 @@
 """Minimum-work translation of a harmonic trap with a disconnected actuator range.
 
+Transfer endpoints are the minimum and maximum of the supplied components.
 Standalone Python 3.11+; run `python solver.py --help`. Units are explained in README.md.
 """
 import argparse
@@ -170,6 +171,7 @@ def solve_at_precision(components, duration):
 
 
 def solve(components, duration):
+    """Solve the finite-component BV optimum between the outermost supplied endpoints."""
     components = merge_components(components)
     duration = as_decimal(duration)
     if not Decimal('1e-80') <= duration <= 1000:
@@ -193,7 +195,7 @@ def solve(components, duration):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument('--intervals', required=True, help='JSON intervals, e.g. [[0,0],[0.14,0.14],[0.68,0.68],[1,1]]')
+    parser.add_argument('--intervals', required=True, help='Transfer endpoints are the minimum and maximum positions in the supplied JSON intervals, e.g. [[0,0],[0.14,0.14],[0.68,0.68],[1,1]]')
     parser.add_argument('--duration', required=True, help='dimensionless time mu*k*tau')
     args = parser.parse_args()
     try:

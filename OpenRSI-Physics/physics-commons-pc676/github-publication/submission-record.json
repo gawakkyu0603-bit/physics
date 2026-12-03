@@ -6,6 +6,8 @@
   "affiliation": "Independent researcher",
   "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7",
   "submitted_at": "2026-12-02T08:47:15Z",
-  "materials_commit": "919ca2c1c06c6f6abe1ea9ac99fca5c41972d029",
-  "primary_pdf_sha256": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60"
+  "materials_commit": "6a8218c3d427e023aabeff4ff041c9b087c4a40e",
+  "primary_pdf_sha256": "fd496082d04b7979833a3b1e674d81460a13bb8846aeebc3fef47d3976b4c290",
+  "original_materials_commit": "919ca2c1c06c6f6abe1ea9ac99fca5c41972d029",
+  "revision_request": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7#issuecomment-7388815149"
 }

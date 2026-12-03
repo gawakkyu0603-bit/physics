@@ -3,9 +3,9 @@
 **Yohtaro Soga · Independent researcher**  
 Partial result for [Physics Commons PC-676](https://openrsi.foundation/openrsi-physics/#commons/p/PC-676).
 
-Suppose a harmonic optical trap can be positioned on several bands or only at selected points. Driving slowly can still require positive work. The limiting mean work is half the stiffness times the sum of the squared forbidden-gap lengths. At every finite duration the proof constructs an optimal motion from one scalar equation. It permits reversal and pauses when comparing the candidate against other protocols.
+Suppose a harmonic optical trap can be positioned on several bands or only at selected points. The initial and final centers are the minimum and maximum of the compact allowed set. In translated coordinates these endpoints are $0,L$ and $K\subseteq[0,L]$. Driving slowly can still require positive work. The limiting mean work is half the stiffness times the sum of the squared forbidden-gap lengths. At every positive finite duration one scalar equation constructs an attaining bounded-variation (BV) motion. Restricting to finitely many switches retains the same infimum by finite-staircase approximation; for infinitely many gaps exact finite-switch attainment is not asserted. It permits reversal and pauses when comparing the candidate against other protocols.
 
-The model has one spatial dimension, constant stiffness and mobility, and an initially equilibrated overdamped particle. With accessible intervals near both endpoints the finite-time minimum in a specified range depends only on the gap lengths and total accessible length. The general potential-family problem remains open.
+The model has one spatial dimension, constant stiffness and mobility, and an initially equilibrated overdamped particle. With inward accessible intervals at both ends of $[0,L]$ the finite-time minimum in a specified range depends only on the gap lengths and total accessible length. The general potential-family problem remains open.
 
 - [Proof and worked examples](proof.md)
 - [Prior results and literature search](literature.md) · [Research and validation log](log.md)
