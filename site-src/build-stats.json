@@ -594,8 +594,8 @@
     "h2_sections": 8
   },
   "en/openrsi-physics/pc676/general.html": {
-    "source_text_characters_including_tex": 3522,
-    "source_words_including_tex": 594,
+    "source_text_characters_including_tex": 3781,
+    "source_words_including_tex": 640,
     "math_expressions": 7,
     "display_equations": 0,
     "figures": 0,
@@ -603,8 +603,8 @@
     "h2_sections": 5
   },
   "en/openrsi-physics/pc676/student.html": {
-    "source_text_characters_including_tex": 4055,
-    "source_words_including_tex": 579,
+    "source_text_characters_including_tex": 4415,
+    "source_words_including_tex": 645,
     "math_expressions": 50,
     "display_equations": 0,
     "figures": 0,
@@ -612,9 +612,9 @@
     "h2_sections": 5
   },
   "en/openrsi-physics/pc676/expert.html": {
-    "source_text_characters_including_tex": 4272,
-    "source_words_including_tex": 609,
-    "math_expressions": 36,
+    "source_text_characters_including_tex": 4627,
+    "source_words_including_tex": 673,
+    "math_expressions": 37,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,

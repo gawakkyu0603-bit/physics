@@ -1179,15 +1179,15 @@
       "author": "Yohtaro Soga",
       "date": "2026-12-02",
       "summary": {
-        "en": "A single scalar equation constructs an optimal translation for every duration and any compact set of admissible trap centers. Inaccessible gaps can impose a positive cost even for very slow motion."
+        "en": "The paper gives the least work needed to move a harmonic trap from the smallest to the largest position in a compact set of allowed centers, for every positive duration. Gaps can cost work even in the slow limit."
       },
       "scope": {
         "en": [
-          "The derivation assumes one-dimensional overdamped dynamics with constant stiffness and mobility and an initially equilibrated particle. Under the stated endpoint conditions the gap lengths determine the long-duration finite-time optimum."
+          "The derivation assumes one-dimensional overdamped dynamics with constant stiffness and mobility and an initially equilibrated particle. A control of bounded variation attains the minimum. Protocols with finitely many switches have the same infimum, even with infinitely many gaps. With accessible bands extending inward from both endpoints, the finite-time optimum in the stated slow regime depends only on the gap lengths and total accessible length."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication",
-      "source_ref": "cc25e5162eeda5aa1424293f623b8c92c6ad01da",
+      "source_ref": "d325664fb40a430258484d195e90c36bfa9d1dc3",
       "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7",
       "languages": [
         "en"
@@ -1204,7 +1204,7 @@
           "label": "Paper",
           "path": "downloads/pc676.pdf",
           "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication/paper/main.pdf",
-          "sha256": "4104aadf4259aa6cbde8f08f73e064ef149c76da1d28c6da73cd2a96b735ae60",
+          "sha256": "fd496082d04b7979833a3b1e674d81460a13bb8846aeebc3fef47d3976b4c290",
           "page_count": 5
         },
         {
@@ -1212,7 +1212,7 @@
           "label": "Reproducibility archive",
           "path": "downloads/pc676.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc676/github-publication/PC-676-reproducibility.zip",
-          "sha256": "1a1f234f15be88bfd8292bc35e1cf180fa3bde3f6bb2ce4a0a407c2ca1ba1f43"
+          "sha256": "6996fe33b6e97f310e1ce8e520d13ab031e40d2138e20124f16ea434e11fc5c4"
         }
       ]
     },
