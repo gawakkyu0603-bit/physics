@@ -282,14 +282,24 @@
       "sha256": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
     },
     {
+      "path": "downloads/problem-63-arboreal-gas.pdf",
+      "role": "document",
+      "sha256": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493"
+    },
+    {
+      "path": "downloads/problem-63-arboreal-gas.zip",
+      "role": "document",
+      "sha256": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
+    },
+    {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "3dfef4563c4d9a56f4981c1c080d2adea05151e8423209d91d46ec175524443e"
+      "sha256": "4a1d57c4bced8aad95316c51c8e597e6476dcb596fe26969bec17d0135af9ca0"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "d1ffd8467b970fec562e31a95e318620ee5ad8c67a66c88acb640bab76d545d5"
+      "sha256": "4ec3564cb323d92e41fe0e316b0fdc60546f4b762a01e947fc95b5cf24be3934"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -712,6 +722,26 @@
       "sha256": "432e744592698f345f77062e4657f23f6fea1a8f1f8e6417a44ca296a6c0d89b"
     },
     {
+      "path": "en/openrsi-physics/problem-63-arboreal-gas/expert.html",
+      "role": "page",
+      "sha256": "6b2162aa5138e58c5ed9146e4da68b1bf6f6c2a5ca161a4beec4c7625f3f89bd"
+    },
+    {
+      "path": "en/openrsi-physics/problem-63-arboreal-gas/general.html",
+      "role": "page",
+      "sha256": "4a1d433e18ef930c3fe3aaf39829036df7dacd2d7210b9fc97a82a635bb42ce7"
+    },
+    {
+      "path": "en/openrsi-physics/problem-63-arboreal-gas/index.html",
+      "role": "page",
+      "sha256": "c670f3d8afe46375ae623a41feff918f12570836219d9e11c2a7feb59290c6d3"
+    },
+    {
+      "path": "en/openrsi-physics/problem-63-arboreal-gas/student.html",
+      "role": "page",
+      "sha256": "2419da2a5c524569701c27f77497b2440a62ae1a0cc5ca21fcfb0196a5ee9084"
+    },
+    {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
       "sha256": "cd1ebded37f3c1b8af0b34f0efd320ba2a646c80a243a30a21202ba86012ed4e"
@@ -839,12 +869,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "e4b7314c8a17d6bea9d32658649f30adf6f57486246d8a84baca8d3f73c1ed24"
+      "sha256": "a4ded010bb8ebfb81ba310a517283b1f4d2d602d63656da183fcbc3778871fd4"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "ea89702b043f59e9baa101da14cb6bec18c9e5828120831081ff22a02d94bdde"
+      "sha256": "cfb27ef8b73d197c39bee981fa420cdd55a5d57e547ad5525a4998c37d1360a4"
     }
   ]
 }

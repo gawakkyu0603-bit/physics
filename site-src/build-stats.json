@@ -727,5 +727,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-63-arboreal-gas/general.html": {
+    "source_text_characters_including_tex": 2063,
+    "source_words_including_tex": 345,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-63-arboreal-gas/student.html": {
+    "source_text_characters_including_tex": 2059,
+    "source_words_including_tex": 318,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-63-arboreal-gas/expert.html": {
+    "source_text_characters_including_tex": 2256,
+    "source_words_including_tex": 328,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
   }
 }

@@ -1385,6 +1385,53 @@
           "sha256": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e"
         }
       ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "problem-63-arboreal-gas",
+      "title": "OpenRSI-Physics Frontier Problem 63 · Sharp Rayleigh-difference bounds for weighted wheel forests",
+      "short_title": "OpenRSI-Physics Frontier Problem 63",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "On weighted wheels, three sharp lower bounds quantify the negative correlations of forest edges. Allowing the full rim as one extra state gives an exact multiplier threshold."
+      },
+      "scope": {
+        "en": [
+          "With positive rim weights fixed, each marked-edge numerator has a sharp infimum over all positive spoke weights. A negative coefficient occurs exactly for a nonincident spoke and rim.",
+          "All-pair strict negative correlation for every positive field holds precisely for a full-rim multiplier between zero and one. The official forest task seeks a positive-covariance graph. The archived ordinary-wheel control received A/L0 and zero points."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/github-publication",
+      "source_ref": "e3697171ec3b04b0fd0654a11dc8a71c8e860102",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/150",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-63-arboreal-gas-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-63-arboreal-gas.pdf",
+          "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/github-publication/paper/main.pdf",
+          "sha256": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-63-arboreal-gas.zip",
+          "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/github-publication/Problem-63-arboreal-gas-reproducibility.zip",
+          "sha256": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
+        }
+      ]
     }
   ],
   "languages": [
