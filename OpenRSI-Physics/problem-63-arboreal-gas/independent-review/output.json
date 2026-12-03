@@ -1,0 +1,35 @@
+{
+  "generic_trace_identities": 3,
+  "generic_rational_mixed_identity": true,
+  "cases": {
+    "3": {
+      "forest_count": 38,
+      "distinct_pairs": 15,
+      "exact_bound_checks": 90
+    },
+    "4": {
+      "forest_count": 134,
+      "distinct_pairs": 28,
+      "exact_bound_checks": 168
+    },
+    "5": {
+      "forest_count": 462,
+      "distinct_pairs": 45,
+      "exact_bound_checks": 270
+    },
+    "6": {
+      "forest_count": 1582,
+      "distinct_pairs": 66,
+      "exact_bound_checks": 396
+    },
+    "8": {
+      "forest_count": 18462,
+      "distinct_pairs": 120,
+      "exact_bound_checks": 720
+    }
+  },
+  "mixed_negative_coefficients_for_-Delta_W3_in_t0_x1_x2_t2": {
+    "(1, 1, 1, 1)": -2
+  },
+  "lambda2_W3_adjacent_rims_all_spokes_1_over_100_rim_weights_one": "-199889399/100000000"
+}
