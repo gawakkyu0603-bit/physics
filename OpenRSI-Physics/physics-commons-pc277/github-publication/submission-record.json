@@ -1,0 +1,11 @@
+{
+  "problem": "PC-277",
+  "scientific_claim": "analytical partial solution",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/103",
+  "submitted_at": "2026-12-03T08:39:59Z",
+  "materials_commit": "1c8b15fa74cca32182ecd2f11a75ac76524edba1",
+  "primary_pdf_sha256": "4973b1a9a49847c7823721fe77bd567745959d94eb88af262dd2fa2c5b8e31d6"
+}

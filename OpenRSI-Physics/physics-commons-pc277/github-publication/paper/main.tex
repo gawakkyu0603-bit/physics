@@ -1,0 +1,167 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,microtype,xcolor}
+\geometry{left=25mm,right=25mm,top=22mm,bottom=22mm}
+\definecolor{ink}{RGB}{23,66,87}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\input{submission-record}
+\hypersetup{pdftitle={A one-party neighborhood of Fourier optimality for general CGLMP measurements},pdfauthor={Yohtaro Soga}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\PVM}{\mathrm{PVM}}
+\newcommand{\Rmax}{r_d}
+\newcommand{\dif}{\mathrm{d}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A one-party neighborhood of Fourier optimality for general CGLMP measurements\par}
+\vspace{5pt}{\large Yohtaro Soga}\par Independent researcher\par
+{\small \RecordLine}
+\end{center}
+\textbf{Abstract.} Fix a maximally entangled pair of local dimension \(d\) in the Collins--Gisin--Linden--Massar--Popescu Bell experiment. We give a positive radius around one party's pair of Fourier measurements within which no choice of generalized measurements by the other party can improve the Fourier score. Equality determines the four labeled projective measurements up to their common frame. The proof uses an explicit spectral gap for each unilateral response, followed by two optimizations and an existing theorem for projective strategies. The result holds in every \(d\ge2\) and extends to convex mixtures of admissible measurement pairs.
+
+\section{The score and the local theorem}
+Each party chooses one of two settings with \(d\) labeled outcomes. A setting \(E\) is a POVM, so \(E_a\succeq0\) and \(\sum_aE_a=I_d\). The shared state is \(\Phi_d=d^{-1/2}\sum_{j=0}^{d-1}|jj\rangle\). For \([k]_d\in\{0,\ldots,d-1\}\), the score is the sum of the expectations of four residues,
+\[
+ [A_0-B_0]_d,\quad [B_0-A_1-1]_d,\quad [A_1-B_1]_d,\quad [B_1-A_0]_d .
+\]
+Each expectation uses its indicated pair of settings. Smaller \(S\) means stronger violation. Write \(S_F\) for the value of the Fourier measurements on \(\Phi_d\). Measure the distance between labeled settings by
+\[
+ D(E,P)=\max_{\rho}\frac12\sum_a |\tr\rho(E_a-P_a)|
+       =\max_{T\subseteq\{0,\ldots,d-1\}}\Big\|\sum_{a\in T}(E_a-P_a)\Big\|_{\op}.
+\]
+Maximizing over subsets gives total variation. Passing to the complement reverses the sign, which gives the operator norm.
+
+\textbf{Theorem.} Suppose that in a common frame preserving \(\Phi_d\), each of one party's two settings is within \(\Rmax=\sqrt d/[128(d-1)^2]\) of its Fourier counterpart. Then \(S\ge S_F\) for arbitrary POVMs of the other party. Equality holds precisely on the joint Fourier orbit. Both assertions extend to the convex hull of the admissible setting pairs on the constrained side.
+
+\newpage
+\section{Four unilateral cost operators}
+In a common trace representation Bob's effects are transposed:
+\[
+ p(a,b\mid x,y)=d^{-1}\tr\big(A^x_a(B^y_b)^T\big).
+\]
+The physical frame changes as \(U\otimes\overline U\), so in the trace representation the same \(U\) conjugates all four settings. Define
+\[
+ v_s(j)=d^{-1/2}e^{2\pi i js/d},\quad P_s=|v_s\rangle\langle v_s|,\quad
+ W_s=\diag(e^{2\pi i js/d})_{j=0}^{d-1}.
+\]
+In cycle order \(A_0,B_0^T,A_1,B_1^T\) the Fourier phases \(s\) are \(0,-1/4,1/2,1/4\), with outcome \(a\) represented by \(P_{a+s}\). Against a standard opposite party the cost of setting \(E\) in the unnormalized objective \(dS\) is \(\sum_a\tr C_aE_a\). For \(A_0\),
+\[
+ C_a=\sum_b \big([a-b]_dP_{b-1/4}+[b-a]_dP_{b+1/4}\big).
+\]
+For every setting the cost equals \(C_a=W_{a+s}H W_{a+s}^{\dagger}\), where
+\[
+ H_{jj}=d-1,\qquad H_{jk}=-h_{jk},\qquad
+ h_{jk}=\frac{1}{2\cos(\pi(j-k)/(2d))}\quad(j\ne k).
+\]
+For the off-diagonal entries put \(\theta=2\pi(j-k)/d\) and \(z=e^{i\theta}\). The identity \(\sum_{b=0}^{d-1}bz^b=-d/(1-z)\) gives the following numerators after taking out \(e^{ia\theta}/(1-z)\). Fractional powers mean \(z^t=e^{it\theta}\).
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}\toprule
+Setting & \(A_0\) & \(B_0^T\) & \(A_1\) & \(B_1^T\)\\
+\midrule
+Numerator & \(z^{3/4}-z^{1/4}\) & \(z^{1/2}-1\) & \(z^{5/4}-z^{3/4}\) & \(z-z^{1/2}\)\\
+\bottomrule\end{tabular}
+\end{center}
+Choose \(Y_0\) diagonal with the row sums of \(H\) as entries. The slack \(L_a=C_a-Y_0\) is a unitary conjugate of the complete-graph Laplacian with edge weights \(h_{jk}\). With \(g=d/2,\ M=d(d-1)\) it obeys
+\begin{equation}
+ g(I-P_{a+s})\preceq L_a\preceq M(I-P_{a+s}),\qquad L_aP_{a+s}=0 .
+ \label{eq:gap}
+\end{equation}
+Every edge has weight at least \(1/2\). Comparing with the unit-weight complete graph gives the lower bound. The upper bound follows from twice the largest weighted degree, using \(\sin(\pi/(2d))\ge1/d\). Thus the excess in cost is at least \(g\sum_a\tr[(I-P_{a+s})E_a]\). The unique optimal response is the labeled rank-one Fourier measurement.
+
+\newpage
+\section{Stability for arbitrary cost perturbations}
+Write \(P_a=P_{a+s}\) for the current setting. If \(C'_a=C_a+\Delta_a\) are Hermitian and \(\max_a\|\Delta_a\|_{\op}\le\epsilon\le1/8\), their unique minimizing POVM is a rank-one projective measurement \(\Pi\) satisfying
+\begin{equation}
+ D(\Pi,P)\le 4\epsilon/\sqrt d .\label{eq:stability}
+\end{equation}
+\textbf{Find a projective candidate.}
+Minimize first over the compact set of ordered rank-one projective measurements. Let \(\Pi_a=|u_a\rangle\langle u_a|\) be a minimizer and set
+\(\ell_a=1-\tr(P_a\Pi_a)\), \(\ell=\sum_a\ell_a\).
+The reference measurement \(P\) is feasible. Its comparison with \(\Pi\), Eq.~\eqref{eq:gap}, and \(\|\Pi_a-P_a\|_1=2\sqrt{\ell_a}\) give
+\[
+ g\ell\le R:=\sum_a\tr(L_a\Pi_a)
+     \le 2\epsilon\sum_a\sqrt{\ell_a}\le 2\epsilon\sqrt{d\ell}.
+\]
+Hence \(\sqrt\ell\le4\epsilon/\sqrt d\) and \(R\le8\epsilon^2\). For a subset \(T\), let \(P_T=\sum_{a\in T}P_a\) and define \(\Pi_T\) likewise. The projections have equal rank. The sine of their largest principal angle gives
+\[
+ \|\Pi_T-P_T\|_{\op}\le
+ \sqrt{\tr[(I-P_T)\Pi_T]}\le\sqrt{\ell}.
+\]
+The empty and full subsets give zero. Maximization proves Eq.~\eqref{eq:stability} for the candidate.
+
+\textbf{Certify the candidate against every POVM.} Simultaneous unitary variations at the projective minimum give \(\sum_a[\Pi_a,C'_a]=0\). Consequently \(Y=\sum_a C'_a\Pi_a\) is Hermitian and \((C'_a-Y)u_a=0\). In the orthonormal basis \((u_a)\), the \(a\)th column of \(Y-Y_0\) is \((\Delta_a+L_a)u_a\). The Frobenius norm bounds the operator norm and \(L_a^2\preceq M L_a\). Thus
+\[
+ \|Y-Y_0\|_{\op}\le\sqrt d\,\epsilon+\sqrt{M R}
+                 \le(\sqrt d+\sqrt{8M})\epsilon .
+\]
+The slack \(C'_a-Y\) differs from \(L_a\) in norm by at most \((1+\sqrt d+\sqrt{8d(d-1)})\epsilon<d/2\). For \(d\ge3\) use \(1+\sqrt d\le d\) and \(\sqrt{8d(d-1)}<3d\). For \(d=2\) the coefficient is \(1+\sqrt2+4<8\).
+
+The second eigenvalue therefore stays strictly positive. The existing zero eigenvector \(u_a\) forces the slack to be positive with a one-dimensional kernel. Every POVM has objective at least \(\tr Y\), attained by \(\Pi\). Equality requires each effect to lie on its labeled kernel. Completeness fixes the coefficients to one, proving uniqueness.
+
+\newpage
+\section{Two responses and equality}
+Suppose each fixed setting differs from its reference by at most \(t\) in \(D\). For any test state, the expectation of a single classical residue changes by at most \((d-1)t\), since its values lie in \([0,d-1]\). Each cost contains two such terms, and transposition preserves \(D\). Thus each opposite-side cost changes in operator norm by at most \(2(d-1)t\).
+
+Assume Bob's two measurements lie within the stated radius. Optimize Alice's two settings independently. The cost perturbation is at most \(\epsilon_A=2(d-1)\Rmax\le1/8\). By Eq.~\eqref{eq:stability} the new settings are rank-one projective, each within \(4\epsilon_A/\sqrt d\) of its reference. Holding these new settings fixed, Bob faces a perturbation bounded by
+\[
+ \epsilon_B\le 2(d-1)\frac{4\epsilon_A}{\sqrt d}
+       =\frac{16(d-1)^2\Rmax}{\sqrt d}=\frac18 .
+\]
+His unique best responses are also rank-one projective. At this point the all-dimensional projective theorem of Turturean and Bao, established independently by Mishra and Senthilkumar, applies. Writing \(A',B'\) for the selected responses, the complete comparison is
+\[
+ S(A,B)\ \ge\ S(A',B)\ \ge\ S(A',B')\ \ge\ S_F .
+\]
+If \(S(A,B)=S_F\), each inequality is an equality. The uniqueness just proved gives \(A=A'\) and then \(B=B'\). The known projective equality theorem identifies their joint Fourier frame. Conversely, every such frame attains the same score. The four cost lists on page~2 allow the two parties to be interchanged.
+
+\textbf{Mixtures of frames.} Fix the opposite strategy. For a convex combination of admissible pairs on the constrained side, linearity makes the score the same convex combination of branch scores. At equality every branch of positive weight must attain \(S_F\). One such branch identifies the opposite measurements as a Fourier pair in a common frame. The uniqueness on page~2 then forces all positive-weight branches to have the same labeled response. Finite mixtures suffice in the finite-dimensional convex hull. The randomization acts on the pair of settings of the constrained party.
+
+\textbf{Size of the guaranteed region.} At the first dimension beyond the existing small-outcome certificates, \(d=9\), the sufficient radius is \(3/8192\) per setting of one party. General measurements by both parties far from every such frame remain an open case.
+
+\newpage
+\section{Comparison with known optima}
+The state constraint controls what a Fourier optimum means. For a fixed pair \(\Phi_d\), a one-party measurement change probes the costs derived on page~2. If the state is also optimized, the Bell operator at the same Fourier measurements generally selects a different vector.
+
+\textbf{Fixed maximally entangled state.}
+Turturean and Bao prove the projective optimum and classify equality in arbitrary dimension. Mishra and Senthilkumar independently prove the projective result and provide exact certificates for all POVMs for three through eight outcomes, even allowing an arbitrary maximally entangled local dimension. The two-outcome case follows from CHSH and the projectivity of extremal binary effects. In the cycle convention used in their POVM supplement, shifting the outcome labels by \((0,0,1,1)\) in the order on page~2 aligns the displaced residue. These earlier global results already cover \(2\le d\le8\).\par
+{\small\href{https://github.com/physical-superintelligence/oqp-batch-2026/blob/7049357c42a8fe85262da08fdc10d57b4d9e67a0/oqp27-cglmp-inequalities/paper/oqp27-cglmp-inequalities.pdf}{Turturean and Bao, projective theorem and rigidity}
+\(\cdot\) \href{https://github.com/anshM123/IQOQI-OQP-27/blob/d5213b7b1c9975b8cc0f16d55e3baa9c4ba451a0/clauses/povm/THEOREM.md}{Mishra and Senthilkumar, POVM supplement}}\par
+
+\textbf{Optimizing the state.} Huang's Theorem~4 fixes Alice's two settings exactly to their Fourier values and optimizes the shared state and Bob's POVMs. Section~8, Eqs.~(15)--(16), gives a general one-sided optimization formula and a sum-of-squares certificate in the Fourier case. The secant kernel \(K_{jk}=\sec(\pi(j-k)/(2d))\) and its weighted rank-one squares already occur there. The slack \(\lambda_{\max}(K)I-K\) singles out a Perron vector. By contrast, the fixed-flat-state certificate here subtracts the diagonal row sums of \(H\) from \(H\), giving the constant null vector and the spectral gap in Eq.~\eqref{eq:gap}. Its stability at positive perturbation radius permits the second response. Huang's companion paper reports unrestricted maxima and self-testing through forty outcomes. The maximizing Perron amplitudes are nonconstant for \(d\ge3\).\par
+{\small\href{https://doi.org/10.5281/zenodo.24574687}{Huang, one-sided certificate, Theorem 4 and \S8}
+\(\cdot\) \href{https://doi.org/10.5281/zenodo.24572391}{Huang, finite-outcome maxima}}\par
+
+\textbf{Other Bell objectives.} The original IQOQI problem also discusses statistical strength, defined through relative entropy to the local correlations. Zhang reports a four-outcome counterexample to optimality for that criterion on a maximally entangled state. The present theorem concerns the linear residue score. The semidefinite optimality conditions for POVMs used here are standard.\par
+{\small\href{https://oqp.iqoqi.oeaw.ac.at/the-power-of-cglmp-inequalities/}{IQOQI problem 27}
+\(\cdot\) \href{https://github.com/Naixu-Guo/quantum-open-problems/issues/117}{Zhang, separate QIQC tracker \#117}
+\(\cdot\) \href{https://arxiv.org/abs/quant-ph/0205178}{Eldar, Megretski and Verghese}}
+
+\newpage
+\section{Verification and reproducibility}
+The two Python programs in the primary package use different numerical tests. Their outputs illustrate finite instances. Equations~\eqref{eq:gap} and~\eqref{eq:stability} and the two unilateral optimizations prove the dimension-independent statements.
+
+\textbf{Cost reconstruction.} \texttt{check.py} constructs the four lists from the individual residue weights and compares them with the Fourier formula at \(d=2,3,4,8,9,11,16\). Some representative results are
+\begin{center}
+\begin{tabular}{@{}rcc@{}}\toprule
+ \(d\) & Largest absolute residual & Observed ideal eigenvalue gap\\
+ \midrule
+ \(2\) & \(4.62\times10^{-16}\) & \(1.41421356\)\\
+ \(9\) & \(3.07\times10^{-14}\) & \(5.06890219\)\\
+ \(16\) & \(9.19\times10^{-14}\) & \(8.99036560\)\\
+ \bottomrule\end{tabular}
+\end{center}
+The program also generates dense Hermitian cost changes of norm \(0.124\) for \(d=3,9,13\) and tests the candidate dual slack after a projective optimization. The largest reported stationarity residual was \(1.32\times10^{-12}\).
+
+\textbf{Independent review.} A separately tasked reviewer reconstructed the four costs from cycle edges, introduced physical rotations and outcome noise on either party, and checked mixtures of two reference frames at \(d=2,5,9,10\). At \(d=2\) a signed cost perturbation of norm \(1/8\) gives a closed-form optimal measurement distance of \(0.087372971\) to the displayed precision. The two programs reproduced all 10 and 13 lines of their respective transcripts using Python 3.14.7, NumPy 2.4.2 and SciPy 1.17.1. From the primary folder run
+\begin{quote}\ttfamily python check.py\\python reviewer\_check.py\end{quote}
+The registered V1 verifier for PC-277 requires two global Lean targets. The local checker returned \texttt{valid=false} because the analytical package has no \texttt{Solution.lean}. It stopped before Lean ran and awarded no milestone. The general, unrestricted problem in higher dimensions remains open.
+
+\textbf{Provenance.} \PrimaryLine\ The SHA-256 of the independently reviewed primary proof is\\
+{\footnotesize\ttfamily 422e9e735e427552b2766d46fec60c04\allowbreak 02e9b69f96f90bf93c3580eef7fc7d85.}
+
+Yohtaro Soga, Independent researcher. OpenAI Codex (GPT-6) assisted with the derivation, prior-work search, writing, numerical programming and internal adversarial review. Text and data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The primary verification code is licensed under Apache-2.0.
+\end{document}

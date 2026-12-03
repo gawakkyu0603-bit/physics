@@ -1,0 +1,10 @@
+d= 2: all four cost lists, max residual 4.62e-16; true ideal gap 1.41421356
+d= 3: all four cost lists, max residual 1.93e-15; true ideal gap 1.73205081
+d= 4: all four cost lists, max residual 2.66e-15; true ideal gap 2.31291905
+d= 8: all four cost lists, max residual 2.41e-14; true ideal gap 4.51691294
+d= 9: all four cost lists, max residual 3.07e-14; true ideal gap 5.06890219
+d=11: all four cost lists, max residual 4.49e-14; true ideal gap 6.18787847
+d=16: all four cost lists, max residual 9.19e-14; true ideal gap 8.99036560
+d= 3: epsilon=0.124, stationarity 2.52e-14, min second eigenvalue 1.62279052, sqrt leakage 0.04977985
+d= 9: epsilon=0.124, stationarity 1.32e-12, min second eigenvalue 5.00927103, sqrt leakage 0.02597468
+d=13: epsilon=0.124, stationarity 1.10e-12, min second eigenvalue 7.25251792, sqrt leakage 0.02107924
