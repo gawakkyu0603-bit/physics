@@ -1291,6 +1291,53 @@
           "sha256": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
         }
       ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "problem-17-kuramoto",
+      "title": "OpenPhysics-Bench Problem 17 · Finite degree corrections for twisted Kuramoto states and an angular-discrepancy bound",
+      "short_title": "OpenPhysics-Bench Problem 17",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "At equally populated regular polygon phases, arbitrary wiring raises the maximum minimum degree by at most one over a compatible circulant twist. A 272-vertex graph attains this difference."
+      },
+      "scope": {
+        "en": [
+          "A half-period generator corrects the finite circulant formula in the Yoneda, Tatsukawa and Teramae preprint. For regular polygons with equal phase populations, the exact maximum through 4,000 vertices is 2614/3823.",
+          "For unrestricted phase distributions the benchmark connectivity requires circular-arc discrepancy above 0.04565723. The unrestricted record 2760/3987 is higher than the submitted example."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-17-kuramoto/github-publication",
+      "source_ref": "9a84b86dc3d0718fcab273251835fe39228ba767",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/146",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-17-kuramoto-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-17-kuramoto.pdf",
+          "source_path": "OpenRSI-Physics/problem-17-kuramoto/github-publication/paper/main.pdf",
+          "sha256": "b3859ff23fcc223fedfef9f408a38d2a36935fec7ccc8fe0010f6f104a9f19dd",
+          "page_count": 11
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-17-kuramoto.zip",
+          "source_path": "OpenRSI-Physics/problem-17-kuramoto/github-publication/Problem-17-Kuramoto-reproducibility.zip",
+          "sha256": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d"
+        }
+      ]
     }
   ],
   "languages": [

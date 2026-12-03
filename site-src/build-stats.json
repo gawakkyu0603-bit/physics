@@ -673,5 +673,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-17-kuramoto/general.html": {
+    "source_text_characters_including_tex": 3008,
+    "source_words_including_tex": 495,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 12
+  },
+  "en/openrsi-physics/problem-17-kuramoto/student.html": {
+    "source_text_characters_including_tex": 3035,
+    "source_words_including_tex": 478,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 12
+  },
+  "en/openrsi-physics/problem-17-kuramoto/expert.html": {
+    "source_text_characters_including_tex": 3190,
+    "source_words_including_tex": 466,
+    "math_expressions": 2,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 12
   }
 }

@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 104,
-    "article_pages": 75,
-    "local_links": 3284,
-    "paper_source_links": 153,
+    "html_pages": 108,
+    "article_pages": 78,
+    "local_links": 3438,
+    "paper_source_links": 160,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -60,7 +60,9 @@
       "downloads/pc677.pdf": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c",
       "downloads/pc677.zip": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863",
       "downloads/problem-5-hubbard-encoding.pdf": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38",
-      "downloads/problem-5-hubbard-encoding.zip": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
+      "downloads/problem-5-hubbard-encoding.zip": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43",
+      "downloads/problem-17-kuramoto.pdf": "b3859ff23fcc223fedfef9f408a38d2a36935fec7ccc8fe0010f6f104a9f19dd",
+      "downloads/problem-17-kuramoto.zip": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -478,6 +480,22 @@
           "sha256",
           "source_bytes"
         ]
+      },
+      "openrsi-physics/problem-17-kuramoto/v1/main": {
+        "path": "downloads/problem-17-kuramoto.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-17-kuramoto/v1/reproducibility": {
+        "path": "downloads/problem-17-kuramoto.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
       }
     },
     "configured_languages": [
@@ -508,11 +526,12 @@
       "openrsi-physics/pc674": "1",
       "openrsi-physics/pc676": "1",
       "openrsi-physics/pc677": "1",
-      "openrsi-physics/problem-5-hubbard-encoding": "1"
+      "openrsi-physics/problem-5-hubbard-encoding": "1",
+      "openrsi-physics/problem-17-kuramoto": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 106,
-    "sitemap_urls": 104
+    "hreflang_links": 110,
+    "sitemap_urls": 108
   },
   "error_count": 0,
   "errors": []
