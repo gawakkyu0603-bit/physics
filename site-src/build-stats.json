@@ -700,5 +700,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 12
+  },
+  "en/openrsi-physics/problem-20-permanental-dominance/general.html": {
+    "source_text_characters_including_tex": 1892,
+    "source_words_including_tex": 300,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-20-permanental-dominance/student.html": {
+    "source_text_characters_including_tex": 1958,
+    "source_words_including_tex": 296,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
+  },
+  "en/openrsi-physics/problem-20-permanental-dominance/expert.html": {
+    "source_text_characters_including_tex": 2102,
+    "source_words_including_tex": 300,
+    "math_expressions": 1,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 7
   }
 }

@@ -262,6 +262,16 @@
       "sha256": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d"
     },
     {
+      "path": "downloads/problem-20-permanental-dominance.pdf",
+      "role": "document",
+      "sha256": "694ba5d50d8e08794013824beeaee242c3b4d3e87a735562829636eaa68a763b"
+    },
+    {
+      "path": "downloads/problem-20-permanental-dominance.zip",
+      "role": "document",
+      "sha256": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e"
+    },
+    {
       "path": "downloads/problem-5-hubbard-encoding.pdf",
       "role": "document",
       "sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38"
@@ -274,12 +284,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "55d5cbbc0a6b65e00bed5f5232369e5f4d2fd74feee9e567a89130f987d61be6"
+      "sha256": "3dfef4563c4d9a56f4981c1c080d2adea05151e8423209d91d46ec175524443e"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "0810560ba3f7511bc56cd01eb3dd62fb8d07958d72f2d697708661965f8abe8d"
+      "sha256": "d1ffd8467b970fec562e31a95e318620ee5ad8c67a66c88acb640bab76d545d5"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -662,6 +672,26 @@
       "sha256": "fa6995dfcc85f2d1f9b121ac53c1eed0dd3cadddd997ea9276ee22c6d8b226c5"
     },
     {
+      "path": "en/openrsi-physics/problem-20-permanental-dominance/expert.html",
+      "role": "page",
+      "sha256": "21806341712866cc0ee587dec6f6679c501d9f12b861985725307203391cb0b8"
+    },
+    {
+      "path": "en/openrsi-physics/problem-20-permanental-dominance/general.html",
+      "role": "page",
+      "sha256": "add88732226593bbe6c0f909e71cf59f6c919aa1fd4c684c8a1e04aafb954a21"
+    },
+    {
+      "path": "en/openrsi-physics/problem-20-permanental-dominance/index.html",
+      "role": "page",
+      "sha256": "d976e6ca7bfab7235fce25022343fedd93cd9ea3a87a73aa5b4c7ac8908a509f"
+    },
+    {
+      "path": "en/openrsi-physics/problem-20-permanental-dominance/student.html",
+      "role": "page",
+      "sha256": "ad065a85003a9cce7dd760f81df84430bbb27470280717ebdd90eaaca35a4218"
+    },
+    {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/expert.html",
       "role": "page",
       "sha256": "9678ef7acc92b0c7dc9191a6fda58ace0ff5bb3012c17eb76252146e2761bcbe"
@@ -809,12 +839,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "dca922b81d79031fd4eb5bdf86e4814b68eccbd0c2f1576c393a08c50b987f5f"
+      "sha256": "e4b7314c8a17d6bea9d32658649f30adf6f57486246d8a84baca8d3f73c1ed24"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "f7223436a59dce769db852d90497be97fbf934a5ce24eb316c7c7d98e32f3828"
+      "sha256": "ea89702b043f59e9baa101da14cb6bec18c9e5828120831081ff22a02d94bdde"
     }
   ]
 }

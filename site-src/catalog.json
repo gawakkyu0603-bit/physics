@@ -1338,6 +1338,53 @@
           "sha256": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d"
         }
       ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "problem-20-permanental-dominance",
+      "title": "OpenPhysics-Bench Problem 20 · Three quantitative permanental-dominance margins beyond the squarefree certificate bound",
+      "short_title": "OpenPhysics-Bench Problem 20",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-03",
+      "summary": {
+        "en": "For five unit vectors in the real plane, positive multipliers and rational certificates enclose three symmetry-dependent permanental margins in intervals narrower than 0.000000028."
+      },
+      "scope": {
+        "en": [
+          "A cyclic group, a dihedral group and an affine-group character give three distinct minima. In each case the proven lower endpoint exceeds the ceiling for unmultiplied polynomial sums of squares.",
+          "The six benchmark cases reach A/L4 and 100 points, also attained by all 23 previously published runs. The three sharper intervals are verified by a separate exact calculation."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-20-permanental-dominance/github-publication",
+      "source_ref": "1c2e4e22b0e11945a8e5ce7f984e31773e6d7e7d",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/147",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-20-permanental-dominance-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-20-permanental-dominance.pdf",
+          "source_path": "OpenRSI-Physics/problem-20-permanental-dominance/github-publication/paper/main.pdf",
+          "sha256": "694ba5d50d8e08794013824beeaee242c3b4d3e87a735562829636eaa68a763b",
+          "page_count": 6
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-20-permanental-dominance.zip",
+          "source_path": "OpenRSI-Physics/problem-20-permanental-dominance/github-publication/Problem-20-permanental-dominance-reproducibility.zip",
+          "sha256": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e"
+        }
+      ]
     }
   ],
   "languages": [

@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 108,
-    "article_pages": 78,
-    "local_links": 3438,
-    "paper_source_links": 160,
+    "html_pages": 112,
+    "article_pages": 81,
+    "local_links": 3562,
+    "paper_source_links": 167,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -62,7 +62,9 @@
       "downloads/problem-5-hubbard-encoding.pdf": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38",
       "downloads/problem-5-hubbard-encoding.zip": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43",
       "downloads/problem-17-kuramoto.pdf": "b3859ff23fcc223fedfef9f408a38d2a36935fec7ccc8fe0010f6f104a9f19dd",
-      "downloads/problem-17-kuramoto.zip": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d"
+      "downloads/problem-17-kuramoto.zip": "7ca5431752a1d9fb50fdbd9624bbd7041102e2ed604ecf6e0cc8c09f3dc6e98d",
+      "downloads/problem-20-permanental-dominance.pdf": "694ba5d50d8e08794013824beeaee242c3b4d3e87a735562829636eaa68a763b",
+      "downloads/problem-20-permanental-dominance.zip": "69eef5890b60a66d842ebc76d6436fd22f733c0d249bb877ddd944c4df538d6e"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -496,6 +498,22 @@
           "sha256",
           "source_bytes"
         ]
+      },
+      "openrsi-physics/problem-20-permanental-dominance/v1/main": {
+        "path": "downloads/problem-20-permanental-dominance.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-20-permanental-dominance/v1/reproducibility": {
+        "path": "downloads/problem-20-permanental-dominance.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
       }
     },
     "configured_languages": [
@@ -527,11 +545,12 @@
       "openrsi-physics/pc676": "1",
       "openrsi-physics/pc677": "1",
       "openrsi-physics/problem-5-hubbard-encoding": "1",
-      "openrsi-physics/problem-17-kuramoto": "1"
+      "openrsi-physics/problem-17-kuramoto": "1",
+      "openrsi-physics/problem-20-permanental-dominance": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 110,
-    "sitemap_urls": 108
+    "hreflang_links": 114,
+    "sitemap_urls": 112
   },
   "error_count": 0,
   "errors": []
