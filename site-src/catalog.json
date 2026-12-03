@@ -949,7 +949,8 @@
       },
       "scope": {
         "en": [
-          "The gap strictly decreases when the positive interactions connect the graph. The manuscript compares two arbitrary strengths and answers a regular-tree question. Monotonicity on every edge of a general graph remains open."
+          "The gap strictly decreases when the positive interactions connect the graph. The manuscript compares two arbitrary strengths and answers a regular-tree question. Monotonicity on every edge of a general graph remains open.",
+          "A supplement gives a deletion derivative criterion for an individual edge and an explicit finite-volume strong-bond relaxation law. For equally strong disjoint pairs it identifies the whole slow spectrum."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication",
@@ -979,6 +980,21 @@
           "path": "downloads/pc651.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc651/github-publication/PC-651-reproducibility.zip",
           "sha256": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98"
+        },
+        {
+          "id": "strong-edges",
+          "label": "Edge-deletion and strong-bond supplement",
+          "path": "downloads/pc651-strong-edges.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/strong-edges/github-publication/paper/main.pdf",
+          "sha256": "a3df8cf6426c583c8ea08d74dda34b633940fe96415c7bc9741bf8270d6e8080",
+          "page_count": 7
+        },
+        {
+          "id": "strong-edges-archive",
+          "label": "Strong-bond reproducibility archive",
+          "path": "downloads/pc651-strong-edges.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc651/strong-edges/github-publication/PC-651-strong-edges-reproducibility.zip",
+          "sha256": "91416f3ea5f5b267e757634b80eae9a20f6803fb50b83f03c7bff8c41aca302e"
         }
       ]
     },

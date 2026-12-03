@@ -172,6 +172,16 @@
       "sha256": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f"
     },
     {
+      "path": "downloads/pc651-strong-edges.pdf",
+      "role": "document",
+      "sha256": "a3df8cf6426c583c8ea08d74dda34b633940fe96415c7bc9741bf8270d6e8080"
+    },
+    {
+      "path": "downloads/pc651-strong-edges.zip",
+      "role": "document",
+      "sha256": "91416f3ea5f5b267e757634b80eae9a20f6803fb50b83f03c7bff8c41aca302e"
+    },
+    {
       "path": "downloads/pc651.pdf",
       "role": "document",
       "sha256": "45e58a1296ac8f9330478fea9d5189f06dd3b01557bd0ad0572881f9383cf9c3"
@@ -474,22 +484,22 @@
     {
       "path": "en/openrsi-physics/pc651/expert.html",
       "role": "page",
-      "sha256": "b1e703d9f7c44968b4488b3b7c460b99073b686c4e5e1eaa43164e0690293961"
+      "sha256": "2e529426d9d2f9ff70a695f9f397d13b66dbbff68bf8e244ba3a32cb6f3ddc6a"
     },
     {
       "path": "en/openrsi-physics/pc651/general.html",
       "role": "page",
-      "sha256": "4b20c63b15449a3f2858dd65cda1512ca93db371d7df5bb82fa4ce13f4c57ff3"
+      "sha256": "72c80508cba70eda6ee423188a3125a2a67fd569db9dd1a20f9d175bd7252dad"
     },
     {
       "path": "en/openrsi-physics/pc651/index.html",
       "role": "page",
-      "sha256": "fc4018a694ce521b7986aea21a5687c882943ff2760a2b6a55e92a757f174971"
+      "sha256": "826fdf5d5914e89b4bc0cd98fe8866ed5b6cb89c134fd1933857bc6e93f6a220"
     },
     {
       "path": "en/openrsi-physics/pc651/student.html",
       "role": "page",
-      "sha256": "0b278629f39b78872fef7f9a57e23955a7221194d8dbdebfceddf727925163dd"
+      "sha256": "5dc6e78d0910bfaac4161ed87a2954ac366c72f1ed3392ec9bd02dce2f297638"
     },
     {
       "path": "en/openrsi-physics/pc652/expert.html",
