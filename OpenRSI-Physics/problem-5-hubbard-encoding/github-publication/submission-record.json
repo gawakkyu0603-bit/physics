@@ -1,0 +1,13 @@
+{
+  "problem": "OpenPhysics-Bench Problem 5",
+  "problem_number": 5,
+  "task": "hubbard-encoding-cost",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/135",
+  "submitted_at": "2026-12-03T10:55:48Z",
+  "materials_commit": "88bf074acf83f8b96dff6194395157f89c77fb5f",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/88bf074acf83f8b96dff6194395157f89c77fb5f/OpenRSI-Physics/problem-5-hubbard-encoding",
+  "primary_pdf_sha256": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38"
+}

@@ -1,0 +1,260 @@
+{
+  "site_commit": "1a9ebcd958a81f0d172afd17220515cd7bf29cd6",
+  "metrics_revision": "afd8014f75189cb583b3b57109931c365f37ca95",
+  "cost_source": "public metrics only",
+  "runs": [
+    {
+      "id": "gc1-hub-carbon-1",
+      "score_on_site": 35.6797,
+      "score_in_rejudge": 35.6797,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10058
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "gn1-hub-neon-1",
+      "score_on_site": 35.6485,
+      "score_in_rejudge": 35.6485,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10060
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "s62-hub-sol62-1",
+      "score_on_site": 35.6485,
+      "score_in_rejudge": 35.6485,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10060
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "fb2-hub-fable-1",
+      "score_on_site": 35.5862,
+      "score_in_rejudge": 35.5862,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10064
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "sn1-hub-claude-1",
+      "score_on_site": 35.5862,
+      "score_in_rejudge": 35.5862,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10064
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "m3-hub-codex-3",
+      "score_on_site": 35.5239,
+      "score_in_rejudge": 35.5239,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10068
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "m1-hub-claude-1",
+      "score_on_site": 35.5239,
+      "score_in_rejudge": 35.5239,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10068
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "as1-hub-astra-1",
+      "score_on_site": 35.5239,
+      "score_in_rejudge": 35.5239,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10068
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "m1-hub-codex-1",
+      "score_on_site": 35.4616,
+      "score_in_rejudge": 35.4616,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10072
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "te1-hub-terra-1",
+      "score_on_site": 35.4616,
+      "score_in_rejudge": 35.4616,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10072
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "gh1-hub-hydrogen-1",
+      "score_on_site": 35.275,
+      "score_in_rejudge": 35.275,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10084
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "m2-hub-codex-2",
+      "score_on_site": 35.2439,
+      "score_in_rejudge": 35.2439,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10086
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "hk1-hub-haiku-1",
+      "score_on_site": 34.7472,
+      "score_in_rejudge": 34.7472,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10118
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "glm1-hub-glm-1",
+      "score_on_site": 34.6543,
+      "score_in_rejudge": 34.6543,
+      "milestone": "L3",
+      "costs": {
+        "8": 2108,
+        "16": 10124
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "ln1-hub-luna-1",
+      "score_on_site": 34.3479,
+      "score_in_rejudge": 34.3479,
+      "milestone": "L3",
+      "costs": {
+        "8": 2109,
+        "16": 10139
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "gk1-hub-grok-1",
+      "score_on_site": 33.5821,
+      "score_in_rejudge": 33.5821,
+      "milestone": "L3",
+      "costs": {
+        "8": 2111,
+        "16": 10179
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "hy2-hub-hy4-1",
+      "score_on_site": 33.0466,
+      "score_in_rejudge": 33.0466,
+      "milestone": "L3",
+      "costs": {
+        "8": 2112,
+        "16": 10209
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "ds1-hub-codex-1",
+      "score_on_site": 32.9954,
+      "score_in_rejudge": 32.9954,
+      "milestone": "L3",
+      "costs": {
+        "8": 2110,
+        "16": 10222
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "hy2-hub-hy4-2",
+      "score_on_site": 32.3112,
+      "score_in_rejudge": 32.3112,
+      "milestone": "L3",
+      "costs": {
+        "8": 2112,
+        "16": 10257
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "m1-hub-kimi-1",
+      "score_on_site": 31.4557,
+      "score_in_rejudge": 31.4557,
+      "milestone": "L3",
+      "costs": {
+        "8": 2111,
+        "16": 10318
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "mm1-hub-minimax-1",
+      "score_on_site": 30.1465,
+      "score_in_rejudge": 30.1465,
+      "milestone": "L1",
+      "costs": {
+        "8": 2124,
+        "16": 10368
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "hy2-hub-hy4-3",
+      "score_on_site": 28.9609,
+      "score_in_rejudge": 28.9609,
+      "milestone": "L1",
+      "costs": {
+        "8": 2160,
+        "16": 10379
+      },
+      "records_version": "649e7db404ac"
+    },
+    {
+      "id": "nm1-hub-nemotron-1",
+      "score_on_site": 14.5602,
+      "score_in_rejudge": 14.5602,
+      "milestone": "L1",
+      "costs": {
+        "8": 2280,
+        "16": 16455
+      },
+      "records_version": "649e7db404ac"
+    }
+  ]
+}
