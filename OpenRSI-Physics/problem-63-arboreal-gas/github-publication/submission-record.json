@@ -1,0 +1,13 @@
+{
+  "problem": "OpenRSI-Physics Frontier Problem 63",
+  "problem_number": 63,
+  "task": "frontier-arboreal-gas-correlation",
+  "event": "submitted",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/150",
+  "submitted_at": "2026-12-03T13:08:33Z",
+  "materials_commit": "757335fc32764ff74a161f3a39756580a4cacdbb",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/757335fc32764ff74a161f3a39756580a4cacdbb/OpenRSI-Physics/problem-63-arboreal-gas",
+  "primary_pdf_sha256": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493"
+}

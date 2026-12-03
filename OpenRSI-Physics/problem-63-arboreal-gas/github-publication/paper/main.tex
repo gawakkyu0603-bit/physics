@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,geometry,xcolor,fancyhdr}
+\usepackage[hidelinks,pdfencoding=auto]{hyperref}
+\geometry{a4paper,inner=24mm,outer=24mm,top=23mm,bottom=22mm}
+\definecolor{ink}{HTML}{154F60}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{ink}{OpenRSI-Physics Frontier Problem 63}}\rhead{\small Yohtaro Soga}\cfoot{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\sectionpage}[1]{\clearpage{\Large\bfseries\color{ink}#1\par}\medskip}
+\newcommand{\tr}{\operatorname{tr}}
+\hypersetup{pdftitle={Sharp Rayleigh-difference bounds for weighted wheel forests},pdfauthor={Yohtaro Soga}}
+\begin{document}
+{\LARGE\bfseries\color{ink}Sharp Rayleigh-difference bounds\\for weighted wheel forests\par}
+\smallskip Yohtaro Soga \hfill Independent researcher\\3 December 2026
+
+\textcolor{ink}{Submitted to OpenRSI-Physics on 2026-12-03 13:08:33 UTC.}\\\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/150}{Official Issue \#150}\quad\href{https://github.com/gawakkyu0603-bit/physics/tree/757335fc32764ff74a161f3a39756580a4cacdbb/OpenRSI-Physics/problem-63-arboreal-gas}{Filed original materials}
+
+\textbf{The problem.} Sample an acyclic edge set of a finite graph with probability proportional to the product of the selected edge activities. Is there a graph with positive activities in which including one edge makes another more likely? OpenRSI-Physics Frontier Problem 63 asks for an exact positive example. Here we obtain quantitative constraints for the wheel: a cycle of $n\ge3$ rim vertices, each connected by a spoke to the same hub. All $2n$ edge weights can be different.
+
+\textbf{Results.} With positive rim weights fixed, we determine the infimum of each signed, unnormalized Rayleigh difference over the positive spoke weights. A pair of rims of weights $y_i,y_j$ in the ordinary forest polynomial $Z$ obeys the sharp bound
+\[
+ (\partial_{y_i}Z)(\partial_{y_j}Z)-Z\,\partial_{y_i}\partial_{y_j}Z
+ \ \ge\ \prod_{k\ne i,j}y_k(1+y_k).
+\]
+We also classify which pairs have a multivariate polynomial with nonnegative coefficients. Every pair qualifies except a spoke and rim that share no vertex.
+
+Allow the otherwise forbidden configuration of the full rim and no spokes, with a multiplier $\lambda\ge0$ on the product of its edge weights. At each fixed $n$, all distinct edge pairs have strictly negative covariance at every positive choice of weights exactly when $0\le\lambda\le1$. The endpoint $\lambda=1$ gives the independent sets of the whirl matroid. A positive covariance above this threshold concerns the enlarged support. The genuine forest problem remains open.
+
+\textbf{Scope.} Bado supplied a multivariate transfer matrix and the unit-weight wheel result. Three-terminal replacement and finite-graph results also imply the qualitative sign for arbitrary positive weights on ordinary wheels. Our claims concern the sharp bounds, the edge-by-edge coefficient classification and the multiplier threshold. The local official forest checker evaluated a separate control graph at A/L0, score zero.
+
+\sectionpage{Two marked edges in the transfer product}
+Number the peripheral vertices modulo $n$. Write $x_i>0$ for the spoke to vertex $i$ and $y_i>0$ for the rim edge from $i$ to $i+1$. Put $t_i=1/y_i$ and $Y=\prod_i y_i$. An occurrence of $t_i$ in a normalized monomial marks an absent rim. With
+\[
+ E=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad C=\begin{pmatrix}1&0\\1&0\end{pmatrix},
+ \quad U_i=I+x_iE,\quad T_i=I+t_iC,\quad \kappa=2-\lambda ,
+\]
+the normalized partition polynomial is
+\[
+ F=Z/Y=\tr(U_1T_1\cdots U_nT_n)-\kappa .
+\]
+Indeed, if no rim is cut, the matrix trace is two and the required constant is $\lambda$. If at least one rim is cut, the remaining rim components are paths. Write $C=uv^\top$ with $u=(1,1)^\top,v=(1,0)^\top$. Inserting $C$ at the cuts factors the trace into $v^\top(\prod_{i\in P}U_i)u=1+\sum_{i\in P}x_i$ for each path. A path can use zero or one spoke in a forest. Thus this expansion counts every configuration, including isolated vertices.
+
+For two marked variables write $\Delta=F_zF_w-FF_{zw}$. Since $F$ is multiaffine, the Rayleigh difference has no dependence on $z,w$ and may be evaluated at $z=w=0$. For the variable indicators the covariance is $-zw\Delta/F^2$. A marked spoke variable indicates presence. Each marked rim variable indicates absence. The signed difference for the physical edge indicators is therefore $\Delta$ for a pair of the same kind and $-\Delta$ for one of each kind.
+
+In cyclic order let $A,B$ be the products between the two marked insertion matrices. An empty arc gives $I$. Write
+\[
+ A=\begin{pmatrix}a&b\\c&d\end{pmatrix},\quad
+ B=\begin{pmatrix}e&f\\g&h\end{pmatrix},\qquad D_A=\det A,\quad D_B=\det B.
+\]
+The two determinants are products of $1+t_i$ over the unmarked rims on the indicated arcs. A change of basis on the next page will be indicated explicitly.
+
+\sectionpage{The sharp bounds for pairs of the same kind}
+For two spoke insertions, expansion of the four trace coefficients using $E$ gives
+\[
+ \Delta=c^2D_B+g^2D_A+\kappa cg .
+\]
+Both arcs contain a rim, so $c,g>0$. Their entries have nonnegative coefficients. At zero spoke weights an arc collapses to $I+(D-1)C$, by $C^2=C$. Hence $c\ge D_A-1$ and $g\ge D_B-1$ coefficient by coefficient. For $0\le\lambda\le1$ the sharp infimum is
+\[
+ (D_A-1)^2D_B+(D_B-1)^2D_A+(2-\lambda)(D_A-1)(D_B-1).
+\]
+
+For two rims, conjugate by $P=\left(\begin{smallmatrix}1&0\\1&-1\end{smallmatrix}\right)=P^{-1}$, so $PCP=\operatorname{diag}(1,0)$. Using $a,\ldots,h$ for the entries in this basis gives
+\[
+ \Delta=(\kappa-1)D_AD_B+\kappa(ae-D_AD_B)-D_Afg-D_Bbc .
+\]
+For any unmarked product $M$, the top left entry of $PMP$ equals the top component of $M(1,1)^\top$. It dominates $\det M$ coefficientwise: every $T$ multiplies that component by $1+t$, and every $U$ adds $x$ times the second component. The bottom left entry is the difference of the components, preserved by $T$ and increased by $U$. The top right entry is $-M_{12}\le0$. Thus all terms following the first are coefficientwise nonnegative. Each rim-to-rim arc contains a spoke; at positive fields $a>D_A$ and $e>D_B$. Strict negativity of the covariance follows even at $\kappa=1$.
+
+The infimum is $(1-\lambda)D_AD_B$. Both bounds on this page are approached by sending all spoke weights to zero. In particular, multiplying the rim--rim difference by $Y^2t_i^2t_j^2$ gives the difference in original variables, and at $\lambda=0$ yields the product on page 1. These are infima of unnormalized numerators. The covariance itself contains $F^{-2}$ and the two marked activities.
+
+\sectionpage{A mixed pair and the sharp threshold}
+For one spoke followed by one rim insertion, use the original basis. Directly expanding the trace gives
+\[
+ \Delta=(2-\lambda)Q-H-K,\quad Q=e(c+d),\quad
+ H=D_Ae(e-g),\quad K=D_Bd(c+d).
+\]
+Define $R=D_Ad-(c+d)$ and $S=D_B(e-g)-e$. In $A$, appending $T(t)$ replaces $R$ by $(1+t)R$; appending $U(x)$ increases it by $xc(D_A-1)$. In $B$, prepending $T(t)$ multiplies $S$ by $1+t$; prepending $U(x)$ increases it by $xg(D_B-1)$. Starting at the identity, these surpluses have nonnegative coefficients. Arc $A$ consists of pairs $TU$, and $B$ of pairs $UT$, with $n-1$ pairs in all. The first pair in either nonempty construction produces excess $xt^2>0$. Thus $Q,H>0$ and at least one of $R,S$ is strictly positive for positive fields.
+
+A rational identity proves the signed bound:
+\[
+ H(-\Delta-\lambda Q)=(H-Q)^2+Q\big((c+d)S+eR+RS\big)>0 .
+\]
+Indeed $HK=Q(c+d+R)(e+S)$. Propagation of $(1,0)^\top$ through $B$ gives $e\ge D_B$. Both components of $A(1,1)^\top$ dominate $D_A$: on applying $T$, the lower component increases by $t$ times the old upper component, and $U$ preserves the lower. Therefore $Q\ge D_AD_B$. When all spokes tend to zero $R,S\to0$ and $H,Q,K\to D_AD_B$. The infimum of $-\Delta$ is $\lambda D_AD_B$.
+
+All three strict signs now follow for $0\le\lambda\le1$. To test necessity, fix any two distinct rims. At zero spokes their difference equals $(1-\lambda)D_AD_B$. When $\lambda>1$ it is negative, so it remains negative for sufficiently small positive spokes by continuity. The two physical rim indicators then correlate positively. For instance on $W_3$ with unit rims, spokes $1/100$ and $\lambda=2$, the two-rim $\Delta$ is $-199889399/100000000$. This example assigns positive mass to a cycle.
+
+\sectionpage{Exactly which pairs have nonnegative coefficients?}
+Two spokes and two rims already have coefficientwise nonnegative differences, including their excess over the sharp infimum. For incident spoke--rim pairs either $A=I$ or $B=I$. At $\lambda=0$ their signed differences become, respectively,
+\[
+ (e-D_B)(e-g-1)+S,\qquad (c+d-D_A)(d-1)+R .
+\]
+The upper component of $B(1,0)^\top$ dominates $D_B$ coefficientwise, and the difference of its two components starts at one, is preserved by $T$ and grows under $U$. The lower component of $A(1,1)^\top$ dominates $D_A$ coefficientwise. Also $d-1$ has nonnegative coefficients. Adding $\lambda Q$ extends the conclusion to positive $\lambda$; removing $\lambda D_AD_B$ preserves it since $Q$ dominates $D_AD_B$ coefficientwise.
+
+Now mark a nonincident spoke $s_i$ and rim $r_j$. Delete every spoke except those at $i,j,j+1$. In the complementary rim path from $j+1$ to $j$, the vertex $i$ separates two nonempty intervals. Retain one edge $a$ in the first interval, one edge $b$ in the second, and the marked rim $r_j$. Contract the remaining rim edges. This yields a labelled $W_3=K_4$ with the marked edges opposite. Setting the deleted $x$'s and contracted $t$'s to zero realizes this operation in $F$ and preserves the constant $\lambda$ and both marked derivatives.
+
+In $W_3$ let $m=x_jx_{j+1}t_at_b$ and write $p_{uv}$ for the four marked coefficients of $F$. At $\lambda=0$ the coefficient of $m$ in $p_{00}p_{11}$ is two and in $p_{10}p_{01}$ it is four. The unique forest containing all three spokes and no rims adds the coefficient one in $p_{11}$; adding $\lambda$ to $p_{00}$ gives the signed coefficient $\lambda-2<0$. In the physical polynomial, the corresponding coefficient, unchanged in the original wheel, is
+\[
+ [x_jx_{j+1}y_a y_b\!\!\prod_{h\notin\{j,a,b\}}\!y_h^2]\,\Delta_{x_i,y_j} Z=\lambda-2 .
+\]
+This follows because inversion reverses each unmarked rim exponent from $k$ to $2-k$. For $\lambda=0$ the result proves Wagner's marked $K_4$ implication on the wheel family. A negative coefficient can coexist with positive evaluation at every positive field.
+
+\sectionpage{Prior results and reproducibility}
+Bado proved strict negativity at unit weights on every wheel, giving the multivariate transfer framework and asking about general edge weights in Remark 7.2. Wagner's Example 5.2 includes the weighted $W_7$ case and the opposing-edge obstruction on $K_4$. Semple and Welsh's Theorem 4.2 classifies coefficientwise nonnegativity for all pairs at the level of binary matroids. The previous page resolves individual pairs along the wheel--whirl interpolation.
+
+Schubr's three-terminal replacement and Erickson's seven-vertex analysis also imply the qualitative all-activity sign for ordinary wheels. For disjoint rims, the two unmarked paths and their internal spokes are width-two fans attached at the hub and two ends. Each replacement leaves at most one additional vertex, giving at most seven vertices overall. For a disjoint mixed pair only three peripheral boundary vertices are required, hence at most six after replacements. A positive common cycle persists. The whirl obtained by relaxing the rim is classical; the 3 November IGNI bulletin studies specific endpoint deficits on this support.
+
+The official frontier task awards points for a graph with positive forest covariance. The genuine $W_3$ control returned valid, level A, milestone L0, score zero. Its scaled gap was $-71797547052$. The theorem uses exact identities for all wheel sizes; the independent finite checks supplement the proof. The research sources include separate direct tests (1,715 exact checks), 128 symbolic polynomial tests, an independent 1,644-check field audit and an independent 308-case coefficient classification. The latter finds 100 marked-pair/endpoint cases with negative coefficients.
+
+From the archive's source directory, use Python 3.10 or newer with SymPy installed:
+{\small\begin{verbatim}
+python -B check_wheels.py
+python -B symbolic_checks.py
+python -B check_control.py
+python -B independent-review/verify.py
+python -B independent-review/verify_classification.py
+\end{verbatim}
+}
+{\small
+\href{https://doi.org/10.1016/j.spl.2026.110960}{Bado}\quad
+\href{https://arxiv.org/pdf/math/0602648\#page=23}{Wagner}\quad
+\href{https://ir.canterbury.ac.nz/server/api/core/bitstreams/1cf68e98-580e-4f92-8ab6-371751ffd382/content}{\relax Semple and Welsh}\quad
+\href{https://uwspace.uwaterloo.ca/items/fac5cdd5-a289-460d-969a-5f51d0c60793/full}{Erickson}\quad
+\href{https://research.luminaryoddities.org/all-research?edition=10\&paper=negative-edge-correlation-three-terminal-forest-interface}{Schubr}\quad
+\href{https://igni-wheel-whirl-three-roots.vercel.app/}{IGNI}\quad
+\href{https://openrsi.foundation/openrsi-physics/\#task-frontier-arboreal-gas-correlation}{Official task}.
+OpenAI Codex assisted Yohtaro Soga with the derivation, exact checks, text and independent adversarial reviews. Text and original data are CC BY 4.0. Code is Apache-2.0.}
+\end{document}

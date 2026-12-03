@@ -1,0 +1,18 @@
+{
+  "3": {
+    "pair_parameter_cases": 30,
+    "with_negative_coefficient": 6
+  },
+  "4": {
+    "pair_parameter_cases": 56,
+    "with_negative_coefficient": 16
+  },
+  "5": {
+    "pair_parameter_cases": 90,
+    "with_negative_coefficient": 30
+  },
+  "6": {
+    "pair_parameter_cases": 132,
+    "with_negative_coefficient": 48
+  }
+}

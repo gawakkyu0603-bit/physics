@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-03T13:01:13+00:00",
+  "problem_number": 63,
+  "id": "frontier-arboreal-gas-correlation",
+  "title": "A positive edge covariance in the arboreal gas",
+  "status": "open",
+  "in_openphysics_bench": false,
+  "task_card_url": "https://openrsi.foundation/openrsi-physics/data/commons.json",
+  "public_task_url": "https://openrsi.foundation/openrsi-physics/data/tasks.json",
+  "organizer_reported_runs": [
+    {
+      "model": "GPT-6.1 Sol",
+      "milestone": "L0",
+      "score": 0
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "milestone": "L0",
+      "score": 0
+    }
+  ],
+  "organizer_reported_finite_exclusions": {
+    "run": "GPT-6.2 Astra",
+    "complete_graph_order": 7,
+    "cycle_rank_up_to": 6,
+    "edge_count_up_to": 15
+  },
+  "issue_inventory": {
+    "count": 149,
+    "max_no": 149,
+    "matches": []
+  },
+  "upstream_issue": {
+    "url": "https://github.com/QuantumBFS/quantum.harness/issues/251",
+    "title": "[challenge]: Finite weighted-forest counterexample to arboreal-gas edge negative association",
+    "state": "open"
+  }
+}
