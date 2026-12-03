@@ -1,0 +1,96 @@
+{
+  "8": {
+    "sha256": "e436335cfd626bb04ee98d5548655ac28bfc1cfd2ef2783bfa632a8fd200dda8",
+    "bytes": 33024,
+    "qubits": 128,
+    "majoranas": 256,
+    "checked_pairs": 32640,
+    "rank": 256,
+    "distinct_terms": 640,
+    "term_classes": {
+      "onsite_bilinear": {
+        "terms": 128,
+        "cost": 214,
+        "weight_one": 84
+      },
+      "onsite_quartic": {
+        "terms": 64,
+        "cost": 214,
+        "weight_one": 0
+      },
+      "hopping_horizontal": {
+        "terms": 224,
+        "cost": 878,
+        "weight_one": 32
+      },
+      "hopping_vertical": {
+        "terms": 224,
+        "cost": 802,
+        "weight_one": 36
+      }
+    },
+    "weight_histogram": {
+      "1": 152,
+      "2": 104,
+      "3": 116,
+      "4": 116,
+      "5": 44,
+      "6": 60,
+      "7": 36,
+      "8": 5,
+      "9": 6,
+      "10": 1
+    },
+    "weight_one": 152,
+    "total_weight": 2108
+  },
+  "16": {
+    "sha256": "71f3c687b94b02fa35ade210f771ad057ec6ffd341b64dc296275d86c30f4a93",
+    "bytes": 525312,
+    "qubits": 512,
+    "majoranas": 1024,
+    "checked_pairs": 523776,
+    "rank": 1024,
+    "distinct_terms": 2688,
+    "term_classes": {
+      "onsite_bilinear": {
+        "terms": 512,
+        "cost": 966,
+        "weight_one": 336
+      },
+      "onsite_quartic": {
+        "terms": 256,
+        "cost": 966,
+        "weight_one": 0
+      },
+      "hopping_horizontal": {
+        "terms": 960,
+        "cost": 4190,
+        "weight_one": 134
+      },
+      "hopping_vertical": {
+        "terms": 960,
+        "cost": 3968,
+        "weight_one": 174
+      }
+    },
+    "weight_histogram": {
+      "1": 644,
+      "2": 290,
+      "3": 600,
+      "4": 248,
+      "5": 284,
+      "6": 216,
+      "7": 128,
+      "8": 137,
+      "9": 84,
+      "10": 34,
+      "11": 16,
+      "12": 4,
+      "14": 1,
+      "16": 2
+    },
+    "weight_one": 644,
+    "total_weight": 10090
+  }
+}
