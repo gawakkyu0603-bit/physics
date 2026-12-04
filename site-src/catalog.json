@@ -1229,7 +1229,8 @@
       },
       "scope": {
         "en": [
-          "Short timed records admit a reversible realization when a hidden rotor is allowed. The complete record and the drift-constrained Brownian family give sharper conclusions under their respective assumptions."
+          "Short timed records admit a reversible realization when a hidden rotor is allowed. The complete record and the drift-constrained Brownian family give sharper conclusions under their respective assumptions.",
+          "For fixed colored points on a uniformly driven Brownian circle, the supplement proves the ternary winding criterion and shows that four labels are necessary and sufficient for full recovery with arbitrarily delayed passage asymmetry."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication",
@@ -1259,9 +1260,24 @@
           "path": "downloads/pc677.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc677/github-publication/PC-677-reproducibility.zip",
           "sha256": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863"
+        },
+        {
+          "id": "four-color",
+          "label": "Four-color threshold supplement",
+          "path": "downloads/pc677-four-color.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc677/four-color-threshold/github-publication/paper/main.pdf",
+          "sha256": "c31afa3dc0ff3ebeded745ccbd3361df3dab3911992a002353b16f6194bffeaf",
+          "page_count": 6
+        },
+        {
+          "id": "four-color-archive",
+          "label": "Supplement reproducibility archive",
+          "path": "downloads/pc677-four-color.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc677/four-color-threshold/github-publication/PC-677-four-color-reproducibility.zip",
+          "sha256": "04c21ad71fa06d9c508dc8693c6cefbbc52ade6621e6e386b19cbe5ebcf82ebb"
         }
       ],
-      "downloads_intro": "OpenRSI-Physics accepted this partial result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision."
+      "downloads_intro": "OpenRSI-Physics accepted this partial result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision. The four-color threshold was filed separately as a supplement to Issue #13."
     },
     {
       "field": "openrsi-physics",

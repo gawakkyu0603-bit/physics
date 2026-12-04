@@ -252,6 +252,16 @@
       "sha256": "6996fe33b6e97f310e1ce8e520d13ab031e40d2138e20124f16ea434e11fc5c4"
     },
     {
+      "path": "downloads/pc677-four-color.pdf",
+      "role": "document",
+      "sha256": "c31afa3dc0ff3ebeded745ccbd3361df3dab3911992a002353b16f6194bffeaf"
+    },
+    {
+      "path": "downloads/pc677-four-color.zip",
+      "role": "document",
+      "sha256": "04c21ad71fa06d9c508dc8693c6cefbbc52ade6621e6e386b19cbe5ebcf82ebb"
+    },
+    {
       "path": "downloads/pc677.pdf",
       "role": "document",
       "sha256": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c"
@@ -674,22 +684,22 @@
     {
       "path": "en/openrsi-physics/pc677/expert.html",
       "role": "page",
-      "sha256": "d5c0cb9f8069e17032da79123355d91d7d6ae7db8f915198140e6ccd028133fc"
+      "sha256": "fc8d37df5336a4afa227ea730bcc61008dc026fcea4bdb0dc9f0b4e1236df875"
     },
     {
       "path": "en/openrsi-physics/pc677/general.html",
       "role": "page",
-      "sha256": "1ec83c69ffda5f05afd5c02036e37b5d8c9226c38ad73ae2f284c6d415bf2fd0"
+      "sha256": "0dd241d85acf300f4d5522c2192a1d3eb698a71ad1fc9ce05e437dfc0f348b5a"
     },
     {
       "path": "en/openrsi-physics/pc677/index.html",
       "role": "page",
-      "sha256": "a89d642f65dbe221ef3d5f1aaaef91d5e8c42ce85f22054dffc88e20c1ff8810"
+      "sha256": "d791d6ab9bdda114292cd30b9003d87ac4c3e52d6f077db571aa163c02434e3c"
     },
     {
       "path": "en/openrsi-physics/pc677/student.html",
       "role": "page",
-      "sha256": "6708c82d0af6a24e19ef51c266d341a50abb5133c5cdf2958382e58190321902"
+      "sha256": "334a207f3546e94abd7f4f90bd264fc5b27eb07b6ce2bae21ef01ee8fb5a4802"
     },
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/expert.html",

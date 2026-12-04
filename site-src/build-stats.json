@@ -621,31 +621,31 @@
     "h2_sections": 5
   },
   "en/openrsi-physics/pc677/general.html": {
-    "source_text_characters_including_tex": 3492,
-    "source_words_including_tex": 581,
-    "math_expressions": 0,
+    "source_text_characters_including_tex": 6007,
+    "source_words_including_tex": 992,
+    "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 5
+    "h2_sections": 6
   },
   "en/openrsi-physics/pc677/student.html": {
-    "source_text_characters_including_tex": 4383,
-    "source_words_including_tex": 655,
-    "math_expressions": 49,
+    "source_text_characters_including_tex": 6891,
+    "source_words_including_tex": 1039,
+    "math_expressions": 55,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 5
+    "h2_sections": 6
   },
   "en/openrsi-physics/pc677/expert.html": {
-    "source_text_characters_including_tex": 6069,
-    "source_words_including_tex": 845,
-    "math_expressions": 34,
+    "source_text_characters_including_tex": 8854,
+    "source_words_including_tex": 1230,
+    "math_expressions": 41,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 5
+    "h2_sections": 6
   },
   "en/openrsi-physics/problem-5-hubbard-encoding/general.html": {
     "source_text_characters_including_tex": 2106,

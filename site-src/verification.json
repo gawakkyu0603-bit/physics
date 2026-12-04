@@ -2,8 +2,8 @@
   "checks": {
     "html_pages": 124,
     "article_pages": 90,
-    "local_links": 3993,
-    "paper_source_links": 194,
+    "local_links": 4031,
+    "paper_source_links": 200,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -61,6 +61,8 @@
       "downloads/pc676.zip": "6996fe33b6e97f310e1ce8e520d13ab031e40d2138e20124f16ea434e11fc5c4",
       "downloads/pc677.pdf": "50becedbcc226441e283d8772db37332022d9ac3e77901f7a0913a6789ceac8c",
       "downloads/pc677.zip": "85fb611dd633d1d2c988733f7b46a3e3f12026a66990d5b3b3a6c75cfff24863",
+      "downloads/pc677-four-color.pdf": "c31afa3dc0ff3ebeded745ccbd3361df3dab3911992a002353b16f6194bffeaf",
+      "downloads/pc677-four-color.zip": "04c21ad71fa06d9c508dc8693c6cefbbc52ade6621e6e386b19cbe5ebcf82ebb",
       "downloads/problem-5-hubbard-encoding.pdf": "80e798970c6695184bc01314de6e999200e293d45b00280f869509539620bf38",
       "downloads/problem-5-hubbard-encoding.zip": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43",
       "downloads/problem-17-kuramoto.pdf": "b3859ff23fcc223fedfef9f408a38d2a36935fec7ccc8fe0010f6f104a9f19dd",
@@ -485,6 +487,22 @@
       },
       "openrsi-physics/pc677/v1/reproducibility": {
         "path": "downloads/pc677.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc677/v1/four-color": {
+        "path": "downloads/pc677-four-color.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc677/v1/four-color-archive": {
+        "path": "downloads/pc677-four-color.zip",
         "identity": "verified",
         "methods": [
           "sha256",
