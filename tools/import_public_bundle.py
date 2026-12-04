@@ -71,6 +71,102 @@ def insert_catalog_paper(papers, paper):
         positions = [i for i, p in enumerate(papers) if p.get("field") == paper.get("field")]
     papers.insert(positions[-1] + 1 if positions else len(papers), paper)
 
+def replace_pdf_only(root, spec, archive):
+    """Replace one registered PDF in place; preserve all companion materials.
+
+    The archive itself has already been SHA-256 checked by load(). Its
+    complete inventory is checked here. archive_only_sha256 permits approved
+    differences in companion files that must NOT be imported.
+    """
+    destination = target(root, spec["destination"])
+    if not destination.is_dir():
+        raise ValueError("Unknown PDF replacement destination")
+    expected = {item["path"]: item["sha256"] for item in spec["files"]}
+    excluded = set(spec.get("exclude", []))
+    overrides = spec.get("archive_only_sha256", {})
+    if len(expected) != len(spec["files"]) or not excluded <= set(expected):
+        raise ValueError("Invalid PDF replacement inventory")
+    if not set(overrides) <= set(expected):
+        raise ValueError("Unknown archive-only file")
+    editorial = {item["path"]: item["published_sha256"]
+                 for item in spec.get("editorial_replacements", [])}
+    if not set(editorial) <= set(expected) - excluded:
+        raise ValueError("Invalid published editorial inventory")
+    published = {**expected, **editorial}
+    archive_expected = {**expected, **overrides}
+    prefix = spec.get("source_prefix", "")
+    if prefix and (not prefix.endswith("/") or "/" in prefix[:-1] or prefix in ("./", "../")):
+        raise ValueError("Invalid archive root prefix")
+    catalog_path = target(root, "site-src/catalog.json")
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    matches = [p for p in catalog["papers"] if all(str(p.get(k)) == str(v)
+               for k, v in spec["paper"].items())]
+    if len(matches) != 1 or matches[0].get("source_path") != spec["destination"]:
+        raise ValueError("Expected one existing paper with matching source path")
+    paper = matches[0]
+    document = spec["document"]
+    indices = [i for i, d in enumerate(paper.get("documents", []))
+               if d["id"] == document["id"]]
+    if len(indices) != 1:
+        raise ValueError("Expected one existing registered document")
+    index = indices[0]
+    previous = paper["documents"][index]
+    stable = lambda d: {k: v for k, v in d.items() if k not in ("sha256", "page_count")}
+    if stable(previous) != stable(document):
+        raise ValueError("PDF replacement must preserve registered URLs and source path")
+    original = target(root, document["source_path"])
+    if not original.is_relative_to(destination) or original.suffix.lower() != ".pdf":
+        raise ValueError("Replacement must be a registered source PDF")
+    relative = original.relative_to(destination).as_posix()
+    if (relative in excluded or relative in overrides or relative in editorial
+            or expected.get(relative) != document["sha256"]):
+        raise ValueError("Replacement PDF identity differs from manifest")
+    served = target(root / "docs", document["path"])
+    old_sha = previous["sha256"]
+    if digest(original.read_bytes()) != old_sha or digest(served.read_bytes()) != old_sha:
+        raise ValueError("Existing PDF differs from registered SHA-256")
+    names = set(expected) - excluded
+    if {p.relative_to(destination).as_posix() for p in destination.rglob("*") if p.is_file()} != names | {"README.md", "SHA256SUMS"}:
+        raise ValueError("Existing research inventory differs from approved files")
+    for name in names:
+        sha = old_sha if name == relative else published[name]
+        if digest(target(destination, name).read_bytes()) != sha:
+            raise ValueError(f"Existing published SHA-256 mismatch: {name}")
+    replacement = None
+    with zipfile.ZipFile(archive) as bundle:
+        infos = bundle.infolist()
+        if len(infos) != len(expected) or {i.filename for i in infos} != {prefix + n for n in expected}:
+            raise ValueError("Archive entries differ from approved files")
+        if sum(i.file_size for i in infos) > 100 * 1024**2:
+            raise ValueError("Uncompressed files exceed limit")
+        for info in infos:
+            if info.is_dir() or stat.S_ISLNK(info.external_attr >> 16):
+                raise ValueError("Only regular approved files may be imported")
+            name = info.filename[len(prefix):]
+            target(destination, name)
+            raw = bundle.read(info)
+            if digest(raw) != archive_expected[name]:
+                raise ValueError(f"Research-file SHA-256 mismatch: {name}")
+            if name == relative:
+                replacement = raw
+    if replacement is None or not replacement.startswith(b"%PDF-"):
+        raise ValueError("Missing or invalid approved PDF")
+    # No companion originals, pages, or catalog entries have been changed.
+    # The site builder copies the checked replacement to its existing URL.
+    paper["documents"][index] = document
+    original.write_bytes(replacement)
+    target(destination, "SHA256SUMS").write_text(
+        "".join(f"{published[item['path']]}  {item['path']}\n"
+                for item in spec["files"] if item["path"] not in excluded),
+        encoding="utf-8")
+    catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
+                            encoding="utf-8")
+    archive.unlink()
+    print(f"Checked {len(expected)} archive entries; replaced only {relative}")
+    print(f"Preserved {len(names)-1} companion originals; ignored {len(overrides)} approved archive-only differences")
+    print(f"PDF SHA-256: {document['sha256']}")
+    return True
+
 def load(root, manifest):
     spec = json.loads(manifest.read_text(encoding="utf-8"))
     archive = target(root, spec["archive"])
@@ -81,6 +177,8 @@ def load(root, manifest):
         raise ValueError("Archive too large for this import")
     if digest(archive.read_bytes()) != spec["archive_sha256"]:
         raise ValueError("Archive SHA-256 does not match the approved public bundle")
+    if spec.get("replace_pdf_only"):
+        return replace_pdf_only(root, spec, archive)
     destination = target(root, spec["destination"])
     expected = {item["path"]: item["sha256"] for item in spec["files"]}
     if len(expected) != len(spec["files"]):

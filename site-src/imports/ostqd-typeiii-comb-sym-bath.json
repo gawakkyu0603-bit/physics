@@ -1,6 +1,6 @@
 {
   "archive": "paper7_typeIII_comb_sym_bath.zip",
-  "archive_sha256": "a1b5f1cf2cedf437bbbff19bdcd273e9470a0c4418cc8f9b7855931c293e811e",
+  "archive_sha256": "20df8a5f4e79072e1ae5e7bc3ac093f96420268e8a7f6ebd6a0aed5e5a199c6a",
   "source_prefix": "paper7_typeIII_comb_sym_bath/",
   "destination": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials",
   "files": [
@@ -69,7 +69,7 @@
       "path": "lean4/OSTQD_TYPEIII_COMB/MultiStepCombHierarchy.lean"
     },
     {
-      "sha256": "b547db27c1070d037f7c5a823d43eb7dd236b239e852ff46c3daaf11dd74b335",
+      "sha256": "a8a0bacee75f309911f124969d3fc68d084f7847a50d4a59f576435d141d6622",
       "path": "paper/main.pdf"
     },
     {
@@ -118,136 +118,17 @@
     "slug": "ostqd-typeiii-comb-sym-bath",
     "version": "1"
   },
-  "activate_paper": {
-    "slug": "ostqd-typeiii-comb-sym-bath",
-    "field": "quantum-gravity",
-    "archive_slug": "infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths",
-    "title": "Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths",
-    "author": "Yohtaro Soga",
-    "date": "2026-12-04",
-    "version": "1",
-    "series": "ostqd",
-    "series_order": 7,
-    "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials",
-    "content_prefix": "ostqd-typeiii-comb-sym-bath-",
-    "audiences": [
-      "general",
-      "student",
-      "expert"
-    ],
-    "languages": [
-      "en"
-    ],
-    "short_title": "OSTQD–Type II/III / Combs / Thermal Baths",
-    "summary": {
-      "en": "The seventh OSTQD study extends relative cross-perspective consistency to arbitrary von Neumann algebras, separates modular topologies and delayed memory, develops covariant radial Riesz splitting and geometric gap criteria, and compares planar thermal-bath realizations of an exact Gaussian two-step comb with probability floors."
-    },
-    "audience_descriptions": {
-      "general": {
-        "en": "Explore rare outcomes, different notions of equilibrium, delayed records, matrix geometry and thermal memory."
-      },
-      "student": {
-        "en": "Work through predual bounds, modular drift, delay lines, spectral projectors and Gaussian bath calculations."
-      },
-      "expert": {
-        "en": "Examine sharp constants, factor counterexamples, operator-norm topology, gauge-slice and relative-rate criteria, and 2PI/CCR assumptions."
-      }
-    },
-    "scope": {
-      "en": [
-        "The guides cover five theorems, Proposition 1, Corollary 1 and both appendix controls. They distinguish trace-free operator bounds, basis-dependent memory witnesses, the ordered radial slice, exact Gaussian comb formulas and the conditional bath-algebra classification.",
-        "The planar bath is an unprojected effective closure; the BFSS Dirac-mass reduction is not full interacting thermal BFSS. Neither a causal horizon, full singlet thermal dynamics, continuum spectral absolute continuity from finite-grid data, nor single-trial actualization is established."
-      ]
-    },
-    "hero_figure": "ostqd-typeiii-comb-sym-bath-overview",
-    "documents": []
-  },
   "document": {
     "id": "main",
     "label": "Paper",
     "path": "downloads/ostqd-typeiii-comb-sym-bath.pdf",
     "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf",
-    "sha256": "b547db27c1070d037f7c5a823d43eb7dd236b239e852ff46c3daaf11dd74b335",
+    "sha256": "a8a0bacee75f309911f124969d3fc68d084f7847a50d4a59f576435d141d6622",
     "page_count": 40
   },
-  "web_figures": [
-    {
-      "id": "ostqd-typeiii-comb-sym-bath-modular",
-      "source": "paper/figures/fig1_typeIII_rcpl_modular.pdf",
-      "title": "Faithful infinite-dimensional counterexamples and modular topology",
-      "description": "Original Figure 1: the injective-shift family evades the finite spectral-gap obstruction; Weyl-group trials test an algebraic analog, not a Type III modular flow; predual stationarity and uniform modular drift are different metrics."
-    },
-    {
-      "id": "ostqd-typeiii-comb-sym-bath-comb",
-      "source": "paper/figures/fig2_multistep_continuous_comb.pdf",
-      "title": "Delayed memory, telescoping bounds and continuous-time QND",
-      "description": "Original Figure 2: strict delay-line witnesses, the full-rank thermal exchange benchmark and retained classical OU versus reset/variance-matched white noise. The lower-variance Markov baseline is not the matched control."
-    },
-    {
-      "id": "ostqd-typeiii-comb-sym-bath-riesz",
-      "source": "paper/figures/fig3_covariant_riesz_backreaction.pdf",
-      "title": "Riesz-gap scaling and classical U(5) bosonic backreaction",
-      "description": "Original Figure 3: four of five scaling families, the baseline trajectory with resolved avoided crossings, and gauge-invariant string, BFG and Gram diagnostics. The geometric quantity is not an added force in the classical equations."
-    },
-    {
-      "id": "ostqd-typeiii-comb-sym-bath-thermal",
-      "source": "paper/figures/fig4_largeN_sym_bath_floor.pdf",
-      "title": "Operational floor thresholds and planar bath memory",
-      "description": "Original Figure 4: scalar-UQ floor activation, k=2 versus k=3 and Van Hove scans, extended-time planar 2PI diagnostic versus discrete quantile modes. Finite-window decay does not prove the absence of point spectrum."
-    }
-  ],
-  "readme": "# Research materials\n\n**Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths**\n\nYohtaro Soga · December 4, 2026\n\n[Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript (PDF)](paper/main.pdf) | 40 pages, 102 cited references in the supplied build. |\n| [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original text, four vector PDF figures, and portable build script. |\n| [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 66 audited declarations across five substantive modules in the supplied Lean 4.36.0 record. |\n| [Numerical code](scripts/verify_typeIII_comb_sym_bath.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Recorded results](docs/numerical_verification.json) | N1–N5; 10,108 scientific numeric fields, plus two metadata fields. |\n| [Prior literature](PRIOR_ART.md) · [Verification scope](VERIFICATION.md) · [SHA-256 checksums](SHA256SUMS) | Scientific attribution, formal and analytical boundaries, and published file identities. |\n\n## Reproduction\n\nWork in a copy: the audit regenerates JSON and (unless disabled) the original plots. The supplied reproducibility record specifies Python 3.14.7, NumPy 2.4.2, SciPy 1.17.1 and Matplotlib 3.10.8.\n\n```sh\npython -m pip install -r scripts/requirements-lock.txt\nOPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 python scripts/verify_typeIII_comb_sym_bath.py\n```\n\nAdd `--no-figures` to regenerate the JSON without writing plots. Use the pinned Lean project and elan from `lean4/`:\n\n```sh\nlake exe cache get\nlake build OSTQD_TYPEIII_COMB\nlake env lean OSTQD_TYPEIII_COMB/AxiomCheck.lean\n```\n\nFrom the materials directory, with a suitable TeX installation, run `bash scripts/build_pdf.sh`. Use the stable [public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-typeiii-comb-sym-bath.pdf) for citation. The supplied verification record is not an independent reproduction by the site builder. The original scientific content and contribution disclosures are retained.\n",
-  "additional_text_files": [
-    {
-      "path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md",
-      "content": "# Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths\n\nYohtaro Soga · December 4, 2026\n\nThe seventh OSTQD study extends relative cross-perspective consistency to arbitrary von Neumann algebras, separates modular topologies and delayed memory, develops covariant radial Riesz splitting and geometric gap criteria, and compares planar thermal-bath realizations of an exact Gaussian two-step comb with probability floors.\n\n| Main result | Scope |\n| --- | --- |\n| Theorem 1 | Arbitrary von Neumann preduals, optimal GNS projection bound, spectral-gap obstruction, explicit faithful infinite-dimensional counterexamples and outcome floors. |\n| Theorem 2 and Proposition 1 | Exact stationarity, state-dependent centralizers, uniform versus finite-horizon modular drift, clock commutant and non-atomicity. |\n| Theorem 3 | Existential delay-line hierarchy, memory-conditioned telescoping bound, QND and matched classical OU readouts. |\n| Theorem 4 | Radial Riesz split, Sylvester/BFG identities, ordered partial FP slice, geometric relative-rate criterion and classical finite-matrix infall. |\n| Theorem 5 and Corollary 1 | Exact two-step Gaussian comb at zero probe splitting, constrained probability floor, effective unprojected planar baths and a conditional Type III1 classification of the bath CCR algebra. |\n\n[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths (this study)\n\nThe analytical, numerical and formal evidence has different scope. Full singlet thermal holonomy projection, interacting thermal-trace existence, causal quantum-field gluing, nonperturbative BFSS/IKKT dynamics and quantum evaporation remain open.\n"
-    }
-  ],
-  "readme_replacements": [
-    {
-      "path": "README.md",
-      "old": "| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |",
-      "new": "| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |\n| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |"
-    },
-    {
-      "path": "quantum-gravity/README.md",
-      "old": "| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |",
-      "new": "| **Paper 6.** [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](bidirectional-relative-cpl-susy-matrix-qrf/README.md) | Bidirectional relative rigidity, dimension obstruction, memory-conditioned combs, supersymmetric matrix-QRF and controlled finite-bath tests. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) · [PDF](bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) · [Research materials](bidirectional-relative-cpl-susy-matrix-qrf/materials/README.md) |\n| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |"
-    },
-    {
-      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
-      "old": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)",
-      "new": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
-      "old": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)",
-      "new": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
-      "old": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)",
-      "new": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
-      "old": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)",
-      "new": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
-      "old": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)",
-      "new": "- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md",
-      "old": "- Paper 6: Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations (this study)",
-      "new": "- Paper 6: Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations (this study)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)"
-    },
-    {
-      "path": "site-src/COVERAGE.md",
-      "old": "| Formal scope, evidence, provenance and open frontiers (§§8–9) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-scope) |",
-      "new": "| Formal scope, evidence, provenance and open frontiers (§§8–9) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/expert.html#expert-scope) |\n\n## Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Operational framework and continuity (§1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-foundation) |\n| Trace-free rigidity and spectral obstructions (Theorem 1a–b) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-infinite) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-infinite) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-infinite) |\n| Infinite-dimensional witnesses and probability floors (Theorem 1c–d) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-counterexamples) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-counterexamples) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-counterexamples) |\n| Modular stationarity and time horizons (Theorem 2a–c, Proposition 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-modular) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-modular) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-modular) |\n| Crossed products and non-atomic branches (Theorem 2d–e) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-clock) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-clock) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-clock) |\n| Delayed memory and telescoping (Theorem 3a–b, Appendix A.1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-comb) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-comb) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-comb) |\n| Continuous-time QND and matched OU controls (Theorem 3c) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-qnd) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-qnd) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-qnd) |\n| Covariant Riesz decomposition and ordered partial slice (Theorem 4) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-riesz) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-riesz) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-riesz) |\n| Five geometric scaling families and classical infall (§5.1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-backreaction) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-backreaction) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-backreaction) |\n| Planar thermal ensemble, Clifford observable and Dirac-mass comparison (§6.1–6.2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-bath) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-bath) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-bath) |\n| Exact Gaussian two-step comb and floor constraint (Theorem 5) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-gff) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-gff) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-gff) |\n| Numerical thermal diagnostics and conditional CCR bridge (§6.3–6.4, Corollary 1, Appendix A.2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-thermal) |\n| Verification boundary and open frontiers (§7) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-scope) |"
-    }
-  ]
+  "replace_pdf_only": true,
+  "archive_only_sha256": {
+    "VERIFICATION.md": "ebdf236812e6b9e658d695a4fb7c59004960020c3e7b8ad9ee4e0d6f71894cf1",
+    "paper/references.bib": "821bcc1c77a7cc93379c82075f70b38c3d56cd85cf1b249ee70c74e3bb250111"
+  }
 }

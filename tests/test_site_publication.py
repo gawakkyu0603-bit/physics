@@ -152,6 +152,72 @@ class PublicationRegressionTests(unittest.TestCase):
         self.assertEqual(report["error_count"], 0, json.dumps(report["errors"], indent=2))
         return report
 
+    def test_pdf_only_import_preserves_companion_sources_and_other_catalog_entries(self):
+        import zipfile
+        from import_public_bundle import load
+        root = self.fixture.root
+        destination = "stellar-physics/modes-research/v1"
+        source = destination + "/paper/main.pdf"
+        served = "docs/downloads/modes.pdf"
+        old_pdf, new_pdf = b"%PDF-1.4\nold\n", b"%PDF-1.4\nnew\n"
+        original_notes, archive_notes = b"published notes\n", b"updated notes\n"
+        sha = lambda raw: hashlib.sha256(raw).hexdigest()
+        self.fixture.write(source, old_pdf)
+        self.fixture.write(served, old_pdf)
+        self.fixture.write(destination + "/VERIFICATION.md", original_notes)
+        self.fixture.write(destination + "/README.md", "Research materials\n")
+        self.fixture.write(destination + "/SHA256SUMS",
+                           f"{sha(old_pdf)}  paper/main.pdf\n{sha(original_notes)}  VERIFICATION.md\n")
+        old_doc = {"id": "main", "label": "Paper", "path": "downloads/modes.pdf",
+                   "source_path": source, "sha256": sha(old_pdf), "page_count": 1}
+        paper = {"slug": "modes", "field": "stellar-physics", "version": "1",
+                 "source_path": destination, "documents": [old_doc]}
+        other = {"slug": "other", "field": "independent", "documents": []}
+        catalog = {"papers": [paper, other]}
+        self.fixture.write("site-src/catalog.json", json.dumps(catalog))
+        archive = root / "approved.zip"
+        with zipfile.ZipFile(archive, "w") as bundle:
+            bundle.writestr("bundle/paper/main.pdf", new_pdf)
+            bundle.writestr("bundle/VERIFICATION.md", archive_notes)
+            bundle.writestr("bundle/REVISION_RESPONSE.md", b"private")
+        new_doc = dict(old_doc, sha256=sha(new_pdf))
+        spec = {"archive": "approved.zip", "archive_sha256": sha(archive.read_bytes()),
+                "source_prefix": "bundle/", "destination": destination,
+                "files": [{"path": "paper/main.pdf", "sha256": sha(new_pdf)},
+                          {"path": "VERIFICATION.md", "sha256": sha(original_notes)},
+                          {"path": "REVISION_RESPONSE.md", "sha256": sha(b"private")}],
+                "exclude": ["REVISION_RESPONSE.md"],
+                "paper": {"slug": "modes", "field": "stellar-physics", "version": "1"},
+                "document": new_doc, "replace_pdf_only": True,
+                "archive_only_sha256": {"VERIFICATION.md": sha(archive_notes)}}
+        manifest = self.fixture.write("site-src/imports/approved.json", json.dumps(spec))
+        # A wrong companion hash or altered public URL must fail without edits.
+        wrong = deepcopy(spec)
+        wrong["archive_only_sha256"]["VERIFICATION.md"] = sha(b"wrong")
+        manifest.write_text(json.dumps(wrong), encoding="utf-8")
+        with self.assertRaises(ValueError):
+            load(root, manifest)
+        self.assertEqual((root / source).read_bytes(), old_pdf)
+        self.assertTrue(archive.exists())
+        wrong = deepcopy(spec)
+        wrong["document"]["path"] = "downloads/different.pdf"
+        manifest.write_text(json.dumps(wrong), encoding="utf-8")
+        with self.assertRaises(ValueError):
+            load(root, manifest)
+        self.assertEqual((root / source).read_bytes(), old_pdf)
+        self.assertTrue(archive.exists())
+        manifest.write_text(json.dumps(spec), encoding="utf-8")
+        self.assertTrue(load(root, manifest))
+        self.assertEqual((root / source).read_bytes(), new_pdf)
+        self.assertEqual((root / served).read_bytes(), old_pdf)
+        self.assertEqual((root / destination / "VERIFICATION.md").read_bytes(), original_notes)
+        self.assertEqual((root / destination / "SHA256SUMS").read_text(),
+                         f"{sha(new_pdf)}  paper/main.pdf\n{sha(original_notes)}  VERIFICATION.md\n")
+        self.assertFalse(archive.exists())
+        self.assertFalse((root / destination / "REVISION_RESPONSE.md").exists())
+        self.assertEqual(json.loads((root / "site-src/catalog.json").read_text())["papers"],
+                         [dict(paper, documents=[new_doc]), other])
+
     def test_new_series_paper_keeps_other_research_group_unchanged(self):
         papers = [
             {"field": "gravity", "slug": "one", "series": "linked", "series_order": 1},
