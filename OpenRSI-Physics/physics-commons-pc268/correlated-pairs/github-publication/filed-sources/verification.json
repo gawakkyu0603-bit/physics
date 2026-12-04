@@ -1,0 +1,13 @@
+{
+  "marginal_negativities": [
+    0.24999999999999994,
+    0.24999999999999994
+  ],
+  "minimum_state_eigenvalue": 0.006921688970721533,
+  "measured_optimizer_residual": 1.8041124150158794e-16,
+  "compressed_direction_norm": 4.269834899836153e-32,
+  "two_copy_dimension": 256,
+  "analytic_slope": 3.8365038273213635e-07,
+  "matrix_slope": 3.836503827272066e-07,
+  "quadrature_slope": 3.8365038269418483e-07
+}

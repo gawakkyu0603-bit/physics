@@ -1,0 +1,17 @@
+{
+  "hilbert_dimension_per_pair": 4,
+  "negativity": [
+    0.25,
+    0.25
+  ],
+  "local_complex_ranks": [
+    3,
+    3,
+    3
+  ],
+  "min_eigenvalue_Omega": 0.006921688970721533,
+  "one_copy_derivative_residual": 9.71445146547012e-17,
+  "two_copy_direct_slope": 3.836503827321336e-07,
+  "formula_slope": 3.8365038273213635e-07,
+  "tested_measured_rains_in_nats": true
+}

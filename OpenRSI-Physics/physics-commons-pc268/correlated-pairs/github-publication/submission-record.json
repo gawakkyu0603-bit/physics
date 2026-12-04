@@ -1,0 +1,12 @@
+{
+  "event": "submitted",
+  "problem": "PC-268",
+  "edition": "correlated-pairs",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4#issuecomment-7406810155",
+  "submitted_at": "2026-12-04T09:04:55Z",
+  "materials_commit": "9b362c44a1f67a6b9db67009994e3e9888475b96",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/9b362c44a1f67a6b9db67009994e3e9888475b96/OpenRSI-Physics/physics-commons-pc268/correlated-pairs",
+  "primary_pdf_sha256": "dee5bb86cd44bbc43a44f173d8382832a9b24b72649b074a8ae999c6471fb039"
+}
