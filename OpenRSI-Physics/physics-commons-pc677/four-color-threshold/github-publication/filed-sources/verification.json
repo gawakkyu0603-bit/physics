@@ -1,0 +1,47 @@
+{
+  "ternary_ring_sizes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "zero_winding_cases": 14580,
+  "nonzero_winding_cases": 14940,
+  "longest_checked_pair_steps": 16,
+  "four_color": [
+    {
+      "passages": 3,
+      "sites": 24,
+      "witness": "0132"
+    },
+    {
+      "passages": 4,
+      "sites": 48,
+      "witness": "12302"
+    },
+    {
+      "passages": 5,
+      "sites": 96,
+      "witness": "012032"
+    },
+    {
+      "passages": 6,
+      "sites": 192,
+      "witness": "0120132"
+    },
+    {
+      "passages": 7,
+      "sites": 384,
+      "witness": "01201231"
+    },
+    {
+      "passages": 8,
+      "sites": 768,
+      "witness": "012012032"
+    }
+  ]
+}

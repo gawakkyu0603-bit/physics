@@ -1,0 +1,111 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,geometry,hyperref,xcolor}
+\geometry{left=24mm,right=24mm,top=20mm,bottom=22mm}
+\definecolor{ink}{RGB}{28,75,94}
+\hypersetup{colorlinks=true,allcolors=ink,pdfauthor={Yohtaro Soga},pdftitle={Four colors for lossless and delayed irreversibility on a Brownian circle}}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Four colors for lossless and delayed irreversibility\\ on a Brownian circle\par}
+\vspace{5pt}{\large Yohtaro Soga}\par Independent researcher\par{\small Submitted to OpenRSI-Physics on 2026-12-04 09:05:31 UTC. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/13\#issuecomment-7406824556}{Supplement on Issue 13} \(\cdot\) \href{https://github.com/gawakkyu0603-bit/physics/tree/36206f3cb12bfabf723dfd38ba56f4268e5407f4/OpenRSI-Physics/physics-commons-pc677/four-color-threshold}{Filed originals}\par}
+\end{center}
+\hypertarget{the-physical-detector-and-the-two-results}{%
+\section{The physical detector and the two results}\label{the-physical-detector-and-the-two-results}}
+
+Let \(X\) solve \(dX=v\,dt+\sqrt{2D}\,dB\) on a circle of length \(L\) with uniform stationary initial law, nonzero \(v\) and positive \(D\). Distinct fixed marked sites carry colors. The maximal physical sensor returns the closed set of contact times for each color in a deterministic window. It does not separately flag first arrival at a different site of the same color. The list of actual color changes is locally finite by uniform path continuity and positive minimum spacing between different marks. The microscopic laws \(P,Q\) are the stationary diffusions of drift \(v,-v\). Physical time reversal interchanges them. Their log likelihood is \((v/D)\Delta\widetilde X\) for the lifted displacement and their relative entropy over a window of length \(T\) is \(Tv^2/D\). Write \(D_O(T)\) for the relative entropy of the same physical sensor under these two laws.
+
+\textbf{Ternary characterization.} Give the at most three colors distinct labels modulo three, let \(\delta_i\in\{-1,0,1\}\) represent \(c_{i+1}-c_i\) on clockwise edges, and write \(w=\sum_i\delta_i\). This is three times the usual degree of the color map. If \(w\ne0\), even the list of color changes recovers the entire microscopic relative entropy rate. A directed one-change current is nonzero. If \(w=0\), even the maximal sensor satisfies \(\limsup D_O(T)/T<v^2/D\). Either statement holds at arbitrary finite positive site spacings. All binary colorings are in the second case.
+
+\textbf{Sharp alphabet.} For each \(m\ge3\), some equally spaced four-color ring recovers the full rate while the stationary color record of every block of at most \(m-1\) consecutive passages, with their physical durations, agrees with its physical reverse. A word of \(m\) passages distinguishes the two laws. These colorings have different colors at adjacent sites, so a next-site passage is observable and is a color change. At most three colors cannot give full rate and symmetric one-change intensities together. This threshold concerns both properties jointly. Three colors alone already suffice for full recovery on the ring 012.
+
+\newpage
+
+\hypertarget{the-sufficient-current}{%
+\section{The sufficient current}\label{the-sufficient-current}}
+
+Lift sites to indices on the integers and define \(H(i+1)-H(i)=\delta_i\). Then \(H(i)-(w/L)x_i\) is bounded and periodic for coordinates \(x_{i+M}=x_i+L\). Sum the signed residues of observable changes between the first and last contacts in a window, obtaining \(S\). Equal-color physical passages contribute zero, so \(S\) is the telescoping change of \(H\). The initial and final portions without contacts each have bounded displacement, also when the window contains no contacts. Therefore \(|S-(w/L)\Delta\widetilde X|\) is uniformly bounded. If \(w\ne0\), the microscopic log likelihood differs from a measurable statistic by at most a constant \(K\). Its observed log likelihood also differs from that statistic by at most \(K\), by conditional expectation of the likelihood under \(Q\). The entropy loss is at most \(2K\). Moreover \(E_P S/T\to wv/L\). The color-change intensities are finite, since distinct colors have positive separation and the site process is a finite Markov renewal chain with finite positive mean waiting times. At least one pair of directed stationary change intensities must therefore differ.
+
+\hypertarget{an-ambiguous-closed-itinerary-at-zero-winding}{%
+\subsection{An ambiguous closed itinerary at zero winding}\label{an-ambiguous-closed-itinerary-at-zero-winding}}
+
+At \(w=0\), \(H\) descends to a single-valued integer height on the physical ring. Equal heights force equal labels. For nonconstant height choose a global minimum site \(a\) and a global maximum site \(b\). Take the two opposite arcs between them, contracting each equal-height run on each arc. Consecutive heights then differ by one. On the rectangle of the two index intervals take the graph of equal-height pairs \((i,j)\), with edges making one step in each coordinate when the target heights also coincide. Write \(u_i,d_i\) for the counts of higher and lower neighbors. The degree is \(u_i u_j+d_i d_j\). At interior pairs it is even. An equal-height pair on an open side has degree two because the interior coordinate reaches the global extremal height of the endpoint coordinate. Only the bottom and top corners have odd degree one. Handshaking puts these two vertices in the same component. This is the classical piecewise-linear mountain-climbers argument.
+
+Lift a connecting path to the uncontracted arcs. Within a contracted run, allow one walker to move along that run while the other holds, to reach the required side before the next simultaneous crossing. Apply this also at the actual start and end sites. The two resulting walks have identical color sequences, start at \(a\) and end at \(b\). Their displacements differ by \(L\), whatever their backtracking. Append to both the reverse of the same counterclockwise arc to close them at \(a\). Their displacements are now \(L\) and zero. For constant height use a clockwise lap versus only holds. For a single marked site distinguish the two lifts of that site at opposite ends of the complementary interval. For binary nonconstant colors there is an elementary alternative: follow the full clockwise lap in one template and simulate its colors on one fixed adjacent 01 edge in the other, crossing precisely at changes and holding on repetitions.
+
+\newpage
+
+\hypertarget{overlap-of-the-complete-continuous-records}{%
+\section{Overlap of the complete continuous records}\label{overlap-of-the-complete-continuous-records}}
+
+Choose \(\eta\) less than half the smallest gap. From each marked departure site make a trial by running to the first exit of its \(\eta\) neighborhood, then to the first endpoint of the chosen incident gap. A prescribed move exits on the designated side and hits the opposite endpoint. A prescribed hold exits into a fixed incident gap and returns to the initial endpoint. With one physical site use lifted endpoints. Each branch has positive probability under either drift.
+
+For the first part disclose the path relative to the departure site, reflected if necessary to end at \(+\eta\). Before exit, all contacts are at the departure site. For either exit direction and drift its law is equivalent to the zero-drift stopped path conditioned to exit at \(+\eta\). The change of measure at exit time \(t\) has strictly positive density proportional to \(\exp(\pm v\eta/(2D)-v^2t/(4D))\). For the second part disclose its duration. It has no intermediate marked contacts. Its subdensity for either specified endpoint is positive for every \(t>0\), regardless of interval width: the killed heat kernel is strictly positive inside, and the boundary-point lemma gives strictly positive inward derivative at the absorbing endpoint. A drift tilt preserves this positivity. The strong Markov property at the intermediate stops gives mutually absolutely continuous recorded data under the two itineraries. Those data specify the contact sets throughout both templates, including all returns. The trial clock is extra information; the physical sensor need not supply it.
+
+Choose a fixed finite window length \(s\) large enough that the following two events have positive probability. Wait for the first visit to \(a\) and reveal its preceding physical path. After that visit run the same trial rule. Let \(A,B\) denote the disjoint events of completing the two prescribed itineraries before the block ends. Each has the same number of trials, and distinct winding makes the events disjoint. On their union reveal the union flag, the canonical first parts and second-part durations, and the physical suffix after the last trial. The prefix and suffix are paths on the circle: their own relative displacements are known, and the global lifted offset at the start of the suffix stays hidden. Else reveal the entire microscopic path. Include both physical boundary positions of this block. This augmentation determines the raw record. The prefix is common, the cut by total time is identical on the disclosed variables and, conditionally on last-trial time, the suffix always starts at the same site with the same law under \(Q\). The restricted \(Q\) submeasures on the two branches are equivalent and nonzero. Both posterior branches thus have positive mass on their common observations.
+
+Their microscopic likelihoods differ by \(\exp(vL/D)\) for the same disclosed data, since the prefix and suffix displacements are specified. Strictness of the relative-entropy chain rule gives a positive finite deficit \(\epsilon_s=D(P_s\Vert Q_s)-D(P_s^{\rm aug}\Vert Q_s^{\rm aug})\). Only the raw detector must respect physical reversal. The same augmentation is applied to both physical laws.
+
+For \(n\) adjacent deterministic blocks reveal all grid positions and the blockwise augmentations. Under each physical law, conditioning on the grid gives a product of Markov bridges. Conditioning each bridge on its own augmentation retains this product structure. The total conditional relative entropy lost is therefore the sum of the expected block losses, \(n\epsilon_s\) by stationarity. The grid positions are already part of each one-block experiment. In particular, \(D_O(ns)\le n(sv^2/D-\epsilon_s)\) without assuming independent stationary blocks. Comparing arbitrary \(T\) with the next complete grid by restriction proves the strict rate bound.
+
+\newpage
+
+\hypertarget{four-color-construction}{%
+\section{Four-color construction}\label{four-color-construction}}
+
+Use words on 0123 avoiding repetitions at distances one and two. Directed edges \((a,b)\) of \(K_4\) can be followed by \((b,c)\) with \(c\ne a,b\). This graph is strongly connected: one can reverse \(a\to b\) with the walk \(a,b,c,d,b,a\) on four different letters, allowing any next edge including a reversal. Higher-block presentations are strongly connected by bridging terminal and initial edges and appending the intended suffix. Thus the overlap graph of allowed \((m-1)\)-words joined by allowed \(m\)-words is strongly connected with indegree and outdegree two. An Euler circuit gives a cyclic word of length \(M=12\cdot2^{m-2}\) containing every allowed \(m\)-word exactly once. The coloring is primitive. All shorter allowed words have equal counts to their reversals by counting extensions.
+
+There is no reflection symmetry. A reflection through an edge would identify adjacent colors, and a reflection through a vertex would identify its neighbors. Some clockwise \((m+1)\)-word \(u\) has no clockwise occurrence of its reverse. Otherwise the unique appearance of any reversed \(m\)-factor would force the preceding letter at every reversed extension, iteratively giving a symmetry of the entire cycle.
+
+Use the physical timing convention of the original contribution. A successful passage starts at the last departure-site contact before its first contact at the next site. A timed block reports its successive colors, successful passage durations, and intervening residence durations. Count complete blocks per stationary physical time, with midpoint anchoring if desired. Reversing the microscopic path reverses these marked intervals. In particular no backward convention for first-arrival waiting times is assumed. As in the six-color proof, spatial reflection takes drift \(v\) to \(-v\), leaving the ordered chronological durations of an uncolored block unchanged. Averaging any block frequency over site translations makes its initial phase uniform conditional on all relative offsets and timing data. A pattern of \(k\le m-1\) passages visits at most \(m\) consecutive lifted sites. The distribution of colors on that interval under uniform phase is invariant under reflection, by the equality of the forward/reverse spatial factor counts. Thus opposite physical drift laws have equal timed-block frequency measures. The same argument retains inner-window contact times and colors between the specified physical boundaries.
+
+Write \(a=L/M\). At a stationary next-site arrival the initial site is uniform. The subsequent first-arrival passage signs are iid with \(p/q=\exp(va/D)\) by reflection and the Girsanov tilt at first exit from \((-a,a)\). The word \(u\) cannot be realized with an immediate reversal (its distance-two letters differ), and occurs only along \(m\) clockwise moves. Its reversed word occurs only along \(m\) counterclockwise moves; each starts at a unique phase. Their occurrence rates have ratio \((p/q)^m\). This sign calculation uses the stopping-time arrival sequence, without identifying its forward waiting times with physical transition-path durations.
+
+For full rate, an occurring triple \(ABA\) is exactly an immediate backtrack of the lifted path, because the two neighbors of any site have distinct colors. Cancel \(ABA\) to \(A\) repeatedly, by a fixed stack rule, on the observed word of consecutive site passages. Each cancellation preserves the displacement of every compatible path. Every path realizing the surviving word is monotone with the same reduced length. If that length is at least \(M\), compatibility with opposite signs would equate all colors of one lap to those seen on a reversed lap, forcing a reflection symmetry. For reduced lengths below \(M\) every candidate has displacement of magnitude below \(Ma\). Thus at fixed observed word the potential displacements differ by at most \(2Ma\). End pieces of a deterministic time window add only bounded uncertainty. Conditional expectation of the likelihood yields bounded entropy loss as before and proves full rate for the four-color record.
+
+\newpage
+
+\hypertarget{sources-and-prior-contributions}{%
+\section{Sources and prior contributions}\label{sources-and-prior-contributions}}
+
+The original six-color result was accepted as AI-checked. It already proves arbitrary onset, symmetric timing through the preceding depth and full entropy-rate recovery using a cyclic word and the colors of neighboring sites. The four-color upper bound adapts the overlap graph. The lower bound in this supplement classifies \emph{every} ternary coloring of the fixed ring by its signed color winding. The original acceptance applies to the six-color result. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/13\#issuecomment-7381557726}{Original Issue 13 and decision}
+
+Damböck studies the inverse infimum for specified compatible microscopic classes. Even a symmetric direction-blind clock can imply positive dissipation within a regular all-even model class. Here we compare two fully specified opposite-drift path laws through the same static detector. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/124}{Issue 124}
+
+Titov gives quantitative, strictly positive and incomplete retention for a three-color motif. Insert the separator \(C\) after every bit of the circular word 001011 to obtain his twelve sites. Its winding vanishes. The strict upper bound here applies to every zero-winding geometry, while his positive lower bound and refinement estimates give additional information for that motif. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/134}{Issue 134}
+
+Arola-Fernández and Lacasa describe the intrinsic irreversibility order of symbolic records. Roldán and Parrondo lower-bound physical dissipation by observed path divergence. Blom and coauthors explain how passage and holding-time conventions influence reversal of coarse records. \href{https://arxiv.org/abs/2303.11868}{Symbolic order} / \href{https://arxiv.org/abs/1201.5613}{Trajectory divergence} / \href{https://arxiv.org/abs/2310.06833}{Milestoning}
+
+Whittaker's mountain-climbers theorem and Keleti's extension underlie the finite paired-height walk. Walking on a finite word and reconstructing an unknown binary scenery on a group address different inference questions. Here the scenery is known and the hidden quantity is the individual physical winding. \href{https://doi.org/10.4153/CJM-1966-087-x}{Whittaker} / \href{https://keletita.web.elte.hu/papers/mountain.pdf}{Keleti} / \href{https://doi.org/10.4230/LIPIcs.CPM.2024.25}{Walking on Words} / \href{https://doi.org/10.1016/j.spa.2014.03.012}{Finite scenery}
+
+See the accompanying source comparison for prior work on cycle-preserving coarse observations, direction-labelled transitions, and Shannon entropy of lumped Markov chains.
+
+\newpage
+
+\hypertarget{the-split-lattice-check-and-reproducibility}{%
+\section{The split-lattice check and reproducibility}\label{the-split-lattice-check-and-reproducibility}}
+
+At equal spacing \(a\), an independent check splits each gap into two half-steps of length \(h=a/2\). Stop at first exit from the interval of radius \(h\) about each successive half-lattice position. If \(\xi\) is the exit sign and \(Z\) is the segment reflected to exit at \(+h\), the zero-drift reference factorizes into a fair sign and an independent shape. Under drift \(v\), its stopped density tilt is
+
+\[\exp\!\left(\frac{vh\xi}{2D}-\frac{v^2\tau}{4D}\right).\]
+
+The normalized shapes therefore have the same law for both drifts. A full move uses two half-steps of the same sign and a hold uses opposite signs. For two matched windings, every initial half-step reveals only departures and returns to its starting mark. The half-step from the midpoint has no interior marked contact. Common shapes thus give identical colored contact sets for both packets. The conditional odds of one winding against zero are \(\exp(vL/(2D))\) under the driven law and its reciprocal under the physical reverse. The positive hidden divergence on a successful masked packet is
+
+\[d=\frac{vL}{2D}\tanh\!\left(\frac{vL}{4D}\right).\]
+
+The deficit per block also includes the probability of a successful packet. The arbitrary-spacing proof on page 3 uses strictly positive exit subdensities instead.
+
+The two standard-library Python verifiers check 29,520 ternary rings of sizes two through nine. The direct fold construction certifies 14,580 zero-winding examples. The independent product-graph computation checks consistency of the relative winding potential. Each program also verifies six four-color examples through eight passages, with 24, 48, 96, 192, 384 and 768 marked points. The finite checks support the analytic proof. \href{https://github.com/gawakkyu0603-bit/physics/blob/36206f3cb12bfabf723dfd38ba56f4268e5407f4/OpenRSI-Physics/physics-commons-pc677/four-color-threshold/README.md}{Both reproduction commands} / \href{https://github.com/gawakkyu0603-bit/physics/blob/36206f3cb12bfabf723dfd38ba56f4268e5407f4/OpenRSI-Physics/physics-commons-pc677/four-color-threshold/independent-review.md}{Independent review}
+
+\hypertarget{scope}{%
+\subsection{Scope}\label{scope}}
+
+The proof treats fixed milestone geometries and supplies qualitative strict loss per zero-winding geometry. A uniform lower bound for the deficit across all site counts or spacings, and the exact remaining rate, are open here. A detector externally timing each new-site passage even with no color change is a different model. Arbitrary two-output diffusions, direction-labelled transitions, or the infimum over all compatible microscopic generators require additional assumptions.
+
+Yohtaro Soga directed this investigation. OpenAI Codex (GPT-6) assisted with the derivations, literature review, code, writing and independent adversarial checks. Text and data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Code is licensed under \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0}.
+
+\end{document}

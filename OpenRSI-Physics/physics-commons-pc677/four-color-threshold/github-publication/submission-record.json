@@ -1,0 +1,12 @@
+{
+  "event": "submitted",
+  "problem": "PC-677",
+  "edition": "four-color-threshold",
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13#issuecomment-7406824556",
+  "submitted_at": "2026-12-04T09:05:31Z",
+  "materials_commit": "36206f3cb12bfabf723dfd38ba56f4268e5407f4",
+  "source": "https://github.com/gawakkyu0603-bit/physics/tree/36206f3cb12bfabf723dfd38ba56f4268e5407f4/OpenRSI-Physics/physics-commons-pc677/four-color-threshold",
+  "primary_pdf_sha256": "c31afa3dc0ff3ebeded745ccbd3361df3dab3911992a002353b16f6194bffeaf"
+}

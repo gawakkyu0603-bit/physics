@@ -1,0 +1,45 @@
+{
+  "all_ternary_words": 29520,
+  "by_number_of_sites": {
+    "2": {
+      "fold": 9
+    },
+    "3": {
+      "fold": 21,
+      "winding": 6
+    },
+    "4": {
+      "fold": 57,
+      "winding": 24
+    },
+    "5": {
+      "fold": 153,
+      "winding": 90
+    },
+    "6": {
+      "fold": 423,
+      "winding": 306
+    },
+    "7": {
+      "fold": 1179,
+      "winding": 1008
+    },
+    "8": {
+      "fold": 3321,
+      "winding": 3240
+    },
+    "9": {
+      "fold": 9417,
+      "winding": 10266
+    }
+  },
+  "four_letter_cycle_sizes": {
+    "3": 24,
+    "4": 48,
+    "5": 96,
+    "6": 192,
+    "7": 384,
+    "8": 768
+  },
+  "binary_choice_KL_nats_for_three_sites_at_halfstep_odds_2": 1.617343421306539
+}
