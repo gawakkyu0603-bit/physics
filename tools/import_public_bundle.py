@@ -62,6 +62,15 @@ def convert_pdf_figure(raw, identifier, caption):
     svg.insert(0, title)
     return ET.tostring(svg, encoding="utf-8") + b"\n"
 
+def insert_catalog_paper(papers, paper):
+    """Keep an existing research series together without reordering other entries."""
+    series = paper.get("series")
+    positions = [i for i, p in enumerate(papers)
+                 if series and p.get("series") == series]
+    if not positions:
+        positions = [i for i, p in enumerate(papers) if p.get("field") == paper.get("field")]
+    papers.insert(positions[-1] + 1 if positions else len(papers), paper)
+
 def load(root, manifest):
     spec = json.loads(manifest.read_text(encoding="utf-8"))
     archive = target(root, spec["archive"])
@@ -132,7 +141,7 @@ def load(root, manifest):
         paper = spec["activate_paper"]
         if not all(str(paper.get(k)) == str(v) for k, v in spec["paper"].items()):
             raise ValueError("Activation does not match the approved paper")
-        catalog["papers"].append(paper)
+        insert_catalog_paper(catalog["papers"], paper)
     else:
         if len(matches) != 1:
             raise ValueError("Expected one matching paper")
