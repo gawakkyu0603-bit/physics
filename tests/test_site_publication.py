@@ -21,6 +21,7 @@ TOOLS = REPOSITORY / "tools"
 sys.path.insert(0, str(TOOLS))
 
 from site_catalog import load_catalog  # noqa: E402
+from import_public_bundle import insert_catalog_paper  # noqa: E402
 import submit_indexnow  # noqa: E402
 from verify_site import verify_site  # noqa: E402
 
@@ -150,6 +151,24 @@ class PublicationRegressionTests(unittest.TestCase):
         report = verify_site(self.fixture.root)
         self.assertEqual(report["error_count"], 0, json.dumps(report["errors"], indent=2))
         return report
+
+    def test_new_series_paper_keeps_other_research_group_unchanged(self):
+        papers = [
+            {"field": "gravity", "slug": "one", "series": "linked", "series_order": 1},
+            {"field": "gravity", "slug": "two", "series": "linked", "series_order": 2},
+            {"field": "independent", "slug": "other-a"},
+            {"field": "independent", "slug": "other-b"},
+        ]
+        original = deepcopy(papers)
+        added = {"field": "gravity", "slug": "three", "series": "linked", "series_order": 3}
+        insert_catalog_paper(papers, added)
+        self.assertEqual(papers, original[:2] + [added] + original[2:])
+        insert_catalog_paper(papers, {"field": "gravity", "slug": "standalone"})
+        self.assertEqual([p["slug"] for p in papers],
+                         ["one", "two", "three", "standalone", "other-a", "other-b"])
+        insert_catalog_paper(papers, {"field": "new-field", "slug": "new"})
+        self.assertEqual(papers[-1]["slug"], "new")
+        self.assertEqual(papers[-3:-1], original[2:])
 
     def test_single_paper_without_supplement_or_optional_research_metadata(self):
         self.fixture.paper()
