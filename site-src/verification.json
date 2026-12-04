@@ -2,8 +2,8 @@
   "checks": {
     "html_pages": 124,
     "article_pages": 90,
-    "local_links": 4031,
-    "paper_source_links": 200,
+    "local_links": 4072,
+    "paper_source_links": 206,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -19,6 +19,8 @@
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
       "downloads/pc268-regularized.zip": "2d35fb1e32df6d3d206dbdcb26e0bb884d3cfb27c74eae66d250a03a12b21795",
+      "downloads/pc268-correlated.pdf": "dee5bb86cd44bbc43a44f173d8382832a9b24b72649b074a8ae999c6471fb039",
+      "downloads/pc268-correlated.zip": "784139183444bbbd6216a49a16353b083a8cf62bca992ab343e2cb3de453a4d0",
       "downloads/pc268-upper.pdf": "e37db9262da540aee0745c10149cccf3f8cae568d07b36243fc6a54265d92ccb",
       "downloads/pc268-upper.zip": "d629712382f065d239ef569ae4e4bae69640fc77da46060f8d5d5322ca0ea18c",
       "downloads/pc273.pdf": "9f257e7f980e0633056510115094fc7905457bd58e7c1315ad0015659a567068",
@@ -151,6 +153,22 @@
       },
       "openrsi-physics/pc268/v1/regularized-archive": {
         "path": "downloads/pc268-regularized.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc268/v1/correlated": {
+        "path": "downloads/pc268-correlated.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc268/v1/correlated-archive": {
+        "path": "downloads/pc268-correlated.zip",
         "identity": "verified",
         "methods": [
           "sha256",

@@ -364,7 +364,8 @@
       "scope": {
         "en": [
           "The result concerns the minimum of the single-copy relative entropy over all two-qubit states at a given negativity. It also gives a stronger bound for some states from their partial-transpose eigenvector.",
-          "The supplement identifies the single-pair minimizers after regularization and the states that reach the minimum after one unrestricted measurement. For finitely many correlated pairs with interior marginal negativities, it also characterizes equality in the unregularized bound."
+          "The supplement identifies the single-pair minimizers after regularization and the states that reach the minimum after one unrestricted measurement. For finitely many correlated pairs with interior marginal negativities, it also characterizes equality in the unregularized bound.",
+          "For correlated pairs with interior marginal negativities, measurements on two copies decide equality of the regularized Rains and PPT relative entropies with the marginal bound. The supplement gives a state for which measurements on one copy miss a strict increase."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc268/github-publication",
@@ -409,10 +410,25 @@
           "path": "downloads/pc268-regularized.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc268/regularized-negativity/github-publication/PC-268-regularized-reproducibility.zip",
           "sha256": "2d35fb1e32df6d3d206dbdcb26e0bb884d3cfb27c74eae66d250a03a12b21795"
+        },
+        {
+          "id": "correlated",
+          "label": "Correlated-pair equality supplement",
+          "path": "downloads/pc268-correlated.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/correlated-pairs/github-publication/paper/main.pdf",
+          "sha256": "dee5bb86cd44bbc43a44f173d8382832a9b24b72649b074a8ae999c6471fb039",
+          "page_count": 7
+        },
+        {
+          "id": "correlated-archive",
+          "label": "Correlated-pair reproducibility archive",
+          "path": "downloads/pc268-correlated.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc268/correlated-pairs/github-publication/PC-268-correlated-reproducibility.zip",
+          "sha256": "784139183444bbbd6216a49a16353b083a8cf62bca992ab343e2cb3de453a4d0"
         }
       ],
       "hero_figure": "pc268-negativity-bounds",
-      "downloads_intro": "OpenRSI-Physics accepted this lower-bound result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision. The regularized and measured results were submitted separately as a supplement to Issue #4."
+      "downloads_intro": "OpenRSI-Physics accepted this lower-bound result with the status AI-checked. The organizers will list it with contributor credit. The submission record links to the organizers’ decision. The regularized and measured results were submitted separately as a supplement to Issue #4. A further supplement on correlated pairs was submitted separately to Issue #4."
     },
     {
       "field": "openrsi-physics",
