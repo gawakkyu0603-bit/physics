@@ -161,6 +161,33 @@
     "tables": 2,
     "h2_sections": 10
   },
+  "en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html": {
+    "source_text_characters_including_tex": 16608,
+    "source_words_including_tex": 2394,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 4,
+    "h2_sections": 14
+  },
+  "en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html": {
+    "source_text_characters_including_tex": 21411,
+    "source_words_including_tex": 2752,
+    "math_expressions": 14,
+    "display_equations": 14,
+    "figures": 5,
+    "tables": 5,
+    "h2_sections": 14
+  },
+  "en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html": {
+    "source_text_characters_including_tex": 25311,
+    "source_words_including_tex": 3082,
+    "math_expressions": 13,
+    "display_equations": 13,
+    "figures": 5,
+    "tables": 4,
+    "h2_sections": 14
+  },
   "en/openrsi-physics/pc268/general.html": {
     "source_text_characters_including_tex": 11753,
     "source_words_including_tex": 1841,

@@ -1,0 +1,83 @@
+OSTQD_TYPEIII_COMB Lean 4.36.0 Verification Log (Round 4 External Revision)
+Toolchain: leanprover/lean4:v4.36.0
+Mathlib4:  v4.36.0 (fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+Audited Public Declarations: 66 / 66 (0 unaudited, 0 sorry/admit/axiom/unsafe/implemented_by/native_decide)
+Code/Linter Warnings: 0 (only Mathlib4 v4.36.0 optional `module`-system import advisories)
+
+>>> Building OSTQD_TYPEIII_COMB...
+[6375/6537] Replayed OSTQD_TYPEIII_COMB.ModularCPLTradeoff
+[6377/6537] Replayed OSTQD_TYPEIII_COMB.MultiStepCombHierarchy
+[6379/6537] Replayed OSTQD_TYPEIII_COMB.CovariantRieszMatrix
+[6574/6580] Replayed OSTQD_TYPEIII_COMB.GFFCombClosedForm
+[6576/6580] Built OSTQD_TYPEIII_COMB.InfiniteDimSpectralObstruction (26s)
+[6578/6580] Built OSTQD_TYPEIII_COMB (2.3s)
+Build completed successfully (6580 jobs).
+>>> Running AxiomCheck...
+'OSTQD_TYPEIII_COMB.sharpened_gns_gentle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.sharpened_gns_gentle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gns_gentle_monotone_le_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gns_gentle_above_three_quarters_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.optimal_gns_gentle_two_by_two_trace_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.optimal_gns_gentle_le_sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.optimal_gns_gentle_lt_sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.optimal_gns_gentle_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.approx_state_norm_subunit_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.approx_state_norm_subunit_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.approx_state_invertible_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.approx_state_invertible_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.logisticWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.logisticWeight_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.one_sub_logisticWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.logisticWeight_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.shiftMap0_injective' depends on axioms: [propext, Quot.sound]
+'OSTQD_TYPEIII_COMB.shiftMap0_ge_k' depends on axioms: [propext, Quot.sound]
+'OSTQD_TYPEIII_COMB.shiftMap0_ge_add_k' depends on axioms: [propext, Quot.sound]
+'OSTQD_TYPEIII_COMB.properly_infinite_shift_forward_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.properly_infinite_shift_backward_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.one_sub_logisticWeight_eq_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.properly_infinite_shift_forward_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.properly_infinite_shift_backward_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.diffuse_masa_diffeomorphism_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.exists_prob_le_inv_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.modular_cpl_uniform_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.modular_cpl_tradeoff_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.stationary_repeatable_trace_centralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.trace_centralizer_imp_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.stationary_repeatable_pvm_commutes_with_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.U_delay3_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.U_delay3_step1_effects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.U_delay3_step2_identically_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.U_delay3_step3_deterministic_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.telescoping_sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.kstep_fresh_obstruction_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.kstep_memory_conditioned_comb_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.traceless_two_by_two_sq_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.radialMatrix_two_by_two_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.radialMatrix_unitary_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.offdiag_sq_block_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.riesz_sylvester_anticommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.riesz_bfg_deviation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.riesz_faddeev_popov_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.born_huang_antipodal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.born_huang_numerator_nonneg_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.born_huang_weighted_sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.born_huang_antipodal_inv_gap_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.born_huang_multilevel_rate_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gffD1_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_branch_probs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_avg_Dpm_ge_D1_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_avg_Dpm_gt_D1_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_markov_exact_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_eigenvalue_sum_kms_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_minority_branch_ge_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_minority_branch_strict_enhancement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_pure_kms_backaction_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_minority_dominates_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_floor_phase_boundary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.gff_floor_constrained_exact_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.clifford8_gamma4_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.clifford8_gamma4_sq_one' depends on axioms: [propext]
+'OSTQD_TYPEIII_COMB.clifford8_bethe_salpeter_ladder_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_TYPEIII_COMB.clifford8_yukawa_nonconserved_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> LEAN_BUILD_SUCCESS
+>>> Forbidden-token audit (sorry|admit|axiom|unsafe|implemented_by|native_decide): 0 matches

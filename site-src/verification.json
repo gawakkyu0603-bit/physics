@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 124,
-    "article_pages": 90,
-    "local_links": 4072,
-    "paper_source_links": 206,
+    "html_pages": 128,
+    "article_pages": 93,
+    "local_links": 4264,
+    "paper_source_links": 210,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -15,6 +15,7 @@
       "downloads/ostqd-matrix-gauss.pdf": "496160284061556837862b28db02773ab58ebc755bd58dd432ef438a932268f5",
       "downloads/ostqd-matrix-qrf-rs.pdf": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9",
       "downloads/ostqd-susy-matrix-rcpl.pdf": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
+      "downloads/ostqd-typeiii-comb-sym-bath.pdf": "b547db27c1070d037f7c5a823d43eb7dd236b239e852ff46c3daaf11dd74b335",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
@@ -121,6 +122,14 @@
       },
       "quantum-gravity/ostqd-susy-matrix-rcpl/v1/main": {
         "path": "downloads/ostqd-susy-matrix-rcpl.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-typeiii-comb-sym-bath/v1/main": {
+        "path": "downloads/ostqd-typeiii-comb-sym-bath.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
@@ -634,6 +643,7 @@
       "quantum-gravity/ostqd-matrix-gauss": "1",
       "quantum-gravity/ostqd-matrix-qrf-rs": "1",
       "quantum-gravity/ostqd-susy-matrix-rcpl": "1",
+      "quantum-gravity/ostqd-typeiii-comb-sym-bath": "1",
       "openrsi-physics/pc268": "1",
       "openrsi-physics/pc268-upper": "1",
       "openrsi-physics/pc273": "1",
@@ -660,8 +670,8 @@
       "openrsi-physics/problem-63-arboreal-gas": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 126,
-    "sitemap_urls": 124
+    "hreflang_links": 130,
+    "sitemap_urls": 128
   },
   "error_count": 0,
   "errors": []

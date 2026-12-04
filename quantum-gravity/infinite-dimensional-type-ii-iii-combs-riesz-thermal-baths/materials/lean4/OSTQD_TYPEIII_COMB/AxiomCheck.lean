@@ -1,0 +1,87 @@
+import OSTQD_TYPEIII_COMB
+
+/-!
+# OSTQD_TYPEIII_COMB.AxiomCheck
+
+Exhaustive `#print axioms` audit for EVERY public theorem and lemma across all 5 modules
+of `OSTQD_TYPEIII_COMB` (66 public theorems/lemmas; 0 unaudited public declarations).
+Every declaration MUST depend strictly on `[propext, Classical.choice, Quot.sound]`.
+-/
+
+open OSTQD_TYPEIII_COMB
+
+-- 1. InfiniteDimSpectralObstruction.lean (25 declarations)
+#print axioms OSTQD_TYPEIII_COMB.sharpened_gns_gentle_bound
+#print axioms OSTQD_TYPEIII_COMB.sharpened_gns_gentle_strict
+#print axioms OSTQD_TYPEIII_COMB.gns_gentle_monotone_le_three_quarters
+#print axioms OSTQD_TYPEIII_COMB.gns_gentle_above_three_quarters_ge_two
+#print axioms OSTQD_TYPEIII_COMB.optimal_gns_gentle_two_by_two_trace_norm
+#print axioms OSTQD_TYPEIII_COMB.optimal_gns_gentle_le_sharpened
+#print axioms OSTQD_TYPEIII_COMB.optimal_gns_gentle_lt_sharpened
+#print axioms OSTQD_TYPEIII_COMB.optimal_gns_gentle_max_bound
+#print axioms OSTQD_TYPEIII_COMB.approx_state_norm_subunit_backward
+#print axioms OSTQD_TYPEIII_COMB.approx_state_norm_subunit_additive
+#print axioms OSTQD_TYPEIII_COMB.approx_state_invertible_backward
+#print axioms OSTQD_TYPEIII_COMB.approx_state_invertible_additive
+#print axioms OSTQD_TYPEIII_COMB.logisticWeight_pos
+#print axioms OSTQD_TYPEIII_COMB.logisticWeight_lt_one
+#print axioms OSTQD_TYPEIII_COMB.one_sub_logisticWeight
+#print axioms OSTQD_TYPEIII_COMB.logisticWeight_neg
+#print axioms OSTQD_TYPEIII_COMB.shiftMap0_injective
+#print axioms OSTQD_TYPEIII_COMB.shiftMap0_ge_k
+#print axioms OSTQD_TYPEIII_COMB.shiftMap0_ge_add_k
+#print axioms OSTQD_TYPEIII_COMB.properly_infinite_shift_forward_bound
+#print axioms OSTQD_TYPEIII_COMB.properly_infinite_shift_backward_bound
+#print axioms OSTQD_TYPEIII_COMB.one_sub_logisticWeight_eq_inv
+#print axioms OSTQD_TYPEIII_COMB.properly_infinite_shift_forward_exact
+#print axioms OSTQD_TYPEIII_COMB.properly_infinite_shift_backward_exact
+#print axioms OSTQD_TYPEIII_COMB.diffuse_masa_diffeomorphism_bounds
+
+-- 2. ModularCPLTradeoff.lean (6 declarations)
+#print axioms OSTQD_TYPEIII_COMB.exists_prob_le_inv_M
+#print axioms OSTQD_TYPEIII_COMB.modular_cpl_uniform_tradeoff
+#print axioms OSTQD_TYPEIII_COMB.modular_cpl_tradeoff_saturated
+#print axioms OSTQD_TYPEIII_COMB.stationary_repeatable_trace_centralizer
+#print axioms OSTQD_TYPEIII_COMB.trace_centralizer_imp_commute
+#print axioms OSTQD_TYPEIII_COMB.stationary_repeatable_pvm_commutes_with_state
+
+-- 3. MultiStepCombHierarchy.lean (7 declarations)
+#print axioms OSTQD_TYPEIII_COMB.U_delay3_unitary
+#print axioms OSTQD_TYPEIII_COMB.U_delay3_step1_effects
+#print axioms OSTQD_TYPEIII_COMB.U_delay3_step2_identically_fresh
+#print axioms OSTQD_TYPEIII_COMB.U_delay3_step3_deterministic_flip
+#print axioms OSTQD_TYPEIII_COMB.telescoping_sum_identity
+#print axioms OSTQD_TYPEIII_COMB.kstep_fresh_obstruction_monotone
+#print axioms OSTQD_TYPEIII_COMB.kstep_memory_conditioned_comb_obstruction
+
+-- 4. CovariantRieszMatrix.lean (12 declarations)
+#print axioms OSTQD_TYPEIII_COMB.traceless_two_by_two_sq_scalar
+#print axioms OSTQD_TYPEIII_COMB.radialMatrix_two_by_two_scalar
+#print axioms OSTQD_TYPEIII_COMB.radialMatrix_unitary_covariant
+#print axioms OSTQD_TYPEIII_COMB.offdiag_sq_block_expansion
+#print axioms OSTQD_TYPEIII_COMB.riesz_sylvester_anticommutator
+#print axioms OSTQD_TYPEIII_COMB.riesz_bfg_deviation_exact
+#print axioms OSTQD_TYPEIII_COMB.riesz_faddeev_popov_commutator
+#print axioms OSTQD_TYPEIII_COMB.born_huang_antipodal_counterexample
+#print axioms OSTQD_TYPEIII_COMB.born_huang_numerator_nonneg_decomp
+#print axioms OSTQD_TYPEIII_COMB.born_huang_weighted_sum_identity
+#print axioms OSTQD_TYPEIII_COMB.born_huang_antipodal_inv_gap_divergence
+#print axioms OSTQD_TYPEIII_COMB.born_huang_multilevel_rate_mismatch
+
+-- 5. GFFCombClosedForm.lean (16 declarations)
+#print axioms OSTQD_TYPEIII_COMB.gffD1_bounds
+#print axioms OSTQD_TYPEIII_COMB.gff_branch_probs
+#print axioms OSTQD_TYPEIII_COMB.gff_avg_Dpm_ge_D1_sq
+#print axioms OSTQD_TYPEIII_COMB.gff_avg_Dpm_gt_D1_sq
+#print axioms OSTQD_TYPEIII_COMB.gff_markov_exact_reduction
+#print axioms OSTQD_TYPEIII_COMB.gff_eigenvalue_sum_kms_shift
+#print axioms OSTQD_TYPEIII_COMB.gff_minority_branch_ge_fresh
+#print axioms OSTQD_TYPEIII_COMB.gff_minority_branch_strict_enhancement
+#print axioms OSTQD_TYPEIII_COMB.gff_pure_kms_backaction_boost
+#print axioms OSTQD_TYPEIII_COMB.gff_minority_dominates_majority
+#print axioms OSTQD_TYPEIII_COMB.gff_floor_phase_boundary_exact
+#print axioms OSTQD_TYPEIII_COMB.gff_floor_constrained_exact_optimum
+#print axioms OSTQD_TYPEIII_COMB.clifford8_gamma4_signs
+#print axioms OSTQD_TYPEIII_COMB.clifford8_gamma4_sq_one
+#print axioms OSTQD_TYPEIII_COMB.clifford8_bethe_salpeter_ladder_zero
+#print axioms OSTQD_TYPEIII_COMB.clifford8_yukawa_nonconserved_commutator

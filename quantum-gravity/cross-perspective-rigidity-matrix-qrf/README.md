@@ -26,5 +26,6 @@ The fifth OSTQD study classifies exactly repeatable instruments and bounds every
 - Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)
 - Paper 5: Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks (this study)
 - Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)
+- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)
 
 The standard CP-instrument and Born-probability assumptions, immediate-reapplication idealization, and finite model boundaries remain essential. Single-trial actualization and a gravitational continuum mechanism are open.

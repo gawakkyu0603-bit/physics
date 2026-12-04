@@ -351,6 +351,60 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-typeiii-comb-sym-bath",
+      "field": "quantum-gravity",
+      "archive_slug": "infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths",
+      "title": "Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-04",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 7,
+      "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials",
+      "content_prefix": "ostqd-typeiii-comb-sym-bath-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–Type II/III / Combs / Thermal Baths",
+      "summary": {
+        "en": "The seventh OSTQD study extends relative cross-perspective consistency to arbitrary von Neumann algebras, separates modular topologies and delayed memory, develops covariant radial Riesz splitting and geometric gap criteria, and compares planar thermal-bath realizations of an exact Gaussian two-step comb with probability floors."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore rare outcomes, different notions of equilibrium, delayed records, matrix geometry and thermal memory."
+        },
+        "student": {
+          "en": "Work through predual bounds, modular drift, delay lines, spectral projectors and Gaussian bath calculations."
+        },
+        "expert": {
+          "en": "Examine sharp constants, factor counterexamples, operator-norm topology, gauge-slice and relative-rate criteria, and 2PI/CCR assumptions."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover five theorems, Proposition 1, Corollary 1 and both appendix controls. They distinguish trace-free operator bounds, basis-dependent memory witnesses, the ordered radial slice, exact Gaussian comb formulas and the conditional bath-algebra classification.",
+          "The planar bath is an unprojected effective closure; the BFSS Dirac-mass reduction is not full interacting thermal BFSS. Neither a causal horizon, full singlet thermal dynamics, continuum spectral absolute continuity from finite-grid data, nor single-trial actualization is established."
+        ]
+      },
+      "hero_figure": "ostqd-typeiii-comb-sym-bath-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-typeiii-comb-sym-bath.pdf",
+          "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf",
+          "sha256": "b547db27c1070d037f7c5a823d43eb7dd236b239e852ff46c3daaf11dd74b335",
+          "page_count": 40
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",
