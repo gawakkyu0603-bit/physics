@@ -8,7 +8,7 @@ Yohtaro Soga · December 4, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript (PDF)](paper/main.pdf) | 40 pages, 102 cited references in the supplied build. |
+| [Manuscript (PDF)](paper/main.pdf) | 39 pages, 103 cited references in the published PDF. |
 | [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original text, four vector PDF figures, and portable build script. |
 | [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 66 audited declarations across five substantive modules in the supplied Lean 4.36.0 record. |
 | [Numerical code](scripts/verify_typeIII_comb_sym_bath.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Recorded results](docs/numerical_verification.json) | N1–N5; 10,108 scientific numeric fields, plus two metadata fields. |

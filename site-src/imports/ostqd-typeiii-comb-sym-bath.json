@@ -1,16 +1,12 @@
 {
   "archive": "paper7_typeIII_comb_sym_bath.zip",
-  "archive_sha256": "20df8a5f4e79072e1ae5e7bc3ac093f96420268e8a7f6ebd6a0aed5e5a199c6a",
+  "archive_sha256": "39f4bf1f24080865f56ea4ab06e5ef355d4d345b176b2208ceee954b11b8294d",
   "source_prefix": "paper7_typeIII_comb_sym_bath/",
   "destination": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials",
   "files": [
     {
       "sha256": "c0f001e1e31f4eb94a8d59b6dca1058f3e409d6ddcbcfc02c549611725b554ed",
       "path": "PRIOR_ART.md"
-    },
-    {
-      "sha256": "95307881fe5374c0db15e923da120fe96a44aaf503525a8d5352855a79c28ff9",
-      "path": "REVISION_RESPONSE.md"
     },
     {
       "sha256": "4a8bdee019af29688d2974d56e1dc808d2cfc73faab7ac41296cb52bfcd77479",
@@ -69,7 +65,7 @@
       "path": "lean4/OSTQD_TYPEIII_COMB/MultiStepCombHierarchy.lean"
     },
     {
-      "sha256": "a8a0bacee75f309911f124969d3fc68d084f7847a50d4a59f576435d141d6622",
+      "sha256": "a1db25fc73dc19e0fbb6b90a14daa789c7ff9fd1b6318e4dbbad497476201405",
       "path": "paper/main.pdf"
     },
     {
@@ -109,9 +105,7 @@
       "path": "scripts/verify_typeIII_comb_sym_bath.py"
     }
   ],
-  "exclude": [
-    "REVISION_RESPONSE.md"
-  ],
+  "exclude": [],
   "editorial_replacements": [],
   "paper": {
     "field": "quantum-gravity",
@@ -123,12 +117,13 @@
     "label": "Paper",
     "path": "downloads/ostqd-typeiii-comb-sym-bath.pdf",
     "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf",
-    "sha256": "a8a0bacee75f309911f124969d3fc68d084f7847a50d4a59f576435d141d6622",
-    "page_count": 40
+    "sha256": "a1db25fc73dc19e0fbb6b90a14daa789c7ff9fd1b6318e4dbbad497476201405",
+    "page_count": 39
   },
   "replace_pdf_only": true,
   "archive_only_sha256": {
-    "VERIFICATION.md": "ebdf236812e6b9e658d695a4fb7c59004960020c3e7b8ad9ee4e0d6f71894cf1",
-    "paper/references.bib": "821bcc1c77a7cc93379c82075f70b38c3d56cd85cf1b249ee70c74e3bb250111"
+    "VERIFICATION.md": "1bb289d7c6d23e6e72364e221f390f36efe8035cd7995cbc3e1368df70b5c89a",
+    "paper/main.tex": "66f8fac7e674c0dee950899cd15402d48ef6d3bd2b103ae38e2148bf94fb01ab",
+    "paper/references.bib": "4f33d934dfef9c0c2e75a705fb92ae51afbb93a9185542f36b8e6bfb4dfab62f"
   }
 }
