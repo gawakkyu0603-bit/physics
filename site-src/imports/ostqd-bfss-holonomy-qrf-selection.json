@@ -1,0 +1,282 @@
+{
+  "archive": "paper8_bfss_holonomy_qrf_selection.zip",
+  "archive_sha256": "ba029b759ce34d584e4180c1bd583fa424826c4993735deff10ba1820aaaa7cb",
+  "source_prefix": "",
+  "destination": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials",
+  "files": [
+    {
+      "path": "EXTERNAL_REVIEW_RESPONSE.md",
+      "sha256": "795c9b9e249e6933327679d625ca582724ac7a59c769e6031cbcdb60bb34e28b"
+    },
+    {
+      "path": "PRIOR_ART.md",
+      "sha256": "c55e58b8fc16a2e3f18c167a365e4579ad4b94db127fe3bcacaaffaf69bab38d"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "33bce1c8529c5377994bddd0feb03af049c25fffbdcfc0d946dcfe2a5340b396"
+    },
+    {
+      "path": "docs/numerical_verification.json",
+      "sha256": "e1914836624363ca2ef1e69187de2ed2f74f55ccd0fdf59becb3c1eb666f1a28"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF.lean",
+      "sha256": "96d3e7d5b999c8f07dc646d05e84a8212b0e61ad3423c31fe7961e8c1afbe194"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/AxiomCheck.lean",
+      "sha256": "d2afa7ccff9693efc97d5a84ee89fb9d6dfd8802c307878992734722557b34b5"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/HolonomyPolyakov2PIAndValley.lean",
+      "sha256": "693bd87454c2b2aac9f0aef1480974e1f54442220f72010b1365fa84950f4b73"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/IKKTObstructionAndCollapseExclusion.lean",
+      "sha256": "88a0e72b5711fdd934659299aa719b00bf1341cc2d283457a58fd21d0fc90d5d"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/MultiProbeCPLRigidity.lean",
+      "sha256": "40282182befbcec7603339253cbb8420062f7f68eb797ea2ab2c2cb167c2df4f"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/NonAbelianIntertwinerNoGo.lean",
+      "sha256": "21af0d420510c2b55d4bd72d9a08e789a5f787e891cdf03d827368c68b173916"
+    },
+    {
+      "path": "lean4/OSTQD_BFSS_HOLONOMY_QRF/Spin9CliffordBetheSalpeter.lean",
+      "sha256": "54b4fca3a18efea33ef53a2ae0af16b19435b74a8e2b9e262af8f474ca335049"
+    },
+    {
+      "path": "lean4/README.md",
+      "sha256": "e36dfc4da56f34aaef150f28d034cef4a8649000e8b38b64e1b60fa57fb8e3a6"
+    },
+    {
+      "path": "lean4/VERIFICATION_LOG.txt",
+      "sha256": "9baf9eec4e5b48379d82fd1de7bad16098fb3bc1168fe5ab643cc9386705feb8"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "690e7998e95c4ab1525bd9344a3d7d7821eb730ae9630b53081fc1c2a2c5567a"
+    },
+    {
+      "path": "lean4/lakefile.toml",
+      "sha256": "de5a7d70398c9ba8bdc8a6173f4cf10d6e4d1c457fdd9997f045fc0783b034ff"
+    },
+    {
+      "path": "lean4/lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "paper/figures/fig1_multiprobe_infall_merger.pdf",
+      "sha256": "18a4ebb028a373b41b9ac1e2459ba514b240e0592a7545eb447b864a47c8947e"
+    },
+    {
+      "path": "paper/figures/fig2_holonomy_evaporation_d9bs.pdf",
+      "sha256": "bffeeb074c261ebc5168407ffe0d43dbd19b1a208431baf6c9615de7b59799fc"
+    },
+    {
+      "path": "paper/figures/fig3_valley_bmn_spinodal.pdf",
+      "sha256": "3363f6817827217bccf15fc0953a4f1ed13cb2c81608479a36f2a05f3165dca9"
+    },
+    {
+      "path": "paper/figures/fig4_ikkt_bochner_nogo.pdf",
+      "sha256": "ea865562e165e0411068743778e250dc965a8ec6332f5688e075463865834b16"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "33bc1f81aef7468845153cfa75ddcaf185a5bebf21cd10f6976e2fab4f3c77b3"
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "3276ba01e188ca574fbeb8dc38614487ff2a2d4ae476f36a3e4c5b4c9dadbb5d"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "d49f3ca9632e7123a64c925a7360ad9f98af1eb9c2f31f5998ab87d72674142a"
+    },
+    {
+      "path": "python/mod1_multiprobe_qrf_clock.py",
+      "sha256": "843b98a707af833774a3d5ab6dfd39f9b146b2f319cb188c5b57c87ccd1c5276"
+    },
+    {
+      "path": "python/mod2_holonomy_d9_bs_2pi.py",
+      "sha256": "22d7631a3c5864b8e7853545cb669cab69cb0044a49570a5d4be8e99ab16f6e2"
+    },
+    {
+      "path": "python/mod3_valley_susy_bmn_evap.py",
+      "sha256": "075131c784a77ad22193b014cf1a436a37806a822931a22c1301b18f608ce513"
+    },
+    {
+      "path": "python/mod4_ikkt_os_and_sk_nogo.py",
+      "sha256": "770326cdb3476e5efc0fef035dcbc4361013644b7e21e99d790a91474b310da8"
+    },
+    {
+      "path": "python/paper8_results.json",
+      "sha256": "e1914836624363ca2ef1e69187de2ed2f74f55ccd0fdf59becb3c1eb666f1a28"
+    },
+    {
+      "path": "python/run_all_paper8.py",
+      "sha256": "fcd0e50a3c8b0d99db3a57fdc46671b732c549d75fefd3cb7f5dbc94bcbe5b37"
+    },
+    {
+      "path": "scripts/build_pdf.sh",
+      "sha256": "09d30b73a368d222e649ae89f83289a86ca4a63f421cd0d1a93cedf81cd6d757"
+    },
+    {
+      "path": "scripts/generate_figures.py",
+      "sha256": "fa09049283fbbe113bdd7c897d7adecd5550707f143729a75a49d2438e4011a1"
+    },
+    {
+      "path": "scripts/requirements-lock.txt",
+      "sha256": "06a930d964408a26c0053d5051aec33aa19cdf7ed2551f587186aeddb5cf71fe"
+    }
+  ],
+  "exclude": [
+    "EXTERNAL_REVIEW_RESPONSE.md"
+  ],
+  "editorial_replacements": [],
+  "paper": {
+    "field": "quantum-gravity",
+    "slug": "ostqd-bfss-holonomy-qrf-selection",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-bfss-holonomy-qrf-selection",
+    "field": "quantum-gravity",
+    "archive_slug": "multi-probe-qrf-holonomy-bfss-selection",
+    "title": "Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics",
+    "author": "Yohtaro Soga",
+    "date": "2026-12-05",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 8,
+    "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials",
+    "content_prefix": "ostqd-bfss-holonomy-qrf-selection-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "OSTQD–BFSS / Holonomy / Multi-Probe QRF",
+    "summary": {
+      "en": "The eighth OSTQD study derives multi-probe readout rigidity and collective singlet tomography, analyzes decoupled relational clocks, and tests holonomy-projected effective matrix baths, Spin(9) ladders and supersymmetric valley constraints. It delimits obstructions to naive zero-dimensional reconstruction and selected collapse subclasses."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Explore why extra observers constrain shared records, what confinement changes, and where reconstruction and collapse claims stop."
+      },
+      "student": {
+        "en": "Derive the broadcast Hessian, singlet tomography, clock traces, GWW occupations, Clifford contractions and conditional constraints."
+      },
+      "expert": {
+        "en": "Inspect theorem hypotheses, full-band and low-frequency distinctions, Ward diagnostics, BMN folds, reflection tests and the formal boundary."
+      }
+    },
+    "scope": {
+      "en": [
+        "The guides cover Theorems 1–6, Corollary 1, Propositions 1–4, the numerical modules and the twelve-question synthesis, with Appendix A's operational definitions and Appendix B's formal inventory.",
+        "Broadcasting and far-probe clock decoupling are hypotheses; the holonomy, damping and rank-sector inputs are effective models. The fixed-width confined full-band factor type, full singlet interacting thermal BFSS, Lorentzian and fermionic IKKT reconstructions, and single-trial actualization remain open."
+      ]
+    },
+    "hero_figure": "ostqd-bfss-holonomy-qrf-selection-overview",
+    "documents": []
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
+    "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf",
+    "sha256": "33bc1f81aef7468845153cfa75ddcaf185a5bebf21cd10f6976e2fab4f3c77b3",
+    "page_count": 53
+  },
+  "web_figures": [
+    {
+      "id": "ostqd-bfss-holonomy-qrf-selection-multiprobe",
+      "source": "paper/figures/fig1_multiprobe_infall_merger.pdf",
+      "title": "Multi-probe curvature, infaller sweep and radiation-leakage toy",
+      "description": "Original Figure 1. The K=2 flat moduli and K=3 positive Hessian are compared with directional core-singlet models. The partial-SWAP channel preserves the infaller marginal by construction, not through a merger calculation."
+    },
+    {
+      "id": "ostqd-bfss-holonomy-qrf-selection-holonomy-bs",
+      "source": "paper/figures/fig2_holonomy_evaporation_d9bs.pdf",
+      "title": "Full-band floor thresholds, low-frequency depletion and Spin(9) response",
+      "description": "Original Figure 2. Fixed boson width leaves a nonzero high-frequency response at confinement. The peak and HWHM ratios differ from the scalar damping bound; exciton ratios depend on the gap prescription."
+    },
+    {
+      "id": "ostqd-bfss-holonomy-qrf-selection-valley-bmn",
+      "source": "paper/figures/fig3_valley_bmn_spinodal.pdf",
+      "title": "Asymptotic valleys, symmetric BMN branch folds and Franck–Condon suppression",
+      "description": "Original Figure 3. The reduced exact diagonalization is not full BFSS. Propagator folds differ from an order-parameter spinodal. Finite-time rank tunneling suppression is not strict superselection."
+    },
+    {
+      "id": "ostqd-bfss-holonomy-qrf-selection-ikkt",
+      "source": "paper/figures/fig4_ikkt_bochner_nogo.pdf",
+      "title": "Target-space reflection and bosonic polarized IKKT diagnostics",
+      "description": "Original Figure 4. The N=1 Gaussian control is already negative without eigenvalue repulsion. Bosonic truncations omit fermions and scalars; HMC error bars are chain-jackknife standard errors, not proof about full IKKT."
+    }
+  ],
+  "readme": "# Research materials\n\n**Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics**\n\nYohtaro Soga · December 5, 2026\n\n[Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript (PDF)](paper/main.pdf) | 53 pages, 144 references. |\n| [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript source and four vector PDF figures. |\n| [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 66 audited declarations in five substantive modules; supplied Lean 4.36.0 clean-build record. |\n| [Numerical runner](python/run_all_paper8.py) · [Dependencies](scripts/requirements-lock.txt) · [Results](python/paper8_results.json) · [Verification JSON](docs/numerical_verification.json) | Four numerical modules; 27/27 programmatic verdicts and 5,245 scientific numeric leaves (plus two metadata leaves) in the supplied audit. |\n| [Figure generator](scripts/generate_figures.py) · [Prior literature](PRIOR_ART.md) · [Verification scope](VERIFICATION.md) · [Checksums](SHA256SUMS) | Original numerical and formal resources, attribution and publication byte identities. |\n\n## Reproduction\n\nUse a working copy: the scripts regenerate JSON and vector figures. The supplied record uses Python 3.14.7, NumPy 2.4.2, SciPy 1.17.1 and Matplotlib 3.10.8.\n\n```sh\npython -m pip install -r scripts/requirements-lock.txt\nOPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python -W error python/run_all_paper8.py\npython scripts/generate_figures.py\n```\n\nThe runner writes `python/paper8_results.json`; the supplied copy in `docs/numerical_verification.json` is byte-identical. The canonical numerical payload digest excludes volatile timing and hash fields; it is not the raw JSON file digest.\n\nFrom `lean4/`, using elan and the pinned project:\n\n```sh\nlake exe cache get\nlake build OSTQD_BFSS_HOLONOMY_QRF\nlake env lean OSTQD_BFSS_HOLONOMY_QRF/AxiomCheck.lean\n```\n\nFrom the materials directory, run `bash scripts/build_pdf.sh` with a suitable TeX installation. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-holonomy-qrf-selection.pdf). Supplied verification records are distinct from independent reproduction by the site builder. The manuscript's scientific content and author contribution disclosure are retained.\n",
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md",
+      "content": "# Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics\n\nYohtaro Soga · December 5, 2026\n\nThe eighth OSTQD study derives multi-probe readout rigidity and collective singlet tomography, analyzes decoupled relational clocks, and tests holonomy-projected effective matrix baths, Spin(9) ladders and supersymmetric valley constraints. It delimits obstructions to naive zero-dimensional reconstruction and selected collapse subclasses.\n\n| Main result | Exact or conditional scope |\n| --- | --- |\n| Theorem 1 / Corollary 1 | Finite-dimensional rank-one PVM broadcasting and local Weyl stability. |\n| Theorem 2 | Collective SU(3)-invariant tomography of the adjoint triple's singlet multiplicity, not a prohibition on shared-frame LOCC. |\n| Theorem 3 | Decoupled kinetic clock; finite multiplicity yields a Type II1 corner, full infinite-multiplicity invariant algebra is Type II∞. |\n| Theorem 4 | GWW holonomy, positivity, confined intra-band vanishing, conditional factor types and finite-time rank tunneling. |\n| Theorems 5–6 / Proposition 1 | Spin(9) Clifford identities, planar response, one-loop asymptotic BO bounds and BMN diagnostics. |\n| Propositions 2–4 | Restricted zero-dimensional reconstruction obstructions, literature-based BFSS selection and scoped collapse constraints. |\n\n[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics (this study)\n\nThe paper does not derive broadcasting from full interacting BFSS, establish full-band confinement type at fixed bosonic width, reconstruct four-dimensional gravity, or resolve single-trial actualization. The numerical truncations and conditional no-go results have explicit hypotheses.\n"
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |",
+      "new": "| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |\n| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |",
+      "new": "| **Paper 7.** [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | Infinite-dimensional relative CPL, modular trade-offs, multi-step memory, covariant Riesz geometry and planar thermal-bath controls. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) · [PDF](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) · [Research materials](infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/README.md) |\n| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md",
+      "old": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)",
+      "new": "- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md",
+      "old": "- Paper 7: Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths (this study)",
+      "new": "- Paper 7: Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths (this study)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "| Verification boundary and open frontiers (§7) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-scope) |",
+      "new": "| Verification boundary and open frontiers (§7) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/expert.html#expert-scope) |\n\n## Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Research motivation, provenance and two-time ordering (§1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-foundation) |\n| Multi-probe broadcast rigidity and perturbations (Theorem 1, Corollary 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-rigidity) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-rigidity) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-rigidity) |\n| Non-Abelian singlets and frame-free tomography (Theorem 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-intertwiners) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-intertwiners) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-intertwiners) |\n| Relational quadratic clocks and finite trace (Theorem 3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-clock) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-clock) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-clock) |\n| Directional messenger models and partial-SWAP leakage (§2.4) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-infall) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-infall) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-infall) |\n| Thermal holonomy, positivity and factor regimes (Theorem 4a–b) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-holonomy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-holonomy) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-holonomy) |\n| Full-band thresholds and finite-time rank tunneling (Theorem 4c, Appendix A) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-evaporation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-evaporation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-evaporation) |\n| Spin(9) ladders, Ward identity and excitons (Theorem 5) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-spin9) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-spin9) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-spin9) |\n| Born–Oppenheimer bounds, ED and finite-color box (Theorem 6, §3.3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-valley) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-valley) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-valley) |\n| Supersymmetric cancellation, BMN folds and Hagedorn comparisons (Proposition 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-bmn) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-bmn) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-bmn) |\n| Scoped zero-dimensional reconstruction obstructions (Proposition 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-ikkt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-ikkt) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-ikkt) |\n| Conditional eleven-dimensional selection (Proposition 3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-selection) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-selection) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-selection) |\n| Four collapse-subclass tests and empirical diagnostics (Proposition 4, §4.4) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-collapse) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-collapse) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-collapse) |\n| Twelve questions, duality web and open physical frontiers (§5) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-synthesis) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-synthesis) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-synthesis) |\n| Evidence, reproduction and formal-to-claim boundary (§6, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-verification) |"
+    }
+  ]
+}
