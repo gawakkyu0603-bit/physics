@@ -1,0 +1,98 @@
+OSTQD_BFSS_HOLONOMY_QRF Lean 4.36.0 Genuine Clean-Build Verification Log
+Toolchain: leanprover/lean4:v4.36.0
+Lean:      Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib4:  v4.36.0 (fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+Build Mode: Genuine clean compilation after removing .lake/build/{lib/lean,ir}/OSTQD_BFSS_HOLONOMY_QRF* (cached Mathlib4 .oleans retained; ZERO Replayed modules)
+Completed UTC: 2026-12-05T21:47:07Z
+Glyph Note: The ⚠ glyphs on Built/Ran lines below are solely Mathlib4 v4.36.0's optional `module`-system import advisory (0 errors, 0 code/linter warnings).
+Audited Public Declarations: 66 / 66 (0 unaudited, 0 sorry/admit/axiom/unsafe/implemented_by/native_decide/ofReduceBool/trustCompiler/extern)
+Code/Linter Warnings: 0 (only Mathlib4 v4.36.0 optional module-system import advisories)
+
+=== Forbidden-token audit ===
+Forbidden-token audit: 0 matches
+
+=== Genuine Clean Build (lake build) ===
+⚠ [7198/7210] Built OSTQD_BFSS_HOLONOMY_QRF.HolonomyPolyakov2PIAndValley (27s)
+⚠ [7199/7210] Ran OSTQD_BFSS_HOLONOMY_QRF.HolonomyPolyakov2PIAndValley:irArts
+⚠ [7200/7210] Built OSTQD_BFSS_HOLONOMY_QRF.IKKTObstructionAndCollapseExclusion (31s)
+⚠ [7201/7210] Ran OSTQD_BFSS_HOLONOMY_QRF.IKKTObstructionAndCollapseExclusion:irArts
+⚠ [7202/7210] Built OSTQD_BFSS_HOLONOMY_QRF.Spin9CliffordBetheSalpeter (42s)
+⚠ [7203/7210] Ran OSTQD_BFSS_HOLONOMY_QRF.Spin9CliffordBetheSalpeter:irArts
+⚠ [7204/7210] Built OSTQD_BFSS_HOLONOMY_QRF.MultiProbeCPLRigidity (49s)
+⚠ [7205/7210] Ran OSTQD_BFSS_HOLONOMY_QRF.MultiProbeCPLRigidity:irArts
+⚠ [7206/7210] Built OSTQD_BFSS_HOLONOMY_QRF.NonAbelianIntertwinerNoGo (103s)
+⚠ [7207/7210] Ran OSTQD_BFSS_HOLONOMY_QRF.NonAbelianIntertwinerNoGo:irArts
+✔ [7208/7210] Built OSTQD_BFSS_HOLONOMY_QRF (1.7s)
+Build completed successfully (7210 jobs).
+(Note: Each Built/Ran step emitted only Mathlib4 v4.36.0 optional module-system import advisories: "imports `Mathlib.*` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file". Zero errors and zero code/linter warnings.)
+
+=== AxiomCheck (lake env lean OSTQD_BFSS_HOLONOMY_QRF/AxiomCheck.lean) ===
+'OSTQD_BFSS_HOLONOMY_QRF.isUnitaryMat_row_ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.isUnitaryMat_col_ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.isUnitaryMat_row_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.isUnitaryMat_col_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.krausGram_diag_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.multiprobeAgreeProb_eq_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.multiprobe_total_prob_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.multiprobe_defect_eq_nonconst_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.multiprobeAgreeProb_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.k2_identical_kraus_unitary_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.k2_identical_kraus_s2_orthogonal_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.k2_d2_exact_gram_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.k2_d2_hessian_eigenvalue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.kruskal_broadcasting_rigidity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.universal_kge3_diagonal_hessian_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.universal_kge3_diagonal_hessian_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.k3_d2_ghz_exact_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.g_equivariant_moduli_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.microshell_unitary_refinement_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.trivial_constant_povm_zero_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.schur_local_intertwiner_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.schur_local_povm_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.schur_partial_trace_intertwiner_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.schur_locc_separable_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.su3_gellmann_complex_3x3_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.su3_intertwiner_norms_orthogonality_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.su3_f_d_gauss_singlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.su3_bilocal_operators_512d_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.su3_bilocal_2x2_matrix_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gwwFbar_ph_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gwwFbar_deriv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gwwFbar_neg_inv_beta_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gwwFbar_zero_jump_discontinuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.confined_intraband_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.holonomy_kms_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gww_ungapped_singlet_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gww_unaligned_strict_negativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.gww_finite_omega_difference_quotient_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.jacobi_residue_nonneg_and_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.jacobi_resolvent_spectral_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.jacobi_schur_complement_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.traceless_triangle_inequality_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.simon_valley_bo_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.simon_valley_bo_strict_pos_ge3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.simon_valley_n2_unbounded_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.bo_valley_d9_pure_bosonic_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.sixteen_fermion_without_W_unbounded_vs_bps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.typeII1_clock_trace_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.typeII1_discrete_clock_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.clifford_mul_prod_of_not_mem' depends on axioms: [propext]
+'OSTQD_BFSS_HOLONOMY_QRF.clifford_conj_of_not_mem' depends on axioms: [propext]
+'OSTQD_BFSS_HOLONOMY_QRF.clifford_conj_of_mem' depends on axioms: [propext, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.clifford_pform_ladder_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.spin9_odd_dim_pform_eigenvalue_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.spin9_abstract_d8_to_d9_ladder_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.spin9_concrete_16x16_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.partial_X9_ward_damping_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.spin9_interband_exciton_deepening_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.determinantal_halfline_os_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.n2_myers_pointwise_norm_sq_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.n2_myers_polar_ikkt_block_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.zeroD_single_contour_commutativity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.fine_pointwise_and_measure_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.covariant_A0_riesz_singularity_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.unitary_channel_extremality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BFSS_HOLONOMY_QRF.milburn_cluster_decomposition_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> LEAN_CLEAN_BUILD_SUCCESS
+>>> Forbidden-token audit (sorry|admit|axiom|unsafe|implemented_by|native_decide|ofReduceBool|trustCompiler|extern): 0 matches
+>>> Public-declaration bijection (5 modules vs AxiomCheck.lean): 66 == 66 EXACT

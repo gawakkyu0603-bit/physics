@@ -405,6 +405,60 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-bfss-holonomy-qrf-selection",
+      "field": "quantum-gravity",
+      "archive_slug": "multi-probe-qrf-holonomy-bfss-selection",
+      "title": "Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-05",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 8,
+      "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials",
+      "content_prefix": "ostqd-bfss-holonomy-qrf-selection-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–BFSS / Holonomy / Multi-Probe QRF",
+      "summary": {
+        "en": "The eighth OSTQD study derives multi-probe readout rigidity and collective singlet tomography, analyzes decoupled relational clocks, and tests holonomy-projected effective matrix baths, Spin(9) ladders and supersymmetric valley constraints. It delimits obstructions to naive zero-dimensional reconstruction and selected collapse subclasses."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore why extra observers constrain shared records, what confinement changes, and where reconstruction and collapse claims stop."
+        },
+        "student": {
+          "en": "Derive the broadcast Hessian, singlet tomography, clock traces, GWW occupations, Clifford contractions and conditional constraints."
+        },
+        "expert": {
+          "en": "Inspect theorem hypotheses, full-band and low-frequency distinctions, Ward diagnostics, BMN folds, reflection tests and the formal boundary."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover Theorems 1–6, Corollary 1, Propositions 1–4, the numerical modules and the twelve-question synthesis, with Appendix A's operational definitions and Appendix B's formal inventory.",
+          "Broadcasting and far-probe clock decoupling are hypotheses; the holonomy, damping and rank-sector inputs are effective models. The fixed-width confined full-band factor type, full singlet interacting thermal BFSS, Lorentzian and fermionic IKKT reconstructions, and single-trial actualization remain open."
+        ]
+      },
+      "hero_figure": "ostqd-bfss-holonomy-qrf-selection-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
+          "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf",
+          "sha256": "33bc1f81aef7468845153cfa75ddcaf185a5bebf21cd10f6976e2fab4f3c77b3",
+          "page_count": 53
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

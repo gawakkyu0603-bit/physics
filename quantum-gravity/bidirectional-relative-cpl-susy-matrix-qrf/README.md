@@ -27,5 +27,6 @@ The sixth OSTQD study establishes prior-free bidirectional relative repeatabilit
 - Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)
 - Paper 6: Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations (this study)
 - Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)
+- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)
 
 The operational proofs and frozen-background realizations are distinct. A causal horizon, dynamical finite-temperature evaporation, continuum extension and irreversible thermodynamic memory remain open.

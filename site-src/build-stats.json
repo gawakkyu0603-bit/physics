@@ -188,6 +188,33 @@
     "tables": 4,
     "h2_sections": 14
   },
+  "en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html": {
+    "source_text_characters_including_tex": 19928,
+    "source_words_including_tex": 2785,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 9,
+    "h2_sections": 16
+  },
+  "en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html": {
+    "source_text_characters_including_tex": 24420,
+    "source_words_including_tex": 3129,
+    "math_expressions": 15,
+    "display_equations": 15,
+    "figures": 5,
+    "tables": 11,
+    "h2_sections": 16
+  },
+  "en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html": {
+    "source_text_characters_including_tex": 31952,
+    "source_words_including_tex": 3864,
+    "math_expressions": 17,
+    "display_equations": 17,
+    "figures": 5,
+    "tables": 12,
+    "h2_sections": 16
+  },
   "en/openrsi-physics/pc268/general.html": {
     "source_text_characters_including_tex": 11753,
     "source_words_including_tex": 1841,
