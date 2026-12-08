@@ -1,0 +1,92 @@
+OSTQD_BGIND_IKKT_COSMO Lean 4.36.0 Genuine Clean-Build Verification Log
+Toolchain: leanprover/lean4:v4.36.0
+Lean:      Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib4:  v4.36.0 (fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+Build Mode: Genuine clean compilation after removing .lake/build/{lib/lean,ir}/OSTQD_BGIND_IKKT_* (cached Mathlib4 .oleans retained; ZERO Replayed project modules)
+Completed UTC: 2026-12-07T14:20:03Z
+Glyph Note: The ⚠ glyphs on Built/Ran lines below are solely Mathlib4 v4.36.0's optional `module`-system import advisory (0 errors, 0 code/linter warnings).
+Audited Public Declarations: 52 / 52 (41 theorems + 11 definitions; 31 private helpers; 0 unaudited; exact bijection)
+Forbidden Tokens: 0 matches (sorry|admit|axiom|unsafe|implemented_by|native_decide|ofReduceBool|trustCompiler|extern)
+Internal-ID Token Audit (case-insensitive across all Lean modules, root, lakefile.toml, and lake-manifest.json): 0 matches
+Code/Linter Warnings: 0 (only Mathlib4 v4.36.0 optional module-system import advisories)
+
+=== Forbidden-token & Internal-ID Audit ===
+Forbidden-token audit: 0 matches
+Internal-ID audit (case-insensitive): 0 matches
+
+=== Public Declaration Bijection Audit ===
+Modules: 5
+Public declarations: 52 (41 theorems, 11 definitions); private helpers: 31
+AxiomCheck #print axioms entries: 52
+Missing from AxiomCheck: 0
+Extra in AxiomCheck: 0
+Exact bijection: True
+
+=== Genuine Clean Build (lake build OSTQD_BGIND_IKKT_COSMO) ===
+⚠ [7216/7228] Built OSTQD_BGIND_IKKT_COSMO.IKKTScaleAnomalyAndSKObstruction (26s)
+⚠ [7217/7228] Ran OSTQD_BGIND_IKKT_COSMO.IKKTScaleAnomalyAndSKObstruction:irArts
+⚠ [7218/7228] Built OSTQD_BGIND_IKKT_COSMO.CosmologicalClockSumRuleAndMirage (27s)
+⚠ [7219/7228] Ran OSTQD_BGIND_IKKT_COSMO.CosmologicalClockSumRuleAndMirage:irArts
+⚠ [7220/7228] Built OSTQD_BGIND_IKKT_COSMO.MultiOverlapIntertwinerAndConnesComb (33s)
+⚠ [7221/7228] Ran OSTQD_BGIND_IKKT_COSMO.MultiOverlapIntertwinerAndConnesComb:irArts
+⚠ [7222/7228] Built OSTQD_BGIND_IKKT_COSMO.ThermalCosmoScalingAndBootstrapDuality (33s)
+⚠ [7223/7228] Ran OSTQD_BGIND_IKKT_COSMO.ThermalCosmoScalingAndBootstrapDuality:irArts
+⚠ [7224/7228] Built OSTQD_BGIND_IKKT_COSMO.SixMatrixInternalSpaceHierarchy (40s)
+⚠ [7225/7228] Ran OSTQD_BGIND_IKKT_COSMO.SixMatrixInternalSpaceHierarchy:irArts
+✔ [7226/7228] Built OSTQD_BGIND_IKKT_COSMO (2.5s)
+Build completed successfully (7228 jobs).
+(Note: Each Built/Ran step emitted only Mathlib4 v4.36.0 optional module-system import advisories: "imports `Mathlib.*` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file". Zero errors and zero code/linter warnings.)
+
+=== AxiomCheck (lake env lean OSTQD_BGIND_IKKT_COSMO/AxiomCheck.lean) ===
+'OSTQD_BGIND_IKKT_COSMO.lorentzianActionExpectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.skVirialWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.grassmannProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.boost_fp_scaling_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.n2_boost_gauge_homogeneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.single_contour_ward_identity_solves_anomaly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.single_contour_scale_anomaly_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.doubled_sk_virial_weight_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.berezin_top_form_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.knt_diagonal_commutator_dropout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.single_contour_symmetric_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.spectralMatPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.spectralMatLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.modularFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.connesCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.gauss_singlet_pairwise_casimir_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.gauss_singlet_pairwise_casimir_blind_to_intertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.connes_cocycle_one_cocycle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.connes_cocycle_homomorphism_iff_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.sk2_stationarity_commute_log_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.hermitian_trace_norm_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.sk2_two_step_comb_4sqrt2_rate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.so5PairFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.su3HolomorphicThreeForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.tenD_six_matrix_embedding_obstruction' does not depend on any axioms
+'OSTQD_BGIND_IKKT_COSMO.so5PairFlip_mem_SO5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.so5_invariant_three_tensor_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.su3_holomorphic_three_form_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.su3_holomorphic_cubic_phase_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.quadratic_uv_cancellation_fixes_muf_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.goldstone_orbit_exact_flatness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.curved_valley_muR_invariance_algebraic_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.rhoConstTransientEps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.weyl_invariance_GN_over_a_sq_and_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.k_minus_1_sum_rule_exact_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.const_eps_observational_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.k_minus_1_const_eps_branches_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.rho_const_transient_ode_and_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.exact_coth_turnaround_and_late_time_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.k_zero_ermakov_duffing_conservation_and_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.k_zero_sum_rule_and_branch_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.hierarchy_inversion_exponents_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.mirage_first_peak_integral_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.yukawa_vs_ikkt_mirage_quadratic_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.polyakovMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.thermal_cosmo_scaling_and_planck_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.orientifold_z2_polyakov_moment_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.massless_bootstrap_level3_lower_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.finite_dim_sdp_weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.sylvester_2x2_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.sylvester_3x3_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_BGIND_IKKT_COSMO.supercritical_sixvar_unbounded_family_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]

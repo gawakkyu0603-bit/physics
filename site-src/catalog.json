@@ -459,6 +459,60 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-background-independent-ikkt",
+      "field": "quantum-gravity",
+      "archive_slug": "background-independent-matrix-obstructions",
+      "title": "Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-08",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 9,
+      "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials",
+      "content_prefix": "ostqd-background-independent-ikkt-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–Background-Independent IKKT / Cosmological Clocks",
+      "summary": {
+        "en": "The ninth OSTQD study tests background-independent matrix dynamics through a homogeneous doubled-contour virial obstruction, four-overlap center algebras and modular combs, six-matrix stability and certified bootstrap bounds, and conditional cosmological-clock and BAO constraints."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore why scale-free gluing, gauge overlaps, rotating internal geometry and cosmological clocks constrain emergent dynamics."
+        },
+        "student": {
+          "en": "Work through virial weights, triality, comb derivatives, gyroscopic dynamics, CW supertraces, SDP and clock equations."
+        },
+        "expert": {
+          "en": "Examine explicit assumptions, analytic versus numerical classifications, infrared and nonlinear stability boundaries, likelihood provenance and counterexamples."
+        }
+      },
+      "scope": {
+        "en": [
+          "The guides cover Theorems 1–5, Lemmas 1–8, Proposition 1 and the derivation and formal-inventory appendices. They separate analytic results, numerical controls, finite-dimensional formal cores and inherited physical hypotheses.",
+          "The SK obstruction is restricted to homogeneous coupling-independent unnormalized kernels. The internal-space study is not exhaustive; fixed-angular-momentum nonlinear orbital stability remains open. Clock comparisons assume H1–H4 and BAO assumes the G or Einstein physical matter frame. No unconditional IKKT falsification, full quantum gravity or single-trial actualization is established."
+        ]
+      },
+      "hero_figure": "ostqd-background-independent-ikkt-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-background-independent-ikkt.pdf",
+          "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf",
+          "sha256": "a222afcde13a0976c6b400237665eda34b992baeb8bb2be3be3f119b7d8686b1",
+          "page_count": 48
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

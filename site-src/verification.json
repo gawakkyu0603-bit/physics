@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 132,
-    "article_pages": 96,
-    "local_links": 4473,
-    "paper_source_links": 214,
+    "html_pages": 136,
+    "article_pages": 99,
+    "local_links": 4687,
+    "paper_source_links": 218,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -17,6 +17,7 @@
       "downloads/ostqd-susy-matrix-rcpl.pdf": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
       "downloads/ostqd-typeiii-comb-sym-bath.pdf": "a1db25fc73dc19e0fbb6b90a14daa789c7ff9fd1b6318e4dbbad497476201405",
       "downloads/ostqd-bfss-holonomy-qrf-selection.pdf": "33bc1f81aef7468845153cfa75ddcaf185a5bebf21cd10f6976e2fab4f3c77b3",
+      "downloads/ostqd-background-independent-ikkt.pdf": "a222afcde13a0976c6b400237665eda34b992baeb8bb2be3be3f119b7d8686b1",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
@@ -139,6 +140,14 @@
       },
       "quantum-gravity/ostqd-bfss-holonomy-qrf-selection/v1/main": {
         "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-background-independent-ikkt/v1/main": {
+        "path": "downloads/ostqd-background-independent-ikkt.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
@@ -654,6 +663,7 @@
       "quantum-gravity/ostqd-susy-matrix-rcpl": "1",
       "quantum-gravity/ostqd-typeiii-comb-sym-bath": "1",
       "quantum-gravity/ostqd-bfss-holonomy-qrf-selection": "1",
+      "quantum-gravity/ostqd-background-independent-ikkt": "1",
       "openrsi-physics/pc268": "1",
       "openrsi-physics/pc268-upper": "1",
       "openrsi-physics/pc273": "1",
@@ -680,8 +690,8 @@
       "openrsi-physics/problem-63-arboreal-gas": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 134,
-    "sitemap_urls": 132
+    "hreflang_links": 138,
+    "sitemap_urls": 136
   },
   "error_count": 0,
   "errors": []
