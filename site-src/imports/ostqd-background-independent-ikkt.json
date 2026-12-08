@@ -1,0 +1,340 @@
+{
+  "archive": "paper9_background_independent_ikkt_u10.zip",
+  "archive_sha256": "0ff19ad70e6900645179bfcbdccd08a7d7a08a553f5bdbfd282858ffca60a243",
+  "source_prefix": "",
+  "destination": "quantum-gravity/background-independent-matrix-obstructions/materials",
+  "files": [
+    {
+      "path": "EXTERNAL_REVIEW_RESPONSE.md",
+      "sha256": "38ea0365b8e07d797f29b260b92ccc6a76b12f9e538c9b0c634728437b760fc8"
+    },
+    {
+      "path": "PRIOR_ART.md",
+      "sha256": "05b55b0a07b32ca1f18b2d01f67604a3aae2d2ecaaf7e433e09a51c74d09ebb0"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "caaf4f67cee07a67d115a2ea3feb0b44827217243c588ce7c7b9868953f53d7a"
+    },
+    {
+      "path": "data/desi_bao/desi_dr1_gaussian_bao_ALL_GCcomb_cov.txt",
+      "sha256": "bbafa9074b51cf1a45e0d10e4f37db8c0e80a5d1d1788857abb7fc49fb21abcc"
+    },
+    {
+      "path": "data/desi_bao/desi_dr1_gaussian_bao_ALL_GCcomb_mean.txt",
+      "sha256": "dd2873a0b88459a491af3c0c0307ba059f62df9211d5b976760f310565a1be68"
+    },
+    {
+      "path": "data/desi_bao/desi_dr2_gaussian_bao_ALL_GCcomb_cov.txt",
+      "sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+    },
+    {
+      "path": "data/desi_bao/desi_dr2_gaussian_bao_ALL_GCcomb_mean.txt",
+      "sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585"
+    },
+    {
+      "path": "docs/numerical_verification.json",
+      "sha256": "154cb1750412efd333b5e076f2badcc0cbc1737c391d85740cbfbebf59fe31fd"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO.lean",
+      "sha256": "653a9c70f42c2601a5b1a71ef757c7b1f124680ec92fdc1732507226fb02c9e8"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/AxiomCheck.lean",
+      "sha256": "aac3792b295b6285339618d00e2c2bf49eb7391f5644e669484efba1c99dfc25"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/CosmologicalClockSumRuleAndMirage.lean",
+      "sha256": "1a602aeab93b08fb70c0bdda202efac2143f49035b83a72ef7f05ed7802f63d9"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/IKKTScaleAnomalyAndSKObstruction.lean",
+      "sha256": "aa5d318d9640a7920ead0200b6cada4e91ce150c7cd4c421309b64226ed0a76f"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/MultiOverlapIntertwinerAndConnesComb.lean",
+      "sha256": "3b18cc08ebd1f4696351dbe092b70ba0a8bbba6db84d50917a2b18dd97d6c6b7"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/SixMatrixInternalSpaceHierarchy.lean",
+      "sha256": "db9f5af4d57955fcdbccf927c7e09554638817696dc55b5a9e5720bc6a0bf393"
+    },
+    {
+      "path": "lean4/OSTQD_BGIND_IKKT_COSMO/ThermalCosmoScalingAndBootstrapDuality.lean",
+      "sha256": "21c206f9ee5959cb36619fa6a3ae21b4d495f05c362723806fe4f97640a92690"
+    },
+    {
+      "path": "lean4/README.md",
+      "sha256": "b41bf20df6a6d1d7859b7f0091269acdd01cacf5e1a3552d0f58bef60d7520bd"
+    },
+    {
+      "path": "lean4/VERIFICATION_LOG.txt",
+      "sha256": "4c405c331fea375c8ab388d8fb5c6cf4c623434f0d7953c14bebfe5152e3aeb9"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "ee4082be1ec7a141588d6ea8b1fccf66db92ffc1062b110b9174f6054ae08158"
+    },
+    {
+      "path": "lean4/lakefile.toml",
+      "sha256": "26b0c1c8310739e4e41af667a350d5489256fe1f905c3b109f6d5113d855c957"
+    },
+    {
+      "path": "lean4/lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "paper/figures/fig1_ikkt_scale_anomaly_sk_knt.pdf",
+      "sha256": "0b2647898990e8d9a93ecee6b59f640b6b71fe61db05d6bd0ee6a75c1f2605c1"
+    },
+    {
+      "path": "paper/figures/fig2_diamond_intertwiner_connes_clpw.pdf",
+      "sha256": "48e926f9586f7341ea277cf3e3f68ee4b5b00ce27c95993d32bc59aff9f98406"
+    },
+    {
+      "path": "paper/figures/fig3_sixmatrix_internal_cw_bootstrap.pdf",
+      "sha256": "856e9db49a4078dabd30fc2a721ec0b0986e7e29ee0d5d2b12f2ec27f742ad69"
+    },
+    {
+      "path": "paper/figures/fig4_clock_desi_thermal_cosmo.pdf",
+      "sha256": "878a528b9b0a22e1aeecb89515ac5c839f5c2da75614f10d9e6b33b5924ee8f2"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "a222afcde13a0976c6b400237665eda34b992baeb8bb2be3be3f119b7d8686b1"
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "672b3cdd9f966f7fef6f60fe60208b1ce0b27840f101ef708dbdb3e409da3932"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "44ccb2dc9a785afd8fe268b2f1173369f362028ceb689edfdb41ac82d4682887"
+    },
+    {
+      "path": "python/mod1_ikkt_scale_sk_knt.py",
+      "sha256": "ee65f5b5eed7a9f8a7780de2d42cc4791ea91b06206276a19693d9b01bb0c67b"
+    },
+    {
+      "path": "python/mod2_internal_spaces_cw_hs.py",
+      "sha256": "ce4ffcf9734ead79b7b0bfe4ef4e4ca2330632767c7dda9c9efd2f7e2f2423f0"
+    },
+    {
+      "path": "python/mod3_diamond_intertwiner_connes.py",
+      "sha256": "1ac6500e784b139d21777e45f2f97dc63add3e401bec19f9820633e71aaaf74e"
+    },
+    {
+      "path": "python/mod4_bootstrap_cosmo_osp.py",
+      "sha256": "c840bacacd1e5f97d6af66d8ae1ca085a027593689220d6021a9c2dec1f2c03b"
+    },
+    {
+      "path": "python/mod5_clock_desi_mirage.py",
+      "sha256": "fa441b5021cd51a2a50b0895f4dc7851e90764d76141818c607a7627faae9fa2"
+    },
+    {
+      "path": "python/paper9_results.json",
+      "sha256": "154cb1750412efd333b5e076f2badcc0cbc1737c391d85740cbfbebf59fe31fd"
+    },
+    {
+      "path": "python/run_all_paper9.py",
+      "sha256": "961c17d75b0f9f04cd5f07ba91bc4e3583f27c842275bea40fc2a74a36f5a812"
+    },
+    {
+      "path": "scripts/build_pdf.sh",
+      "sha256": "d0c72a45a92d4db1b7cce52ef57dcae000a0b50c0e8f9081dfc0fd509feb03fe"
+    },
+    {
+      "path": "scripts/generate_figures.py",
+      "sha256": "ba8375e429493321032b59896810fe03e0967fe714d6c8f48a46dbeecd2db415"
+    },
+    {
+      "path": "scripts/requirements-lock.txt",
+      "sha256": "a13e9ed7176f65a3de56fc7ca04fdb64cffbce1777f5889eb9c390f63dacb499"
+    }
+  ],
+  "exclude": [
+    "EXTERNAL_REVIEW_RESPONSE.md"
+  ],
+  "editorial_replacements": [
+    {
+      "path": "PRIOR_ART.md",
+      "published_sha256": "0d2e56a81339cc523fa17c0b481f0f8c4de7ef090a4f42bd098f292b4f194b13",
+      "replacements": [
+        {
+          "old": " (demoted explicitly from Tier (B) in v4)",
+          "new": "",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "VERIFICATION.md",
+      "published_sha256": "495f85935f97cf49efdf3b327658ca4f1c05ba81824fd2445648ea0d2ac69610",
+      "replacements": [
+        {
+          "old": "**updated in v5 with explicit coupling `gB : ℝ`**",
+          "new": "with explicit coupling `gB : ℝ`",
+          "count": 1
+        },
+        {
+          "old": "updated in v6 to include its provisional public PDF URL",
+          "new": "including its public PDF URL",
+          "count": 1
+        },
+        {
+          "old": "68` entries, adding `EspinosaKonstandin2018` in v7 after `BlochKrishnaprasadMarsdenRatiu1994` in v6, `AxenidesFloratosPerivolaropoulos2002` in v5, and `AustingWheater2001Bosonic` in v4",
+          "new": "68` entries, including `EspinosaKonstandin2018`, `BlochKrishnaprasadMarsdenRatiu1994`, `AxenidesFloratosPerivolaropoulos2002`, and `AustingWheater2001Bosonic`",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "paper": {
+    "field": "quantum-gravity",
+    "slug": "ostqd-background-independent-ikkt",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-background-independent-ikkt",
+    "field": "quantum-gravity",
+    "archive_slug": "background-independent-matrix-obstructions",
+    "title": "Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models",
+    "author": "Yohtaro Soga",
+    "date": "2026-12-08",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 9,
+    "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials",
+    "content_prefix": "ostqd-background-independent-ikkt-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "OSTQD–Background-Independent IKKT / Cosmological Clocks",
+    "summary": {
+      "en": "The ninth OSTQD study tests background-independent matrix dynamics through a homogeneous doubled-contour virial obstruction, four-overlap center algebras and modular combs, six-matrix stability and certified bootstrap bounds, and conditional cosmological-clock and BAO constraints."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Explore why scale-free gluing, gauge overlaps, rotating internal geometry and cosmological clocks constrain emergent dynamics."
+      },
+      "student": {
+        "en": "Work through virial weights, triality, comb derivatives, gyroscopic dynamics, CW supertraces, SDP and clock equations."
+      },
+      "expert": {
+        "en": "Examine explicit assumptions, analytic versus numerical classifications, infrared and nonlinear stability boundaries, likelihood provenance and counterexamples."
+      }
+    },
+    "scope": {
+      "en": [
+        "The guides cover Theorems 1–5, Lemmas 1–8, Proposition 1 and the derivation and formal-inventory appendices. They separate analytic results, numerical controls, finite-dimensional formal cores and inherited physical hypotheses.",
+        "The SK obstruction is restricted to homogeneous coupling-independent unnormalized kernels. The internal-space study is not exhaustive; fixed-angular-momentum nonlinear orbital stability remains open. Clock comparisons assume H1–H4 and BAO assumes the G or Einstein physical matter frame. No unconditional IKKT falsification, full quantum gravity or single-trial actualization is established."
+      ]
+    },
+    "hero_figure": "ostqd-background-independent-ikkt-overview",
+    "documents": []
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-background-independent-ikkt.pdf",
+    "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf",
+    "sha256": "a222afcde13a0976c6b400237665eda34b992baeb8bb2be3be3f119b7d8686b1",
+    "page_count": 48
+  },
+  "web_figures": [
+    {
+      "id": "ostqd-background-independent-ikkt-scale",
+      "source": "paper/figures/fig1_ikkt_scale_anomaly_sk_knt.pdf",
+      "title": "Scale Ward limits, thermal SK restoration and KNT covariance",
+      "description": "Original Figure 1: D=4 bosonic Ward-value convergence does not imply partition-function convergence. The thermal bath restores the tested SK conditions. The triangular free-oscillator kernel is a kinematic contrast, not an interacting BFSS response."
+    },
+    {
+      "id": "ostqd-background-independent-ikkt-diamond",
+      "source": "paper/figures/fig2_diamond_intertwiner_connes_clpw.pdf",
+      "title": "Four-overlap algebra, optimal-probe rate and finite CLPW clock",
+      "description": "Original Figure 2: quadratic centers are incomplete for several groups; triality protects an SO(8) matrix qubit. The optimized comb detects noncommuting states in the short-step regime. The 484D dressing benchmark is Type I."
+    },
+    {
+      "id": "ostqd-background-independent-ikkt-internal",
+      "source": "paper/figures/fig3_sixmatrix_internal_cw_bootstrap.pdf",
+      "title": "Internal-space stability, Coleman–Weinberg curvature and exact SDP bounds",
+      "description": "Original Figure 3: conservative spectral neutrality is distinct from bounded linear and dissipative stability. Finite interior curvature requires the infrared condition. The certified six-variable relaxation bounds are not a proof of physical planar runaway."
+    },
+    {
+      "id": "ostqd-background-independent-ikkt-cosmo",
+      "source": "paper/figures/fig4_clock_desi_thermal_cosmo.pdf",
+      "title": "Clock constraints, BAO comparisons and conditional thermal scaling",
+      "description": "Original Figure 4: clock exclusion is conditional on H1–H4, BAO on the G or Einstein matter frame, and thermal exponent comparisons on the stated subregion and fixed-temperature mapping. They are not unconditional exclusions of IKKT."
+    }
+  ],
+  "readme": "# Research materials\n\n**Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models**\n\nYohtaro Soga · December 8, 2026\n\n[Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript](paper/main.pdf) | 48 pages, 143 references. |\n| [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript and four vector figures. |\n| [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 52 audited public declarations (41 theorems and 11 definitions), in five substantive modules. |\n| [Numerical runner](python/run_all_paper9.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Results](python/paper9_results.json) · [Verification JSON](docs/numerical_verification.json) | Five modules, 27 computed verdicts and 7,326 scientific numeric leaves, as recorded in the supplied audit. |\n| [DESI input data](data/desi_bao/) | Four bundled full-precision Cobaya DR1/DR2 mean and covariance files, with provenance in Appendix A.2 and VERIFICATION.md. |\n| [Figure generation](scripts/generate_figures.py) · [Prior literature](PRIOR_ART.md) · [Verification scope](VERIFICATION.md) · [Checksums](SHA256SUMS) | Reproduction, evidence boundary and current public byte identities. |\n\n## Reproduction\n\nUse a working copy. The Python scripts regenerate numerical results and figures. The supplied record uses Python 3.14.7 with pinned dependencies; the archived JSON mirrors are byte-identical. The canonical scientific payload digest excludes volatile timing/hash fields.\n\n```sh\npython -m pip install -r scripts/requirements-lock.txt\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0 python -W error python/run_all_paper9.py\nSOURCE_DATE_EPOCH=0 python scripts/generate_figures.py\n```\n\nFrom `lean4/`, with elan and the pinned toolchain:\n\n```sh\nlake exe cache get\nlake build OSTQD_BGIND_IKKT_COSMO\nlake env lean OSTQD_BGIND_IKKT_COSMO/AxiomCheck.lean\n```\n\nFrom the materials directory, use `bash scripts/build_pdf.sh` with the documented TeX environment. The original PDF and scientific sources are retained; the literature and verification Markdown have only minor editorial wording cleanup. The current published-file checksums are authoritative for those two documents. The recorded scientific checks are not independently rerun by the site builder. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-background-independent-ikkt.pdf).\n",
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/background-independent-matrix-obstructions/README.md",
+      "content": "# Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models\n\nYohtaro Soga · December 8, 2026\n\nThe ninth OSTQD study tests background-independent matrix dynamics through a homogeneous doubled-contour virial obstruction, four-overlap center algebras and modular combs, six-matrix stability and certified bootstrap bounds, and conditional cosmological-clock and BAO constraints.\n\n| Result | Scope |\n| --- | --- |\n| Theorem 1 | Nonzero virial weight for coupling-independent homogeneous unnormalized SK branch-difference gluing, with boundary hypotheses; scale-broken constructive control. |\n| Theorem 2 | Quadratic-center trichotomy, analytic triality qubit, finite-dimensional optimal-probe leading rate. |\n| Theorem 3 | Five representative internal spaces; conservative Jordan structure, dissipative instability, finite interior CW curvatures under IR condition. |\n| Proposition 1 | Certified six-variable principal-submatrix Level-3 relaxation; not a physical planar runaway theorem. |\n| Theorem 4 | Weyl-invariant conditional clock sum rules and specified matter-frame DESI comparisons. |\n| Theorem 5 | Conditional thermal scaling, GW transfer benchmark, reduced orientifold holonomy. |\n\n[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models (this study)\n\nThe restrictions apply to stated kernels, representative backgrounds and effective cosmological hypotheses. Full complex-Pfaffian dynamics, continuum modular gluing, general internal-space stability, non-product matter coupling and dynamical evaporation remain open.\n"
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |",
+      "new": "| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |\n| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](quantum-gravity/background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](quantum-gravity/background-independent-matrix-obstructions/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |",
+      "new": "| **Paper 8.** [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](multi-probe-qrf-holonomy-bfss-selection/README.md) | Multi-probe readout rigidity, collective singlet tomography, quadratic clocks, holonomy and Spin(9) thermal response, scoped valley and reconstruction bounds. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) · [PDF](multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) · [Research materials](multi-probe-qrf-holonomy-bfss-selection/materials/README.md) |\n| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](background-independent-matrix-obstructions/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md",
+      "old": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)",
+      "new": "- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md",
+      "old": "- Paper 8: Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics (this study)",
+      "new": "- Paper 8: Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics (this study)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "| Evidence, reproduction and formal-to-claim boundary (§6, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-verification) |",
+      "new": "| Evidence, reproduction and formal-to-claim boundary (§6, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/general.html#general-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/student.html#student-verification) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html#expert-verification) |\n\n## Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Observer-separated dynamics and assumptions (§§1–2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-foundation) |\n| Scale Ward identity and doubled-SK obstruction (Theorem 1, Lemma 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-scale) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-scale) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-scale) |\n| Berezin and KNT controls; scale-broken bath (Lemmas 2–3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-restore) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-restore) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-restore) |\n| Four-overlap centers and SO(8) triality (Theorem 2a, Lemma 4) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-centers) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-centers) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-centers) |\n| Connes cocycle, optimal-probe rate and CLPW (Theorem 2b, Lemma 5) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-cocycle) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-cocycle) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-cocycle) |\n| Six-matrix spaces, Coriolis and Jordan/KTC dynamics (Theorem 3a) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-rotation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-rotation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-rotation) |\n| Myers orbits and finite one-loop curvature (Theorem 3b–d, Lemmas 6–7, Appendix A.1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-cw) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-cw) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-cw) |\n| Six-variable Level-3 bootstrap (Proposition 1, Appendix A.3) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-bootstrap) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-bootstrap) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-bootstrap) |\n| Weyl-invariant clock sum rules (Theorem 4a, Appendix A.2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-clocks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-clocks) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-clocks) |\n| Transient dynamics, flat branches and running (Theorem 4b–c) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-transient) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-transient) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-transient) |\n| Hierarchy, mirage gravity and DESI likelihoods (Theorem 4d) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-mirage) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-mirage) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-mirage) |\n| Thermal scaling, GW and orientifold controls (Theorem 5, Lemma 8) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-thermal) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-thermal) |\n| Scientific scope and reproduction (§8, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-scope) |"
+    }
+  ]
+}
