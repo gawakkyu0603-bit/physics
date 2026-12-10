@@ -387,14 +387,24 @@
       "sha256": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
     },
     {
+      "path": "downloads/problem-99-ppt-sharing.pdf",
+      "role": "document",
+      "sha256": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514"
+    },
+    {
+      "path": "downloads/problem-99-ppt-sharing.zip",
+      "role": "document",
+      "sha256": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
+    },
+    {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "9d30a36b77bde4b84296747083ba2e344844174725da78e8bae9ac3b4adb3b0f"
+      "sha256": "83ad0da0521f0d2237b22ad2be8e6a9ca153199043372f53571f1f15e31b43c3"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "f158a9d2b3daf15a86cefb9b16396c8a496b584b1bd6f1fdaf010a24a2f0489b"
+      "sha256": "24abe3d8e65917c7e429ba9b9b5fb6cc1618454868f428589213ef8604116e28"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -877,6 +887,26 @@
       "sha256": "28cdd20556a228485a284e25fb5beb070b0f1704d893fd8542bccf4c6761e7fe"
     },
     {
+      "path": "en/openrsi-physics/problem-99-ppt-sharing/expert.html",
+      "role": "page",
+      "sha256": "7ccacfae691c981b71aec9a385cc6f8ff00f5caf34e782c6a8fdcfc53c68b3ef"
+    },
+    {
+      "path": "en/openrsi-physics/problem-99-ppt-sharing/general.html",
+      "role": "page",
+      "sha256": "c802961efc286ded4665b611314386b85b8ce0edf37c1683784b27f06ccd0e19"
+    },
+    {
+      "path": "en/openrsi-physics/problem-99-ppt-sharing/index.html",
+      "role": "page",
+      "sha256": "00e0a17afa2044bdc26217c809d994ad7f3d98febc7ca454e3ac5ad997b4a417"
+    },
+    {
+      "path": "en/openrsi-physics/problem-99-ppt-sharing/student.html",
+      "role": "page",
+      "sha256": "d42d13bcbb119d3b1513f65da6f8397bab59315f665a04cac7e5dcd48834fe7f"
+    },
+    {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
       "sha256": "b0272194e602e372d88f13477cb78c24b03dbdcb1455d1c6e10f011e9a0ab109"
@@ -1064,12 +1094,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "220bfa391915826c2e7fbd4c789e30450e164c99b70ca7b66f44a5ae653b616b"
+      "sha256": "1b99eb4cc7f5c65f83e1c64c5bea0039154b8f3eef870a4e703073556e0cf648"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "3efb47ba8a72b5db18b4b1027d2fd93cc52c4dc2fab05e852def34aa0b361016"
+      "sha256": "2f52b497f2d0e3e802410a103864c4b4ef5e0b15734764a3870c6aac9422d69d"
     }
   ]
 }

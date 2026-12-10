@@ -1786,6 +1786,53 @@
           "sha256": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda"
         }
       ]
+    },
+    {
+      "field": "openrsi-physics",
+      "slug": "problem-99-ppt-sharing",
+      "title": "OpenRSI-Physics Frontier Problem 99 · A finite sharing obstruction from product vectors in a state kernel",
+      "short_title": "OpenRSI-Physics Frontier Problem 99",
+      "version": "1",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-10",
+      "summary": {
+        "en": "A kernel made up in part of unextendible product vectors bounds how many receivers can share the same quantum marginal. For a class of entangled pairs of three-level systems, exactly two receivers are possible."
+      },
+      "scope": {
+        "en": [
+          "For a state on systems of dimensions r and s, an unextendible family of product vectors in its kernel rules out sharing the same marginal with r receivers on the second system. A quantitative witness also applies to states with small positive overlap.",
+          "Normalized complement projectors of orthogonal two-qutrit unextendible product bases admit two receivers and exclude three in either direction. The benchmark asks for a composition of two PPT channels that already excludes two receivers; that objective remains open."
+        ]
+      },
+      "source_path": "OpenRSI-Physics/problem-99-ppt-sharing",
+      "source_ref": "f5442f338ed6517bfd9d00cdd6e724bc0b102aef",
+      "submission_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/462",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "problem-99-ppt-sharing-",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/problem-99-ppt-sharing.pdf",
+          "source_path": "OpenRSI-Physics/problem-99-ppt-sharing/github-publication/expanded/Problem-99-ppt-sharing-paper.pdf",
+          "sha256": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514",
+          "page_count": 5
+        },
+        {
+          "id": "reproducibility",
+          "label": "Reproducibility archive",
+          "path": "downloads/problem-99-ppt-sharing.zip",
+          "source_path": "OpenRSI-Physics/problem-99-ppt-sharing/github-publication/Problem-99-ppt-sharing-reproducibility.zip",
+          "sha256": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
+        }
+      ]
     }
   ],
   "languages": [

@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 136,
-    "article_pages": 99,
-    "local_links": 4756,
-    "paper_source_links": 218,
+    "html_pages": 140,
+    "article_pages": 102,
+    "local_links": 4892,
+    "paper_source_links": 222,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -85,7 +85,9 @@
       "downloads/problem-63-arboreal-gas.pdf": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493",
       "downloads/problem-63-arboreal-gas.zip": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd",
       "downloads/problem-63-arboreal-gas-rank-one.pdf": "a8212ad058163aa20595188ab52c8dca053170a6df162b7569d322b411ba9a99",
-      "downloads/problem-63-arboreal-gas-rank-one.zip": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda"
+      "downloads/problem-63-arboreal-gas-rank-one.zip": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda",
+      "downloads/problem-99-ppt-sharing.pdf": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514",
+      "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -703,6 +705,22 @@
           "sha256",
           "source_bytes"
         ]
+      },
+      "openrsi-physics/problem-99-ppt-sharing/v1/main": {
+        "path": "downloads/problem-99-ppt-sharing.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-99-ppt-sharing/v1/reproducibility": {
+        "path": "downloads/problem-99-ppt-sharing.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
       }
     },
     "configured_languages": [
@@ -741,11 +759,12 @@
       "openrsi-physics/problem-20-permanental-dominance": "1",
       "openrsi-physics/problem-34-central-configurations": "1",
       "openrsi-physics/problem-42-gluon-colour": "1",
-      "openrsi-physics/problem-63-arboreal-gas": "1"
+      "openrsi-physics/problem-63-arboreal-gas": "1",
+      "openrsi-physics/problem-99-ppt-sharing": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 138,
-    "sitemap_urls": 136
+    "hreflang_links": 142,
+    "sitemap_urls": 140
   },
   "error_count": 0,
   "errors": []

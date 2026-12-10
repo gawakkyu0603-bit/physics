@@ -889,5 +889,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 8
+  },
+  "en/openrsi-physics/problem-99-ppt-sharing/general.html": {
+    "source_text_characters_including_tex": 2936,
+    "source_words_including_tex": 461,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 9
+  },
+  "en/openrsi-physics/problem-99-ppt-sharing/student.html": {
+    "source_text_characters_including_tex": 3168,
+    "source_words_including_tex": 501,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 9
+  },
+  "en/openrsi-physics/problem-99-ppt-sharing/expert.html": {
+    "source_text_characters_including_tex": 3323,
+    "source_words_including_tex": 501,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 0,
+    "tables": 0,
+    "h2_sections": 9
   }
 }
