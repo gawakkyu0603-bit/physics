@@ -513,31 +513,31 @@
     "h2_sections": 4
   },
   "en/openrsi-physics/pc621/general.html": {
-    "source_text_characters_including_tex": 3266,
-    "source_words_including_tex": 535,
+    "source_text_characters_including_tex": 3815,
+    "source_words_including_tex": 616,
     "math_expressions": 2,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 10
+    "h2_sections": 11
   },
   "en/openrsi-physics/pc621/student.html": {
-    "source_text_characters_including_tex": 3560,
-    "source_words_including_tex": 551,
+    "source_text_characters_including_tex": 4096,
+    "source_words_including_tex": 626,
     "math_expressions": 6,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 10
+    "h2_sections": 11
   },
   "en/openrsi-physics/pc621/expert.html": {
-    "source_text_characters_including_tex": 3829,
-    "source_words_including_tex": 540,
+    "source_text_characters_including_tex": 4381,
+    "source_words_including_tex": 618,
     "math_expressions": 7,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 10
+    "h2_sections": 11
   },
   "en/openrsi-physics/pc623/general.html": {
     "source_text_characters_including_tex": 4183,
@@ -864,30 +864,30 @@
     "h2_sections": 10
   },
   "en/openrsi-physics/problem-63-arboreal-gas/general.html": {
-    "source_text_characters_including_tex": 2063,
-    "source_words_including_tex": 345,
+    "source_text_characters_including_tex": 2519,
+    "source_words_including_tex": 419,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 7
+    "h2_sections": 8
   },
   "en/openrsi-physics/problem-63-arboreal-gas/student.html": {
-    "source_text_characters_including_tex": 2059,
-    "source_words_including_tex": 318,
+    "source_text_characters_including_tex": 2555,
+    "source_words_including_tex": 392,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 7
+    "h2_sections": 8
   },
   "en/openrsi-physics/problem-63-arboreal-gas/expert.html": {
-    "source_text_characters_including_tex": 2256,
-    "source_words_including_tex": 328,
+    "source_text_characters_including_tex": 2789,
+    "source_words_including_tex": 401,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
     "tables": 0,
-    "h2_sections": 7
+    "h2_sections": 8
   }
 }

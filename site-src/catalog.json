@@ -1037,7 +1037,8 @@
       "scope": {
         "en": [
           "On a tree, paths within each of two families are edge-disjoint, while paths from opposite families may overlap. An exact two-state expression also applies when a finite two-terminal ferromagnetic network replaces each tree edge and observations use its terminals.",
-          "For ordinary tree interactions, zonal spherical harmonics admit an exact product formula when the graph of path overlaps is a forest. The official problem for arbitrary finite graphs and products remains open."
+          "For ordinary tree interactions, zonal spherical harmonics admit an exact product formula when the graph of path overlaps is a forest. The official problem for arbitrary finite graphs and products remains open.",
+          "In a two-terminal network, each satellite pair can have its own proportional attachment profile. The joint density of two pair readings has positive minors of every order, with an explicit lower bound whose coefficient is optimal. The general graph conjecture remains open."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc621/github-publication",
@@ -1067,6 +1068,21 @@
           "path": "downloads/pc621.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc621/github-publication/PC-621-reproducibility.zip",
           "sha256": "f39140d877552984aab827a4e2356f1a19adf10bdb47e2b3dbab5883eb5d4b4c"
+        },
+        {
+          "id": "two-terminal",
+          "label": "Correlations of satellite spin pairs",
+          "path": "downloads/pc621-two-terminal.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc621/two-terminal/github-publication/expanded/PC-621-two-terminal-paper.pdf",
+          "sha256": "18d8588a51e22fee5750cb22245e7048e4bbbf204f55e47a62ceb29348566477",
+          "page_count": 3
+        },
+        {
+          "id": "two-terminal-archive",
+          "label": "Correlations of satellite spin pairs — reproducibility files",
+          "path": "downloads/pc621-two-terminal.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc621/two-terminal/github-publication/PC-621-two-terminal-reproducibility.zip",
+          "sha256": "2a795de77db24f12c1a27cd39c2d0963e15f41177186b3ec6d9fb71959b0e600"
         }
       ]
     },
@@ -1722,7 +1738,8 @@
       "scope": {
         "en": [
           "With positive rim weights fixed, each marked-edge numerator has a sharp infimum over all positive spoke weights. A negative coefficient occurs exactly for a nonincident spoke and rim.",
-          "All-pair strict negative correlation for every positive field holds precisely for a full-rim multiplier between zero and one. The official forest task seeks a positive-covariance graph. The archived ordinary-wheel control received A/L0 and zero points."
+          "All-pair strict negative correlation for every positive field holds precisely for a full-rim multiplier between zero and one. The official forest task seeks a positive-covariance graph. The archived ordinary-wheel control received A/L0 and zero points.",
+          "On every complete bipartite graph with four rows and at least two columns, distinct marked edges have strictly negative covariance when the ordinary weights factor into row and column activities. The two marked weights are arbitrary positive numbers. The search for a positive covariance on a general graph remains open."
         ]
       },
       "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/github-publication",
@@ -1752,6 +1769,21 @@
           "path": "downloads/problem-63-arboreal-gas.zip",
           "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/github-publication/Problem-63-arboreal-gas-reproducibility.zip",
           "sha256": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
+        },
+        {
+          "id": "rank-one",
+          "label": "Rank-one weighted bipartite forests",
+          "path": "downloads/problem-63-arboreal-gas-rank-one.pdf",
+          "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/rank-one-bipartite/github-publication/expanded/Problem-63-rank-one-paper.pdf",
+          "sha256": "a8212ad058163aa20595188ab52c8dca053170a6df162b7569d322b411ba9a99",
+          "page_count": 4
+        },
+        {
+          "id": "rank-one-archive",
+          "label": "Rank-one weighted bipartite forests — reproducibility files",
+          "path": "downloads/problem-63-arboreal-gas-rank-one.zip",
+          "source_path": "OpenRSI-Physics/problem-63-arboreal-gas/rank-one-bipartite/github-publication/Problem-63-rank-one-reproducibility.zip",
+          "sha256": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda"
         }
       ]
     }

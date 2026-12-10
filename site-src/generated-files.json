@@ -177,6 +177,16 @@
       "sha256": "b9272e85eaca475c3d9624d7efc6c1d5fbaed5a8ef75483dcd974142254c183a"
     },
     {
+      "path": "downloads/pc621-two-terminal.pdf",
+      "role": "document",
+      "sha256": "18d8588a51e22fee5750cb22245e7048e4bbbf204f55e47a62ceb29348566477"
+    },
+    {
+      "path": "downloads/pc621-two-terminal.zip",
+      "role": "document",
+      "sha256": "2a795de77db24f12c1a27cd39c2d0963e15f41177186b3ec6d9fb71959b0e600"
+    },
+    {
       "path": "downloads/pc621.pdf",
       "role": "document",
       "sha256": "7523c685dd94677277fba1a44a1d3d9e219c85abd255952ccf8ba25cd64aee9c"
@@ -355,6 +365,16 @@
       "path": "downloads/problem-5-hubbard-encoding.zip",
       "role": "document",
       "sha256": "01c3a58bae20c5ff0293f6dab86e2a5214f452f5fd1eb946da619de998e50b43"
+    },
+    {
+      "path": "downloads/problem-63-arboreal-gas-rank-one.pdf",
+      "role": "document",
+      "sha256": "a8212ad058163aa20595188ab52c8dca053170a6df162b7569d322b411ba9a99"
+    },
+    {
+      "path": "downloads/problem-63-arboreal-gas-rank-one.zip",
+      "role": "document",
+      "sha256": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda"
     },
     {
       "path": "downloads/problem-63-arboreal-gas.pdf",
@@ -579,22 +599,22 @@
     {
       "path": "en/openrsi-physics/pc621/expert.html",
       "role": "page",
-      "sha256": "88b8c67503fee9b0944feae9a14364786772f03dd79df516103cb793787074e8"
+      "sha256": "6392f7a05c2643b66d327cf099885a7d19df73e8427a0444e3333fb5af3698d6"
     },
     {
       "path": "en/openrsi-physics/pc621/general.html",
       "role": "page",
-      "sha256": "80380fac5cb83a6affb0ccff939acbf3eb78e4acb9a64e55e9e37951eeaa1f1d"
+      "sha256": "c689b53d1981740ea7c1ccd15fe46c428e6908f7f08655c3b31ce2636a70b076"
     },
     {
       "path": "en/openrsi-physics/pc621/index.html",
       "role": "page",
-      "sha256": "47a2e073cf2b3017d332266a3fff4d85c15de5cd6842cbaaa51757afa43601be"
+      "sha256": "474aefc5780c07ebee90f8d1ad1ed0f962b66e7964c78732d60d96d71f45c59b"
     },
     {
       "path": "en/openrsi-physics/pc621/student.html",
       "role": "page",
-      "sha256": "45a734153a96a1ac7edc0b3455459524d83c14a50c0124986466d8d1a6ca469a"
+      "sha256": "830103daa68dcc6d904af3a97bda89a46f51c3fbe55681c51759ef8e0ae69d42"
     },
     {
       "path": "en/openrsi-physics/pc623/expert.html",
@@ -839,22 +859,22 @@
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/expert.html",
       "role": "page",
-      "sha256": "6b2162aa5138e58c5ed9146e4da68b1bf6f6c2a5ca161a4beec4c7625f3f89bd"
+      "sha256": "0e5a4f0a5a306f1b71315c160c3358ec2e48dbfa5c734912d8e6cd5f825eabc6"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/general.html",
       "role": "page",
-      "sha256": "4a1d433e18ef930c3fe3aaf39829036df7dacd2d7210b9fc97a82a635bb42ce7"
+      "sha256": "b168f2134ce34eee1702a61624cf718c5664571434e7584b4a15e170fbeb233b"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/index.html",
       "role": "page",
-      "sha256": "c670f3d8afe46375ae623a41feff918f12570836219d9e11c2a7feb59290c6d3"
+      "sha256": "92ec345fcfef18e78f8d6e96f4f8cc6c4758b3fef380b21f945bf0197e2ec29c"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/student.html",
       "role": "page",
-      "sha256": "2419da2a5c524569701c27f77497b2440a62ae1a0cc5ca21fcfb0196a5ee9084"
+      "sha256": "28cdd20556a228485a284e25fb5beb070b0f1704d893fd8542bccf4c6761e7fe"
     },
     {
       "path": "en/quantum-gravity/index.html",

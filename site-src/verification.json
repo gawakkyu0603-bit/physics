@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 136,
     "article_pages": 99,
-    "local_links": 4710,
+    "local_links": 4756,
     "paper_source_links": 218,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -46,6 +46,8 @@
       "downloads/pc418.zip": "b9272e85eaca475c3d9624d7efc6c1d5fbaed5a8ef75483dcd974142254c183a",
       "downloads/pc621.pdf": "7523c685dd94677277fba1a44a1d3d9e219c85abd255952ccf8ba25cd64aee9c",
       "downloads/pc621.zip": "f39140d877552984aab827a4e2356f1a19adf10bdb47e2b3dbab5883eb5d4b4c",
+      "downloads/pc621-two-terminal.pdf": "18d8588a51e22fee5750cb22245e7048e4bbbf204f55e47a62ceb29348566477",
+      "downloads/pc621-two-terminal.zip": "2a795de77db24f12c1a27cd39c2d0963e15f41177186b3ec6d9fb71959b0e600",
       "downloads/pc623.pdf": "83ac5df0be50bc6e9fbcc4d286a89787d47342cf7af2f6e0c1067bcce981d8c3",
       "downloads/pc623.zip": "ede9ef37fa44c8d495262142fd7afeb602a2bb86ceb9715160cca8ff88755b39",
       "downloads/pc631.pdf": "8e4234869620b870ea977599178b97c27b69691157bb5a6a4259c5afb9532a3c",
@@ -81,7 +83,9 @@
       "downloads/problem-42-gluon-colour.pdf": "fabcee803352e58737ad408d52d5f664508c0fce56b8fec662f20c203262a5fc",
       "downloads/problem-42-gluon-colour.zip": "9b4b46e5a6cb390557b05082b19fdab9bce0be5d43999f43624c1b67e921f248",
       "downloads/problem-63-arboreal-gas.pdf": "c8e57144fa742d8f8f6e34f516fb2c6944f9af404a34faaa573415f2cf0dd493",
-      "downloads/problem-63-arboreal-gas.zip": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
+      "downloads/problem-63-arboreal-gas.zip": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd",
+      "downloads/problem-63-arboreal-gas-rank-one.pdf": "a8212ad058163aa20595188ab52c8dca053170a6df162b7569d322b411ba9a99",
+      "downloads/problem-63-arboreal-gas-rank-one.zip": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -380,6 +384,22 @@
           "source_bytes"
         ]
       },
+      "openrsi-physics/pc621/v1/two-terminal": {
+        "path": "downloads/pc621-two-terminal.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc621/v1/two-terminal-archive": {
+        "path": "downloads/pc621-two-terminal.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
       "openrsi-physics/pc623/v1/main": {
         "path": "downloads/pc623.pdf",
         "identity": "verified",
@@ -662,6 +682,22 @@
       },
       "openrsi-physics/problem-63-arboreal-gas/v1/reproducibility": {
         "path": "downloads/problem-63-arboreal-gas.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-63-arboreal-gas/v1/rank-one": {
+        "path": "downloads/problem-63-arboreal-gas-rank-one.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-63-arboreal-gas/v1/rank-one-archive": {
+        "path": "downloads/problem-63-arboreal-gas-rank-one.zip",
         "identity": "verified",
         "methods": [
           "sha256",
