@@ -1,0 +1,17 @@
+$ python -B check_full_spark_bound.py
+Exact LDL pivots for sum H_(ABj) minus I/250: 2819/1250 4731549/3523750 529392909/394295750 6432073/15616310 13445562911/40200456250 466527839306071/379837152235750 332237555688673/281040867051850 797686076799/401088388450
+Dual expectation in the singlet state: -1/500
+Tiles, 3 copies: modular Gram rank 81/81
+
+$ python -B audit_99_tiles.py
+Tiles: rank over F_101 = 81 of 81 (135 product-contraction rows).
+Exact real (2,2) extension: both swaps invariant, all 81 marginal entries checked.
+
+$ python -B audit_99_input_rank.py
+column labels [(0, 0), (0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (1, 3), (2, 2), (2, 3), (3, 3)]
+row labels [(0, 1, 0, 1), (0, 1, 0, 2), (0, 1, 0, 3), (0, 1, 1, 2), (0, 1, 1, 3), (0, 1, 2, 3), (0, 2, 0, 2), (0, 2, 0, 3), (0, 2, 1, 2), (1, 2, 1, 2)]
+10 x 10 determinant mod 101 = 21
+
+$ python -B verified_99_reference.py path/to/separately-obtained/baseline-certificate.json
+Exact: 0 < normalized frame overlap < 10^-102 < 10^-85 < finite-copy threshold.
+Endpoint: 10 equal output systems; reduced signed slack exceeds 10^-85 - 10^-102.
