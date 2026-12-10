@@ -1,0 +1,25 @@
+$ python -B verify.py
+a=1.25  x=0.125  z=0.250  R=0.0014611884829534  absolute difference < 1e-40
+a=1.25  x=0.250  z=0.750  R=0.79915823540391  absolute difference < 1e-40
+a=1.25  x=0.000  z=0.500  R=0.0  absolute difference < 1e-40
+a=1.50  x=0.125  z=0.250  R=0.00083382238498028  absolute difference < 1e-40
+a=1.50  x=0.250  z=0.750  R=0.21445117593076  absolute difference < 1e-40
+a=1.50  x=0.000  z=0.500  R=0.0  absolute difference < 1e-40
+a=1.75  x=0.125  z=0.250  R=0.00034472127218013  absolute difference < 1e-40
+a=1.75  x=0.250  z=0.750  R=0.056119865509786  absolute difference < 1e-40
+a=1.75  x=0.000  z=0.500  R=0.0  absolute difference < 1e-40
+
+$ python -B audit_631.py
+B_1 = 0.76832073557309843
+  scale=1/1: determinant / sharp bound = 1.11129907431552
+  scale=1/2: determinant / sharp bound = 1.02566531649653
+  scale=1/4: determinant / sharp bound = 1.00629472344300
+B_2 = 1.2790404524962253
+  scale=1/1: determinant / sharp bound = 2.49695585236850
+  scale=1/2: determinant / sharp bound = 1.22803301021134
+  scale=1/4: determinant / sharp bound = 1.05145474421421
+B_3 = 7.0625458141391381
+  scale=1/1: determinant / sharp bound = 58.7461721541780
+  scale=1/2: determinant / sharp bound = 2.20217626047884
+  scale=1/4: determinant / sharp bound = 1.20782681583308
+Three physical-diagonal (x+z=1) checks passed.

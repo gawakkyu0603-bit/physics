@@ -1,0 +1,21 @@
+{
+  "level": "A",
+  "message": "exact full-forest sums recomputed; valid graph; frontier not reached; built-in records fallback",
+  "milestone": "L0",
+  "records_version": "546368dd7a3e",
+  "scaled_gap": "-11790867237193826496",
+  "scaled_sums": {
+    "Q": "1",
+    "Z": "105492397232",
+    "Z_e": "58731288484",
+    "Z_ef": "28120433198",
+    "Z_f": "50710325848"
+  },
+  "score": 0,
+  "stats": {
+    "bag_width": 5,
+    "max_states": 47,
+    "processed_states": 294
+  },
+  "valid": true
+}

@@ -1,0 +1,11 @@
+Independent exact Cartesian pair-kernel coefficients: 90
+order 2 scale 1 ratio enclosure / 10^8: 128763666 128763667
+order 2 scale 1/2 ratio enclosure / 10^8: 106539183 106539184
+order 2 scale 1/4 ratio enclosure / 10^8: 101597068 101597069
+order 3 scale 1 ratio enclosure / 10^8: 151911301 151911302
+order 3 scale 1/2 ratio enclosure / 10^8: 111041563 111041564
+order 3 scale 1/4 ratio enclosure / 10^8: 102654244 102654245
+order 4 scale 1 ratio enclosure / 10^8: 177246740 177246741
+order 4 scale 1/2 ratio enclosure / 10^8: 115408128 115408129
+order 4 scale 1/4 ratio enclosure / 10^8: 103648935 103648936
+Nonproportional four-spin conditional-mean reversal: exact rational separation.

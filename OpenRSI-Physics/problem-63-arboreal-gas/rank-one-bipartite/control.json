@@ -1,0 +1,12 @@
+{
+  "sectors_including_marks": [
+    "24171216098",
+    "30610855286",
+    "22589892650",
+    "28120433198"
+  ],
+  "partition_function": "105492397232",
+  "gap_including_marks": "-11790867237193826496",
+  "rayleigh_difference_omitting_marks": "82453617043313472",
+  "covariance": "-184232300581153539/173885091777407519716"
+}
