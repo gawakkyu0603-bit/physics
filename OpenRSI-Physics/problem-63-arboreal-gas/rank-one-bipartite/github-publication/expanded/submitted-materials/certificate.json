@@ -1,0 +1,27 @@
+{
+  "width": 4,
+  "sorted_active_slices": 75,
+  "coefficient_counts": {
+    "0": {
+      "positive": 7744,
+      "negative": 0,
+      "minimum": 1,
+      "maximum": 18144000,
+      "first_negative": null
+    },
+    "1": {
+      "positive": 14026,
+      "negative": 0,
+      "minimum": 1,
+      "maximum": 376320,
+      "first_negative": null
+    },
+    "2": {
+      "positive": 8468,
+      "negative": 0,
+      "minimum": 1,
+      "maximum": 60480,
+      "first_negative": null
+    }
+  }
+}

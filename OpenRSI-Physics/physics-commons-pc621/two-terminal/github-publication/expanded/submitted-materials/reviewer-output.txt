@@ -1,0 +1,4 @@
+Cov(S1^2,S2^2), axial tensors and integrated channel 2.7716728205340324e-06 2.771674409762781e-06
+minor/bound at eps=1,1/2,1/4,1/8 [2.628558669673116, 1.2772913571362072, 1.063312778420096, 1.0154787714493219]
+counterexample means at -0.99999, 0 0.9925101372672724 0.9861741517147989
+W4 absent from the augmented K2,4; all one-vertex minors checked
