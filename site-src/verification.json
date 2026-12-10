@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 136,
     "article_pages": 99,
-    "local_links": 4687,
+    "local_links": 4710,
     "paper_source_links": 218,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -52,6 +52,8 @@
       "downloads/pc631.zip": "8be80141b4d3a3a6f2c78b0df57bc8d91f9c3a7c7122f0548a3ffe98665cab1f",
       "downloads/pc631-continuum.pdf": "ec3fe321936617536f08b959241da4387ad4cd09903481d383628da4f547a005",
       "downloads/pc631-continuum.zip": "46869ac71a140aa9df946b124e2e5f503f7fed713edd58f95b22e59fd2fbd4dc",
+      "downloads/pc631-separated-kernel.pdf": "0ecf023fc52648f2382b990cc30ffb464a4fa5ffc6dc7a935086f0d23d2087b1",
+      "downloads/pc631-separated-kernel.zip": "d4652fbfcaa1cf6308a7c7152ae9a30ec178baf982e71db4bbf229443f8b9c29",
       "downloads/pc651.pdf": "45e58a1296ac8f9330478fea9d5189f06dd3b01557bd0ad0572881f9383cf9c3",
       "downloads/pc651.zip": "eda9bb93aeda7b642612f9ac58e3739680635675e7f772293a7ea1074342ac98",
       "downloads/pc651-strong-edges.pdf": "a3df8cf6426c583c8ea08d74dda34b633940fe96415c7bc9741bf8270d6e8080",
@@ -420,6 +422,22 @@
       },
       "openrsi-physics/pc631/v1/continuum-archive": {
         "path": "downloads/pc631-continuum.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc631/v1/separated-kernel": {
+        "path": "downloads/pc631-separated-kernel.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc631/v1/separated-kernel-archive": {
+        "path": "downloads/pc631-separated-kernel.zip",
         "identity": "verified",
         "methods": [
           "sha256",

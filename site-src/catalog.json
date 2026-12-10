@@ -1130,7 +1130,8 @@
       "scope": {
         "en": [
           "The chain has fixed endpoints and stochastic swaps of adjacent momenta. The pointwise temperature comparison holds for fixed positive mechanical parameters. The reference-temperature limit, its spatial kernel and the universal amplitude are open.",
-          "A companion paper constructs the unique continuum inverse kernel, proves a sharp cutoff-error exponent, and evaluates a separate Green–Kubo spectral identity. The microscopic covariance limit remains open."
+          "A companion paper constructs the unique continuum inverse kernel, proves a sharp cutoff-error exponent, and evaluates a separate Green–Kubo spectral identity. The microscopic covariance limit remains open.",
+          "A further supplement gives a positive integral for the remainder after removing a boundary-profile product. It yields sharp pointwise and determinant bounds for separated entries of the continuum kernel."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc631/github-publication",
@@ -1175,6 +1176,21 @@
           "path": "downloads/pc631-continuum.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc631/continuum-kernel/github-publication/PC-631-continuum-reproducibility.zip",
           "sha256": "46869ac71a140aa9df946b124e2e5f503f7fed713edd58f95b22e59fd2fbd4dc"
+        },
+        {
+          "id": "separated-kernel",
+          "label": "Sharp bounds for separated points",
+          "path": "downloads/pc631-separated-kernel.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/separated-kernel/github-publication/expanded/PC-631-separated-kernel-paper.pdf",
+          "sha256": "0ecf023fc52648f2382b990cc30ffb464a4fa5ffc6dc7a935086f0d23d2087b1",
+          "page_count": 3
+        },
+        {
+          "id": "separated-kernel-archive",
+          "label": "Sharp bounds for separated points — reproducibility files",
+          "path": "downloads/pc631-separated-kernel.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc631/separated-kernel/github-publication/PC-631-separated-kernel-reproducibility.zip",
+          "sha256": "d4652fbfcaa1cf6308a7c7152ae9a30ec178baf982e71db4bbf229443f8b9c29"
         }
       ]
     },
