@@ -30,5 +30,6 @@ The eighth OSTQD study derives multi-probe readout rigidity and collective singl
 - Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)
 - Paper 8: Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics (this study)
 - Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)
+- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)
 
 The paper does not derive broadcasting from full interacting BFSS, establish full-band confinement type at fixed bosonic width, reconstruct four-dimensional gravity, or resolve single-trial actualization. The numerical truncations and conditional no-go results have explicit hypotheses.

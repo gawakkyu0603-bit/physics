@@ -1,0 +1,131 @@
+OSTQD_MATRIX_KMS_HSMI Lean 4.36.0 Genuine Clean-Build Verification Log
+Toolchain: leanprover/lean4:v4.36.0
+Lean:      Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib4:  v4.36.0 (fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+Build Mode: Genuine clean compilation after removing .lake/build completely (offline Mathlib4 v4.36.0 .oleans via .lake/packages symlink; ZERO Replayed project modules)
+Completed UTC: 2026-12-10T11:39:52Z
+Glyph Note: The ⚠ glyphs on Built/Ran lines below are solely Mathlib4 v4.36.0's optional `module`-system import advisory (0 errors, 0 code/linter warnings).
+Audited Public Declarations: 71 / 71 (40 theorems + 31 definitions; 63 private helpers; 0 unaudited; exact bijection)
+Forbidden Tokens: 0 matches in Lean source code (sorry|admit|axiom|unsafe|implemented_by|native_decide|ofReduceBool|trustCompiler|extern)
+Internal-ID Token Audit (case-insensitive across all Lean modules, root, AxiomCheck, README.md, lakefile.toml, and lake-manifest.json): 0 matches
+Code/Linter Warnings: 0 (only Mathlib4 v4.36.0 optional module-system import advisories)
+Encoding Audit: Pure UTF-8 (no BOM), LF-only (0 CR bytes) across all files
+
+=== Forbidden-token & Internal-ID Audit ===
+Forbidden-token audit: 0 matches
+Internal-ID audit (case-insensitive): 0 matches
+
+=== Public Declaration Bijection Audit ===
+Modules: 5
+Module1_HSMIAccardiCecchini.lean: 7 defs, 9 theorems (16 public), 8 private helpers
+Module2_PincerAliasing.lean: 4 defs, 7 theorems (11 public), 17 private helpers
+Module3_BMFAAndPerturbative.lean: 7 defs, 4 theorems (11 public), 12 private helpers
+Module4_DivFreeGRAndSOS.lean: 9 defs, 10 theorems (19 public), 21 private helpers
+Module5_GaugeAndParastatistics.lean: 4 defs, 10 theorems (14 public), 5 private helpers
+Public declarations: 71 (40 theorems, 31 definitions); private helpers: 63
+AxiomCheck #print axioms entries: 71
+Missing from AxiomCheck: 0
+Extra in AxiomCheck: 0
+Exact bijection: True
+
+=== Genuine Clean Build (lake build OSTQD_MATRIX_KMS_HSMI) ===
+⚠ [7232/7244] Built OSTQD_MATRIX_KMS_HSMI.Module3_BMFAAndPerturbative (33s)
+⚠ [7233/7244] Ran OSTQD_MATRIX_KMS_HSMI.Module3_BMFAAndPerturbative:irArts
+⚠ [7234/7244] Built OSTQD_MATRIX_KMS_HSMI.Module1_HSMIAccardiCecchini (85s)
+⚠ [7235/7244] Ran OSTQD_MATRIX_KMS_HSMI.Module1_HSMIAccardiCecchini:irArts
+⚠ [7236/7244] Built OSTQD_MATRIX_KMS_HSMI.Module5_GaugeAndParastatistics (99s)
+⚠ [7237/7244] Ran OSTQD_MATRIX_KMS_HSMI.Module5_GaugeAndParastatistics:irArts
+⚠ [7238/7244] Built OSTQD_MATRIX_KMS_HSMI.Module4_DivFreeGRAndSOS (132s)
+⚠ [7239/7244] Ran OSTQD_MATRIX_KMS_HSMI.Module4_DivFreeGRAndSOS:irArts
+⚠ [7240/7244] Built OSTQD_MATRIX_KMS_HSMI.Module2_PincerAliasing (148s)
+⚠ [7241/7244] Ran OSTQD_MATRIX_KMS_HSMI.Module2_PincerAliasing:irArts
+✔ [7242/7244] Built OSTQD_MATRIX_KMS_HSMI (3.7s)
+Build completed successfully (7244 jobs).
+Replayed project modules: 0
+(Note: Each Built/Ran step emitted only Mathlib4 v4.36.0 optional module-system import advisories: "imports `Mathlib.*` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file". Zero errors and zero code/linter warnings.)
+
+=== AxiomCheck (lake env lean OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean) ===
+'OSTQD_MATRIX_KMS_HSMI.kmsSymWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.kmsAntiWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.weightedInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.gramInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.acMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.acMultDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.fixedPointDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.kms_weight_fdr_and_hyperbolic_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.kms_real_subspace_isometry_and_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.kms_one_particle_frequency_tomita_takesaki' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.gram_one_particle_tomita_takesaki_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.minus_hsmi_sign_and_borchers_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.modified_accardi_cecchini_cyclic_vanishing_and_noncyclic_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.fixed_point_defect_criterion_and_takesaki_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.nested_two_observer_generator_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.outer_function_normalized_phase_at_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.evenMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.predErrorSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.aliasingHorizonK2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.hankelMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.k1_l1_universal_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.k2_l2_conjugate_aliasing_universal_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.k2_l1_exact_horizon_positive_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.k2_l1_revival_taxonomy_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.k2_l1_odd_lattice_boundary_inf_zero_no_finite_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.unaliased_hankel_rank_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.general_K_small_tau_sharpness_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.adOp' does not depend on any axioms
+'OSTQD_MATRIX_KMS_HSMI.adIter' does not depend on any axioms
+'OSTQD_MATRIX_KMS_HSMI.oddDoubleFact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.IsBoundedWordSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.IsWordCountSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.SupportIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.tripleConvAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.quantum_adH_word_length_and_term_count_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.bmfa_double_factorial_moment_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.zero_plus_one_d_L_loop_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.sunset_2pi_uv_pole_coefficient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.divFreeKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.rightGaussRadau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.thermalCoordWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.thermalMomWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.monoVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.polyQuadForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.markovLukacsEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.markovLukacsOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.stieltjesTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.division_free_kernel_scalar_and_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.division_free_block_matrix_schur_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.right_gauss_radau_outer_relaxation_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.right_gauss_radau_low_order_instances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.bfss_16f_level1_exact_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.bfss_16f_level1_all_order_resolvent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.sech_sqrt_strict_convex_and_bfss_midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.bfss_mass_deformed_relaxation_mu4_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.bfss_two_atom_sum_rule_inf_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.tanh_eliminated_continuous_sos_weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.freeOscThermalX2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.howeSpCasimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.radialCentrifugal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.gramDet2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.free_1mqm_open_index_kms_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.finite_T_supercharge_comm_vs_anticomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.howe_sp2d_casimir_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.weyl_limit_point_collinear_codimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.d2_n2_algebraic_shift_exclusion_vs_d1_neumann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.d2_n2_gl2_howe_exclusion_and_du_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.d1_partition_sector_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.clifford_trace_zero_and_bfss_gauss_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.ambient_3d_heisenberg_uncertainty_excludes_neumann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_MATRIX_KMS_HSMI.free_neumann_high_temp_exceeds_3d_heisenberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SHA-256 Checksums (All Lean Source & Project Manifest Files) ===
+924860e104953098f2265ffadc40cf2ab6b23b6a28921d713334b1c47c9ae023  OSTQD_MATRIX_KMS_HSMI.lean
+d609920d58f26e2d0354aa6c7805a55cd2321f0b80aee9eae1f8ebce0379ab63  OSTQD_MATRIX_KMS_HSMI/Module1_HSMIAccardiCecchini.lean
+4615ebc130b164062509e8161a79248cacd9f0533208524c624308f13e7b731e  OSTQD_MATRIX_KMS_HSMI/Module2_PincerAliasing.lean
+120e65ccbc50781654d99d92b74c208c0da1180fb7be205b6d0c71459401b0f6  OSTQD_MATRIX_KMS_HSMI/Module3_BMFAAndPerturbative.lean
+05ce16152b43a4c73148c4c19a7f8c80e33c40c0409d2982a225e4fdf344df8b  OSTQD_MATRIX_KMS_HSMI/Module4_DivFreeGRAndSOS.lean
+5a183aa841668c8833339fba13ea2d78244e94a35111080a95c9139f782f7f6c  OSTQD_MATRIX_KMS_HSMI/Module5_GaugeAndParastatistics.lean
+7546fbed2e5fc44f94dfde802fea4a3ac6802b5588b3a28d4bec83d9953434bd  OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+6a06be293dca60c29b45ab39e2d224e66d9d25266a193c802e5beb4d894bdc01  lakefile.toml
+5e252a913b6e1933e488884eef2702cd423ac71752057553bc1dd5b33e8309d1  lake-manifest.json
+536c51cc70391e1ee42f7e8ffc45c36001b18417ce463b7d1cb114714ece736d  README.md

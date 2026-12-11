@@ -513,6 +513,60 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-matrix-kms-hsmi",
+      "field": "quantum-gravity",
+      "archive_slug": "matrix-kms-aliasing-hsmi",
+      "title": "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-11",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 10,
+      "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials",
+      "content_prefix": "ostqd-matrix-kms-hsmi-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "OSTQD–Matrix KMS / Aliasing / HSMI",
+      "summary": {
+        "en": "Continuing the background-independent obstructions of Paper 9, this study examines what thermal matrix bootstrap data can certify about real-time kernels and what remains unidentifiable in continuum half-sided modular inclusions. It establishes conditional bounded-master-field and finite-data obstructions, constructive matrix-KMS and SOS bounds, gauge-singlet diagnostics, and nested modular compression identities."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Explore what finite thermal measurements can establish, why sampled dynamics can be misleading, and what is needed for emergent time."
+        },
+        "student": {
+          "en": "Work through modular conventions, moment-problem bounds, matrix KMS inequalities, supersymmetric sum rules and gauge constraints."
+        },
+        "expert": {
+          "en": "Inspect exact hypotheses, non-identifiability witnesses, rational and SOS certificates, operator-perspective relaxations and the continuum trust boundary."
+        }
+      },
+      "scope": {
+        "en": [
+          "The reading guides cover five theorems, two propositions, two lemmas, both numerical observations, and the proof/formal-inventory appendices.",
+          "The interacting quantum bounded-master-field assumption is unproved. Finite samples do not determine continuum HSMI; the SOS envelopes are conditional on the moment boxes, and unbounded BFSS/BMN relaxations are not physical runaway theorems. The physical gauge-boundary and continuum GNS conclusions retain their explicit hypotheses."
+        ]
+      },
+      "hero_figure": "ostqd-matrix-kms-hsmi-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
+          "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
+          "sha256": "bfbe42a192c0d17146a715446fb7579cbacddec01b865b2a8b781fa264334759",
+          "page_count": 40
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

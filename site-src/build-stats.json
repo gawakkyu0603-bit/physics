@@ -242,6 +242,33 @@
     "tables": 6,
     "h2_sections": 14
   },
+  "en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html": {
+    "source_text_characters_including_tex": 11436,
+    "source_words_including_tex": 1575,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 8,
+    "h2_sections": 14
+  },
+  "en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html": {
+    "source_text_characters_including_tex": 20242,
+    "source_words_including_tex": 2519,
+    "math_expressions": 18,
+    "display_equations": 18,
+    "figures": 5,
+    "tables": 13,
+    "h2_sections": 14
+  },
+  "en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html": {
+    "source_text_characters_including_tex": 29246,
+    "source_words_including_tex": 3661,
+    "math_expressions": 18,
+    "display_equations": 18,
+    "figures": 5,
+    "tables": 13,
+    "h2_sections": 14
+  },
   "en/openrsi-physics/pc268/general.html": {
     "source_text_characters_including_tex": 11753,
     "source_words_including_tex": 1841,

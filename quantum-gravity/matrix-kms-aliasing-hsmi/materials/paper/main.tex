@@ -1,0 +1,1006 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.25cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{placeins}
+\usepackage[factor=500]{microtype}
+\usepackage{xcolor}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\def\UrlNoBreaks{\do\(\do\[\do\{\do\<\do\:}
+\def\UrlBigBreaks{\do\/}
+\def\UrlBreaks{\do\-\do\.\do\_}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=teal!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics},
+  pdfauthor={Yohtaro Soga}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{observation}{Numerical Observation}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\bbC}{\mathbb{C}}
+\newcommand{\bbN}{\mathbb{N}}
+\newcommand{\bbR}{\mathbb{R}}
+\newcommand{\bbZ}{\mathbb{Z}}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\norm}[1]{\|#1\|}
+\newcommand{\normOp}[1]{\|#1\|_{\mathrm{op}}}
+\newcommand{\normF}[1]{\|#1\|_F}
+\DeclareRobustCommand{\code}[1]{{\normalfont\scriptsize\ttfamily\renewcommand{\_}{\char95\allowbreak}#1}}
+
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+
+\title{\textbf{Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics}}
+
+\author{Yohtaro Soga\thanks{Independent researcher. Correspondence: \href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}. Author contributions and AI assistance are disclosed in the Author Contributions and AI Disclosure section.}}
+
+\date{December 11, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+What can finite thermal matrix bootstrap data certify about real-time dynamics, and what obstructions separate finite moments from continuum half-sided modular inclusions (HSMIs)? Inside a single $(0+1)$D thermal matrix quantum mechanics framework---bosonic $1$-MQM, Marinari--Parisi, and sixteen-supercharge BFSS/BMN---we map this boundary without claiming an interacting continuum HSMI. First, our Fourier convention fixes $(J_1\phi)(\omega)=e^{-\beta\omega/2}\overline{\phi(-\omega)}$, reconciles Wiesbrock's $(+)$-HSMI with future $(-)$-HSMI, identifies cyclic $D_{\mathrm{mult}}\equiv 0$ as Longo's endomorphism, and separates $d_{\mathrm{mult}}^{\mathrm{grid}}\to 0$ from $D_{\mathrm{fix}}>0$. Second, conditional Bounded Master-Field Assumption (BMFA) bounds imply norm real-analyticity and $\cI_{\mathrm{Krein}}=-\infty$ in $\pi_\beta^{\mathrm{MF}}$, while a four-grid planar $\phi^4$ 2PI benchmark tracks IR suppression below the float64 FFT heuristic ($\lambda=200$). Third, finite-moment inference faces $L_{\mathrm{crit}}(K)=K$, exact $K=2,L=1$ revival thresholds ($\kappa\in\{\frac{25}{16},\frac{25}{9},\frac{8}{3}\}$, $\tau=\pi$ non-attainment), universal aliasing, discrete-data HSMI non-identifiability, exact $\mathbb{Q}$ resolvent horizons ($7.0679$ non-attained; $10.5511$ $4$-node attained) and $\tau=8$ bracket ($[0.74368732,0.74368781]$), and windowed UV bypasses ($G_E(\beta/2), R_3(1)$). Fourth, matrix KMS cones and $90/90$ SOS two-point SK envelopes---conditionally certified for all nonnegative measures satisfying the stated input moment intervals directly from serialized coefficients via exact rational Bernstein$+$degree-$48$ Taylor bounds and $60$-digit \code{Decimal}---yield unconditional CAR Cauchy--Schwarz Marinari--Parisi bounds ($H/N^2\in[0.47039,0.80464]$, $w_1<0$), exact planar 16F BFSS/BMN relaxation bounds ($R_p$, all-$T$ $G_E(\beta/2)$, $\inf p_2=T$, $\mu^4\sup x_2\to 11{,}664$, $s\ge 10$ BMN ray), and a finite-$N$ gauge trichotomy: the ambient 3D cone excludes $D=1,N=2$ Neumann at $\beta=1$ across three couplings while admitting high-temperature counterexamples ($\beta\le\frac{1}{2}\log 3$ free; $\beta=\frac{1}{4},g_{\mathrm{rad}}=\frac{1}{4}$ interacting), alongside $D=2,N=2$ local $\mathfrak{gl}_2(\bbR)$ exclusion and $D\ge 3$. Fifth, nested proxies obey $G_{12}\succeq 0$ for all $W\succ 0$, while $(\Delta t,T_{\max})$ audits expose exponential Gram collapse. Seventy-one Lean~4.36.0 declarations ($40$ theorems, $31$ definitions) and $37/37$ Python checks ($31$ independent, $6$ regression) certify all stated cores.
+\end{abstract}
+
+% =============================================================================
+\section{Introduction, Central Question, and Epistemic Novelty Separation}
+\label{sec:intro}
+% =============================================================================
+
+\paragraph{Central question and scope.}
+Linking microscopic large-$N$ thermal operator algebras~\cite{LeutheusserLiu2023a,LeutheusserLiu2023b,LeutheusserLiu2025Subregion,FuruyaLashkariMoosaOuseph2023,Gesteau2024Ergodic,Ouseph2024,GesteauLiu2024} to non-perturbative thermal matrix bootstraps~\cite{HanHartnollKruthoff2020,Lin2023D0Bootstrap,ChoGabaiSandorYin2025,LinZheng2025,LinZheng2026PRL,ChoGabaiLinYehZheng2026,Adams2026JHEP} poses a sharp structural question: inside a single $(0+1)$-dimensional thermal matrix quantum mechanics (MQM) platform---progressing from bosonic one-matrix quantum mechanics ($1$-MQM) through supersymmetric Marinari--Parisi~\cite{MarinariParisi1990} to sixteen-supercharge Banks--Fischler--Shenker--Susskind (BFSS) and Berenstein--Maldacena--Nastase (BMN) matrix mechanics~\cite{BFSS1997,deWitHoppeNicolai1988,BMN2002}---what can finite thermal bootstrap data rigorously certify (short- and intermediate-time Schwinger--Keldysh two-point kernels, resolvents, and Euclidean midpoints), and what exact obstructions and non-identifiability results separate finite data from continuum half-sided modular inclusions (HSMIs)~\cite{Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,Koot2025}? Rather than claiming to construct an explicit continuum HSMI from interacting BFSS or deriving the D0-brane supergravity IR plateau microscopically, this paper characterizes both sides of that boundary: we isolate four structural obstructions together with a discrete-data HSMI non-identifiability theorem, establish constructive conic, algebraic, and sum-of-squares bypasses for finite-time and resolvent observables, and separate what is machine-checked or analytically proved from open infinite-dimensional and non-perturbative frontiers.
+
+\subsection{Observer-Discrepancy Context and Continuity from Prior Preprints}
+\label{sec:continuity}
+
+The motivating physical context of our research series is not the global black-hole Page-curve entropy calculation~\cite{Hawking1975,Unruh1976,Bekenstein1973,Page1993}, but the \emph{Hawking-evaporation observer-discrepancy problem}: the structural tension between an infalling observer's locally smooth interior causal evolution and an asymptotic exterior observer's single-trial macroscopic record. This perspective tension is established background in black-hole complementarity~\cite{Susskind1993}, semiclassical horizon causality~\cite{UnruhWald2017}, observer-relative horizons~\cite{NomuraVarelaWeinberg2013}, relational Cross-Perspective Links~\cite{AdlamRovelli2023}, gravitational Wigner's friend analyses~\cite{HausmannRenner2025}, and holographic observer complementarity~\cite{EngelhardtGesteauHarlow2025,EngelhardtGesteau2026}, alongside quantum extremal surface entropy constructions~\cite{RyuTakayanagi2006,EngelhardtWall2015}.
+
+Nine prior provisional preprints in this series~\cite{Soga2026OSTQD,Soga2026OSTQDSK,Soga2026OSTQDLayer2,Soga2026OSTQDMatrixGauss,Soga2026OSTQDMatrixQRF,Soga2026OSTQDSusyRCPL,Soga2026OSTQDTypeIIIComb,Soga2026OSTQDBFSSHolonomyQRF,Soga2026OSTQDBgIndIKKTCosmo} (cited strictly as continuity context pending permanent archival identifiers) examined operational two-time and Layer~1/2 separation on SK contours~\cite{Soga2026OSTQD,Soga2026OSTQDSK}, Type~II selective instruments~\cite{Soga2026OSTQDLayer2}, autonomous $U(N)$ Gauss-law and matrix quantum reference frame (QRF) rigidity~\cite{Soga2026OSTQDMatrixGauss,Soga2026OSTQDMatrixQRF,Soga2026OSTQDSusyRCPL}, infinite-dimensional Type~II/III process-tensor combs~\cite{Soga2026OSTQDTypeIIIComb}, eleven-dimensional BFSS multi-probe selection and $\mathrm{Spin}(9)$ Keldysh Bethe--Salpeter dynamics~\cite{Soga2026OSTQDBFSSHolonomyQRF}, and zero-dimensional IKKT scale-invariance and product-background walls~\cite{Soga2026OSTQDBgIndIKKTCosmo}. The present manuscript is completely self-contained and excludes external spin-chain, $(1+1)$D lattice, and zero-dimensional IKKT models from its proof chain: Section~\ref{sec:definitions} fixes all algebraic, representation, smearing, and limit-order conventions from scratch; Sections~\ref{sec:thm1}--\ref{sec:thm5} develop Theorems~\ref{thm:hsmi-ac}--\ref{thm:nested-patching}, Proposition~\ref{prop:non-identifiability}, and our numerical observations; and Section~\ref{sec:synthesis} documents exact Lean~4 and Python trust boundaries and unresolved frontiers.
+
+\subsection{Epistemic Three-Tier Separation (A / B / C)}
+\label{sec:epistemic-separation}
+
+To separate established theorems and standard literature from our new results and verification tooling, Table~\ref{tab:epistemic} assigns every element of the paper to one of three tiers: \textbf{Tier~(A)} established primary literature, conditional holographic/effective-field-theory benchmarks, and standard algebraic/analytic facts---explicitly including Araki--Sewell energy--entropy balance~\cite{ArakiSewell1977} and Pusz--Woronowicz passivity~\cite{PuszWoronowicz1978}, quasifree Tomita--Takesaki and Borchers--Wiesbrock HSMI~\cite{ArakiShiraishi1971,Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum}, Longo's canonical endomorphism~\cite{Longo1984}, Hiai's generalized conditional expectation fixed-point characterization~\cite{Hiai2021}, continuous-time prediction theory~\cite{Szego1920,Krein1945,Bingham2021}, operator growth and large-$N$ mixing~\cite{FestucciaLiu2006,FestucciaLiu2007,ParkerCaoAvdoshkinScaffidiAltman2019}, finite-$N$ massless BFSS thermal trace divergence~\cite{CatterallWiseman2010}, zero-temperature D0-brane bootstrap bounds~\cite{Lin2023D0Bootstrap}, right Gauss--Radau operator-perspective relaxations~\cite{FawziSaundersonParrilo2019}, finite-$T$ SUSY Ward breakdown from $[Q,\rho_\beta]=0$, non-gauged $H_{\mathrm{BFSS}}\succeq 0$~\cite{deWitHoppeNicolai1988,BFSS1997,MaldacenaMilekhin2018}, and codimension-$\ge 4$ essential self-adjointness~\cite{ReedSimon1975II}; \textbf{Tier~(B)} the new analytical obstructions, non-identifiability theorem, exact algebraic/analytic bounds, globally certified SOS envelopes, finite-$N$ intrinsic-vs-ambient cone analysis, and numerical convergence audits established here; and \textbf{Tier~(C)} Lean~4.36.0 and deterministic Python verification infrastructure (logical and computational assurance under explicit hypotheses, not physical novelty).
+
+\begin{table}[htbp]
+\centering
+\caption{Upfront epistemic separation across Sections~\ref{sec:thm1}--\ref{sec:thm5}: (A)~established primary literature, conditional benchmarks, and standard lemmas; (B)~new analytical obstructions, non-identifiability theorem, exact bounds, and numerical audits established here; (C)~verification infrastructure (assurance, not physical novelty).}
+\label{tab:epistemic}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{4.85cm}>{\raggedright\arraybackslash}p{5.55cm}>{\raggedright\arraybackslash}p{2.90cm}@{}}
+\toprule
+\textbf{Domain} & \textbf{(A) Literature, Benchmarks \& Standard Facts} & \textbf{(B) New Contributions Established Here} & \textbf{(C) Verification} \\
+\midrule
+1. Quasifree HSMI \& Cyclic Diagnostics (\S\ref{sec:thm1}) & KMS, EEB \& passivity~\cite{Kubo1957,MartinSchwinger1959,HaagHugenholtzWinnink1967,ArakiSewell1977,PuszWoronowicz1978,BratteliRobinson1997}; quasifree Tomita--Takesaki \& HSMI~\cite{ArakiShiraishi1971,Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,ArakiZsido2005}; Longo canonical endomorphism~\cite{Longo1984}, Takesaki~\cite{Takesaki1972}, AC~\cite{AccardiCecchini1982}, Hiai~\cite{Hiai2021}; Szeg\H{o}--Kre\u{\i}n \& continuous-time prediction~\cite{Szego1920,Krein1945,Bingham2021}; holographic emergent time~\cite{LeutheusserLiu2023a,LeutheusserLiu2023b,LeutheusserLiu2025Subregion,FuruyaLashkariMoosaOuseph2023,Gesteau2024Ergodic}; Lemma~\ref{lem:kms-fdr-isometry}. & \textbf{Theorem~\ref{thm:hsmi-ac}:} Explicit convention dictionary ($J_1$ sign \& Wiesbrock $(+)$- vs.\ $(-)$-HSMI), normalized outer-function check ($\Phi_+(z)=-(z+i)^{-2}$, $\Phi_+(i)=+\frac{1}{4}$, $45$-dps err~$7.01\times 10^{-47}$), and discrete-vs-continuum cyclic-HSMI diagnostic separation ($d_{\mathrm{mult}}^{\mathrm{grid}}\to 0$ vs.\ $D_{\mathrm{fix}}>0$, contrasted with non-cyclic $D_{\mathrm{mult}}\neq 0$). & Lean~4 Mod~1 (16 decls); Python Tier~4 ($45$-dps \code{gmpy}); Fig.~\ref{fig:fig4}(a,b). \\
+\addlinespace[1.2pt]
+2. BMFA \& 2PI Benchmark (\S\ref{sec:thm2}) & Planar $1$-MQM~\cite{BIPZ1978}; operator growth \& mixing~\cite{FestucciaLiu2006,FestucciaLiu2007,IizukaPolchinski2008,IizukaOkudaPolchinski2010,ParkerCaoAvdoshkinScaffidiAltman2019,IizukaNishida2023a,IizukaNishida2023b}; free transport~\cite{GuionnetShlyakhtenko2014,DabrowskiGuionnetShlyakhtenko2021}; 2PI~\cite{CornwallJackiwTomboulis1974,Berges2004}; D0 supergravity \& lattice~\cite{Itzhaki1998,SekinoYoneya2000,HanadaNishimuraSekinoYoneya2010,BiggsMaldacena2023}; Lemma~\ref{lem:pert-2pi-uv}. & \textbf{Theorem~\ref{thm:bmfa-2pi} \& Obs.~\ref{prop:2pi-ir}:} Explicit conditional BMFA moment-to-Krein \& norm real-analyticity collapse in $\pi_\beta^{\mathrm{MF}}$ ($M_{2n}\le B^2(c_0 B^2)^{2n}(4n-1)!!$, Jensen $\cI_{\mathrm{Krein}}=-\infty$); static $N=1\to 64$ Fermi-sea flattening vs.\ unbounded $N=1$ dynamic control (band-cutoff converged $\delta_{13}$, WKB $\gamma=0.75$); exact planar $C_{X^3,X^3}$ Level-$2$ bounds; $4$-grid ($16\mathrm{k}$--$131\mathrm{k}$) massless $\phi^4$ 2PI IR-weight audit vs.\ float64 FFT heuristic. & Lean~4 Mod~3 (11 decls); Python Tier~1 \& Tier~4; Fig.~\ref{fig:fig1}. \\
+\addlinespace[1.2pt]
+3. Aliasing, Non-Identifiability \& UV Bypass (\S\ref{sec:thm3}) & Moment geometry~\cite{Richter1957,Tchakaloff1957,KreinNudelman1977,Schmudgen2017}; analytic continuation \& spectral SDP~\cite{FeiYehGull2021,Lawrence2024Spectral,LawrenceMcPeakNeill2024,Abbott2026}; unaliased Hankel rank $K+1$. & \textbf{Theorem~\ref{thm:pincer-uv} \& Prop.~\ref{prop:non-identifiability}:} Sample barrier $L_{\mathrm{crit}}(K)=K$ with general-$K$ small-$\tau$ sharpness; $K=2,L=1$ horizon, revival taxonomy ($\frac{25}{16},\frac{25}{9},\frac{8}{3}$), and $\tau=\pi$ non-attainment; universal aliasing; discrete-data HSMI non-identifiability theorem; exact $\mathbb{Q}$ resolvent horizons ($7.0679$ non-attained; $10.5511$ $4$-node attained) \& $\tau=8$ bracket $[0.74368732,0.74368781]$; window-decomposed UV shares ($G_E, R_3$). & Lean~4 Mod~2 (11 decls); Python Tier~4 (\code{HiGHS}, exact $\mathbb{Q}$); Fig.~\ref{fig:fig2}. \\
+\addlinespace[1.2pt]
+4. Matrix KMS, SUSY MP, BFSS/BMN \& Gauge Cones (\S\ref{sec:thm4}) & Matrix bootstrap \& conic KMS~\cite{Lin2020Bootstrap,HanHartnollKruthoff2020,KazakovZheng2022,Lin2023D0Bootstrap,ChoGabaiSandorYin2025,LinZheng2025,LinZheng2026PRL,ChoGabaiLinYehZheng2026,Adams2026JHEP}; right Gauss--Radau \& QICS~\cite{FawziSaundersonParrilo2019,FawziFawziScalet2024,HeSaundersonFawzi2024}; Markov--Luk\'acs~\cite{PowersReznick2000}; Marinari--Parisi~\cite{MarinariParisi1990} \& $T>0$ $[Q,\rho_\beta]=0$ Ward breakdown; BFSS/BMN, $H_{\mathrm{BFSS}}\succeq 0$ \& trace divergence~\cite{deWitHoppeNicolai1988,BFSS1997,BMN2002,CatterallWiseman2010,MaldacenaMilekhin2018}; invariant theory \& codim~$\ge 4$~\cite{HarishChandra1957,Procesi1976,Howe1989,LevasseurStafford1995,ReedSimon1975II}. & \textbf{Theorem~\ref{thm:matkms-gauge} \& Prop.~\ref{prop:num-matkms}:} Exact all-$N$ CAR Cauchy--Schwarz bound $|\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}|\le(1-\frac{1}{N})\sqrt{y_2 p_2}$ ($N=1\dots 4$ CAR checks; \code{QICS} $H/N^2\in[0.470393,0.804636]$; \code{MatKMS(GR5)} $w_1<0$); $90/90$ coefficient-only Bernstein+Taylor+60-digit certified SOS SK envelopes (conditional Tier~(i)); exact planar 16F BFSS/BMN relaxation bounds (all-order $R_p$, all-$T$ $G_E(\beta/2)$, $\inf p_2=T$, $\mu^4\sup x_2\to 11{,}664$, all-$s\ge 10$ BMN ray); finite-$N$ intrinsic-vs-ambient trichotomy (ambient 3D cone excluding $D=1,N=2$ Neumann at $\beta=1$ vs.\ high-$T$ counterexamples; $D=2,N=2$ local $\mathfrak{gl}_2(\bbR)$ exclusion). & Lean~4 Mod~4 (19 decls) \& Mod~5 (14 decls); Python Tiers~1--3; Fig.~\ref{fig:fig3}. \\
+\addlinespace[1.2pt]
+5. Nested Proxies \& Scope (\S\ref{sec:thm5}) & Modular cocycles, relative entropy \& crossed products~\cite{Connes1973,Takesaki1973,Araki1976,Araki1977,Witten2022Crossed,CLPW2023,Witten2024BackgroundInd,KudlerFlam2023,KlingerKudlerFlamSatishchandran2026}; Fewster--Verch~\cite{FewsterVerch2020,FewsterJanssenLoveridgeRejznerWaldron2025}; disjoint KMS~\cite{Takesaki1970Disjoint}; stringy horizons~\cite{GesteauLiu2024,Koot2025,HerderscheeKudlerFlam2026,HongLiu2025a,HongLiu2025b,HongLiu2026}. & \textbf{Theorem~\ref{thm:nested-patching} \& Obs.~\ref{obs:nested-conv}:} Exact matrix-convexity proof that $G_{12}\succeq 0$ holds identically for \emph{every} positive definite Gram matrix $W>0$ (non-KMS verified); two-way $(\Delta t,T_{\max})$ convergence audit ($\Delta t=0.5\dots 0.03125$, $T_{\max}=3,6,12$, two probes); identification of intermediate-$\Delta t$ \code{Exp} transient \& Gram-collapse artifact ($\lambda_{\min}\to 7.28\times 10^{-12}$); explicit five-wall scope map. & Lean~4 Mod~1 (nested telescoping); Python Tier~4 ($45$-dps \& Cholesky); Fig.~\ref{fig:fig4}(c). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =============================================================================
+\section{Definitions, Representations, Smearing, and Limit-Order Conventions}
+\label{sec:definitions}
+% =============================================================================
+
+To eliminate sign, normalization, observable-sector, and limit-order ambiguities between operator-algebraic and matrix-bootstrap conventions, we fix all definitions explicitly upfront and summarize every model's observable sector and $N$-scaling in Table~\ref{tab:model-norm}.
+
+\begin{definition}[$(0+1)$D Thermal Matrix Quantum Mechanics Family]
+\label{def:mqm-family}
+We study a hierarchy of $(0+1)$-dimensional Hermitian $N\times N$ matrix quantum mechanics Hamiltonians at inverse temperature $\beta = 1/T > 0$ (units $\hbar = k_B = 1$):
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{Bosonic $1$-MQM ($D=1$):} With unscaled canonical commutators $[X_{ab}, P_{cd}] = i\,\delta_{ad}\delta_{bc}$ and 't~Hooft-rescaled matrices $\tilde{X} := N^{-1/2} X$, $\tilde{P} := N^{-1/2} P$ (obeying $[\tilde{X}_{ab},\tilde{P}_{cd}]=\frac{i}{N}\delta_{ad}\delta_{bc}$), $H_{1\mathrm{MQM}} = \Tr\!\bigl(\tfrac{1}{2}P^2 + \tfrac{1}{2}X^2 + \tfrac{g}{N}X^4\bigr)$ ($N=1$ reducing to $H = \tfrac{1}{2}p^2 + \tfrac{1}{2}x^2 + g x^4$, $g=0.25$ benchmark, and $g=0$ giving free $1$-MQM), audited both ungauged and in the $U(N)/SU(N)$ gauge-singlet sector~\cite{BIPZ1978,MaldacenaMilekhin2018}.
+  \item[\textup{(2)}] \textbf{Supersymmetric Marinari--Parisi ($D=1$, $\mathcal{N}=2$):} Working directly in 't~Hooft-normalized matrices (without tildes) satisfying $[Y_{ab},P_{cd}]=\frac{i}{N}\delta_{ad}\delta_{bc}$, $m=g=1$, shifted bosonic matrix $Y = X + \frac{1}{2}\1_N$ ($W'(Y)=Y^2-\frac{1}{4}\1_N$), and complex matrix fermions $\{f_{ab}, F_{cd}\}=\frac{1}{N}\delta_{ad}\delta_{bc}$ ($F_{ab}=f_{ba}^\dagger$),
+  \begin{equation}
+    H_{\mathrm{MP}} \;=\; N\Tr\!\Bigl(\tfrac{1}{2}P^2 + \tfrac{1}{2}\bigl(Y^2-\tfrac{1}{4}\bigr)^2 + Y(Ff - fF)\Bigr),
+    \qquad
+    Q = \frac{N}{\sqrt{2}}\Tr\!\bigl((-iP + W'(Y))f\bigr),
+    \label{eq:def-mp}
+  \end{equation}
+  so $Q^2=0$, $[H_{\mathrm{MP}},Q]=0$, and $H_{\mathrm{MP}}=\{Q,Q^\dagger\}$ hold for all $N\ge 1$, while $\langle \frac{1}{N}\Tr Y\rangle=0$ and $\langle \frac{1}{N}\Tr(Ff)\rangle=\frac{1}{2}$ by parity/charge-conjugation symmetry~\cite{MarinariParisi1990}.
+  \item[\textup{(3)}] \textbf{Sixteen-Supercharge BFSS and BMN ($D=9$, $N_F=16$):} In 't~Hooft units ($\lambda=g_{\mathrm{YM}}^2 N = 1$~\cite{BFSS1997,deWitHoppeNicolai1988,Susskind1997DLCQ,Seiberg1997,Taylor2001,Maldacena1998}) for $SU(N)$ traceless matrices ($\Tr X_I=\Tr P_I=\Tr\Psi_\alpha=0$, decoupling the free $U(1)$ center-of-mass mode; trace-variance corrections for $U(N)$ are audited in Section~\ref{sec:thm4} and Appendix~\ref{app:d2-yukawa}), with nine Hermitian matrices $X_I$ ($I=1,\dots,9$), conjugate momenta $P_I$ obeying $[X_{I,ab},P_{J,cd}]=\frac{i}{N}\delta_{IJ}\bigl(\delta_{ad}\delta_{bc}-\frac{1}{N}\delta_{ab}\delta_{cd}\bigr)$, sixteen Hermitian Majorana matrix fermions $\Psi_\alpha$ ($\alpha=1,\dots,16$) obeying $\{\Psi_{\alpha,ab},\Psi_{\beta,cd}\}=\frac{1}{N}\delta_{\alpha\beta}\bigl(\delta_{ad}\delta_{bc}-\frac{1}{N}\delta_{ab}\delta_{cd}\bigr)$ (reducing to $\frac{1}{N}\delta_{ad}\delta_{bc}$ at planar $N\to\infty$), and real symmetric $16\times 16$ $\mathrm{Spin}(9)$ Clifford matrices $\{\gamma^I,\gamma^J\}=2\delta^{IJ}\1_{16}$ ($\Tr\gamma^I=0$),
+  \begin{equation}
+    H_{\mathrm{BFSS}} \;=\; N\Tr\!\Bigl(\tfrac{1}{2}\sum_{I=1}^9 P_I^2 - \tfrac{1}{4}\sum_{I,J=1}^9 [X_I,X_J]^2 + \tfrac{1}{2}\sum_{I=1}^9 \Psi^T \gamma^I [X_I,\Psi]\Bigr).
+    \label{eq:def-bfss}
+  \end{equation}
+  Its quadratic mass deformation adds $\frac{N}{2}(\frac{\mu}{6})^2\sum_{I=1}^9\Tr(X_I^2)$, while full $16$-fermion BMN~\cite{BMN2002} splits $X_I\to(X_i,Y_a)$ ($i\in\{1,2,3\}$, $a\in\{4,\dots,9\}$) and adds bosonic mass terms $\frac{N}{2}\bigl((\frac{\mu}{3})^2\sum_{i=1}^3\Tr X_i^2+(\frac{\mu}{6})^2\sum_{a=4}^9\Tr Y_a^2\bigr)$, cubic Myers flux $i\frac{N\mu}{3}\epsilon_{ijk}\Tr(X_i X_j X_k)$, and fermion mass $-\frac{iN\mu}{8}\Tr(\Psi^T\gamma^{123}\Psi)$ (the minus sign uniquely fixed by $\mathfrak{su}(2|4)$ supersymmetry with~\eqref{eq:def-bfss}, yielding non-gauged $H_{\mathrm{BMN}}=\frac{1}{16}\sum_{\alpha=1}^{16}(Q_\alpha^{\mathrm{BMN}})^2\succeq 0$ and exact boson--fermion zero-point cancellation on fuzzy-sphere vacua $X_i^{(0)}=\frac{\mu}{3}T_i$, $[T_i,T_j]=i\epsilon_{ijk}T_k$; Appendix~\ref{app:d2-yukawa}). As established by Catterall and Wiseman~\cite{CatterallWiseman2010}, massless finite-$N$ $SU(N)$ BFSS has a continuous spectrum along commuting flat directions so its canonical trace $\Tr e^{-\beta H_{\mathrm{BFSS}}}$ diverges; all BFSS bootstrap bounds in Section~\ref{sec:thm4} therefore apply strictly to the feasible set of regularized, metastable, or planar large-$N$ thermal states satisfying the stated finite-moment KMS and virial sum rules.
+\end{enumerate}
+\end{definition}
+
+\begin{table}[htbp]
+\centering
+\caption{Model, observable, gauge-sector, GNS representation, and $N$-scaling summary across the manuscript. Open-index planar master-field contractions ($\pi_\beta^{\mathrm{MF}}$) are explicitly distinguished from centered connected gauge-invariant single-trace observables ($\pi_\beta^{\mathrm{GFF}}$), because $\Tr X_I\equiv 0$ in $SU(N)$ and composite gauge-invariant operators (e.g.\ $\Tr X_I^2-\langle\Tr X_I^2\rangle$) obey distinct commutator sum rules.}
+\label{tab:model-norm}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.55cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{2.95cm}>{\raggedright\arraybackslash}p{2.75cm}>{\raggedright\arraybackslash}p{4.10cm}@{}}
+\toprule
+\textbf{Section / Model} & \textbf{Observable} & \textbf{Sector / State} & \textbf{Representation} & \textbf{Normalization / $N$-Scaling} \\
+\midrule
+\S\ref{sec:thm1}, \S\ref{sec:thm5}: Quasifree thermal GNS & Centered connected single-trace $O_N(s)$ (smeared $O_\chi$) & Planar thermal equilibrium $\omega_\beta$ ($N\to\infty$) & Generalized-free Gaussian GNS $\pi_\beta^{\mathrm{GFF}}$ & $\langle O_N\rangle=0$, $\omega_\beta(O_N(0)O_N(s))=O(1)$; $N\to\infty$, then $\Lambda\to\infty$, then $(\Delta t,T_{\max})$. \\
+\S\ref{sec:thm2}: BMFA & Open-index words $\tilde X_I, \tilde P_I, \Psi_\alpha$; $\frac{1}{N}\Tr(A^\dagger B)$ & Planar thermal state ($N\to\infty$, fixed $\lambda,T$) & Planar master-field GNS $\pi_\beta^{\mathrm{MF}}$ & $[\tilde X_{ab},\tilde P_{cd}]=\frac{i}{N}\delta_{ad}\delta_{bc}\to 0$ (avoids Wielandt--Wintner); $M_{2n}=O(1)$. \\
+\S\ref{sec:thm2} (Obs.~\ref{prop:2pi-ir}): Planar $\phi^4$ 2PI & Elementary scalar 2-pt spectral function $\rho(\omega)$ & Massless planar $\phi^4$ sunset truncation ($\beta=1$) & Self-consistent 2PI Schwinger--Dyson & $\int\frac{\omega}{\pi}\rho(\omega)\,d\omega=1$; dedicated gap-generation benchmark (not Def.~\ref{def:mqm-family}(1) with $m=1$). \\
+\S\ref{sec:thm4}: $1$-MQM, MP, BFSS, BMN bootstrap & Open-index matrix blocks $\{X_I,P_I,f,u_\pm,\Psi_\alpha\}$ & Ungauged planar ($N\to\infty$) \& finite-$N$ ED controls & Matrix KMS cone on $\frac{1}{N}\Tr(O_i^\dagger O_j)$ & Planar trace factorization; $H/N^2=O(1)$; finite-$N$ $SU(N)$ BFSS sum-rule factor $\eta_N=1-N^{-2}$. \\
+\S\ref{sec:thm4}: Gauge singlets ($D=1,2,\ge 3$) & Connected single-trace $Q_\pm$ \& Procesi invariants $(u,v,w)$ & $U(N)/SU(N)$ singlet sector ($N=2$, general $N$) & Reduced orbit space $\mathcal{C}^\circ=(\bbR^{3D}\setminus S)/SO(3)$ vs.\ pre-quotient $\bbR^{3D}\setminus S$ \& ambient $\bbR^{3D}$ & $D=1,N=2$: $g_{\mathrm{rad}}=g_{\mathrm{matrix}}/4$; ambient $C_c^\infty(\bbR^{3D})$ vs.\ intrinsic radial algebra $\cA_{\mathrm{inv}}$. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{definition}[Single-Trace Thermal GNS Algebra, Spectral Measures, Smearing, Limit Order, and HSMI]
+\label{def:gns-hsmi}
+Let $\omega_\beta$ be a thermal equilibrium state on the $*$-algebra generated by a centered Hermitian single-trace observable $O(s)=e^{isH}O e^{-isH}$ ($\omega_\beta(O)=0$, $s\in\bbR$) satisfying the Kubo--Martin--Schwinger (KMS) condition~\cite{Kubo1957,MartinSchwinger1959,HaagHugenholtzWinnink1967,BratteliRobinson1997}. Its Wightman two-point function $W(s):=\omega_\beta(O(0)O(s))=\int_{\bbR} e^{+i\omega s}\,d\sigma_W(\omega)$ defines a nonnegative Borel spectral measure $d\sigma_W(\omega)$ obeying detailed balance $d\sigma_W(-\omega)=e^{-\beta\omega}\,d\sigma_W(\omega)$. Whenever $d\sigma_W(\omega)=S(\omega)\,d\omega$ is absolutely continuous (whereas discrete/atomic measures enter Sections~\ref{sec:thm3}--\ref{sec:thm4} directly as Borel measures), we define the even symmetrized and odd antisymmetrized spectral weights and the nonnegative odd-KMS measure on $u=\omega^2\ge 0$:
+\begin{equation}
+\begin{aligned}
+  G_{\mathrm{sym}}(\omega) &\;:=\; \frac{S(\omega)+S(-\omega)}{2}, \qquad
+  G_{\mathrm{anti}}(\omega) \;:=\; \frac{S(\omega)-S(-\omega)}{2} \;=\; \tanh\!\Bigl(\frac{\beta\omega}{2}\Bigr) G_{\mathrm{sym}}(\omega), \\
+  d\mu_{\mathrm{even}}(u) &\;:=\; 2 G_{\mathrm{sym}}(\sqrt{u})\,d\sqrt{u}, \qquad
+  d\nu(u) \;:=\; 2\sqrt{u}\tanh\!\Bigl(\frac{\beta\sqrt{u}}{2}\Bigr)\,d\mu_{\mathrm{even}}(u)
+\end{aligned}
+  \label{eq:kms-weights}
+\end{equation}
+(so $\int_0^\infty d\nu(u)=2\omega_\beta(O[H,O])$). For growing ultraviolet spectral weights (e.g.\ D0-brane supergravity with $\int G_{\mathrm{sym}}\,d\omega=\infty$), one passes to temporally smeared operators $O_\chi(s):=\int_{\bbR}\chi(u)O(s-u)\,du$ with $G_{\mathrm{sym},\chi}(\omega)=|\widehat\chi(\omega)|^2 G_{\mathrm{sym}}(\omega)$, requiring \emph{both} finite smeared variance $\int_{\bbR} G_{\mathrm{sym},\chi}(\omega)\,d\omega<\infty$ \emph{and} logarithmic admissibility $\int_{\bbR}\frac{\log|\widehat\chi(\omega)|^2}{1+\omega^2}\,d\omega>-\infty$ (warning: Gaussian smearing $|\widehat\chi(\omega)|^2=e^{-a\omega^2}$ or any exponential UV cutoff $e^{-|\omega|/\Lambda}$ violates logarithmic admissibility and forces $\cI_{\mathrm{Krein}}(G_{\mathrm{sym},\chi})=-\infty$ identically). Moreover, the Krein--Szeg\H{o} condition applied to $G_{\mathrm{sym},\chi}$ governs the \emph{smeared process's own time algebra} $\cM_\chi$, because translating the test kernel $\chi_L(u):=\chi_0(u-L)$ leaves $|\widehat\chi(\omega)|^2$ strictly unchanged while shifting generator localization in time by $L$; hence $|\widehat\chi(\omega)|^2$ alone cannot identify original unsmeared temporal localization. Throughout, limits are taken in the fixed order: planar large-$N$ limit $N\to\infty$ first (producing the generalized-free Gaussian thermal GNS representation $(\cH_\beta,\Omega_\beta)$ of $\pi_\beta^{\mathrm{GFF}}$~\cite{ArakiShiraishi1971,LeutheusserLiu2023a,LeutheusserLiu2023b,GesteauSantilli2024}), UV regulator removal $\Lambda\to\infty$ second, and temporal smearing/grid refinement ($\Delta t\to 0$, $T_{\max}\to\infty$) last.
+
+Let $\cM_I := \{O(f) : \supp f\subset I\}''$ for open intervals $I\subset\bbR$, with $\cM:=\cM_{\bbR}$ and $\cN:=\cM_{(t_0,\infty)}$. In our sign-of-$t$ convention (following~\cite{LeutheusserLiu2025Subregion,Koot2025}), $\cN\subset\cM$ is a \emph{negative half-sided modular inclusion} ($(-)$-HSMI) if $\Omega_\beta$ is cyclic and separating for both $\cM$ and $\cN$ and $\Delta_{\cM}^{+it}\cN\Delta_{\cM}^{-it}\subset\cN$ for all $t\le 0$---which is algebraically identical to $\Delta_{\cM}^{-it}\cN\Delta_{\cM}^{+it}\subset\cN$ for all $t\ge 0$, i.e.\ a $(+)$-HSMI in Wiesbrock's $(\Delta_{\cM}^{-it}, t\ge 0)$ convention~\cite{Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum} (Section~\ref{sec:thm1} fixes this dictionary explicitly). The \emph{Accardi--Cecchini canonical map}~\cite{AccardiCecchini1982} is $\cE_{\mathrm{AC}}(A):=J_{\cN} e_{\cN} J_{\cM} A J_{\cM} e_{\cN} J_{\cN}$ ($A\in\cM$), where $e_{\cN}$ projects onto $\overline{\cN\Omega_\beta}$; its algebraic multiplicativity defect is $D_{\mathrm{mult}}(A,B):=\cE_{\mathrm{AC}}(AB)-\cE_{\mathrm{AC}}(A)\cE_{\mathrm{AC}}(B)$. On the one-particle subspace with $V:=J_{\cN}e_{\cN}J_{\cM}$ (reducing to unitary $V=J_{\cN}J_{\cM}$ when $e_{\cN}=\1$), we define the \emph{scalar one-particle isometry-defect proxy} $d_{\mathrm{mult}}(v):=1-\norm{Vv}^2/\norm{v}^2$ and the \emph{fixed-point defect} $D_{\mathrm{fix}}(v):=\norm{Vv-v}^2/\norm{v}^2$.
+\end{definition}
+
+\begin{definition}[Matrix KMS Cone, Finite-Basis Necessity vs.\ EEB Equivalence, and Two-Point SK Kernels]
+\label{def:matkms-sk}
+For any finite list of operators $\{O_1,\dots,O_d\}$ on a common invariant domain of $H$ and $\rho_\beta^{1/2}$ satisfying the integrability conditions $O_j\rho_\beta^{1/2}\in\mathcal{L}^2(\cH)$ and finiteness of all quadratic forms $A_{ij}, B_{ij}, C_{ij}$ in~\eqref{eq:def-ABC} (which for unbounded operators is an explicit requirement beyond sharing an invariant core), define the Hermitian $d\times d$ correlation and commutator matrices
+\begin{equation}
+  A_{ij} := \omega_\beta(O_i^\dagger O_j), \qquad
+  B_{ij} := \omega_\beta(O_j O_i^\dagger), \qquad
+  C_{ij} := \omega_\beta\bigl(O_i^\dagger [H, O_j]\bigr).
+  \label{eq:def-ABC}
+\end{equation}
+For every $\beta$-KMS state $\omega_\beta$, the \emph{matrix KMS operator inequality}~\cite{FawziFawziScalet2024,ChoGabaiSandorYin2025,Adams2026JHEP} holds \emph{necessarily} on every finite operator list:
+\begin{equation}
+  \beta\, C \;\succeq\; P_{-\log}(A, B) \;:=\; A^{1/2}\log\!\bigl(A^{1/2}B^{-1}A^{1/2}\bigr)A^{1/2}
+  \;=\; -A^{1/2}\log\!\bigl(A^{-1/2}B A^{-1/2}\bigr)A^{1/2}
+  \label{eq:matkms-cone}
+\end{equation}
+(for $A,B\succ 0$, extended by closure to $A,B\succeq 0$), defining the noncommutative operator-perspective epigraph cone~\cite{FawziSaundersonParrilo2019,HeSaundersonFawzi2024}. On a truncated finite operator list of the type used in matrix-model bootstraps,~\eqref{eq:matkms-cone} is in general necessary rather than sufficient: for instance, on a two-level system with $H=\operatorname{diag}(0,1)$ and $\rho=\frac{1}{2}I_2$ at $\beta=1$, the list $\{I,H\}$ gives $C=0$ and $A=B$, so $\beta C=0=P_{-\log}(A,B)$ holds even though $\rho$ is not the $\beta=1$ Gibbs state (whereas on a finite-dimensional full matrix algebra $\mathcal{B}(\cH)$---or within a fixed simple sector once central weights are specified---a spanning basis already enforces stationarity via Hermiticity of $C$ together with~\eqref{eq:matkms-cone} and uniquely pins the Gibbs state, while on an algebra with nontrivial center such as $\cA=\bbC\oplus\bbC$ with $H=(0,1)$ even a complete basis of minimal projections yields $A=B=\operatorname{diag}(s,1-s)$ and $C=0$ and leaves the central weight $s\in(0,1)$ undetermined; similarly, on the full $2\times 2$ algebra with $H=\operatorname{diag}(0,1)$, the two-operator transition list $\{|1\rangle\langle 0|,|0\rangle\langle 1|\}$ uniquely pins the Gibbs state among stationary states $\rho=\operatorname{diag}(p_0,p_1)$---with~\eqref{eq:matkms-cone} forcing $\beta\ge\log(p_0/p_1)$ and $-\beta\ge\log(p_1/p_0)$ for $p_0,p_1>0$ and excluding $p_0=0$ or $p_1=0$ by closure of $P_{-\log}$~\cite{FawziFawziScalet2024}, Thms.~3.1, 3.4 and Prop.~3.5). In general (and in infinite-dimensional MQM), imposing~\eqref{eq:matkms-cone} across \emph{all} finite operator lists (together with stationarity and generator-domain regularity) recovers \emph{equivalence} to the KMS condition via the Araki--Sewell energy--entropy balance (EEB) inequality~\cite{ArakiSewell1977}, Pusz--Woronowicz passivity~\cite{PuszWoronowicz1978}, and~\cite{FawziFawziScalet2024} (Thms.~3.1, 3.4 and Prop.~3.5). Its $m$-node \emph{division-free right Gauss--Radau outer relaxation} $\mathrm{MatKMS}(\mathrm{GR}_m)$ replaces $P_{-\log}(A,B)$ by the LMI lower bound $P_{r_m}(A,B)$ in Theorem~\ref{thm:matkms-gauge}(a). Finally, for real time $t>0$ and window $\Delta t>0$, the symmetric SK two-point kernel, retarded response kernel, and integrated window kernel (which serve as Gaussian inputs to sequential quantum process-tensor combs~\cite{Schwinger1961,FeynmanVernon1963,Keldysh1964,ChiribellaDArianoPerinotti2009,Pollock2018}, cf.~\cite{ChiribellaDArianoPerinotti2009}, Thm.~5) are
+\begin{equation}
+\begin{aligned}
+  C(t) &\;:=\; \tfrac{1}{2}\omega_\beta\bigl(\{O(t),O(0)\}\bigr) \;=\; \int_0^\infty \cos(\sqrt{u}\,t)\,d\mu_{\mathrm{even}}(u), \\
+  -G^R(t) &\;:=\; i\,\theta(t)\,\omega_\beta\bigl([O(t),O(0)]\bigr) \;=\; \int_0^\infty t\,\operatorname{sinc}\!\Bigl(\frac{\sqrt{u}\,t}{\pi}\Bigr)\,d\nu(u), \\
+  W_{\Delta t} &\;:=\; \int_0^{\Delta t}\!\int_0^{\Delta t} C(t_1-t_2)\,dt_1\,dt_2 \;=\; \int_0^\infty (\Delta t)^2\,\operatorname{sinc}^2\!\Bigl(\frac{\sqrt{u}\,\Delta t}{2\pi}\Bigr)\,d\mu_{\mathrm{even}}(u),
+\end{aligned}
+  \label{eq:sk-kernels}
+\end{equation}
+where $\operatorname{sinc}(x):=\sin(\pi x)/(\pi x)$ ($\operatorname{sinc}(0)=1$) and $d\mu_{\mathrm{even}}, d\nu$ are the nonnegative Borel spectral measures on $u=\omega^2\ge 0$ in~\eqref{eq:kms-weights}.
+\end{definition}
+
+% =============================================================================
+\section{Preliminaries on Quasifree Thermal HSMI and Cyclic Diagnostic Separation}
+\label{sec:thm1}
+% =============================================================================
+
+We begin by setting out the established quasifree thermal Tomita--Takesaki and Borchers--Wiesbrock--Araki--Zsid\'o HSMI structure (Tier~A background~\cite{ArakiShiraishi1971,Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,ArakiZsido2005,Longo1984,Hiai2021,LeutheusserLiu2023b,Gesteau2024Ergodic,Bingham2021}) in our explicit Fourier convention on $\pi_\beta^{\mathrm{GFF}}$, fixing the modular-conjugation and $(\pm)$-HSMI sign dictionary and separating discrete-grid proxies from continuum fixed-point diagnostics. Complete Lean~4 declaration traceability is archived in Appendix~\ref{app:lean-index}.
+
+\begin{lemma}[Tier~(A): KMS Fluctuation-Dissipation Hyperbolic Identities and Real-Subspace Isometry]
+\label{lem:kms-fdr-isometry}
+For any $\beta>0$ and spectral density $S(\omega)\ge 0$ obeying $S(-\omega)=e^{-\beta\omega}S(\omega)$:
+\begin{enumerate}
+  \item[\textup{(a)}] $G_{\mathrm{sym}}(-\omega)=G_{\mathrm{sym}}(\omega)\ge 0$, $G_{\mathrm{anti}}(-\omega)=-G_{\mathrm{anti}}(\omega)$, $G_{\mathrm{anti}}(\omega)=\tanh(\beta\omega/2)\,G_{\mathrm{sym}}(\omega)$, and $S(\omega)=\frac{2}{1+e^{-\beta\omega}}G_{\mathrm{sym}}(\omega)$.
+  \item[\textup{(b)}] On the frequency-space inner product $\langle\phi,\psi\rangle_S:=\int_{\bbR}\overline{\phi(\omega)}\psi(\omega)S(\omega)\,d\omega$, real-subspace test functions obeying $\phi(-\omega)=\overline{\phi(\omega)}$ satisfy the exact real-isometry and symplectic decomposition
+  \begin{equation}
+    \operatorname{Re}\langle\phi,\psi\rangle_S \;=\; \int_{\bbR}\overline{\phi(\omega)}\psi(\omega)\,G_{\mathrm{sym}}(\omega)\,d\omega,
+    \qquad
+    \operatorname{Im}\langle\phi,\psi\rangle_S \;=\; -i\int_{\bbR}\overline{\phi(\omega)}\psi(\omega)\,G_{\mathrm{anti}}(\omega)\,d\omega.
+    \label{eq:real-subspace-isometry}
+  \end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{theorem}[Quasifree Thermal HSMI Convention Dictionary, Normalized Outer Function, and Cyclic Diagnostic Separation]
+\label{thm:hsmi-ac}
+Let $(\cH_\beta,\Omega_\beta)$ be the planar generalized-free thermal GNS representation $\pi_\beta^{\mathrm{GFF}}$ of Definition~\ref{def:gns-hsmi} with $O(s)\Omega_\beta\leftrightarrow e^{+i\omega s}$ in $L^2(\bbR, S(\omega)\,d\omega)$, $\cM=\cM_{\bbR}$, and $\cN=\cM_{(t_0,\infty)}$ ($t_0\in\bbR$).
+\begin{enumerate}
+  \item[\textup{(a)}] \textbf{Sign-fixed one-particle Tomita--Takesaki core:} The Tomita operator $(S_1\phi)(\omega)=\overline{\phi(-\omega)}$ admits the exact polar decomposition $S_1 = J_1 \Delta_1^{1/2}$ with
+  \begin{equation}
+    (\Delta_1\phi)(\omega) \;=\; e^{-\beta\omega}\phi(\omega),
+    \qquad
+    (J_1\phi)(\omega) \;=\; e^{-\beta\omega/2}\,\overline{\phi(-\omega)},
+    \label{eq:J1-corrected}
+  \end{equation}
+  satisfying $J_1^2=\1$, $J_1\Delta_1 J_1=\Delta_1^{-1}$, anti-unitarity $\langle J_1\phi,J_1\psi\rangle_S=\langle\psi,\phi\rangle_S$, and $\langle S_1\phi,S_1\psi\rangle_S=\langle\psi,\Delta_1\phi\rangle_S$ (with finite-dimensional Gram analogue $\Delta=G^{-1}\overline{G}$). The negative exponent $e^{-\beta\omega/2}$ in~\eqref{eq:J1-corrected} is uniquely fixed by $O(s)\Omega_\beta\leftrightarrow e^{+i\omega s}$; reversing it to $e^{+\beta\omega/2}$ breaks both $S_1=J_1\Delta_1^{1/2}$ and anti-unitarity.
+  \item[\textup{(b)}] \textbf{Sign dictionary, complex cyclicity vs.\ real-closure properness, and normalized outer factorization (Tier~A synthesis):} Because $\Delta_{\cM}^{+it}O(s)\Delta_{\cM}^{-it}=O(s-\beta t)$, compression $\Delta_{\cM}^{+it}\cN\Delta_{\cM}^{-it}\subset\cN$ holds for all $t\le 0$, which is identical to $\Delta_{\cM}^{-it}\cN\Delta_{\cM}^{+it}\subset\cN$ for all $t\ge 0$: hence $\cN=\cM_{(t_0,\infty)}\subset\cM$ is a \textbf{$(+)$-HSMI in Wiesbrock's $(\Delta_{\cM}^{-it}, t\ge 0)$ convention}~\cite{Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,ArakiZsido2005} and a \textbf{$(-)$-HSMI in the $(\Delta_{\cM}^{+it}, t\le 0)$ sign-of-$t$ convention}~\cite{LeutheusserLiu2025Subregion,Koot2025}, which we fix throughout. The positive Borchers translation generator $G=\frac{1}{2\pi}\overline{(K_{\cM}-K_{\cN})}=a(t_0)G_0\succeq 0$---understood rigorously as the self-adjoint closure of the unbounded operator difference on a common core/domain of $K_{\cM}$ and $K_{\cN}$~\cite{ArakiZsido2005} (Thm.~2.1; $K=-\log\Delta$, $U(a):=e^{iaG_0}$)---satisfies $[K_{\cM},G]=-2\pi i G$ and $J_{\cN}J_{\cM}=U(2a)$ ($a(t_0)=a_0 e^{2\pi t_0/\beta}>0$). No finite-dimensional matrix algebra can realize a nonzero exact Borchers commutator, since $\Tr(G)=0$ and $G\succeq 0$ force $G=0$ (a finite-dimensional no-go theorem, machine-checked in Lean~4 Module~1). Under half-sided modular compression together with the generating hypothesis $\bigvee_{t\in\bbR}\Delta_{\cM}^{+it}\cN\Delta_{\cM}^{-it}=\cM$ (which holds in this translation-covariant model since modular flow sweeps $(t_0,\infty)$ across $\bbR$), $\Omega_\beta$ is automatically complex-cyclic for $\cN$ ($\overline{\cN\Omega_\beta}=\cH_\beta$), whereas strict real-subspace properness $\overline{H(t_0,\infty)}^{\bbR}\subsetneq H(\bbR)$ (equivalently $\cN\subsetneq\cM$) holds if and only if the Krein--Szeg\H{o} logarithmic integral is finite~\cite{Szego1920,Krein1945,Bingham2021,LeutheusserLiu2023b,Gesteau2024Ergodic}:
+  \begin{equation}
+    \cI_{\mathrm{Krein}}(G_{\mathrm{sym}}) \;:=\; \int_{\bbR}\frac{\log G_{\mathrm{sym}}(\omega)}{1+\omega^2}\,d\omega \;>\; -\infty,
+    \label{eq:krein-szego}
+  \end{equation}
+  yielding the unique upper-half-plane ($\operatorname{Im}z>0$) outer function normalized by $\Phi_+(i)>0$,
+  \begin{equation}
+    \Phi_+(z) \;=\; \exp\!\left(\frac{1}{2\pi i}\int_{\bbR}\frac{1+\omega z}{\omega - z}\,\frac{\log G_{\mathrm{sym}}(\omega)}{1+\omega^2}\,d\omega\right) \qquad (\operatorname{Im}z > 0),
+    \label{eq:outer-function}
+  \end{equation}
+  with boundary modulus $|\Phi_+(\omega)|^2=G_{\mathrm{sym}}(\omega)$ and continuous-time prediction error $\sigma_\infty^2(\tau)=\int_0^\tau |\check{\Phi}_+(s)|^2\,ds > 0$ ($\check{\Phi}_+(s):=\frac{1}{\sqrt{2\pi}}\int_{\bbR} e^{-i\omega s}\Phi_+(\omega)\,d\omega$) whenever $\int G_{\mathrm{sym}}(\omega)\,d\omega<\infty$ (and for logarithmically admissible smeared operators $O_\chi$ when $\int G_{\mathrm{sym}}=\infty$). Relative-commutant vectors $v(\omega)=\frac{h(\omega)}{i\tanh(\beta\omega/2)\Phi_+(\omega)}$ with $\check h=\check g'$, $\check g\in C_c^\infty(-\infty,t_0;\bbR)$ (so $h(\omega)=-i\omega g(\omega)$ cancels the $\omega=0$ pole of $1/\tanh(\beta\omega/2)$ smoothly) span a dense infinite-dimensional subspace of $H(t_0,\infty)'\cap H(\bbR)$~\cite{LeutheusserLiu2023b,Gesteau2024Ergodic}.
+  \item[\textup{(c)}] \textbf{Longo canonical endomorphism (Tier~A) and discrete-vs-continuum diagnostic separation (Tier~B):} Whenever $\Omega_\beta$ is jointly cyclic and separating for $\cN\subset\cM$ ($e_{\cN}=\1$), $V=J_{\cN}J_{\cM}=U(2a)$ is unitary and the Accardi--Cecchini map reduces to \textbf{Longo's canonical endomorphism}~\cite{Longo1984} $\cE_{\mathrm{AC}}(A)=J_{\cN}J_{\cM}AJ_{\cM}J_{\cN}=\gamma(A)$, an injective unital $*$-homomorphism whose multiplicativity defect vanishes identically:
+  \begin{equation}
+    D_{\mathrm{mult}}(A,B) \;=\; \cE_{\mathrm{AC}}(AB)-\cE_{\mathrm{AC}}(A)\cE_{\mathrm{AC}}(B) \;\equiv\; 0 \qquad (\forall A,B\in\cM),
+    \label{eq:dmult-zero}
+  \end{equation}
+  in contrast to non-cyclic inclusions ($e_{\cN}\neq\1$, where $D_{\mathrm{mult}}\neq 0$). By Takesaki's theorem~\cite{Takesaki1972} and Hiai's fixed-point characterization of generalized conditional expectations~\cite{Hiai2021} (Cor.~6.11 and Thm.~6.16), no proper subalgebra $\cN\subsetneq\cM$ with jointly cyclic and separating $\Omega_\beta$ admits a state-preserving conditional expectation, and $\cN=\cM$ holds iff $V=\1$. Consequently, in finite-grid numerical HSMI diagnostics, the scalar isometry-defect proxy $d_{\mathrm{mult}}^{\mathrm{grid}}(v):=1-\norm{V^{\mathrm{grid}}v}^2/\norm{v}^2=\norm{(\1-e_{\cN}^{\mathrm{grid}})J_{\cM}^{\mathrm{grid}}v}^2/\norm{v}^2$ vanishes as the grid approaches thermal Reeh--Schlieder cyclicity ($e_{\cN}^{\mathrm{grid}}\to\1$ strongly) within a common Hilbert-space embedding along which $J_{\cM}^{\mathrm{grid}}v\to J_{\cM}v$ (or at fixed $J_{\cM}$) regardless of whether $\cN\subsetneq\cM$, whereas for any nonzero vector $v\in\overline{\cN\Omega_\beta}$ (or any nonzero $v\in\cH_\beta$ in the cyclic continuum regime $e_{\cN}=\1$), a strictly positive fixed-point defect
+  \begin{equation}
+    D_{\mathrm{fix}}(v) \;:=\; \frac{\norm{Vv-v}^2}{\norm{v}^2} \;>\; 0 \quad\Longleftrightarrow\quad Vv \neq v
+    \label{eq:dfix-criterion}
+  \end{equation}
+  witnesses $\sigma_t^{\cM}(\cN)\neq\cN$ (for non-cyclic $\sigma_t^{\cM}$-invariant subalgebras, $V=e_{\cN}$ vanishes on $(\overline{\cN\Omega_\beta})^\perp$; and $D_{\mathrm{fix}}(v)=0$ on a single test vector does not by itself prove $\cN=\cM$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Part~(a): Substituting $(J_1\phi)(\omega)=e^{-\beta\omega/2}\overline{\phi(-\omega)}$ and $(\Delta_1^{1/2}\phi)(\omega)=e^{-\beta\omega/2}\phi(\omega)$ yields $(J_1\Delta_1^{1/2}\phi)(\omega)=e^{-\beta\omega/2}\overline{e^{+\beta\omega/2}\phi(-\omega)}=\overline{\phi(-\omega)}=(S_1\phi)(\omega)$ and $J_1^2=\1$. Using $S(-\omega)=e^{-\beta\omega}S(\omega)$ under $\omega\mapsto-\omega$ gives
+\[
+  \langle J_1\phi,J_1\psi\rangle_S
+  = \int_{\bbR} e^{-\beta\omega}\phi(-\omega)\overline{\psi(-\omega)}S(\omega)\,d\omega
+  = \int_{\bbR} e^{+\beta u}\phi(u)\overline{\psi(u)}e^{-\beta u}S(u)\,du
+  = \langle\psi,\phi\rangle_S,
+\]
+and $J_1\Delta_1 J_1=\Delta_1^{-1}$ follows identically. Part~(b): Under $O(s)\Omega_\beta\leftrightarrow e^{+i\omega s}$, $\Delta_1^{+it}e^{+i\omega s}=e^{+i\omega(s-\beta t)}$, mapping $(t_0,\infty)$ into $(t_0-\beta t,\infty)\subset(t_0,\infty)$ iff $t\le 0$ (equivalently $\Delta_1^{-it}$ compresses for $t\ge 0$), establishing the Wiesbrock/sign-of-$t$ dictionary and the self-adjoint closure $G=\frac{1}{2\pi}\overline{(K_{\cM}-K_{\cN})}\succeq 0$ with $[K_{\cM},G]=-2\pi i G$~\cite{Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,ArakiZsido2005}. For complex cyclicity, take any $\Psi\perp\cN\Omega_\beta$ and $A\in\cN$; since $A\Omega_\beta\in\operatorname{Dom}(\Delta_{\cM}^{+1/2})$ and $\Delta_{\cM}^{+iz}=\Delta_{\cM}^{+it}\Delta_{\cM}^{-y}$ ($z=t+iy$) requires $0\le -y\le\frac{1}{2}$, the function $F(z):=\langle\Psi,\Delta_{\cM}^{+iz}A\Omega_\beta\rangle$ is bounded and holomorphic in the strip $-\frac{1}{2}<\operatorname{Im}z<0$, continuous on its boundary, and vanishes for all $z=t\le 0$ because $\Delta_{\cM}^{+it}A\Delta_{\cM}^{-it}\in\cN$ for $t\le 0$; by the Lusin--Privalov boundary uniqueness theorem, $F\equiv 0$, so $\Psi\perp\Delta_{\cM}^{+it}\cN\Delta_{\cM}^{-it}\Omega_\beta$ for all $t\in\bbR$. By the generating hypothesis $\bigvee_{t\in\bbR}\Delta_{\cM}^{+it}\cN\Delta_{\cM}^{-it}=\cM$ (verified directly by $\Delta_{\cM}^{+it}O(s)\Delta_{\cM}^{-it}=O(s-\beta t)$), $\Psi=0$ follows from cyclicity of $\Omega_\beta$ for $\cM$. By continuous-time Szeg\H{o}--Kre\u{\i}n prediction theory~\cite{Szego1920,Krein1945,Bingham2021}, the closed real span of $\{O(s)\Omega_\beta:s\ge t_0\}$ in $H(\bbR)$ is proper iff~\eqref{eq:krein-szego} holds, yielding the normalized UHP outer function~\eqref{eq:outer-function}. For relative-commutant density despite the $1/\tanh(\beta\omega/2)$ origin singularity, restrict to $\check h=\check g'$ with $\check g\in C_c^\infty(-\infty,t_0;\bbR)$ ($\supp\check g\subset(-\infty,b]$, $b<t_0$), using density of $C_c^\infty(-\infty,t_0;\bbR)$ in $H_0^1(-\infty,t_0;\bbR)$ in the $H^1$-norm, which directly controls $\|v\|_{G_{\mathrm{sym}}}^2=\int_{\bbR}|h(\omega)|^2/\tanh^2(\beta\omega/2)\,d\omega\asymp\|\check g\|_{H^1}^2$. Then $h(\omega)=-i\omega g(\omega)$ cancels the $\omega=0$ pole of $\tanh(\beta\omega/2)^{-1}$ smoothly, and $\overline{h(\omega)}=h(-\omega)$ satisfies $|h(-z)|=O(e^{b\operatorname{Im}z})$ in $\operatorname{Im}z>0$. We establish symplectic orthogonality $\operatorname{Im}\langle v,\phi\rangle_S=0$ in two steps (noting that general closure elements $\phi\in H(t_0,\infty)$ need not obey $|\phi(z)|=O(e^{-t_0\operatorname{Im}z})$ pointwise, as seen on $G_{\mathrm{sym}}(\omega)=(1+\omega^2)^{-2}, t_0=0$, where $i\omega\in H(0,\infty)$ has $|i(iy)|=y$): first, on the dense generating real subspace $H_0(t_0,\infty)$ of finite real linear combinations $\sum_k c_k e^{+i\omega s_k}$ ($s_k>t_0$; or Fourier transforms of real $C_c^\infty(t_0,\infty)$ test functions), $|\phi(z)|=O(e^{-t_0\operatorname{Im}z})$ holds literally in $\operatorname{Im}z>0$, so Lemma~\ref{lem:kms-fdr-isometry}(b) gives $\operatorname{Im}\langle v,\phi\rangle_S=\int_{\bbR}\overline{h(\omega)}\Phi_+(\omega)\phi(\omega)\,d\omega=0$ by closing the contour in $\operatorname{Im}z>0$ with exponential decay $O(e^{-(t_0-b)\operatorname{Im}z})$ ($b<t_0$); second, continuity of the bounded real-linear symplectic functional $\phi\mapsto\operatorname{Im}\langle v,\phi\rangle_S$ in $L^2(G_{\mathrm{sym}}\,d\omega)$ extends $\operatorname{Im}\langle v,\phi\rangle_S=0$ from $H_0(t_0,\infty)$ to its full real closure $H(t_0,\infty)$ (equivalently, the unitary map $\phi\mapsto\Phi_+\phi$ from $L^2(G_{\mathrm{sym}}\,d\omega)$ onto $L^2(\bbR,d\omega)$ carries $H(t_0,\infty)$ into $e^{i\omega t_0}H^2(\bbC_+)$, which is $L^2$-orthogonal to $h\in e^{i\omega t_0}H^2(\bbC_-)$). Approximating $H_0^1(-\infty,t_0;\bbR)$ primitives by $C_c^\infty(-\infty,t_0;\bbR)$ and applying Beurling's theorem then yields density in $H(t_0,\infty)'\cap H(\bbR)$. Part~(c): Under $e_{\cN}=\1$, $V=J_{\cN}J_{\cM}$ is unitary, so $\cE_{\mathrm{AC}}(A)=VAV^\dagger=\gamma(A)$ is Longo's canonical endomorphism~\cite{Longo1984} with $D_{\mathrm{mult}}\equiv 0$. For any (possibly non-cyclic) $\sigma_t^{\cM}$-invariant subalgebra $\cN$, Takesaki's theorem~\cite{Takesaki1972} gives $[J_{\cM},e_{\cN}]=0$ and $J_{\cN}=J_{\cM}|_{\overline{\cN\Omega_\beta}}$, whence $V=J_{\cN}e_{\cN}J_{\cM}=e_{\cN}$ fixes every $v\in\overline{\cN\Omega_\beta}$ (and vanishes on $(\overline{\cN\Omega_\beta})^\perp$); contrapositively, $D_{\mathrm{fix}}(v)>0\iff Vv\neq v$ for nonzero $v\in\overline{\cN\Omega_\beta}$ (or any nonzero $v\in\cH_\beta$ when $e_{\cN}=\1$) witnesses $\sigma_t^{\cM}(\cN)\neq\cN$~\cite{Takesaki1972,Hiai2021}.
+\end{proof}
+
+\begin{remark}[45-Digit Normalized Outer-Function Check]
+\label{rem:outer-45dps}
+On $G_{\mathrm{sym}}(\omega)=(1+\omega^2)^{-2}$ ($G_{\mathrm{sym}}(1.3)=0.13819599$), the canonical Poisson--Schwarz normalization $\Phi_+(i)>0$ in~\eqref{eq:outer-function} uniquely fixes the sign to $\Phi_+(z)=-(z+i)^{-2}$ (with $\Phi_+(i)=+\frac{1}{4}>0$, certified in Lean~4 Module~1), whereas $+(z+i)^{-2}$ gives $-1/4$ at $z=i$. Evaluating~\eqref{eq:outer-function} directly at $45$-digit \code{mpmath}/\code{gmpy2} precision (Tier~4) yields $\Phi_+(i)=+0.25$ (error $0.0$) and matches the full complex value $\Phi_+(1.3+0.01i)=-(1.3+1.01i)^{-2}$ to complex error $7.01\times 10^{-47}$ ($|\Phi_+(1.3+0.01i)|^2=0.13615367483377178$, quadrature error $4.38\times 10^{-47}$; Fig.~\ref{fig:fig4}(a)).
+\end{remark}
+
+% =============================================================================
+\section{Obstruction~I (Conditional Quantum BMFA) and Planar-2PI Benchmark}
+\label{sec:thm2}
+% =============================================================================
+
+We next examine when a $(0+1)$D thermal matrix model can satisfy~\eqref{eq:krein-szego} at finite coupling and temperature: finite-loop perturbation theory cannot, a bounded planar master field would force strip analyticity and $\cI_{\mathrm{Krein}}=-\infty$ (Obstruction~I), and a four-grid massless planar $\phi^4$ 2PI benchmark illustrates strong-coupling infrared suppression in gapped bosonic models.
+
+\begin{lemma}[Tier~(A): Finite-Loop $(0+1)$D Support Envelope and 2PI Sunset UV-Tail Ansatz]
+\label{lem:pert-2pi-uv}
+The following baseline identities hold in $(0+1)$D quartic perturbation theory and planar 2PI dynamics:
+\begin{enumerate}
+  \item[\textup{(a)}] For the elementary-field two-point function of any $(0+1)$D quartic model with free propagator supported in $[-m,m]$ ($m\ge 0$), every $L$-loop 4-valent diagram ($I=2L-1$ internal lines for $L\ge 1$, extended uniformly to $L=0$ via $I+2=2L+1$) has spectral support contained in $[-(2L+1)m,(2L+1)m]$, ruling out polynomial ultraviolet tails at every finite loop order (composite operators such as $X^2$ shift the tree-level support to $[-2m,2m]$ with the same linear growth in $L$).
+  \item[\textup{(b)}] For the one-sided ultraviolet asymptotic ansatz $\rho(\omega)=B\omega^p e^{-\alpha\omega}$ ($\omega>0,\alpha>0$) substituted into the asymptotic sunset balance $(c_\lambda/\omega^4)(\rho*\rho*\rho)(\omega)=\rho(\omega)$ (a UV-tail consistency check rather than a proof that the full finite-$T$ Dyson equation has exponential tails), exact iterated convolution $\int_0^\omega\!\int_0^{\omega-u} u^p v^p (\omega-u-v)^p\,dv\,du = I_p\,\omega^{3p+2}$ forces $p=1$ ($I_1=1/120$) and $120 B = c_\lambda B^3$, i.e.\ $B=\sqrt{120/c_\lambda}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{theorem}[Obstruction~I: Conditional Quantum BMFA Collapse in $\pi_\beta^{\mathrm{MF}}$]
+\label{thm:bmfa-2pi}
+Consider the normalized $(0+1)$D matrix mechanics of Definition~\ref{def:mqm-family} with quartic bosonic interaction at any finite $(\lambda,T)$, acting on the planar master-field GNS representation $\pi_\beta^{\mathrm{MF}}$ of Table~\ref{tab:model-norm} (where $[\tilde X_{I,ab},\tilde P_{J,cd}]=\frac{i}{N}\delta_{IJ}\delta_{ad}\delta_{bc}\to 0$ as $N\to\infty$, so bounded master-field operators do not violate the Wielandt--Wintner theorem). On the generator set $\mathcal{G}=\{\tilde X_I,\tilde P_I,\Psi_\alpha\}$ with normalized trace $\frac{1}{N}\Tr$, the Hamiltonian derivation $\ad_H(g)=[H,g]$ is exact with zero $1/N$ correction, increments word length by at most $+2$ per step, and expands each generator commutator $[H,g_j]$ into words of length $\le 3$ with total $\ell^1$ scalar interaction weight at most $c_0$ (explicitly $c_0=\max(1,1+4|g|)$ for bosonic $1$-MQM and $c_0\le 48$ in 't~Hooft units for $16$F BFSS in the real signed-permutation $\mathrm{Spin}(9)$ $\gamma^I$ basis), yielding after $m$ iterations word length $\le 2m+1$ and weight bound $c_0^m(2m-1)!!$. Assume that in $\pi_\beta^{\mathrm{MF}}$ the time-translation $*$-automorphism group $\alpha_t$ is implemented by the derivation $\ad_H$ and that the \textbf{Bounded Master-Field Assumption (BMFA)} holds: every generator satisfies $\normOp{\pi_\beta^{\mathrm{MF}}(g)}\le B<\infty$ ($B\ge 1$). Then the $2n$-th dynamic commutator spectral moment $M_{2n}:=\langle\frac{1}{N}\Tr(\ad_H^n(g)^\dagger \ad_H^n(g))\rangle_\beta$ obeys
+\begin{equation}
+  M_{2n} \;\le\; B^2\,(c_0 B^2)^{2n}\,(4n-1)!! \;\le\; B^2\,(2 c_0 B^2)^{2n}\,(2n)!,
+  \label{eq:bmfa-bound}
+\end{equation}
+implying $M_{2n}^{1/(2n)}\le 4 c_0 B^2 B^{1/n} n$, asymptotic slope $\limsup_{n\to\infty} n^{-1} M_{2n}^{1/(2n)}\le 4c_0 B^2/e$ (operator-growth exponent $\delta\le 1$, cf.\ the universal operator-growth bound of~\cite{ParkerCaoAvdoshkinScaffidiAltman2019} and large-$N$ mixing analyses~\cite{FestucciaLiu2006,FestucciaLiu2007}), norm real-analyticity of $t\mapsto\pi_\beta^{\mathrm{MF}}(\alpha_t(g))$ on $\bbR$, absolute Taylor convergence in $|t|<1/(2c_0 B^2)$, and via Fourier--Laplace representation strip analyticity in $|\operatorname{Im}t|<1/(2c_0 B^2)$ with $\int_{\bbR} e^{r|\omega|}G_{\mathrm{sym}}(\omega)\,d\omega<\infty$ for all $0<r<1/(2c_0 B^2)$. Consequently $\cI_{\mathrm{Krein}}(G_{\mathrm{sym}})=-\infty$ and $\cM_{(t_0,\infty)}^{\mathrm{MF}}=\cM_{\bbR}^{\mathrm{MF}}$ conditionally inside the open-index master-field representation $\pi_\beta^{\mathrm{MF}}$ at every finite $(\lambda,T)$. \emph{Scope caveat:} BMFA is an \textbf{unproved conditional hypothesis} for interacting quantum matrix mechanics (proved in classical free probability for convex potentials~\cite{GuionnetShlyakhtenko2014,DabrowskiGuionnetShlyakhtenko2021}; plausible in planar $1$-MQM where $T=O(1)$ gives $T/E_F=O(1/N)\to 0$, but violated by finite-$N$ bosonic oscillators and potentially violated in gapless BFSS along flat directions).
+\end{theorem}
+
+\begin{proof}
+By the Leibniz rule $\ad_H(g_1\cdots g_\ell)=\sum_{j=1}^\ell g_1\cdots\ad_H(g_j)\cdots g_\ell$ and the single-step bound (length $\le 3$, $\ell^1$ coefficient weight $\le c_0$), induction on $m$ yields at step $m+1$ word length $\le (2m+1)+2=2(m+1)+1$ and total weight $\le (2m+1)c_0\cdot c_0^m(2m-1)!! = c_0^{m+1}(2m+1)!!$. Under BMFA ($\normOp{\pi_\beta^{\mathrm{MF}}(g)}\le B\ge 1$), $\normOp{\ad_H^m(g)}\le c_0^m (2m-1)!!\,B^{2m+1}$. Cauchy--Schwarz in the GNS Hilbert space gives~\eqref{eq:bmfa-bound}, whence $(4n-1)!!\le 2^{2n}(2n)!\le (4n)^{2n}$ yields both the linear finite-$n$ bound and Stirling's slope $4c_0 B^2/e$. The power series $\sum_{n=0}^\infty \frac{M_{2n}}{(2n)!}t^{2n}$ therefore converges absolutely on the open disk $|t|<1/(2c_0 B^2)$; by Tonelli's theorem on the nonnegative spectral measure $G_{\mathrm{sym}}(\omega)\,d\omega$, $\int_{\bbR}\cosh(r\omega)G_{\mathrm{sym}}(\omega)\,d\omega = \sum_{n=0}^\infty \frac{M_{2n}}{(2n)!}r^{2n} < \infty$ for every $0<r<1/(2c_0 B^2)$, lifting disk analyticity to the full strip $|\operatorname{Im}t|<1/(2c_0 B^2)$. Thus $I_r:=\frac{1}{\pi}\int_{\bbR}\frac{e^{r|\omega|}G_{\mathrm{sym}}(\omega)}{1+\omega^2}\,d\omega<\infty$. Because $\log_+ x \le x$ for all $x\ge 0$, the positive part $\log_+(e^{r|\omega|}G_{\mathrm{sym}}(\omega))$ is integrable against the Cauchy probability measure $\frac{d\omega}{\pi(1+\omega^2)}$; Jensen's inequality therefore applies rigorously without integrability ambiguity:
+\begin{align*}
+  \cI_{\mathrm{Krein}}(G_{\mathrm{sym}})
+  &\;=\; \pi\!\int_{\bbR}\log\!\bigl(e^{r|\omega|}G_{\mathrm{sym}}(\omega)\bigr)\frac{d\omega}{\pi(1+\omega^2)}
+    - r\!\int_{\bbR}\frac{|\omega|}{1+\omega^2}\,d\omega \\
+  &\;\le\; \pi\log I_r - r\!\int_{\bbR}\frac{|\omega|}{1+\omega^2}\,d\omega \;=\; -\infty,
+\end{align*}
+since $\int_{\bbR}\frac{|\omega|}{1+\omega^2}\,d\omega=+\infty$. Finally, to deduce $\cM_{(t_0,\infty)}^{\mathrm{MF}}=\cM_{\bbR}^{\mathrm{MF}}$ directly inside $\pi_\beta^{\mathrm{MF}}$ without passing to $\pi_\beta^{\mathrm{GFF}}$, observe that time-translation invariance of the operator norm ($\normOp{\pi_\beta^{\mathrm{MF}}(\alpha_{t_1}(X))}=\normOp{\pi_\beta^{\mathrm{MF}}(X)}$) combined with $(2m-1)!!/m!\le 2^m$ and the assumed derivation bound $\normOp{\ad_H^m(g)}\le c_0^m(2m-1)!!\,B^{2m+1}$ implies that the Taylor series $\sum_{m=0}^\infty \frac{(i(t-t_1))^m}{m!}\pi_\beta^{\mathrm{MF}}(\alpha_{t_1}(\ad_H^m(g)))$ converges absolutely in operator norm on $|t-t_1|<1/(2c_0 B^2)$ around every $t_1\in\bbR$. Hence each trajectory $t\mapsto\pi_\beta^{\mathrm{MF}}(\alpha_t(g))$ is norm real-analytic on all of $\bbR$. Any normal linear functional $\varphi\in(\cM_{\bbR}^{\mathrm{MF}})_*$ vanishing on $\cM_{(t_0,\infty)}^{\mathrm{MF}}$ therefore gives a real-analytic scalar function $t\mapsto\varphi(\pi_\beta^{\mathrm{MF}}(\alpha_t(g)))$ vanishing for all $t>t_0$, hence identically on $\bbR$ by the identity theorem; by the Hahn--Banach and von~Neumann bicommutant theorems, $\pi_\beta^{\mathrm{MF}}(\alpha_t(g))\in\cM_{(t_0,\infty)}^{\mathrm{MF}}$ for every $t\in\bbR$ and $g\in\mathcal{G}$, yielding $\cM_{(t_0,\infty)}^{\mathrm{MF}}=\cM_{\bbR}^{\mathrm{MF}}$ inside $\pi_\beta^{\mathrm{MF}}$.
+\end{proof}
+
+\begin{observation}[Obstruction~III Benchmark: Four-Grid Massless Planar $\phi^4$ 2PI Infrared Suppression]
+\label{prop:2pi-ir}
+As a dedicated gap-generation benchmark (distinct from Definition~\ref{def:mqm-family}(1), which has $m=1$), we audit the \emph{massless ($m_{\mathrm{bare}}=0$) planar $\phi^4$ 2PI sunset truncation}~\cite{CornwallJackiwTomboulis1974,Berges2004} ($c_{\mathrm{tad}}=2\lambda, c_{\mathrm{sun}}=\lambda^2/2, \beta=1$) across four uniform frequency grids $N_{\mathrm{grid}}\in\{16{,}384,\,32{,}768,\,65{,}536,\,131{,}072\}$ (Table~\ref{tab:2pi-ir}, Fig.~\ref{fig:fig1}(c)). Self-consistent sunset resummation shifts the spectral peak $m_{\mathrm{eff}}(\lambda)$ upward roughly as $\lambda^{1/3}$ (noting that $m_{\mathrm{eff}}$ is a grid-quantized spectral peak with spacing $\Delta\omega=2\omega_{\max}/N_{\mathrm{grid}}$, not a sharp support gap) with approximate UV exponential slope $\alpha\lambda^{1/3}\in[2.004,3.035]$~\cite{IizukaPolchinski2008,IizukaOkudaPolchinski2010,IizukaNishida2023a,IizukaNishida2023b}. Importantly, Krein--Szeg\H{o} collapse ($\cI_{\mathrm{Krein}}=-\infty$) is driven by ultraviolet exponential decay $\rho(\omega)\sim\omega e^{-\alpha\omega}$ or vanishing on a positive-measure set---not by a small positive IR weight $W_{\mathrm{IR}}/M_0$. Operationally, however, the IR weight fraction ($\omega<2T$) drops sharply across three numerical resolution regimes relative to the float64 FFT resolution heuristic ($\varepsilon_{\mathrm{FFT}}:=5\varepsilon_{\mathrm{mach}}\approx 1.11\times 10^{-15}$, an empirical floating-point floor rather than a rigorous global error bound for the nonlinear 2PI iteration):
+\begin{enumerate}
+  \item[\textup{(i)}] \textbf{Binwise resolved ($\lambda=0.5, 10, 50$):} zero negative unclipped IR bins (recorded on the $32\mathrm{k}$ overview grid for $\lambda=0.5, 10$, and verified across all four grids $16\mathrm{k}$--$131\mathrm{k}$ for $\lambda=50$); at $\lambda=50$, $W_{\mathrm{IR}}/M_0$ equals $8.44\times 10^{-8}$ at $32\mathrm{k}$ with $4.3\%$ all-4-grid ($1.4\%$ $32\mathrm{k}$--$131\mathrm{k}$) discretization spread.
+  \item[\textup{(ii)}] \textbf{Integrated-resolved ($\lambda=100$):} all four grids yield positive integrated IR weight around $(1.90\text{--}1.99)\times 10^{-14}$ ($4.4\%$ all-4-grid spread; $3.1\%$ $32\mathrm{k}$--$131\mathrm{k}$ spread; $0.18\%$ clip-before/after difference at $32\mathrm{k}$), while the deepest $\omega\to 0$ bins ($32$--$204$ negative bins depending on grid) touch the float64 FFT floor.
+  \item[\textup{(iii)}] \textbf{Unresolved below float64 FFT noise floor ($\lambda=200$):} the unclipped IR integral oscillates in sign across grids ($+8.25\times 10^{-18}$ at $16\mathrm{k}$, $-8.42\times 10^{-18}$ at $32\mathrm{k}$, $+1.82\times 10^{-17}$ at $65\mathrm{k}$, $-2.78\times 10^{-17}$ at $131\mathrm{k}$), remaining roughly two orders of magnitude below $\varepsilon_{\mathrm{FFT}}\approx 1.11\times 10^{-15}$; hence $W_{\mathrm{IR}}/M_0$ is numerically unresolved in float64 (neither a positive physical detection nor a rigorous mathematical upper bound).
+\end{enumerate}
+Within the Definition~\ref{def:mqm-family} hierarchy, bosonic $1$-MQM (confined by its quartic potential) and Marinari--Parisi (whose classical zero set $W'(Y)=Y^2-\frac{1}{4}\1_N=0$ is a compact union of $U(N)/(U(k)\times U(N-k))$ conjugacy orbits of real dimension $2k(N-k)$---discrete points only after gauge quotienting---confined at large amplitude by the quartic potential) lack the non-compact flat directions of gapless sixteen-supercharge BFSS, motivating BFSS---where boson--fermion zero-point cancellation preserves classical flat directions and dual D0-brane supergravity anticipates an intermediate power-law plateau~\cite{Itzhaki1998,SekinoYoneya2000,BiggsMaldacena2023}---strictly as the primary candidate for future microscopic investigation (this numerical benchmark does not deductively eliminate other supersymmetric matrix models).
+\end{observation}
+
+\begin{remark}[Static Equal-Time Flattening vs.\ Dynamic $N=1$ Control and Planar Level-$2$ Closure]
+\label{rem:bmfa-num}
+Tier~1 quantitatively contrasts static equal-time moments with dynamic commutator moments (Table~\ref{tab:bmfa-planar}, Fig.~\ref{fig:fig1}(a,b)):
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{Static equal-time flattening ($U(N)$ singlet $1$-MQM) vs.\ dynamic $N=1$ unbounded control:} In the $U(N)$-singlet $1$-MQM ($g=0.25, T=1$), fixed $T=O(1)$ sits in the $T/E_F=O(1/N)\to 0$ Fermi-sea limit (canonical Boltzmann at $N=1$, grand-canonical Fermi--Dirac for $N\ge 2$; radial momentum moments via the Harish-Chandra Fourier transform~\cite{HarishChandra1957}). Static equal-time root-moments $\langle\frac{1}{N}\Tr\tilde P^{2k}\rangle_\beta^{1/(2k)}$ ($k=1\dots 6$) flatten monotonically from $N=1$ ($[1.0956,\dots,2.3634]$, $r_{6/1}=2.157$) to $N=64$ ($[0.8129,\dots,1.2035]$, $r_{6/1}=1.480$; coordinate roots $r_{6/1}: 1.904\to 1.481$; canonical $N=2$ Slater check $0.9240$ vs.\ grand-canonical $0.9895$; Fig.~\ref{fig:fig1}(a)). Because these are \emph{static equal-time} roots rather than dynamic $\ad_H^n$ moments, they illustrate the Fermi-sea boundedness mechanism rather than directly proving BMFA. By contrast, in the $N=1$ quartic oscillator the operators $X,P$ are directly unbounded (violating the uniform boundedness hypothesis of BMFA independently of finite-order moment numerics), while the computed finite-order dynamic commutator root-moments $M_{2n}^{1/(2n)}$ are consistent with superlinear growth over the computed orders and transition range: the WKB log-tail fit over the computed spectrum favors $\gamma=0.75$ (RMS $0.02418$ vs.\ $0.7320$ at $\gamma=0.50$ and $0.6528$ at $\gamma=1.00$), and the finite-order local growth exponent $\delta_{13}$ converges under matrix-element band-width refinement across $\mathrm{bw}\in\{9,13,17,21\}$ ($1.0274\to 1.1316\to 1.1325\to 1.1325$; $\mathrm{bw}=17$ vs.\ $21$ difference $0.0$, $\mathrm{bw}=13$ vs.\ $21$ difference $8.82\times 10^{-4}$; cutoff $m_{\mathrm{cut}}=30$ vs.\ $36$ difference $4.44\times 10^{-15}$; Fig.~\ref{fig:fig1}(b)); as a finite-$n$ diagnostic, $\delta_{13}$ corroborates local growth over the tested orders rather than by itself establishing $n\to\infty$ asymptotic divergence.
+  \item[\textup{(2)}] \textbf{Planar Level-$2$ $1$-MQM closure:} For $\{\tilde X,\tilde P,\tilde X^3\}$ in planar $1$-MQM, matrix differentiation gives $C_{X^3,X^3} = t_4 + \frac{3}{2}t_2^2 + 2 t_1 t_3$ ($t_4+\frac{3}{2}t_2^2$ in the parity-even sector; verified on explicit $N=1,2,3$ matrices to $\le 2.23\times 10^{-16}$). Combining the convex/concave envelope of $t_2^2$ with $\mathrm{MatKMS}(\mathrm{GR}_5)$ yields Level-$2$ two-sided intervals on $x_2,x_4,x_6$ (Table~\ref{tab:bmfa-planar}), while appending Level-$1$ resolvents $R_{1,2}(\mu=2)$ narrows the Level-$1$ $x_2$ width by $22.48\%$ ($g=0.25$) and $25.41\%$ ($g=1.00$).
+\end{enumerate}
+\end{remark}
+
+\begin{table}[htbp]
+\centering
+\caption{Planar interacting $1$-MQM ($\beta=1$, $\mathrm{MatKMS}(\mathrm{GR}_5)$, solver tolerance $10^{-8}$) Level-$1$ vs.\ Level-$1$+Res($1,2$) narrowing and Level-$2$ concave-chord intervals ($C_{X^3,X^3}=t_4+\frac{3}{2}t_2^2$, Tier~1; all intervals rounded outward).}
+\label{tab:bmfa-planar}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}rllllll@{}}
+\toprule
+$g$ & \textbf{L1 $x_2$} & \textbf{L1+Res($1,2$) $x_2$ ($\Delta w$)} & \textbf{L2 $x_2$} & \textbf{L2 $x_4$} & \textbf{L2 $x_6$} & \textbf{Upper roots ($x_2^{\frac{1}{2}},x_4^{\frac{1}{4}},x_6^{\frac{1}{6}}$)} \\
+\midrule
+$0.25$ & $[0.5545, 0.7437]$ & $[0.5546, 0.7012]$ ($-22.5\%$) & $[0.5545, 0.7023]$ & $[0.4880, 0.6154]$ & $[0.6823, 1.2635]$ & $0.8380,\; 0.8857,\; 1.0398$ \\
+$1.00$ & $[0.3444, 0.5181]$ & $[0.3445, 0.4741]$ ($-25.4\%$) & $[0.3444, 0.4769]$ & $[0.2184, 0.2387]$ & $[0.1636, 0.2948]$ & $0.6906,\; 0.6990,\; 0.8158$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Numerical Observation~\ref{prop:2pi-ir}: Massless planar $\phi^4$ 2PI sunset benchmark ($\beta=1$, $c_{\mathrm{tad}}=2\lambda$, $c_{\mathrm{sun}}=\lambda^2/2$, Tier~4): (A)~$32\mathrm{k}$-grid overview (reporting grid-quantized spectral peak $m_{\mathrm{eff}}$ to justified $\Delta\omega$-precision); (B)~four-grid ($16\mathrm{k},32\mathrm{k},65\mathrm{k},131\mathrm{k}$) convergence audit for $\lambda\in\{50,100,200\}$ vs.\ float64 FFT noise floor $\varepsilon_{\mathrm{FFT}}=1.11\times 10^{-15}$.}
+\label{tab:2pi-ir}
+\scriptsize
+\setlength{\tabcolsep}{1.2pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrl@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{(A) $32\mathrm{k}$-Grid Overview ($\omega_{\max}$, $\Delta\omega$, peak $m_{\mathrm{eff}}$, UV slope, IR share $\omega<2T$)}} \\
+$\lambda$ & $\omega_{\max}$ & $\Delta\omega$ & \textbf{Sum rule} & $m_{\mathrm{eff}}$ & $\alpha\lambda^{1/3}$ & \textbf{Unclipped $W_{\mathrm{IR}}/M_0$ (audit)} \\
+\midrule
+$0.5$   & $60$  & $0.0037$ & $1.00000001$ & $0.992$ & $2.95$ & $9.988{\times}10^{-1}$ (binwise; $0/546$ neg.) \\
+$10.0$  & $80$  & $0.0049$ & $1.00000011$ & $2.241$ & $3.03$ & $1.172{\times}10^{-1}$ (binwise; $0/409$ neg.) \\
+$50.0$  & $100$ & $0.0061$ & $1.00000031$ & $3.656$ & $2.00$ & $8.44{\times}10^{-8}$ (binwise; $4$g $4.3\%$) \\
+$100.0$ & $120$ & $0.0073$ & $1.00000036$ & $4.578$ & $2.16$ & $1.99{\times}10^{-14}$ ($4$g $4.4\%$; $32\text{--}131\mathrm{k}$ $3.1\%$) \\
+$200.0$ & $140$ & $0.0085$ & $1.00000049$ & $5.751$ & $2.22$ & \textbf{Unres.} ($-8.42{\times}10^{-18}<\varepsilon_{\mathrm{FFT}}$) \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{(B) Four-Grid ($16\mathrm{k}$--$131\mathrm{k}$) Unclipped $W_{\mathrm{IR}}/M_0$ Convergence Audit}} \\
+$\lambda$ & $16\mathrm{k}$ & $32\mathrm{k}$ & $65\mathrm{k}$ & $131\mathrm{k}$ & \hspace{6pt}\textbf{Spread ($4$g/$32$--$131\mathrm{k}$)} & \textbf{Neg.\ bins ($16/32/65/131\mathrm{k}$)} \\
+\midrule
+$50.0$  & $8.20{\times}10^{-8}$  & $8.44{\times}10^{-8}$  & $8.56{\times}10^{-8}$  & $8.50{\times}10^{-8}$  & $4.33\%\,/\,1.44\%$ & $0/0/0/0$ \\
+$100.0$ & $1.90{\times}10^{-14}$ & $1.99{\times}10^{-14}$ & $1.95{\times}10^{-14}$ & $1.93{\times}10^{-14}$ & $4.45\%\,/\,3.14\%$ & $32/55/204/60$ \\
+$200.0$ & $+8.25{\times}10^{-18}$ & $-8.42{\times}10^{-18}$ & $+1.82{\times}10^{-17}$ & $-2.78{\times}10^{-17}$ & Sign flips (unres.) & $86/139/248/642$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_bmfa_2pi_ir_decoupling.pdf}
+  \caption{Obstruction~I and planar-2PI benchmark (Theorem~\ref{thm:bmfa-2pi} and Numerical Observation~\ref{prop:2pi-ir}, read directly from \code{python/paper10\_results.json}): (a)~static equal-time momentum root-moments $\langle\frac{1}{N}\Tr\tilde P^{2k}\rangle_\beta^{1/(2k)}$ in $U(N)$-singlet $1$-MQM ($g=0.25,T=1$, Fermi-sea limit $T/E_F=O(1/N)\to 0$) flattening from $N=1$ ($r_{6/1}=2.16$) to $N=64$ ($r_{6/1}=1.48$); (b)~finite-order dynamic commutator root-moments $M_{2n}^{1/(2n)}$ of the unbounded $N=1$ quartic oscillator (plotted at band width $\mathrm{bw}=13$, giving $\delta_{13}=1.1316$, while band-width refinement to $\mathrm{bw}=17, 21$ yields the converged value $\delta_{13}=1.1325$), consistent with superlinear growth over the computed orders (WKB $\gamma=0.75$ fit over the tested range); (c)~massless planar $\phi^4$ 2PI spectral peak $m_{\mathrm{eff}}$ and four-grid ($16\mathrm{k}$--$131\mathrm{k}$ for $\lambda\in\{50,100,200\}$; $32\mathrm{k}$ overview at $\lambda=0.5,10$) IR-weight audit showing the empirical float64 FFT resolution heuristic ($\varepsilon_{\mathrm{FFT}}=1.11\times 10^{-15}$, shaded) and sign-flipping unresolved markers at $\lambda=200$ (up/down triangles: positive/negative unclipped values).}
+  \label{fig:fig1}
+\end{figure}
+
+% =============================================================================
+\section{Obstruction~II (Aliasing, Non-Identifiability \& Revival) and Obstruction~IV (UV Bypass)}
+\label{sec:thm3}
+% =============================================================================
+
+Suppose a thermal matrix bootstrap supplies only a finite collection of even spectral moments $M_0,M_2,\dots,M_{2K}$ ($M_{2k}=\int_{\bbR}\omega^{2k}\,d\mu(\omega)=\int_0^\infty u^k\,d\mu_{\mathrm{even}}(u)$) for a symmetric spectral measure $d\mu$. Distinct from the continuum-time prediction error $\sigma_\infty^2(\tau)$ of Theorem~\ref{thm:hsmi-ac}(b), define the discrete-lag $L$-step linear prediction error $\sigma_L^2(\tau):=\inf_{a\in\bbR^L}\int_{\bbR}|1-\sum_{\ell=1}^L a_\ell e^{-i\ell\omega\tau}|^2\,d\mu(\omega)$. We establish the exact finite-moment aliasing pincer (Obstruction~II), prove a discrete-data HSMI non-identifiability theorem separating finite bootstrap observables from continuum HSMI, and quantify window-decomposed ultraviolet-dominance bypasses (Obstruction~IV).
+
+\begin{theorem}[Obstruction~II: Sharp Sample Barrier $L_{\mathrm{crit}}=K$, Complete Revival Taxonomy, Universal Aliasing, and Obstruction~IV]
+\label{thm:pincer-uv}
+Let $M_0,M_2,\dots,M_{2K}>0$ be strictly interior even moments of a symmetric probability-scaled spectral measure ($K\ge 1$), and define the dimensionless kurtosis $\kappa:=M_0 M_4 / M_2^2 > 1$ for $K\ge 2$.
+\begin{enumerate}
+  \item[\textup{(a)}] \textbf{Sharp sample barrier $L_{\mathrm{crit}}(K)=K$ (upper collapse and general-$K$ small-$\tau$ sharpness):} By Richter--Tchakaloff reduction~\cite{Richter1957,Tchakaloff1957,KreinNudelman1977}, matching $(M_0,\dots,M_{2K})$ admits a symmetric discrete measure supported on $r\le K+1$ positive frequencies, forcing the $(L+1)\times(L+1)$ unaliased Hankel matrix to saturate rank for $L\ge K+1$ (complex one-sided predictors vanish for $L\ge r$ one-sided frequencies, while real predictors on symmetric $\pm\omega$ measures vanish for $L\ge 2r$). Under periodic sampling $e^{-i\ell\omega\tau}$, however, \textbf{conjugate aliasing and runaway-atom Stieltjes representations lower the sharp barrier to $L_{\mathrm{crit}}(K)=K$ for every $K\ge 1$}:
+  \begin{itemize}
+    \item \emph{Collapse for $L\ge K$:} At $K=1,L=1$, $\{0,\pm 2\pi N/\tau\}$ gives $\sigma_1^2(\tau)=0$ for all $\tau>0$. At $K=2,L=2$, a conjugate-aliased $2$-pair measure with $\omega_0+\omega_1=2\pi N/\tau$ achieves $\sigma_2^2(\tau)=0$ via real predictor $a=(2\cos(\omega_0\tau),-1)$ for all $\tau>0$ and $\kappa>1$. For arbitrary $K\ge 1$ and $L\ge K$, lower principal Stieltjes quadrature plus a runaway atom gives $\inf_\mu\sigma_L^2(\tau)=0$ for all $\tau>0$.
+    \item \emph{General-$K$ small-$\tau$ sharpness for $L<K$:} Conversely, whenever $1\le L\le K-1$ and the symmetrized finite-difference Gram matrix $G_\tau^{\mathrm{sym}}$ of $\{1, Y_\tau,\dots,Y_\tau^L\}$ ($Y_\tau(\omega):=(e^{-i\omega\tau}-1)/\tau\to -i\omega$) has uniform lower eigenvalue $c>0$ on $(0,\tau_0]$ (guaranteed uniformly over all admissible measures $\mu$ for sufficiently small $\tau$ because $L\le K-1$ implies $2L+1\le 2K-1<2K$, giving uniform moment control; Lean~4 Module~2 formalizes~\eqref{eq:general-K-sharpness} taking this uniform lower eigenvalue $c>0$ as an input hypothesis), the discrete-lag error satisfies the sharp positive lower bound
+    \begin{equation}
+      \inf_\mu \sigma_L^2(\tau) \;\ge\; \frac{c\,\tau^{2L}}{L+1} \;>\; 0 \qquad (0<\tau\le\min(1,\tau_0))
+      \label{eq:general-K-sharpness}
+    \end{equation}
+    (machine-checked in Lean~4 Module~2 together with the $L=1,r=1$ non-vacuity contrast $\det G_1=0$ vs.\ $\det G_1^{\mathrm{sym}}=(\sin\tau/\tau)^2>0$). Thus non-trivial raw-moment prediction bounds exist if and only if $K\ge 2$ and $L\le K-1$.
+  \end{itemize}
+  \item[\textup{(b)}] \textbf{Exact $K=2,L=1$ horizon, $\tau=\pi$ boundary dichotomy, and complete revival taxonomy:} For $K=2,L=1$, the exact aliasing horizon is
+  \begin{equation}
+    \tau_{\mathrm{crit}}(2) \;=\; \min\!\left(\frac{2\pi}{\sqrt{M_4/M_2}},\;\frac{\pi}{\sqrt{M_2/M_0}}\right)
+    \label{eq:tau-crit-2}
+  \end{equation}
+  (whose even- and odd-lattice branches cross at $\kappa=4$), where for each fixed lag $\tau\in(0,\tau_{\mathrm{crit}}(2))$, there exists a strictly positive floor $\delta(\tau)>0$ uniform over all admissible measures $\mu$ and real predictors $a\in\bbR$ such that $\inf_{\mu,a\in\bbR}\sigma_1^2(\tau)\ge\delta(\tau)>0$ (matching Lean~4 Module~2 \code{k2\_l1\_exact\_horizon\_positive\_below}, which quantifies $\tau$ first; no single $\delta>0$ independent of $\tau$ exists across $(0,\tau_{\mathrm{crit}}(2))$, since taking $a=1$ yields $\sigma_1^2(\tau)\le\int 2(1-\cos(\omega\tau))\,d\mu\le M_2\tau^2\to 0$ as $\tau\downarrow 0$). At the exact odd-lattice boundary $\tau=\tau_-:=\pi/\sqrt{M_2/M_0}$ (specializing to $\tau=\pi$ when $M_0=M_2=1$), \textbf{an exact infimum-vs-attainment dichotomy holds}: $\inf_\mu\sigma_1^2(\tau_-)=0$ via an explicit two-atom runaway sequence $b\to\infty$, \emph{yet zero error is never attained by any finite measure} for $a=-1$ under any $\kappa>1$, nor for arbitrary $a\in\bbR$ under $1<\kappa<4$ (machine-checked in Lean~4 Module~2). Above $\tau_{\mathrm{crit}}(2)$, permanent collapse is governed by three exact rational kurtosis thresholds:
+  \begin{equation}
+  \begin{aligned}
+    a=+1\text{ (even lattice):} &\quad \text{permanent collapse for all }\tau\ge \tfrac{2\pi}{\sqrt{M_4/M_2}} \;\Longleftrightarrow\; \kappa \ge \tfrac{25}{16}, \\
+    a=-1\text{ (odd lattice):}  &\quad \text{permanent collapse for all }\tau> \tfrac{\pi}{\sqrt{M_2/M_0}} \;\Longleftrightarrow\; \kappa \ge \tfrac{25}{9}, \\
+    \text{unconstrained }a\in\bbR: &\quad \text{permanent collapse for all }\tau>\tau_{\mathrm{crit}}(2) \;\Longleftrightarrow\; \kappa \ge \tfrac{8}{3}.
+  \end{aligned}
+    \label{eq:revival-taxonomy}
+  \end{equation}
+  Whenever $1<\kappa<\frac{8}{3}$, a post-horizon revival lag $\tau_*=\pi\sqrt{z^* M_0/M_2}$ ($z^*=\frac{72+3\kappa}{20\kappa}$) sustains a uniform positive floor $\inf_{\mu,a\in\bbR}\sigma_1^2(\tau_*)\ge\delta(\kappa)>0$.
+  \item[\textup{(c)}] \textbf{Strict-Interior-Point Universal Aliasing Obstruction:} Let $\Phi=(\phi_0,\dots,\phi_m)$ be any finite collection of continuous test kernels on $[0,\infty)$ with $\phi_0\equiv 1$ such that $b=\int_0^\infty\Phi\,d\mu_{\mathrm{ref}}$ lies in the strict interior of the moment cone $\cC_\Phi=\{\int_0^\infty\Phi\,d\mu:\mu\ge 0\}$. Then there exists a finite sufficient eventual-collapse threshold $\tau_0(\Phi,b)<\infty$ (in general $\tau_0(\Phi,b)\ge\tau_{\mathrm{crit}}(\Phi)$, the first collapse lag) such that for all $\tau\ge\tau_0(\Phi,b)$ the even lattice $\frac{2\pi}{\tau}\bbZ_{\ge 0}$ supports a finite measure matching $b$ identically, forcing $\inf_\mu\sigma_L^2(\tau)=0$ (proved in Appendix~\ref{app:universal-aliasing}, together with the sharp $\partial\cC_\Phi$ counterexample).
+  \item[\textup{(d)}] \textbf{Obstruction~IV (Power-law UV blindness of raw moments vs.\ windowed resolvent/Euclidean bypass):} Consider the modeled benchmark input spectral density $G_{\mathrm{sym}}(\omega)\propto\allowbreak (\omega^2+1)^{\nu-1/2}\allowbreak e^{-|\omega|/\Lambda_{\mathrm{UV}}}$ ($\nu>\frac{1}{2}$), featuring high-frequency power-law scaling $|\omega|^{2\nu-1}$ corresponding to short-time 1D Euclidean decay $G_E(\tau)\sim|\tau|^{-2\nu}$ in the scaling regime $\Lambda_{\mathrm{UV}}^{-1}\ll|\tau|\ll\min(1,\beta)$, or as $\tau\downarrow 0$ after cutoff removal $\Lambda_{\mathrm{UV}}\to\infty$ (at any fixed finite $\Lambda_{\mathrm{UV}}$, $G_E(0)$ remains finite; motivated by holographic D0-brane supergravity correlation scalings~\cite{SekinoYoneya2000} [Eqs.~(4.5)--(4.6)],~\cite{HanadaNishimuraSekinoYoneya2010} [Eqs.~(6), (10)], and~\cite{BiggsMaldacena2023}; in microscopic D0-brane supergravity the non-analytic frequency exponent depends on the specific operator and $SO(9)$ angular momentum~$\ell$ and governs the long-time/IR supergravity regime rather than extending literally to a microscopic UV cutoff $\Lambda_{\mathrm{UV}}$). In general, raw moments $M_{2k}$ diverge as $\Lambda_{\mathrm{UV}}^{2\nu+2k}$, so their relative IR share on $[0,5T]$ decays steeply as $\Lambda_{\mathrm{UV}}^{-(2\nu+2k)}$; unsmeared oscillatory real-time kernels $\int|\cos(\omega t)|G_{\mathrm{sym}}\,d\omega$ remain similarly UV-dominated unless temporally smeared; by contrast, $G_E(\beta/2)=\int\operatorname{sech}(\beta\omega/2)G_{\mathrm{sym}}\,d\omega$ is exponentially UV-convergent for every $\nu>\frac{1}{2}$, and resolvents $R_p(\mu)=\int(\omega^2+\mu^2)^{-p}G_{\mathrm{sym}}\,d\omega$ ($\mu>0$) are UV-integrable (uniformly as $\Lambda_{\mathrm{UV}}\to\infty$) for every $p>\nu$. For any fixed nonnegative spectrum with finite, nonzero normalizing integrals and fixed IR window $[0,5T]$, the fractional IR weight for $p,\mu>0$ is nondecreasing in $p$ and nonincreasing in $\mu$ (since the unnormalized weight ratio $(\mu^2+\omega^2)^{-(p_2-p_1)}$ decreases in $\omega$ for $p_2>p_1$, whereas $((\mu_2^2+\omega^2)/(\mu_1^2+\omega^2))^{-p}$ increases in $\omega$ for $\mu_2>\mu_1$); both inequalities are strict whenever the spectrum carries positive mass both inside and outside $[0,5T]$ (as holds for the modeled spectrum above, at both finite and removed $\Lambda_{\mathrm{UV}}$). On our concrete numerical benchmark ($T=1,\Lambda_{\mathrm{UV}}=200,\nu\in\{\frac{7}{5},2\}$; Remark~\ref{rem:pincer-highs}(4)), $G_E(\beta/2)$ suppresses the far UV $[40T,\infty)$ to $O(10^{-7}\text{--}10^{-6})$ while placing $53.76\%$ ($\nu=\frac{7}{5}$) and $26.84\%$ ($\nu=2$) in $[0,5T]$, whereas $R_3(\mu=1)$ places $99.78\%$ ($\nu=\frac{7}{5}$) and $98.14\%$ ($\nu=2$) in $[0,5T]$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Discrete-Data HSMI Non-Identifiability Theorem]
+\label{prop:non-identifiability}
+Fix any sampling lag $\tau>0$, moment order $K\ge 1$, and any finite collection of continuous bounded kernels $\psi_1,\dots,\psi_m$ on $[0,\infty)$ (including arbitrary finite collections of resolvents $R_p(\mu_j)$ with $\mu_j\neq 0$ and Euclidean correlators $G_E(\beta_j/2)$). There exist two symmetric, bounded, nonnegative absolutely continuous spectral densities $G_1, G_2\in L^1(\bbR)$ such that:
+\begin{enumerate}
+  \item[\textup{(i)}] $G_1$ and $G_2$ match \emph{all} integer-lattice real-time correlators $C(j\tau)=\int_{\bbR}\cos(j\omega\tau)G(\omega)\,d\omega$ for every $j\in\bbZ$, \emph{all} even moments $M_0,\dots,M_{2K}$ through order $2K$, and \emph{every} prescribed kernel functional $\int_0^\infty\psi_r(\omega)G(\omega)\,d\omega$ ($r=1,\dots,m$) identically;
+  \item[\textup{(ii)}] $\cI_{\mathrm{Krein}}(G_1)>-\infty$, so $G_1$ defines a strict continuum $(-)$-HSMI $\cN\subsetneq\cM$ in Theorem~\ref{thm:hsmi-ac}(b);
+  \item[\textup{(iii)}] $G_2$ is compactly supported, so $\cI_{\mathrm{Krein}}(G_2)=-\infty$ and $G_2$ suffers trivial continuum collapse $\cN=\cM$.
+\end{enumerate}
+Hence no finite set of moments, resolvents, Euclidean midpoints, and single-lattice discrete-time correlators can by itself certify strict continuum HSMI without an additional ultraviolet/analyticity regularity input.
+\end{proposition}
+
+\begin{proof}
+For each $n\ge 0$, set the unit-mass period-cell block $b_n(\omega):=\frac{\tau}{4\pi}\mathbf{1}_{[2\pi n/\tau,\,2\pi(n+1)/\tau)}(|\omega|)$ on $\bbR$. Direct integration gives $\int_{\bbR} b_n(\omega)\,d\omega = 1$ and $\int_{\bbR}\cos(j\omega\tau)b_n(\omega)\,d\omega=0$ for every nonzero integer $j\in\bbZ\setminus\{0\}$. Choose strictly positive polynomial weights $w_n^{(1)}:=c(1+n)^{-(2K+4)}$ ($\sum_{n=0}^\infty w_n^{(1)}=1$) and set $G_1(\omega):=\sum_{n=0}^\infty w_n^{(1)} b_n(\omega)$. Then $G_1(\omega)\asymp |\omega|^{-(2K+4)}$ as $|\omega|\to\infty$ and $G_1>0$ everywhere, so $G_1$ has finite moments through order $2K$ and satisfies $\cI_{\mathrm{Krein}}(G_1)>-\infty$. Define the combined $(K+m+1)$-component kernel vector $\Phi(\omega):=(1,\omega^2,\dots,\omega^{2K},\psi_1(\omega),\dots,\psi_m(\omega))$ and cell vectors $v_n:=\int_0^\infty\Phi(\omega)\cdot 2b_n(\omega)\,d\omega\in\bbR^{K+m+1}$. Since $v:=\int_0^\infty\Phi(\omega)\cdot 2G_1(\omega)\,d\omega=\sum_{n=0}^\infty w_n^{(1)} v_n$ has strictly positive weights on all $n\ge 0$, no supporting affine functional can vanish at $v$ without vanishing on every $v_n$; hence $v$ lies in $\operatorname{relint}(\overline{\operatorname{conv}}\{v_n\}_{n\ge 0})=\operatorname{relint}(\operatorname{conv}\{v_n\}_{n\ge 0})$ (equivalently by Richter--Tchakaloff reduction~\cite{Richter1957,Tchakaloff1957}). Since $\phi_0\equiv 1$ fixes the first coordinate to~$1$, Carath\'eodory's theorem yields a \emph{finite} index set $F\subset\bbZ_{\ge 0}$ ($|F|\le K+m+1$) and weights $w_n^{(2)}\ge 0$ ($\sum_{n\in F} w_n^{(2)}=1$) such that $\sum_{n\in F} w_n^{(2)} v_n = v$. Setting $G_2(\omega):=\sum_{n\in F} w_n^{(2)} b_n(\omega)$ yields a bounded nonnegative density supported inside $[-2\pi(n_{\max}+1)/\tau,\,2\pi(n_{\max}+1)/\tau]$, so $\cI_{\mathrm{Krein}}(G_2)=-\infty$, while $G_1$ and $G_2$ agree identically on $C(j\tau)$ for all $j\in\bbZ$ ($C(0)=1$, $C(j\tau)=0$ for $j\neq 0$), on $M_0,\dots,M_{2K}$, and on every $\psi_r$.
+\end{proof}
+
+\noindent\emph{Scope of Proposition~\ref{prop:non-identifiability}.} Proposition~\ref{prop:non-identifiability} is an \emph{existential} non-identifiability theorem for any fixed finite list of bounded continuous kernels: it rules out any universal discrete-data criterion for continuum HSMI without an additional UV/analyticity regularity input. It does \emph{not} assert that every arbitrarily prescribed data vector admits both HSMI and non-HSMI densities, nor does it match full-lattice complex Wightman functions (only symmetric real-time cosines $C(j\tau)$) or realize $(G_1,G_2)$ from a specific interacting Hamiltonian.
+
+\begin{proof}[Proof of Theorem~\ref{thm:pincer-uv}]
+Parts~(a) ($K=1,2$ collapse and general-$L$ small-$\tau$ sharpness) and~(b) (including the $\tau=\pi$ boundary dichotomy) are machine-checked in Lean~4 Module~2. For general-$K$ collapse ($L\ge K$) in Part~(a), strict interiority of $(M_0,\dots,M_{2K})$ implies that $(M_0,\dots,M_{2K-2})$ has strictly deficient lower principal moment $M_{2K}^-<M_{2K}$~\cite{KreinNudelman1977}. Parameterizing runaway mass as $\epsilon=q/\omega_R^{2K}$ yields shifted moments $M_{2j}^{(R)}(q)=M_{2j}-q\,\omega_R^{2(j-K)}$ ($0\le j\le K-1$) and smooth residual $F_R(q):=M_{2K}^-(M^{(R)}(q))+q-M_{2K}$ with $F_R'(q)=1+O(\omega_R^{-2})>0$ for large $\omega_R$, so the implicit function theorem selects a unique continuous branch $q(\omega_R)=M_{2K}-M_{2K}^-+O(\omega_R^{-2})>0$ with lower principal measure $\mu_-^{(R)}$ supported on $m=K/2$ positive frequencies ($K=2m$) or $\{0,\omega_1,\dots,\omega_m\}$ ($K=2m+1$). The monic real length-$K$ predictor $P_K(\omega)$ annihilating $\supp(\mu_-^{(R)})$ obeys $|P_K(\omega_R)|^2\le 4^K$, giving $\inf_\mu\sigma_K^2(\tau)\le q(\omega_R)\omega_R^{-2K}4^K\to 0$ as $\omega_R\to\infty$. Conversely, for $1\le L\le K-1$ and any real predictor $a\in\bbR^L$, rewriting $P(z):=1-\sum_{\ell=1}^L a_\ell z^\ell = \sum_{j=0}^L b_j\bigl((z-1)/\tau\bigr)^j$ in the finite-difference basis $Y_\tau(\omega)=(e^{-i\omega\tau}-1)/\tau$ (with leading coefficient $b_L=-\tau^L a_L$) and evaluating at $z=0$ gives $\sum_{j=0}^L b_j (-\tau)^{-j}=1$, whence Cauchy--Schwarz yields $\sum_{j=0}^L |b_j|^2 \ge \bigl(\sum_{j=0}^L \tau^{-2j}\bigr)^{-1}\ge \tau^{2L}/(L+1)$ for $0<\tau\le 1$, and multiplying by the minimum eigenvalue $c>0$ of $G_\tau^{\mathrm{sym}}$ gives~\eqref{eq:general-K-sharpness}. To verify that a single uniform lower eigenvalue $c>0$ holds across all admissible measures $\mu$ on $(0,\tau_0]$ whenever $L\le K-1$, note that $|Y_\tau(\omega)|\le|\omega|$ and $|Y_\tau(\omega)+i\omega|\le\frac{1}{2}\tau\omega^2$ yield $|\overline{Y_\tau(\omega)^j}Y_\tau(\omega)^k - i^{j-k}\omega^{j+k}|\le\frac{j+k}{2}\tau|\omega|^{j+k+1}$ ($0\le j,k\le L$), so every entry of $G_\tau^{\mathrm{sym}}(\mu)$ differs from its $\tau\downarrow 0$ Hankel limit $G_0^{\mathrm{sym}}$ (fixed entirely by $M_0,\dots,M_{2L}$ since odd moments vanish by symmetry) by at most $C_L\tau\int|\omega|^{2L+1}\,d\mu(\omega)$ (plus lower powers). Because $L\le K-1$ implies $2L+1\le 2K-1<2K$, H\"older's inequality bounds $\int|\omega|^{2L+1}\,d\mu\le M_0^{1-\theta}M_{2K}^\theta$ ($\theta=\frac{2L+1}{2K}<1$) uniformly over all admissible $\mu$, so strict positive definiteness of $G_0^{\mathrm{sym}}$ implies a common uniform lower eigenvalue $c>0$ for all sufficiently small $\tau\in(0,\tau_0]$ (in sharp contrast to $L=K$, where $2K+1>2K$ permits runaway atoms to destroy uniform convergence). For~(b), normalizing $M_0=M_2=1$, $M_4=\kappa$, $m_1=(\tau/(2\pi))^2$ ($z=4m_1$), the even-lattice branch first opens at $m_1=1/\kappa$ (matching across each subsequent integer-square interval $(k^2,(k+1)^2)$ imposes the additional nonnegativity condition $\mathbb{E}[(n^2-k^2)(n^2-(k+1)^2)]\ge 0$, i.e.\ $\kappa m_1^2-(2k^2+2k+1)m_1+k^2(k+1)^2\ge 0$, which leaves no higher-interval gaps for all $m_1\ge 1/\kappa$ iff $\kappa\ge 25/16$, in exact agreement with~\eqref{eq:revival-taxonomy}), the odd lattice opens an infeasible gap $(m_{\mathrm{odd,lo}},m_{\mathrm{odd,hi}})$ when $\kappa z^2-10z+9<0$, and unconstrained collapse holds iff $1/\kappa\le m_{\mathrm{odd,lo}}\iff \kappa\ge 8/3$ (where $\frac{8}{3}>\frac{25}{16}$ ensures the even branch is gap-free above $m_1=1/\kappa$). At $\tau=\pi$ ($z=1$), any finite odd-lattice measure matching $(1,1,\kappa)$ requires $\sum w_n(2n+1)^2=1$ and $\sum w_n=1$, forcing all weight onto $n=0$ ($\kappa=1$, impossible for $\kappa>1$), whereas setting $\delta=(\kappa-1)/(b^2-1)\in(0,1)$ for odd integers $b\to\infty$ and placing weight $1-\epsilon=\frac{b^2-1}{b^2-1+\delta}$ at $\omega_0=\sqrt{1-\delta}<1$ and weight $\epsilon=\frac{\delta}{b^2-1+\delta}=\frac{\kappa-1}{(b^2-1)^2+\kappa-1}$ at $\omega_1=b$ satisfies $(M_0,M_2,M_4)=(1,1,\kappa)$ identically and yields $\sigma_1^2(\pi;a=-1)=(1-\epsilon)\cdot 4\cos^2(\frac{\pi}{2}\sqrt{1-\delta})=O(b^{-4})\to 0$. Part~(c) is proved in Appendix~\ref{app:universal-aliasing}, and Part~(d) follows by direct asymptotic integration.
+\end{proof}
+
+\begin{remark}[Audited \code{HiGHS} and Exact Rational Verification of Theorem~\ref{thm:pincer-uv}]
+\label{rem:pincer-highs}
+Tier~4 audits Theorem~\ref{thm:pincer-uv} on the Laplace reference $p_{\mathrm{ref}}(\omega)=\frac{3}{2}e^{-3|\omega|}$ ($M_{2k}=(2k)!/3^{2k}$, $\kappa=6$; Table~\ref{tab:pincer-staircase}, Fig.~\ref{fig:fig2}), cleanly separating \textbf{exact analytic / $\mathbb{Q}$-certified continuous bounds} from \textbf{top-moment-relaxed LP ($n\le 80$)} and \textbf{finite-cutoff primal scans ($n_{\max}=200$)}:
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{Exact analytic even-lattice roots vs.\ top-relaxed LP ($n\le 80$) and finite scan ($n_{\max}=200$):} Exact polynomial root solving on minimal even-lattice supports yields $\tau_{\mathrm{crit}}(2)=5.441398093$ ($\pi\sqrt{3}$), $\tau_{\mathrm{crit}}(4)=6.834430658$, and $\tau_{\mathrm{crit}}(6)=8.036216095$ (all interpolation weights strictly positive, matching the top-moment-relaxed $n\le 80$ LP to $\le 5.33\times 10^{-15}$ and closely tracking the finite $n_{\max}=200$ cutoff scan; we distinguish the top-relaxed $n\le 80$ LP explicitly from an infinite-lattice certificate and rely on analytic roots plus explicit finite-support witnesses [$K=4,\tau=6.84$: $5$ atoms, err~$4.31\times 10^{-14}$; $K=6,\tau=8.05$: $7$ atoms, err~$2.89\times 10^{-16}$] as primary certification).
+  \item[\textup{(2)}] \textbf{Dual-certified continuous bounds ($K=3,L=2$ and revival) vs.\ primal collapse:} Explicit runaway-atom constructions certify collapse $\sigma_2^2\le 3.36\times 10^{-16}$ ($K=2,L=2$) and $\sigma_3^2\le 5.45\times 10^{-15}$ ($K=3,L=3$). Conversely, $40$-slab half-line dual hyperplanes with analytic MVT/Peano envelopes, IEEE-754 roundoff buffers, and exact tail positivity on $[2000,\infty)$ ($40/40$ slabs valid) certify global continuous lower bounds over all $(a_0,a_1)\in\bbR^2$: $\inf_\mu\sigma_2^2(1.0)\ge 0.107282$ (primal upper estimate $0.107827$) and $\inf_\mu\sigma_2^2(2.0)\ge 0.172626$ (primal upper estimate $0.180814$). For $K=2,L=1$ revival, dual continuous bounds certify $\inf_\mu\sigma_1^2(\tau_{\mathrm{mid}})\ge 0.093035$ at $\kappa=2.0$ (grid primal upper estimate $0.093119$) and $\ge 2.29\times 10^{-8}$ at $\kappa=2.6660$ (primal $1.33\times 10^{-6}$), versus exact extinction ($\le 6.67\times 10^{-16}$) at $\kappa=8/3$.
+  \item[\textup{(3)}] \textbf{Exact rational ($\mathbb{Q}$) resolvent horizons ($R_1(1)$, $R_{1,2}(1)$) and $\tau=8$ two-sided proof:} Appending $R_1(1)$ and $R_{1,2}(1)$ to Laplace $K=2$ admits exact \code{Fraction} computer-assisted horizon proofs (using $H=20{,}000$ Simpson panels/unit, i.e.\ $400{,}000$ total panels, to enclose $R_1(1)$ and $R_2(1)$ to width $\le 4.29\times 10^{-15}$):
+  \begin{itemize}
+    \item \emph{$K=2+R_1(1)$ (non-attained exact threshold):} Setting $d\nu_1:=d\mu_{\mathrm{even}}(u)/(1+u)$ yields tilted moments $t_0=r:=R_1(1)$, $t_1=1-r$, $t_2=r-\frac{7}{9}$, and $t_3=\frac{8}{27}-t_2$. Exact rational arithmetic certifies $t_1 t_3-t_2^2\ge 0.014979>0$ and $t_0 t_2-t_1^2\ge 0.070511>0$, proving that the exact even-lattice runaway threshold is $\tau_{\mathrm{crit}}=2\pi\sqrt{t_1/t_2}\in(7.067869901340,\,7.067869901341)$ (width $1.06\times 10^{-13}$, $+29.9\%$ vs.\ $K=2$, \emph{non-attained} by any finite measure, with odd branch $>8.3452$ strictly excluded; finite $n_{\max}=200$ scan gives $7.068007$). Specifically, placing $d\nu_1$ on $\{0,a,b\}$ with $a=(b t_2-t_3)/(b t_1-t_2)\to h:=t_2/t_1$ as $b\to\infty$ matches $(t_0,t_1,t_2,t_3)$ identically with strictly positive weights certified for large $b$ by $t_1 t_3>t_2^2$ ($w_b=O(b^{-3})$, far $d\mu_{\mathrm{even}}$-mass $(1+b)w_b=O(b^{-2})$) and $t_0 t_2>t_1^2$ ($w_0\to(t_0 t_2-t_1^2)/t_2>0$), driving $\sigma_1^2(\tau_{\mathrm{crit}};a_1=1)=O(b^{-2})\to 0$; conversely, any finite even-lattice measure at $h=t_2/t_1$ obeys $\int u(u-h)\,d\nu_1=0$, forcing $\supp(d\nu_1)\subset\{0,h\}$ and hence $t_1 t_3=t_2^2$, contradicting $t_1 t_3-t_2^2\ge 0.014979>0$.
+    \item \emph{$K=2+R_{1,2}(1)$ ($4$-node attained exact threshold):} Passing to $d\nu_2:=d\mu_{\mathrm{even}}(u)/(1+u)^2$ with moments $t_0\dots t_4$, and setting $s:=(\tau/(2\pi))^2$, $y:=su$, and $[s_{\mathrm{lo}},s_{\mathrm{hi}}]:=\allowbreak[2.81989173137,\allowbreak 2.81989173139]$, the $4$-node polynomial $P_{\mathrm{even}}(y)=y(y-1)(y-4)(y-9)$ exhibits a certified sign change across all $4$ moment-box corners on $[s_{\mathrm{lo}},s_{\mathrm{hi}}]$, proving $\tau_{\mathrm{crit}}\in(10.55105982212,\,10.55105982217)$ (width $3.74\times 10^{-11}$, $+93.9\%$ vs.\ $K=2$), \emph{attained} on $\{0,1,4,9\}$ with minimum weight $>0.001288$ across all $4$ box corners, pre-horizon even exclusion via exact rational Bernstein on $[0,s_{\mathrm{lo}}]$ (which persists even if the highest moment $t_4$ drops in a weak limit, because the leading coefficient $+1$ of $P_{\mathrm{even}}(y)$ is positive), and odd-branch exclusion via $P_{\mathrm{odd}}(y)=(y-\frac{1}{4})(y-\frac{49}{4})(y-\frac{81}{4})$ via exact rational Bernstein on $[0,s_{\mathrm{hi}}]$ (min margin $>0.307$).
+  \end{itemize}
+  At $\tau=8.0$, four fixed-time SK constraints \code{FixedSK(4)} ($t\in\{0.5,1,1.5,2\}$) collapse to $\sigma_1^2=0$ on the $\tau=8$ lattice. By contrast, for \code{Raw(K=2)+Res(2)} using resolvents $R_1(0.5), R_1(2.0)$ (distinct from Table~\ref{tab:pincer-staircase}(A)'s $R_1(1), R_2(1)$), exact \code{Fraction} arithmetic (Simpson enclosure with $H=50{,}000$ panels per unit length, i.e.\ $1{,}000{,}000$ total subintervals on $[0,20]$, certified rational dual hyperplanes with positive grid and tail margins, plus an explicit $5$-atom rational primal witness across all $4$ moment-box corners) proves the exact two-sided continuous bracket
+  \begin{equation}
+    0.74368732 \;\le\; \inf_\mu \sigma_1^2(8.0) \;\le\; 0.74368781 \qquad (\text{width } 4.85\times 10^{-7}),
+    \label{eq:tau8-exact-bracket}
+  \end{equation}
+  explicitly correcting naive grid-restricted primal upper estimates ($0.743718$, which slightly overshoot the true continuous infimum because of grid discretization).
+  \item[\textup{(4)}] \textbf{Obstruction~IV window-decomposed shares ($\Lambda_{\mathrm{UV}}=200, T=1$):} Decomposing spectral weight across $[0,5T]$ (IR), $[5T,40T]$ (mid), and $[40T,\infty)$ (UV) eliminates any conflation of IR concentration with UV suppression (Fig.~\ref{fig:fig2}(c)): for $\nu=\frac{7}{5}$ ($\nu=2$), raw $M_0$ puts $7.65\times 10^{-6}$ ($1.80\times 10^{-8}$) in $[0,5T]$ and $99.80\%$ ($99.99\%$) in $[40T,\infty)$; unsmeared $|\cos(\omega\cdot 1)|$ puts $6.59\times 10^{-6}$ ($1.41\times 10^{-8}$) in $[0,5T]$ and $99.80\%$ ($99.99\%$) in $[40T,\infty)$; $G_E(\beta/2)$ ($\operatorname{sech}(\omega/2)$) suppresses $[40T,\infty)$ to $2.30\times 10^{-7}$ ($2.57\times 10^{-6}$) while placing $53.76\%$ ($26.84\%$) in $[0,5T]$ and $46.24\%$ ($73.16\%$) in $[5T,40T]$; $R_3(1)$ places $99.78\%$ ($98.14\%$) in $[0,5T]$ ($2.33\times 10^{-6}$ / $2.21\times 10^{-4}$ in $[40T,\infty)$); and $R_3(20)$ (still $p=3>\nu$) places only $4.09\%$ ($0.47\%$) in $[0,5T]$ ($86.56\%$ / $69.60\%$ in $[5T,40T]$), illustrating that $p>\nu$ guarantees UV integrability while the $[0,5T]$ IR weight fraction depends jointly on $(p,\mu)$---nonincreasing in $\mu$ at fixed $p$ and nondecreasing in $p$ at fixed $\mu$, and strictly so whenever the spectrum carries positive mass both inside and outside $[0,5T]$ (complementing Nevanlinna--Pick~\cite{FeiYehGull2021} and causal-bootstrap~\cite{Lawrence2024Spectral,LawrenceMcPeakNeill2024,Abbott2026} methods).
+\end{enumerate}
+\end{remark}
+
+\begin{table}[htbp]
+\centering
+\caption{Obstruction~II (\code{HiGHS} LP and exact $\mathbb{Q}$ verification on $p_{\mathrm{ref}}(\omega)=\frac{3}{2}e^{-3|\omega|}$, Tier~4): (A)~exact analytic even-lattice roots ($K=2,4,6$) and exact $\mathbb{Q}$-certified resolvent horizons ($R_1(1), R_{1,2}(1)$), explicitly separated from top-moment-relaxed LP ($n\le 80$) and finite-cutoff scans ($n_{\max}=200$); (B)~sample barrier $L_{\mathrm{crit}}=K$, dual-certified continuous lower bounds ($40$-slab $K=3,L=2$ and revival), and exact rational two-sided bracket at $\tau=8$ for \code{Raw(K=2)+Res(2)} ($R_1(0.5), R_1(2.0)$).}
+\label{tab:pincer-staircase}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+\multicolumn{9}{@{}l}{\rlap{\textbf{(A) Aliasing Horizon Staircase $\tau_{\mathrm{crit}}(K)$ and Exact $\mathbb{Q}$-Certified Resolvent Extensions ($R_1(1), R_{1,2}(1)$)}}} \\
+\textbf{Regime} & $K=1$ & $K=2$ & $K=3$ & $K=4$ & $K=5$ & $K=6$ & $K2+R_1$ & $K2+R_{1,2}$ \\
+\midrule
+Analytic / $\mathbb{Q}$-cert. & $0.0000$ & $5.4414$ & --- & $6.8344$ & --- & $8.0362$ & $7.0679^*$ & $10.5511^\dagger$ \\
+Top-relaxed LP ($n{\le}80$) & $0.0000$ & $5.4414$ & $5.4414$ & $6.8344$ & $6.8344$ & $8.0362$ & --- & --- \\
+Finite scan ($n_{\max}{=}200$) & $0.0000$ & $5.4414$ & $5.4415$ & $6.8344$ & $6.8347$ & $8.0362$ & $7.0680$ & $10.5511$ \\
+Gain vs.\ $K=2$ & --- & $0.0\%$ & $+0.0\%$ & $+25.6\%$ & $+25.6\%$ & $+47.7\%$ & $\mathbf{+29.9\%}$ & $\mathbf{+93.9\%}$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\noindent\parbox{\linewidth}{\footnotesize\raggedright $^*$Exact $\mathbb{Q}$ $(7.067869901340,\,7.067869901341)$ (non-attained runaway threshold). $^\dagger$Exact $\mathbb{Q}$ $(10.55105982212,\,10.55105982217)$ ($4$-node $\{0,1,4,9\}$ attained).}
+
+\vspace{4pt}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{(B) Dual-Certified Continuous Lower Bounds vs.\ Primal Upper Estimates \& Exact $\mathbb{Q}$ $\tau=8$ Bracket}} \\
+\textbf{Diagnostic} & \textbf{Parameter} & \textbf{Dual-cert.\ cont.\ LB} & \textbf{Primal upper est.} & \textbf{Verdict} \\
+\midrule
+$K2,L2$ / $K3,L3$ & $\tau\in\{1,2,3\}$ & $0$ (collapse) & $\le 3.36{\times}10^{-16}\,/\,5.45{\times}10^{-15}$ & Collapse ($L{=}K$) \\
+$K3,L2$ ($40$-slab) & $\tau=1,2$ & $\ge 0.107282,\,0.172626$ & $0.107827,\,0.180814$ & Cont.\ $[0,\infty)$ dual \\
+$K2,L1$ revival & $\kappa=2,\,2.666,\,\frac{8}{3}$ & $\ge 0.093035,\,2.29{\times}10^{-8},\,0$ & $0.093119,\,1.33{\times}10^{-6},\,0$ & Extinct iff $\kappa{\ge}\frac{8}{3}$ \\
+\code{FixSK4} / \code{Raw+R2} & $\tau=8$ ($\mu{=}\frac{1}{2},2$) & $0$ / $\mathbf{\ge 0.74368732}$ & $0$ / $\mathbf{\le 0.74368781}$ ($\mathbb{Q}$) & Exact $\mathbb{Q}$ bracket \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_pincer_aliasing_uv_bypass.pdf}
+  \caption{Obstructions~II and~IV (Theorem~\ref{thm:pincer-uv}): (a)~aliasing horizon staircase $\tau_{\mathrm{crit}}(K)$ on $p_{\mathrm{ref}}(\omega)=\frac{3}{2}e^{-3|\omega|}$ separating top-moment-relaxed LP ($n\le 80$, navy steps), finite-cutoff scan ($n_{\max}=200$, open circles), analytic even-lattice roots ($K=2,4,6$, stars), and exact $\mathbb{Q}$-certified Laplace $K=2$ resolvent horizons ($K2+R_1(1)$: $7.0679$, $+29.9\%$, non-attained; $K2+R_{1,2}(1)$: $10.5511$, $+93.9\%$, $4$-node attained); (b)~dual-certified continuous lower bounds (solid bars: $40$-slab $K=3,L=2$, revival at $\kappa=2$, and exact rational two-sided bracket $[0.74368732,0.74368781]$ at $\tau=8$ for \code{Raw(K=2)+Res(2)}) paired with grid-restricted primal upper estimates (open diamonds: collapse to $0$ at $K2,L2$, $K3,L3$, $\kappa=8/3$, \code{FixedSK(4)}, and grid estimate $0.743718$ at $\tau=8$); (c)~Obstruction~IV three-window spectral shares distinguishing $[0,5T]$ IR localization ($G_E(\beta/2): 53.8\%/26.8\%$; $R_3(1): 99.8\%/98.1\%$; $R_3(20): 4.1\%/0.5\%$), $[5T,40T]$ mid-band weight ($G_E(\beta/2): 46.2\%/73.2\%$), and $[40T,\infty)$ far-UV contamination ($G_E(\beta/2): 2.3\times 10^{-7}/2.6\times 10^{-6}$).}
+  \label{fig:fig2}
+\end{figure}
+
+% =============================================================================
+\section{Matrix KMS Cones, SUSY Marinari--Parisi, 16F BFSS/BMN, and Gauge-Singlet Cones}
+\label{sec:thm4}
+% =============================================================================
+
+We now develop the non-perturbative matrix KMS engine inside the $(0+1)$D thermal MQM hierarchy of Definition~\ref{def:mqm-family}. To keep deductive statements strictly separated from numerical solver output, Theorem~\ref{thm:matkms-gauge} collects our purely deductive algebraic and analytic results, while Proposition~\ref{prop:num-matkms} reports all quantitative benchmarks with an explicit three-way rigor classification.
+
+\begin{theorem}[Matrix KMS Cones, Exact CAR Bound, 16F BFSS/BMN Bounds, and Intrinsic-vs-Ambient Gauge Trichotomy]
+\label{thm:matkms-gauge}
+Within the $(0+1)$D thermal matrix quantum mechanics hierarchy of Definition~\ref{def:mqm-family}, the following four deductive results hold:
+\begin{enumerate}
+  \item[\textup{(a)}] \textbf{Division-free right Gauss--Radau Schur LMI, Belavkin--Staszewski trace projection, and unitary realification:} From $-\log x = \int_0^1 \frac{1-x}{(1-s)x+s}\,ds$ ($x>0$) and $\frac{1-x}{(1-s)x+s}=(1-x)+(1-s)\frac{(1-x)^2}{(1-s)x+s}$, every $m$-node right Gauss--Radau quadrature rule on $[0,1]$ (fixed node $s_m=1$, interior nodes $s_j\in(0,1)$, weights $c_j=w_j(1-s_j)>0$, exact on degree $\le 2m-2$) yields a strict scalar lower bound $r_m(x)\le -\log x$ for all $x>0$ (note that $f_s(x)=\frac{1-x}{(1-s)x+s}$ is \emph{operator convex}, $f_s''(x)=2(1-s)/((1-s)x+s)^3>0$ for $s\in[0,1)$). By functional calculus on $X=A^{-1/2}BA^{-1/2}\succ 0$ and congruence by $A^{1/2}(\cdot)A^{1/2}$, this lifts directly to arbitrary non-commuting $A,B\succ 0$ as $P_{r_m}(A,B)\preceq P_{-\log}(A,B)$~\cite{FawziSaundersonParrilo2019}, linearized by the division-free block-Schur LMI
+  \begin{equation}
+    \beta\, C \;\succeq\; (A-B) + \sum_{j=1}^{m-1} c_j W_j,
+    \qquad
+    \begin{pmatrix} (1-s_j)B + s_j A & A - B \\ A - B & W_j \end{pmatrix} \;\succeq\; 0
+    \label{eq:divfree-gr-lmi}
+  \end{equation}
+  (adapting~\cite{FawziSaundersonParrilo2019,ChoGabaiSandorYin2025,Adams2026JHEP}; machine-checked in Lean~4 Module~4 for general $m$-node scalar/\allowbreak diagonalizable blocks and arbitrary non-commuting $m=1$ $P_{-\log}(A,B)\succeq A-B$). Taking the trace of~\eqref{eq:matkms-cone} gives the \emph{Belavkin--Staszewski} entropy $S_{\mathrm{BS}}(A\|B)\allowbreak=\Tr[A\log(A^{1/2}B^{-1}A^{1/2})]$, strictly exceeding Umegaki relative entropy $S_{\mathrm{U}}(A\|B)\allowbreak=\Tr[A(\log A-\log B)]$ enforced by the scalar quantum relative entropy cone whenever $[A,B]\neq 0$; for instance, taking $A=\frac{1}{4}\begin{psmallmatrix}2&1\\1&2\end{psmallmatrix}$ and $B=\frac{1}{4}\begin{psmallmatrix}3&0\\0&1\end{psmallmatrix}$ gives $S_{\mathrm{BS}}(A\|B)=\frac{1}{\sqrt{7}}\log\frac{4+\sqrt{7}}{3}\approx 0.30062 > \frac{1}{4}\log 3\approx 0.27465 = S_{\mathrm{U}}(A\|B)$. Hence exact conic evaluation of~\eqref{eq:matkms-cone} requires the noncommutative operator-perspective epigraph cone~\cite{HeSaundersonFawzi2024,Adams2026JHEP}. For any $\cT$-invariant Hamiltonian and $\cT$-eigenbasis ($\cT O_j\cT^{-1}=\eta_j O_j$, $\eta_j\in\{\pm 1\}$), diagonal unitary conjugation $U=\mathrm{diag}(i^{(1-\eta_j)/2})$ simultaneously realifies $(A,B,C)$ while preserving~\eqref{eq:matkms-cone} and~\eqref{eq:divfree-gr-lmi}; in $16$F BFSS and BMN, the true anti-unitary symmetries act component-wise as $\cT_{\mathrm{BFSS}}:(X_I,\Psi)\mapsto(-X_I^T,\Psi^T)$ and $\cT_{\mathrm{BMN}}:(X_{1,2,3},X_4,X_{5..9},\Psi)\mapsto\allowbreak(+X_{1,2,3}^T,-X_4^T,+X_{5..9}^T,\gamma^4\Psi^T)$.
+  \item[\textup{(b)}] \textbf{Marinari--Parisi exact all-$N$ CAR Cauchy--Schwarz bound and $\tanh$-eliminated SOS duality:} At finite $T>0$, $[Q,\rho_\beta]=0$ forces $\Tr(\rho_\beta[Q,\cO_F])=0$ identically while $\Tr(\rho_\beta\{Q,\cO_F\})=2\Tr(\rho_\beta Q\cO_F)$ is not forced to vanish in general (it vanishes for $\cO_F=Q$ since $Q^2=0$, but equals $\langle\frac{1}{N}\Tr W'(Y)\rangle/\sqrt{2}\neq 0$ for $\cO_F=\frac{1}{N}\Tr F$, specializing to $\cO_F=F$ at $N=1$; Tier~A fact, machine-checked in Lean~4 Module~5). For the $C$-even/odd fermionic composites $u_\pm=(Yf\pm fY)/\sqrt{2}$, the exact all-$N$ CAR kinetic commutator identity is
+  \begin{equation}
+  \begin{aligned}
+    C^{\mathrm{kin}}_{u_\pm,u_\pm} &\;=\; \tfrac{1}{4}\bigl(1\pm N^{-2}\bigr) + \Delta C^{\mathrm{kin}}_{\mathrm{gauge}}, \\
+    \Delta C^{\mathrm{kin}}_{\mathrm{gauge}} &\;:=\; \frac{1}{4N}\bigl\langle\Tr\bigl((i[Y,P]+\1_N)(Ff+fF)\bigr)\bigr\rangle
+    \;=\; \frac{i}{4N}\bigl\langle\Tr([Y,P]\,G_F)\bigr\rangle,
+  \end{aligned}
+    \label{eq:mp-delta-gauge}
+  \end{equation}
+  where $G_F:=Ff+fF-\1_N$ is traceless ($\Tr G_F=0$, and $\Tr(i[Y,P]+\1_N)=0$). By Kostant's exterior-algebra / $U(N)$-Casimir spectrum on $\bbC^N\otimes\cH_F$ and particle-hole symmetry $U_{\mathrm{ph}}G_{F,ab}U_{\mathrm{ph}}^\dagger=-G_{F,ba}$, the block operator $\mathbf{G}_F=(G_{F,ab})_{a,b=1}^N$ obeys $\Spec(\mathbf{G}_F)\subset[-(1-1/N),\,2-2/N]$, whence $\|\mathbf{G}_F\|_{\mathrm{op}}=2-2/N$ yields the \textbf{unconditional all-$N$, all-state CAR Cauchy--Schwarz bound}
+  \begin{equation}
+    \bigl|\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}\bigr| \;\le\; \Bigl(1-\frac{1}{N}\Bigr)\sqrt{y_2 p_2} \;\le\; \sqrt{y_2 p_2}
+    \qquad (\forall N\ge 1,\;\forall\text{ quantum states }\rho),
+    \label{eq:car-cs-bound}
+  \end{equation}
+  which eliminates the $\Delta\to+\infty$ runaway inside planar Level-$2$ closures via the exact $2\times 2$ Schur LMI $\begin{psmallmatrix}y_2&\Delta\\\Delta&p_2\end{psmallmatrix}\succeq 0$ without any sign assumption on $\Delta$. (Separately, $\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}$ vanishes identically at $N=1$ and reduces to $-\frac{1}{4N}\langle\Tr G_F^2\rangle\le 0$ in the $U(N)$ gauge-singlet sector, though that singlet sign cannot be imported into ungauged open-index constraints.) Moreover, representing $-G^R(t)=t\int_0^\infty\operatorname{sinc}(\sqrt{u}\,t/\pi)\,d\nu(u)$ directly against the odd-KMS measure $d\nu(u)$ eliminates $\tanh(\beta\omega/2)$ identically; piecewise $[0,1]$-rescaled Markov--Luk\'acs plus $[u_{\max},\infty)$ Stieltjes SOS certificates~\cite{PowersReznick2000} provide continuous $[0,\infty)$ weak-duality envelopes on $C(t),-G^R(t),W_{\Delta t}$ (Lean~4 Module~4).
+  \item[\textup{(c)}] \textbf{16F BFSS/BMN exact sum-rule bounds, all-temperature Euclidean midpoint, relaxation $\mu^{-4}$ limit, and BMN ray:} Because $\Tr_{16}(\gamma^I)=0$ gives non-gauged $H_{\mathrm{BFSS}}=\frac{1}{16}\sum_{\alpha=1}^{16}Q_\alpha^2\succeq 0$ (Tier~A background~\cite{deWitHoppeNicolai1988,BFSS1997,MaldacenaMilekhin2018}), every thermal state in the planar ($N\to\infty$) $SU(N)$ BFSS sum-rule feasible set (noting~\cite{CatterallWiseman2010}: massless finite-$N$ canonical traces diverge along flat directions, so bounds characterize the sum-rule feasible set of regularized/planar states) obeys:
+  \begin{itemize}
+    \item \emph{Massless Level-$1$ closed forms, all-order $R_p(\mu)$, exact Euclidean midpoint $G_E(\beta/2)$, and two-atom $\inf p_2=T$:} With $\omega_*^3\tanh(\beta\omega_*/2)=8$ (recovering $x_2\ge\frac{1}{4}$ as $T\to 0$, cf.\ the zero-temperature D0-brane bootstrap of Lin~\cite{Lin2023D0Bootstrap}),
+    \begin{equation}
+    \begin{aligned}
+      x_2 &\;\ge\; \frac{\omega_*^2}{16}, \qquad p_2 \;>\; T, \\
+      R_p(\mu) &\;\ge\; \frac{\omega_*^2/16}{(\omega_*^2+\mu^2)^p}\;(\forall p>0,\mu\in\bbR), \qquad
+      G_E(\beta/2) \;\ge\; \frac{\omega_*^2}{16}\operatorname{sech}\!\Bigl(\frac{\beta\omega_*}{2}\Bigr)
+    \end{aligned}
+      \label{eq:bfss-closed-form}
+    \end{equation}
+    hold unconditionally for every $\beta>0$ (including any $u=0$ gapless zero-mode atom, understanding $R_p(0):=\lim_{\mu\downarrow 0}R_p(\mu)\in[0,\infty]$ in the extended reals for all $\mu=0$ cases, whether or not a $u=0$ atom is present; in Lean~4 Module~4, the coordinate-measure $G_E(\beta/2)$ theorem explicitly formalizes nonnegative support $u_i\ge 0$ using strict convexity $k''(u)>0$ of $u\mapsto\operatorname{sech}(\beta\sqrt{u}/2)$ on all $u>0$, whereas the Lean theorems for $x_2,p_2,R_p(\mu)$ assume strict positive support $u_i,\omega_i>0$, with $u_i=0$ atoms contributing nonnegatively analytically). Conversely, an explicit two-atom odd-KMS sequence ($a\downarrow 0$, $b=a^{-4}\to\infty$) satisfies the exact BFSS Level-$1$ sum rules $C_{XX}=\frac{1}{2}$ and $C_{PP}=8x_2$ identically while driving $p_2\downarrow T^+$ and $x_2\to\infty$ (Lean~4 Module~4; a property of the sum-rule feasible set, not a sequence of physical BFSS states).
+    \item \emph{Massless Level-$2$ band, exact mass-deformed relaxation limit $11{,}664$, and exact Level-$2$ BMN feasible ray:} Defining $c_X:=-\langle\frac{1}{N}\Tr([X_1,X_2]^2)\rangle\ge 0$ and $y_F:=\langle\frac{1}{2N}\sum_I\allowbreak\Tr(\Psi^T\gamma^I[X_I,\Psi])\rangle$, the $SO(9)$ virial identity $y_F=9p_2-72c_X$, fermion KMS $C_{\Psi,\Psi}=-\frac{1}{8}y_F\ge 0$, and $H_{\mathrm{BFSS}}\succeq 0$ imply $\frac{T}{8}<\frac{p_2}{8}\le c_X\le\frac{p_2}{4}$, paired with the Yukawa Gram block $\begin{psmallmatrix}1/2&-y_F/8\\-y_F/8&9x_2\end{psmallmatrix}\succeq 0$. Adding quadratic mass $m=\mu/6$ ($C_{P_1,P_1}^{\mathrm{mass}}=\frac{1}{2}m^2$) closes the Level-$2$ relaxation upper bound at any temperature $T=1/\beta>0$ via the exact closed-form inequality (specialized to $\beta=1, T=1$ in Lean~4 Module~4 and Table~\ref{tab:bfss-table}(B))
+    \begin{equation}
+      m^4 x_2 \le \frac{9}{2}\!\left(1+\frac{T m^2}{3}+\sqrt{1+\frac{2}{3}T m^2+\frac{m^6}{36}}\right)
+      \;\Rightarrow\;
+      \lim_{\mu\downarrow 0}\,\mu^4 \sup_{\text{L2 rel.}} x_2 = 9\cdot 6^4 = 11{,}664
+      \label{eq:bfss-mu4-exact}
+    \end{equation}
+    (an exact scaling of the specified Level-$2$ relaxation upper bound, not a physical thermal critical exponent of BFSS). In full planar $16$F BMN ($\mu=6,\beta=1$), the explicit one-parameter ray $x_2=s^4$, $y_2\in\{s,1/s\}$, $p_X=2$, $p_Y=2s$, $m_3=-2s^4$, $c_{XX}=4s^4$, $c_{XY}=\frac{1}{3}$, $c_{YY}=\frac{2s-y_2-1}{5}$, $y_F=m_F=0$ satisfies every exact Level-$2$ BMN constraint ($H_{\mathrm{BFSS}},H_{\mathrm{BMN}}>0$, Myers and Yukawa Grams $\succeq 0$, exact $2\times 2$ $X,Y$ KMS cones $\succ 0$) analytically for \textbf{all $s\ge 10$}, proving $\sup x_2=\sup y_2=+\infty$ and $\inf y_2=0$ inside the Level-$2$ relaxation (characterizing non-compactness of the specified Level-$1$/$2$ relaxations rather than physical critical exponents of BFSS or physical thermal stability/instability of BMN). For finite-$N$ $SU(N)$ ($N\ge 2$, $\eta_N:=1-N^{-2}$), tracelessness scales all linear sum-rule bounds in~\eqref{eq:bfss-closed-form} algebraically by $\eta_N$ conditional on state existence.
+  \end{itemize}
+  \item[\textup{(d)}] \textbf{Open-index gauge KMS breakdown and finite-$N$ intrinsic-vs-ambient gauge-singlet trichotomy:} Applying planar open-index $\mathrm{MatKMS}$ to gauged free $1$-MQM ($g=0,\beta=1$) forces $x_2=\frac{1}{2}\coth\frac{1}{2}\approx 1.08198$, excluding the exact gauge-singlet value $x_2=\frac{1}{2}$ (Lean~4 Module~5), whereas connected single-trace KMS on $\{Q_-,Q_+\}$ ($Q_-=\frac{1}{N}\Tr a^2$) is satisfied exactly. At finite $N$, contrast the \textbf{intrinsic invariant-algebra cone} on the reduced orbit space $\cC^\circ=(\bbR^{3D}\setminus S)/SO(3)$ with the \textbf{ambient canonical cone} on $C_c^\infty(\bbR^{3D})$ (where $-\Delta+V$ is uniquely essentially self-adjoint):
+  \begin{itemize}
+    \item \emph{$D=1$ (intrinsic vs.\ ambient, with temperature scope and high-$T$ counterexamples):} Vandermonde conjugation is pole-free ($\Delta_\lambda V_{\mathrm{Vand}}=0$), the Howe Casimir $C_2(1,d)=\frac{1}{4}d(d-4)$ has twin degeneracy $C_2(1,3)=C_2(1,1)=-\frac{3}{4}$~\cite{Howe1989}, and Harish-Chandra--Levasseur--Stafford~\cite{HarishChandra1957,LevasseurStafford1995} links radial differential-operator sectors to the $p(N)$ partitions of $N$ (a full all-orders $p(N)$-fold obstruction requires showing existence and distinctness of thermal functionals across all $p(N)$ sectors beyond partition counting). In $D=1,N=2$ $SU(2)$ ($g_{\mathrm{rad}}=g_{\mathrm{matrix}}/4$), both physical Dirichlet $(1^2)$ and unphysical Neumann $(2)$ states survive the \emph{intrinsic} $3\times 3$ localized Schm\"udgen KMS SDP~\cite{Schmudgen2017}. Imposing the \textbf{ambient gauge-invariant 3D canonical sum of squares} $\sum_{a=1}^3(p_a-i\lambda x_a)^\dagger\allowbreak(p_a-i\lambda x_a) = p^2+\lambda^2 r^2-3\lambda\ge 0$ ($\forall\lambda\in\bbR$) yields the exact 3D Heisenberg bound $\langle r^2\rangle\langle p^2\rangle\ge\frac{9}{4}$ (Lean~4 Module~5), which via radial virial elimination $p^2=(4H-r^2)/3=u_1+4g_{\mathrm{rad}}u_2$ enters the SDP as the $2\times 2$ Schur LMI $\begin{psmallmatrix}u_1&3/2\\3/2&u_1+4g_{\mathrm{rad}}u_2\end{psmallmatrix}\succeq 0$. In the \textbf{tested low-to-moderate temperature regime} ($\beta=1$, $g_{\mathrm{rad}}\in\{0.0625,0.25,1.0\}$; Table~\ref{tab:su2-d1}), this ambient 3D LMI \textbf{strictly excludes the Neumann branch} ($\langle r^2\rangle\langle p^2\rangle\in[0.28,0.48]<\frac{9}{4}$) while preserving the Dirichlet branch. \emph{High-temperature discriminator limit:} this single ambient 3D inequality does \emph{not} exclude Neumann at sufficiently high temperature: on the free half-line Neumann oscillator ($E_n=2n+\frac{1}{2}$), $\langle r^2\rangle_\beta\langle p^2\rangle_\beta=\bigl(\frac{1}{2}+\frac{2}{e^{2\beta}-1}\bigr)^2\ge\frac{9}{4}\iff 0<\beta\le\frac{1}{2}\log 3\approx 0.5493$ ($T\ge 1.8205$; machine-checked in Lean~4 Module~5 \code{free\_neumann\_high\_temp\_exceeds\_3d\_heisenberg}), and in the interacting model ($g_{\mathrm{rad}}=0.25$) at $\beta=0.25$ ($T=4$), Neumann attains $\langle r^2\rangle_\beta\langle p^2\rangle_\beta=3.2275>\frac{9}{4}$ and survives the single ambient 3D LMI SDP alongside Dirichlet (Table~\ref{tab:su2-d1}; determining whether a temperature-uniform or fixed low-order 3D canonical SDP excludes high-$T$ Neumann from limited moments remains open).
+    \item \emph{$D=2, N=2, SU(2)$ (local logarithmic boundary profiles and algebraic Howe $\mathfrak{gl}_2(\bbR)$ exclusion):} On the Procesi cone $(u,v,w)=(\vec x_1^2,\vec x_2^2,\vec x_1\cdot\vec x_2)$ ($\Delta_2=uv-w^2\ge 0$)~\cite{Procesi1976}, the induced metric has $\det A=16(u+v)\Delta_2$, $R_g=\frac{6}{u+v}$, $V_{\mathrm{pot}}=-\frac{u^2-uv+v^2+3w^2}{8(u+v)\Delta_2}$, unique Howe Casimir minimum $C_2(2,3)=-\frac{9}{2}$~\cite{Howe1989}, and $L_2(\log\Delta_2)=0$. Near $\partial\cC\setminus\{0\}$, local logarithmic boundary conditions take the Green-form expansion $\psi=A\log\Delta_2+B+o(1)$ with $B=\gamma(R,\theta)A$. The profile
+    \begin{equation}
+      f_\alpha(u,v,w) \;:=\; \log\!\Bigl(\frac{\Delta_2}{(u+v)^2}\Bigr) + \alpha
+      \label{eq:d2-counterexample}
+    \end{equation}
+    obeys $D_u(f_\alpha)+3f_\alpha\equiv 0$ and $R_{12}(f_\alpha)\equiv 0$, with $L_2(f_\alpha)=-16/(u+v)\neq 0$ (so $f_\alpha$ is \emph{not} in the deficiency space $\ker L_2^*$; it is a scale- and $SO(2)$-invariant local logarithmic boundary profile encoding $\gamma(R,\theta)=\alpha-2\log(u+v)$, whose $m=0$ ground-mode angular threshold uses $2\psi(1)-\psi(\frac{1}{4})-\psi(\frac{3}{4})=6\log 2$, giving $\tilde\beta:=\alpha-\log 4\le -6\log 2$, i.e.\ $\alpha\le -4\log 2$, for radial limit-point behavior at $R=0$). Enlarging to the algebraic Howe flavor algebra $\mathfrak{gl}_2(\bbR)=\bbR D_u\oplus\mathfrak{sl}_2(\bbR)$ of the Procesi cone (explicitly an algebraic symmetry of the Howe dual pair / cone, \emph{not} a physical symmetry of the ambient $\bbR^6$ Laplacian or interacting Yang--Mills potential) annihilates $\log\Delta_2$ via $\mathfrak{sl}_2(\bbR)$, acts transitively on $\partial\cC\setminus\{0\}$ (killing $f_\alpha$ via $H_{\mathrm{fl}}(f_\alpha)=-4(u-v)/(u+v)$ and $S_{\mathrm{fl}}(f_\alpha)=-8w/(u+v)$ and forcing $\gamma\equiv\alpha$ constant), and eliminates every constant $\alpha\in\bbR$ via
+    \begin{equation}
+      D_u(\log\Delta_2+\alpha) \;=\; -3\Bigl(\log\Delta_2 + \alpha + \tfrac{4}{3}\Bigr)
+      \label{eq:d2-shift-exclusion}
+    \end{equation}
+    (Lean~4 Module~5; scope caveat: classifies local $\mathfrak{gl}_2(\bbR)$-invariant logarithmic boundary conditions only, leaving nonlocal extensions, $SO(2)$-only YM mechanics, and $D=2,N\ge 3$ open).
+    \item \emph{$D\ge 3, N=2, SU(2)$ (standard codimension-$\ge 4$ local threshold):} On the collinear stratum $\partial\cC\setminus\{0\}$, the transverse codimension $d_\perp=2D-2$ yields centrifugal coefficient $c(d_\perp)=\frac{(d_\perp-1)(d_\perp-3)}{4}\ge\frac{3}{4}\iff D\ge 3$ (Lean~4 Module~5), matching standard capacity / codimension-$\ge 4$ essential self-adjointness theory~\cite{ReedSimon1975II} (\S X); lifting this local stratum criterion to global essential self-adjointness additionally requires controlling the origin $R=0$, infinity $R\to\infty$, and confining/semiboundedness hypotheses on the interacting potential $V$.
+  \end{itemize}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+All finite-dimensional algebraic and analytic cores are machine-checked in Lean~4 Modules~4 and~5 (Appendix~\ref{app:lean-index}). For~(a), $r_m(1)=0=-\log 1$; for $x>0,x\neq 1$, Hermite interpolation at the $m$ right Gauss--Radau nodes with $Q(t)=(1-t)\prod_{j=1}^{m-1}(t-s_j)^2$ gives nonnegative remainder $\frac{1-x}{(1-t)x+t}-H_x(t)=\frac{(1-x)^{2m}Q(t)}{\prod_{j=1}^{m-1}((1-s_j)x+s_j)^2((1-t)x+t)}\ge 0$, so $r_m(x)\le -\log x$ on $(0,\infty)$. Applying functional calculus to $X=A^{-1/2}BA^{-1/2}\succ 0$ gives $r_m(X)\preceq -\log X$, and congruence by $A^{1/2}(\cdot)A^{1/2}$ yields $P_{r_m}(A,B)\preceq P_{-\log}(A,B)$ without commutativity or operator concavity; Schur complementation linearizes $(A-B)[(1-s_j)B+s_j A]^{-1}(A-B)\preceq W_j$ into~\eqref{eq:divfree-gr-lmi}. For~(b), $\Tr(G_F)=0$ and $\Tr(i[Y,P]+\1_N)=0$ give $\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}=\frac{i}{4N}\langle\Tr(YPG_F-PYG_F)\rangle$. Using the CCR-free contraction $\langle\Tr(YPG_F)\rangle=\sum_{a,b,c}\langle Y_{ba}\psi | G_{F,ca} | P_{bc}\psi\rangle=\sum_b\langle\mathbf{u}_b | \mathbf{G}_F^{\mathsf T} | \mathbf{v}_b\rangle$ on $\bbC^N\otimes\cH$ (with $\mathbf{u}_b=(Y_{ba}\psi)_{a=1}^N$, $\mathbf{v}_b=(P_{bc}\psi)_{c=1}^N$, extended to mixed states by convexity) together with particle-hole conjugation $U_{\mathrm{ph}}G_{F,ab}U_{\mathrm{ph}}^\dagger=-G_{F,ba}$, which gives $(\1_N\otimes U_{\mathrm{ph}})\mathbf{G}_F(\1_N\otimes U_{\mathrm{ph}}^\dagger)=-\mathbf{G}_F^{\mathsf T}$ and hence $\|\mathbf{G}_F^{\mathsf T}\|_{\mathrm{op}}=\|\mathbf{G}_F\|_{\mathrm{op}}$, Cauchy--Schwarz yields $|\langle\Tr(YPG_F)\rangle|\le N\|\mathbf{G}_F\|_{\mathrm{op}}\sqrt{y_2 p_2}$, and Hermiticity gives $|\langle\Tr(PYG_F)\rangle|=|\overline{\langle\Tr(YPG_F)\rangle}|$ with the same bound. Since $N\mathbf{G}_F=-\frac{1}{2}\bigl(C_2(\overline{\mathrm{fund}}\otimes\Lambda^*\mathfrak{gl}_N)-C_2(\overline{\mathrm{fund}})-C_2(\Lambda^*\mathfrak{gl}_N)\bigr)$, on any irreducible summand $V_\lambda\subset\Lambda^*\mathfrak{gl}_N$ with highest weight $\lambda=(\lambda_1\ge\dots\ge\lambda_N)$ and admissible index $i\in\{1,\dots,N\}$ occurring in $\overline{\mathrm{fund}}\otimes V_\lambda$, the Casimir-coupled eigenvalue evaluates explicitly to $-\frac{1}{2}\bigl(C_2(\lambda-e_i)-C_2(\lambda)-C_2(-e_N)\bigr)=\lambda_i+N-i$ (ranging over $[-(N-1),\,2N-2]$ on $\Lambda^*\mathfrak{gl}_N$, paired with the particle-hole unitary transposition equivalence $\mathbf{G}_F^{\mathsf T}\cong -\mathbf{G}_F$), whence dividing by $N$ yields $\Spec(\mathbf{G}_F)\subset[-(1-1/N),2-2/N]$, $\|\mathbf{G}_F\|_{\mathrm{op}}=2-2/N$, and $|\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}|\le \frac{1}{4N}\cdot 2N(2-2/N)\sqrt{y_2 p_2}=(1-1/N)\sqrt{y_2 p_2}$. For~(c), let $g(u)=\sqrt{u}\tanh(\beta\sqrt{u}/2)$ and $h(u)=u^{3/2}\tanh(\beta\sqrt{u}/2)$; with $a=\beta/2$, $z=a\sqrt{u}>0$, elementary calculus yields $g''(u)<0$, $h''(u)>0$ (via $3\cosh^2 z-2z^2\ge 3+z^2>0$), and for $k(u)=\operatorname{sech}(a\sqrt{u})$ the exact derivative identity
+\[
+  k''(u) \;=\; \frac{a^4\operatorname{sech}z}{4z^3}\bigl(\tanh z - z\operatorname{sech}^2 z + z\tanh^2 z\bigr) \;>\; 0 \qquad (\forall u>0)
+\]
+(since $\sinh z\cosh z - z > 0$). Thus the dual tangent $F_E(u)=\operatorname{sech}(a\sqrt{u})-\alpha_E g(u)+\gamma_E(h(u)-8)$ (and identically $F_p(u)=(u+\mu^2)^{-p}-\alpha_p g(u)+\gamma_p(h(u)-8)$) has $F''(u)>0$ on $(0,\infty)$, $F(u_*)=F'(u_*)=0$, and $F(0)>0$, giving~\eqref{eq:bfss-closed-form} for all $u_i\ge 0$. For~\eqref{eq:bfss-mu4-exact}, non-commuting $m=1$ perspective positivity $\beta C\succeq P_{-\log}(A,B)\succeq A-B$ on $\{X_1,P_1\}$ yields $(p_2-T)^2\le \frac{m^2}{4}+4x_2$, while $H_{\mathrm{BFSS}}\succeq 0$ ($c_X\ge 0$) forces $\frac{2}{3}m^2 x_2\le p_2$; eliminating $p_2$ solves a quadratic in $m^4 x_2$ yielding the upper bound in~\eqref{eq:bfss-mu4-exact} (specialized to $\beta=1, T=1$ in Lean~4 Module~4). Conversely, at $c_X=0$ and $p_2=\frac{2}{3}m^2 x_2$, writing $D=(d_{ij}):=\beta C-P_{-\log}(A,B)$ on $\{X_1,P_1\}$ and solving the exact $2\times 2$ KMS determinant $\det D = d_{00}d_{11}-d_{01}^2=0$ yields $m^4 x_2=9+\frac{3}{2}T m^2+O(m^4)$ (establishing the lower-bound half of the $11{,}664$ limit) while $y_F=-3m^2 x_2<0$ and the Yukawa Gram determinant $\frac{9}{2}x_2(1-\frac{1}{32}m^4 x_2)>0$ is strictly slack for all $m\le 1$ at $T=1$ (and for all sufficiently small $m$ at any fixed $T>0$), explaining why omitting the inactive Yukawa Gram block in \code{tier3\_bfss\_bmn.py} leaves Table~\ref{tab:bfss-table}(B) and the $\mu\downarrow 0$ limit strictly unchanged. For the BMN Level-$2$ ray ($\mu=6,\beta=1$, $s\ge 10$, $y_2\in\{s,1/s\}$), direct substitution gives $y_F=m_F=0$, $c_{YY}=\frac{2s-y_2-1}{5}\ge\frac{s-1}{5}>0$, $H_{\mathrm{BFSS}}=6s^4+9s-\frac{3}{2}y_2+\frac{9}{2}>0$, $H_{\mathrm{BMN}}=9s+\frac{3}{2}y_2+\frac{9}{2}>0$, $\det(\text{Myers Gram})=x_2 c_{XX}-m_3^2=0$, and $\det(\text{Yukawa Gram})=\frac{1}{2}(3s^4+6y_2)>0$. On either canonical pair $(X_1,P_1)$ or $(Y_4,P_4)$ with variances $(q,p)$, $r:=(2\sqrt{qp})^{-1}$, and $\lambda(r):=\operatorname{atanh}(r)/r=\sum_{k=0}^\infty r^{2k}/(2k+1)$, congruence by $\mathrm{diag}(\sqrt{q},\sqrt{p})$ yields $P_{-\log}(A,B)=\begin{psmallmatrix}\lambda(r)/(2p)&-\lambda(r)\\-\lambda(r)&\lambda(r)/(2q)\end{psmallmatrix}$. Since $qp=2s^4\ge 2\times 10^4$ on $(X_1,P_1)$ and $qp\in\{2s^2,2\}$ on $(Y_4,P_4)$, both branches obey $r^2=1/(4qp)\le\frac{1}{8}$, whence $1\le\lambda(r)\le(1-r^2)^{-1}\le\frac{8}{7}$. Consequently, on $(X_1,P_1)$ ($c_{pp}=2+2s^4+6y_2>2s^4$), $d_{00}=\frac{1}{2}-\frac{\lambda(r)}{4}\ge\frac{3}{14}>0$, $d_{11}>2s^4-\frac{4}{7s^4}>s^4$, and $|d_{01}|=|2-\lambda(r)|\le 1$, giving $\det D_X>\frac{3}{14}s^4-1>0$; on $(Y_4,P_4)$ ($c_{pp}=\frac{1}{2}+3s^4+5y_2>3s^4$, $y_2^{-1}\le s$), $d_{00}=\frac{1}{2}-\frac{\lambda(r)}{4s}\ge\frac{33}{70}>\frac{2}{5}$, $d_{11}>3s^4-\frac{4}{7}s>2s^4$, and $|d_{01}|=2s-\lambda(r)<2s$, giving $\det D_Y>\frac{4}{5}s^2(s^2-5)>0$ for every $s\ge 10$. For~(d), expanding $\sum_{a=1}^3(p_a-i\lambda x_a)^\dagger(p_a-i\lambda x_a)=\vec p^2+\lambda^2\vec x^2-3\lambda\ge 0$ and minimizing over $\lambda\in\bbR$ gives $\langle r^2\rangle\langle p^2\rangle\ge\frac{9}{4}$; for the free half-line Neumann oscillator ($E_n=2n+\frac{1}{2}$), $\langle r^2\rangle_\beta=\langle p^2\rangle_\beta=\frac{1}{2}+\frac{2}{e^{2\beta}-1}\ge\frac{3}{2}\iff e^{2\beta}\le 3\iff\beta\le\frac{1}{2}\log 3$ (Lean~4 Module~5); the $D=2,N=2$ $SL(2,\bbR)$ transitivity and $D_u$ shift calculation proceed as in Appendix~\ref{app:d2-yukawa}.
+\end{proof}
+
+\begin{proposition}[Quantitative Matrix KMS, 90/90 Certified SOS, BFSS/BMN, and Gauge-Singlet Results]
+\label{prop:num-matkms}
+Tiers~1--3 supply deterministic numerical and symbolic verification (Tables~\ref{tab:mp-sos}--\ref{tab:su2-d1}, Fig.~\ref{fig:fig3}), classified explicitly by rigor tier: \textbf{(i)~Exact / Computer-Assisted Certified} (analytic formulas, exact rational checks, and conditionally certified SOS inequalities for all nonnegative measures satisfying the stated input moment boxes), \textbf{(ii)~Solver-Tolerance Bounds} (\code{QICS} \code{optimal} at $\mathrm{tol}=10^{-8}$ across all branches; \code{CLARABEL} \code{optimal} at $\mathrm{tol}=10^{-8}$ on $1$D anharmonic, $N=1$ Marinari--Parisi, planar $\Delta$-free Marinari--Parisi, and planar CAR-CS Marinari--Parisi, and at $\mathrm{tol}=10^{-7}$ on conditional $\Delta\le 0$ planar Marinari--Parisi where $M_4$ minimization stalls at duality gap $1.16\times 10^{-8}$ under $10^{-8}$), and \textbf{(iii)~Grid/Truncation Estimates} (finite-dimensional ED checks):
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{1D anharmonic oscillator ($\beta=1$, ED $x_2=0.513415, H=1.028577$) and $N=1$ Yukawa check [Tiers~(ii)--(iii)]:} At $K=2$, scalar relative-entropy gives $x_2\in[0.35813,0.77064]$, $\mathrm{GR}_5$ gives $[0.48654,0.53861]$, exact \code{QICS} gives $[0.48662,0.53285]$ ($H\in[1.01751,1.06870]$), and $2$-step resolvent closure ($\mu=2$) narrows \code{QICS} $x_2$ by $32.88\%$ to $[0.48662,0.51765]$. At $K=3$, $\mathrm{GR}_5$ gives $x_2\in[0.51188,0.52020]$. On the $6$-operator Yukawa check, $C_{pp}$ contamination is $\le 2.23\times 10^{-16}$ and realification imaginary error is $0.0$.
+  \item[\textup{(2)}] \textbf{SUSY Marinari--Parisi across all three $\Delta$-regimes and $90/90$ coefficient-only certified SOS envelopes [Tiers~(i)--(iii)]:} Exact CAR spectra confirm $\|\mathbf{G}_F\|_{\mathrm{op}}=2-2/N$ for $N=1,2,3$ to $\le 1.10\times 10^{-14}$ and independently on the $N=4$ $3$-particle subspace ($\dim=2{,}240$, Fock dim~$560$, $\mathrm{nnz}=10{,}640$, exact endpoints $-0.75$ and $+1.50$ to $2.22\times 10^{-16}$, Casimir formula err~$0.0$); full $4$-mode $U(2)$ Fock ED ($\dim=1{,}296$, $n_b=3$/mode) verifies $C^{\mathrm{kin}}_{u_\pm,u_\pm}$ to $\le 1.12\times 10^{-16}$ and satisfies $|\Delta|\le\frac{1}{2}\sqrt{y_2 p_2}$ (with an expected $9.3\%$ bosonic $n_b=3$ truncation offset relative to the $O(\lambda_Y^2)$ 3-pair analytic formula; $2$-mode $n_b=11$ ED matches $1$-pair analytics to $3.21\times 10^{-6}$). Table~\ref{tab:mp-sos}(A) compares all three planar Level-$2$ regimes (noting that planar factorization and the Level-$1$ $y_2$-box are assumptions in all three; intervals rounded outward): (a)~unconstrained $\Delta\in\bbR$ (\code{QICS} $H/N^2\in[0.470393,0.892494]$, $\sup w_1=0^-$ as $\Delta\to+\infty$), (b)~\textbf{unconditional exact CAR Cauchy--Schwarz} $|\Delta|\le\sqrt{y_2 p_2}$ (\code{QICS} $H/N^2\in[0.470393,0.804636]$; \code{MatKMS(GR5)} \textbf{$w_1\in[-0.23230,-0.04333]<0$} strictly separated from zero), and (c)~conditional $\Delta\le 0$ (\code{QICS} $[0.470393,0.754003]$, \code{CLARABEL} $\mathrm{tol}=10^{-7}$). Every one of the $90/90$ continuous SOS inequalities (Table~\ref{tab:mp-sos}(B): $12$ 1D anharmonic, $60$ MP $N=1$/planar, $18$ $\mu=6$ BFSS) is \textbf{conditionally Tier~(i) certified for all nonnegative spectral measures satisfying the stated input moment intervals}, verified independently \textbf{directly from the serialized polynomial coefficients alone} (zero reliance on unserialized Gram matrices) via exact rational Bernstein$+$degree-$48$ Taylor bounds ($526$ subintervals, max depth~$11$, $\min$ global certified margin $\approx +3.27\times 10^{-8}$ [strictly $\ge +3.26\times 10^{-8}$], $\max$ Taylor remainder $=3.38\times 10^{-66}$, $0/90$ binary64 and $0/90$ \code{Decimal(str)} objective violations) alongside synchronized $60$-digit \code{Decimal} (\code{ctx.prec=60}: $0/90$ origin/tail/Gram/margin/objective failures, $\min\lambda_{\mathrm{Gram}}=+9.19\times 10^{-8}$, $\min$ mesh margin $=+5.82\times 10^{-7}$). End-to-end physical intervals are \textbf{Tier~(ii)/(iii)} because input moment boxes originate from truncated ED in Tier~1 ($80$-dimensional harmonic basis, $50$ lowest eigenstates, zero width) or numerical SDPs in Tiers~2--3---and specifically Table~\ref{tab:mp-sos}(B)'s planar SOS envelopes take their input moment box from the conservative $\Delta$-free planar \code{GR5} relaxation (which strictly encloses both the CAR-CS and $\Delta\le 0$ boxes). For $-G^R(t)$, the exact analytic upper bound $-G^R(t)\le t M_0^\nu=t$ is distinct from the outward-rounded post-solver SOS upper endpoints ($0.20001, 0.60001, 1.00001$ from $t+6.1\times 10^{-7}$).
+  \item[\textup{(3)}] \textbf{16F BFSS/BMN and $D=1,N=2$ low-$T$ exclusion vs.\ high-$T$ counterexample [Tiers~(i)--(iii)]:} Table~\ref{tab:bfss-table} verifies massless BFSS closed forms against \code{QICS} across the $4$ listed temperatures $T\in\{0.5,1.0,1.5,2.0\}$ ($x_2$ err $\le 1.52\times 10^{-8}$, $R_{1,2}$ errs $\le 5.21\times 10^{-9}$) and exact Euclidean midpoint $G_E(\beta/2)$ across all $9$ tested temperatures $T\in[0.25,5.0]$ ($\le 7.72\times 10^{-10}$, $G_E(\beta/2)\ge 0.1776196533$ at $\beta=1$), confirms the two-atom $\inf p_2=T$ sequence across all four temperatures to $\le 1.90\times 10^{-16}$, verifies~\eqref{eq:bfss-mu4-exact} across all $6$ masses $\mu\in\{6,4,3,2,1,0.5\}$ in strict \code{optimal} \code{QICS} ($\mu=0.5$ reaches $\max x_2\cdot\mu^4=11{,}677.51$, within $0.116\%$ of $11{,}664$), and verifies the exact rational Level-$2$ BMN feasible ray at $s\in\{10,50,200\}$. Table~\ref{tab:su2-d1} reports $D=1,N=2$ $SU(2)$ across all three couplings $g_{\mathrm{rad}}\in\{0.0625,0.25,1.0\}$ at $\beta=1$ ($g_{\mathrm{matrix}}=4g_{\mathrm{rad}}$, observed $n_f=100$ vs.\ $180$ finite-basis diff $\le 3.77\times 10^{-12}$), demonstrating that appending the ambient 3D cone LMI $\begin{psmallmatrix}u_1&3/2\\3/2&u_1+4g_{\mathrm{rad}}u_2\end{psmallmatrix}\succeq 0$ strictly excludes Neumann while bracketing Dirichlet at $\beta=1$, together with the high-temperature counterexample at $g_{\mathrm{rad}}=0.25, \beta=0.25$ ($T=4$, checked across $n_f\in\{80,100,150,180\}$ with observed $n_f=150$ vs.\ $180$ max diff $\le 1.96\times 10^{-14}$ across the four Neumann observables $(u_1,\langle p^2\rangle_{\mathrm{virial}},H,\langle r^2\rangle\langle p^2\rangle)$ and $\approx 7.51\times 10^{-13}$ ($\le 7.52\times 10^{-13}$) for Dirichlet $\langle r^2\rangle\langle p^2\rangle$, noting that finite-basis differences are not rigorous infinite-basis truncation proofs), where Neumann achieves $\langle r^2\rangle\langle p^2\rangle=3.2275193289>\frac{9}{4}$ and the single ambient 3D LMI SDP yields outward-rounded $u_1\in[0.7268,2.3716], H\in[2.1552,7.9769]$, bracketing \emph{both} Neumann ($u_1=0.9451, H=2.7976$) and Dirichlet ($u_1=1.3923, H=4.1788$).
+\end{enumerate}
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Matrix KMS cross-validation (\code{GR5} vs.\ exact \code{QICS OpPerspecEpi}, Tier~(ii): \code{QICS} $\mathrm{tol}=10^{-8}$ all branches; \code{CLARABEL} $\mathrm{tol}=10^{-8}$ on 1D anharmonic, $N=1$, planar $\Delta$-free, and planar CAR-CS, and $\mathrm{tol}=10^{-7}$ on conditional $\Delta\le 0$) and $90/90$ continuous SOS two-point SK envelopes (conditionally Tier~(i) certified directly from serialized coefficients via exact rational Bernstein$+$degree-$48$ Taylor and $60$-digit \code{Decimal} for all nonnegative measures satisfying the stated input moment boxes; end-to-end Tier~(ii)/(iii); $\beta=1$; all intervals rounded outward): (A)~1D anharmonic ($g=0.25$) and Level-$2$ SUSY Marinari--Parisi ($m=g=1$) across all three planar $\Delta$-regimes (col.~3 $w_1$ intervals from \code{MatKMS(GR5)}); (B)~planar (using the conservative $\Delta$-free planar \code{GR5} moment box) and $N=1$ Marinari--Parisi continuous SOS SK envelopes ($15/15$ $N=1$ ED bracketing; exact analytic upper bound $-G^R(t)\le t M_0^\nu=t$ vs.\ outward-rounded SOS upper endpoints $0.20001,0.60001,1.00001$).}
+\label{tab:mp-sos}
+\scriptsize
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllll@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{(A) Equilibrium Matrix KMS Cross-Validation (1D Anharmonic \& Level-2 SUSY Marinari--Parisi)}} \\
+\textbf{System / Obs.} & \textbf{ED} & \textbf{Scalar / \code{GR4} / \code{GR5} $w_1$} & \textbf{\code{MatKMS(GR5)}} & \textbf{Exact \code{QICS}} & \textbf{Regime} \\
+\midrule
+1D Anh.\ $K=2$ $x_2$ & $0.51342$ & $[0.3581,0.7707]$ (sc) & $[0.48654,0.53861]$ & $[0.48662,0.53285]$ & \code{optimal} \\
+1D Anh.\ $K=2$+Res & $0.51342$ & $R_1\in[0.075,0.084]$ & --- & $[0.48662,0.51765]$ & $-32.9\%$ w. \\
+1D Anh.\ $K=3$ $x_2$ & $0.51342$ & $[0.5108,0.5243]$ (\code{GR4}) & $[0.51188,0.52020]$ & --- & $H{\in}[1.027,1.033]$ \\
+MP $N=1$ L2 $H/N^2$ & $0.55793$ & $w_1\in[-0.454,-0.094]$ & $[0.28086,0.77857]$ & $[0.28280,0.77851]$ & $7/7$ ED ok \\
+MP Pl.\ ($\Delta$ free) & --- & $w_1\in[-0.2323,0^-)$ & $[0.47020,0.89261]$ & $[0.47039,0.89250]$ & Free $\Delta{\in}\bbR$ \\
+\textbf{MP Pl.\ (CAR CS)} & --- & $\mathbf{w_1{\in}[-0.2323,-0.0433]}$ & $\mathbf{[0.47020,0.80469]}$ & $\mathbf{[0.47039,0.80464]}$ & \textbf{Uncond.\ CS} \\
+MP Pl.\ ($\Delta{\le}0$) & --- & $w_1\in[-0.2323,-0.0713]$ & $[0.47020,0.75404]$ & $[0.47039,0.75401]$ & Cond.\ $\Delta{\le}0$ \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{(B) Marinari--Parisi Continuous SOS SK Envelopes ($90/90$ Coeff.-Only Cert., $\min m_{\mathrm{glob}}\ge +3.26{\times}10^{-8}$)}} \\
+\textbf{Time $t$} & \textbf{ED $C$} & \textbf{$N{=}1$ SOS $C(t)$} & \textbf{Planar SOS $C(t)$} & \textbf{Planar $-G^R(t)$} & \textbf{Planar $W_{\Delta t}$} \\
+\midrule
+$t=0.2$ & $0.66414$ & $[0.46946,1.23575]$ & $[0.57528,1.07133]$ & $[0.18035,0.20001]$ & $[0.0239,0.0436]$ \\
+$t=0.6$ & $0.48699$ & $[0.23756,1.09852]$ & $[0.37058,0.91911]$ & $[0.47008,0.60001]$ & $[0.2026,0.3818]$ \\
+$t=1.0$ & $0.22309$ & $[-0.11304,1.00316]$ & $[0.03322,0.73778]$ & $[0.46897,1.00001]$ & $[0.4963,1.0133]$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Planar ($N\to\infty$) $SU(N)$ $16$F BFSS and BMN sum-rule relaxation bounds (Tier~3; bounds rounded outward; finite-$N$ algebraic factor $\eta_N=1-N^{-2}$ conditional on state existence): (A)~exact Level-$1$ closed forms (Tier~(i)) including all-temperature $G_E(\beta/2)$ vs.\ \code{QICS} (Tier~(ii): $R_{1,2}$ errs $\le 5.21\times 10^{-9}$ across the $4$ listed temperatures $T\in\{0.5,1.0,1.5,2.0\}$, and $G_E$ errs $\le 7.72\times 10^{-10}$ across all $9$ tested temperatures $T\in[0.25,5.0]$); (B)~mass-deformed BFSS relaxation upper bound across all $6$ masses $\mu\in\{6,4,3,2,1,0.5\}$ converging to exact~\eqref{eq:bfss-mu4-exact} limit $11{,}664$; (C)~full $16$F BMN Level-$1$/$2$ vs.\ Myers controls ($\mu=6,T=1$).}
+\label{tab:bfss-table}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rllllll@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{(A) Planar Massless $16$F BFSS Level-1 Exact Closed Forms ($\omega_*^3\tanh(\beta\omega_*/2)=8$, $\inf p_2=T$, $R_p$, $G_E(\beta/2)$)}} \\
+$T$ & $\omega_*$ & $\min x_2$ & \code{GR5} $\min x_2$ & \code{QICS} $x_2$ err & $\min R_1(2),R_2(2)$ & Exact $G_E(\frac{\beta}{2})$ (err) \\
+\midrule
+$0.5$ & $2.0234$ & $0.255894$ & $0.251280$ & $1.11{\times}10^{-9}$  & $0.03161,\,0.00390$ & $0.06649$ ($1.1{\times}10^{-10}$) \\
+$1.0$ & $2.1605$ & $0.291732$ & $0.291417$ & $8.71{\times}10^{-11}$ & $0.03365,\,0.00388$ & $0.17761$ ($4.7{\times}10^{-11}$) \\
+$1.5$ & $2.3120$ & $0.334087$ & $0.334047$ & $6.80{\times}10^{-10}$ & $0.03574,\,0.00382$ & $0.25464$ ($2.3{\times}10^{-11}$) \\
+$2.0$ & $2.4478$ & $0.374468$ & $0.374459$ & $1.52{\times}10^{-8}$  & $0.03747,\,0.00375$ & $0.31384$ ($3.0{\times}10^{-10}$) \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{(B) Mass-Deformed $16$F BFSS Relaxation Upper Bound ($T=1$, $m=\mu/6$, exact limit $\mu^4\sup x_2\to 11{,}664$)}} \\
+$\mu$ & $m$ & \code{GR5} $x_2$ interval & \code{QICS} $x_2$ interval & \code{QICS} $p_2$ interval & $\sup x_2{\cdot}\mu^4$ (rel.\ to $11664$) & \textbf{Status} \\
+\midrule
+$6.0$ & $1.00$ & $[0.2662,10.550]$ & $[0.2666,10.550]$ & $[1.054,7.034]$   & $13{,}672.8$ ($+17.2\%$) & \code{optimal} \\
+$4.0$ & $0.67$ & $[0.2797,48.963]$ & $[0.2801,48.963]$ & $[1.024,14.508]$  & $12{,}534.5$ ($+7.46\%$) & \code{optimal} \\
+$3.0$ & $0.50$ & $[0.2847,150.02]$ & $[0.2851,150.02]$ & $[1.013,25.003]$  & $12{,}151.2$ ($+4.18\%$) & \code{optimal} \\
+$2.0$ & $0.33$ & $[0.2884,742.51]$ & $[0.2887,742.51]$ & $[1.006,55.001]$  & $11{,}880.2$ ($+1.85\%$) & \code{optimal} \\
+$1.0$ & $0.17$ & $[0.2906,11719]$  & $[0.2909,11719]$  & $[1.001,217.01]$  & $11{,}718.1$ ($+0.46\%$) & \code{optimal} \\
+$0.5$ & $0.08$ & $[0.2912,186841]$ & $[0.2915,186841]$ & $[1.000,865.01]$  & $11{,}677.6$ ($+0.12\%$) & \code{optimal} \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{(C) Full $16$F BMN Level-$1$/$2$ Relaxation vs.\ Pure Bosonic BMN and Myers-Free Controls ($\mu=6, T=1$)}} \\
+\multicolumn{2}{@{}l}{\textbf{Model / Closure}} & \code{GR5} $\min x_2$ & \code{QICS} $\min x_2$ & $\sup x_2,\,\sup y_2$ & $\inf y_2$ & \textbf{Status} \\
+\midrule
+\multicolumn{2}{@{}l}{Full $16$F BMN L1} & $0.018366$ & $0.018437$ & $+\infty$ (exact ray) & $0$ ($0.0020$ at $10^4$) & \code{optimal} \\
+\multicolumn{2}{@{}l}{Full $16$F BMN L2} & $0.036285$ & $0.036562$ & $+\infty$ (exact ray) & $0$ ($0.0020$ at $10^4$) & \code{optimal} \\
+\multicolumn{2}{@{}l}{Bos.\ BMN (Myers)} & $0.071851$ & --- & $+\infty$ (cap, $124.24$) & $\to 0$ ($0.0020$) & Myers ray \\
+\multicolumn{2}{@{}l}{Myers-free bos.\ ctrl.} & $0.071851$ & --- & $1.0610,\,3.9550$ & $0.23460$ & Compact box \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Finite-$N$ $D=1,N=2$ $SU(2)$ intrinsic-vs-ambient cone separation and high-temperature counterexample (Tier~1, $g_{\mathrm{rad}}=g_{\mathrm{matrix}}/4$; observed finite-basis ED differences $\le 3.77\times 10^{-12}$ between $n_f=100,180$ at $\beta=1$, and at $\beta=0.25$ between $n_f=150,180$: $\le 1.96\times 10^{-14}$ across the four Neumann observables $(u_1,\langle p^2\rangle_{\mathrm{virial}},H,\langle r^2\rangle\langle p^2\rangle)$ and $\approx 7.51\times 10^{-13}$ ($\le 7.52\times 10^{-13}$) for Dirichlet $\langle r^2\rangle\langle p^2\rangle$---observed basis differences rather than infinite-basis truncation proofs; bounds rounded outward). At $\beta=1$, both Dirichlet $(1^2)$ and Neumann $(2)$ survive the \emph{intrinsic} $3\times 3$ Schm\"udgen KMS SDP (\code{QICS}), whereas appending the \emph{ambient 3D cone} LMI $\langle r^2\rangle\langle p^2\rangle\ge\frac{9}{4}$ (\code{GR5}) strictly excludes Neumann while bracketing Dirichlet across all three couplings (holding \emph{a fortiori} under \code{QICS+3D}). At high temperature ($\beta=0.25, T=4$, $g_{\mathrm{rad}}=0.25$), Neumann attains $\langle r^2\rangle\langle p^2\rangle=3.23>\frac{9}{4}$ and is \emph{not} excluded by this single ambient 3D LMI.}
+\label{tab:su2-d1}
+\scriptsize
+\setlength{\tabcolsep}{1.0pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlllllll@{}}
+\toprule
+& & & \multicolumn{2}{c}{\textbf{Intrin.\ (\code{QICS})}} & \multicolumn{2}{c}{\textbf{+3D (\code{GR5})}} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$g_{\mathrm{rad}}$ & \textbf{Dir.\ $u_1, H$ ($r^2 p^2$)} & \textbf{Neum.\ $u_1, H$ ($r^2 p^2$)} & $u_1$ & $H$ & $u_1$ & $H$ & \textbf{Excl.\ N?} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{(A) Low-to-Moderate $T$ ($\beta=1$): Ambient 3D LMI Excludes Neumann (All 3 Couplings)}} \\
+$0.0625$ & $1.322,1.884$ ($2.74$) & $0.570,0.766$ ($0.47$) & $[0.273,1.852]$ & $[0.342,2.804]$ & $[1.141,1.856]$ & $[1.690,2.810]$ & \textbf{Yes} \\
+$0.2500$ & $0.974,2.130$ ($2.45$) & $0.402,0.763$ ($0.36$) & $[0.216,1.417]$ & $[0.383,3.550]$ & $[0.852,1.423]$ & $[2.021,3.562]$ & \textbf{Yes} \\
+$1.0000$ & $0.666,2.766$ ($2.31$) & $0.266,0.859$ ($0.28$) & $[0.155,0.986]$ & $[0.476,4.976]$ & $[0.586,0.995]$ & $[2.711,5.006]$ & \textbf{Yes} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{(B) High-Temperature Counterexample ($\beta=0.25, T=4$; cf.\ free boundary $\beta\le\frac{1}{2}\log 3\approx 0.5493$)}} \\
+$0.2500$ & $1.392,4.179$ ($7.11$) & $0.945,2.798$ ($3.23$) & --- & --- & $[0.726,2.372]$ & $[2.155,7.977]$ & \textbf{No} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_matkms_susy_bfss_gauge.pdf}
+  \caption{Non-perturbative matrix KMS engine (Theorem~\ref{thm:matkms-gauge} and Proposition~\ref{prop:num-matkms}): (a)~equilibrium intervals at $\beta=1$ comparing $1$D anharmonic $K=2$, Marinari--Parisi ($N=1$ and planar free, unconditional CAR Cauchy--Schwarz $|\Delta|\le\sqrt{y_2 p_2}$, and conditional $\Delta\le 0$), and $D=1,N=2$ $SU(2)$ ($g_{\mathrm{rad}}=1,\beta=1$) intrinsic Schm\"udgen (\code{QICS}) vs.\ ambient 3D cone (\code{GR5}) SDP excluding Neumann (cross) while bracketing physical Dirichlet (diamond) at $\beta=1$ (holding \emph{a fortiori} under \code{QICS+3D}; high-temperature counterexamples $\beta\le\frac{1}{2}\log 3$ free and $\beta=0.25$ interacting are documented in Theorem~\ref{thm:matkms-gauge}(d) and Table~\ref{tab:su2-d1}); (b)~$90/90$ continuous SOS two-point SK envelopes ($C(t),-G^R(t),W_{\Delta t}$) for planar Marinari--Parisi (conditionally Tier~(i) certified from serialized coefficients on the conservative $\Delta$-free planar \code{GR5} input box) alongside $N=1$ ED points; (c)~planar mass-deformed $16$F BFSS relaxation upper bound across all $6$ masses $\mu\in[0.5,6]$ converging to the exact $11{,}664\,\mu^{-4}$ asymptote, with inset comparing the exact all-temperature analytic Euclidean midpoint bound $G_E(\beta/2)\ge\frac{\omega_*^2}{16}\operatorname{sech}(\beta\omega_*/2)$ against \code{QICS} across $T\in[0.25,5.0]$.}
+  \label{fig:fig3}
+\end{figure}
+
+% =============================================================================
+\section{Nested Two-Observer Proxies on Single-Matrix GNS and Scope Boundaries}
+\label{sec:thm5}
+% =============================================================================
+
+We now examine nested two-observer modular proxies inside the planar thermal GNS algebra $\pi_\beta^{\mathrm{GFF}}$, distinguishing a universal finite-dimensional matrix-convexity identity from genuine continuum HSMI behavior and auditing two-way $(\Delta t, T_{\max})$ convergence.
+
+\begin{theorem}[Universal Matrix-Convexity Positivity of Nested Modular Proxies and Continuum Shift Composition]
+\label{thm:nested-patching}
+Consider nested observer intervals inside the thermal GNS algebra of Definition~\ref{def:gns-hsmi}, either continuum half-lines $\cN_2=\cM_{(t_2,\infty)}\subset\cN_1=\cM_{(t_1,\infty)}\subset\cM=\cM_{\bbR}$ ($t_1<t_2$) or finite-grid discretizations $\cN_2\subset\cN_1\subset\cM$ represented by positive definite Hermitian Gram matrices $W\succ 0$ on $\cM$ and real column selectors $E_1, E_2$ ($W_{\cN_1}=E_1^T W E_1$, $W_{\cN_2}=E_2^T W_{\cN_1} E_2$).
+\begin{enumerate}
+  \item[\textup{(a)}] \textbf{Universal matrix-convexity identity for finite-grid compressed modular proxies:} For \emph{every} positive definite Hermitian Gram matrix $W\succ 0$ (whether or not it arises from a KMS state or HSMI) and every real column selector $E$ with $W_{\cN}=E^T W E$, the orthonormalized subspace embedding $Q:=W^{1/2}E W_{\cN}^{-1/2}$ is an isometry ($Q^\dagger Q=\1$) intertwining the one-particle modular operators $\Delta_{\cM}=W^{-1/2}\overline{W}W^{-1/2}$ and $\Delta_{\cN}=W_{\cN}^{-1/2}\overline{W_{\cN}}W_{\cN}^{-1/2}$ via exact compression $\Delta_{\cN}=Q^\dagger\Delta_{\cM}Q$. By Hansen--Pedersen operator convexity of $x\mapsto -\log x$ on $(0,\infty)$, the compressed modular Hamiltonian proxy $K_{\cN}=-\log\Delta_{\cN}$ obeys
+  \begin{equation}
+    K_{\cN} \;=\; -\log(Q^\dagger\Delta_{\cM}Q) \;\preceq\; Q^\dagger(-\log\Delta_{\cM})Q \;=\; Q^\dagger K_{\cM} Q,
+    \label{eq:matrix-convexity-proxy}
+  \end{equation}
+  so $G_{\cM 1}=\frac{1}{2\pi}(Q_{\cN_1\hookrightarrow\cM}^\dagger K_{\cM} Q_{\cN_1\hookrightarrow\cM}-K_{\cN_1})\succeq 0$, $G_{12}=\frac{1}{2\pi}(Q_{\cN_2\hookrightarrow\cN_1}^\dagger K_{\cN_1} Q_{\cN_2\hookrightarrow\cN_1}-K_{\cN_2})\succeq 0$, and the telescoping sum
+  \begin{equation}
+    G_{\cM 2} \;=\; Q_{\cN_2\hookrightarrow\cN_1}^\dagger\, G_{\cM 1}\, Q_{\cN_2\hookrightarrow\cN_1} \;+\; G_{12} \;\succeq\; 0
+    \label{eq:nested-G12}
+  \end{equation}
+  hold \emph{identically for every $W\succ 0$} (in Lean~4 Module~1, the nested-generator theorem formalizes the algebraic telescoping step taking $G_{\cM 1}\succeq 0, G_{12}\succeq 0$ as input hypotheses, while Hansen--Pedersen operator convexity of $-\log$ establishing $G_{\cM 1},G_{12}\succeq 0$ for all $W\succ 0$ is proved analytically below and verified on random non-KMS non-Toeplitz matrices $W\succ 0$ in Tier~4). Consequently, $G_{12}\succeq 0$ is an algebraic consistency property of compressed modular proxies and does \emph{not} by itself discriminate genuine continuum HSMIs from Krein--Szeg\H{o}-violating spectra. The compressed-generator cocycle proxy $u(s):=e^{-is K_{\cN_1}|_{\cN_2}}e^{+is K_{\cN_2}}$ has instantaneous velocity $\norm{\dot u(0)v}/\norm{v}=2\pi\norm{G_{12}v}/\norm{v}$.
+  \item[\textup{(b)}] \textbf{Continuum half-line shift composition (Tier~A synthesis):} In the continuum half-line limit ($T_{\max}\to\infty$) under~\eqref{eq:krein-szego}, Borchers' translation group~\cite{Borchers1992,Wiesbrock1993} satisfies exact multi-step shift composition $J_{\cN_2}J_{\cM}=(J_{\cN_2}J_{\cN_1})(J_{\cN_1}J_{\cM})=U(2(a_1+a_2))$ with Kruskal shift $a_1+a_2=a_1 e^{2\pi(t_2-t_1)/\beta}$ ($a_1=a(t_1)>0$, $a_2=a(t_2)-a(t_1)>0$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For~(a), $Q^\dagger Q = W_{\cN}^{-1/2}E^T W^{1/2}W^{1/2}E W_{\cN}^{-1/2}=W_{\cN}^{-1/2}W_{\cN}W_{\cN}^{-1/2}=\1$. Because $E=\overline{E}$ is real,
+\[
+  Q^\dagger \Delta_{\cM} Q
+  = W_{\cN}^{-1/2}E^T W^{1/2}(W^{-1/2}\overline{W}W^{-1/2})W^{1/2}E W_{\cN}^{-1/2}
+  = W_{\cN}^{-1/2}\overline{E^T W E}\,W_{\cN}^{-1/2}
+  = \Delta_{\cN}.
+\]
+Since $-\log$ is operator convex on $(0,\infty)$ and $Q^\dagger Q=\1$, Jensen's operator inequality gives $-\log(Q^\dagger\Delta_{\cM}Q)\preceq Q^\dagger(-\log\Delta_{\cM})Q$, proving $G_{\cM 1}\succeq 0$ and $G_{12}\succeq 0$ for every $W\succ 0$. Telescoping $Q_{\cN_2\hookrightarrow\cM}=Q_{\cN_1\hookrightarrow\cM}Q_{\cN_2\hookrightarrow\cN_1}$ yields~\eqref{eq:nested-G12}, and differentiating $u(s)$ at $s=0$ gives $\dot u(0)=-2\pi i G_{12}$. Part~(b) follows directly from $\Delta_{\cM}^{+it}U(a)\Delta_{\cM}^{-it}=U(e^{-2\pi t}a)$ and $\Delta_{\cM}^{+it}\cM_{(t_1,\infty)}\Delta_{\cM}^{-it}=\cM_{(t_1-\beta t,\infty)}$.
+\end{proof}
+
+\begin{observation}[45-Digit Benchmark, Two-Way $(\Delta t, T_{\max})$ Convergence Audit, and Exponential Gram-Collapse Artifact]
+\label{obs:nested-conv}
+Tier~4 audits nested proxies on $[-T_{\max},T_{\max}]\supset[0,T_{\max}]\supset[0.5,T_{\max}]$ ($\beta=2.0$, Definition~\ref{def:gns-hsmi} normalization $W(0)=\pi/2$ for PowerLaw with $G_{\mathrm{sym}}(\omega)=(1+\omega^2)^{-2}$ and $W(0)=2.5$ for Exp with $G_{\mathrm{sym}}(\omega)=e^{-0.8|\omega|}$; Table~\ref{tab:nested-45dps}, Fig.~\ref{fig:fig4}):
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{Non-KMS matrix-convexity control:} On a random non-Toeplitz, non-KMS positive definite matrix $W\succ 0$ ($12\times 12\supset 8\times 8\supset 5\times 5$, $\lambda_{\min}(W)=0.857$, diagonal spread $23.1$), $Q^\dagger\Delta_{\cM}Q=\Delta_{\cN_1}$ holds to $2.21\times 10^{-14}$ and $G_{\cM 1}, G_{12}\succ 0$ ($\lambda_{\min}=1.74\times 10^{-4}, 2.34\times 10^{-5}$), confirming Theorem~\ref{thm:nested-patching}(a) directly.
+  \item[\textup{(2)}] \textbf{Two-way $(\Delta t, T_{\max})$ convergence on PowerLaw (Nested-Ordering Cholesky+SVD + $45$-dps check):} Across five spacings $\Delta t\in\{0.5,0.25,0.125,0.0625,0.03125\}$ at $T_{\max}=3$ ($n_{\cM}=13\dots 193$) and three windows $T_{\max}\in\{3,6,12\}$ at $\Delta t=0.125$ on two interior probes $O(+1.0)\Omega_\beta$ and $O(+1.5)\Omega_\beta$ (Table~\ref{tab:nested-45dps}(B)), $d_{\mathrm{mult}}^{\mathrm{grid}}$ decreases monotonically ($6.12\times 10^{-3}\to 3.48\times 10^{-4}$ on $O(1.0)$; $1.76\times 10^{-3}\to 5.84\times 10^{-5}$ on $O(1.5)$), while the Borchers residual $R_-$ decreases slowly from $1.071$ to $0.686$ (and changes only from $0.887$ to $0.889$ across $T_{\max}=3\to 6\to 12$, showing that $\Delta t$-discretization rather than $T_{\max}$ dominates the residual). Transparently, $D_{\mathrm{fix}}$ on $O(1.0)$ rises modestly from $9.66\times 10^{-5}$ at $\Delta t=0.125$ to $1.07\times 10^{-4}$ at $\Delta t=0.03125$ (showing that $\Delta t=0.125$ is not yet fully converged to a continuum plateau), whereas on $O(1.5)$ it decreases from $1.25\times 10^{-5}$ to $5.19\times 10^{-6}$.
+  \item[\textup{(3)}] \textbf{Near-singular Gram collapse and non-monotonic transient in Exp:} On the Krein--Szeg\H{o}-violating control ($45$-dps, Table~\ref{tab:nested-45dps}(A)), $\lambda_{\min}(G_{\cM})$ collapses exponentially ($2.22\times 10^{-2}\to 1.97\times 10^{-5}\to 7.28\times 10^{-12}$), which also drives the $J^2$ involution error up to $4.9\times 10^{-30}$ via Gram ill-conditioning ($\kappa(G_{\cM})\sim 10^{12}$). Its sharper drop to $R_-=0.574$ at $\Delta t=0.125$ is a \emph{near-singular Gram-collapse artifact}---not superior HSMI convergence---and its upward surge at $\Delta t=0.250$ ($D_{\mathrm{fix}}: 4.37\times 10^{-4}\to 7.42\times 10^{-4}$; velocity: $0.301\to 0.351$) before collapsing at $\Delta t=0.125\ll\alpha$ warns that coarse finite-grid proxies with $\Delta t\gtrsim\alpha$ can falsely mimic HSMI persistence unless cross-checked against $\lambda_{\min}(G_{\cM})$ and two-way refinement.
+\end{enumerate}
+\end{observation}
+
+\begin{table}[htbp]
+\centering
+\caption{Nested two-observer proxy audit (Theorem~\ref{thm:nested-patching} and Numerical Observation~\ref{obs:nested-conv}, Tier~4, $\beta=2.0$): (A)~$45$-digit \code{mpmath}/\code{gmpy2} comparison of \code{PowerLaw\_w\string^-4} vs.\ \code{Exp\_alpha=0.8} on $[-3,3]\supset[0,3]\supset[0.5,3]$ (probe $O(+1.0)\Omega_\beta$); (B)~Nested-Ordering Cholesky+SVD two-way $(\Delta t, T_{\max})$ convergence on \code{PowerLaw\_w\string^-4} across five spacings ($\Delta t=0.5\dots 0.03125$), three windows ($T_{\max}=3,6,12$), and two interior probes $O(1.0), O(1.5)$.}
+\label{tab:nested-45dps}
+\scriptsize
+\setlength{\tabcolsep}{1.0pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrcccccccc@{}}
+\toprule
+\multicolumn{10}{@{}l}{\textbf{(A) 45-Digit \code{gmpy2} Benchmark: \code{PowerLaw\_w\string^-4} vs.\ \code{Exp\_alpha=0.8} ($T_{\max}=3$, Probe $O(+1.0)\Omega_\beta$)}} \\
+\textbf{Model} & $\Delta t$ & $\lambda_{\min}(G_{\cM})$ & $\lambda_{\min}(G_{12})$ & $\langle v,G_{12}v\rangle$ & \textbf{$R_-/R_+$} & $d_{\mathrm{mult}}$ & $D_{\mathrm{fix}}$ & \textbf{Vel.} & $J^2$ \textbf{err} \\
+\midrule
+\code{PowerLaw} & $0.500$ & $4.33{\times}10^{-3}$ & $3.03{\times}10^{-6}$  & $1.25{\times}10^{-2}$ & $1.071/1.429$ & $6.12{\times}10^{-3}$ & $1.10{\times}10^{-4}$ & $0.143$ & $2.0{\times}10^{-43}$ \\
+\code{PowerLaw} & $0.250$ & $3.29{\times}10^{-4}$ & $7.25{\times}10^{-9}$  & $1.08{\times}10^{-2}$ & $0.983/1.696$ & $2.53{\times}10^{-3}$ & $9.60{\times}10^{-5}$ & $0.141$ & $3.3{\times}10^{-42}$ \\
+\code{PowerLaw} & $0.125$ & $2.91{\times}10^{-5}$ & $5.71{\times}10^{-14}$ & $9.90{\times}10^{-3}$ & $0.887/1.809$ & $1.17{\times}10^{-3}$ & $9.66{\times}10^{-5}$ & $0.137$ & $1.1{\times}10^{-40}$ \\
+\code{Exp} & $0.500$ & $2.22{\times}10^{-2}$ & $1.51{\times}10^{-5}$ & $6.52{\times}10^{-2}$ & $1.146/1.414$ & $2.40{\times}10^{-2}$ & $4.37{\times}10^{-4}$ & $0.301$ & $1.5{\times}10^{-43}$ \\
+\code{Exp} & $0.250$ & $1.97{\times}10^{-5}$ & $9.99{\times}10^{-6}$ & $6.34{\times}10^{-2}$ & $1.078/1.611$ & $1.04{\times}10^{-2}$ & $\mathbf{7.42{\times}10^{-4}}$ & $\mathbf{0.351}$ & $2.5{\times}10^{-39}$ \\
+\code{Exp} & $0.125$ & $\mathbf{7.28{\times}10^{-12}}$ & $7.57{\times}10^{-6}$ & $3.93{\times}10^{-2}$ & $0.574^*/1.871$ & $4.50{\times}10^{-4}$ & $4.19{\times}10^{-4}$ & $0.231$ & $4.9{\times}10^{-30}$ \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{(B) Two-Way $(\Delta t, T_{\max})$ Cholesky+SVD Convergence on \code{PowerLaw\_w\string^-4} ($\Delta t=2^{-k}$; Probes $O(1.0), O(1.5)$)}} \\
+$T_{\max}$ & $\Delta t$ ($n_{\cM}$) & $\lambda_{\min}(G_{\cM})$ & $R_-^{(1)}/R_+^{(1)}$ & $d_{\mathrm{mult}}^{(1)}$ & $D_{\mathrm{fix}}^{(1)}$ & $\mathrm{Vel}^{(1)}$ & $R_-^{(1.5)}$ & $d_{\mathrm{mult}}^{(1.5)}$ & $D_{\mathrm{fix}}^{(1.5)}$ \\
+\midrule
+$3$  & $2^{-1}$ ($13$)  & $4.33{\times}10^{-3}$ & $1.071/1.429$ & $6.12{\times}10^{-3}$ & $1.10{\times}10^{-4}$ & $0.143$ & $1.206$ & $1.76{\times}10^{-3}$ & $1.25{\times}10^{-5}$ \\
+$3$  & $2^{-2}$ ($25$)  & $3.29{\times}10^{-4}$ & $0.983/1.696$ & $2.53{\times}10^{-3}$ & $9.60{\times}10^{-5}$ & $0.141$ & $1.162$ & $6.10{\times}10^{-4}$ & $7.27{\times}10^{-6}$ \\
+$3$  & $2^{-3}$ ($49$)  & $2.91{\times}10^{-5}$ & $0.887/1.809$ & $1.17{\times}10^{-3}$ & $9.66{\times}10^{-5}$ & $0.137$ & $1.126$ & $2.39{\times}10^{-4}$ & $5.67{\times}10^{-6}$ \\
+$3$  & $2^{-4}$ ($97$)  & $2.93{\times}10^{-6}$ & $0.779/1.888$ & $6.05{\times}10^{-4}$ & $1.01{\times}10^{-4}$ & $0.135$ & $1.052$ & $1.11{\times}10^{-4}$ & $5.24{\times}10^{-6}$ \\
+$3$  & $2^{-5}$ ($193$) & $3.20{\times}10^{-7}$ & $0.686/1.933$ & $3.48{\times}10^{-4}$ & $1.07{\times}10^{-4}$ & $0.135$ & $0.974$ & $5.84{\times}10^{-5}$ & $5.19{\times}10^{-6}$ \\
+$6$  & $2^{-3}$ ($97$)  & $2.83{\times}10^{-5}$ & $0.889/1.807$ & $1.19{\times}10^{-3}$ & $9.87{\times}10^{-5}$ & $0.137$ & $1.132$ & $2.60{\times}10^{-4}$ & $6.07{\times}10^{-6}$ \\
+$12$ & $2^{-3}$ ($193$) & $2.81{\times}10^{-5}$ & $0.889/1.807$ & $1.19{\times}10^{-3}$ & $9.87{\times}10^{-5}$ & $0.137$ & $1.132$ & $2.60{\times}10^{-4}$ & $6.07{\times}10^{-6}$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\noindent\parbox{\linewidth}{\footnotesize $^*$At $\Delta t=0.125$, \code{Exp}'s $R_-=0.574$ reflects near-singular Gram collapse ($\lambda_{\min}\to 7.28\times 10^{-12}$), not superior HSMI convergence.}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_hsmi_outer_nested_patching.pdf}
+  \caption{Theorems~\ref{thm:hsmi-ac} and~\ref{thm:nested-patching} and Numerical Observation~\ref{obs:nested-conv} (nested proxies on $[-T_{\max},T_{\max}]\supset[0,T_{\max}]\supset[0.5,T_{\max}]$, $\beta=2.0$, probe $O(+1.0)\Omega_\beta$): (a)~two-way $(\Delta t, T_{\max})$ Borchers $R_\mp$ convergence across five spacings $\Delta t=\frac{1}{2}\dots\frac{1}{32}$ ($T_{\max}=3$, plus $T_{\max}=6$ triangle and $T_{\max}=12$ star at $\Delta t=\frac{1}{8}$) contrasted with \code{Exp\_alpha=0.8} (explicitly annotating both the near-singular Gram-collapse artifact at $R_-=0.574$ and the finite-window $T_{\max}=3$ floor) and normalized outer-function check ($\Phi_+(z)=-(z+i)^{-2}$, $\Phi_+(i)=+0.25$, err $7.01\times 10^{-47}$); (b)~scalar isometry proxy $d_{\mathrm{mult}}\to 0$ vs.\ $D_{\mathrm{fix}}$ across five spacings and $T_{\max}=6,12$ (note honest upward drift $9.66\times 10^{-5}\to 1.07\times 10^{-4}$ on \code{PowerLaw} vs.\ non-monotonic transient on \code{Exp}); (c)~compressed cocycle proxy velocity and Gram conditioning $\lambda_{\min}(G_{\cM})$.}
+  \label{fig:fig4}
+\end{figure}
+
+\subsection{Explicit Scope Boundaries Beyond the Planar Gaussian Thermal GNS Sector}
+\label{sec:scope-boundaries}
+
+Our single-platform architecture makes explicit five physical and mathematical walls lying strictly beyond Theorems~\ref{thm:hsmi-ac}--\ref{thm:nested-patching} and Propositions~\ref{prop:non-identifiability}--\ref{prop:num-matkms}:
+\begin{enumerate}
+  \item[\textup{(1)}] \textbf{$1/N$ non-Gaussian interactions and Type~III$_1$/II$_1$ crossed products:} Theorems~\ref{thm:hsmi-ac} and~\ref{thm:nested-patching} act on the planar ($N\to\infty$) generalized-free thermal GNS algebra $\pi_\beta^{\mathrm{GFF}}$; incorporating $1/N$ connected correlators, gravitational crossed products, and edge-mode symmetries requires non-Gaussian Tomita--Takesaki and Connes--Araki relative-entropy machinery~\cite{Connes1973,Takesaki1973,ConnesStormer1978,Araki1976,Araki1977,Petz1986,LongoWitten2023,Witten2022Crossed,CLPW2023,Witten2024BackgroundInd,KudlerFlam2023,KlingerKudlerFlamSatishchandran2026,HerderscheeKudlerFlam2026}.
+  \item[\textup{(2)}] \textbf{Curved-spacetime Fewster--Verch presheaves and stringy horizons:} Lifting nested interval inclusions $\cN_2\subset\cN_1\subset\cM$ to dynamically curved causal-diamond presheaves with operational measurement schemes and non-averaging wormhole/horizon structures remains open~\cite{FewsterVerch2020,FewsterJanssenLoveridgeRejznerWaldron2025,Gesteau2023,GesteauLiu2024,Koot2025,HongLiu2025a,HongLiu2025b,HongLiu2026}.
+  \item[\textup{(3)}] \textbf{Dynamical evaporation $N_{\mathrm{BH}}(t)$ and Takesaki disjoint thermal foliations:} All KMS cones here assume fixed inverse temperature $\beta$ under a fixed time-translation dynamics. For \emph{Type~III factor} (or non-inner factor) KMS states under the \emph{same} time-evolution dynamics at distinct inverse temperatures $\beta_A\neq\beta_B$, Takesaki's disjointness theorem~\cite{Takesaki1970Disjoint,HermanTakesaki1970} yields mutually disjoint GNS representations (whereas finite-dimensional faithful Gibbs states at different temperatures are unitarily equivalent, and an evaporating black hole with time-dependent $T(t)$ is not a stationary KMS state at all~\cite{BerkowitzHanadaMaltz2016a,BerkowitzHanadaMaltz2016b,HanadaWatanabe2023}).
+  \item[\textup{(4)}] \textbf{Boundary time $t$ and non-perturbative BFSS plateau:} Deriving the dual D0-brane supergravity IR power-law plateau directly from microscopic finite-$(\lambda,T)$ BFSS dynamics (complementing lattice Monte Carlo~\cite{CatterallWiseman2010,BerkowitzLattice2016,Bergner2022,AsanoFilevKovacikOConnor2018,KabatLifschytzLowe2001} and collective-field/loop-space formulations~\cite{JevickiSakita1980,deMelloKochJevicki2025a,deMelloKochJevicki2025b,GautamOperator2024}), proving or disproving BMFA via noncommutative convexity/free transport~\cite{HeltonMcCulloughVinnikov2006,GuionnetShlyakhtenko2014,DabrowskiGuionnetShlyakhtenko2021}, and eliminating external boundary time~$t$ remain open.
+  \item[\textup{(5)}] \textbf{Non-local extensions, high-$T$ 3D cones, $SO(2)$-only YM, and higher-rank $D=2,N\ge 3$ gauge singlets:} Theorem~\ref{thm:matkms-gauge}(d) resolves $D=1$ (ambient 3D cone exclusion of $N=2$ Neumann at $\beta=1$ versus high-temperature counterexamples $\beta\le\frac{1}{2}\log 3$ free and $\beta=0.25$ interacting, and intrinsic radial cone structure), $D=2,N=2$ for \emph{local} $\mathfrak{gl}_2(\bbR)$-invariant logarithmic boundary profiles, and $D\ge 3,N=2$ locally on the collinear stratum; temperature-uniform or fixed low-order 3D canonical SDPs excluding high-$T$ Neumann from limited moments, nonlocal pseudo-differential extensions, interacting $SO(2)$-only $D=2$ Yang--Mills mechanics, $D=2,N\ge 3$, and full large-$N$ confined singlet KMS cones remain open.
+\end{enumerate}
+
+% =============================================================================
+\section{Formal-to-Claim Trust Boundaries, Synthesis, and Open Frontiers}
+\label{sec:synthesis}
+% =============================================================================
+
+\subsection{Lean~4.36.0 and Python Trust Boundaries}
+\label{sec:trust-boundaries}
+
+Seventy-one audited public declarations ($40$ theorems $+$ $31$ definitions; $63$ internal private helpers) in \code{OSTQD\_MATRIX\_KMS\_HSMI} compile cleanly under \code{leanprover/lean4:v4.36.0} and Mathlib4 \code{v4.36.0} ($0$ \code{sorry}, $0$ custom axioms, $0$ \code{Replayed} project modules, standard axioms \code{[propext, Classical.choice, Quot.sound]} only). Mathlib4 \code{v4.36.0} currently lacks five infinite-dimensional libraries:
+\begin{enumerate}
+  \item[\textup{(1)}] Murray--von Neumann Type~II/III factor classification;
+  \item[\textup{(2)}] noncommutative $L^1(\cM)$ predual duality and infinite-dimensional Borel spectral instruments;
+  \item[\textup{(3)}] infinite-dimensional Tomita--Takesaki modular theory and gravitational crossed products;
+  \item[\textup{(4)}] unbounded Schr\"odinger and Kato--Rellich self-adjoint perturbation theory; and
+  \item[\textup{(5)}] Fewster--Verch curved-spacetime algebraic QFT presheaf gluing.
+\end{enumerate}
+Rather than introducing hollow axiom stubs, Table~\ref{tab:trust-boundary} records verbatim what each Lean module actually formalizes---including every finite-dimensional model restriction and abstract hypothesis---contrasted directly with the continuum manuscript claims and the deterministic single-threaded Python suite ($37/37$ checks $=31$ independent verifications $+6$ regression checks; $90/90$ coefficient-only exact rational Bernstein$+$degree-$48$ Taylor and $60$-digit \code{Decimal} certified SOS envelopes [conditional Tier~(i)]; exact rational $R_1(1)$, $R_{1,2}(1)$ horizons and $\tau=8$ bracket; $4{,}123$ tier / $4{,}151$ full numeric leaves; runtime $\approx 146\,\mathrm{s}$ single-threaded WSL2). Regarding static code auditing, \code{scripts/audit\_python\_ast.py} rules out literal or constant-folded boolean hardcoding in verdict keys ($0$ violations across $6$ files), which is a narrow software-hygiene check and does \emph{not} by itself prove mathematical or physical soundness.
+
+\begin{table}[htbp]
+\centering
+\caption{Honest formal-to-claim trust boundary contrasting exact formalized Lean~4.36.0 propositions and hypotheses ($71/71$ public declarations) against continuum/physical manuscript claims and deterministic Python audits ($37/37$ checks: $31$ independent $+$ $6$ regression).}
+\label{tab:trust-boundary}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{0.84}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.45cm}>{\raggedright\arraybackslash}p{5.70cm}>{\raggedright\arraybackslash}p{4.45cm}>{\raggedright\arraybackslash}p{3.35cm}@{}}
+\toprule
+\textbf{Lean~4 Module (Decls)} & \textbf{Exact Formalized Lean Proposition \& Hypotheses} & \textbf{Continuum / Physical Manuscript Scope Not Formalized in Lean} & \textbf{Python Audit (3-Tier Rigor)} \\
+\midrule
+Mod~1: \code{HSMI\allowbreak Accardi\allowbreak Cecchini} (16: 7d, 9t; 8 priv.) & KMS FDR \& real-subspace isometry; antilinear \code{starRingEnd} $J_1$ frequency \& Gram cores; \textbf{finite-dim no-go theorem} ($\Tr G=0\wedge G\succeq 0\Rightarrow G=0$, \emph{not} a $G\neq 0$ realization); cyclic vs.\ non-cyclic AC contrast in \textbf{complex-linear Hermitian involution} $\mathrm{Mat}_n(\bbC)$ model; unnormalized \code{fixedPointDefect}; nested algebraic telescoping $G_{\cM 2}=Q^\dagger G_{\cM 1}Q+G_{12}\succeq 0$ taking $G_{\cM 1},G_{12}\succeq 0$ as input hypotheses (\code{kOuter} compressed to $\cH_{\cN_1}$; Hansen--Pedersen convexity of $-\log$ for $G_{12}\succeq 0$ proved in prose); normalized $\Phi_+(z)=-(z+i)^{-2}$ ($\Phi_+(i)=1/4>0$). & Infinite-dimensional Type~III$_1$ Tomita--Takesaki, Araki--Zsid\'o unbounded closure $G=\frac{1}{2\pi}\overline{(K_{\cM}-K_{\cN})}$, Lusin--Privalov cyclicity, Krein--Szeg\H{o} Hardy outer factorization on $L^2(\bbR)$, Longo canonical endomorphism on infinite factors, general Hansen--Pedersen operator convexity of $-\log$ (Mathlib4 gaps~1--3). & Tier~4: $45$-dps normalized $\Phi_+$ (err~$7.01\times 10^{-47}$); two-way $(\Delta t,T_{\max})$ Cholesky+SVD; random non-KMS $W\succ 0$ convexity check; \code{Exp} Gram-collapse transient. \\
+\addlinespace[0.8pt]
+Mod~2: \code{Pincer\allowbreak Aliasing} (11: 4d, 7t; 17 priv.) & Finite-atom support measures: $K=1,L=1$ and $K=2,L=2$ collapse; exact $\tau_{\mathrm{crit}}(2)$ \& per-lag floor $\delta(\tau)>0$; complete revival taxonomy ($\frac{25}{16},\frac{25}{9},\frac{8}{3}$ with $z^*$ floor); exact $\tau=\tau_-$ ($\tau=\pi$) \textbf{infimum-$0$ vs.\ non-attainment dichotomy}; Hankel rank saturation ($L\ge r$ complex, $L\ge 2r$ real); \code{general\_K\_small\_tau\_sharpness\_lower\_bound} ($\tau^{2L}/(L+1)$ on $G_\tau^{\mathrm{sym}}$ \textbf{taking uniform Gram lower bound $c>0$ as an input hypothesis}) \& $L=1,r=1$ non-vacuity. & Proving uniform $c>0$ via $2L+1\le 2K-1<2K$ moment control (Thm.~\ref{thm:pincer-uv} proof), general-$K$ runaway-atom collapse, universal aliasing (App.~\ref{app:universal-aliasing}), discrete-data HSMI non-identifiability (Prop.~\ref{prop:non-identifiability}), $K=3\dots 6$ staircase, $40$-slab duals, and exact $\mathbb{Q}$ $R_1, R_{1,2}$ horizons \& $\tau=8$ bracket. & Tier~4: analytic even-lattice roots, exact $\mathbb{Q}$ $R_1(1)$ ($7.0679$, non-att.) \& $R_{1,2}(1)$ ($10.5511$, $4$-node), $40$-slab duals, exact $\mathbb{Q}$ $\tau=8$ bracket $[0.74368732,0.74368781]$ (Tier~(i)), revival duals, windowed Obstruction~IV shares. \\
+\addlinespace[0.8pt]
+Mod~3: \code{BMFA\allowbreak And\allowbreak Perturbative} (11: 7d, 4t; 12 priv.) & Abstract associative-algebra Leibniz $\ad_H$ length-$+2$ recursion; conditional BMFA double-factorial moment bound \& strip-series summability under abstract norm hypothesis; $(0+1)$D $L$-loop conservative support envelope $[-(2L+1)m,(2L+1)m]$; scalar sunset triple convolution $120B=c_\lambda B^3$. & Validity of BMFA for interacting quantum matrix mechanics (unproved); positive-part Jensen Krein-integral divergence \& norm real-analyticity proof in $\pi_\beta^{\mathrm{MF}}$ (Thm.~\ref{thm:bmfa-2pi}); nonperturbative matrix Hilbert space \& $4$-grid 2PI iteration. & Tier~1 ($N=1..64$ static roots, $N=1$ dynamic band-converged $\delta_{13}$, planar $C_{X^3,X^3}$); Tier~4 ($4$-grid $16\mathrm{k}$--$131\mathrm{k}$ 2PI audit vs.\ $\varepsilon_{\mathrm{FFT}}$ heuristic). \\
+\addlinespace[0.8pt]
+Mod~4: \code{DivFree\allowbreak GRAndSOS} (19: 9d, 10t; 21 priv.) & Block Schur-LMI equivalence; arbitrary $m$-node right Gauss--Radau $r_m(x)\le -\log x$ lifted to \textbf{simultaneously diagonalizable} $(A,B)$, plus \textbf{arbitrary non-commuting} $m=1$ $P_{-\log}(A,B)\succeq A-B$; discrete BFSS Level-$1$ closed forms (nonnegative $u_i\ge 0$ for $\operatorname{sech}(a\sqrt{u})$ strict convexity \& all-$T$ $G_E(\beta/2)$; strict positive $u_i,\omega_i>0$ in Lean for $x_2,p_2,R_p(\mu)$, with $u_i=0$ nonnegative analytically; two-atom $\inf p_2=T$); \code{bfss\_mass\_deformed\_relaxation\_mu4\_upper\_bound} (\textbf{$\beta=1$ outer quadratic upper bound \& limit $11{,}664$}); continuous SOS weak duality accepting \textbf{abstract positivity hypotheses} (\code{hCert}). & General $m\ge 2$ non-commuting matrix lift via functional calculus \& congruence (Thm.~\ref{thm:matkms-gauge}(a) proof); continuum Borel-measure lift; matching lower feasible branch of $\mu^4\sup x_2\to 11{,}664$ from exact KMS det.\ (proved in prose); \code{CLARABEL}/\code{QICS} interior-point convergence; all-$s\ge 10$ BMN ray. & Tiers~1--3: \textbf{$90/90$ coeff.-only exact $\mathbb{Q}$ Bernstein$+$deg-$48$ Taylor audit} ($526$ subintervals, depth~$11$, $0/90$ fails) $+$ $60$-digit \code{Decimal} (cond.\ Tier~(i)); $6$-mass $\mu\in[0.5,6]$ \& $9$-temp $G_E(\beta/2)$ \code{QICS} cross-check; exact \code{Fraction} BMN ray. \\
+\addlinespace[0.8pt]
+Mod~5: \code{Gauge\allowbreak And\allowbreak Parastatistics} (14: 4d, 10t; 5 priv.) & Free $1$-MQM open-index KMS mismatch; finite-$T$ supercharge commutator vs.\ anticommutator; Howe Casimir dichotomy; local Weyl threshold $c(d_\perp)\ge 3/4\iff d_\perp=2D-2\ge 4\iff D\ge 3$; $D=2,N=2$ $L_2(\log\Delta_2)=0$, $f_\alpha$, and local $\mathfrak{gl}_2(\bbR)$ exclusion; \code{Nat.Partition} $p(N)$ counts; $\Tr(\gamma^I)=0\implies H_{\mathrm{BFSS}}\succeq 0$; ambient 3D Heisenberg bound $r^2 p^2\ge 9/4$ \& \textbf{implication from stated $\beta=1$ rational input enclosures} to strict $D=1,N=2$ Neumann exclusion across $g_{\mathrm{rad}}\in\{\frac{1}{16},\frac{1}{4},1\}$ (infinite-basis ED enclosure membership sits outside Lean); \code{free\_neumann\_high\_temp\_exceeds\_3d\_heisenberg} (exact free high-$T$ boundary $\beta\le\frac{1}{2}\log 3$). & Unbounded Schr\"odinger/Friedrichs theory \& global $D\ge 3$ domain/origin/infinity control (Mathlib4 gap~4); Kostant/$U(N)$ CAR norm proof ($N\ge 4$); Harish-Chandra--Levasseur--Stafford bridge; higher-order 3D cones at high~$T$, nonlocal/$SO(2)$-only YM/$D=2,N\ge 3$ \& confined large-$N$ cones. & Tier~1 ($300$D Slater ED, $D=1,N=2$ $\beta=1$ $3$-coupling exclusion \& $\beta=0.25$ Neumann counterexample, SymPy $D=2$ geometry); Tier~2 (CAR spectra $N=1..3$ \& $N=4$ $3$-part.\ $\dim 2240$, $4$-mode $U(2)$ ED, CAR CS \code{QICS}); Tier~3 ($\mathrm{Spin}(9)$, Yukawa Gram). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Three-Tier Synthesis and Distance to the Observer-Discrepancy Goal}
+\label{sec:conclusion}
+
+Summarizing across our three epistemic layers:
+\begin{itemize}
+  \item \textbf{Established background (Tier~A):} Thermal KMS, Araki--Sewell EEB, and passivity (Pusz--Woronowicz)~\cite{HaagHugenholtzWinnink1967,ArakiSewell1977,PuszWoronowicz1978,BratteliRobinson1997}; quasifree Tomita--Takesaki, Borchers--Wiesbrock--Araki--Zsid\'o HSMI, Longo canonical endomorphism, Takesaki and Hiai fixed-point characterizations, and continuous-time prediction theory~\cite{ArakiShiraishi1971,Takesaki1972,Longo1984,Borchers1992,Wiesbrock1993,Wiesbrock1997Erratum,ArakiZsido2005,Bingham2021,Hiai2021}; holographic emergent time and operator growth~\cite{FestucciaLiu2006,FestucciaLiu2007,ParkerCaoAvdoshkinScaffidiAltman2019,LeutheusserLiu2023a,LeutheusserLiu2023b,Gesteau2024Ergodic}; matrix-logarithm and thermal matrix bootstraps~\cite{FawziSaundersonParrilo2019,Lin2023D0Bootstrap,FawziFawziScalet2024,ChoGabaiSandorYin2025,Adams2026JHEP}; BFSS trace divergence, D0-brane correlators, and non-gauged positivity~\cite{deWitHoppeNicolai1988,BFSS1997,SekinoYoneya2000,CatterallWiseman2010,HanadaNishimuraSekinoYoneya2010,MaldacenaMilekhin2018}; and classical invariant theory and codimension-$\ge 4$ self-adjointness~\cite{HarishChandra1957,ReedSimon1975II,Procesi1976,Howe1989,LevasseurStafford1995}.
+  \item \textbf{New scoped contributions established here (Tier~B):} Inside a single $(0+1)$D thermal MQM platform, we established (i)~convention dictionaries ($J_1$ sign, Wiesbrock vs.\ sign-of-$t$ HSMI), normalized outer-function check ($\Phi_+(z)=-(z+i)^{-2}$, err~$7.01\times 10^{-47}$), and discrete-vs-continuum cyclic-HSMI diagnostic separation; (ii)~the obstruction and non-identifiability suite separating finite bootstrap data from continuum HSMI (conditional BMFA collapse with norm real-analyticity in $\pi_\beta^{\mathrm{MF}}$, four-grid planar $\phi^4$ 2PI benchmark, sharp $L_{\mathrm{crit}}(K)=K$ with general-$K$ small-$\tau$ sharpness and $2L+1\le 2K-1<2K$ uniform moment control, $K=2,L=1$ revival taxonomy and $\tau=\pi$ non-attainment, universal aliasing, discrete-data HSMI non-identifiability Proposition~\ref{prop:non-identifiability}, and window-decomposed UV dominance); (iii)~constructive finite-time/resolvent bypasses (exact $\mathbb{Q}$ resolvent horizons $7.0679$ non-attained and $10.5511$ $4$-node attained, exact $\mathbb{Q}$ $\tau=8$ bracket $[0.74368732,0.74368781]$, exact all-$N$ CAR Cauchy--Schwarz bound $|\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}|\le(1-1/N)\sqrt{y_2 p_2}$ verified through $N=4$ cutting off $\Delta\to+\infty$ with $w_1<0$, $90/90$ coefficient-only Bernstein$+$Taylor$+$60-digit conditionally Tier~(i) certified continuous SOS two-point SK envelopes, exact planar $16$F BFSS all-order $R_p(\mu)$, all-temperature $G_E(\beta/2)$, two-atom $\inf p_2=T$, exact relaxation limit $\mu^4\sup x_2\to 11{,}664$, all-$s\ge 10$ exact Level-$2$ BMN feasible ray, and finite-$N$ intrinsic-vs-ambient gauge-singlet trichotomy with $\beta=1$ ambient 3D cone exclusion of $D=1,N=2$ Neumann contrasted against free and interacting high-temperature counterexamples); and (iv)~the universal matrix-convexity identity $G_{12}\succeq 0$ for all $W\succ 0$ paired with two-way $(\Delta t,T_{\max})$ convergence and \code{Exp} Gram-collapse audits.
+  \item \textbf{Verification infrastructure (Tier~C; assurance, not physical novelty):} Seventy-one audited Lean~4.36.0 declarations ($40$ theorems $+$ $31$ definitions; $63$ private helpers; $0$ \code{sorry}, $0$ custom axioms) and a deterministic single-threaded four-tier Python suite ($37/37$ checks $=31$ independent $+6$ regression; $90/90$ coefficient-only Bernstein$+$Taylor$+$60-digit certified SOS envelopes; $4{,}123$ tier / $4{,}151$ full numeric leaves) archive reproducible deduction and numerical fidelity under stated hypotheses.
+  \item \textbf{Unresolved scientific frontiers:} These results sharply characterize what finite thermal matrix bootstrap data can certify at fixed temperature~$\beta$ and fixed boundary time~$t$, but do \emph{not} construct an explicit continuum HSMI from interacting BFSS, do \emph{not} derive the dual D0-brane supergravity IR power-law plateau microscopically, do \emph{not} prove or disprove BMFA in interacting quantum BFSS, and do \emph{not} treat dynamical black-hole evaporation $N_{\mathrm{BH}}(t)$ or $1/N$ non-Gaussian Fewster--Verch presheaves.
+\end{itemize}
+
+\appendix
+
+% =============================================================================
+\section{Key Analytical Proofs and Symbol Disambiguation}
+\label{app:derivations}
+% =============================================================================
+
+\subsection{Strict-Interior-Point Universal Aliasing Obstruction (Proof and Boundary Counterexample)}
+\label{app:universal-aliasing}
+
+\begin{proof}[Proof of Theorem~\ref{thm:pincer-uv}(c)]
+Let $\Phi=(\phi_0,\dots,\phi_m)$ be continuous on $[0,\infty)$ with $\phi_0\equiv 1$, and assume $b=\int_0^\infty\Phi(\omega)\,d\mu_{\mathrm{ref}}(\omega)\in\bbR^{m+1}$ lies in the strict interior of $\cC_\Phi=\{\int_0^\infty\Phi\,d\mu:\mu\ge 0\}$ (containing an open ball $B_\varepsilon(b)$). By dominated convergence, compactly supported nonnegative measures are dense in $\cC_\Phi$, yielding $m+2$ compactly supported nonnegative measures $\nu_0,\dots,\nu_{m+1}$ supported inside $[0,\Omega_0]$ whose moment vectors $v_k:=\int\Phi\,d\nu_k\in B_\varepsilon(b)$ span a full-dimensional $(m+1)$-simplex $S=\operatorname{conv}(v_0,\dots,v_{m+1})$ containing $b$ at interior distance $\delta_S:=\operatorname{dist}(b,\partial S)>0$. For any $\tau>0$, push each $\nu_k$ onto the finite even lattice $\Lambda_\tau:=\frac{2\pi}{\tau}\bbZ_{\ge 0}\cap[0,\Omega_0]$ via $\omega\mapsto\frac{2\pi}{\tau}\lfloor\frac{\tau\omega}{2\pi}\rfloor$, displacing points by at most $2\pi/\tau$. By uniform continuity of $\Phi$ on $[0,\Omega_0]$, $\max_k\norm{\int\Phi\,d\nu_k^{(\tau)}-v_k}\to 0$ as $\tau\to\infty$. Choosing $\tau_0(\Phi,b)<\infty$ so that this error is strictly less than $\delta_S$ for all $\tau\ge\tau_0(\Phi,b)$, Brouwer's degree / simplex-perturbation lemma keeps $b\in\operatorname{conv}\{\int\Phi\,d\nu_k^{(\tau)}\}$, yielding a convex combination $\mu_\tau$ supported on $\Lambda_\tau$ matching $b$ identically. Because $e^{-i\omega\tau}=1$ on $\Lambda_\tau$, $a_1=1$ gives $\sigma_1^2(\tau;\mu_\tau)=0$ (hence $\inf_\mu\sigma_L^2(\tau)=0$ for all $L\ge 1$).
+\end{proof}
+
+\noindent\textbf{Boundary-measure counterexample:} The strict-interior hypothesis is sharp: if $\mu_{\mathrm{ref}}=\delta_{\omega_0}$ ($\omega_0>0$) lies on $\partial\cC_\Phi$ for $\Phi=(1,\omega^2,\omega^4)$ ($\kappa=1$), $(M_0,M_2,M_4)$ uniquely pins $\mu=\delta_{\omega_0}$, so $\sigma_1^2(\tau)=\sin^2(\omega_0\tau)>0$ for every $\tau\notin\frac{\pi}{\omega_0}\bbZ$.
+
+\subsection{Marinari--Parisi Level-2 Blocks, \texorpdfstring{$D=2, N=2$ $SU(2)$}{D=2, N=2 SU(2)} Geometry, and Yukawa Gram Trace Bridge}
+\label{app:d2-yukawa}
+
+\paragraph{Planar and $N=1$ Marinari--Parisi Level-$2$ block structure.}
+For $H_{\mathrm{MP}}$ in~\eqref{eq:def-mp} ($m=g=1$) with $y_{2k}=\langle\frac{1}{N}\Tr Y^{2k}\rangle$, $w_1=\langle\frac{1}{N}\Tr(YFf)\rangle$, $w_{30}=\langle\frac{1}{N}\Tr(Y^3Ff)\rangle$, and $w_{21}=\langle\frac{1}{N}\Tr(YFY^2f)\rangle$, exact virial and energy relations give $p_2=2y_4-\frac{1}{2}y_2+2w_1\ge 0$ and $H/N^2=\frac{3}{2}y_4-\frac{1}{2}y_2+3w_1+\frac{1}{32}\ge 0$. In the planar ($N\to\infty$) non-factorized closure with auxiliary $y_2^{\mathrm{sq}}$ constrained by $y_2^2\le y_2^{\mathrm{sq}}\le (y_{2,\mathrm{lo}}+y_{2,\mathrm{hi}})y_2 - y_{2,\mathrm{lo}}y_{2,\mathrm{hi}}$ and shared exact $O(1)$ auxiliary $\Delta:=\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}=\frac{i}{4N}\langle\Tr([Y,P]G_F)\rangle$ from~\eqref{eq:mp-delta-gauge} (entering unconditionally via the CAR Cauchy--Schwarz Schur LMI $\begin{psmallmatrix}y_2&\Delta\\\Delta&p_2\end{psmallmatrix}\succeq 0$ from~\eqref{eq:car-cs-bound}, as well as unconstrained $\Delta\in\bbR$ and conditional $\Delta\le 0$ comparisons), the realified bosonic $3\times 3$ KMS block on $\{Y,P,Y^3\}$, the $C$-even fermionic $2\times 2$ KMS block on $\{f,u_+=(Yf+fY)/\sqrt{2}\}$ (paired with scalar $C$-odd constraint $\frac{1}{4}+\Delta-w_{30}+w_{21}\ge 0$), and the block-orthogonal $4\times 4$ ($C$-even) $+$ $2\times 2$ ($C$-odd) fermionic Gram matrices read explicitly
+\begin{equation}
+\begin{aligned}
+  A_b &= \begin{pmatrix} y_2 & -\frac{1}{2} & y_4 \\ -\frac{1}{2} & p_2 & -y_2 \\ y_4 & -y_2 & y_6 \end{pmatrix}, \qquad
+  C_b = \begin{pmatrix} \frac{1}{2} & -p_2 & y_2 \\ -p_2 & 2y_2-\frac{1}{4} & c_{PY^3} \\ y_2 & c_{PY^3} & y_4+\frac{3}{2}y_2^{\mathrm{sq}} \end{pmatrix}, \\[4pt]
+  A_f &= \begin{pmatrix} \frac{1}{2} & \sqrt{2}\,w_1 \\ \sqrt{2}\,w_1 & \frac{1}{2}y_2 \end{pmatrix}, \qquad
+  C_f = \begin{pmatrix} -2w_1 & -\frac{y_2}{\sqrt{2}} \\ -\frac{y_2}{\sqrt{2}} & \frac{1}{4}+\Delta-w_{30}-3w_{21} \end{pmatrix}, \\[4pt]
+  G_4 &= \begin{pmatrix} \frac{1}{2} & \sqrt{2}\,w_1 & \frac{y_2}{\sqrt{2}} & 0 \\ \sqrt{2}\,w_1 & \frac{1}{2}y_2 & w_{30}+w_{21} & \sqrt{2}\,w_{21} \\ \frac{y_2}{\sqrt{2}} & w_{30}+w_{21} & \frac{y_4+y_2^{\mathrm{sq}}}{2} & 0 \\ 0 & \sqrt{2}\,w_{21} & 0 & \frac{y_2^{\mathrm{sq}}}{2} \end{pmatrix}, \qquad
+  G_2 = \begin{pmatrix} \frac{1}{2}y_2 & w_{30}-w_{21} \\ w_{30}-w_{21} & \frac{y_4-y_2^{\mathrm{sq}}}{2} \end{pmatrix},
+\end{aligned}
+\label{eq:mp-level2-blocks}
+\end{equation}
+where $B_b$ flips the signs of $(1,2)$ and $(2,3)$ of $A_b$, $B_f[1,2]=-A_f[1,2]=-\sqrt{2}\,w_1$, and $c_{PY^3}=-(2y_6-\frac{1}{2}y_4+2w_{30})$. Tier~2 verifies $C^{\mathrm{ferm}}_{u_\pm,u_\pm}$ and $4\times 4$--$2\times 2$ cross-Gram vanishing to $\le 5.56\times 10^{-17}$ on non-traceless $2\times 2$ matrices with $w_{30}\neq w_{21}$, verifies $C^{\mathrm{kin}}_{u_\pm,u_\pm}$ in $2$-mode Fock ED to $\le 2.23\times 10^{-16}$ (harmonic rel.\ err.\ $3.21\times 10^{-6}$; double-well $\Delta_{1\text{-pair}}=-4.398\times 10^{-3}<0$) and in full $4$-mode $U(2)$ Fock ED ($\dim=1{,}296$, $n_b=3$/mode) to $\le 1.12\times 10^{-16}$ (with a $9.3\%$ $n_b=3$ bosonic Fock truncation offset relative to the $O(\lambda_Y^2)$ 3-pair analytic formula), and verifies the exact Kostant operator spectrum $\Spec(\mathbf{G}_F)\subset[-(1-1/N),2-2/N]$ for $N=1,2,3$ to $\le 1.10\times 10^{-14}$ and independently on the $N=4$ $3$-particle subspace ($\dim=2{,}240$, Fock dim~$560$, $\mathrm{nnz}=10{,}640$, exact endpoints $-0.75$ and $+1.50$ to $2.22\times 10^{-16}$, Casimir formula err~$0.0$).
+
+\paragraph{$D=2, N=2$ $SU(2)$ invariant geometry and algebraic Howe $\mathfrak{gl}_2(\bbR)$ classification.}
+Writing $X_I=\frac{1}{\sqrt{2}}\vec x_I\cdot\vec\sigma$ ($\vec x_1,\vec x_2\in\bbR^3$) with $SO(3)$ invariants $u=\vec x_1^2$, $v=\vec x_2^2$, $w=\vec x_1\cdot\vec x_2$, and $\Delta_2=uv-w^2\ge 0$, the induced inverse metric $A=\begin{psmallmatrix}4u&0&2w\\0&4v&2w\\2w&2w&u+v\end{psmallmatrix}$ satisfies $\det A = 16(u+v)\Delta_2$, $R_g=\frac{6}{u+v}$, $V_{\mathrm{pot}}=-\frac{u^2-uv+v^2+3w^2}{8(u+v)\Delta_2}$, and $L_2(\log\Delta_2)=0$, where $L_2=\sum_{i,j}\partial_i(A_{ij}\partial_j)$, $D_u=-(2u\partial_u+2v\partial_v+2w\partial_w+3)$, and $R_{12}=2w(\partial_u-\partial_v)+(v-u)\partial_w$. In hyperspherical coordinates $u=\frac{R^2}{2}(1+\rho\cos\theta)$, $v=\frac{R^2}{2}(1-\rho\cos\theta)$, $w=\frac{R^2}{2}\rho\sin\theta$, $A_{(R,\rho,\theta)}=\operatorname{diag}\bigl(1,\frac{4(1-\rho^2)}{R^2},\frac{4}{R^2\rho^2}\bigr)$. The scale- and $SO(2)$-invariant local logarithmic boundary profile $f_\alpha=\log(\Delta_2/(u+v)^2)+\alpha=\log\frac{1-\rho^2}{4}+\alpha$ obeys $D_u(f_\alpha)+3f_\alpha=0$, $R_{12}(f_\alpha)=0$, and $L_2(f_\alpha)=-16/(u+v)\neq 0$ (hence $f_\alpha\notin\ker L_2^*$; it specifies a local Green-form boundary ratio $B/A=\alpha-2\log(u+v)$ on $\partial\cC\setminus\{0\}$). In the $m=0$ angular sector, expanding the regular Legendre solution ${}_2F_1(\frac{1}{4},\frac{3}{4};1;\rho^2)$ near $\rho\to 1^-$ gives constant-to-log ratio $2\psi(1)-\psi(\frac{1}{4})-\psi(\frac{3}{4})=6\log 2$, fixing the radial limit-point threshold at $R=0$ to $\tilde\beta:=\alpha-\log 4\le -6\log 2$ (i.e.\ $\alpha\le -4\log 2$). On the Procesi cone, the algebraic Howe flavor generators $H_{\mathrm{fl}}=2u\partial_u-2v\partial_v$ and $S_{\mathrm{fl}}=2w(\partial_u+\partial_v)+(u+v)\partial_w$ (an algebraic symmetry of the Howe dual pair / cone, not of the ambient $\bbR^6$ Laplacian or interacting YM potential) annihilate $\log\Delta_2$, break invariance of $f_\alpha$ via $H_{\mathrm{fl}}(f_\alpha)=-4(u-v)/(u+v)$ and $S_{\mathrm{fl}}(f_\alpha)=-8w/(u+v)$, and act transitively on $\partial\cC\setminus\{0\}$ via $M\mapsto gMg^T$ ($g\in SL(2,\bbR)$), forcing any $SL(2,\bbR)$-invariant local boundary parameter to be constant $\alpha\in\bbR$, which $D_u$ then shifts via~\eqref{eq:d2-shift-exclusion}.
+
+\paragraph{Non-gauged $H_{\mathrm{BFSS}}, H_{\mathrm{BMN}}\succeq 0$ and $SU(N)$-to-$U(N)$ Yukawa Gram trace bridge.}
+Tracing $\{Q_\alpha,Q_\beta\}=2\delta_{\alpha\beta}H_{\mathrm{BFSS}} + 2\gamma^I_{\alpha\beta}N\Tr(X_I G_{\mathrm{Gauss}})$ over $\alpha=1,\dots,16$ cancels $G_{\mathrm{Gauss}}$ via $\Tr_{16}(\gamma^I)=0$, giving $H_{\mathrm{BFSS}}=\frac{1}{16}\sum_\alpha Q_\alpha^2\succeq 0$; identically, $\Tr_{16}(\gamma^{I_1\cdots I_k})=0$ ($1\le k\le 8$) gives $H_{\mathrm{BMN}}=\frac{1}{16}\sum_\alpha(Q_\alpha^{\mathrm{BMN}})^2\succeq 0$ with fermion mass sign $-\frac{iN\mu}{8}\Tr(\Psi^T\gamma^{123}\Psi)$. For the skew-Hermitian Yukawa Gram operator $O_\alpha:=\sum_{I,\beta}\gamma^I_{\alpha\beta}[X_I,\Psi_\beta]$, note the exact one-line trace bridge
+\begin{equation}
+  \bigl[X_I,\; (\Tr\Psi_\beta)\1_N\bigr] \;=\; 0 \quad\Longrightarrow\quad \bigl[X_I,\, \Psi_\beta^{\mathrm{traceless}}\bigr] \;=\; \bigl[X_I,\, \Psi_\beta^{U(N)}\bigr],
+  \label{eq:sun-un-bridge}
+\end{equation}
+so the commutator $[X_I,\Psi_\beta]$ is strictly identical under the $SU(N)$ traceless CAR of Definition~\ref{def:mqm-family}(3) and the $U(N)$ CAR used in Tier~3 numerical checks. Expanding $\sum_\alpha\gamma^I_{\alpha\beta}\gamma^J_{\alpha\gamma}=\delta^{IJ}\delta_{\beta\gamma}+\gamma^{IJ}_{\beta\gamma}$ cancels every $I\neq J$ pair under the swap $(I,\beta)\leftrightarrow(J,\gamma)$ (since $\gamma^{JI}_{\gamma\beta}=\gamma^{IJ}_{\beta\gamma}$ is invariant under the double sign flip, while $\gamma^{IJ}_{\beta\beta}=0$ restricts to $\beta\neq\gamma$ where entrywise $[X_{I,ab},X_{J,cd}]=0$ and CAR anticommutation $\{\Psi_{\beta,ab},\Psi_{\gamma,cd}\}=0$ give $\Tr([X_J,\Psi_\gamma][X_I,\Psi_\beta])=-\Tr([X_I,\Psi_\beta][X_J,\Psi_\gamma])$), leaving $\frac{1}{16N}\sum_\alpha\Tr(O_\alpha^\dagger O_\alpha)=\sum_{I=1}^9\bigl(\frac{1}{N}\Tr X_I^2-(\frac{1}{N}\Tr X_I)^2\bigr)$ (verified on $N=2,3$ matrices and non-commuting $N=2$ two-spinor checks to $\le 4.45\times 10^{-16}$ in Tier~3).
+
+\subsection{Symbol Disambiguation and Model-Input Provenance}
+\label{app:symbols}
+
+Table~\ref{tab:symbols} disambiguates all notation and provenance across Sections~\ref{sec:definitions}--\ref{sec:synthesis}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Symbol disambiguation and provenance across the manuscript.}
+\label{tab:symbols}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\renewcommand{\arraystretch}{0.91}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.05cm}>{\raggedright\arraybackslash}p{6.20cm}>{\raggedright\arraybackslash}p{6.90cm}@{}}
+\toprule
+\textbf{Symbol / Group} & \textbf{Definition / Role} & \textbf{Provenance (First-Principles vs.\ Benchmark)} \\
+\midrule
+$\pi_\beta^{\mathrm{GFF}}$, $\pi_\beta^{\mathrm{MF}}$, $d\sigma_W$, $d\nu$ & Planar GFF vs.\ master-field GNS reps.; Borel spectral \& odd-KMS measures & Single-platform definitions (Table~\ref{tab:model-norm}, Def.~\ref{def:gns-hsmi}, Lemma~\ref{lem:kms-fdr-isometry}). \\
+$\Delta_1$, $J_1$, $\Phi_+(z)$, $\gamma$, $D_{\mathrm{mult}}$, $d_{\mathrm{mult}}$, $D_{\mathrm{fix}}$ & One-particle modular ops., normalized UHP outer $\Phi_+(i)>0$, Longo endomorphism, defects & First-principles GNS Tomita--Takesaki (Thm.~\ref{thm:hsmi-ac}); $45$-dps check $\Phi_+(z)=-(z+i)^{-2}$ (Rem.~\ref{rem:outer-45dps}). \\
+$\ad_H$, $c_0$, $B$, $M_{2n}$, $m_{\mathrm{eff}}$, $\varepsilon_{\mathrm{FFT}}$ & Commutator derivation, $\ell^1$ step weight, BMFA bound, dynamic moments, 2PI peak, FFT floor & Conditional BMFA (Thm.~\ref{thm:bmfa-2pi}); $N=1..64$ static roots, $N=1$ dynamic control, $4$-grid 2PI (Obs.~\ref{prop:2pi-ir}). \\
+$K$, $L$, $L_{\mathrm{crit}}$, $\tau_{\mathrm{crit}}$, $\tau_0$, $\kappa$, $\sigma_\infty^2$, $\sigma_L^2$ & Moment order, predictor length, sample barrier $K$, first/eventual horizons, continuum vs.\ discrete error & Spectral moment geometry (Thm.~\ref{thm:pincer-uv}, Prop.~\ref{prop:non-identifiability}); Laplace $p_{\mathrm{ref}}$, exact $\mathbb{Q}$ $\tau=8$, $\nu\in\{\frac{7}{5},2\}$. \\
+$A$, $B$, $C$, $P_{-\log}$, $S_{\mathrm{BS}}$, $S_{\mathrm{U}}$, $\mathrm{GR}_m$ & KMS blocks, operator perspective, Belavkin--Staszewski vs.\ Umegaki entropy, Gauss--Radau LMI & Finite-$\beta$ matrix KMS cone (Def.~\ref{def:matkms-sk}, Thm.~\ref{thm:matkms-gauge}(a)); \code{CLARABEL} \& \code{QICS OpPerspecEpi}. \\
+$y_2$, $w_1$, $\Delta$, $\mathbf{G}_F$, $C$, $-G^R$, $W_{\Delta t}$ & Marinari--Parisi moments, $\Delta:=\Delta C^{\mathrm{kin}}_{\mathrm{gauge}}$, fermionic color matrix, SK two-point kernels & $\mathcal{N}=2$ Marinari--Parisi (Thm.~\ref{thm:matkms-gauge}(b), Prop.~\ref{prop:num-matkms}); CAR CS bound; $90/90$ certified SOS. \\
+$\omega_*$, $x_2$, $p_2$, $c_X$, $R_p(\mu)$, $G_E(\frac{\beta}{2})$ & BFSS root, coord./mom./commutator moments, all-order resolvents, exact midpoint & $16$F BFSS/BMN sum-rule feasible set (Thm.~\ref{thm:matkms-gauge}(c)); $9$ temps, $6$ masses ($\mu^4\sup x_2\to 11{,}664$), BMN ray. \\
+$g_{\mathrm{rad}}$, $C_2(D,d)$, $d_\perp$, $\Delta_2$, $f_\alpha$, $\mathfrak{gl}_2(\bbR)$ & Radial coupling $g_{\mathrm{mat}}/4$, Howe Casimir, codim $2D-2$, Procesi det, local profile, Howe flavor algebra & Finite-$N$ intrinsic-vs-ambient cones (Thm.~\ref{thm:matkms-gauge}(d)); ambient 3D cone $\langle r^2\rangle\langle p^2\rangle\ge\frac{9}{4}$ ($\beta=1$ vs.\ high-$T$); $D=2,N=2$; $D\ge 3$. \\
+$G_{\cM 1}$, $G_{\cM 2}$, $G_{12}$, $Q$, $u(s)$ & Compressed modular difference proxies, subspace isometries, cocycle proxy & Universal matrix-convexity identity for $W\succ 0$ (Thm.~\ref{thm:nested-patching}) \& two-way $(\Delta t,T_{\max})$ audit (Obs.~\ref{obs:nested-conv}). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+% =============================================================================
+\section{Complete Index of Machine-Checked Lean~4.36.0 Declarations (71/71) and Reproducibility Artifacts}
+\label{app:lean-index}
+% =============================================================================
+
+All $71$ audited public declarations ($40$ theorems $+$ $31$ definitions; $63$ purely internal \code{private} helpers) in \code{lean4/\allowbreak OSTQD\_\allowbreak MATRIX\_\allowbreak KMS\_\allowbreak HSMI} compile cleanly via a genuine clean build (\code{Built} across all $5$ modules and the aggregator, $0$ \code{Replayed} project modules, $7{,}244$ jobs total) under \code{leanprover/lean4:v4.36.0} with Mathlib4 \code{v4.36.0} (\code{fc4f59e577feb1a4\allowbreak 956671bc04ac18aa\allowbreak af8cd842}), $0$ errors, $0$ code/linter warnings, $0$ forbidden tokens, and standard axioms \code{[propext, Classical.choice, Quot.sound]} verified exhaustively by \code{AxiomCheck.lean} (exact $71/71$ bijection, with \code{adOp} and \code{adIter} depending on zero axioms; archived in the $131$-line \code{lean4/\allowbreak VERIFICATION\_\allowbreak LOG.txt}, $12{,}406$ bytes, SHA-256 \code{b374135532067935\allowbreak a3b409eaadd20576\allowbreak b96518f41a908683\allowbreak b5aff2c290ada94d}):
+
+{\raggedright\small
+\begin{enumerate}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0pt}
+  \item \textbf{\code{Module1\_HSMIAccardiCecchini.lean} (16 public declarations: 7 defs, 9 theorems; 8 private helpers; Lemma~\ref{lem:kms-fdr-isometry}, Theorems~\ref{thm:hsmi-ac},~\ref{thm:nested-patching}):}
+  \code{kmsSymWeight}, \code{kmsAntiWeight}, \code{weightedInner}, \code{gramInner}, \code{acMap}, \code{acMultDefect}, \code{fixedPointDefect}; \code{kms\_weight\_fdr\_and\_hyperbolic\_identities}, \code{kms\_real\_subspace\_isometry\_and\_symplectic}, \code{kms\_one\_particle\_frequency\_tomita\_takesaki}, \code{gram\_one\_particle\_tomita\_takesaki\_core}, \code{minus\_hsmi\_sign\_and\_borchers\_structure}, \code{modified\_accardi\_cecchini\_cyclic\_vanishing\_and\_noncyclic\_contrast}, \code{fixed\_point\_defect\_criterion\_and\_takesaki\_witness}, \code{nested\_two\_observer\_generator\_compatibility}, \code{outer\_function\_normalized\_phase\_at\_i}.
+  \item \textbf{\code{Module2\_PincerAliasing.lean} (11 public declarations: 4 defs, 7 theorems; 17 private helpers; Theorem~\ref{thm:pincer-uv}):}
+  \code{evenMoment}, \code{predErrorSq}, \code{aliasingHorizonK2}, \code{hankelMatrix}; \code{k1\_l1\_universal\_collapse}, \code{k2\_l2\_conjugate\_aliasing\_universal\_collapse}, \code{k2\_l1\_exact\_horizon\_positive\_below}, \code{k2\_l1\_revival\_taxonomy\_complete}, \code{k2\_l1\_odd\_lattice\_boundary\_inf\_zero\_no\_finite\_attainment}, \code{unaliased\_hankel\_rank\_saturation}, \code{general\_K\_small\_tau\_sharpness\_lower\_bound}.
+  \item \textbf{\code{Module3\_BMFAAndPerturbative.lean} (11 public declarations: 7 defs, 4 theorems; 12 private helpers; Lemma~\ref{lem:pert-2pi-uv}, Theorem~\ref{thm:bmfa-2pi}):}
+  \code{adOp}, \code{adIter}, \code{oddDoubleFact}, \code{IsBoundedWordSum}, \code{IsWordCountSum}, \code{SupportIn}, \code{tripleConvAt}; \code{quantum\_adH\_word\_length\_and\_term\_count\_recursion}, \code{bmfa\_double\_factorial\_moment\_upper\_bound}, \code{zero\_plus\_one\_d\_L\_loop\_support\_bound}, \code{sunset\_2pi\_uv\_pole\_coefficient\_identity}.
+  \item \textbf{\code{Module4\_DivFreeGRAndSOS.lean} (19 public declarations: 9 defs, 10 theorems; 21 private helpers; Theorem~\ref{thm:matkms-gauge}(a)--(c)):}
+  \code{divFreeKernel}, \code{rightGaussRadau}, \code{thermalCoordWeight}, \code{thermalMomWeight}, \code{monoVec}, \code{polyQuadForm}, \code{markovLukacsEven}, \code{markovLukacsOdd}, \code{stieltjesTail}; \code{division\_free\_kernel\_scalar\_and\_schur}, \code{division\_free\_block\_matrix\_schur\_positivity}, \code{right\_gauss\_radau\_outer\_relaxation\_soundness}, \code{right\_gauss\_radau\_low\_order\_instances}, \code{bfss\_16f\_level1\_exact\_closed\_form}, \code{bfss\_16f\_level1\_all\_order\_resolvent\_bound}, \code{sech\_sqrt\_strict\_convex\_and\_bfss\_midpoint\_bound}, \code{bfss\_mass\_deformed\_relaxation\_mu4\_upper\_bound}, \code{bfss\_two\_atom\_sum\_rule\_inf\_p2}, \code{tanh\_eliminated\_continuous\_sos\_weak\_duality}.
+  \item \textbf{\code{Module5\_GaugeAndParastatistics.lean} (14 public declarations: 4 defs, 10 theorems; 5 private helpers; Theorem~\ref{thm:matkms-gauge}(b)--(d)):}
+  \code{freeOscThermalX2}, \code{howeSpCasimir}, \code{radialCentrifugal}, \code{gramDet2}; \code{free\_1mqm\_open\_index\_kms\_mismatch}, \code{finite\_T\_supercharge\_comm\_vs\_anticomm}, \code{howe\_sp2d\_casimir\_dichotomy}, \code{weyl\_limit\_point\_collinear\_codimension}, \code{d2\_n2\_algebraic\_shift\_exclusion\_vs\_d1\_neumann}, \code{d2\_n2\_gl2\_howe\_exclusion\_and\_du\_counterexample}, \code{d1\_partition\_sector\_multiplicity}, \code{clifford\_trace\_zero\_and\_bfss\_gauss\_cancellation}, \code{ambient\_3d\_heisenberg\_uncertainty\_excludes\_neumann}, \code{free\_neumann\_high\_temp\_exceeds\_3d\_heisenberg}.
+\end{enumerate}
+}
+
+{\raggedright
+\noindent\textbf{Reproducibility artifacts:} Running \code{PYTHONDONT\allowbreak WRITEBYTECODE=1} \code{/usr/bin/python3 -B -W error} \code{python/\allowbreak run\_all\_paper10.py} under strict single-thread pinning (\code{OMP\_NUM\_THREADS=1}, \code{OPENBLAS\_NUM\_THREADS=1}, \code{MKL\_NUM\_THREADS=1}, \code{NUMEXPR\_NUM\_THREADS=1}, \code{PYTHON\allowbreak HASHSEED=0}; Ubuntu-24.04 Python~3.12.3, single-threaded runtime $\approx 146\,\mathrm{s}$, direct and transitive dependencies pinned in \code{scripts/\allowbreak requirements-lock.txt}) executes all four deterministic tiers (\code{tier1\_1mqm\_gauge.py}, \code{tier2\_marinari\_parisi.py}, \code{tier3\_bfss\_bmn.py}, \code{tier4\_hsmi\_pincer\_2pi.py}), passes $37/37$ checks ($31$ independent verifications $+$ $6$ regression checks; $0$ literal/constant-folded boolean violations in \code{scripts/\allowbreak audit\_python\_ast.py}), certifies all $90/90$ continuous SOS certificates directly from serialized coefficients via exact rational Bernstein$+$degree-$48$ Taylor bounds ($526$ subintervals, max depth~$11$, $0/90$ failures) and synchronized $60$-digit \code{Decimal}, and writes a zero-timestamp pure-LF UTF-8 JSON artifact to \code{python/\allowbreak paper10\_\allowbreak results.json} ($242{,}608$ bytes, $6{,}708$ lines, $4{,}123$ tier / $4{,}151$ full-payload numeric leaves, two-run bit-identical raw file SHA-256 \code{beedadbdc47c173a\allowbreak 9327e2ebbac53def\allowbreak c6ddd4d99fcaaeb8\allowbreak 33d83db685e53591} and canonical payload SHA-256 \code{cab3391c443f391a\allowbreak 604d780bb7925be7\allowbreak 40d36484804374a0\allowbreak bd47fd39302eb779}). Running \code{SOURCE\_DATE\_EPOCH=0} \code{PYTHONDONT\allowbreak WRITEBYTECODE=1} \code{/usr/bin/python3 -B -W error} \code{scripts/\allowbreak generate\_figures.py} reproduces all four bit-identical vector figures in \code{paper/\allowbreak figures/}, and \code{SOURCE\_DATE\_EPOCH=0 bash scripts/\allowbreak build\_pdf.sh} compiles \code{paper/\allowbreak main.pdf} via deterministic four-pass \code{pdflatex}+\code{bibtex} with zero warnings.\par}
+
+\vspace{6pt}
+\phantomsection
+\section*{Author Contributions and AI Disclosure}\label{sec:ai-disclosure}
+\addcontentsline{toc}{section}{Author Contributions and AI Disclosure}
+
+Following transparent AI disclosure practices in theoretical high-energy physics~\cite{Michel2026}, human and AI roles are explicitly separated:
+\begin{itemize}
+  \item \textbf{Human author (Yohtaro Soga):} Conceived the overarching research program investigating observer-separated quantum dynamics and the Hawking-evaporation observer-discrepancy problem; directed the falsification-first investigation characterizing what finite thermal matrix bootstrap data can certify versus structural obstructions and non-identifiability separating finite data from continuum HSMIs inside a single $(0+1)$D thermal MQM framework; reviewed all theorems, propositions, numerical observations, proofs, counterexamples, scope boundaries, and peer-review revisions; and assumes sole responsibility for the scientific content.
+  \item \textbf{AI research assistant (Google Antigravity / Gemini):} Performed primary literature verification across Tomita--Takesaki/HSMI theory, Longo canonical endomorphisms, Accardi--Cecchini/Hiai fixed-point characterizations, Araki--Sewell EEB and Pusz--Woronowicz passivity, operator growth, matrix-logarithm conic optimization, continuous SOS duality, invariant theory, and D0-brane holography (archived in \code{VERIFICATION.md}); drafted and clean-build kernel-verified all $71$ audited Lean~4.36.0 / Mathlib4 declarations in \code{OSTQD\_\allowbreak MATRIX\_\allowbreak KMS\_\allowbreak HSMI}; implemented and executed the deterministic single-threaded four-tier Python verification and vector figure-generation suite ($37/37$ checks: $31$ independent $+$ $6$ regression; $90/90$ coefficient-only Bernstein$+$Taylor$+$60-digit certified SOS envelopes; $4{,}123$ tier / $4{,}151$ full numeric leaves in \code{python/\allowbreak paper10\_\allowbreak results.json}); and assisted with LaTeX manuscript drafting, compilation, and external peer-review revision auditing.
+\end{itemize}
+All $71$ audited Lean~4.36.0 declarations are archived via genuine clean build in the $131$-line \code{lean4/\allowbreak VERIFICATION\_\allowbreak LOG.txt} (verified strictly on \code{[propext, Classical.choice, Quot.sound]}), all serialized numerical fields and four vector PDF figures are deterministically reproducible from \code{python/\allowbreak run\_\allowbreak all\_\allowbreak paper10.py} and \code{scripts/\allowbreak generate\_\allowbreak figures.py}, and every external citation ($131/131$, alongside $9$ continuity self-preprints; $140/140$ total) was audited against primary DOI/arXiv records (archived in \code{VERIFICATION.md}).
+
+\begingroup
+\footnotesize
+\raggedright
+\let\oldthebibliography\thebibliography
+\renewcommand\thebibliography[1]{\oldthebibliography{#1}\setlength{\itemsep}{1.2pt plus 0.3pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+
+\end{document}
