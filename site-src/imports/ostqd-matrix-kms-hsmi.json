@@ -1,0 +1,348 @@
+{
+  "archive": "paper10_matrix_kms_hsmi_bridge.zip",
+  "archive_sha256": "af3bbfe199ed4b759fc1316895b0e85522a436d1d69c9931cbba498249049c02",
+  "source_prefix": "paper10_matrix_kms_hsmi_bridge/",
+  "destination": "quantum-gravity/matrix-kms-aliasing-hsmi/materials",
+  "files": [
+    {
+      "path": "EXTERNAL_REVIEW_RESPONSE.md",
+      "sha256": "a8e812cda4526bfe9dc606334838450f8cb3a61341c7fcae31042c05a6e451d1"
+    },
+    {
+      "path": "PRIOR_ART.md",
+      "sha256": "e2834579860e3c5f5daceee1f71cd2dfd2744d44ae97f65e4fa95c3220c79328"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "1eb90b6ce95100120ad96d07e0a0786f088370570d92414d1e0ade4ffb532f64"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI.lean",
+      "sha256": "924860e104953098f2265ffadc40cf2ab6b23b6a28921d713334b1c47c9ae023"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean",
+      "sha256": "7546fbed2e5fc44f94dfde802fea4a3ac6802b5588b3a28d4bec83d9953434bd"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/Module1_HSMIAccardiCecchini.lean",
+      "sha256": "d609920d58f26e2d0354aa6c7805a55cd2321f0b80aee9eae1f8ebce0379ab63"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/Module2_PincerAliasing.lean",
+      "sha256": "4615ebc130b164062509e8161a79248cacd9f0533208524c624308f13e7b731e"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/Module3_BMFAAndPerturbative.lean",
+      "sha256": "120e65ccbc50781654d99d92b74c208c0da1180fb7be205b6d0c71459401b0f6"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/Module4_DivFreeGRAndSOS.lean",
+      "sha256": "05ce16152b43a4c73148c4c19a7f8c80e33c40c0409d2982a225e4fdf344df8b"
+    },
+    {
+      "path": "lean4/OSTQD_MATRIX_KMS_HSMI/Module5_GaugeAndParastatistics.lean",
+      "sha256": "5a183aa841668c8833339fba13ea2d78244e94a35111080a95c9139f782f7f6c"
+    },
+    {
+      "path": "lean4/README.md",
+      "sha256": "536c51cc70391e1ee42f7e8ffc45c36001b18417ce463b7d1cb114714ece736d"
+    },
+    {
+      "path": "lean4/VERIFICATION_LOG.txt",
+      "sha256": "b374135532067935a3b409eaadd20576b96518f41a908683b5aff2c290ada94d"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "5e252a913b6e1933e488884eef2702cd423ac71752057553bc1dd5b33e8309d1"
+    },
+    {
+      "path": "lean4/lakefile.toml",
+      "sha256": "6a06be293dca60c29b45ab39e2d224e66d9d25266a193c802e5beb4d894bdc01"
+    },
+    {
+      "path": "lean4/lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "paper/figures/fig1_bmfa_2pi_ir_decoupling.pdf",
+      "sha256": "cd498b818b6d1c326782618241b9d0dca22df74e9188bfbcc16265ad24a00bb8"
+    },
+    {
+      "path": "paper/figures/fig2_pincer_aliasing_uv_bypass.pdf",
+      "sha256": "3710a5a4ccb34cf70a85c8cccdd84470842f9e47d12adfb4e16bdc51c95ed55e"
+    },
+    {
+      "path": "paper/figures/fig3_matkms_susy_bfss_gauge.pdf",
+      "sha256": "a72fe2fe408ab31f2d8e7510c2b1daf401379623d9849e8a746bb91ac36113ee"
+    },
+    {
+      "path": "paper/figures/fig4_hsmi_outer_nested_patching.pdf",
+      "sha256": "8089556315db8e920104eaa7be3dead3cd0de4f5d3edabba94c735e75225448d"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "bfbe42a192c0d17146a715446fb7579cbacddec01b865b2a8b781fa264334759"
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "0bd59fb647d30734005acc0c78866e68e90a018b83c42246be5f298d7bd6ee5e"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "8257ccef5f51c948aa73b68408ad1507e058ae1fd094d289a4cea77bd492b7c6"
+    },
+    {
+      "path": "python/kms_common.py",
+      "sha256": "aeb779ef89bbdae14747f046220ce7217d06ee58c7b437a77bd2a98fd89071d1"
+    },
+    {
+      "path": "python/paper10_results.json",
+      "sha256": "beedadbdc47c173a9327e2ebbac53defc6ddd4d99fcaaeb833d83db685e53591"
+    },
+    {
+      "path": "python/run_all_paper10.py",
+      "sha256": "b242067d220fc7b9a7f2b381c8bd8e05b616a482984ba84c31a66cb87635d005"
+    },
+    {
+      "path": "python/tier1_1mqm_gauge.py",
+      "sha256": "02d788f63a39d9a0721ef209796f84d36fe7e77339e648128627b9bc4a88c0f2"
+    },
+    {
+      "path": "python/tier2_marinari_parisi.py",
+      "sha256": "fb5b3a97757cebb2ba9e416250adb764d86d29708f1836c60efe3d2ea3edc29e"
+    },
+    {
+      "path": "python/tier3_bfss_bmn.py",
+      "sha256": "02f0c02362dd525819f40006a4bff2da0bb7047461e2106a8218811a9aeda2a0"
+    },
+    {
+      "path": "python/tier4_hsmi_pincer_2pi.py",
+      "sha256": "61da687d0ad4e9ae26a10c8c5e382e6c7df0b85772dda1e617bd98f05389f299"
+    },
+    {
+      "path": "scripts/audit_python_ast.py",
+      "sha256": "1eaf67c469cdf4da93e430890e048282ec52b5f62586e6d7688c9229016b8f46"
+    },
+    {
+      "path": "scripts/build_pdf.sh",
+      "sha256": "190b857fde20943868ce29d6ce527f9dc7641f4a2dcc73c5daed167434aa8c82"
+    },
+    {
+      "path": "scripts/generate_figures.py",
+      "sha256": "59ed8064916cad543063fc106b05a51269a58b9d94f5534ebed31d00177d4a62"
+    },
+    {
+      "path": "scripts/requirements-lock.txt",
+      "sha256": "1dbb51e6b8d501bd0ec2e102576fc92b6ce45c946cd7efb8a53fc73087a8e872"
+    }
+  ],
+  "exclude": [
+    "EXTERNAL_REVIEW_RESPONSE.md"
+  ],
+  "editorial_replacements": [
+    {
+      "path": "VERIFICATION.md",
+      "published_sha256": "96969784c0f88bac396f84e86c6fb1a7a3159fdcdd190e21e2ccddda910ce5c5",
+      "replacements": [
+        {
+          "old": "the full v6 final accepted camera-ready checksum manifest (including `PRIOR_ART.md` and `EXTERNAL_REVIEW_RESPONSE.md`; external referee unconditional **Accept** received on v5, with only three camera-ready proofreading refinements applied in `paper/main.tex` L448, L490, L583 and all `29` other publication files—`python/*`, `lean4/*`, `scripts/*`, `paper/figures/fig1..4.pdf`, `paper/references.bib`, and `PRIOR_ART.md`—preserved 100% bit-identical to accepted v5)",
+          "new": "the checksum manifest for the scientific materials",
+          "count": 1
+        },
+        {
+          "old": "`fig2..4.pdf` 100% bit-identical to v3–v4, with Figure 1(b)'s legend",
+          "new": "Figure 1(b)'s legend",
+          "count": 1
+        },
+        {
+          "old": "  - `EXTERNAL_REVIEW_RESPONSE.md`: `5,794` B, `32` lines, SHA-256 `a8e812cda4526bfe9dc606334838450f8cb3a61341c7fcae31042c05a6e451d1`\n",
+          "new": "",
+          "count": 1
+        },
+        {
+          "old": "`PRIOR_ART.md`, `EXTERNAL_REVIEW_RESPONSE.md`, `VERIFICATION.md`",
+          "new": "`PRIOR_ART.md`, `VERIFICATION.md`",
+          "count": 1
+        },
+        {
+          "old": "**Primary-Verified Audited Entries (`57` entries, including `2` newly added v3 entries, `8` v2 entries, and `5` v2 metadata/DOI fixes)**",
+          "new": "**Primary-Verified Audited Entries (`57` entries)**",
+          "count": 1
+        },
+        {
+          "old": "*v3 Newly Added Primary-Verified Entries (`2`, preserved unchanged in v4–v6)*",
+          "new": "*Additional Primary-Verified Entries (`2`)*",
+          "count": 1
+        },
+        {
+          "old": "*v2 Metadata & DOI Fixes (`5`, preserved in v3–v6)*",
+          "new": "*Metadata & DOI Verification (`5`)*",
+          "count": 1
+        },
+        {
+          "old": "*v2 Newly Added Primary-Verified Entries (`8`, preserved in v3–v6)*",
+          "new": "*Additional Primary-Verified Entries (`8`)*",
+          "count": 1
+        },
+        {
+          "old": "extracted verbatim from `docs/bib/master_references.bib`",
+          "new": "from the series bibliography",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "paper": {
+    "field": "quantum-gravity",
+    "slug": "ostqd-matrix-kms-hsmi",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-matrix-kms-hsmi",
+    "field": "quantum-gravity",
+    "archive_slug": "matrix-kms-aliasing-hsmi",
+    "title": "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics",
+    "author": "Yohtaro Soga",
+    "date": "2026-12-11",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 10,
+    "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials",
+    "content_prefix": "ostqd-matrix-kms-hsmi-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "OSTQD–Matrix KMS / Aliasing / HSMI",
+    "summary": {
+      "en": "Continuing the background-independent obstructions of Paper 9, this study examines what thermal matrix bootstrap data can certify about real-time kernels and what remains unidentifiable in continuum half-sided modular inclusions. It establishes conditional bounded-master-field and finite-data obstructions, constructive matrix-KMS and SOS bounds, gauge-singlet diagnostics, and nested modular compression identities."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Explore what finite thermal measurements can establish, why sampled dynamics can be misleading, and what is needed for emergent time."
+      },
+      "student": {
+        "en": "Work through modular conventions, moment-problem bounds, matrix KMS inequalities, supersymmetric sum rules and gauge constraints."
+      },
+      "expert": {
+        "en": "Inspect exact hypotheses, non-identifiability witnesses, rational and SOS certificates, operator-perspective relaxations and the continuum trust boundary."
+      }
+    },
+    "scope": {
+      "en": [
+        "The reading guides cover five theorems, two propositions, two lemmas, both numerical observations, and the proof/formal-inventory appendices.",
+        "The interacting quantum bounded-master-field assumption is unproved. Finite samples do not determine continuum HSMI; the SOS envelopes are conditional on the moment boxes, and unbounded BFSS/BMN relaxations are not physical runaway theorems. The physical gauge-boundary and continuum GNS conclusions retain their explicit hypotheses."
+      ]
+    },
+    "hero_figure": "ostqd-matrix-kms-hsmi-overview",
+    "documents": []
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
+    "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
+    "sha256": "bfbe42a192c0d17146a715446fb7579cbacddec01b865b2a8b781fa264334759",
+    "page_count": 40
+  },
+  "web_figures": [
+    {
+      "id": "ostqd-matrix-kms-hsmi-bmfa",
+      "source": "paper/figures/fig1_bmfa_2pi_ir_decoupling.pdf",
+      "title": "Static and dynamic moments, conditional BMFA, and four-grid 2PI infrared suppression",
+      "description": "Original Figure 1. Static equal-time flattening is not a proof of the bounded master-field hypothesis. The strongest-coupling infrared integral is numerically unresolved, not a certified gap."
+    },
+    {
+      "id": "ostqd-matrix-kms-hsmi-aliasing",
+      "source": "paper/figures/fig2_pincer_aliasing_uv_bypass.pdf",
+      "title": "Aliasing horizons, continuous prediction bounds and ultraviolet bypasses",
+      "description": "Original Figure 2. Exact analytic or rational certificates are distinct from truncated lattice scans and solver relaxations. Resolvent and Euclidean-window information extends finite-data horizons without establishing continuum HSMI."
+    },
+    {
+      "id": "ostqd-matrix-kms-hsmi-kms",
+      "source": "paper/figures/fig3_matkms_susy_bfss_gauge.pdf",
+      "title": "Matrix KMS constraints, supersymmetric moment bounds and gauge-singlet diagnostics",
+      "description": "Original Figure 3. Operator-perspective constraints improve the tested finite relaxation; SOS certificates assume the input moment intervals. Unbounded feasible rays are not physical instability theorems."
+    },
+    {
+      "id": "ostqd-matrix-kms-hsmi-nested",
+      "source": "paper/figures/fig4_hsmi_outer_nested_patching.pdf",
+      "title": "Normalized outer function and nested modular proxy convergence",
+      "description": "Original Figure 4. Grid isometry defects and fixed-point defects measure different properties. The exponential-spectrum comparison becomes ill-conditioned; positivity of nested compressed generators alone is not an HSMI test."
+    }
+  ],
+  "readme": "# Research materials\n\n**Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics**\n\nYohtaro Soga · December 11, 2026\n\n[Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html)\n\n| Resource | Contents |\n| --- | --- |\n| [Manuscript](paper/main.pdf) | 40 pages, 140 references. |\n| [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript and four vector figures. |\n| [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 71 audited public declarations (40 theorems and 31 definitions) in five substantive modules. |\n| [Numerical runner](python/run_all_paper10.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Results](python/paper10_results.json) | Four numerical tiers; 37 computed checks (31 independent, 6 regression); 4,123 tier numeric leaves and 4,151 full-payload numeric leaves. |\n| [AST audit](scripts/audit_python_ast.py) · [Figure generation](scripts/generate_figures.py) · [Prior literature](PRIOR_ART.md) · [Verification scope](VERIFICATION.md) · [Checksums](SHA256SUMS) | Scientific provenance, reproducibility, and current public byte identities. |\n\n## Reproduction\n\nUse a working copy. The supplied record uses Python 3.12.3 under Ubuntu 24.04, with the dependencies pinned in the lock file. The scripts regenerate numerical results and figures. The canonical scientific payload digest excludes volatile metadata; it is distinct from the raw file digest.\n\n```sh\npython -m pip install -r scripts/requirements-lock.txt\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 python -B -W error python/run_all_paper10.py\npython scripts/audit_python_ast.py\nSOURCE_DATE_EPOCH=0 python -B -W error scripts/generate_figures.py\n```\n\nFrom `lean4/`, with elan and the pinned toolchain:\n\n```sh\nlake exe cache get\nlake build OSTQD_MATRIX_KMS_HSMI\nlake env lean OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean\n```\n\nFrom the materials directory, use `bash scripts/build_pdf.sh` with the documented TeX environment. The original PDF and scientific sources are retained. Minor editorial wording in VERIFICATION.md is removed for public presentation; the current published-file checksums are authoritative. The recorded scientific checks are not independently rerun by the site builder. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-kms-hsmi.pdf).\n",
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/matrix-kms-aliasing-hsmi/README.md",
+      "content": "# Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics\n\nYohtaro Soga · December 11, 2026\n\nContinuing the background-independent obstructions of Paper 9, this study examines what thermal matrix bootstrap data can certify about real-time kernels and what remains unidentifiable in continuum half-sided modular inclusions. It establishes conditional bounded-master-field and finite-data obstructions, constructive matrix-KMS and SOS bounds, gauge-singlet diagnostics, and nested modular compression identities.\n\n| Result | Scope |\n| --- | --- |\n| Theorem 1 | Sign-fixed one-particle Tomita–Takesaki core, inherited quasifree outer criterion, and distinct multiplicativity and fixed-point diagnostics. |\n| Theorem 2 | Conditional bounded-master-field analyticity and collapse in the master-field representation. |\n| Theorem 3 / Proposition 1 | Sharp sampling barrier, revival thresholds, strict-interior eventual aliasing, discrete-data HSMI non-identifiability and UV bypasses. |\n| Theorem 4 / Proposition 2 | Matrix KMS operator perspectives, CAR bound, conditional SOS certificates, exact BFSS/BMN sum-rule constraints and intrinsic-vs-ambient gauge tests. |\n| Theorem 5 | Universal finite-Gram compression positivity and inherited continuum shift composition. |\n\n[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)\n\n## English reading guides\n\n[General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html) · [STEM students and graduates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html)\n\n## OSTQD research series\n\n- Paper 1: [Observer-Separated Two-Time Quantum Dynamics](../observer-separated-two-time-quantum-dynamics/README.md)\n- Paper 2: [Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity](../observer-separated-open-dynamics-2d-dilaton-gravity/README.md)\n- Paper 3: [Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras](../observer-separated-selective-instruments-type-ii/README.md)\n- Paper 4: [Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes](../autonomous-matrix-block-open-dynamics/README.md)\n- Paper 5: [Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks](../cross-perspective-rigidity-matrix-qrf/README.md)\n- Paper 6: [Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations](../bidirectional-relative-cpl-susy-matrix-qrf/README.md)\n- Paper 7: [Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths](../infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md)\n- Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)\n- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics (this study)\n\nPaper 10 follows Paper 9 in the scientific sequence. The finite-data bounds do not construct an interacting continuum HSMI, prove master-field boundedness, recover a physical D0-brane infrared plateau, or solve single-trial actualization.\n"
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](quantum-gravity/background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](quantum-gravity/background-independent-matrix-obstructions/materials/README.md) |",
+      "new": "| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](quantum-gravity/background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](quantum-gravity/background-independent-matrix-obstructions/materials/README.md) |\n| **Paper 10.** [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](quantum-gravity/matrix-kms-aliasing-hsmi/README.md) | Matrix KMS and SOS bounds, aliasing and HSMI non-identifiability, thermal BFSS/BMN and gauge-singlet boundary diagnostics. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html) · [PDF](quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf) · [Research materials](quantum-gravity/matrix-kms-aliasing-hsmi/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](background-independent-matrix-obstructions/materials/README.md) |",
+      "new": "| **Paper 9.** [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](background-independent-matrix-obstructions/README.md) | Homogeneous SK virial obstruction, SO(8) triality, internal stability, exact bootstrap bounds and conditional clock/BAO constraints. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) · [PDF](background-independent-matrix-obstructions/materials/paper/main.pdf) · [Research materials](background-independent-matrix-obstructions/materials/README.md) |\n| **Paper 10.** [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](matrix-kms-aliasing-hsmi/README.md) | Matrix KMS and SOS bounds, aliasing and HSMI non-identifiability, thermal BFSS/BMN and gauge-singlet boundary diagnostics. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html) · [PDF](matrix-kms-aliasing-hsmi/materials/paper/main.pdf) · [Research materials](matrix-kms-aliasing-hsmi/materials/README.md) |"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/observer-separated-selective-instruments-type-ii/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/autonomous-matrix-block-open-dynamics/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md",
+      "old": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)",
+      "new": "- Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "quantum-gravity/background-independent-matrix-obstructions/README.md",
+      "old": "- Paper 9: Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models (this study)",
+      "new": "- Paper 9: Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models (this study)\n- Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "| Scientific scope and reproduction (§8, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-scope) |",
+      "new": "| Scientific scope and reproduction (§8, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/expert.html#expert-scope) |\n\n## Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics\n\n| Manuscript topic | General | STEM | Specialist |\n| --- | --- | --- | --- |\n| Continuity from Paper 9 and the thermal MQM framework (§§1–2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-foundation) |\n| Quasifree modular conventions, outer factor and diagnostic separation (Theorem 1, Lemma 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-hsmi) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-hsmi) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-hsmi) |\n| Conditional bounded master-field obstruction (Theorem 2, Lemma 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-bmfa) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-bmfa) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-bmfa) |\n| Four-grid planar 2PI infrared benchmark (Numerical Observation 1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-ir) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-ir) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-ir) |\n| Sharp finite-moment sample barrier and revival taxonomy (Theorem 3a–b) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-aliasing) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-aliasing) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-aliasing) |\n| Universal aliasing and discrete-data non-identifiability (Theorem 3c, Proposition 1, Appendix A.1) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-nonident) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-nonident) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-nonident) |\n| Exact rational resolvent horizons and ultraviolet bypass (Theorem 3d) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-resolvents) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-resolvents) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-resolvents) |\n| Matrix KMS cones and division-free relaxation (Theorem 4a) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-kms) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-kms) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-kms) |\n| Marinari–Parisi CAR bound and 90 SOS envelopes (Theorem 4b, Proposition 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-mp) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-mp) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-mp) |\n| Sixteen-fermion BFSS and BMN relaxation bounds (Theorem 4c) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-bfss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-bfss) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-bfss) |\n| Intrinsic versus ambient gauge-singlet trichotomy (Theorem 4d, Appendix A.2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-gauge) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-gauge) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-gauge) |\n| Nested modular compression and refinement diagnostics (Theorem 5, Numerical Observation 2) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-nested) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-nested) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-nested) |\n| Formal-to-claim boundary, reproduction and open problems (§8, Appendices A–B) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html#general-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html#student-scope) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html#expert-scope) |"
+    }
+  ]
+}
