@@ -2,6 +2,8 @@
 
 Yohtaro Soga · November 29, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The fifth OSTQD study classifies exactly repeatable instruments and bounds every approximately repeatable CP branch independently of dimension and spectral gap. It develops modular Kraus constraints and controlled gauged matrix reference-frame, dressed-code, and finite-bath benchmarks.
 
 | Result | Exact scope |

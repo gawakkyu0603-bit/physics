@@ -2,6 +2,8 @@
 
 Yohtaro Soga · December 8, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The ninth OSTQD study tests background-independent matrix dynamics through a homogeneous doubled-contour virial obstruction, four-overlap center algebras and modular combs, six-matrix stability and certified bootstrap bounds, and conditional cosmological-clock and BAO constraints.
 
 | Result | Scope |

@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
+title: "Research materials for Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "OSTQD research series, Paper 8. The manuscript lists Yohtaro Soga as author and separately discloses human and AI contributions. See the manuscript for the complete contribution statement, assumptions and verification scope."
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/multi-probe-qrf-holonomy-bfss-selection"
+keywords:
+  - "OSTQD"
+  - "quantum gravity"
+  - "reproducibility"
+preferred-citation:
+  type: "report"
+  title: "Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics"
+  authors:
+    - family-names: "Soga"
+      given-names: "Yohtaro"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-holonomy-qrf-selection.pdf"
+  repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/multi-probe-qrf-holonomy-bfss-selection"
+  notes: "OSTQD research series, Paper 8. See the manuscript for author contributions and AI disclosure."

@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
+title: "Research materials for Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "OSTQD research series, Paper 2. The manuscript lists Yohtaro Soga as author and separately discloses human and AI contributions. See the manuscript for the complete contribution statement, assumptions and verification scope."
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity"
+keywords:
+  - "OSTQD"
+  - "quantum gravity"
+  - "reproducibility"
+preferred-citation:
+  type: "report"
+  title: "Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions"
+  authors:
+    - family-names: "Soga"
+      given-names: "Yohtaro"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-sk-jt.pdf"
+  repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity"
+  notes: "OSTQD research series, Paper 2. See the manuscript for author contributions and AI disclosure."

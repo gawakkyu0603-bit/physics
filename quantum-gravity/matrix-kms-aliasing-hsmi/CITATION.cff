@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
+title: "Research materials for Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "OSTQD research series, Paper 10. The manuscript lists Yohtaro Soga as author and separately discloses human and AI contributions. See the manuscript for the complete contribution statement, assumptions and verification scope."
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/matrix-kms-aliasing-hsmi"
+keywords:
+  - "OSTQD"
+  - "quantum gravity"
+  - "reproducibility"
+preferred-citation:
+  type: "report"
+  title: "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics"
+  authors:
+    - family-names: "Soga"
+      given-names: "Yohtaro"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-kms-hsmi.pdf"
+  repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/matrix-kms-aliasing-hsmi"
+  notes: "OSTQD research series, Paper 10. See the manuscript for author contributions and AI disclosure."

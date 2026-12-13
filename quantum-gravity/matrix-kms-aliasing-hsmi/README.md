@@ -2,6 +2,8 @@
 
 Yohtaro Soga · December 11, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 Continuing the background-independent obstructions of Paper 9, this study examines what thermal matrix bootstrap data can certify about real-time kernels and what remains unidentifiable in continuum half-sided modular inclusions. It establishes conditional bounded-master-field and finite-data obstructions, constructive matrix-KMS and SOS bounds, gauge-singlet diagnostics, and nested modular compression identities.
 
 | Result | Scope |

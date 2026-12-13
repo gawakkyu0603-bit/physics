@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
+title: "Research materials for Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "OSTQD research series, Paper 6. The manuscript lists Yohtaro Soga as author and separately discloses human and AI contributions. See the manuscript for the complete contribution statement, assumptions and verification scope."
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf"
+keywords:
+  - "OSTQD"
+  - "quantum gravity"
+  - "reproducibility"
+preferred-citation:
+  type: "report"
+  title: "Bidirectional Relative-CPL Rigidity, Additive d ≤ M Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations"
+  authors:
+    - family-names: "Soga"
+      given-names: "Yohtaro"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-susy-matrix-rcpl.pdf"
+  repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf"
+  notes: "OSTQD research series, Paper 6. See the manuscript for author contributions and AI disclosure."

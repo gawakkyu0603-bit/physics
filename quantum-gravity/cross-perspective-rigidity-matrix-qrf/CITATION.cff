@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
+title: "Research materials for Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "OSTQD research series, Paper 5. The manuscript lists Yohtaro Soga as author and separately discloses human and AI contributions. See the manuscript for the complete contribution statement, assumptions and verification scope."
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/cross-perspective-rigidity-matrix-qrf"
+keywords:
+  - "OSTQD"
+  - "quantum gravity"
+  - "reproducibility"
+preferred-citation:
+  type: "report"
+  title: "Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks"
+  authors:
+    - family-names: "Soga"
+      given-names: "Yohtaro"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-qrf-rs.pdf"
+  repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/cross-perspective-rigidity-matrix-qrf"
+  notes: "OSTQD research series, Paper 5. See the manuscript for author contributions and AI disclosure."

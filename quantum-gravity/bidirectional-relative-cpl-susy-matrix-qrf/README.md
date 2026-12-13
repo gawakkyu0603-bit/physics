@@ -2,6 +2,8 @@
 
 Yohtaro Soga · December 2, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The sixth OSTQD study establishes prior-free bidirectional relative repeatability and an additive obstruction for non-projective instruments when d ≤ M, distinguishes fresh and retained baths, and analyzes fixed-background supersymmetric matrix reference frames with controlled finite-bath benchmarks.
 
 | Result | Scope |

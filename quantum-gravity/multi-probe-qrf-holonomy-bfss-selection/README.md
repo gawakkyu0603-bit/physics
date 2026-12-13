@@ -2,6 +2,8 @@
 
 Yohtaro Soga · December 5, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The eighth OSTQD study derives multi-probe readout rigidity and collective singlet tomography, analyzes decoupled relational clocks, and tests holonomy-projected effective matrix baths, Spin(9) ladders and supersymmetric valley constraints. It delimits obstructions to naive zero-dimensional reconstruction and selected collapse subclasses.
 
 | Main result | Exact or conditional scope |

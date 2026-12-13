@@ -2,6 +2,8 @@
 
 Yohtaro Soga · November 29, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The fourth OSTQD study tests earlier observer-separated constraints in gauged matrix quantum mechanics: full-Gauss bare-vacuum collapse, scalar fuzzy-sphere gaps, gauge-covariant reduced dynamics, sector entropy, finite-N trace codes and conditional selective-record bounds.
 
 | Result | Scope |

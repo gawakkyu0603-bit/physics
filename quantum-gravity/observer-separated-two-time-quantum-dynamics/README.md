@@ -4,6 +4,8 @@
 
 Yohtaro Soga · November 28, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 Five conditional finite-dimensional results: autonomous algebra closure versus restriction; energy-moment immunity and local horizon obstructions; complete achievable joint recovery band and shared-record readout; spectral pinching and protected windows; unassisted compression with side-channel controls.
 
 [PDF](v1/paper/main.pdf) · [Research materials and reproduction](v1/README.md) · [Prior literature](v1/PRIOR_ART.md) · [Verification scope](v1/VERIFICATION.md)

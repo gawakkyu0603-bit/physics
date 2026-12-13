@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "For a specific scientific result, cite the corresponding paper rather than the repository as a whole. See the research indexes and paper-specific citation metadata in the README."
+title: "Physics research: manuscripts and reproducibility materials"
+type: "dataset"
+authors:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+abstract: "A collection of physics research manuscripts, mathematical constructions, numerical calculations, formal verification and supporting materials. Individual manuscripts describe their authorship and contribution disclosures."
+url: "https://github.com/gawakkyu0603-bit/physics"
+repository-code: "https://github.com/gawakkyu0603-bit/physics"

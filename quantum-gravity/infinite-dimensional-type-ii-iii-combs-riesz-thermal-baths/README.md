@@ -2,6 +2,8 @@
 
 Yohtaro Soga · December 4, 2026
 
+[Citation metadata](CITATION.cff) · [Series index](../README.md)
+
 The seventh OSTQD study extends relative cross-perspective consistency to arbitrary von Neumann algebras, separates modular topologies and delayed memory, develops covariant radial Riesz splitting and geometric gap criteria, and compares planar thermal-bath realizations of an exact Gaussian two-step comb with probability floors.
 
 | Main result | Scope |
