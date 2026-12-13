@@ -29,10 +29,10 @@
       "field": "quantum-gravity",
       "archive_slug": "observer-separated-two-time-quantum-dynamics",
       "title": "Observer-Separated Two-Time Quantum Dynamics",
-      "subtitle": "Local Horizon Obstructions, Cross-Perspective Consistency, and Finite-Dimensional Evaporation Bounds",
+      "subtitle": "Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions",
       "author": "Yohtaro Soga",
       "version": "1",
-      "date": "2026-11-28",
+      "date": "2026-12-13",
       "source_path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/v1",
       "content_prefix": "ostqd-",
       "audiences": [
@@ -44,40 +44,41 @@
         "en"
       ],
       "summary": {
-        "en": "An observer-indexed finite-dimensional framework separates reversible clock evolution from non-selective auxiliary dissipation, with conditional energy-moment, local horizon, joint-channel, shared-record, purity and unassisted compression results."
+        "en": "In a four-dimensional Hawking-pair model, two clock Hamiltonians commute globally. Restricting dissipation to the exterior forces an exact cost in energy variance. Access to the interior number operator removes the minimum cost."
       },
       "short_title": "OSTQD",
       "audience_descriptions": {
         "general": {
-          "en": "Explore horizons, observer records, two kinds of quantum evolution, and information recovery through examples."
+          "en": "See why a distant observer can miss changes in correlations even when both local states stay fixed."
         },
         "student": {
-          "en": "Work through matrix generators, energy variance, a Hawking pair, channel fidelity, pinching, and evaporation models."
+          "en": "Compute separate and pooled variances, compare two-qubit visibilities and work out the limits of quantum recovery."
         },
         "expert": {
-          "en": "Read the assumptions, conditional theorem statements, mathematical constructions, and the limits of the finite models."
+          "en": "Check admissible jump algebras, sharp variance bounds, Choi witnesses and the scope of the Lean proofs."
         }
       },
       "scope": {
         "en": [
-          "The guides cover global-state restriction versus autonomous algebra closure, energy moments and local horizon obstructions, the complete achievable joint recovery region and projective shared records, spectral pinching and protected windows, unassisted dimension bottlenecks and finite evaporation examples.",
-          "The finite-dimensional results do not derive a microscopic gravitational rate, a general observer instrument or an emergent spacetime."
+          "The paper distinguishes state restriction from autonomous dynamics. It computes how access to different observables changes the least possible initial growth of energy variance and gives a two-qubit test of the assumed noise model.",
+          "Explicit Choi states attain the known asymmetric cloning region. Other results concern shared records, spectral pinching, protected dynamics and a known unassisted compression bound for a maximally mixed source.",
+          "Lean verifies the finite algebraic core. The analytic limits have separate proofs. A gravitational origin for the dissipation and an identification of memory size with black-hole entropy remain open."
         ]
       },
       "hero_figure": "ostqd-observer-domains",
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials.",
+      "series": "ostqd",
+      "series_order": 1,
       "documents": [
         {
           "id": "main",
           "label": "Paper",
           "path": "downloads/ostqd.pdf",
           "source_path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/v1/paper/main.pdf",
-          "sha256": "65f6062b73d0eb76a2e66e5c5cc2285a5ec7e964129f68df415951d74fd594ab",
-          "page_count": 29
+          "sha256": "ea2ae113cba54738bb251abb4ef6cc3f775b0aa5be88b0202a8db3a77ab3ba9a",
+          "page_count": 39
         }
-      ],
-      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials.",
-      "series": "ostqd",
-      "series_order": 1
+      ]
     },
     {
       "slug": "ostqd-sk-jt",

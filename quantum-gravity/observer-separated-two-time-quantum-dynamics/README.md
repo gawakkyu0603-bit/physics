@@ -1,14 +1,16 @@
 # Observer-Separated Two-Time Quantum Dynamics
 
-**Local Horizon Obstructions, Cross-Perspective Consistency, and Finite-Dimensional Evaporation Bounds**
+**Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions**
 
-Yohtaro Soga · November 28, 2026
+Yohtaro Soga · December 13, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)
 
-Five conditional finite-dimensional results: autonomous algebra closure versus restriction; energy-moment immunity and local horizon obstructions; complete achievable joint recovery band and shared-record readout; spectral pinching and protected windows; unassisted compression with side-channel controls.
+In a four-dimensional Hawking-pair model, two clock Hamiltonians commute globally. Restricting dissipation to the exterior forces an exact cost in energy variance. Access to the interior number operator removes the minimum cost.
 
-[PDF](v1/paper/main.pdf) · [Research materials and reproduction](v1/README.md) · [Prior literature](v1/PRIOR_ART.md) · [Verification scope](v1/VERIFICATION.md)
+State restriction and algebra closure, a sharp energy-variance bound for exterior dissipation, a two-qubit visibility test, joint recovery channels, spectral pinching and unassisted compression.
+
+[aiXiv](https://aixiv.science/abs/aixiv.261213.000001) · [PDF](v1/paper/main.pdf) · [Research materials and reproduction](v1/README.md) · [Prior literature](v1/PRIOR_ART.md) · [Verification scope](v1/VERIFICATION.md)
 
 ## English reading guides
 

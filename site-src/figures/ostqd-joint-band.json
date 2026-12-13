@@ -1,4 +1,4 @@
 {
-  "title": "Achievable recovery region and dimension bottleneck",
-  "description": "Original Figure 2: joint and separate recoveries, sharp unassisted bound, and classical flag control."
+  "title": "Joint recovery region and memory size",
+  "description": "Figure 3. The joint channel has a restricted fidelity region. The compression example compares an unassisted memory with a memory supplemented by a classical flag."
 }

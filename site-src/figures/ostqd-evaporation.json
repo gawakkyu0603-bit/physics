@@ -1,4 +1,4 @@
 {
-  "title": "Protected-window evaporation",
-  "description": "Original Figure 3: finite eight-qubit entropy and recovery calculations, not observations."
+  "title": "Evolution inside a protected window",
+  "description": "Figure 4. An eight-qubit calculation follows entropy and recovery while the state remains invariant under coarse dephasing."
 }

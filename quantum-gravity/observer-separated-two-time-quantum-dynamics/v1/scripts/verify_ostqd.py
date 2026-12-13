@@ -49,6 +49,7 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 import matplotlib.pyplot as plt
 import numpy as np
 import scipy
@@ -1493,7 +1494,7 @@ def make_figures(res2: dict, res45: dict) -> None:
     for dC, col, ls in [(2, "#1f4e79", "-"), (3, "#2e7d32", "-."), (8, "#8e44ad", ":")]:
         fb_kay = kay_curved_bound(fa, dC)
         ax1.plot(fa, fb_kay, color=col, lw=2.0, ls=ls,
-                 label=rf"Upper bound, Eq. (23) ($d_C={dC}$)")
+                 label=rf"Upper bound, Eq. (32) ($d_C={dC}$)")
         # Symmetric Choi saturation tangent point ((1+1/d)/2, (1+1/d)/2)
         sym_pt = 0.5 * (1.0 + 1.0 / dC)
         ax1.scatter([sym_pt], [sym_pt], color=col, s=34, zorder=6)
@@ -1586,18 +1587,206 @@ def make_figures(res2: dict, res45: dict) -> None:
     fig.savefig(FIG_DIR / "fig3_matrix_evaporation.pdf")
     plt.close(fig)
 
+    make_overview_schematic()
+
+
+def make_overview_schematic() -> None:
+    """Generate a clean schematic diagram of the OSTQD two-time architecture."""
+    fig, ax = plt.subplots(figsize=(9.4, 4.3))
+    ax.set_xlim(0.0, 10.0)
+    ax.set_ylim(0.0, 5.15)
+    ax.axis("off")
+
+    def box(x, y, w, h, title, body, fc, ec, title_col="#1a252f", title_fs=8.4, body_fs=7.1):
+        p = FancyBboxPatch(
+            (x, y), w, h,
+            boxstyle="round,pad=0.06,rounding_size=0.10",
+            facecolor=fc, edgecolor=ec, linewidth=1.35, zorder=2
+        )
+        ax.add_patch(p)
+        ax.text(x + w / 2, y + h - 0.14, title, ha="center", va="top",
+                fontsize=title_fs, fontweight="bold", color=title_col, zorder=3)
+        if body:
+            ax.text(x + w / 2, y + h - 0.39, body, ha="center", va="top",
+                    fontsize=body_fs, color="#222222", linespacing=1.26, zorder=3)
+
+    def arrow(p1, p2, col="#34495e", ls="-", style="-|>", rad=0.0, lw=1.25):
+        arr = FancyArrowPatch(
+            p1, p2,
+            arrowstyle=style,
+            mutation_scale=11,
+            color=col, linestyle=ls, linewidth=lw,
+            connectionstyle=f"arc3,rad={rad}", zorder=4
+        )
+        ax.add_patch(arr)
+
+    # Top: Common preparation
+    box(
+        2.15, 4.30, 5.70, 0.72,
+        r"Common Finite-Dimensional State Space $M_d(\mathbb{C})$",
+        r"Initial state $\rho_{\mathrm{tot}}(0,0)\in\mathcal{D}(\mathcal{H})$; global-state restriction vs. autonomous closure $[H_O,\mathcal{A}_O]\subseteq\mathcal{A}_O$",
+        fc="#f4f6f9", ec="#2c3e50", title_col="#1a252f", title_fs=8.4, body_fs=7.0
+    )
+
+    # Left: Observer A
+    box(
+        0.15, 2.05, 3.45, 1.78,
+        r"Observer $A$ Perspective $(\mathcal{A}_A, H_A, \mathcal{L}_A)$",
+        (
+            r"Reversible clock time ($t\in\mathbb{R}$, $\longleftrightarrow$):" + "\n"
+            r"$\mathcal{U}_A(t)(\rho)=e^{-iH_A t}\rho e^{iH_A t}$" + "\n"
+            r"Auxiliary dissipation ($s\geq 0$, $\longrightarrow$, $L_{A,k}\in\mathcal{A}_A$):" + "\n"
+            r"$\Phi_A(s)=e^{s\mathcal{L}_A}$; own-clock BPS $[L_{A,k},H_A]=0$" + "\n"
+            r"$\Longrightarrow [\mathcal{L}_A,\mathrm{ad}_{H_A}]=0$ (Thm. 1)"
+        ),
+        fc="#edf4fb", ec="#1f4e79", title_col="#1f4e79", title_fs=8.1, body_fs=6.9
+    )
+
+    # Right: Observer B
+    box(
+        6.40, 2.05, 3.45, 1.78,
+        r"Observer $B$ Perspective $(\mathcal{A}_B, H_B, \mathcal{L}_B)$",
+        (
+            r"Reversible clock time ($t\in\mathbb{R}$, $\longleftrightarrow$):" + "\n"
+            r"$\mathcal{U}_B(t)(\rho)=e^{-iH_B t}\rho e^{iH_B t}$" + "\n"
+            r"Auxiliary dissipation ($s\geq 0$, $\longrightarrow$, $L_{B,k}\in\mathcal{A}_B$):" + "\n"
+            r"$\Phi_B(s)=e^{s\mathcal{L}_B}$; own-clock BPS $[L_{B,k},H_B]=0$" + "\n"
+            r"Window $\Pi_{\mathrm{win}}$: $t$-scrambling + $\mathcal{L}_B=0$ (Thm. 4)"
+        ),
+        fc="#fdf2f2", ec="#922b21", title_col="#922b21", title_fs=8.1, body_fs=6.9
+    )
+
+    # Center bridge: Horizon incompatibility & Shared algebra
+    box(
+        4.10, 2.28, 1.80, 1.32,
+        r"Cross-Perspective",
+        (
+            r"Local obstruction:" + "\n"
+            r"$\mathcal{A}_B\cap\{H_A,H_B\}'=\mathbb{C}\mathbf{1}$" + "\n"
+            r"$\Rightarrow \gamma_{\mathrm{loc}}>0$ (Thm. 2)" + "\n"
+            r"Shared $\mathcal{A}_{\mathrm{sh}}$ (CPL)"
+        ),
+        fc="#fef9e7", ec="#b7950b", title_col="#7d6608", title_fs=7.9, body_fs=6.8
+    )
+
+    # Bottom Left: Common causal future / Global joint CPTP extension
+    box(
+        0.15, 0.16, 4.55, 1.30,
+        r"Regime I: Common Causal Future (Global Joint CPTP Extension)",
+        (
+            r"Single joint Choi state $\sigma_{RA'B'}$ ($\mathrm{Tr}_{A'B'}\sigma=\mathbf{1}_R/d_C$):" + "\n"
+            r"$\bullet$ Curved monogamy band & $F_A+F_B\leq 1+1/d_C$ (Thm. 3(a)–(c))" + "\n"
+            r"$\bullet$ Unassisted $d_f$ bottleneck: $F_e\leq \min(1, d_f^2/d_C^2)$ (Thm. 5)"
+        ),
+        fc="#f5eef8", ec="#6c3483", title_col="#5b2c6f", title_fs=7.7, body_fs=6.9
+    )
+
+    # Bottom Right: Separate conditions / Shared records
+    box(
+        5.30, 0.16, 4.55, 1.30,
+        r"Regime II: Separate-Condition Encodings & Shared Records",
+        (
+            r"Separate reversible maps $(\mathcal{E}_A,\mathcal{E}_B)$ without joint copying:" + "\n"
+            r"$\bullet$ $F_e(\mathcal{R}_A\!\circ\!\mathcal{E}_A)=F_e(\mathcal{R}_B\!\circ\!\mathcal{E}_B)=1$ + marginal CPL (Thm. 3(d))" + "\n"
+            r"$\bullet$ Ideal projective readout $P(x\neq y)=0$ vs. finite-$s$ weak (Thm. 3(e))"
+        ),
+        fc="#eafaf1", ec="#1e8449", title_col="#196f3d", title_fs=7.7, body_fs=6.9
+    )
+
+    # Arrows from top to A and B
+    arrow((3.90, 4.26), (2.15, 3.88), col="#1f4e79", lw=1.35)
+    arrow((6.10, 4.26), (7.85, 3.88), col="#922b21", lw=1.35)
+
+    # Clear horizontal arrows between A, Center, B
+    arrow((3.64, 2.94), (4.06, 2.94), col="#7d6608", style="<->", lw=1.25)
+    arrow((5.94, 2.94), (6.36, 2.94), col="#7d6608", style="<->", lw=1.25)
+
+    # Arrows down to Regime I & II
+    arrow((1.90, 2.01), (1.90, 1.51), col="#6c3483", lw=1.25)
+    arrow((8.10, 2.01), (8.10, 1.51), col="#1e8449", lw=1.25)
+    arrow((4.62, 2.24), (3.55, 1.51), col="#6c3483", ls="--", lw=1.15)
+    arrow((5.38, 2.24), (6.45, 1.51), col="#1e8449", ls="--", lw=1.15)
+
+    fig.tight_layout(pad=0.22)
+    fig.savefig(FIG_DIR / "fig0_ostqd_overview.pdf")
+    plt.close(fig)
+
+
+def verify_supplemental_q2_and_phase_calibration() -> dict:
+    """Deterministic 4x4 Hawking-pair entropy comparison (Q2) and phase-diffusion calibration (W1/Q1)."""
+    x_grid = [0.1, 0.5, 1.0, 2.0, 5.0, 10.0]
+    q_grid = [0.0, 0.3, 1.0, 3.0, 10.0]
+    max_err = 0.0
+    table = {}
+    N = np.diag([0.0, 0.0, 1.0, 1.0]).astype(complex)
+    X = N - 0.5 * np.eye(4, dtype=complex)
+    for x in x_grid:
+        n = 1.0 / (1.0 + math.exp(x))
+        a, b = math.sqrt(1.0 - n), math.sqrt(n)
+        v = np.array([a, 0.0, 0.0, b], dtype=complex)
+        w = np.array([-b, 0.0, 0.0, a], dtype=complex)
+        H = 2.0 * np.outer(w, w.conj()) + np.diag([0.0, 1.0, 1.0, 0.0])
+        rho = np.outer(v, v.conj())
+        pin = np.diag(np.diag(rho))
+        gamma_loc = frob_sq(comm(X, H)) / frob_sq(X)
+        rate = float(np.real(np.trace(H @ (-0.5 * comm(N, comm(N, rho))))))
+        S_L = 2.0 * n * (1.0 - n)
+        S_vN = -(1.0 - n) * math.log(1.0 - n) - n * math.log(n)
+        S_2 = -math.log(1.0 - S_L)
+        sech_sq = 1.0 / (math.cosh(0.5 * x) ** 2)
+        max_err = max(
+            max_err,
+            abs(gamma_loc - 8.0 * n * (1.0 - n)),
+            abs(gamma_loc - 4.0 * S_L),
+            abs(gamma_loc - 2.0 * sech_sq),
+            abs(gamma_loc - 4.0 * (1.0 - math.exp(-S_2))),
+            abs(rate - S_L),
+            abs(rate - gamma_loc / 4.0),
+            abs(float(np.real(np.trace(H @ pin))) / 2.0 - S_L),
+            abs(frob_sq(rho - pin) - S_L),
+        )
+        for q in q_grid:
+            r_s = pin + math.exp(-0.5 * q) * (rho - pin)
+            max_err = max(
+                max_err,
+                abs(float(np.real(np.trace(H @ r_s))) - 2.0 * S_L * (1.0 - math.exp(-0.5 * q))),
+            )
+        table[f"{x:g}"] = {
+            "n_FD": n,
+            "gamma_loc_over_omega2": gamma_loc,
+            "S_L": S_L,
+            "S_vN_nats": S_vN,
+            "S_2_nats": S_2,
+        }
+    assert max_err < FLOAT_TOL
+
+    # Controlled Gaussian phase-diffusion visibility calibration (Ramsey V = 1/2 -> Gamma*s = 2 ln 2)
+    vis_target = 0.5
+    exposure = -2.0 * math.log(vis_target)
+    vis_check = math.exp(-0.5 * exposure)
+    cal_err = abs(vis_check - vis_target)
+    assert cal_err < FLOAT_TOL
+
+    return {
+        "hawking_entropy_comparison_max_err": max_err,
+        "hawking_entropy_comparison_table": table,
+        "ramsey_half_visibility_exposure": exposure,
+        "ramsey_calibration_error": cal_err,
+    }
+
 
 def main() -> None:
     res1 = verify_theorem_1()
     res2 = verify_theorem_2()
     res3 = verify_theorem_3()
     res45 = verify_matrix_bh_and_theorems_4_5()
+    supp = verify_supplemental_q2_and_phase_calibration()
     make_figures(res2, res45)
 
     summary = {
         "metadata": {
             "framework": "OSTQD",
-            "date": "2026-11-28",
+            "date": "2026-12-13",
             "seed": SEED,
             "float_tolerance": FLOAT_TOL,
             "python_version": platform.python_version(),
@@ -1609,6 +1798,7 @@ def main() -> None:
         "theorem_2": res2,
         "theorem_3": res3,
         "theorems_4_5_and_models": res45,
+        "supplemental_audits": supp,
     }
     out_path = DATA_DIR / "numerical_verification.json"
     out_path.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -1645,6 +1835,8 @@ def main() -> None:
     print("Page curve F_rad(k=0..8):    ", [round(x, 4) for x in ev["F_rad_petz"]])
     print("Page curve F_bh(k=0..8):     ", [round(x, 4) for x in ev["F_bh_petz"]])
     print("Page curve max F_sum:        ", round(ev["max_F_sum"], 6), "(bound 1.5)")
+    print("Supp Q2 Hawking 4x4 max err: ", supp["hawking_entropy_comparison_max_err"])
+    print("Supp Ramsey V=1/2 exposure:  ", round(supp["ramsey_half_visibility_exposure"], 6), f"(err={supp['ramsey_calibration_error']:.2e})")
     print("Saved JSON:", out_path)
     print("Saved figures:", sorted(p.name for p in FIG_DIR.glob("*.pdf")))
 

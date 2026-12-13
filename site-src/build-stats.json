@@ -1,28 +1,28 @@
 {
   "en/quantum-gravity/ostqd/general.html": {
-    "source_text_characters_including_tex": 9598,
-    "source_words_including_tex": 1401,
+    "source_text_characters_including_tex": 11252,
+    "source_words_including_tex": 1661,
     "math_expressions": 0,
     "display_equations": 0,
-    "figures": 4,
+    "figures": 5,
     "tables": 1,
     "h2_sections": 11
   },
   "en/quantum-gravity/ostqd/student.html": {
-    "source_text_characters_including_tex": 9216,
-    "source_words_including_tex": 1367,
+    "source_text_characters_including_tex": 10878,
+    "source_words_including_tex": 1684,
     "math_expressions": 1,
     "display_equations": 12,
-    "figures": 4,
+    "figures": 5,
     "tables": 1,
     "h2_sections": 10
   },
   "en/quantum-gravity/ostqd/expert.html": {
-    "source_text_characters_including_tex": 11412,
-    "source_words_including_tex": 1519,
+    "source_text_characters_including_tex": 14227,
+    "source_words_including_tex": 1998,
     "math_expressions": 1,
     "display_equations": 7,
-    "figures": 4,
+    "figures": 5,
     "tables": 1,
     "h2_sections": 10
   },

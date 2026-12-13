@@ -1,43 +1,42 @@
 ================================================================================
 OSTQD — Lean 4 Kernel Build & Axiom Verification Log
 ================================================================================
-Date (UTC): 2026-11-28 14:49:23 UTC
+Date (UTC): 2026-12-13 10:47:46 UTC
 Toolchain:  leanprover/lean4:v4.36.0
 Lean:       Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 Lake:       Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
 
 --- Step 1: lake build OSTQD ---
-⚠ [6369/6527] Replayed OSTQD.Basic
+⚠ [6369/6481] Replayed OSTQD.Basic
 warning: OSTQD/Basic.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6370/6527] Ran OSTQD.Basic:irArts
+⚠ [6370/6481] Ran OSTQD.Basic:irArts
 warning: OSTQD/Basic.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6564/6576] Replayed OSTQD.Theorem3_CrossPerspective
-warning: OSTQD/Theorem3_CrossPerspective.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6565/6576] Ran OSTQD.Theorem3_CrossPerspective:irArts
-warning: OSTQD/Theorem3_CrossPerspective.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6568/6576] Replayed OSTQD.Theorem5_Bottleneck
-warning: OSTQD/Theorem5_Bottleneck.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6569/6576] Ran OSTQD.Theorem5_Bottleneck:irArts
-warning: OSTQD/Theorem5_Bottleneck.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6570/6576] Built OSTQD.Theorem1_BPS (20s)
+⚠ [6371/6481] Replayed OSTQD.Theorem1_BPS
 warning: OSTQD/Theorem1_BPS.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6571/6576] Ran OSTQD.Theorem1_BPS:irArts
+⚠ [6372/6481] Ran OSTQD.Theorem1_BPS:irArts
 warning: OSTQD/Theorem1_BPS.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6572/6576] Built OSTQD.Theorem2_Horizon (12s)
+⚠ [6566/6576] Replayed OSTQD.Theorem2_Horizon
 warning: OSTQD/Theorem2_Horizon.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Theorem2_Horizon.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [6573/6576] Ran OSTQD.Theorem2_Horizon:irArts
+⚠ [6567/6576] Ran OSTQD.Theorem2_Horizon:irArts
 warning: OSTQD/Theorem2_Horizon.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OSTQD/Theorem2_Horizon.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [6574/6576] Built OSTQD (1.4s)
+⚠ [6568/6576] Replayed OSTQD.Theorem3_CrossPerspective
+warning: OSTQD/Theorem3_CrossPerspective.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6569/6576] Ran OSTQD.Theorem3_CrossPerspective:irArts
+warning: OSTQD/Theorem3_CrossPerspective.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6572/6576] Replayed OSTQD.Theorem5_Bottleneck
+warning: OSTQD/Theorem5_Bottleneck.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6573/6576] Ran OSTQD.Theorem5_Bottleneck:irArts
+warning: OSTQD/Theorem5_Bottleneck.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 Build completed successfully (6576 jobs).
 EXIT_CODE_BUILD=0
 

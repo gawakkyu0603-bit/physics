@@ -54,7 +54,7 @@
     {
       "path": "downloads/ostqd.pdf",
       "role": "document",
-      "sha256": "65f6062b73d0eb76a2e66e5c5cc2285a5ec7e964129f68df415951d74fd594ab"
+      "sha256": "ea2ae113cba54738bb251abb4ef6cc3f775b0aa5be88b0202a8db3a77ab3ba9a"
     },
     {
       "path": "downloads/pc268-correlated.pdf",
@@ -409,7 +409,7 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "8c6d55e63aa176d3b235f48c47441b9a97dfdca586b705efa48b7affe3d04f3b"
+      "sha256": "f8a13330c6e4b8daf8c11c7c94d16c612b68352810eba6677d37582658b78bd9"
     },
     {
       "path": "en/openrsi-physics/index.html",
@@ -919,7 +919,7 @@
     {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
-      "sha256": "12e4706f9c1ebcbad9f479febea4f8dc62d8c16ba02b7750f605eda272281786"
+      "sha256": "63f786968302ae36fd2c78a6d6dc6b9b50cf3a67756d57dae12a02e914e6fdbb"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/expert.html",
@@ -1124,27 +1124,27 @@
     {
       "path": "en/quantum-gravity/ostqd/expert.html",
       "role": "page",
-      "sha256": "e06b246f41ce7ac174851ef5fc1c1d015d2b4c8c98ed54ba53f7ae7553b71086"
+      "sha256": "535bdd3b8e2c8cb81bfba4ca98cd30d8f45dbf0b7dd48ed8e5ae39cd0e41642f"
     },
     {
       "path": "en/quantum-gravity/ostqd/general.html",
       "role": "page",
-      "sha256": "50e9ea588dbe590ae835075acd5e52d3a3985f1ef8079de486f2ee75d5da8150"
+      "sha256": "f627d69b578e9a134b977e2b79cc66d0a7f812bd5e6b8d4a20adce62a51f845c"
     },
     {
       "path": "en/quantum-gravity/ostqd/index.html",
       "role": "page",
-      "sha256": "5b726b8b5eccbdf146088a8093f263115b3d7dcfa8ded4ea2ed4d8c7758e7b26"
+      "sha256": "297496e75bee55d54b6025802cb63790dbe8e69d586e340ab11a68d012c6509c"
     },
     {
       "path": "en/quantum-gravity/ostqd/student.html",
       "role": "page",
-      "sha256": "1fb7f95f4d5858b475ab791be7f31464be5a9b3f0c3afb73433cb5c72e1f0e9c"
+      "sha256": "4e3782005bab0193af2bf0336c8c19c94653e97121976b3150dad2a21ad3bf02"
     },
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "786af91b4c53bb16ffbafe3d280e38d12c616c17baf19ce0ec7676cefdc5ff78"
+      "sha256": "1f729d551e9e03536fa7d1e3fb1d65641122cfe009ebd8c49ed95f7f7679551c"
     },
     {
       "path": "sitemap.xml",

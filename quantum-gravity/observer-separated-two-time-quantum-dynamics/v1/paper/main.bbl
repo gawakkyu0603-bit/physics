@@ -92,6 +92,8 @@ Julian De~Vuyst, Stefan Eccles, Philipp~A. H{\"o}hn, and Josh Kirklin.
 \newblock Crossed products and quantum reference frames: on the
   observer-dependence of gravitational entropy.
 \newblock {\em Journal of High Energy Physics}, 2025(07):063, 2025.
+\newblock Erratum: \emph{JHEP} \textbf{10} (2025) 234,
+  doi:10.1007/JHEP10(2025)234.
 
 \bibitem{delaHamette2026}
 Anne-Catherine de~la Hamette.
@@ -233,6 +235,22 @@ Pierre Touboul et~al.
   principle.
 \newblock {\em Physical Review Letters}, 129:121102, 2022.
 
+\bibitem{Lindblad1976}
+G.~Lindblad.
+\newblock On the generators of quantum dynamical semigroups.
+\newblock {\em Communications in Mathematical Physics}, 48:119--130, 1976.
+
+\bibitem{GKS1976}
+Vittorio Gorini, Andrzej Kossakowski, and E.~C.~G. Sudarshan.
+\newblock Completely positive dynamical semigroups of {$N$}-level systems.
+\newblock {\em Journal of Mathematical Physics}, 17:821--825, 1976.
+
+\bibitem{Abe2020}
+Sumiyoshi Abe.
+\newblock Growing fluctuation of quantum weak invariant and dissipation.
+\newblock {\em Physica A: Statistical Mechanics and its Applications},
+  555:124419, 2020.
+
 \bibitem{Kay2009}
 Alastair Kay, Dagomir Kaszlikowski, and Ravishankar Ramanathan.
 \newblock Optimal cloning and singlet monogamy.
@@ -243,16 +261,6 @@ Ion Nechita, Cl{\'e}ment Pellegrini, and Denis Rochette.
 \newblock A geometrical description of the universal {$1 \to 2$} asymmetric
   quantum cloning region.
 \newblock {\em Quantum Information Processing}, 20:333, 2021.
-
-\bibitem{Lindblad1976}
-G.~Lindblad.
-\newblock On the generators of quantum dynamical semigroups.
-\newblock {\em Communications in Mathematical Physics}, 48:119--130, 1976.
-
-\bibitem{GKS1976}
-Vittorio Gorini, Andrzej Kossakowski, and E.~C.~G. Sudarshan.
-\newblock Completely positive dynamical semigroups of {$N$}-level systems.
-\newblock {\em Journal of Mathematical Physics}, 17:821--825, 1976.
 
 \bibitem{Baumgratz2014}
 T.~Baumgratz, M.~Cramer, and M.~B. Plenio.
@@ -285,6 +293,26 @@ W.~G. Unruh.
 \newblock Notes on black-hole evaporation.
 \newblock {\em Physical Review D}, 14:870--892, 1976.
 
+\bibitem{Szankowski2016}
+Piotr Sza{\'n}kowski, Marek Trippenbach, and {\L}ukasz Cywi{\'n}ski.
+\newblock Spectroscopy of cross-correlations of environmental noises with two
+  qubits.
+\newblock {\em Physical Review A}, 94:012109, 2016.
+
+\bibitem{vonLupke2020}
+Uwe von L{\"u}pke, F{\'e}lix Beaudoin, Leigh~M. Norris, Youngkyu Sung, Roni
+  Winik, Jack~Y. Qiu, Morten Kjaergaard, David Kim, Jonilyn Yoder, Simon
+  Gustavsson, Lorenza Viola, and William~D. Oliver.
+\newblock Two-qubit spectroscopy of spatiotemporally correlated quantum noise
+  in superconducting qubits.
+\newblock {\em PRX Quantum}, 1:010305, 2020.
+
+\bibitem{Kadoh2025}
+Daisuke Kadoh, Mitsuhiro Kato, Makoto Sakamoto, and Hiroto So.
+\newblock Stochastic quantization with discrete fictitious time.
+\newblock {\em Progress of Theoretical and Experimental Physics},
+  2025(4):043B01, 2025.
+
 \bibitem{NewmanPenrose1966}
 E.~T. Newman and R.~Penrose.
 \newblock Note on the {B}ondi--{M}etzner--{S}achs group.
@@ -294,6 +322,11 @@ E.~T. Newman and R.~Penrose.
 Daniel Harlow and Patrick Hayden.
 \newblock Quantum computation vs.\ firewalls.
 \newblock {\em Journal of High Energy Physics}, 2013(06):085, 2013.
+
+\bibitem{CiprianiSauvageot2003}
+Fabio Cipriani and Jean-Luc Sauvageot.
+\newblock Derivations as square roots of {D}irichlet forms.
+\newblock {\em Journal of Functional Analysis}, 201(1):78--120, 2003.
 
 \bibitem{Michel2026}
 Alexander Michel, Jaroslav Scheinpflug, and Xi~Yin.
