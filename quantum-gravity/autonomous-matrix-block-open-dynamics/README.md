@@ -32,5 +32,6 @@ The fourth OSTQD study tests earlier observer-separated constraints in gauged ma
 - Paper 8: [Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics](../multi-probe-qrf-holonomy-bfss-selection/README.md)
 - Paper 9: [Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models](../background-independent-matrix-obstructions/README.md)
 - Paper 10: [Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics](../matrix-kms-aliasing-hsmi/README.md)
+- Paper 11: [Nonperturbative Modular Nuclearity, Non-Tracial KMS Obstructions, and Observer-Separated Bridge Foundations in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](../bfss-kms-hsmi-foundation/README.md)
 
 The four evidence classes separate exact Fock-cutoff calculations, fixed-background/invariant calculations, general algebraic results and independent toy benchmarks. The continuum and microscopic dynamical bridges remain open.

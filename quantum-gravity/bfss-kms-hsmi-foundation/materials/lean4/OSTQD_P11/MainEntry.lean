@@ -1,0 +1,169 @@
+import OSTQD_P11.BFSSNuclearityResonance
+import OSTQD_P11.BMFANonTracialFreeProb
+import OSTQD_P11.BFGParquetCasimirIR
+import OSTQD_P11.GaugedSingletKMSPalais
+import OSTQD_P11.NoncommutativeUmegakiDPI
+import OSTQD_P11.ModularPoincareTrialityBridge
+
+/-!
+# OSTQD_P11.MainEntry
+
+Unified entry point and complete 1-to-1 `#print axioms` audit for all 138 public declarations
+(90 theorems and 48 mathematical definitions/types) across the six core modules:
+1. `OSTQD_P11.BFSSNuclearityResonance` (29 public declarations)
+2. `OSTQD_P11.BMFANonTracialFreeProb` (24 public declarations)
+3. `OSTQD_P11.BFGParquetCasimirIR` (23 public declarations)
+4. `OSTQD_P11.GaugedSingletKMSPalais` (28 public declarations)
+5. `OSTQD_P11.NoncommutativeUmegakiDPI` (18 public declarations)
+6. `OSTQD_P11.ModularPoincareTrialityBridge` (16 public declarations)
+-/
+
+-- Module 1: OSTQD_P11.BFSSNuclearityResonance (29 declarations)
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bmnCartanBosonPartition
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bmnCartanPartition
+#print axioms OSTQD_P11.BFSSNuclearityResonance.cartan_zpe_cancellation_and_positivity
+#print axioms OSTQD_P11.BFSSNuclearityResonance.cartan_partition_tendsto_top_mu_zero
+#print axioms OSTQD_P11.BFSSNuclearityResonance.essential_spectrum_schatten_nogo
+#print axioms OSTQD_P11.BFSSNuclearityResonance.parity_klmn_unit_saturation
+#print axioms OSTQD_P11.BFSSNuclearityResonance.velocitySupertrace
+#print axioms OSTQD_P11.BFSSNuclearityResonance.oneloop_so9_velocity_supertrace_vanishing
+#print axioms OSTQD_P11.BFSSNuclearityResonance.thermalMassSignFactor
+#print axioms OSTQD_P11.BFSSNuclearityResonance.thermal_mass_sign_reversal_high_bw0
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bbptLagrangian
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bbptHamiltonian
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bbpt_legendre_duality_exact
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bbpt_hamiltonian_global_bounds
+#print axioms OSTQD_P11.BFSSNuclearityResonance.bbpt_resummed_well_depth_bounds
+#print axioms OSTQD_P11.BFSSNuclearityResonance.coreNuclearitySplit
+#print axioms OSTQD_P11.BFSSNuclearityResonance.coreNuclearityBetaStar
+#print axioms OSTQD_P11.BFSSNuclearityResonance.coreNuclearityOptimal
+#print axioms OSTQD_P11.BFSSNuclearityResonance.core_bdl_theta_splitting_optimal
+#print axioms OSTQD_P11.BFSSNuclearityResonance.core_bdl_ir_regime_beta_uniform
+#print axioms OSTQD_P11.BFSSNuclearityResonance.core_bdl_uv_regime_log_order_zero_plus
+#print axioms OSTQD_P11.BFSSNuclearityResonance.imsLocalizationPenalty
+#print axioms OSTQD_P11.BFSSNuclearityResonance.ims_penalty_inv_M2_decay
+#print axioms OSTQD_P11.BFSSNuclearityResonance.microscopicC3
+#print axioms OSTQD_P11.BFSSNuclearityResonance.microscopic_c3_color_prefactor_limit
+#print axioms OSTQD_P11.BFSSNuclearityResonance.fock_cubic_klmn_form_bound
+#print axioms OSTQD_P11.BFSSNuclearityResonance.hilbert_schmidt_modular_nuclearity_ratio_bound
+#print axioms OSTQD_P11.BFSSNuclearityResonance.pure_point_hsmi_eigenvector_triviality_core
+#print axioms OSTQD_P11.BFSSNuclearityResonance.core_partition_theta_m2_sign_reversal_counterexample
+
+-- Module 2: OSTQD_P11.BMFANonTracialFreeProb (24 declarations)
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.BFSSCommutatorStep
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.BFSSReachable
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_fermion_inclusive_degree_law
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_total_degree_parity_bound
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.commutator_tree_factorial_bound
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.dyck_carleman_berezanskii_comparison
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.subgaussian_mgf_from_factorial_moments
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.nelson_entire_analytic_vector_from_factorial_moments
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.nelson_finite_radius_analytic_from_double_factorial
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa4
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa6
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa8
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.speicher_inversion_semicircle_and_gaussian
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.harer_zagier_finiteN_cumulants_exact
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.speicher_l0_twosided_constants
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.quartic_trace_second_variation_nonneg
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.pauliYMPath
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.ym_commutator_nonconvex_witness_pauli
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.austing_wheater_jacobian_thresholds
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqSU
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqU
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.kostant_spinor_majorana_norm_all_N
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.static_l0_positive_analytic_strip_obstruction
+#print axioms OSTQD_P11.BMFANonTracialFreeProb.loop_space_contraction_moment_dominance
+
+-- Module 3: OSTQD_P11.BFGParquetCasimirIR (23 declarations)
+#print axioms OSTQD_P11.BFGParquetCasimirIR.ODTensorTriple
+#print axioms OSTQD_P11.BFGParquetCasimirIR.odChannelProject
+#print axioms OSTQD_P11.BFGParquetCasimirIR.odTensorMul
+#print axioms OSTQD_P11.BFGParquetCasimirIR.odCross
+#print axioms OSTQD_P11.BFGParquetCasimirIR.bfg_10d_d9_uniqueness_theorem
+#print axioms OSTQD_P11.BFGParquetCasimirIR.bfg_vs_a0_gauge_residual_and_rank2
+#print axioms OSTQD_P11.BFGParquetCasimirIR.od_parquet_universal_trace_identity
+#print axioms OSTQD_P11.BFGParquetCasimirIR.hsRingConformalFactor
+#print axioms OSTQD_P11.BFGParquetCasimirIR.hs_ring_conformal_at_d0_exceeds_one
+#print axioms OSTQD_P11.BFGParquetCasimirIR.qSusyBosonScaling
+#print axioms OSTQD_P11.BFGParquetCasimirIR.qSusyFermionScaling
+#print axioms OSTQD_P11.BFGParquetCasimirIR.q_susy_all_order_power_counting_identity
+#print axioms OSTQD_P11.BFGParquetCasimirIR.q_susy_bare_and_dressed_skeleton_nogo
+#print axioms OSTQD_P11.BFGParquetCasimirIR.gapped_q2pi_exponential_freezeout_nogo
+#print axioms OSTQD_P11.BFGParquetCasimirIR.non_susy_2pi_zpe_additive_budget
+#print axioms OSTQD_P11.BFGParquetCasimirIR.fermionicKMSConcavityFn
+#print axioms OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_strict_concavity_deriv2_neg
+#print axioms OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_jensen_finiteN_bound
+#print axioms OSTQD_P11.BFGParquetCasimirIR.simon_holder_spectral_inequality
+#print axioms OSTQD_P11.BFGParquetCasimirIR.bosonic_d9_casimir_gap_and_e0_lower_bound
+#print axioms OSTQD_P11.BFGParquetCasimirIR.susy_1loop_valley_thermal_attraction
+#print axioms OSTQD_P11.BFGParquetCasimirIR.cubic_bounce_floor_monotone
+#print axioms OSTQD_P11.BFGParquetCasimirIR.discrete_od_parquet_real_branch_monotonicity
+
+-- Module 4: OSTQD_P11.GaugedSingletKMSPalais (28 declarations)
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.palaisSliceCodim
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.weylCentrifugalCoeff
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.palais_slice_codim_lower_bound
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.palais_weyl_limit_point_dichotomy
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bmn16FWindingChar1
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bmn_16f_winding_mode_hagedorn_crossing
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.gwwHaarEntropy
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.gww_fenchel_young_free_energy_duality
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bipz1CutFreeEnergy
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bipz2CutFreeEnergy
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bipz_2cut_c1_matching_and_concavity
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.static_gauge_symanzik_sandwich_convex
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.su3_bottcher_wenzel_root_norm_identity
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.su3_casimir_determinant_perfect_square
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.su3_mccormick_box_envelope_soundness
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.su3_concavity_monotonicity_e0_envelope
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bogoliubov_recession_limit_ks_bound
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.aux_resolvent_linear_closure
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.bfss_yukawa_free_c3_identity
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.drude_weight_matsubara_immunity
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.tmBlaschke
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.tmBasis
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.takenaka_malmquist_christoffel_darboux
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.poisson_dirac_comb_log_horizon_bound
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.kubo_ando_congruence_psd_invariance
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.dirichlet_1d_box_cubic_sum_rule_nonvanishing
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.matsubara_jensen_coth_closed_form_bounds
+#print axioms OSTQD_P11.GaugedSingletKMSPalais.realtime_parabolic_outward_padding_soundness
+
+-- Module 5: OSTQD_P11.NoncommutativeUmegakiDPI (18 declarations)
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matLog
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matSqrt
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.logIntegrand
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matLogApprox
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.krausChannel
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.vonNeumannEnt
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.partialTraceRight
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.kadison_schwarz_unital_cp
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matLog_spectral_functoriality
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matLog_integral_representation
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matLog_operator_monotone_concave_and_jensen
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.matMulLog_operator_convex_and_jensen
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_klein_nonneg_eq_iff_and_unitary_inv
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_cptp_dpi
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_joint_convexity
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_pinching_dpi
+#print axioms OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_partial_trace_dpi
+
+-- Module 6: OSTQD_P11.ModularPoincareTrialityBridge (16 declarations)
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.kruskalCoord
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.kruskal_ambient_time_elimination_and_witness
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.borchers_axb_modular_commutator_and_flow
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.minkowskiEta
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.poincareTransGen
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.poincareLorentzGen
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.poincare_iso13_lie_bracket_closure
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.poincare_forward_lightcone_closure
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.so8_triality_s3_relations_and_casimir
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.total_energy_recoil_conservation
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.ozawa_way_incoherent_breakdown_bound
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.clock_phase_flip_and_cat_error_counterexamples
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_pareto_boundary_and_luders_obstruction
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_defect_identity_and_upper_bound
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.sparseBurstScale
+#print axioms OSTQD_P11.ModularPoincareTrialityBridge.araki_woods_sparse_burst_divisibility_gap

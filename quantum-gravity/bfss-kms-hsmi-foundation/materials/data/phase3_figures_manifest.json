@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "all_figures_nonempty": true,
+    "all_four_figures_generated": true
+  },
+  "figures": [
+    {
+      "bytes": 47463,
+      "file": "fig1_bdl_nuclearity_bbpt.pdf",
+      "sha256": "e0182fc05c0d03cbc7f15e251064522bb169d382d30d405f95cd439ae6a96057"
+    },
+    {
+      "bytes": 44766,
+      "file": "fig2_largeN_holonomy_su3_crossover.pdf",
+      "sha256": "3bcefe21485c1548bcc7c5f1c99dcad94ff54aea96068d4de78610879d8caf87"
+    },
+    {
+      "bytes": 41306,
+      "file": "fig3_edfree_resolvent_matsubara.pdf",
+      "sha256": "6b65d0006db5741f766f7de2a8e7e353e3dbec7138562f491b027fba173ce06e"
+    },
+    {
+      "bytes": 44734,
+      "file": "fig4_2pi_zpe_kostant_norm.pdf",
+      "sha256": "e2686b36310debcca786c67af624fa6d0bf4d1222f8aec9163dbdadc72947576"
+    }
+  ],
+  "script": "generate_figures"
+}

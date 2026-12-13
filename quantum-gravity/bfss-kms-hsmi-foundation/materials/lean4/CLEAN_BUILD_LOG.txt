@@ -1,0 +1,483 @@
+⚠ [7190/7206] Built OSTQD_P11.BMFANonTracialFreeProb (41s)
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7191/7206] Ran OSTQD_P11.BMFANonTracialFreeProb:irArts
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BMFANonTracialFreeProb.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7192/7206] Built OSTQD_P11.ModularPoincareTrialityBridge (49s)
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7193/7206] Ran OSTQD_P11.ModularPoincareTrialityBridge:irArts
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/ModularPoincareTrialityBridge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7194/7206] Built OSTQD_P11.NoncommutativeUmegakiDPI (55s)
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7195/7206] Ran OSTQD_P11.NoncommutativeUmegakiDPI:irArts
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/NoncommutativeUmegakiDPI.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7196/7206] Built OSTQD_P11.BFSSNuclearityResonance (59s)
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7197/7206] Ran OSTQD_P11.BFSSNuclearityResonance:irArts
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFSSNuclearityResonance.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7198/7206] Built OSTQD_P11.BFGParquetCasimirIR (65s)
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7199/7206] Ran OSTQD_P11.BFGParquetCasimirIR:irArts
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/BFGParquetCasimirIR.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7200/7206] Built OSTQD_P11.GaugedSingletKMSPalais (69s)
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7201/7206] Ran OSTQD_P11.GaugedSingletKMSPalais:irArts
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P11/GaugedSingletKMSPalais.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7202/7206] Built OSTQD_P11.MainEntry (2.4s)
+info: OSTQD_P11/MainEntry.lean:22:0: 'OSTQD_P11.BFSSNuclearityResonance.bmnCartanBosonPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:23:0: 'OSTQD_P11.BFSSNuclearityResonance.bmnCartanPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:24:0: 'OSTQD_P11.BFSSNuclearityResonance.cartan_zpe_cancellation_and_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:25:0: 'OSTQD_P11.BFSSNuclearityResonance.cartan_partition_tendsto_top_mu_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:26:0: 'OSTQD_P11.BFSSNuclearityResonance.essential_spectrum_schatten_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:27:0: 'OSTQD_P11.BFSSNuclearityResonance.parity_klmn_unit_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:28:0: 'OSTQD_P11.BFSSNuclearityResonance.velocitySupertrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:29:0: 'OSTQD_P11.BFSSNuclearityResonance.oneloop_so9_velocity_supertrace_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:30:0: 'OSTQD_P11.BFSSNuclearityResonance.thermalMassSignFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:31:0: 'OSTQD_P11.BFSSNuclearityResonance.thermal_mass_sign_reversal_high_bw0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:32:0: 'OSTQD_P11.BFSSNuclearityResonance.bbptLagrangian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:33:0: 'OSTQD_P11.BFSSNuclearityResonance.bbptHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:34:0: 'OSTQD_P11.BFSSNuclearityResonance.bbpt_legendre_duality_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:35:0: 'OSTQD_P11.BFSSNuclearityResonance.bbpt_hamiltonian_global_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:36:0: 'OSTQD_P11.BFSSNuclearityResonance.bbpt_resummed_well_depth_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:37:0: 'OSTQD_P11.BFSSNuclearityResonance.coreNuclearitySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:38:0: 'OSTQD_P11.BFSSNuclearityResonance.coreNuclearityBetaStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:39:0: 'OSTQD_P11.BFSSNuclearityResonance.coreNuclearityOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:40:0: 'OSTQD_P11.BFSSNuclearityResonance.core_bdl_theta_splitting_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:41:0: 'OSTQD_P11.BFSSNuclearityResonance.core_bdl_ir_regime_beta_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:42:0: 'OSTQD_P11.BFSSNuclearityResonance.core_bdl_uv_regime_log_order_zero_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:43:0: 'OSTQD_P11.BFSSNuclearityResonance.imsLocalizationPenalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:44:0: 'OSTQD_P11.BFSSNuclearityResonance.ims_penalty_inv_M2_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:45:0: 'OSTQD_P11.BFSSNuclearityResonance.microscopicC3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:46:0: 'OSTQD_P11.BFSSNuclearityResonance.microscopic_c3_color_prefactor_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:47:0: 'OSTQD_P11.BFSSNuclearityResonance.fock_cubic_klmn_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:48:0: 'OSTQD_P11.BFSSNuclearityResonance.hilbert_schmidt_modular_nuclearity_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:49:0: 'OSTQD_P11.BFSSNuclearityResonance.pure_point_hsmi_eigenvector_triviality_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:50:0: 'OSTQD_P11.BFSSNuclearityResonance.core_partition_theta_m2_sign_reversal_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:53:0: 'OSTQD_P11.BMFANonTracialFreeProb.BFSSCommutatorStep' does not depend on any axioms
+info: OSTQD_P11/MainEntry.lean:54:0: 'OSTQD_P11.BMFANonTracialFreeProb.BFSSReachable' does not depend on any axioms
+info: OSTQD_P11/MainEntry.lean:55:0: 'OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_fermion_inclusive_degree_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:56:0: 'OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_total_degree_parity_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:57:0: 'OSTQD_P11.BMFANonTracialFreeProb.commutator_tree_factorial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:58:0: 'OSTQD_P11.BMFANonTracialFreeProb.dyck_carleman_berezanskii_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:59:0: 'OSTQD_P11.BMFANonTracialFreeProb.subgaussian_mgf_from_factorial_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:60:0: 'OSTQD_P11.BMFANonTracialFreeProb.nelson_entire_analytic_vector_from_factorial_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:61:0: 'OSTQD_P11.BMFANonTracialFreeProb.nelson_finite_radius_analytic_from_double_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:62:0: 'OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:63:0: 'OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:64:0: 'OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:65:0: 'OSTQD_P11.BMFANonTracialFreeProb.speicher_inversion_semicircle_and_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:66:0: 'OSTQD_P11.BMFANonTracialFreeProb.harer_zagier_finiteN_cumulants_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:67:0: 'OSTQD_P11.BMFANonTracialFreeProb.speicher_l0_twosided_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:68:0: 'OSTQD_P11.BMFANonTracialFreeProb.quartic_trace_second_variation_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:69:0: 'OSTQD_P11.BMFANonTracialFreeProb.pauliYMPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:70:0: 'OSTQD_P11.BMFANonTracialFreeProb.ym_commutator_nonconvex_witness_pauli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:71:0: 'OSTQD_P11.BMFANonTracialFreeProb.austing_wheater_jacobian_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:72:0: 'OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqSU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:73:0: 'OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:74:0: 'OSTQD_P11.BMFANonTracialFreeProb.kostant_spinor_majorana_norm_all_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:75:0: 'OSTQD_P11.BMFANonTracialFreeProb.static_l0_positive_analytic_strip_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:76:0: 'OSTQD_P11.BMFANonTracialFreeProb.loop_space_contraction_moment_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:79:0: 'OSTQD_P11.BFGParquetCasimirIR.ODTensorTriple' does not depend on any axioms
+info: OSTQD_P11/MainEntry.lean:80:0: 'OSTQD_P11.BFGParquetCasimirIR.odChannelProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:81:0: 'OSTQD_P11.BFGParquetCasimirIR.odTensorMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:82:0: 'OSTQD_P11.BFGParquetCasimirIR.odCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:83:0: 'OSTQD_P11.BFGParquetCasimirIR.bfg_10d_d9_uniqueness_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:84:0: 'OSTQD_P11.BFGParquetCasimirIR.bfg_vs_a0_gauge_residual_and_rank2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:85:0: 'OSTQD_P11.BFGParquetCasimirIR.od_parquet_universal_trace_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:86:0: 'OSTQD_P11.BFGParquetCasimirIR.hsRingConformalFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:87:0: 'OSTQD_P11.BFGParquetCasimirIR.hs_ring_conformal_at_d0_exceeds_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:88:0: 'OSTQD_P11.BFGParquetCasimirIR.qSusyBosonScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:89:0: 'OSTQD_P11.BFGParquetCasimirIR.qSusyFermionScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:90:0: 'OSTQD_P11.BFGParquetCasimirIR.q_susy_all_order_power_counting_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:91:0: 'OSTQD_P11.BFGParquetCasimirIR.q_susy_bare_and_dressed_skeleton_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:92:0: 'OSTQD_P11.BFGParquetCasimirIR.gapped_q2pi_exponential_freezeout_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:93:0: 'OSTQD_P11.BFGParquetCasimirIR.non_susy_2pi_zpe_additive_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:94:0: 'OSTQD_P11.BFGParquetCasimirIR.fermionicKMSConcavityFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:95:0: 'OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_strict_concavity_deriv2_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:96:0: 'OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_jensen_finiteN_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:97:0: 'OSTQD_P11.BFGParquetCasimirIR.simon_holder_spectral_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:98:0: 'OSTQD_P11.BFGParquetCasimirIR.bosonic_d9_casimir_gap_and_e0_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:99:0: 'OSTQD_P11.BFGParquetCasimirIR.susy_1loop_valley_thermal_attraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:100:0: 'OSTQD_P11.BFGParquetCasimirIR.cubic_bounce_floor_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:101:0: 'OSTQD_P11.BFGParquetCasimirIR.discrete_od_parquet_real_branch_monotonicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:104:0: 'OSTQD_P11.GaugedSingletKMSPalais.palaisSliceCodim' depends on axioms: [propext]
+info: OSTQD_P11/MainEntry.lean:105:0: 'OSTQD_P11.GaugedSingletKMSPalais.weylCentrifugalCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:106:0: 'OSTQD_P11.GaugedSingletKMSPalais.palais_slice_codim_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:107:0: 'OSTQD_P11.GaugedSingletKMSPalais.palais_weyl_limit_point_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:108:0: 'OSTQD_P11.GaugedSingletKMSPalais.bmn16FWindingChar1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:109:0: 'OSTQD_P11.GaugedSingletKMSPalais.bmn_16f_winding_mode_hagedorn_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:110:0: 'OSTQD_P11.GaugedSingletKMSPalais.gwwHaarEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:111:0: 'OSTQD_P11.GaugedSingletKMSPalais.gww_fenchel_young_free_energy_duality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:112:0: 'OSTQD_P11.GaugedSingletKMSPalais.bipz1CutFreeEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:113:0: 'OSTQD_P11.GaugedSingletKMSPalais.bipz2CutFreeEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:114:0: 'OSTQD_P11.GaugedSingletKMSPalais.bipz_2cut_c1_matching_and_concavity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:115:0: 'OSTQD_P11.GaugedSingletKMSPalais.static_gauge_symanzik_sandwich_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:116:0: 'OSTQD_P11.GaugedSingletKMSPalais.su3_bottcher_wenzel_root_norm_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:117:0: 'OSTQD_P11.GaugedSingletKMSPalais.su3_casimir_determinant_perfect_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:118:0: 'OSTQD_P11.GaugedSingletKMSPalais.su3_mccormick_box_envelope_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:119:0: 'OSTQD_P11.GaugedSingletKMSPalais.su3_concavity_monotonicity_e0_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:120:0: 'OSTQD_P11.GaugedSingletKMSPalais.bogoliubov_recession_limit_ks_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:121:0: 'OSTQD_P11.GaugedSingletKMSPalais.aux_resolvent_linear_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:122:0: 'OSTQD_P11.GaugedSingletKMSPalais.bfss_yukawa_free_c3_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:123:0: 'OSTQD_P11.GaugedSingletKMSPalais.drude_weight_matsubara_immunity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:124:0: 'OSTQD_P11.GaugedSingletKMSPalais.tmBlaschke' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:125:0: 'OSTQD_P11.GaugedSingletKMSPalais.tmBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:126:0: 'OSTQD_P11.GaugedSingletKMSPalais.takenaka_malmquist_christoffel_darboux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:127:0: 'OSTQD_P11.GaugedSingletKMSPalais.poisson_dirac_comb_log_horizon_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:128:0: 'OSTQD_P11.GaugedSingletKMSPalais.kubo_ando_congruence_psd_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:129:0: 'OSTQD_P11.GaugedSingletKMSPalais.dirichlet_1d_box_cubic_sum_rule_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:130:0: 'OSTQD_P11.GaugedSingletKMSPalais.matsubara_jensen_coth_closed_form_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:131:0: 'OSTQD_P11.GaugedSingletKMSPalais.realtime_parabolic_outward_padding_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:134:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:135:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matSqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:136:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.logIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:137:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matLogApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:138:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.krausChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:139:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:140:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.vonNeumannEnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:141:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.partialTraceRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:142:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.kadison_schwarz_unital_cp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:143:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matLog_spectral_functoriality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:144:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matLog_integral_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:145:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matLog_operator_monotone_concave_and_jensen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:146:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.matMulLog_operator_convex_and_jensen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:147:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_klein_nonneg_eq_iff_and_unitary_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:148:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_cptp_dpi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:149:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_joint_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:150:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_pinching_dpi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:151:0: 'OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_partial_trace_dpi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:154:0: 'OSTQD_P11.ModularPoincareTrialityBridge.kruskalCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:155:0: 'OSTQD_P11.ModularPoincareTrialityBridge.kruskal_ambient_time_elimination_and_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:156:0: 'OSTQD_P11.ModularPoincareTrialityBridge.borchers_axb_modular_commutator_and_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:157:0: 'OSTQD_P11.ModularPoincareTrialityBridge.minkowskiEta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:158:0: 'OSTQD_P11.ModularPoincareTrialityBridge.poincareTransGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:159:0: 'OSTQD_P11.ModularPoincareTrialityBridge.poincareLorentzGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P11/MainEntry.lean:160:0: 'OSTQD_P11.ModularPoincareTrialityBridge.poincare_iso13_lie_bracket_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:161:0: 'OSTQD_P11.ModularPoincareTrialityBridge.poincare_forward_lightcone_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:162:0: 'OSTQD_P11.ModularPoincareTrialityBridge.so8_triality_s3_relations_and_casimir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:163:0: 'OSTQD_P11.ModularPoincareTrialityBridge.total_energy_recoil_conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:164:0: 'OSTQD_P11.ModularPoincareTrialityBridge.ozawa_way_incoherent_breakdown_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:165:0: 'OSTQD_P11.ModularPoincareTrialityBridge.clock_phase_flip_and_cat_error_counterexamples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:166:0: 'OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_pareto_boundary_and_luders_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:167:0: 'OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_defect_identity_and_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P11/MainEntry.lean:168:0: 'OSTQD_P11.ModularPoincareTrialityBridge.sparseBurstScale' depends on axioms: [propext]
+info: OSTQD_P11/MainEntry.lean:169:0: 'OSTQD_P11.ModularPoincareTrialityBridge.araki_woods_sparse_burst_divisibility_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [7204/7206] Built OSTQD_P11 (2.4s)
+Build completed successfully (7206 jobs).

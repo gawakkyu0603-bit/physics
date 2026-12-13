@@ -1,0 +1,1194 @@
+{
+  "total_public_decls": 138,
+  "by_module": {
+    "BFSSNuclearityResonance": {
+      "total": 29,
+      "theorems": 18,
+      "defs_types": 11
+    },
+    "BMFANonTracialFreeProb": {
+      "total": 24,
+      "theorems": 16,
+      "defs_types": 8
+    },
+    "BFGParquetCasimirIR": {
+      "total": 23,
+      "theorems": 15,
+      "defs_types": 8
+    },
+    "GaugedSingletKMSPalais": {
+      "total": 28,
+      "theorems": 20,
+      "defs_types": 8
+    },
+    "NoncommutativeUmegakiDPI": {
+      "total": 18,
+      "theorems": 10,
+      "defs_types": 8
+    },
+    "ModularPoincareTrialityBridge": {
+      "total": 16,
+      "theorems": 11,
+      "defs_types": 5
+    }
+  },
+  "decls": [
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "bmnCartanBosonPartition",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bmnCartanBosonPartition",
+      "line": 47
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "bmnCartanPartition",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bmnCartanPartition",
+      "line": 52
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "cartan_zpe_cancellation_and_positivity",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.cartan_zpe_cancellation_and_positivity",
+      "line": 58
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "cartan_partition_tendsto_top_mu_zero",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.cartan_partition_tendsto_top_mu_zero",
+      "line": 82
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "essential_spectrum_schatten_nogo",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.essential_spectrum_schatten_nogo",
+      "line": 177
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "parity_klmn_unit_saturation",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.parity_klmn_unit_saturation",
+      "line": 209
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "velocitySupertrace",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.velocitySupertrace",
+      "line": 240
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "oneloop_so9_velocity_supertrace_vanishing",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.oneloop_so9_velocity_supertrace_vanishing",
+      "line": 246
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "thermalMassSignFactor",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.thermalMassSignFactor",
+      "line": 257
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "thermal_mass_sign_reversal_high_bw0",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.thermal_mass_sign_reversal_high_bw0",
+      "line": 263
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "bbptLagrangian",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bbptLagrangian",
+      "line": 297
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "bbptHamiltonian",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bbptHamiltonian",
+      "line": 301
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "bbpt_legendre_duality_exact",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bbpt_legendre_duality_exact",
+      "line": 307
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "bbpt_hamiltonian_global_bounds",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bbpt_hamiltonian_global_bounds",
+      "line": 342
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "bbpt_resummed_well_depth_bounds",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.bbpt_resummed_well_depth_bounds",
+      "line": 403
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "coreNuclearitySplit",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.coreNuclearitySplit",
+      "line": 439
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "coreNuclearityBetaStar",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.coreNuclearityBetaStar",
+      "line": 444
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "coreNuclearityOptimal",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.coreNuclearityOptimal",
+      "line": 448
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "core_bdl_theta_splitting_optimal",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.core_bdl_theta_splitting_optimal",
+      "line": 454
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "core_bdl_ir_regime_beta_uniform",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.core_bdl_ir_regime_beta_uniform",
+      "line": 500
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "core_bdl_uv_regime_log_order_zero_plus",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.core_bdl_uv_regime_log_order_zero_plus",
+      "line": 516
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "imsLocalizationPenalty",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.imsLocalizationPenalty",
+      "line": 572
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "ims_penalty_inv_M2_decay",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.ims_penalty_inv_M2_decay",
+      "line": 577
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "def",
+      "name": "microscopicC3",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.microscopicC3",
+      "line": 611
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "microscopic_c3_color_prefactor_limit",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.microscopic_c3_color_prefactor_limit",
+      "line": 616
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "fock_cubic_klmn_form_bound",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.fock_cubic_klmn_form_bound",
+      "line": 663
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "hilbert_schmidt_modular_nuclearity_ratio_bound",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.hilbert_schmidt_modular_nuclearity_ratio_bound",
+      "line": 755
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "pure_point_hsmi_eigenvector_triviality_core",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.pure_point_hsmi_eigenvector_triviality_core",
+      "line": 874
+    },
+    {
+      "module": "BFSSNuclearityResonance",
+      "namespace": "OSTQD_P11.BFSSNuclearityResonance",
+      "kind": "theorem",
+      "name": "core_partition_theta_m2_sign_reversal_counterexample",
+      "fqn": "OSTQD_P11.BFSSNuclearityResonance.core_partition_theta_m2_sign_reversal_counterexample",
+      "line": 937
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "inductive",
+      "name": "BFSSCommutatorStep",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.BFSSCommutatorStep",
+      "line": 42
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "inductive",
+      "name": "BFSSReachable",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.BFSSReachable",
+      "line": 53
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "bfss_16f_fermion_inclusive_degree_law",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_fermion_inclusive_degree_law",
+      "line": 67
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "bfss_16f_total_degree_parity_bound",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.bfss_16f_total_degree_parity_bound",
+      "line": 96
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "commutator_tree_factorial_bound",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.commutator_tree_factorial_bound",
+      "line": 130
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "dyck_carleman_berezanskii_comparison",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.dyck_carleman_berezanskii_comparison",
+      "line": 169
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "subgaussian_mgf_from_factorial_moments",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.subgaussian_mgf_from_factorial_moments",
+      "line": 188
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "nelson_entire_analytic_vector_from_factorial_moments",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.nelson_entire_analytic_vector_from_factorial_moments",
+      "line": 220
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "nelson_finite_radius_analytic_from_double_factorial",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.nelson_finite_radius_analytic_from_double_factorial",
+      "line": 283
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "evenFreeKappa4",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa4",
+      "line": 353
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "evenFreeKappa6",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa6",
+      "line": 357
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "evenFreeKappa8",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.evenFreeKappa8",
+      "line": 361
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "speicher_inversion_semicircle_and_gaussian",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.speicher_inversion_semicircle_and_gaussian",
+      "line": 371
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "harer_zagier_finiteN_cumulants_exact",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.harer_zagier_finiteN_cumulants_exact",
+      "line": 385
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "speicher_l0_twosided_constants",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.speicher_l0_twosided_constants",
+      "line": 411
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "quartic_trace_second_variation_nonneg",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.quartic_trace_second_variation_nonneg",
+      "line": 475
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "pauliYMPath",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.pauliYMPath",
+      "line": 590
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "ym_commutator_nonconvex_witness_pauli",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.ym_commutator_nonconvex_witness_pauli",
+      "line": 602
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "austing_wheater_jacobian_thresholds",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.austing_wheater_jacobian_thresholds",
+      "line": 659
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "kostantMajoranaNormSqSU",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqSU",
+      "line": 682
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "def",
+      "name": "kostantMajoranaNormSqU",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.kostantMajoranaNormSqU",
+      "line": 686
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "kostant_spinor_majorana_norm_all_N",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.kostant_spinor_majorana_norm_all_N",
+      "line": 694
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "static_l0_positive_analytic_strip_obstruction",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.static_l0_positive_analytic_strip_obstruction",
+      "line": 768
+    },
+    {
+      "module": "BMFANonTracialFreeProb",
+      "namespace": "OSTQD_P11.BMFANonTracialFreeProb",
+      "kind": "theorem",
+      "name": "loop_space_contraction_moment_dominance",
+      "fqn": "OSTQD_P11.BMFANonTracialFreeProb.loop_space_contraction_moment_dominance",
+      "line": 899
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "structure",
+      "name": "ODTensorTriple",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.ODTensorTriple",
+      "line": 50
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "odChannelProject",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.odChannelProject",
+      "line": 57
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "odTensorMul",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.odTensorMul",
+      "line": 62
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "odCross",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.odCross",
+      "line": 71
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "bfg_10d_d9_uniqueness_theorem",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.bfg_10d_d9_uniqueness_theorem",
+      "line": 85
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "bfg_vs_a0_gauge_residual_and_rank2",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.bfg_vs_a0_gauge_residual_and_rank2",
+      "line": 120
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "od_parquet_universal_trace_identity",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.od_parquet_universal_trace_identity",
+      "line": 152
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "hsRingConformalFactor",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.hsRingConformalFactor",
+      "line": 189
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "hs_ring_conformal_at_d0_exceeds_one",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.hs_ring_conformal_at_d0_exceeds_one",
+      "line": 197
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "qSusyBosonScaling",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.qSusyBosonScaling",
+      "line": 245
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "qSusyFermionScaling",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.qSusyFermionScaling",
+      "line": 254
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "q_susy_all_order_power_counting_identity",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.q_susy_all_order_power_counting_identity",
+      "line": 264
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "q_susy_bare_and_dressed_skeleton_nogo",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.q_susy_bare_and_dressed_skeleton_nogo",
+      "line": 277
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "gapped_q2pi_exponential_freezeout_nogo",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.gapped_q2pi_exponential_freezeout_nogo",
+      "line": 303
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "non_susy_2pi_zpe_additive_budget",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.non_susy_2pi_zpe_additive_budget",
+      "line": 338
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "def",
+      "name": "fermionicKMSConcavityFn",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.fermionicKMSConcavityFn",
+      "line": 361
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "fermionic_kms_strict_concavity_deriv2_neg",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_strict_concavity_deriv2_neg",
+      "line": 421
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "fermionic_kms_jensen_finiteN_bound",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.fermionic_kms_jensen_finiteN_bound",
+      "line": 562
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "simon_holder_spectral_inequality",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.simon_holder_spectral_inequality",
+      "line": 577
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "bosonic_d9_casimir_gap_and_e0_lower_bound",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.bosonic_d9_casimir_gap_and_e0_lower_bound",
+      "line": 631
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "susy_1loop_valley_thermal_attraction",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.susy_1loop_valley_thermal_attraction",
+      "line": 658
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "cubic_bounce_floor_monotone",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.cubic_bounce_floor_monotone",
+      "line": 698
+    },
+    {
+      "module": "BFGParquetCasimirIR",
+      "namespace": "OSTQD_P11.BFGParquetCasimirIR",
+      "kind": "theorem",
+      "name": "discrete_od_parquet_real_branch_monotonicity",
+      "fqn": "OSTQD_P11.BFGParquetCasimirIR.discrete_od_parquet_real_branch_monotonicity",
+      "line": 738
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "palaisSliceCodim",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.palaisSliceCodim",
+      "line": 56
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "weylCentrifugalCoeff",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.weylCentrifugalCoeff",
+      "line": 62
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "palais_slice_codim_lower_bound",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.palais_slice_codim_lower_bound",
+      "line": 128
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "palais_weyl_limit_point_dichotomy",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.palais_weyl_limit_point_dichotomy",
+      "line": 244
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "bmn16FWindingChar1",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bmn16FWindingChar1",
+      "line": 288
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "bmn_16f_winding_mode_hagedorn_crossing",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bmn_16f_winding_mode_hagedorn_crossing",
+      "line": 296
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "gwwHaarEntropy",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.gwwHaarEntropy",
+      "line": 345
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "gww_fenchel_young_free_energy_duality",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.gww_fenchel_young_free_energy_duality",
+      "line": 356
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "bipz1CutFreeEnergy",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bipz1CutFreeEnergy",
+      "line": 453
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "bipz2CutFreeEnergy",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bipz2CutFreeEnergy",
+      "line": 459
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "bipz_2cut_c1_matching_and_concavity",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bipz_2cut_c1_matching_and_concavity",
+      "line": 469
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "static_gauge_symanzik_sandwich_convex",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.static_gauge_symanzik_sandwich_convex",
+      "line": 599
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "su3_bottcher_wenzel_root_norm_identity",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.su3_bottcher_wenzel_root_norm_identity",
+      "line": 623
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "su3_casimir_determinant_perfect_square",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.su3_casimir_determinant_perfect_square",
+      "line": 650
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "su3_mccormick_box_envelope_soundness",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.su3_mccormick_box_envelope_soundness",
+      "line": 679
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "su3_concavity_monotonicity_e0_envelope",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.su3_concavity_monotonicity_e0_envelope",
+      "line": 695
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "bogoliubov_recession_limit_ks_bound",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bogoliubov_recession_limit_ks_bound",
+      "line": 726
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "aux_resolvent_linear_closure",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.aux_resolvent_linear_closure",
+      "line": 761
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "bfss_yukawa_free_c3_identity",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.bfss_yukawa_free_c3_identity",
+      "line": 795
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "drude_weight_matsubara_immunity",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.drude_weight_matsubara_immunity",
+      "line": 933
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "tmBlaschke",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.tmBlaschke",
+      "line": 1043
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "def",
+      "name": "tmBasis",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.tmBasis",
+      "line": 1047
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "takenaka_malmquist_christoffel_darboux",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.takenaka_malmquist_christoffel_darboux",
+      "line": 1054
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "poisson_dirac_comb_log_horizon_bound",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.poisson_dirac_comb_log_horizon_bound",
+      "line": 1143
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "kubo_ando_congruence_psd_invariance",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.kubo_ando_congruence_psd_invariance",
+      "line": 1201
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "dirichlet_1d_box_cubic_sum_rule_nonvanishing",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.dirichlet_1d_box_cubic_sum_rule_nonvanishing",
+      "line": 1259
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "matsubara_jensen_coth_closed_form_bounds",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.matsubara_jensen_coth_closed_form_bounds",
+      "line": 1318
+    },
+    {
+      "module": "GaugedSingletKMSPalais",
+      "namespace": "OSTQD_P11.GaugedSingletKMSPalais",
+      "kind": "theorem",
+      "name": "realtime_parabolic_outward_padding_soundness",
+      "fqn": "OSTQD_P11.GaugedSingletKMSPalais.realtime_parabolic_outward_padding_soundness",
+      "line": 1441
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "matLog",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matLog",
+      "line": 49
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "matSqrt",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matSqrt",
+      "line": 55
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "logIntegrand",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.logIntegrand",
+      "line": 61
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "matLogApprox",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matLogApprox",
+      "line": 66
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "krausChannel",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.krausChannel",
+      "line": 71
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "quantumRelEnt",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt",
+      "line": 76
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "vonNeumannEnt",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.vonNeumannEnt",
+      "line": 81
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "def",
+      "name": "partialTraceRight",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.partialTraceRight",
+      "line": 86
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "kadison_schwarz_unital_cp",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.kadison_schwarz_unital_cp",
+      "line": 908
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "matLog_spectral_functoriality",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matLog_spectral_functoriality",
+      "line": 1093
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "matLog_integral_representation",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matLog_integral_representation",
+      "line": 1180
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "matLog_operator_monotone_concave_and_jensen",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matLog_operator_monotone_concave_and_jensen",
+      "line": 1220
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "matMulLog_operator_convex_and_jensen",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.matMulLog_operator_convex_and_jensen",
+      "line": 1484
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "quantumRelEnt_klein_nonneg_eq_iff_and_unitary_inv",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_klein_nonneg_eq_iff_and_unitary_inv",
+      "line": 1697
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "quantumRelEnt_cptp_dpi",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_cptp_dpi",
+      "line": 2238
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "quantumRelEnt_joint_convexity",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_joint_convexity",
+      "line": 2564
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "quantumRelEnt_pinching_dpi",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_pinching_dpi",
+      "line": 2659
+    },
+    {
+      "module": "NoncommutativeUmegakiDPI",
+      "namespace": "OSTQD_P11.NoncommutativeUmegakiDPI",
+      "kind": "theorem",
+      "name": "quantumRelEnt_partial_trace_dpi",
+      "fqn": "OSTQD_P11.NoncommutativeUmegakiDPI.quantumRelEnt_partial_trace_dpi",
+      "line": 2689
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "def",
+      "name": "kruskalCoord",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.kruskalCoord",
+      "line": 40
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "kruskal_ambient_time_elimination_and_witness",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.kruskal_ambient_time_elimination_and_witness",
+      "line": 50
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "borchers_axb_modular_commutator_and_flow",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.borchers_axb_modular_commutator_and_flow",
+      "line": 94
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "def",
+      "name": "minkowskiEta",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.minkowskiEta",
+      "line": 115
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "def",
+      "name": "poincareTransGen",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.poincareTransGen",
+      "line": 119
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "def",
+      "name": "poincareLorentzGen",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.poincareLorentzGen",
+      "line": 124
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "poincare_iso13_lie_bracket_closure",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.poincare_iso13_lie_bracket_closure",
+      "line": 167
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "poincare_forward_lightcone_closure",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.poincare_forward_lightcone_closure",
+      "line": 268
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "so8_triality_s3_relations_and_casimir",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.so8_triality_s3_relations_and_casimir",
+      "line": 311
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "total_energy_recoil_conservation",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.total_energy_recoil_conservation",
+      "line": 348
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "ozawa_way_incoherent_breakdown_bound",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.ozawa_way_incoherent_breakdown_bound",
+      "line": 375
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "clock_phase_flip_and_cat_error_counterexamples",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.clock_phase_flip_and_cat_error_counterexamples",
+      "line": 402
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "non_pvm_pareto_boundary_and_luders_obstruction",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_pareto_boundary_and_luders_obstruction",
+      "line": 511
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "non_pvm_defect_identity_and_upper_bound",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.non_pvm_defect_identity_and_upper_bound",
+      "line": 549
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "def",
+      "name": "sparseBurstScale",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.sparseBurstScale",
+      "line": 630
+    },
+    {
+      "module": "ModularPoincareTrialityBridge",
+      "namespace": "OSTQD_P11.ModularPoincareTrialityBridge",
+      "kind": "theorem",
+      "name": "araki_woods_sparse_burst_divisibility_gap",
+      "fqn": "OSTQD_P11.ModularPoincareTrialityBridge.araki_woods_sparse_burst_divisibility_gap",
+      "line": 641
+    }
+  ],
+  "hygiene": {
+    "files_checked": [
+      "CLEAN_BUILD_LOG.txt",
+      "FORMAL_TO_CLAIM_MAP.md",
+      "OSTQD_P11/BFGParquetCasimirIR.lean",
+      "OSTQD_P11/BFSSNuclearityResonance.lean",
+      "OSTQD_P11/BMFANonTracialFreeProb.lean",
+      "OSTQD_P11/GaugedSingletKMSPalais.lean",
+      "OSTQD_P11/MainEntry.lean",
+      "OSTQD_P11/ModularPoincareTrialityBridge.lean",
+      "OSTQD_P11/NoncommutativeUmegakiDPI.lean",
+      "OSTQD_P11.lean",
+      "lake-manifest.json",
+      "lakefile.toml",
+      "lean-toolchain"
+    ],
+    "local_only_excluded": [
+      "CACHE_MANIFEST.json"
+    ],
+    "encoding_issues": [],
+    "forbidden_code_hits": [],
+    "forbidden_raw_hits": [],
+    "internal_id_hits": [],
+    "path_leak_hits": []
+  },
+  "main_entry_bijection": {
+    "exists": true,
+    "public_decl_count": 138,
+    "print_axioms_count": 138,
+    "missing": [],
+    "extra": [],
+    "duplicates": [],
+    "bijection_ok": true
+  },
+  "build_audit": {
+    "replayed_count": 0,
+    "replayed_lines": [],
+    "error_count": 0,
+    "error_lines": [],
+    "non_module_warning_count": 0,
+    "non_module_warning_lines": [],
+    "axioms_verified_count": 138,
+    "missing_from_log": [],
+    "extra_in_log": [],
+    "disallowed_axioms": {},
+    "all_axioms_clean": true,
+    "axiom_histogram": {
+      "Classical.choice": 133,
+      "Quot.sound": 133,
+      "propext": 135
+    },
+    "zero_axiom_decls": 3
+  }
+}

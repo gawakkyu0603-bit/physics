@@ -567,6 +567,60 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-bfss-kms-hsmi-foundation",
+      "field": "quantum-gravity",
+      "archive_slug": "bfss-kms-hsmi-foundation",
+      "title": "Nonperturbative Modular Nuclearity, Non-Tracial KMS Obstructions, and Observer-Separated Bridge Foundations in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-13",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 11,
+      "source_path": "quantum-gravity/bfss-kms-hsmi-foundation/materials",
+      "content_prefix": "ostqd-bfss-kms-hsmi-foundation-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "BFSS Modular Nuclearity and Non-Tracial KMS Obstructions",
+      "summary": {
+        "en": "Isolated-core modular nuclearity, hard-wall and compact-map obstructions, conditional non-tracial KMS bounds, and observer-separated continuum bridge foundations."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Why a finite thermal matrix core can obstruct emerging time, and what remains open."
+        },
+        "student": {
+          "en": "Work through modular nuclearity, moment bounds, KMS and the finite-box dilemma."
+        },
+        "expert": {
+          "en": "Theorem-level hypotheses, scoped certificates, continuum obstructions and verification limits."
+        }
+      },
+      "scope": {
+        "en": [
+          "Isolated-core nuclearity and finite-box obstructions are distinct from an interacting continuum HSMI construction.",
+          "Non-tracial KMS, large-N, modular-Poincaré and operational claims are conditional where stated; exact finite-dimensional and numerical certificates are not continuum existence proofs."
+        ]
+      },
+      "hero_figure": "ostqd-bfss-kms-hsmi-foundation-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-bfss-kms-hsmi-foundation.pdf",
+          "source_path": "quantum-gravity/bfss-kms-hsmi-foundation/materials/paper/main.pdf",
+          "sha256": "c631cd98e6701b189348320d3da30e2a9c66a395cdb93898781e4473e3c997e9",
+          "page_count": 74
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",
