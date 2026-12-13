@@ -18,6 +18,8 @@ The [manuscript](https://aixiv.science/abs/aixiv.261213.000001) separates state 
 
 ## Observer-separated open dynamics in 2D dilaton gravity
 
+[Manuscript](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-sk-jt.pdf) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000002) · 42 pages · 94 references
+
 | Manuscript topic | General | STEM | Specialist |
 | --- | --- | --- | --- |
 | §1: baseline and motivation | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-continuation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-foundation) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-baseline) |
@@ -31,6 +33,8 @@ The [manuscript](https://aixiv.science/abs/aixiv.261213.000001) separates state 
 | §§7–9: evidence and open problems | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/general.html#general-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/student.html#student-evidence) | [Section](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/expert.html#expert-evidence) |
 
 ## Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras
+
+[Manuscript](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-layer2-type2.pdf) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000003) · 35 pages · 72 references
 
 | Manuscript topic | General | STEM | Specialist |
 | --- | --- | --- | --- |

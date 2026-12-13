@@ -1,6 +1,6 @@
 # Verification and Trust Boundary (OSTQD-SK)
 
-**Date:** November 28, 2026  
+**Date:** December 13, 2026  
 **Manuscript:** *Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions*
 
 This document specifies exactly what is machine-checked in Lean 4.36.0 (**40 public declarations**), what is proved analytically in the manuscript, what is audited numerically via categorized Python suites F1–F6 (**309 scientific numeric fields**, seed `20261127`), and what physical identifications, continuum steps, and conceptual proposals lie outside all three verification layers.
@@ -25,6 +25,11 @@ grep -rnE '(^|[^A-Za-z0-9_])(sorry|admit|axiom|constant|unsafe|sorryAx)([^A-Za-z
 ### Explicit trust boundary (40 public declarations)
 
 Formal verification certifies only the exact hypotheses and conclusions written in Lean; mapping those algebraic and ODE lemmas to physical interpretations, continuum distributions, or open-system design proposals lies outside the proof assistant.
+
+Two examples illustrate how to read the claim index in §8 and Table 3.
+
+- In §4, `jt_evaporating_variance_ode` verifies the variance equation and `jt_evaporating_nongaussian_cumulants_ode` verifies the frozen equations, initial values and signs for $n=3,4$. The integrating factor in the proof of Proposition 2 yields Eq. (33) for every $n\ge 2$. This last step is analytic. F3 compares the frozen process with an approximation that includes state-dependent feedback.
+- In §5, `mellin_contact_kernel_psd_and_extension_positivity` proves positivity at each frequency, scalar sufficiency for a zeroth-order point contact and necessity conditional on a sequence with vanishing quadratic form. Proposition 3 constructs that sequence and derives the spectral value of $c_*$ in Eq. (49), the distributional comparison of regulators and the argument for higher derivatives at the origin. F4 checks a smooth-band example.
 
 | Manuscript result | Machine-checked Lean 4.36.0 core (40 public declarations) | Physical / continuum / conceptual steps outside Lean |
 | --- | --- | --- |
@@ -71,4 +76,4 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/verify_paper2_sk_jt.py
 
 ## 3. LaTeX Manuscript Build (`paper/`)
 
-Compiled with WSL TeX Live 2023 (`pdflatex` + `bibtex`, including pre-built `main.bbl` for arXiv submission): **42 pages**, **94 cited references**, **4 vector PDF figures**, zero errors, zero BibTeX warnings, zero hyperref warnings, zero undefined citations or references, zero overfull/underfull boxes, and complete Abstract on Page 1.
+The **42-page** manuscript uses **94 cited references** and **four vector PDF figures**. The build used pdfTeX 1.40.26 and BibTeX 0.99d (TeX Live 2025/dev, Debian). All citations and cross-references resolved. The final run reported no overfull or underfull boxes, and BibTeX reported no warnings. The `epstopdf` package reported that shell escape was disabled. All figures were already in PDF format.

@@ -87,7 +87,7 @@
       "title": "Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity",
       "subtitle": "KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions",
       "author": "Yohtaro Soga",
-      "date": "2026-11-28",
+      "date": "2026-12-13",
       "version": "1",
       "series": "ostqd",
       "series_order": 2,
@@ -103,7 +103,7 @@
       ],
       "short_title": "OSTQD–SK/JT",
       "summary": {
-        "en": "A thermal open-system continuation of OSTQD: KMS covariance and uniform-contraction tracking, frozen-coefficient JT cumulants and an exactly reversible energy jump model, and the constructive Mellin positive-type extension of a free chiral horizon defect."
+        "en": "Two states can agree on all exterior measurements yet give different responses to a detector crossing a horizon. A free chiral field illustrates this distinction. A separate calculation in JT gravity tracks how energy fluctuations depend on thermal feedback."
       },
       "audience_descriptions": {
         "general": {
@@ -118,8 +118,8 @@
       },
       "scope": {
         "en": [
-          "The guides cover SK normalization, KMS covariance and tracking, JT fluctuation closures and a non-explosive detailed-balance process, the sharp smooth-band contact threshold and non-normal quasifree state, per-port locking and separate scattering and information benchmarks.",
-          "The free-current Mellin construction is a positive-type state in the specified model, not a microscopic gravitational mechanism or a universal firewall. General observer instruments and a controlled dynamical endpoint remain open."
+          "The guides cover thermal covariance and tracking, JT energy cumulants and reversible jumps, and a sharp bound on detector response for smooth dephasing in a finite frequency band. Section 1.3 of the paper maps each result to its assumptions and numerical checks.",
+          "The horizon bound concerns a free current and a specified class of point contacts. The relevance of this construction to a dynamical gravitational horizon remains open. Section 8 distinguishes the Lean statements from the continuum proofs."
         ]
       },
       "hero_figure": "ostqd-sk-jt-overview",
@@ -129,11 +129,11 @@
           "label": "Paper",
           "path": "downloads/ostqd-sk-jt.pdf",
           "source_path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1/paper/main.pdf",
-          "sha256": "cdc640d99df6a64483964943d2d3c604f50f72368f4031ed82165335225ae656",
+          "sha256": "b12b94e4893223ff96a0419c1001a112d6917088cae9cbdadf1003dbf9ef752b",
           "page_count": 42
         }
       ],
-      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+      "downloads_intro": "Read the paper or explore its source files and reproduction materials."
     },
     {
       "slug": "ostqd-layer2-type2",
@@ -141,7 +141,7 @@
       "archive_slug": "observer-separated-selective-instruments-type-ii",
       "title": "Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras",
       "author": "Yohtaro Soga",
-      "date": "2026-11-28",
+      "date": "2026-12-13",
       "version": "1",
       "series": "ostqd",
       "series_order": 3,
@@ -157,7 +157,7 @@
       ],
       "short_title": "OSTQD–Layer 2 / Type II",
       "summary": {
-        "en": "The third OSTQD study develops selective instruments on causal observer contexts, conditional steering obstructions and Born-weighted branch records, a semifinite entropy split, sharp non-isometric pullback bounds and causal/linear controls on branch coupling."
+        "en": "The paper identifies when preserving every conditional state rules out informative measurements and when observers can compare records across a sequence of operations. It derives a semifinite entropy identity and sharp bounds on measurement weights under non-isometric maps, with additional hypotheses for black-hole applications."
       },
       "audience_descriptions": {
         "general": {
@@ -183,8 +183,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-layer2-type2.pdf",
           "source_path": "quantum-gravity/observer-separated-selective-instruments-type-ii/materials/paper/main.pdf",
-          "sha256": "37e9211ec7d67ea465bf461c609a003769b8acb134a0acd79d6e77f3024ef293",
-          "page_count": 31
+          "sha256": "642b0d238872082cd4b47aae45cc1f86b83dfe5171a5b721ddde61063d3d7305",
+          "page_count": 35
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."

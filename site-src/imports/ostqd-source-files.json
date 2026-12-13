@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "papers": [],
+  "source_commit": "053c1434371e18ddce71603d31f233cc62d4c8fc",
+  "published_materials": [
+    {
+      "series_order": 2,
+      "slug": "ostqd-sk-jt",
+      "source_path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1",
+      "title": "Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions",
+      "date": "2026-12-13",
+      "document": {
+        "id": "main",
+        "label": "Paper",
+        "path": "downloads/ostqd-sk-jt.pdf",
+        "source_path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1/paper/main.pdf",
+        "sha256": "b12b94e4893223ff96a0419c1001a112d6917088cae9cbdadf1003dbf9ef752b",
+        "page_count": 42
+      },
+      "preprint_url": "https://aixiv.science/abs/aixiv.261213.000002",
+      "source_manifest_sha256": "77ee93260fd386758d1d9ab881e7f4ffddc0964f940cdd3e69fe891fce3d9d95",
+      "files": {
+        "VERIFICATION.md": {
+          "previous_sha256": "6e734924f9c174c4b42a2afc6195affd5a61282156aa4e42e98331662411047d",
+          "published_sha256": "874c4257305228762cf94a01a6e1d763fff0720bdaeb4b9e8d28f4ea58e04d12"
+        },
+        "lean4/README.md": {
+          "previous_sha256": "273ab7283c47a282b20841e2e6b0385c1d192f70eddd259e8f10bfa525449d2d",
+          "published_sha256": "19228a19785ab60db20a60af0fdf13c31eaf59defc2c81ff54100d2190ccbb62"
+        },
+        "paper/main.bbl": {
+          "previous_sha256": "214f288a003c7ea03e6624a2e50bbac2f48ef57bc75e2c7a17b85df43eec6152",
+          "published_sha256": "7e20e6b65c510a99dfcbd350ba741b90f02712194a133e4166660c7b25b5ce56"
+        },
+        "paper/main.pdf": {
+          "previous_sha256": "cdc640d99df6a64483964943d2d3c604f50f72368f4031ed82165335225ae656",
+          "published_sha256": "b12b94e4893223ff96a0419c1001a112d6917088cae9cbdadf1003dbf9ef752b"
+        },
+        "paper/main.tex": {
+          "previous_sha256": "3c32956bbf75c26577e4b7a324c43ecec3257324e56f77edc0e3df2947856eb3",
+          "published_sha256": "551402622bda706f1c96ab86070ca0d61e964dc38539e70cec0f591fbed77c00"
+        },
+        "paper/references.bib": {
+          "previous_sha256": "042451d4b99f8f01d604f980c8dc0654bee75d4106845548024bcd3e8d5f805c",
+          "published_sha256": "dd13ccb89d5355aa4cf698ea2d705cc4439527838c9eb888e15f627d583b1de9"
+        }
+      }
+    },
+    {
+      "series_order": 3,
+      "slug": "ostqd-layer2-type2",
+      "source_path": "quantum-gravity/observer-separated-selective-instruments-type-ii/materials",
+      "title": "Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras",
+      "date": "2026-12-13",
+      "document": {
+        "id": "main",
+        "label": "Paper",
+        "path": "downloads/ostqd-layer2-type2.pdf",
+        "source_path": "quantum-gravity/observer-separated-selective-instruments-type-ii/materials/paper/main.pdf",
+        "sha256": "642b0d238872082cd4b47aae45cc1f86b83dfe5171a5b721ddde61063d3d7305",
+        "page_count": 35
+      },
+      "preprint_url": "https://aixiv.science/abs/aixiv.261213.000003",
+      "source_manifest_sha256": "7a655403f139f4831c4d35cf0ce8a9c8633c3101f06e32bd265b0174bf675702",
+      "files": {
+        "PRIOR_ART.md": {
+          "previous_sha256": "fc9832c33c3c50de3dd9b828dc725f680cc79a313b164ba2a988474bae077d7d",
+          "published_sha256": "b5bb8706fdb532dc86deec61515018e6c46fef3c4646a5b171b6538ddb76a252"
+        },
+        "VERIFICATION.md": {
+          "previous_sha256": "5b497653bb906f825d94db6fbe32f14dad30c54fbbd5ff3c8b0ac3cfba93cf50",
+          "published_sha256": "a14a130f84ab3272a63346087b4d9cb979dbdea7f1d6f712049ddcdbc07d93e1"
+        },
+        "paper/main.bbl": {
+          "previous_sha256": "07a9406fc9e8f224ce65b2b6ea328e77c637b60fb0173fb21c7810c9453c7a5a",
+          "published_sha256": "d3d759a78e97602110d0ad58dc317fb56a8ea8cabc571df6fe2ec4896220ee0c"
+        },
+        "paper/main.pdf": {
+          "previous_sha256": "37e9211ec7d67ea465bf461c609a003769b8acb134a0acd79d6e77f3024ef293",
+          "published_sha256": "642b0d238872082cd4b47aae45cc1f86b83dfe5171a5b721ddde61063d3d7305"
+        },
+        "paper/main.tex": {
+          "previous_sha256": "bde57256eba52a9a937e930580f515fecf6c7b5eb1d61383029bada576e3f40a",
+          "published_sha256": "5da0e58ce341779f2a6e261b9699030b849750651c3c741daefff33c739bbf6f"
+        },
+        "paper/references.bib": {
+          "previous_sha256": "f5f6ac776c90bc8aa528cbb28366f283e7a14e24ea562e5ee6535eefa87f597b",
+          "published_sha256": "b0693de486f895e4ac6397908fc3454e19f3d65b777b88fd1d95f8ba3518ff14"
+        }
+      }
+    }
+  ]
+}

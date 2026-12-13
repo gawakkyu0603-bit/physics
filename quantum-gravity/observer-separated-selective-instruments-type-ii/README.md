@@ -1,8 +1,8 @@
 # Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras
 
-Yohtaro Soga · November 28, 2026
+Yohtaro Soga · December 13, 2026
 
-[Citation metadata](CITATION.cff) · [Series index](../README.md)
+[aiXiv](https://aixiv.science/abs/aixiv.261213.000003) · [Citation metadata](CITATION.cff) · [Series index](../README.md)
 
 Conditional steering obstructions and contextual Born records; a general semifinite entropy split and conditional gravity identity; uniformly sharp polar pullback bounds; causal sequential emission and five distinct branch-coupling checks.
 

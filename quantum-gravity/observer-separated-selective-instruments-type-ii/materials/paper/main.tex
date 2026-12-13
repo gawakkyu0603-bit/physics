@@ -6,7 +6,7 @@
 \usepackage[margin=2.3cm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{graphicx}
-\usepackage{booktabs}
+\usepackage{booktabs,longtable}
 \usepackage{array}
 \usepackage{microtype}
 \usepackage{xcolor}
@@ -44,6 +44,8 @@
 \newcommand{\cE}{\mathcal{E}}
 \newcommand{\cF}{\mathcal{F}}
 \newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
 \newcommand{\cL}{\mathcal{L}}
 \newcommand{\cM}{\mathcal{M}}
 \newcommand{\cN}{\mathcal{N}}
@@ -63,22 +65,25 @@
 Born-Weighted Branching, and Non-Isometric\\
 Pullback Defects in Type~II Gravitational Algebras}}
 
-\author{Yohtaro Soga\thanks{Independent researcher. Correspondence: \href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}. Author contributions and AI assistance are disclosed in the Author Contributions and AI Disclosure section.}}
+\author{Yohtaro Soga\thanks{Independent researcher. Correspondence via the \href{https://aixiv.science/abs/aixiv.261213.000003}{aiXiv author profile}. Author contributions and AI assistance are disclosed in the Author Contributions and AI Disclosure section.}}
 
-\date{November 28, 2026}
+\date{December 13, 2026}
 
 \begin{document}
 \maketitle
 \vspace{-1.2em}
-\begin{abstract}\small
-Continuing our studies of finite-dimensional Observer-Separated Two-Time Quantum Dynamics (OSTQD) \cite{Soga2026OSTQD} and 2D dilaton-gravity Schwinger--Keldysh (SK) open-system audits \cite{Soga2026OSTQDSK}, we address the Layer~1/Layer~2 boundary isolated in \cite{Soga2026OSTQDSK}: non-selective CPTP / SK reductions leave selective Kraus unravelings non-unique and cannot explain single-shot factual divergence between an infalling horizon observer $A$ and a distant exterior observer $B$. Organizing observer-indexed selective instruments $\{\cI_{O,c,x}\}$ over a finite causal poset $(\cP,\preceq)$, we explicitly separate finite-dimensional matrix theorems, general semifinite von Neumann algebra results, conditional semiclassical gravity identities, and established literature (steering, signed negativity, sheaf contextuality, Local Friendliness, semicausality, semifinite Segal--Holevo entropy, crossed products, Kantorovich--Gustafson operator angles, non-isometric codes, Welch bounds, and classical--quantum gravity):
-(1)~In finite dimensions, on states with an injective centered assemblage map (including full-Schmidt-rank pure states and separable two-qubit isotropic states with $0<v\le\frac{1}{3}$), forbidding outcome-conditioned remote state change forces label-trivial POVMs $E_x=p_x\1_R$, while a rational witness ($S=14/5>2$) certifies two-setting Local Friendliness and $\mathrm{Bool}^4$ global-section obstructions;
-(2)~Global-coupling models (Model~I) incur minimum signed negativity $\cN_{\min}=\max\{0,(S_*-2)/4\}$ over all eight CHSH facet orientations (i.e.\ $(S-2)/4$ for a violating facet $S>2$; $1/5$ at $S=14/5$, equivalent to \cite{Oas2014}), whereas context-indexed Born-weighted branch measures (Model~II) preserve ensemble linearity, characterize all-input sequential record agreement via $\sum_\alpha K_{a,\alpha}^\dagger F_b K_{a,\alpha}=0$ ($a\neq b$), separate record-preserving links ($P(x_S\neq x_F)=0$ across logical inputs via premeasurement isometry $J$) from record-erasing interference ($1$ vs.\ $1/2$) and multi-path record-subalgebra agreement in finite-dimensional dilations, and admit unique POVM representation on any semifinite algebra via $L^1(\cA_O,\tau_O)^*\cong\cA_O$ without fixing Layer~1 unravelings;
-(3)~Separating a finite $\bbZ_K$ toy from the continuum, a non-circular positive-pairing proof on any semifinite von Neumann algebra $(\cM,\tau)$ establishes the trace-scale-invariant Segal-entropy split $\Delta S_\tau^{\mathrm{L1}}-\overline{\Delta S}_\tau^{\mathrm{L2}}=\chi_\tau\in[0,H(\{p_x\})]$, while Corollary~\ref{cor:grav-entropy} isolates the conditional semiclassical identity relating $S_\tau$ to $S_{\mathrm{gen}}$ up to clock--field corrections $\delta(\rho)$;
-(4)~In finite dimensions, uniformly sharp $\ell^1$ polar-isometric bounds $\sqrt{1+\varepsilon}-\sqrt{1-\varepsilon}$ and $2\varepsilon/(1+\sqrt{1-\varepsilon^2})$ (embedding \cite{Kantorovich1948,Gustafson1968}) bound Born-weight defects on $\varepsilon$-approximate isometries, while a strictly causal sequential unitary circuit $W_n^{\mathrm{seq}}$ ($\Tr_{R_{\mathrm{new}}}\rho_{R_n}=\rho_{R_{n-1}}$) is separated from co-isometric postselected benchmarks $(V_n,W_{\mathrm{pol},n})$ (with Stinespring characterization and a compatible kernel-carrying witness); and
-(5)~A five-property audit separates positivity, linear CP, TP/TNI, Gisin independence, and spatial semicausality, scopes Welch's inequality strictly as a kinematic distinguishability floor, and completes an exact $C_{\mathrm{tot}}=0$ bipolar-clock CPTP channel while proving local constraint-commuting dephasing invariance.
-Relativistic presheaf gluing, autonomous $U(N)$ matrix evaporation, semiclassical bounds on $\delta(\rho)$, and dynamical branch-transition rates remain open. Finite-dimensional cores are verified in Lean~4.36.0 (\code{OSTQD\_Layer2}, 61 audited declarations, standard axioms only) and Python G1--G5 (329 numeric fields, seed \code{20261128}), disclosing both analytical bridges outside Lean and six missing Mathlib4 libraries.
+\begin{abstract}
+A quantum channel specifies the state obtained when measurement outcomes are ignored. Which additional assumptions let different observers compare their records? Building on observer-separated dynamics \cite{Soga2026OSTQD,Soga2026OSTQDSK}, we study selective instruments on a finite causal order motivated by black hole evaporation.
+
+On a single bipartite space with an injective centered assemblage map, requiring the interior state to remain unchanged for \emph{each} exterior outcome forces state-independent outcome probabilities. Ordinary no-signaling permits informative measurements. For no-signaling data with two binary settings per party, we construct a signed global distribution with the known optimal negative mass $\max\{0,(S_*-2)/4\}$ \cite{Oas2014}, where $S_*$ is the largest CHSH facet value. An alternative assigns Born weights to implemented contexts. We give an all-input criterion for preserving a record along a finite chain of instruments and distinguish reading a record from reversing its creation.
+
+For a finite instrument in a semifinite algebra, assume finite absolute Segal entropy of the input and each nonzero branch. The entropy change of the average state then equals the mean branch change plus the Holevo information. Applying this identity to generalized gravitational entropy requires separate control of clock and field corrections. For non-isometric maps we derive sharp bounds on changes in measurement weights and test whether successive radiation states can arise from a causal sequence of emissions.
+
+The accompanying Lean library checks 61 selected declarations. We give separate analytical arguments for the general signed distribution, multi-step records and unbounded entropy pairings. A gravitational mechanism selecting one instrument remains open.
 \end{abstract}
+
+\vspace{0.8em}
+\noindent\textbf{Reading guide.} Section~\ref{sec:framework} defines the common notation. Sections~\ref{sec:steering}--\ref{sec:branching} address conditional states and record comparison. Readers interested in entropy can proceed directly from Section~\ref{sec:framework} to Section~\ref{sec:type2}, and those interested in code subspaces to Section~\ref{sec:nonisometric}. Section~\ref{sec:branch-coupling} distinguishes constraints on proposed interactions. Table~\ref{tab:trust-boundary} and Appendix~\ref{app:lean-inventory} locate the corresponding proofs and computations.
 
 \newpage
 \tableofcontents
@@ -114,12 +119,12 @@ To maintain strict scientific attribution and avoid overclaiming established the
   \item \textbf{Inherited baseline from our preceding OSTQD studies \cite{Soga2026OSTQD,Soga2026OSTQDSK}:} observer-separated $(t,s)$ open-system structure, finite-dimensional bottleneck cap $F_e\le\min(1,d_f^2/d_C^2)$ and $d_f=1$ replacer erasure $F_e=1/d_C^2$, Layer~1 Kraus unraveling non-uniqueness, number-projective single-shot floor $2\omega n_{\mathrm{BE}}(\omega)>0$, exact $[P_A,P_B]\neq 0$ scope, and static non-isometric kernel non-trace-preservation.
   \item \textbf{Present study's specific contributions (three-way subdivision):}
   \begin{itemize}
-    \item[\textbf{(A)}] \emph{OSTQD extensions, re-derivations, and conditional audits:} finite-dimensional single-setting outcome-conditioned state-change equivalence and Frobenius/trace-norm floor with separable two-qubit isotropic controls ($0<v\le\frac{1}{3}$) and general finite-dimensional singular-value floor (Theorem~\ref{thm:steering}); square-root-free rational Pythagorean CHSH/LF witness ($S=14/5$) mapped to Bong et al.'s two-setting protocol and re-derivation and formalization of the known CHSH minimum signed negativity $\cN_{\min}=\max\{0,(S_*-2)/4\}$ (i.e.\ $(S-2)/4$ for violating facets $S>2$, equivalent to $M_*=|S|/2$ in \cite{Oas2014} and related to \cite{Morris2022}, Theorem~\ref{thm:branching}(a)); separation of a strictly causal sequential unitary circuit $W_n^{\mathrm{seq}}$ from general co-isometric postselected dictionaries $(V_n,W_{\mathrm{pol},n})$ with Stinespring characterization, sequential-conditioning causality caveats, and a compatible kernel-carrying witness (Theorem~\ref{thm:nonisometric}(c)); and a five-property causal/linear audit distinguishing Gisin independence, spatial semicausality, dictionary non-TP defects, kinematic Welch distinguishability floors, and exact $C_{\mathrm{tot}}=0$ bipolar-clock CPTP channels (including local constraint-commuting dephasing invariance) vs.\ modular $\bbZ_K$ toys (Proposition~\ref{prop:branch-coupling}).
+    \item[\textbf{(A)}] \emph{OSTQD extensions, re-derivations, and conditional audits:} finite-dimensional single-setting outcome-conditioned state-change equivalence and Frobenius/trace-norm floor with separable two-qubit isotropic controls ($0<v\le\frac{1}{3}$) and general finite-dimensional singular-value floor (Theorem~\ref{thm:steering}); square-root-free rational Pythagorean CHSH/LF witness ($S=14/5$) mapped to Bong et al.'s two-setting protocol and a constructive proof of the known CHSH minimum negative mass, with a machine-checked lower bound and rational witness, $\cN_{\min}=\max\{0,(S_*-2)/4\}$ (i.e.\ $(S-2)/4$ for violating facets $S>2$, equivalent to $M_*=|S|/2$ in \cite{Oas2014} and related to \cite{Morris2022}, Theorem~\ref{thm:branching}(a)); separation of a strictly causal sequential unitary circuit $W_n^{\mathrm{seq}}$ from general co-isometric postselected dictionaries $(V_n,W_{\mathrm{pol},n})$ with Stinespring characterization, sequential-conditioning causality caveats, and a compatible kernel-carrying witness (Theorem~\ref{thm:nonisometric}(c)); and a five-property causal/linear audit distinguishing Gisin independence, spatial semicausality, dictionary non-TP defects, kinematic Welch distinguishability floors, and exact $C_{\mathrm{tot}}=0$ bipolar-clock CPTP channels (including local constraint-commuting dephasing invariance) vs.\ modular $\bbZ_K$ toys (Proposition~\ref{prop:branch-coupling}).
     \item[\textbf{(B)}] \emph{Focused analytical and constructive additions:}
     (i)~\emph{Exact sequential record-agreement criterion, Wigner's friend dilation, two-path diamond, and POVM representation boundary (Theorem~\ref{thm:branching}(b)--(c)):} exact Kraus orthogonality $\sum_\alpha K_{a,\alpha}^\dagger F_b K_{a,\alpha}=0$ ($a\neq b$), identical-local-marginal and Kraus-flip counterexamples, a 4D unitary dilation with explicit premeasurement isometry $J$ separating all-logical-input record-preserving CPL ($P(x_S\neq x_F)=0$) from record-erasing interference ($1$ vs.\ $1/2$), a minimal finite-dimensional two-path causal diamond on $\cA_{\mathrm{rec},C}$, and the boundary between unique semifinite/finite POVM representation via $L^1(\cA_O,\tau_O)^*\cong\cA_O$ and Layer~1 unraveling non-uniqueness;
     (ii)~\emph{Non-circular semifinite Segal-entropy branch split and conditional gravitational identity (Theorem~\ref{thm:type2-clock} and Corollary~\ref{cor:grav-entropy}):} regularized positive-pairing finite-entropy proof on any semifinite von Neumann algebra $(\cM,\tau)$ establishing $\Delta S_\tau^{\mathrm{L1}}-\overline{\Delta S}_\tau^{\mathrm{L2}}=\chi_\tau\in[0,H(\{p_x\})]$ (building on \cite{Segal1960,Araki1976,Araki1977,HaradaKosaki2010,PodsedkowskaWieczorek2017,LongoWitten2023}, with a gravity-free Type~$\mathrm{II}_1$ saturation witness) paired with a conditional semiclassical identity tracking state-dependent clock--field corrections $-\delta(\bar{\rho}_O)+\sum_x p_x\delta(\rho_{O|x})$;
     (iii)~\emph{Uniformly sharp polar-isometric $\ell^1$ pullback defect bounds and saturation audits (Theorem~\ref{thm:nonisometric}(b)):} embedding the positive-operator angle inequality of Kantorovich \cite{Kantorovich1948} and Gustafson \cite{Gustafson1968} (\S3 Lemma~3.3, \S7; normalized pure-state constant $2\varepsilon/(1+\sqrt{1-\varepsilon^2})$) alongside the sharp unnormalized bound $\sqrt{1+\varepsilon}-\sqrt{1-\varepsilon}$, mixed-state purification contraction, Helstrom-POVM saturation witnesses, and the postselection-normalization vs.\ Gisin reweighting connection.
-    \item[\textbf{(C)}] \emph{Machine-checked Lean~4.36.0 formalization and deterministic numerical controls:} independent Lean~4.36.0 / Mathlib4 library \code{OSTQD\_Layer2} (61 audited theorem declarations on the standard three axioms only, zero forbidden tokens, zero tactic/linter warnings) and deterministic Python suite G1--G5 (329 numeric fields, seed \code{20261128}, four figures), with explicit trust boundaries disclosing theorem granularity, finite-dimensional analytical bridges outside Lean, and six missing Mathlib4 continuum libraries in Section~\ref{sec:verification}.
+    \item[\textbf{(C)}] \emph{Machine-checked Lean~4.36.0 formalization and deterministic numerical controls:} independent Lean~4.36.0 / Mathlib4 library \code{OSTQD\_Layer2} (61 audited theorem declarations on the standard three axioms only, zero forbidden tokens, zero tactic/linter warnings) and deterministic Python suite G1--G5 (329 numeric fields, seed \code{20261128}, four figures), with explicit trust boundaries disclosing theorem granularity, finite-dimensional analytical bridges outside Lean, and six topics outside this formalization in Section~\ref{sec:verification}.
   \end{itemize}
 \end{enumerate}
 
@@ -128,6 +133,23 @@ To maintain strict scientific attribution and avoid overclaiming established the
 %==============================================================================
 
 To keep definitions consistent across Sections~\ref{sec:steering}--\ref{sec:branch-coupling}, we introduce one algebraic arena while explicitly distinguishing finite-dimensional matrix models from continuum von Neumann crossed products.
+
+\paragraph{Notation at a glance.}
+\begin{center}
+\small
+\begin{tabular}{@{}p{.28\linewidth} >{\raggedright\arraybackslash}p{.66\linewidth}@{}}
+\toprule
+Symbol & Operational meaning \\
+\midrule
+$O\preceq O'$, $c$, $x$ & A causal route from $O$ to $O'$, a chosen context and a recorded outcome. \\
+$\cI_{O,c,x}$, $E_{O,c,x}$ & The unnormalized state update and its probability effect. \\
+$\Phi_{O,c}$, $\mu_{O,c}$ & Layer~1 sums outcomes. Layer~2 retains the label and its subnormalized state. \\
+$R,L$, $\sigma_{L,x}$ & Exterior and interior systems, and the interior state weighted by the probability of $x$. \\
+$\tau$, $S_\tau$, $\chi_\tau$ & A trace, its Segal entropy and the Holevo information of a branch ensemble, in nats. \\
+$V$, $W$, $Z$ & A dictionary, its polar isometry on a code and the total pulled-back weight. \\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \begin{definition}[Observer-Indexed Selective Instrument System]\label{def:arena}
 Let $(\cP,\preceq)$ be a finite causal poset of observers (whose Hasse diagram is acyclic, without assuming every pair possesses an upper bound: prototypically an infalling observer $A$, a distant exterior observer $B$, and---when causally accessible---a common causal future observer $C\succeq A,B$; causally incomparable observers satisfy $A\not\preceq B \land B\not\preceq A$). We distinguish the acyclic causal poset $(\cP,\preceq)$ from cycles in a measurement-context cover \cite{AbramskyBrandenburger2011}.
@@ -159,6 +181,16 @@ Two distinctions must be kept sharp from the outset. First, \eqref{eq:layer2-ins
 %==============================================================================
 
 Proposition~4 of \cite{Soga2026OSTQDSK} showed that exterior number-projective measurements on a single global bosonic Hawking mode force an outcome-uniform inertial excitation floor $2\omega n_{\mathrm{BE}}(\omega)>0$, while noting that remote no-signaling under local trace-preserving POVM completeness ($\sum_x p_x\rho_{L|x}=\rho_L$) permits outcome-conditioned remote state change ($\rho_{L|x}\neq\rho_L$) \cite{HJW1993,WisemanJonesDoherty2007}. Throughout this section, ``single-setting conditional steering'' refers strictly to this outcome-conditioned state change $\rho_{L|x}\neq\rho_L$ (distinct from multi-setting EPR steering: any single-setting assemblage trivially admits a local-hidden-state model with $\lambda=x$, $\rho_\lambda=\sigma_{L,x}/p_x$, and response $\delta_{x,\lambda}$ \cite{WisemanJonesDoherty2007}). We now prove that forbidding outcome-conditioned remote state change on a \emph{single} global Hilbert space carrying a full-Schmidt-rank pure horizon state collapses every exterior POVM to a label-uninformative coin flip---even for a \emph{single} measurement setting---while clarifying the exact mixed-state boundary and the two-setting Local Friendliness correspondence.
+
+\paragraph{Which locality test does a horizon motivate?}\label{par:zsc}
+An infalling observer who lacks the exterior record can test only the marginal state. For a local trace-preserving operation this state is unchanged. A stronger hypothesis sometimes suggested by a smooth interior is that even after sorting trials by the exterior record, \emph{every} interior observable has its original statistics in each subensemble of the same global state. We call this zero single-space conditional change (ZSC). We test the consequences of that hypothesis without deriving it from causal separation or horizon regularity. Conditional retrodiction alone gives the exterior observer no control over the random outcome.
+
+For example, measure $Z$ on the exterior half of $(|00\rangle+|11\rangle)/\sqrt2$. Both outcomes have probability $1/2$ and the inaccessible marginal remains $\1/2$, although the two conditional interior states are orthogonal. Thus no-signaling alone does not imply the triviality result below. An intermediate assumption protects only a chosen set of infalling probes $\cB_L$ by requiring
+\[
+   \Tr[Y(\sigma_{L,x}-p_x\rho_L)]=0\quad(Y\in\cB_L).
+\]
+For the same Bell pair, an exterior $X$ measurement leaves every interior $Z$-diagonal statistic unchanged in each branch but changes the conditional $X$ statistics. The theorem still applies if the probes separate all attainable assemblage differences, as an informationally complete family does. In a gravitational setting the tensor product and that tomographic access both require justification.
+
 
 \begin{theorem}[Single-Space Steering--Informativeness Obstruction, Mixed-State Controls, and Rational LF/FR Witnesses]\label{thm:steering}
 Let $\cH_R\otimes\cH_L\cong\bbC^d\otimes\bbC^d$ ($d\ge 2$) carry a pure bipartite state in Schmidt form $|\psi\rangle=\sum_{i=1}^d\sqrt{\lambda_i}\,|i_R\rangle|i_L\rangle$ with $\lambda_i>0$ for all $i$ ($\lambda_{\min}:=\min_i\lambda_i>0$, $\sum_i\lambda_i=1$) and reduced state $\rho_L=\mathrm{diag}(\lambda_1,\dots,\lambda_d)$. Let $\{E_x\}_{x\in X}$ be any exterior POVM on $\cH_R$ ($\sum_x E_x=\1_R$), with Born weights $p_x=\Tr_R(E_x\rho_R)$ and unnormalized conditional interior assemblage $\sigma_{L,x}:=\Tr_R\bigl((E_x\otimes\1_L)|\psi\rangle\langle\psi|\bigr)=p_x\rho_{L|x}$.
@@ -235,7 +267,7 @@ Model~II: context measures (Thm.~\ref{thm:branching}(b)) & Yes & Dropped (local 
 Following Fine \cite{Fine1982}, Abramsky--Brandenburger \cite{AbramskyBrandenburger2011}, and Oas--de Barros--Carvalhaes \cite{Oas2014}, we compare two Layer~2 architectures while keeping the exact boundary between established mathematical results, explicit finite-dimensional constructions, and remaining open problems transparent:
 \begin{itemize}
   \item \textbf{Model~I (Global-Coupling Single-Realization Class):} Each observer $O$ registers a single definite outcome per trial with Born marginals, and inter-observer consistency across all measurement contexts is represented by a single non-negative four-variable global probability coupling $Q\ge 0$ (global section) reproducing all operational pairwise context distributions. (This no-go result excludes non-contextual global couplings; it does not claim to rule out every conceivable stochastic single-realization theory that avoids a four-variable joint distribution.)
-  \item \textbf{Model~II (Context-Indexed Born-Weighted Branch Measures):} Single-space (ZSC) is dropped (as forced for label-informative exterior POVMs by Theorem~\ref{thm:steering}), and global joint sections across incompatible measurement contexts are dropped. Each observer-context pair $(O,c)$ carries a discrete state-valued Born-weighted branch measure restricted to $O$'s own algebra (summed over nonzero-probability branches, equivalently weighted directly by subnormalized states $\cI_{O,c,x}(\rho_O)$), without positing an observer-independent remote collapse for a causally incomparable partner:
+  \item \textbf{Model~II (Context-Indexed Born-Weighted Branch Measures):} We allow conditional updates, as required for informative exterior POVMs under the injectivity hypothesis of Theorem~\ref{thm:steering}. We do not require a global section across incompatible measurement contexts. Each observer-context pair $(O,c)$ carries a discrete state-valued Born-weighted branch measure restricted to $O$'s own algebra (summed over nonzero-probability branches, equivalently weighted directly by subnormalized states $\cI_{O,c,x}(\rho_O)$), without positing an observer-independent remote collapse for a causally incomparable partner:
   \begin{equation}\label{eq:branch-measure}
     \begin{aligned}
       \mu_{O,c}(\rho_O) &:= \sum_{\substack{x\in X_{O,c}\\ p_{O,c,x}(\rho_O)>0}} p_{O,c,x}(\rho_O)\,\delta_x \otimes \rho_{O|c,x}
@@ -249,7 +281,7 @@ Following Fine \cite{Fine1982}, Abramsky--Brandenburger \cite{AbramskyBrandenbur
 \begin{theorem}[Model~I Negativity Barrier, Record-Agreement Criterion, Wigner's Friend Dilation, and POVM Representation]\label{thm:branching}
 Within the selective-instrument arena of Definition~\ref{def:arena}:
 \begin{enumerate}
-  \item[(a)] \emph{(Re-derivation and rational witness for Model~I's signed-negativity barrier)} For any no-signaling two-party, two-setting dichotomic correlation table with matching single-setting marginals and CHSH facet value $S>2$, Model~I admits no non-negative global coupling $Q\ge 0$. For any signed quasi-probability global section $Q:\{\pm 1\}^4\to\bbR$ with $\sum_u Q(u)=1$ matching the four correlators, letting $Q=Q^+-Q^-$ be its Jordan decomposition with $Q^\pm(u):=\max(0,\pm Q(u))$, the total negative mass obeys
+  \item[(a)] \emph{(Re-derivation and rational witness for Model~I's signed-negativity barrier)} For any no-signaling two-party, two-setting dichotomic correlation table with matching single-setting marginals and CHSH facet value $S>2$, Model~I admits no non-negative global coupling $Q\ge 0$. For any normalized signed section $Q:\{\pm 1\}^4\to\bbR$ reproducing all four observed pair distributions (hence also the four correlators), letting $Q=Q^+-Q^-$ be its Jordan decomposition with $Q^\pm(u):=\max(0,\pm Q(u))$, the total negative mass obeys
   \begin{equation}\label{eq:negativity-bound}
     \cN(Q) := \sum_{u\in\{\pm 1\}^4} Q^-(u) \;\ge\; \frac{S - 2}{4},
   \end{equation}
@@ -268,13 +300,57 @@ Within the selective-instrument arena of Definition~\ref{def:arena}:
 \end{theorem}
 
 \begin{proof}
-(a)~For any $Q=Q^+-Q^-$ with $Q^\pm\ge 0$ and $\sum_u(Q^+(u)-Q^-(u))=1$, $c(u)\in\{-2,+2\}$ implies $c(u)(Q^+(u)-Q^-(u))\le 2(Q^+(u)-Q^-(u))+4Q^-(u)$ pointwise; summing yields $S\le 2+4\cN(Q)$, equivalent to \cite{Oas2014} Eq.~(4) via $M=\sum|Q|=1+2\cN$. Direct evaluation over $\{\pm 1\}^4$ verifies the four-sector closed-form section at $S=\frac{14}{5}$ with $\cN=\frac{1}{5}$.
+(a)~Fix a maximizing sign pattern $s$ and write $u=(a_0,a_1,b_0,b_1)$. Every deterministic assignment has $c_s(u)=\sum_{ij}s_{ij}a_i b_j=\pm 2$, since the four signs in the sum have negative product. Hence $S_*\le 2\sum_u|Q(u)|=2+4\cN(Q)$. We construct a matching upper bound for the \emph{full pair tables}, allowing biased marginals.
+
+\emph{Case $S_*\le 2$.} Write $m_j=\mathbb E B_j$ and $E_{ij}=\mathbb E(A_i B_j)$. For fixed $i$, couple $B_0,B_1$ conditionally on each value of $A_i$. For binary variables with means $v,w$ the possible correlations fill $[-1+|v+w|,1-|v-w|]$, by nonnegativity of the four probabilities $(1+bv+b'w+bb't)/4$ at correlation $t$. Summing the conditional intervals with their probabilities gives the attainable interval for $\mathbb E(B_0 B_1)$,
+\[
+ I_i=\bigl[-1+\max\{|m_0+m_1|,|E_{i0}+E_{i1}|\},
+         \ 1-\max\{|m_0-m_1|,|E_{i0}-E_{i1}|\}\bigr].
+\]
+Indeed, $\mathbb E[B_j\mathbf{1}_{A_i=a}]=(m_j+aE_{ij})/2$ and $(|x+y|+|x-y|)/2=\max(|x|,|y|)$. Zero-weight conditioning events are omitted. Each interval is nonempty. In comparing the lower endpoint of $I_i$ with the upper endpoint of $I_k$ for $i\ne k$, all terms involving an $m_j$ are therefore already controlled by one of the two intervals. The remaining inequality $|E_{i0}+E_{i1}|+|E_{k0}-E_{k1}|\le 2$ follows by maximizing over the two independent signs in this CHSH expression. Thus the intervals intersect. A common correlation fixes a common $(B_0,B_1)$ distribution by no-signaling. Draw that pair, then draw $A_0,A_1$ independently conditional on the pair using the two constructed triples. This gives a nonnegative global coupling.
+
+\emph{Case $S_*>2$.} For each setting pair $(i,j)$ and each outcome pair with $a_i b_j=-s_{ij}$, assign its observed probability to the unique deterministic assignment that loses this edge and wins the other three. Indeed, the three winning edges form a tree, and their signs force the specified loss because $\prod s_{ij}=-1$. The resulting positive measure has total mass
+\[
+ \sum_{ij}\Pr(a_i b_j=-s_{ij})=(4-S_*)/2=1-\lambda,
+ \qquad \lambda=(S_*-2)/2.
+\]
+Subtract its pair marginals from the observed tables. The residual tables have matching one-site marginals, mass $\lambda$, and support only on winning pairs. Their unnormalized one-site means satisfy $m'_{A_i}=s_{ij}m'_{B_j}$ on each edge, forcing all four means to vanish around the negative-sign cycle. Thus each winning pair has mass $\lambda/2$. A signed section for this residual is
+\[
+ Q_{\mathrm{res}}(u)=\lambda\bigl(1+c_s(u)\bigr)/16 .
+\]
+Summation over the two unused signs gives the required pair probabilities. Exactly eight assignments have $c_s=-2$ (flip both $a$ signs), so the negative mass is $\lambda/2$. Adding the positive measure cannot increase it. Together with the lower bound this proves the optimum, including the rational case $S_*=14/5$. The general construction is analytical. The Lean checks cover the lower bound and the explicit rational witness.
+
 (b)~Barycenter cancellation and commuting-effect marginals are immediate. For \eqref{eq:kraus-record-orthog}, factoring $F_b=R_b^\dagger R_b$ gives $\sum_\alpha\Tr(F_b K_{a,\alpha}\rho K_{a,\alpha}^\dagger)=\Tr\bigl((\sum_\alpha(R_b K_{a,\alpha})^\dagger(R_b K_{a,\alpha}))\rho\bigr)\ge 0$ for every $\rho\ge 0$; summing over an orthonormal basis $\rho=|e_j\rangle\langle e_j|$ yields $\sum_\alpha\normF{R_b K_{a,\alpha}}^2=0$, forcing $R_b K_{a,\alpha}=0$ for every $\alpha$ and hence $\sum_\alpha K_{a,\alpha}^\dagger F_b K_{a,\alpha}=0$ (the converse is immediate). Direct matrix evaluation verifies the counterexamples in (b.1), all four assertions in (b.2), and the Kronecker pullbacks in (b.3).
 (c)~On any semifinite von Neumann algebra $(\cA_O,\tau_O)$, define $f_x(0):=0$ and $f_x(A):=\tau_O(A)\,w_x(A/\tau_O(A))$ on the positive cone $L^1(\cA_O,\tau_O)_+\setminus\{0\}$. For $A,B\in L^1(\cA_O,\tau_O)_+\setminus\{0\}$ with $t:=\tau_O(A)/(\tau_O(A)+\tau_O(B))\in(0,1)$, convex affineness of $w_x$ gives $f_x(A+B)=(\tau_O(A)+\tau_O(B))\,w_x\bigl(t\frac{A}{\tau_O(A)}+(1-t)\frac{B}{\tau_O(B)}\bigr)=f_x(A)+f_x(B)$, while $0\le w_x\le 1$ gives $0\le f_x(A)\le\tau_O(A)=\|A\|_1$. Extending by Hermitian Jordan decomposition and complex linearity yields a bounded linear functional $f_x\in L^1(\cA_O,\tau_O)^*\cong\cA_O$ represented by a unique $E_x\in\cA_O$ with $0\le E_x\le\1$ and $\sum_x E_x=\1$. In finite dimensions, expanding $\rho=\sum_{i,j}\rho_{ij}|i\rangle\langle j|$ gives $E_{x,ij}=f_x(|j\rangle\langle i|)$, polarization on $e_i+e_j$ and $e_i+ie_j$ yields $E_x^\dagger=E_x$, rank-one positivity yields $\langle v,E_x v\rangle\ge 0$, and $\sum_x f_x(|j\rangle\langle i|)=\delta_{ij}$ yields $\sum_x E_x=\1$. The quadratic non-affine witness and both replacer counterexamples follow directly. Fourteen finite-dimensional algebraic assertions of (a)--(c)---including \eqref{eq:kraus-record-orthog} (\code{sequential\_\allowbreak record\_\allowbreak agreement\_\allowbreak iff\_\allowbreak kraus\_\allowbreak orthogonality}), the two-path diamond (\code{two\_\allowbreak path\_\allowbreak diamond\_\allowbreak record\_\allowbreak subalgebra\_\allowbreak agreement}), complete positive linear-functional POVM representation (\code{finite\_\allowbreak dim\_\allowbreak complete\_\allowbreak positive\_\allowbreak functional\_\allowbreak povm\_\allowbreak rep}), and the 4D Wigner's friend dilation and premeasurement-isometry Kraus orthogonality (\code{wigner\_\allowbreak friend\_\allowbreak premeasurement\_\allowbreak kraus\_\allowbreak orthogonality})---are machine-checked in \code{OSTQD\_Layer2/\allowbreak Theorem2\_\allowbreak BranchingModels.lean} (while the positive-cone extension from states to $\bbC$-linear functionals is performed analytically).
 \end{proof}
 
+\subsection{Finite chains, incompatible choices and comparison of records}\label{sec:chains}
+Fix one physically implemented protocol along $O_1\preceq\cdots\preceq O_r$. Between sites, supply CPTP transfer channels with the required input and output systems. Include any retained memory in these systems. Context $c_j(h_{<j})$ may depend on earlier accessible outcomes, according to a fixed policy independent of the input ensemble decomposition. It need not commute with an earlier measurement. Absorb each transfer into the next instrument and denote its CP branch maps by $\cJ^{(j)}_{x_j|h_{<j}}$. For every history prefix their sum over $x_j$ is trace preserving. Set
+\[
+   \cK_h=\cJ^{(r)}_{x_r|h_{<r}}\circ\cdots\circ\cJ^{(1)}_{x_1},
+   \qquad p(h|\rho)=\Tr[\cK_h(\rho)],\qquad h=(x_1,\ldots,x_r).
+\]
+Here $\cK_h$ denotes the composed map for a single history. Summing first over the final outcome and then over preceding outcomes gives $\sum_h p(h|\rho)=\Tr\rho$. The map $\rho\mapsto\bigoplus_h\cK_h(\rho)$ is CPTP. Both the labeled ensemble and its unconditioned output are linear, even though a normalized state on a successful branch can be nonlinear in $\rho$. With feedback the unconditioned channel need not be a product of independently averaged channels.
+
+Suppose the label $a=x_1$ is to be reproduced by a final readout $\{F_b^h\}$ with a designated common label convention. Let $K_{h,\alpha}$ be Kraus products for $\cK_h$, including unobserved transfer indices. Exact all-input agreement holds if and only if
+\begin{equation*}
+ D_{\rm mis}=\sum_h\sum_{b\ne x_1}\cK_h^\dagger(F_b^h)=0
+ \quad\Longleftrightarrow\quad
+ (F_b^h)^{1/2}K_{h,\alpha}=0\quad
+ (b\ne x_1,\ \text{all }h,\alpha).
+\end{equation*}
+Indeed $\Tr(\rho D_{\rm mis})$ is the mismatch probability, and every summand is positive. The largest mismatch over inputs is $\normOp{D_{\rm mis}}$. This reduces to \eqref{eq:kraus-record-orthog} at $r=1$. To require preservation at each intermediate readout, sum the effects $\cK_h^\dagger(\1)$ over histories containing any failed comparison. A terminal match alone can conceal two successive flips. A record test should specify the data available to the reader, since giving the reader a copy of $a$ can make the test trivial.
+
+For example, read $Z$, then measure $X$, then read $Z$ again on the same qubit, using projective instruments. The middle readout makes the last $Z$ uniform for either initial result, so $D_{\rm mis}=\1/2$. Replacing the middle operation by $Z$ dephasing gives $D_{\rm mis}=0$. Both protocols are ensemble linear. Their different disturbance rules out treating their records as interchangeable.
+
+For incomparable sites a causal order alone supplies no joint map. A common dilation or a specified joint instrument is needed to aggregate two records. For alternative paths into a common future, equality of the corresponding Heisenberg pullbacks on the designated record algebra is equivalent to equality of those record expectations for all inputs, as in Theorem~\ref{thm:branching}(b.3). Equal marginal expectations alone do not certify event-by-event agreement. The construction assigns no joint outcomes to mutually exclusive choices of protocol.
+
+\paragraph{Relation to other descriptions.}
+For closed-system histories with class operators $C_h$, a sufficient condition for additivity under coherent coarse graining is medium decoherence, $\Tr(C_h\rho C_{h'}^\dagger)=0$ for distinct histories \cite{GellMannHartle1993}. In the instrument description, adding distinct recorded outcomes sums CP maps. Replacing a recorded operation by a coherent alternative can restore interference, as the friend dilation illustrates. Relational accounts also compare facts through physical records \cite{AdlamRovelli2022}. Here a specified transfer channel and tested effects make the condition for reliable comparison explicit. These operational tests leave the interpretation of individual outcomes open.
+
+
 \begin{remark}[Constructive Scope of Model~II]\label{rem:model2-scope}
-Theorem~\ref{thm:branching}(b.1)--(b.3) establishes in finite dimensions the exact Kraus record-agreement criterion \eqref{eq:kraus-record-orthog}, one unitary premeasurement dilation reconciling record-preserving CPL ($P(x_S\neq x_F)=0$) with Wigner's coherent interference ($1$ vs.\ $1/2$), and a minimal two-path causal diamond agreeing on the record subalgebra $\cA_{\mathrm{rec},C}$. Extending these constructions to a full categorical presheaf of infinite-dimensional Fewster--Verch local probe QFTs \cite{FewsterVerch2020} with covariant record-transfer channels $\Lambda_{O\to C}$ across arbitrary curved-spacetime observer posets remains an open constructive problem.
+In finite dimensions, Theorem~\ref{thm:branching}(b.1)--(b.3) establishes the exact Kraus record-agreement criterion \eqref{eq:kraus-record-orthog}, one unitary premeasurement dilation reconciling record-preserving CPL ($P(x_S\neq x_F)=0$) with Wigner's coherent interference ($1$ vs.\ $1/2$), and a minimal two-path causal diamond agreeing on the record subalgebra $\cA_{\mathrm{rec},C}$. Extending these constructions to a full categorical presheaf of infinite-dimensional Fewster--Verch local probe QFTs \cite{FewsterVerch2020} with covariant record-transfer channels $\Lambda_{O\to C}$ across arbitrary curved-spacetime observer posets remains an open constructive problem.
 \end{remark}
 
 \begin{figure}[!tb]
@@ -355,6 +431,18 @@ proving $B\in\cD_{\mathrm{ent}}(\cM,\tau)$ and cross-logarithm integrability pri
 \emph{Step 3 (Trace identity and Holevo bounds):} Because $B\ge p_x A_x$, Araki's relative entropy for possibly non-faithful normal states (\cite{Araki1976}; \cite{Araki1977}, Definition~3.1 and Theorem~3.6) satisfies $0\le D(A_x\|B)\le D(A_x\|p_x A_x)=-\ln p_x<\infty$. In the semifinite standard representation $L^2(\cM,\tau)$, the relative modular operator $\Delta_{B,A_x}$ acts on $\supp A_x$ by left multiplication by $B$ and right multiplication by $A_x^{-1}$; since $A_x,B\in\cD_{\mathrm{ent}}(\cM,\tau)$ and Step~2 guarantees $\tau(A_x|\ln B|)<\infty$, evaluating $-\langle A_x^{1/2},\,(\ln\Delta_{B,A_x})A_x^{1/2}\rangle$ yields the semifinite trace formula $D(A_x\|B)=\tau(A_x\ln A_x)-\tau(A_x\ln B)$ (\cite{LongoWitten2023}, \S4--\S5, Eqs.~(19)--(20); \cite{PodsedkowskaWieczorek2017}). Multiplying by $p_x$ and summing gives $\sum_x p_x D(A_x\|B)=S_\tau(B)-\sum_x p_x S_\tau(A_x)=\Delta S_\tau^{\mathrm{L1}}-\overline{\Delta S}_\tau^{\mathrm{L2}}\in[0,H(\{p_x\})]$. Trace-rescaling invariance $S_{c\tau}(c^{-1}\rho)=S_\tau(\rho)+\ln c$ is immediate and its additive cancellation is verified in \code{segal\_\allowbreak entropy\_\allowbreak scale\_\allowbreak invariance}. Direct evaluation gives the Type~$\mathrm{II}_1$ L\"uders saturation witness.
 \end{proof}
 
+\paragraph{Domain check in a Type~$\mathrm{II}_\infty$ core.}\label{par:domain}
+The positive-pairing proof uses a faithful normal semifinite trace on one algebra, finitely many nonzero weights, and positive trace-one branch densities $A_x$ with $\tau(|A_x\ln A_x|)<\infty$. The normal CP instrument is understood on the predual, with normal CP adjoints and trace-preserving sum. It supplies these states and weights after normalization. No inverse density bounded away from zero is required. The input also needs finite absolute entropy to express the two changes separately. One need not assume finite entropy of the barycenter or a finite trace of the identity. In Step~3 the expectation of $\ln\Delta_{B,A_x}$ is a spectral quadratic-form pairing. The joint spectral measure of left multiplication by $B$ and right multiplication by $A_x$ in the vector $A_x^{1/2}$ integrates the absolute values of the two logarithms by Step~2 and the branch hypothesis. This suffices without square integrability of either logarithm.
+
+These assumptions are realizable in the continuous core. For $0<\tau(P)<\infty$, take a bounded input supported on $P$ and finitely many bounded Kraus operators $K_{xj}\in P\cM P$ with $\sum_{xj}K_{xj}^\dagger K_{xj}=P$. Each nonzero normalized output $A_x$ is bounded and supported on $P$, so
+\[
+ \tau(|A_x\ln A_x|)\le\tau(P)\max_{0\le t\le\|A_x\|_{\mathrm{op}}}|t\ln t|<\infty .
+\]
+This defines an instrument on the corner. Adding a separate Kraus outcome $\1-P$ extends it to the core without affecting the chosen input. Two equal-trace subprojections of $P$ and a normalized trace input give the gravity-free saturation example after rescaling the trace.
+
+Normality alone gives no such guarantee. Choose orthogonal trace-one projections $P_n$ in a Type~$\mathrm{II}_\infty$ factor and set $A=\sum_{n\ge2} q_nP_n$ with $q_n=c/[n(\ln n)^2]$ normalized to sum to one. Then $\tau(A)=1$ but $\tau(|A\ln A|)=\infty$, since $-q_n\ln q_n$ is asymptotic to $c/(n\ln n)$. Even the one-outcome replacement channel $\rho\mapsto\tau(\rho)A$ violates the output hypothesis. The trace and corner structure alone therefore leave a physical instrument's domain to be checked.
+
+
 \begin{corollary}[Conditional Semiclassical Identity for Gravitational Crossed Products]\label{cor:grav-entropy}
 Under the hypotheses of Theorem~\ref{thm:type2-clock}(b), let $\cA_O^{\mathrm{cp}}=\cM_O\rtimes_{\sigma^\omega}\bbR$ be a gravitational observer-clock crossed product formed with the modular automorphism group $\sigma^\omega_t$ \cite{Witten2022,JensenSorceSperanza2023}. Following Jensen--Sorce--Speranza (\cite{JensenSorceSperanza2023}, \S\S5.3--5.5), in bounded regions where an observer-energy projection ($q_O\ge 0$, as in a de~Sitter static patch \cite{CLPW2023}) yields a finite-trace projection $P$ with $0<\tau_O(P)<\infty$, the corner $P\cA_O^{\mathrm{cp}}P$ is Type~$\mathrm{II}_1$; by contrast, in asymptotic regions the distinct positive ADM-energy projection has divergent trace, leaving a Type~$\mathrm{II}_\infty$ algebra. Fix the convention that $S_{\mathrm{gen}}(\rho)=\langle A/(4G_N\hbar)\rangle_\rho + S_{\mathrm{matter}}(\rho)$ denotes the bare horizon-area plus matter generalized entropy (excluding clock/ADM energy-distribution entropy), and suppose as an additional semiclassical hypothesis that the input $\rho_O$, every conditional branch $\rho_{O|x}$, and the ensemble output $\bar{\rho}_O$ all lie in a common semiclassical regime where
 \begin{equation}\label{eq:semiclassical-corr}
@@ -367,6 +455,14 @@ with state-independent renormalization constant $C$ and state-dependent correcti
 \end{equation}
 In particular, if an independent semiclassical bound $|\delta(\rho)|\le\eta_{\mathrm{sc}}$ holds uniformly on $\bar{\rho}_O$ and every branch $\rho_{O|x}$, then $\Delta S_{\mathrm{gen}}^{\mathrm{L1}}-\overline{\Delta S}_{\mathrm{gen}}^{\mathrm{L2}}\in[-2\eta_{\mathrm{sc}},\,H(\{p_x\})+2\eta_{\mathrm{sc}}]$; constructing a concrete gravitational instrument and semiclassical state family that preserves the crossed-product corner and certifies such an $\eta_{\mathrm{sc}}$ bound remains an open problem.
 \end{corollary}
+
+\paragraph{What must a gravitational model supply?}
+Use a common algebra, entropy prescription and clock convention for the input, all retained branches and their barycenter. Check that the instrument preserves this domain and that the state family (including the mixture) admits the same constant $C$ in \eqref{eq:semiclassical-corr}. Define the residual
+\[
+ R_\delta=\delta(\bar\rho_O)-\sum_x p_x\delta(\rho_{O|x}).
+\]
+Only $R_\delta$ enters \eqref{eq:grav-branch-split}. Any affine correction cancels. For example, if an independent calculation gives $\delta(\rho)=c_0+\tau(\rho D)+r(\rho)$ with a common bounded observable $D$ and $|r|\le\eta$ on this ensemble and its mixture, then $|R_\delta|\le 2\eta$. A small correction on the initial state alone supplies no such bound. No semiclassical estimate of this remainder follows from the finite clock or the gravity-free Type~$\mathrm{II}_1$ example.
+
 
 \begin{remark}[Conditional GSL Scope and Ozawa Negative Control]\label{rem:ozawa}
 (i)~In gravitational crossed products, the Layer~1 generalized second law ($\Delta S_\tau^{\mathrm{L1}}\ge 0$ \cite{CPW2023}) is a statement about \emph{horizon-cut restriction / nested subregion inclusion}, not about arbitrary CPTP instruments (for example, a replacer sending $\frac{1}{2}\1_2$ to $|0\rangle\langle 0|$ gives $\Delta S_\tau^{\mathrm{L1}}=-\ln 2<0$). Whenever $\Delta S_\tau^{\mathrm{L1}}\ge 0$ does hold, Theorem~\ref{thm:type2-clock}(b) implies the \emph{branch-averaged} lower bound $\overline{\Delta S}_\tau^{\mathrm{L2}}\ge\Delta S_\tau^{\mathrm{L1}}-H(\{p_x\})$ (distinct from branch-by-branch monotonicity), and under Corollary~\ref{cor:grav-entropy} the corresponding $S_{\mathrm{gen}}$ bound acquires the explicit term $\delta(\bar{\rho}_O)-\sum_x p_x\delta(\rho_{O|x})$.
@@ -588,7 +684,7 @@ Singular-value inequality $\|\cdot\|_1\ge\|\cdot\|_F$ and general finite-dimensi
 \midrule
 Theorem~\ref{thm:branching} (\S\ref{sec:branching}) &
 \code{Theorem2\_BranchingModels.lean} (14): CHSH negativity floor $(S-2)/4$, rational $1/5$ witness, barycenter/commuting marginals, equal-marginal \& Kraus-flip counterexamples, 4D Wigner's friend CNOT dilation \& premeasurement-isometry $J$ Kraus orthogonality vs.\ unrestricted $|01\rangle$, unique matrix trace representation \& complete positive linear-functional POVM theorem, replacer non-uniqueness, non-affine control, exact Kraus record-agreement equivalence \eqref{eq:kraus-record-orthog}, minimal two-path diamond. &
-Positive-cone extension from density states to $\bbC$-linear functionals on $M_d(\bbC)$ (analytical); LP visibility sweep (G2); infinite-dimensional $L^1(\cM,\tau)^*\cong\cM$ trace duality; categorical relativistic presheaves and general sheaf cohomology \cite{AbramskyBrandenburger2011}. \\
+Full biased-marginal construction and finite adaptive chains (Sec.~\ref{sec:chains}). Positive-cone extension from density states to $\bbC$-linear functionals on $M_d(\bbC)$ (analytical); LP visibility sweep (G2); infinite-dimensional $L^1(\cM,\tau)^*\cong\cM$ trace duality; categorical relativistic presheaves and general sheaf cohomology \cite{AbramskyBrandenburger2011}. \\
 \midrule
 Theorem~\ref{thm:type2-clock} \& Cor.~\ref{cor:grav-entropy} (\S\ref{sec:type2}) &
 \code{Theorem3\_ClockTypeII.lean} (8): finite $\bbZ_K$ Umegaki conditional expectation (5 axioms), covariant Born invariance, additive Segal-entropy shift cancellation (algebraic scalar identity), scalar regularized logarithm domination bounds. &
@@ -605,13 +701,13 @@ Column-normalized Haar projections \& canonical dual POVM audit and clock mutual
 \end{tabular}
 \end{table}
 
-\subsection{Finite-Dimensional Analytical Bridges and Missing Mathlib4 v4.36.0 Continuum Libraries}\label{sec:mathlib-gaps}
+\subsection{Finite-Dimensional Analytical Bridges and Continuum Scope}\label{sec:mathlib-gaps}
 
-Every finite-dimensional algebraic statement listed in the middle column of Table~\ref{tab:trust-boundary} is machine-checked in \code{OSTQD\_Layer2} without custom \code{axiom} declarations, strictly at the proposition granularity stated there (for example, \code{segal\_\allowbreak entropy\_\allowbreak scale\_\allowbreak invariance} checks additive shift cancellation while unbounded density trace formulas are proved analytically; \code{sharp\_\allowbreak polar\_\allowbreak *\_\allowbreak pure\_\allowbreak bound} checks the real scalar inequalities and equality witnesses while matrix polar decomposition, purification contraction, and Helstrom optimization connect them to \eqref{eq:polar-sharp-unnorm}--\eqref{eq:polar-sharp-norm}; and \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak cptp\_\allowbreak channel\_\allowbreak completion} checks finite-matrix Kraus completeness and $C_{\mathrm{tot}}$-commutativity, which combines with \code{local\_\allowbreak channel\_\allowbreak spatial\_\allowbreak semicausality} to yield spatial semicausality). For transparency, the steps proved analytically (or audited numerically) outside Lean~4.36.0 fall into two distinct groups:
+Each finite-dimensional algebraic statement listed in the middle column of Table~\ref{tab:trust-boundary} and indexed in Table~\ref{tab:lean-index} is machine-checked in \code{OSTQD\_Layer2} without custom \code{axiom} declarations, strictly at the proposition granularity stated there (for example, \code{segal\_\allowbreak entropy\_\allowbreak scale\_\allowbreak invariance} checks additive shift cancellation while unbounded density trace formulas are proved analytically; \code{sharp\_\allowbreak polar\_\allowbreak *\_\allowbreak pure\_\allowbreak bound} checks the real scalar inequalities and equality witnesses while matrix polar decomposition, purification contraction, and Helstrom optimization connect them to \eqref{eq:polar-sharp-unnorm}--\eqref{eq:polar-sharp-norm}; and \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak cptp\_\allowbreak channel\_\allowbreak completion} checks finite-matrix Kraus completeness and $C_{\mathrm{tot}}$-commutativity, which combines with \code{local\_\allowbreak channel\_\allowbreak spatial\_\allowbreak semicausality} to yield spatial semicausality). For transparency, the steps proved analytically (or audited numerically) outside Lean~4.36.0 fall into two distinct groups:
 
-First, four \emph{finite-dimensional analytical bridges} are intentionally proved on paper and checked numerically rather than formalized inside Lean: (a)~extending positive affine functionals defined only on density states to $\bbC$-linear functionals on $M_d(\bbC)$ in Theorem~\ref{thm:branching}(c) (once $\bbC$-linear, trace representation, Hermiticity, PSD, completeness, and $E_x\le\1$ are machine-checked in \code{finite\_dim\_complete\_positive\_functional\_povm\_rep}); (b)~the singular-value norm inequality $\|\cdot\|_1\ge\|\cdot\|_F$ and general singular-value floor $s_{\min}(T_\rho|_{\mathsf{H}_0})$ in Theorem~\ref{thm:steering}(b); (c)~matrix polar decomposition, purification partial-trace contraction from pure to mixed states, and the Helstrom POVM variational identity in Theorem~\ref{thm:nonisometric}(b); and (d)~direct evaluation of von Neumann entropy / clock mutual information $I(C_A:C_B)=2\ln(2m+1)$ in Proposition~\ref{prop:branch-coupling}(C.2).
+First, the constructive proof of the full signed optimum in Theorem~\ref{thm:branching}(a), the finite-chain argument in Section~\ref{sec:chains}, the entropy-domain examples and the affine cancellation of $R_\delta$ are analytical. Four further \emph{finite-dimensional analytical bridges} are: (a)~extending positive affine functionals defined only on density states to $\bbC$-linear functionals on $M_d(\bbC)$ in Theorem~\ref{thm:branching}(c) (once $\bbC$-linear, trace representation, Hermiticity, PSD, completeness, and $E_x\le\1$ are machine-checked in \code{finite\_dim\_complete\_positive\_functional\_povm\_rep}); (b)~the singular-value norm inequality $\|\cdot\|_1\ge\|\cdot\|_F$ and general singular-value floor $s_{\min}(T_\rho|_{\mathsf{H}_0})$ in Theorem~\ref{thm:steering}(b); (c)~matrix polar decomposition, purification partial-trace contraction from pure to mixed states, and the Helstrom POVM variational identity in Theorem~\ref{thm:nonisometric}(b); and (d)~direct evaluation of von Neumann entropy / clock mutual information $I(C_A:C_B)=2\ln(2m+1)$ in Proposition~\ref{prop:branch-coupling}(C.2).
 
-Second, six \emph{infinite-dimensional operator-algebraic and probabilistic domains} remain outside Lean~4.36.0 because the prerequisite libraries are not yet present in Mathlib4 (\code{v4.36.0}):
+Second, the formalization using Mathlib4 (\code{v4.36.0}) leaves the following six \emph{operator-algebraic and probabilistic domains} outside its scope.
 \begin{enumerate}
   \item \emph{von Neumann algebra type classification and semifinite factor theory:} Mathlib4 provides basic $C^*$-algebra and bounded-operator infrastructure, but lacks Murray--von Neumann / Connes classification of Types~$\mathrm{I}, \mathrm{II}_1, \mathrm{II}_\infty, \mathrm{III}_1$ and faithful normal semifinite weights/traces.
   \item \emph{Noncommutative $L^1(\cM,\tau)$ predual spaces and semifinite Segal trace integration:} required to formalize the infinite-dimensional trace-duality isomorphism $L^1(\cM,\tau)^*\cong\cM$ (Theorem~\ref{thm:branching}(c) continuum lift) and normal CP instrument duality.
@@ -643,22 +739,106 @@ Continuing \cite{Soga2026OSTQD,Soga2026OSTQDSK}, this study has established a co
 
 %==============================================================================
 \appendix
-\section{Complete One-to-One Inventory of Audited Lean~4.36.0 Declarations}\label{app:lean-inventory}
+\section{Index of the 61 Audited Lean Declarations}\label{app:lean-inventory}
 %==============================================================================
 
-For independent kernel auditing against \code{lean4/OSTQD\_Layer2/AxiomCheck.lean} and \code{lean4/VERIFICATION\_LOG.txt}, all 61 audited theorem declarations in \code{OSTQD\_Layer2} (each verified to depend strictly on \code{[propext, Classical.choice, Quot.sound]}) are listed below by module:
-{\raggedright
-\begin{itemize}
-  \item \code{Basic.lean} (6): \code{frobNormSq\_\allowbreak eq\_\allowbreak zero\_\allowbreak iff}, \code{trace\_\allowbreak conjTranspose\_\allowbreak mul\_\allowbreak self\_\allowbreak re}, \code{trace\_\allowbreak mul\_\allowbreak conjTranspose\_\allowbreak self\_\allowbreak re}, \code{nonSelectiveMap\_\allowbreak trace\_\allowbreak preserving}, \code{bornWeight\_\allowbreak sum\_\allowbreak eq\_\allowbreak trace}, \code{bornWeight\_\allowbreak convex\_\allowbreak affine}.
-  \item \code{Theorem1\_\allowbreak SteeringNoGo.lean} (10): \code{partialTraceR\_\allowbreak schmidt\_\allowbreak eq\_\allowbreak assemblage}, \code{schmidt\_\allowbreak nonselective\_\allowbreak no\_\allowbreak signaling}, \code{zero\_\allowbreak steering\_\allowbreak iff\_\allowbreak trivial\_\allowbreak effect}, \code{steering\_\allowbreak frobenius\_\allowbreak lower\_\allowbreak bound}, \code{product\_\allowbreak state\_\allowbreak zero\_\allowbreak steering\_\allowbreak control}, \code{classical\_\allowbreak correlated\_\allowbreak x\_\allowbreak basis\_\allowbreak zero\_\allowbreak steering\_\allowbreak control}, \code{rational\_\allowbreak lf\_\allowbreak observables\_\allowbreak involutive\_\allowbreak and\_\allowbreak chsh}, \code{rational\_\allowbreak lf\_\allowbreak no\_\allowbreak nonnegative\_\allowbreak global\_\allowbreak section}, \code{frauchiger\_\allowbreak renner\_\allowbreak contradiction\_\allowbreak witness}, \code{werner\_\allowbreak mixed\_\allowbreak state\_\allowbreak zero\_\allowbreak steering\_\allowbreak iff\_\allowbreak trivial}.
-  \item \code{Theorem2\_\allowbreak BranchingModels.lean} (14): \code{signed\_\allowbreak global\_\allowbreak section\_\allowbreak negativity\_\allowbreak lower\_\allowbreak bound}, \code{signed\_\allowbreak global\_\allowbreak section\_\allowbreak rational\_\allowbreak witness\_\allowbreak sharp}, \code{presheaf\_\allowbreak barycenter\_\allowbreak reproduces\_\allowbreak layer1}, \code{commuting\_\allowbreak records\_\allowbreak cpl\_\allowbreak marginals}, \code{nonaffine\_\allowbreak quadratic\_\allowbreak weight\_\allowbreak fails\_\allowbreak convexity}, \code{equal\_\allowbreak marginals\_\allowbreak do\_\allowbreak not\_\allowbreak imply\_\allowbreak record\_\allowbreak agreement}, \code{commuting\_\allowbreak effects\_\allowbreak kraus\_\allowbreak flip\_\allowbreak counterexample}, \code{wigner\_\allowbreak friend\_\allowbreak record\_\allowbreak preserving\_\allowbreak vs\_\allowbreak interference}, \code{finite\_\allowbreak dim\_\allowbreak linear\_\allowbreak functional\_\allowbreak unique\_\allowbreak povm\_\allowbreak rep}, \code{finite\_\allowbreak dim\_\allowbreak complete\_\allowbreak positive\_\allowbreak functional\_\allowbreak povm\_\allowbreak rep}, \code{replacer\_\allowbreak unraveling\_\allowbreak weight\_\allowbreak nonuniqueness}, \code{sequential\_\allowbreak record\_\allowbreak agreement\_\allowbreak iff\_\allowbreak kraus\_\allowbreak orthogonality}, \code{two\_\allowbreak path\_\allowbreak diamond\_\allowbreak record\_\allowbreak subalgebra\_\allowbreak agreement}, \code{wigner\_\allowbreak friend\_\allowbreak premeasurement\_\allowbreak kraus\_\allowbreak orthogonality}.
-  \item \code{Theorem3\_\allowbreak ClockTypeII.lean} (8): \code{condExp\_\allowbreak invariant}, \code{condExp\_\allowbreak unital}, \code{condExp\_\allowbreak trace\_\allowbreak preserving}, \code{condExp\_\allowbreak bimodule}, \code{condExp\_\allowbreak idempotent}, \code{covariant\_\allowbreak effect\_\allowbreak born\_\allowbreak invariance}, \code{segal\_\allowbreak entropy\_\allowbreak scale\_\allowbreak invariance}, \code{regularized\_\allowbreak log\_\allowbreak domination\_\allowbreak bounds}.
-  \item \code{Theorem4\_\allowbreak NonIsometricPullback.lean} (10): \code{pullback\_\allowbreak povm\_\allowbreak sum}, \code{pullback\_\allowbreak born\_\allowbreak cyclic\_\allowbreak identity}, \code{kernel\_\allowbreak vector\_\allowbreak total\_\allowbreak annihilation}, \code{polar\_\allowbreak singular\_\allowbreak value\_\allowbreak bound}, \code{renormalized\_\allowbreak tv\_\allowbreak defect\_\allowbreak bound}, \code{sharp\_\allowbreak polar\_\allowbreak unnormalized\_\allowbreak pure\_\allowbreak bound}, \code{sharp\_\allowbreak polar\_\allowbreak normalized\_\allowbreak pure\_\allowbreak bound}, \code{sequential\_\allowbreak evaporation\_\allowbreak radiation\_\allowbreak compatibility}, \code{nonisometric\_\allowbreak kernel\_\allowbreak compatible\_\allowbreak two\_\allowbreak step\_\allowbreak witness}, \code{postselected\_\allowbreak normalized\_\allowbreak gisin\_\allowbreak bias\_\allowbreak witness}.
-  \item \code{Proposition5\_\allowbreak BranchCoupling.lean} (13; corresponding to Proposition~\ref{prop:branch-coupling}): \code{gisin\_\allowbreak nonlinear\_\allowbreak map\_\allowbreak trace\_\allowbreak preserving}, \code{gisin\_\allowbreak epr\_\allowbreak signaling\_\allowbreak bias}, \code{welch\_\allowbreak gram\_\allowbreak general\_\allowbreak bound}, \code{welch\_\allowbreak rank\_\allowbreak forced\_\allowbreak branch\_\allowbreak crosstalk}, \code{oppenheim\_\allowbreak cq\_\allowbreak psd\_\allowbreak tradeoff}, \code{two\_\allowbreak clock\_\allowbreak dressed\_\allowbreak commutativity}, \code{local\_\allowbreak channel\_\allowbreak spatial\_\allowbreak semicausality}, \code{swap\_\allowbreak gate\_\allowbreak ensemble\_\allowbreak independent\_\allowbreak yet\_\allowbreak signaling}, \code{trine\_\allowbreak frame\_\allowbreak exceeds\_\allowbreak unit\_\allowbreak trace\_\allowbreak and\_\allowbreak povm\_\allowbreak norm}, \code{full\_\allowbreak rank\_\allowbreak duplicated\_\allowbreak frame\_\allowbreak exceeds\_\allowbreak welch\_\allowbreak lower\_\allowbreak bound}, \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak constraint\_\allowbreak entangled\_\allowbreak and\_\allowbreak product}, \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak cptp\_\allowbreak channel\_\allowbreak completion}, \code{bipolar\_\allowbreak clock\_\allowbreak local\_\allowbreak constraint\_\allowbreak commuting\_\allowbreak dephasing\_\allowbreak invariance}.
-\end{itemize}
-}
+This index maps the published claims to the names in \code{OSTQD\_Layer2.AxiomCheck} and the archived kernel log. Read each row with Table~\ref{tab:trust-boundary}. In particular, the scalar checks for Theorem~3(b) do not establish the semifinite entropy theorem or Corollary~1. The general construction in Theorem~2(a) and Section~\ref{sec:chains} are outside these 61 checks.
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.10}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.35\linewidth}>{\raggedright\arraybackslash}p{.62\linewidth}@{}}
+\caption{Claim-to-declaration index. All names have namespace \code{OSTQD\_Layer2}.}\label{tab:lean-index}\\
+\toprule
+Claim or test & Lean declaration \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\textbf{Table~\ref{tab:lean-index}.} Claim-to-declaration index (continued)}\\
+\toprule
+Claim or test & Lean declaration \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r@{}}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{2}{@{}l}{\textbf{\S2}\quad \code{Basic.lean}\quad (6 declarations)}\\*
+\S2 Norm and trace identities & \code{frobNormSq\_\allowbreak eq\_\allowbreak zero\_\allowbreak iff} \\
+\S2 Norm and trace identities & \code{trace\_\allowbreak conjTranspose\_\allowbreak mul\_\allowbreak self\_\allowbreak re} \\
+\S2 Norm and trace identities & \code{trace\_\allowbreak mul\_\allowbreak conjTranspose\_\allowbreak self\_\allowbreak re} \\
+\S2 Trace and affine Born weights & \code{nonSelectiveMap\_\allowbreak trace\_\allowbreak preserving} \\
+\S2 Trace and affine Born weights & \code{bornWeight\_\allowbreak sum\_\allowbreak eq\_\allowbreak trace} \\
+\S2 Trace and affine Born weights & \code{bornWeight\_\allowbreak convex\_\allowbreak affine} \\
+\addlinespace[.55em]
+\multicolumn{2}{@{}l}{\textbf{Thm. 1}\quad \code{Theorem1\_\allowbreak SteeringNoGo.lean}\quad (10 declarations)}\\*
+Thm. 1 (a) Assemblage and marginal & \code{partialTraceR\_\allowbreak schmidt\_\allowbreak eq\_\allowbreak assemblage} \\
+Thm. 1 (a) Assemblage and marginal & \code{schmidt\_\allowbreak nonselective\_\allowbreak no\_\allowbreak signaling} \\
+Thm. 1 (a) Conditional equality & \code{zero\_\allowbreak steering\_\allowbreak iff\_\allowbreak trivial\_\allowbreak effect} \\
+Thm. 1 (b) Frobenius floor & \code{steering\_\allowbreak frobenius\_\allowbreak lower\_\allowbreak bound} \\
+Thm. 1 (b) Two controls & \code{product\_\allowbreak state\_\allowbreak zero\_\allowbreak steering\_\allowbreak control} \\
+Thm. 1 (b) Two controls & \code{classical\_\allowbreak correlated\_\allowbreak x\_\allowbreak basis\_\allowbreak zero\_\allowbreak steering\_\allowbreak control} \\
+Thm. 1 (c) CHSH and global section & \code{rational\_\allowbreak lf\_\allowbreak observables\_\allowbreak involutive\_\allowbreak and\_\allowbreak chsh} \\
+Thm. 1 (c) CHSH and global section & \code{rational\_\allowbreak lf\_\allowbreak no\_\allowbreak nonnegative\_\allowbreak global\_\allowbreak section} \\
+Thm. 1 (c) FR witness & \code{frauchiger\_\allowbreak renner\_\allowbreak contradiction\_\allowbreak witness} \\
+Thm. 1 (b) Isotropic state & \code{werner\_\allowbreak mixed\_\allowbreak state\_\allowbreak zero\_\allowbreak steering\_\allowbreak iff\_\allowbreak trivial} \\
+\addlinespace[.55em]
+\multicolumn{2}{@{}l}{\textbf{Thm. 2}\quad \code{Theorem2\_\allowbreak BranchingModels.lean}\quad (14 declarations)}\\*
+Thm. 2 (a) Lower bound and witness & \code{signed\_\allowbreak global\_\allowbreak section\_\allowbreak negativity\_\allowbreak lower\_\allowbreak bound} \\
+Thm. 2 (a) Lower bound and witness & \code{signed\_\allowbreak global\_\allowbreak section\_\allowbreak rational\_\allowbreak witness\_\allowbreak sharp} \\
+Thm. 2 (b.1) Ensemble and marginals & \code{presheaf\_\allowbreak barycenter\_\allowbreak reproduces\_\allowbreak layer1} \\
+Thm. 2 (b.1) Ensemble and marginals & \code{commuting\_\allowbreak records\_\allowbreak cpl\_\allowbreak marginals} \\
+Thm. 2 (c) Non-affine example & \code{nonaffine\_\allowbreak quadratic\_\allowbreak weight\_\allowbreak fails\_\allowbreak convexity} \\
+Thm. 2 (b.1) Two counterexamples & \code{equal\_\allowbreak marginals\_\allowbreak do\_\allowbreak not\_\allowbreak imply\_\allowbreak record\_\allowbreak agreement} \\
+Thm. 2 (b.1) Two counterexamples & \code{commuting\_\allowbreak effects\_\allowbreak kraus\_\allowbreak flip\_\allowbreak counterexample} \\
+Thm. 2 (b.2) Interference test & \code{wigner\_\allowbreak friend\_\allowbreak record\_\allowbreak preserving\_\allowbreak vs\_\allowbreak interference} \\
+Thm. 2 (c) Trace and POVM forms & \code{finite\_\allowbreak dim\_\allowbreak linear\_\allowbreak functional\_\allowbreak unique\_\allowbreak povm\_\allowbreak rep} \\
+Thm. 2 (c) Trace and POVM forms & \code{finite\_\allowbreak dim\_\allowbreak complete\_\allowbreak positive\_\allowbreak functional\_\allowbreak povm\_\allowbreak rep} \\
+Thm. 2 (c) Distinct unravelings & \code{replacer\_\allowbreak unraveling\_\allowbreak weight\_\allowbreak nonuniqueness} \\
+Thm. 2 (b.1) One-step test & \code{sequential\_\allowbreak record\_\allowbreak agreement\_\allowbreak iff\_\allowbreak kraus\_\allowbreak orthogonality} \\
+Thm. 2 (b.3) Diamond & \code{two\_\allowbreak path\_\allowbreak diamond\_\allowbreak record\_\allowbreak subalgebra\_\allowbreak agreement} \\
+Thm. 2 (b.2) Logical input & \code{wigner\_\allowbreak friend\_\allowbreak premeasurement\_\allowbreak kraus\_\allowbreak orthogonality} \\
+\addlinespace[.55em]
+\multicolumn{2}{@{}l}{\textbf{Thm. 3}\quad \code{Theorem3\_\allowbreak ClockTypeII.lean}\quad (8 declarations)}\\*
+Thm. 3 (a) Finite group average & \code{condExp\_\allowbreak invariant} \\
+Thm. 3 (a) Finite group average & \code{condExp\_\allowbreak unital} \\
+Thm. 3 (a) Finite group average & \code{condExp\_\allowbreak trace\_\allowbreak preserving} \\
+Thm. 3 (a) Finite group average & \code{condExp\_\allowbreak bimodule} \\
+Thm. 3 (a) Finite group average & \code{condExp\_\allowbreak idempotent} \\
+Thm. 3 (a) Invariant effect & \code{covariant\_\allowbreak effect\_\allowbreak born\_\allowbreak invariance} \\
+Thm. 3 (b) Scalar identities only & \code{segal\_\allowbreak entropy\_\allowbreak scale\_\allowbreak invariance} \\
+Thm. 3 (b) Scalar identities only & \code{regularized\_\allowbreak log\_\allowbreak domination\_\allowbreak bounds} \\
+\addlinespace[.55em]
+\multicolumn{2}{@{}l}{\textbf{Thm. 4}\quad \code{Theorem4\_\allowbreak NonIsometricPullback.lean}\quad (10 declarations)}\\*
+Thm. 4 (a) Pullback and kernel & \code{pullback\_\allowbreak povm\_\allowbreak sum} \\
+Thm. 4 (a) Pullback and kernel & \code{pullback\_\allowbreak born\_\allowbreak cyclic\_\allowbreak identity} \\
+Thm. 4 (a) Pullback and kernel & \code{kernel\_\allowbreak vector\_\allowbreak total\_\allowbreak annihilation} \\
+Thm. 4 (b) Norm controls & \code{polar\_\allowbreak singular\_\allowbreak value\_\allowbreak bound} \\
+Thm. 4 (b) Norm controls & \code{renormalized\_\allowbreak tv\_\allowbreak defect\_\allowbreak bound} \\
+Thm. 4 (b) Scalar extremal bounds & \code{sharp\_\allowbreak polar\_\allowbreak unnormalized\_\allowbreak pure\_\allowbreak bound} \\
+Thm. 4 (b) Scalar extremal bounds & \code{sharp\_\allowbreak polar\_\allowbreak normalized\_\allowbreak pure\_\allowbreak bound} \\
+Thm. 4 (c.1) Radiation marginal & \code{sequential\_\allowbreak evaporation\_\allowbreak radiation\_\allowbreak compatibility} \\
+Thm. 4 (c.2) Compatible pair & \code{nonisometric\_\allowbreak kernel\_\allowbreak compatible\_\allowbreak two\_\allowbreak step\_\allowbreak witness} \\
+Thm. 4 Conditioning bias & \code{postselected\_\allowbreak normalized\_\allowbreak gisin\_\allowbreak bias\_\allowbreak witness} \\
+\addlinespace[.55em]
+\multicolumn{2}{@{}l}{\textbf{Prop. 1}\quad \code{Proposition5\_\allowbreak BranchCoupling.lean}\quad (13 declarations)}\\*
+Prop. 1 Nonlinear control & \code{gisin\_\allowbreak nonlinear\_\allowbreak map\_\allowbreak trace\_\allowbreak preserving} \\
+Prop. 1 Nonlinear control & \code{gisin\_\allowbreak epr\_\allowbreak signaling\_\allowbreak bias} \\
+Prop. 1 Welch lower bounds & \code{welch\_\allowbreak gram\_\allowbreak general\_\allowbreak bound} \\
+Prop. 1 Welch lower bounds & \code{welch\_\allowbreak rank\_\allowbreak forced\_\allowbreak branch\_\allowbreak crosstalk} \\
+Prop. 1 Scalar noise inequality & \code{oppenheim\_\allowbreak cq\_\allowbreak psd\_\allowbreak tradeoff} \\
+Prop. 1 Dressed clocks & \code{two\_\allowbreak clock\_\allowbreak dressed\_\allowbreak commutativity} \\
+Prop. 1 Semicausality and SWAP & \code{local\_\allowbreak channel\_\allowbreak spatial\_\allowbreak semicausality} \\
+Prop. 1 Semicausality and SWAP & \code{swap\_\allowbreak gate\_\allowbreak ensemble\_\allowbreak independent\_\allowbreak yet\_\allowbreak signaling} \\
+Prop. 1 Two frame examples & \code{trine\_\allowbreak frame\_\allowbreak exceeds\_\allowbreak unit\_\allowbreak trace\_\allowbreak and\_\allowbreak povm\_\allowbreak norm} \\
+Prop. 1 Two frame examples & \code{full\_\allowbreak rank\_\allowbreak duplicated\_\allowbreak frame\_\allowbreak exceeds\_\allowbreak welch\_\allowbreak lower\_\allowbreak bound} \\
+Prop. 1 Exact two-clock tests & \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak constraint\_\allowbreak entangled\_\allowbreak and\_\allowbreak product} \\
+Prop. 1 Exact two-clock tests & \code{exact\_\allowbreak bipolar\_\allowbreak clock\_\allowbreak cptp\_\allowbreak channel\_\allowbreak completion} \\
+Prop. 1 Exact two-clock tests & \code{bipolar\_\allowbreak clock\_\allowbreak local\_\allowbreak constraint\_\allowbreak commuting\_\allowbreak dephasing\_\allowbreak invariance} \\
+\addlinespace[.55em]
+\end{longtable}
+\endgroup
 
-%==============================================================================
 \section*{Author Contributions and AI Disclosure}\label{sec:ai-disclosure}
 %==============================================================================
 \addcontentsline{toc}{section}{Author Contributions and AI Disclosure}
@@ -666,9 +846,9 @@ For independent kernel auditing against \code{lean4/OSTQD\_Layer2/AxiomCheck.lea
 Following transparent AI disclosure practices in theoretical high-energy physics \cite{Michel2026}, human and AI contributions are explicitly separated:
 \begin{itemize}
   \item \textbf{Human author (Yohtaro Soga):} Conceived the overarching research program linking black hole evaporation observer discrepancies to observer-separated two-time dynamics, Layer~2 selective instruments, Born-weighted branching, and inter-branch gravitational coupling; defined the scope separation, epistemic standards, active branch-coupling audit criteria, and falsification criteria; and directed all theoretical and architectural decisions.
-  \item \textbf{AI research assistant (Google Antigravity / Gemini):} Conducted the primary literature audit across quantum steering, signed-probability negativity, sheaf-theoretic contextuality, Local Friendliness / Wigner's friend, causal quantum operations, semifinite Segal--Holevo entropy, Type~II crossed products, Kantorovich--Gustafson operator-angle bounds, non-isometric codes, Welch bounds, and classical--quantum gravity; formulated and proved Theorems~\ref{thm:steering}--\ref{thm:nonisometric}, Corollary~\ref{cor:grav-entropy}, and Proposition~\ref{prop:branch-coupling}; implemented and executed the deterministic G1--G5 Python verification and figure-generation suite; authored and kernel-verified all 61 audited Lean~4.36.0 / Mathlib4 declarations in \code{OSTQD\_Layer2}; and assisted with LaTeX manuscript drafting and compilation.
+  \item \textbf{AI research assistants (Gemini Neon / GPT Astra).} Both assisted with research and writing. In particular, Gemini in Google Antigravity conducted the primary literature audit across quantum steering, signed-probability negativity, sheaf-theoretic contextuality, Local Friendliness / Wigner's friend, causal quantum operations, semifinite Segal--Holevo entropy, Type~II crossed products, Kantorovich--Gustafson operator-angle bounds, non-isometric codes, Welch bounds, and classical--quantum gravity; formulated and proved Theorems~\ref{thm:steering}--\ref{thm:nonisometric}, Corollary~\ref{cor:grav-entropy}, and Proposition~\ref{prop:branch-coupling}; implemented and executed the deterministic G1--G5 Python verification and figure-generation suite; authored and kernel-verified all 61 audited Lean~4.36.0 / Mathlib4 declarations in \code{OSTQD\_Layer2}; and assisted with LaTeX manuscript drafting and compilation.
 \end{itemize}
-All 61 audited Lean~4.36.0 theorem declarations are machine-checked in \code{lean4/\allowbreak VERIFICATION\_\allowbreak LOG.txt}, and all 329 recorded scientific numeric fields (G1--G5) and four vector PDF figures are independently reproducible from \code{scripts/\allowbreak verify\_\allowbreak paper3\_\allowbreak layer2\_\allowbreak type2.py}.
+The kernel audit of all 61 selected Lean~4.36.0 declarations is recorded in \code{lean4/\allowbreak VERIFICATION\_\allowbreak LOG.txt}. The 329 recorded scientific numeric fields (G1--G5) and four vector PDF figures are independently reproducible from \code{scripts/\allowbreak verify\_\allowbreak paper3\_\allowbreak layer2\_\allowbreak type2.py}.
 
 \bibliographystyle{unsrt}
 \bibliography{references}

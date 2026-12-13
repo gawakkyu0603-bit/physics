@@ -1,9 +1,9 @@
 # Verification and Trust Boundary (`paper3_layer2_type2`)
 
-**Date:** November 28, 2026  
+**Date:** December 13, 2026  
 **Manuscript:** *Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras*
 
-This document specifies exactly what is machine-checked in Lean 4.36.0 (**61 audited theorem declarations** in `OSTQD_Layer2`), what is proved analytically in the manuscript (both finite-dimensional bridges kept outside Lean and infinite-dimensional operator-algebraic steps), what is audited numerically via deterministic Python suites G1–G5 (**329 scientific numeric fields**, seed `20261128`), which concrete Mathlib4 v4.36.0 library gaps keep infinite-dimensional operator-algebraic steps outside Lean, and what physical identifications and open problems lie outside all three verification layers.
+This document specifies exactly what is machine-checked in Lean 4.36.0 (**61 audited theorem declarations** in `OSTQD_Layer2`), what is proved analytically in the manuscript (both finite-dimensional bridges kept outside Lean and infinite-dimensional operator-algebraic steps), what is audited numerically via deterministic Python suites G1–G5 (**329 scientific numeric fields**, seed `20261128`), which operator-algebraic steps remain outside the formalization, and what physical identifications and open problems lie outside all three verification layers.
 
 ---
 
@@ -36,11 +36,15 @@ Formal verification certifies only the exact hypotheses and conclusions written 
 
 All verified kernel build logs (zero errors, zero tactic-linter warnings—distinct from Lean 4.36.0's benign `module`-system import notice logged by `lake build`—and zero forbidden tokens) and `#print axioms` outputs for all 61 audited theorem declarations are archived in `lean4/VERIFICATION_LOG.txt`.
 
-### Finite-dimensional analytical bridges and missing Mathlib4 v4.36.0 continuum libraries
+### Analytical extensions and scope
 
-In addition to the six infinite-dimensional library gaps below, four finite-dimensional analytical bridges remain proved in the manuscript rather than inside Lean 4: (a) extending positive affine functionals defined only on density states to $\mathbb{C}$-linear functionals on $M_d(\mathbb{C})$ (Theorem 2(c); once $\mathbb{C}$-linear, trace representation, Hermiticity, PSD, completeness, and $E_x\le 1$ are machine-checked in `finite_dim_complete_positive_functional_povm_rep`); (b) the singular-value inequality $\|\cdot\|_1\ge\|\cdot\|_F$ and general finite-dimensional floor $s_{\min}(T_\rho|_{\mathsf{H}_0})$ (Theorem 1(b)); (c) matrix polar decomposition, purification partial-trace contraction from pure to mixed states, and the Helstrom POVM variational identity (Theorem 4(b)); and (d) explicit evaluation of von Neumann entropy / clock mutual information $I(C_A:C_B)=2\ln(2m+1)$ (Proposition 1(C.2)).
+The manuscript maps all 61 declarations to their individual claims in Appendix A, Table 4. Theorem 2(a) gives an analytical construction covering all binary no-signaling tables with two settings per party, including biased marginals. The corresponding Lean results certify the lower bound and an explicit rational witness. Section 4.1 treats finite, possibly adaptive measurement chains by composing CP maps, using the positive mismatch effect for record comparisons. The Lean equivalence concerns the one-step case. Section 5 gives separate analytical arguments for entropy-domain preservation on a finite-trace corner, the infinite-entropy example and cancellation of affine corrections. These statements introduce no additional Lean declarations or fields in the G1–G5 data.
 
-Rather than introducing unverified `axiom` declarations to bridge finite-dimensional algebra to continuum gravitational physics (which would compromise the standard-3-axiom audit), the following six infinite-dimensional analytical/probabilistic domains remain outside Lean 4.36.0 because the prerequisite libraries are not yet present in Mathlib4 (`v4.36.0`):
+### Finite-dimensional arguments and continuum scope
+
+Four further finite-dimensional arguments appear in the manuscript. (a) extending positive affine functionals defined only on density states to $\mathbb{C}$-linear functionals on $M_d(\mathbb{C})$ (Theorem 2(c); once $\mathbb{C}$-linear, trace representation, Hermiticity, PSD, completeness, and $E_x\le 1$ are machine-checked in `finite_dim_complete_positive_functional_povm_rep`); (b) the singular-value inequality $\|\cdot\|_1\ge\|\cdot\|_F$ and general finite-dimensional floor $s_{\min}(T_\rho|_{\mathsf{H}_0})$ (Theorem 1(b)); (c) matrix polar decomposition, purification partial-trace contraction from pure to mixed states, and the Helstrom POVM variational identity (Theorem 4(b)); and (d) explicit evaluation of von Neumann entropy / clock mutual information $I(C_A:C_B)=2\ln(2m+1)$ (Proposition 1(C.2)).
+
+The formalization using Lean 4.36.0 and Mathlib4 v4.36.0 leaves the following six analytical and probabilistic domains outside its scope.
 
 1. **von Neumann algebra type classification (Types $\mathrm{I}, \mathrm{II}_1, \mathrm{II}_\infty, \mathrm{III}_1$) and semifinite factor theory** (Mathlib4 covers basic $C^*$-algebras and bounded Hilbert-space operators, not Murray–von Neumann / Connes factor classification or faithful normal semifinite weights/traces).
 2. **Noncommutative $L^1(\mathcal{M},\tau)$ predual spaces and semifinite Segal trace integration** (needed to formalize the predual trace-duality isomorphism $L^1(\mathcal{M},\tau)^*\cong\mathcal{M}$ and normal CP instrument duality in infinite dimensions).
@@ -96,4 +100,4 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/verify_paper3_layer2_typ
 
 ## 3. LaTeX Manuscript Build (`paper/`)
 
-Compiled with WSL TeX Live 2023 (`pdflatex` + `bibtex`, including pre-built `main.bbl` for arXiv submission): **31 pages** (Abstract strictly on Page 1), **71 cited primary-verified references** (including Araki 1977, Harada–Kosaki 2010, Kantorovich 1948, Gustafson 1968, Watrous 2018, Chiribella–D'Ariano–Perinotti 2009, DeWolfe–Higginbotham 2023, and provisional public PDF URLs for Papers 1 and 2), **4 vector PDF figures**, zero errors, zero BibTeX warnings, zero hyperref warnings, zero undefined citations or references, and zero overfull or underfull boxes.
+The 35-page manuscript contains 72 references and four vector figures. Build with pdfLaTeX and BibTeX from the `paper/` directory. Run pdfLaTeX again until all references resolve and the long table has stable widths. The supplied PDF was compiled with pdfTeX 1.40.26 and BibTeX 0.99d. Both preceding papers are cited by their aiXiv identifiers. The final build has no unresolved references, missing citations, overfull boxes or underfull boxes. The EPS conversion helper is disabled by the no-shell-escape build. All four figures are included directly as PDF files.

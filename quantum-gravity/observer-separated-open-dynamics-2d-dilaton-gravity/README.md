@@ -2,9 +2,9 @@
 
 **KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions**
 
-Yohtaro Soga · November 28, 2026
+Yohtaro Soga · December 13, 2026
 
-[Citation metadata](CITATION.cff) · [Series index](../README.md)
+[aiXiv](https://aixiv.science/abs/aixiv.261213.000002) · [Citation metadata](CITATION.cff) · [Series index](../README.md)
 
 Thermal eigenoperators and tracking, frozen JT cumulants and exact reversible entropy-difference jumps, and the constructive Mellin positive-type chiral extension with a sharp contact threshold. Microscopic gravity and a unified endpoint remain open.
 

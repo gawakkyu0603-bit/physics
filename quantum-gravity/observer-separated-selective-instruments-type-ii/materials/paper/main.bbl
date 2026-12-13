@@ -2,38 +2,23 @@
 
 \bibitem{Soga2026OSTQD}
 Yohtaro Soga.
-\newblock Observer-separated two-time quantum dynamics: Local horizon
-  obstructions, cross-perspective consistency, and finite-dimensional
-  evaporation bounds.
-\newblock Preprint (provisional public PDF:
-  \url{https://gawakkyu0603-bit.github.io/physics/downloads/ostqd.pdf}), 2026.
+\newblock {Observer-Separated Two-Time Quantum Dynamics: Algebra Closure, Local
+  Dissipation Bounds, and Joint Channels in Finite Dimensions}.
+\newblock aiXiv preprint, \url{https://aixiv.science/abs/aixiv.261213.000001},
+  2026.
 
 \bibitem{Soga2026OSTQDSK}
 Yohtaro Soga.
-\newblock Consistency audits of observer-separated open dynamics in 2d dilaton
-  gravity: {KMS} covariance, non-{G}aussian {JT} fluctuations, and
-  chiral-horizon obstructions.
-\newblock Preprint (provisional public PDF:
-  \url{https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-sk-jt.pdf}),
+\newblock {Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton
+  Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon
+  Obstructions}.
+\newblock aiXiv preprint, \url{https://aixiv.science/abs/aixiv.261213.000002},
   2026.
 
 \bibitem{Oas2014}
 Gary Oas, J.~Acacio de~Barros, and Claudio Carvalhaes.
 \newblock Exploring non-signalling polytopes with negative probability.
 \newblock {\em Physica Scripta}, T163:014034, 2014.
-
-\bibitem{Kantorovich1948}
-L.~V. Kantorovich.
-\newblock Functional analysis and applied mathematics.
-\newblock {\em Uspekhi Matematicheskikh Nauk}, 3(6(28)):89--185, 1948.
-\newblock English translation by C.~D.~Benster, National Bureau of Standards
-  Report~1509 (1952).
-
-\bibitem{Gustafson1968}
-Karl Gustafson.
-\newblock The angle of an operator and positive operator products.
-\newblock {\em Bulletin of the American Mathematical Society}, 74(3):488--492,
-  1968.
 
 \bibitem{Hawking1975}
 S.~W. Hawking.
@@ -352,6 +337,19 @@ Roberto Longo and Edward Witten.
 \newblock A note on continuous entropy.
 \newblock {\em Pure and Applied Mathematics Quarterly}, 19(5):2501--2523, 2023.
 
+\bibitem{Kantorovich1948}
+L.~V. Kantorovich.
+\newblock Functional analysis and applied mathematics.
+\newblock {\em Uspekhi Matematicheskikh Nauk}, 3(6(28)):89--185, 1948.
+\newblock English translation by C.~D.~Benster, National Bureau of Standards
+  Report~1509 (1952).
+
+\bibitem{Gustafson1968}
+Karl Gustafson.
+\newblock The angle of an operator and positive operator products.
+\newblock {\em Bulletin of the American Mathematical Society}, 74(3):488--492,
+  1968.
+
 \bibitem{Welch1974}
 Lloyd~R. Welch.
 \newblock Lower bounds on the maximum cross correlation of signals.
@@ -385,6 +383,11 @@ Jonathan Oppenheim, Carlo Sparaciari, Barbara {\v{S}}oda, and Zachary
 Daine~L. Danielson, Gautam Satishchandran, and Robert~M. Wald.
 \newblock Killing horizons decohere quantum superpositions.
 \newblock {\em Physical Review D}, 108:025007, 2023.
+
+\bibitem{GellMannHartle1993}
+Murray Gell-Mann and James~B. Hartle.
+\newblock Classical equations for quantum systems.
+\newblock \url{https://arxiv.org/abs/gr-qc/9210010}, 1993.
 
 \bibitem{Michel2026}
 Alexander Michel, Jaroslav Scheinpflug, and Xi~Yin.
