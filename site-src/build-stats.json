@@ -27,8 +27,8 @@
     "h2_sections": 10
   },
   "en/quantum-gravity/ostqd-sk-jt/general.html": {
-    "source_text_characters_including_tex": 11586,
-    "source_words_including_tex": 1653,
+    "source_text_characters_including_tex": 11923,
+    "source_words_including_tex": 1709,
     "math_expressions": 0,
     "display_equations": 0,
     "figures": 5,
@@ -36,8 +36,8 @@
     "h2_sections": 9
   },
   "en/quantum-gravity/ostqd-sk-jt/student.html": {
-    "source_text_characters_including_tex": 13361,
-    "source_words_including_tex": 1732,
+    "source_text_characters_including_tex": 13749,
+    "source_words_including_tex": 1804,
     "math_expressions": 11,
     "display_equations": 11,
     "figures": 5,
@@ -45,8 +45,8 @@
     "h2_sections": 10
   },
   "en/quantum-gravity/ostqd-sk-jt/expert.html": {
-    "source_text_characters_including_tex": 17385,
-    "source_words_including_tex": 2110,
+    "source_text_characters_including_tex": 17799,
+    "source_words_including_tex": 2174,
     "math_expressions": 14,
     "display_equations": 14,
     "figures": 5,
@@ -54,8 +54,8 @@
     "h2_sections": 11
   },
   "en/quantum-gravity/ostqd-layer2-type2/general.html": {
-    "source_text_characters_including_tex": 7227,
-    "source_words_including_tex": 992,
+    "source_text_characters_including_tex": 8620,
+    "source_words_including_tex": 1233,
     "math_expressions": 0,
     "display_equations": 0,
     "figures": 5,
@@ -63,19 +63,19 @@
     "h2_sections": 8
   },
   "en/quantum-gravity/ostqd-layer2-type2/student.html": {
-    "source_text_characters_including_tex": 7140,
-    "source_words_including_tex": 930,
-    "math_expressions": 8,
-    "display_equations": 8,
+    "source_text_characters_including_tex": 9266,
+    "source_words_including_tex": 1274,
+    "math_expressions": 9,
+    "display_equations": 9,
     "figures": 5,
     "tables": 0,
     "h2_sections": 9
   },
   "en/quantum-gravity/ostqd-layer2-type2/expert.html": {
-    "source_text_characters_including_tex": 9682,
-    "source_words_including_tex": 1235,
-    "math_expressions": 8,
-    "display_equations": 8,
+    "source_text_characters_including_tex": 12663,
+    "source_words_including_tex": 1685,
+    "math_expressions": 9,
+    "display_equations": 9,
     "figures": 5,
     "tables": 0,
     "h2_sections": 10
