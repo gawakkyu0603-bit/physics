@@ -21,6 +21,39 @@ def put(path, raw):
     if path.read_bytes() != raw:
         raise ValueError(f"Write identity failed: {path}")
 
+def public_markdown(entries, spec):
+    """Apply exact, digest-pinned text changes to the two publication notes only."""
+    allowed = ("PRIOR_ART.md", "VERIFICATION.md")
+    plans = spec.get("editorial_replacements", [])
+    by_path = {item["path"]: item for item in plans}
+    if len(by_path) != len(plans) or not set(by_path) <= set(allowed):
+        raise ValueError("Invalid editorial replacement inventory")
+    edited = {}
+    for rel in allowed:
+        raw = entries[rel]
+        text = raw.decode("utf-8")
+        if rel in by_path:
+            plan = by_path[rel]
+            if digest(raw) != plan["archive_sha256"] or not plan["replacements"]:
+                raise ValueError(f"Unexpected editorial source: {rel}")
+            for change in plan["replacements"]:
+                old, new, count = change["old"], change["new"], change["count"]
+                if not isinstance(old, str) or not old or not isinstance(new, str):
+                    raise ValueError(f"Invalid editorial text: {rel}")
+                if type(count) is not int or count < 1 or text.count(old) != count:
+                    raise ValueError(f"Unexpected editorial match count: {rel}")
+                text = text.replace(old, new)
+            if digest(text.encode("utf-8")) != plan["published_sha256"]:
+                raise ValueError(f"Unexpected editorial output: {rel}")
+        elif "editorial_replacements" not in spec:
+            # Preserve the original behavior for previously approved collections.
+            text = text.replace(" (Round-5 Independent Re-Review Minor Revision)", "").replace("provisional public PDF:", "public PDF:")
+        published = text.encode("utf-8")
+        if published != raw:
+            edited[rel] = {"archive_sha256": digest(raw), "published_sha256": digest(published)}
+            entries[rel] = published
+    return edited
+
 def prep(root, spec):
     arc = target(root, spec["archive"])
     raw = arc.read_bytes()
@@ -60,14 +93,7 @@ def prep(root, spec):
     document=dict(spec["document"])
     if document["sha256"]!=digest(entries["paper/main.pdf"]) or document["source_path"]!=spec["destination"]+"/paper/main.pdf":
         raise ValueError("Unexpected manuscript bytes or source path")
-    edited={}
-    for rel in ("PRIOR_ART.md","VERIFICATION.md"):
-        b=entries[rel]
-        t=b.decode("utf-8").replace(" (Round-5 Independent Re-Review Minor Revision)","").replace("provisional public PDF:","public PDF:")
-        b2=t.encode("utf-8")
-        if b2!=b:
-            edited[rel]={"archive_sha256":digest(b),"published_sha256":digest(b2)}
-            entries[rel]=b2
+    edited = public_markdown(entries, spec)
     preserved={}
     for rel in spec["preserve"]:
         path=target(dest,rel)
@@ -137,7 +163,7 @@ def run(root, path):
     put(root/"site-src/import-report.json",(json.dumps(reports,ensure_ascii=False,indent=2)+"\n").encode())
     for plan in plans:
         plan["arc"].unlink()
-    print("All approved archives checked and all three temporary ZIPs removed.")
+    print(f"Checked and removed {len(plans)} approved temporary archive(s).")
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)

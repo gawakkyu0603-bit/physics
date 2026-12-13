@@ -2,7 +2,7 @@
 
 ## Observer-Separated Two-Time Quantum Dynamics
 
-The three OSTQD reading guides explain the following topics, following the paper's structure.
+The [manuscript](https://aixiv.science/abs/aixiv.261213.000001) separates state restriction from autonomous algebra closure. The guides connect labelled variance measurements to the fixed-strength Hawking-pair calculation, the two-qubit visibility test and the limits of the gravitational interpretation.
 
 | Manuscript topic | General | STEM | Specialist |
 | --- | --- | --- | --- |
@@ -12,6 +12,8 @@ The three OSTQD reading guides explain the following topics, following the paper
 | §5: pinching and bottleneck | [Entropy](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-entropy), [memory](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-memory) | [Pinching](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-pinching), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-bottleneck) | [Arrow](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-arrow), [bottleneck](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-bottleneck) |
 | §§6–7: finite models and physical limits | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-models), [future](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-future) | [Models](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-models), [limits](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-limits) | [Benchmarks](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-benchmarks), [scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-scope) |
 | §8: algebraic proof scope | [Evidence](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-mathematical-evidence) | [Proof scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-mathematical-evidence) | [Formal scope](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-formal-scope) |
+| §3 and Appendix A.6, locality and directional error | [Matched visibility](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-locality) | [Fixed strength](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-local) | [Directional minima](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-fixed-budget) |
+| §§7–8 and Appendix A.4, analytic limits | [Evidence](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/general.html#general-mathematical-evidence) | [Convergence](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/student.html#student-mathematical-evidence) | [Block rates](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-arrow) and [bounded tracial case](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/expert.html#expert-scope) |
 
 
 ## Observer-separated open dynamics in 2D dilaton gravity

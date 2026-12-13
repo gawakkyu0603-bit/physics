@@ -1,6 +1,6 @@
 cff-version: "1.2.0"
 message: "Please cite the paper in preferred-citation for the scientific results; cite these research materials separately when relevant."
-title: "Research materials for Observer-Separated Two-Time Quantum Dynamics: Local Horizon Obstructions, Cross-Perspective Consistency, and Finite-Dimensional Evaporation Bounds"
+title: "Research materials for Observer-Separated Two-Time Quantum Dynamics: Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions"
 type: "dataset"
 authors:
   - family-names: "Soga"
@@ -14,7 +14,7 @@ keywords:
   - "reproducibility"
 preferred-citation:
   type: "report"
-  title: "Observer-Separated Two-Time Quantum Dynamics: Local Horizon Obstructions, Cross-Perspective Consistency, and Finite-Dimensional Evaporation Bounds"
+  title: "Observer-Separated Two-Time Quantum Dynamics: Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions"
   authors:
     - family-names: "Soga"
       given-names: "Yohtaro"
