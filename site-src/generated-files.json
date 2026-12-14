@@ -14,7 +14,7 @@
     {
       "path": "downloads/ostqd-bfss-kms-hsmi-foundation.pdf",
       "role": "document",
-      "sha256": "c631cd98e6701b189348320d3da30e2a9c66a395cdb93898781e4473e3c997e9"
+      "sha256": "c81f6abfde67cfaa3ff1f26a5edc9fa65e87298543720f85a0529ca3a9cc7db2"
     },
     {
       "path": "downloads/ostqd-layer2-type2.pdf",
@@ -419,7 +419,7 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "dec00ba8092d655b9ea3c3a3be31d6ea16aba3f8b7ba2731dbe59943feb36c91"
+      "sha256": "9fc92023a32bf4b7de7de69a93a76f34e938eefd006772471aa3b1675b560833"
     },
     {
       "path": "en/openrsi-physics/index.html",
@@ -929,7 +929,7 @@
     {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
-      "sha256": "6df3203b63ba1d4a5ed6d66f01b510975152ec46b96e21df0bd3fa5db0d494a4"
+      "sha256": "18fd23718b576b3a716a4377acb241ad0d7ca2162e8eb5727c825ffee6f86be4"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/expert.html",
@@ -974,22 +974,22 @@
     {
       "path": "en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/expert.html",
       "role": "page",
-      "sha256": "77bace3ce1be30c0bc933e9d5e2cee1d502727ac046f8debfac4e3d314e8e11d"
+      "sha256": "ec4e204ab6aee2f6ec7c7f24e4bf38b4b1d0426c8771288f1151ffcb6ef0d9ac"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/general.html",
       "role": "page",
-      "sha256": "a393cc244d554268df87a89c8f494bb714d7c6105c51fda80901120c30d75391"
+      "sha256": "76155aa6804348c0d58b325c03a8dac415443ff1bb7d0b62f3765938b964455a"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/index.html",
       "role": "page",
-      "sha256": "5c547a8d852d4a9913fc18674392f70338e04c034bf1ce2716dcac8715c198f0"
+      "sha256": "1123971a4e4411d45976dcccf961853f2630c6f53467d35fe45fcbb6b4337915"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/student.html",
       "role": "page",
-      "sha256": "840f3ed14e2d8c3c31dcfcec49e4c01e6b7a15b36512dcb2af44cc3ece93af19"
+      "sha256": "422ef27014150c8b84519e217649aa18e6ed48b22776d1ef519c7261c485b5de"
     },
     {
       "path": "en/quantum-gravity/ostqd-layer2-type2/expert.html",
@@ -1154,7 +1154,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "4617da7162cde3b826877ab552945941558a825a46aa1caeed184f5c194008e5"
+      "sha256": "2bd9824c7d60083bb93dc18df533a3b274e78a3024e83b60e9b82656324fc376"
     },
     {
       "path": "sitemap.xml",
