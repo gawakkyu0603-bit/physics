@@ -2,7 +2,7 @@
 
 **Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics**
 
-Yohtaro Soga · December 11, 2026
+Yohtaro Soga · December 14, 2026
 
 [Research overview](../README.md) · [English reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html)
 
@@ -33,4 +33,4 @@ lake build OSTQD_MATRIX_KMS_HSMI
 lake env lean OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean
 ```
 
-From the materials directory, use `bash scripts/build_pdf.sh` with the documented TeX environment. The original PDF and scientific sources are retained. Minor editorial wording in VERIFICATION.md is removed for public presentation; the current published-file checksums are authoritative. The recorded scientific checks are not independently rerun by the site builder. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-kms-hsmi.pdf).
+From the materials directory, use `bash scripts/build_pdf.sh` with the documented TeX environment. The original PDF and scientific sources are retained. VERIFICATION.md records the scope of the scientific checks. The current published-file checksums are authoritative. The recorded scientific checks are not independently rerun by the site builder. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-kms-hsmi.pdf).

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "papers": [],
+  "source_commit": "1fa582843173d62e2a2ac9b3c6a307340cfbba6b",
+  "published_materials": [
+    {
+      "series_order": 10,
+      "slug": "ostqd-matrix-kms-hsmi",
+      "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials",
+      "title": "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics",
+      "date": "2026-12-14",
+      "document": {
+        "id": "main",
+        "label": "Paper",
+        "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
+        "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
+        "sha256": "41d98a8cadc7e13d01128099e7b25e8289bfedf0ec5d65bc066dbaa158c900c2",
+        "page_count": 40
+      },
+      "preprint_url": "https://aixiv.science/abs/aixiv.261213.000014",
+      "source_manifest_sha256": "97fefdba469f4f2ed803e890579361aceea72b5508418a5ebed625539abc5bfc",
+      "files": {
+        "PRIOR_ART.md": {
+          "published_sha256": "214c5482efe17ae9623e2f195d29bfcd7304bac486c3c85fc45da47111928df5"
+        },
+        "VERIFICATION.md": {
+          "published_sha256": "d6a4aa0876eba8d29f6e083201556d275c6ff5b1405352a7a3c05a42bac74acb"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI.lean": {
+          "published_sha256": "924860e104953098f2265ffadc40cf2ab6b23b6a28921d713334b1c47c9ae023"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/AxiomCheck.lean": {
+          "published_sha256": "7546fbed2e5fc44f94dfde802fea4a3ac6802b5588b3a28d4bec83d9953434bd"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/Module1_HSMIAccardiCecchini.lean": {
+          "published_sha256": "d609920d58f26e2d0354aa6c7805a55cd2321f0b80aee9eae1f8ebce0379ab63"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/Module2_PincerAliasing.lean": {
+          "published_sha256": "4615ebc130b164062509e8161a79248cacd9f0533208524c624308f13e7b731e"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/Module3_BMFAAndPerturbative.lean": {
+          "published_sha256": "120e65ccbc50781654d99d92b74c208c0da1180fb7be205b6d0c71459401b0f6"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/Module4_DivFreeGRAndSOS.lean": {
+          "published_sha256": "05ce16152b43a4c73148c4c19a7f8c80e33c40c0409d2982a225e4fdf344df8b"
+        },
+        "lean4/OSTQD_MATRIX_KMS_HSMI/Module5_GaugeAndParastatistics.lean": {
+          "published_sha256": "5a183aa841668c8833339fba13ea2d78244e94a35111080a95c9139f782f7f6c"
+        },
+        "lean4/README.md": {
+          "published_sha256": "536c51cc70391e1ee42f7e8ffc45c36001b18417ce463b7d1cb114714ece736d"
+        },
+        "lean4/VERIFICATION_LOG.txt": {
+          "published_sha256": "b374135532067935a3b409eaadd20576b96518f41a908683b5aff2c290ada94d"
+        },
+        "lean4/lake-manifest.json": {
+          "published_sha256": "5e252a913b6e1933e488884eef2702cd423ac71752057553bc1dd5b33e8309d1"
+        },
+        "lean4/lakefile.toml": {
+          "published_sha256": "6a06be293dca60c29b45ab39e2d224e66d9d25266a193c802e5beb4d894bdc01"
+        },
+        "lean4/lean-toolchain": {
+          "published_sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+        },
+        "paper/figures/fig1_bmfa_2pi_ir_decoupling.pdf": {
+          "published_sha256": "cd498b818b6d1c326782618241b9d0dca22df74e9188bfbcc16265ad24a00bb8"
+        },
+        "paper/figures/fig2_pincer_aliasing_uv_bypass.pdf": {
+          "published_sha256": "3710a5a4ccb34cf70a85c8cccdd84470842f9e47d12adfb4e16bdc51c95ed55e"
+        },
+        "paper/figures/fig3_matkms_susy_bfss_gauge.pdf": {
+          "published_sha256": "a72fe2fe408ab31f2d8e7510c2b1daf401379623d9849e8a746bb91ac36113ee"
+        },
+        "paper/figures/fig4_hsmi_outer_nested_patching.pdf": {
+          "published_sha256": "8089556315db8e920104eaa7be3dead3cd0de4f5d3edabba94c735e75225448d"
+        },
+        "paper/main.pdf": {
+          "published_sha256": "41d98a8cadc7e13d01128099e7b25e8289bfedf0ec5d65bc066dbaa158c900c2"
+        },
+        "paper/main.tex": {
+          "published_sha256": "81b252dca15bb9605136a238fb643de5df8a125ea2c82aae71f3fb3ec941ff38"
+        },
+        "paper/references.bib": {
+          "published_sha256": "8257ccef5f51c948aa73b68408ad1507e058ae1fd094d289a4cea77bd492b7c6"
+        },
+        "python/kms_common.py": {
+          "published_sha256": "aeb779ef89bbdae14747f046220ce7217d06ee58c7b437a77bd2a98fd89071d1"
+        },
+        "python/paper10_results.json": {
+          "published_sha256": "beedadbdc47c173a9327e2ebbac53defc6ddd4d99fcaaeb833d83db685e53591"
+        },
+        "python/run_all_paper10.py": {
+          "published_sha256": "b242067d220fc7b9a7f2b381c8bd8e05b616a482984ba84c31a66cb87635d005"
+        },
+        "python/tier1_1mqm_gauge.py": {
+          "published_sha256": "02d788f63a39d9a0721ef209796f84d36fe7e77339e648128627b9bc4a88c0f2"
+        },
+        "python/tier2_marinari_parisi.py": {
+          "published_sha256": "fb5b3a97757cebb2ba9e416250adb764d86d29708f1836c60efe3d2ea3edc29e"
+        },
+        "python/tier3_bfss_bmn.py": {
+          "published_sha256": "02f0c02362dd525819f40006a4bff2da0bb7047461e2106a8218811a9aeda2a0"
+        },
+        "python/tier4_hsmi_pincer_2pi.py": {
+          "published_sha256": "61da687d0ad4e9ae26a10c8c5e382e6c7df0b85772dda1e617bd98f05389f299"
+        },
+        "scripts/audit_python_ast.py": {
+          "published_sha256": "1eaf67c469cdf4da93e430890e048282ec52b5f62586e6d7688c9229016b8f46"
+        },
+        "scripts/build_pdf.sh": {
+          "published_sha256": "190b857fde20943868ce29d6ce527f9dc7641f4a2dcc73c5daed167434aa8c82"
+        },
+        "scripts/generate_figures.py": {
+          "published_sha256": "59ed8064916cad543063fc106b05a51269a58b9d94f5534ebed31d00177d4a62"
+        },
+        "scripts/requirements-lock.txt": {
+          "published_sha256": "1dbb51e6b8d501bd0ec2e102576fc92b6ce45c946cd7efb8a53fc73087a8e872"
+        }
+      }
+    }
+  ]
+}

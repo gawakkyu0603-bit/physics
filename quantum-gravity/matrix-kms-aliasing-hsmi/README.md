@@ -1,6 +1,6 @@
 # Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics
 
-Yohtaro Soga · December 11, 2026
+Yohtaro Soga · December 14, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)
 
@@ -11,7 +11,7 @@ Continuing the background-independent obstructions of Paper 9, this study examin
 | Theorem 1 | Sign-fixed one-particle Tomita–Takesaki core, inherited quasifree outer criterion, and distinct multiplicativity and fixed-point diagnostics. |
 | Theorem 2 | Conditional bounded-master-field analyticity and collapse in the master-field representation. |
 | Theorem 3 / Proposition 1 | Sharp sampling barrier, revival thresholds, strict-interior eventual aliasing, discrete-data HSMI non-identifiability and UV bypasses. |
-| Theorem 4 / Proposition 2 | Matrix KMS operator perspectives, CAR bound, conditional SOS certificates, exact BFSS/BMN sum-rule constraints and intrinsic-vs-ambient gauge tests. |
+| Theorem 4 / Proposition 2 | Matrix KMS operator perspectives, the finite-moment CAR bound, planar numerical intervals, conditional SOS certificates, exact BFSS/BMN sum-rule constraints and intrinsic-vs-ambient gauge tests. |
 | Theorem 5 | Universal finite-Gram compression positivity and inherited continuum shift composition. |
 
 [PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)

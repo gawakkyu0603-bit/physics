@@ -520,7 +520,7 @@
       "archive_slug": "matrix-kms-aliasing-hsmi",
       "title": "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics",
       "author": "Yohtaro Soga",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "version": "1",
       "series": "ostqd",
       "series_order": 10,
@@ -552,6 +552,7 @@
       "scope": {
         "en": [
           "The reading guides cover five theorems, two propositions, two lemmas, both numerical observations, and the proof/formal-inventory appendices.",
+          "The CAR inequality holds for all matrix sizes and states with finite second moments. The planar Marinari–Parisi energy interval and the sign estimate for w₁ use factorization, a Level 1 moment interval and numerical optimization. Both calculations are independent of the time-domain SOS envelopes.",
           "The interacting quantum bounded-master-field assumption is unproved. Finite samples do not determine continuum HSMI; the SOS envelopes are conditional on the moment boxes, and unbounded BFSS/BMN relaxations are not physical runaway theorems. The physical gauge-boundary and continuum GNS conclusions retain their explicit hypotheses."
         ]
       },
@@ -562,7 +563,7 @@
           "label": "Paper",
           "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
           "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
-          "sha256": "bfbe42a192c0d17146a715446fb7579cbacddec01b865b2a8b781fa264334759",
+          "sha256": "41d98a8cadc7e13d01128099e7b25e8289bfedf0ec5d65bc066dbaa158c900c2",
           "page_count": 40
         }
       ],
