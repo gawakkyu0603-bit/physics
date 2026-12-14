@@ -1,0 +1,15 @@
+python -B certify.py
+PASS: centers, weights, product bounds, 20 basic and 260 strong positive leading minors
+SHA256 of --minors (ASCII with LF): 34a1bc78dcfe4f56498f3cdaef66702b03af5f9106e543247b93d9cf9c003043
+PASS: dimension five, |det| = 8656, inverse infinity norm = 1225/541
+Basic 1/4000: scalar cap 10331/36000, Lipschitz bound 26721499/1620000, map 16163/1012500 < 1/60, q = 131093/135000
+Strong 1/400: vector cap 7423/14400, Lipschitz bound 9323/800, map 1493/36000 < 1/24, q = 2627/2880
+Margins: r - map = 7/36000, 1 - q = 253/2880
+
+python -B audit.py
+PASS: 13 full real Gram inequalities, 416 positive rational pivots
+PASS: 132 physical directions, 1024 physical Gram entries
+
+python -B iterate.py
+Fourier/shift: step 6, ||Z||_F 0.00215951, residual 0.015329 -> 8.33e-15
+two dense: step 6, ||Z||_F 0.00270367, residual 0.01641 -> 4.29e-15
