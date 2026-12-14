@@ -1,0 +1,327 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.91]{helvet}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{17344D}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{pale}{HTML}{ECF5F4}
+\hypersetup{pdftitle={An exact qutrit code within radius 1/400 of two prescribed errors},pdfauthor={Yohtaro Soga}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{teal}\bfseries PC-273\quad /\quad QUANTUM ERROR CORRECTION}
+\fancyhead[R]{\sffamily\footnotesize\color{ink}Supplement to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Issue \#943}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Yohtaro Soga\quad / \quad Independent researcher}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\large\bfseries\color{ink}\textcolor{teal}{#1}\quad #2\par}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\RE}{\operatorname{Re}}
+\newcommand{\IM}{\operatorname{Im}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\D}{\mathcal D}
+\newcommand{\vv}{\mathcal V}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\issue}[1]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/#1}{\##1}}
+\begin{document}
+{\raggedright\sffamily\bfseries\color{ink}\fontsize{22}{26}\selectfont
+An exact qutrit code within radius \(1/400\)\\of two prescribed errors\par}
+{\sffamily Yohtaro Soga\enspace$\cdot$\enspace Independent researcher\hfill 14 December 2026\par}
+{\sffamily\small\color{teal}\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-7697223307}{Submitted to OpenRSI-Physics, PC-273, as a supplement to \#943}\hfill 14 Dec 2026, 11:27:35 UTC\par}
+\medskip
+\boxnote{\textbf{Theorem.} Let \(A,B\) be the diagonal matrices in Table 1. For any complex
+\(11\times11\) matrices \(E,F\) with \(\max(\norm E_{\op},\norm F_{\op})\le 1/400\),
+there exists an isometry \(U:\CC^3\to\CC^{11}\) such that all four
+\(U^*M_i^*M_jU\) are scalar, where \(M_1=A+E,\ M_2=B+F\).
+The code may depend on both perturbations.}
+
+These are the Knill--Laflamme conditions for the span of the two errors [1].
+They hold up to and including the boundary, without commutation, rank or
+trace-preservation assumptions on the perturbed pair. No error equal to the
+identity is added to the pair. The guarantee is local. It gives neither an optimal
+radius nor a universal rank-three guarantee for all pairs in dimension eleven.
+
+The original certificate [2] gives \(1/80000\). Eliminating the scalar unknowns
+first gives \(1/4000\) (Section 2). Estimating the physical first-order term and
+the sitewise quadratic term \emph{after} applying the right inverse gives \(1/400\)
+(Sections 3--4). Both improvements keep the matrices and their scale fixed.
+
+\heading{1}{Center and coordinates}
+Let \(A_{ss}=x_s+i y_s,\ B_{ss}=u_s+i v_s\). Set \(d=121824811\).
+In column \(j\) of \(X\) put \(\sqrt{n_s/d}\) at sites of group \(j\), zero elsewhere.
+\begin{center}
+\small
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+Site & Group & \(x_s\)&\(y_s\)&\(u_s\)&\(v_s\)&\(n_s\)\\ \midrule
+1&1&-1&-1&0&-2&15201839\\
+2&1&3&1&-1&0&83104644\\
+3&1&-2&3&3&3&23518328\\ \midrule
+4&2&-3&-2&1&-2&16743856\\
+5&2&-3&1&0&2&58691863\\
+6&2&3&3&-2&-3&16863840\\
+7&2&1&-1&0&1&29525252\\ \midrule
+8&3&-2&3&1&1&53771930\\
+9&3&0&-1&2&1&19188730\\
+10&3&-3&1&-3&-3&9187203\\
+11&3&0&-3&-1&2&39676948\\ \bottomrule
+\end{tabular*}\par
+{\footnotesize\sffamily Table 1.\quad The same eleven sites and positive weights as in [2].}
+\end{center}
+Define \(H=(A^*A,B^*B,\RE(A^*B),\IM(A^*B))\), with Hermitian parts
+\(\RE M=(M+M^*)/2\), \(\IM M=(M-M^*)/(2i)\). Write \(h_s\) for the four diagonal
+entries at site \(s\). Every group has weight one and the same mean
+\[
+\lambda=\ell/d,\qquad \ell=(1167188382,567241904,-148355270,-239266598).
+\]
+Thus \(X^*X=I_3\) and \(X^*B_aX=0\) for \(B_a=H_a-\lambda_a I_{11}\).
+Write \(b_s=h_s-\lambda\) and \(C_j=\sum_{s\in j}(n_s/d)b_s b_s^{\mathsf T}\).
+Direct checks give \(\norm{B_a}_{\op}<14,\ \norm{b_s}_2<21,\ 4\sum_j\tr C_j<33^2\).
+
+\newpage
+\heading{2}{Eliminating the four scalar unknowns}
+Let \(\delta\) bound the two perturbation norms, \(0<\delta\le1/400\).
+Write \(H+\Delta\) for the perturbed tuple. The original errors have norms at most
+\(\sqrt{18}\). Expanding each product gives
+\[
+ \norm{\Delta_a}_{\op}\le 2\sqrt{18}\,\delta+\delta^2 < \epsilon=9\delta .
+\]
+Use real Frobenius inner products \(\RE\tr(Y^*Z)\), summed on tuples, and the
+Euclidean norm on scalar vectors. Vary \(Z\in\CC^{11\times3}\) with \(X^*Z=0\).
+Set
+\[
+ W=X+Z,\quad Q=W^*W=I+Z^*Z,\quad K_a=W^*(B_a+\Delta_a)W,
+ \qquad c_a=\frac{\tr K_a}{\tr Q}.
+\]
+The residual \(g_a=K_a-c_aQ\) belongs to the real space \(\vv\) of trace-free
+Hermitian \(3\times3\) matrices. If \(g=0\), the isometry \(U=WQ^{-1/2}\)
+compresses the four perturbed tests to \((\lambda_a+c_a)I\).
+Let \(\tf M=M-\tr(M)I/3\) on Hermitian matrices. This orthogonal projection
+acts componentwise. The derivative at zero with no perturbation is
+\[
+ (LZ)_a=\tf(X^*B_aZ+Z^*B_aX),\quad
+ L^*Y=2\sum_a B_aXY_a,\qquad G=LL^* .
+\]
+The adjoint is horizontal since \(X^*B_aX=0\). Section 3 proves \(G\succ I\).
+Put \(R=L^*G^{-1}\), so \(LR=I\) and \(\norm R<1\). Iterate \(Z_{j+1}=T(Z_j)\)
+from zero, using the \emph{same} right inverse for every perturbation:
+\[
+ T(Z)=-R(g(Z)-LZ),\qquad
+ (g-LZ)_a=\tf\big(Z^*B_aZ+W^*\Delta_aW-c_aZ^*Z\big). \tag{1}
+\]
+At a fixed point, application of \(L\) gives \(g=0\).
+
+\sub{A first certificate at \(1/4000\)}
+Take \(\delta=1/4000,\ r=1/60,\ \norm Z_F\le r\). For each \(a\),
+the linear and quadratic centered traces have magnitude at most
+\(28\sqrt3\,r\) and \(14r^2\). The disturbance contributes at most
+\(\epsilon\tr Q\). Since \(\tr Q\ge3\),
+\[
+ |c_a|\le C_0=\epsilon+17r+5r^2,\quad
+ \Lip(c_a)\le\frac{49+28r+\epsilon(7/2+4r)+2rC_0}{3}<17 .
+\]
+Indeed for \(N=\tr K_a,\ t=\tr Q\) use \(c_a-c'_a=(N-N'-c'_a(t-t'))/t\).
+The trace difference bounds per unit distance are \(28\sqrt3,28r\) and
+\(\epsilon(2\sqrt3+2r)\) for the three terms, and \(2r\) for \(t\).
+Pooling four components of (1) and using \(\norm{X^*\Delta_aX}_F\le\sqrt3\,\epsilon\) gives
+\begin{align*}
+ \norm{T(Z)}_F&\le \tfrac72\epsilon+28r^2+2\epsilon(2r+r^2)+2C_0r^2
+ =\tfrac{16163}{1012500}<r,\\
+ \Lip(T)&\le56r+4\epsilon(1+r)+2(2C_0r+17r^2)
+ =\tfrac{131093}{135000}<1 .
+\end{align*}
+Here each quadratic difference splits into two products, each with one
+difference factor. Thus the closed ball is invariant and the iteration converges.
+This already increases the original certified radius twentyfold.
+
+\newpage
+\heading{3}{Directional estimates for the right inverse}
+The gain from \(1/4000\) to \(1/400\) comes from two structured maps.
+For any real linear map \(D_0\) into \(\vv^4\),
+\[
+ D_0D_0^*\preceq aG\quad\Longrightarrow\quad
+ \norm{RD_0}=\norm{G^{-1/2}D_0}\le\sqrt a,\tag{2}
+\]
+since \(R^*R=G^{-1}\). The following strict inequalities are certified in Section 5.
+Tensor products below act on \(\RR^4\otimes\vv\).
+\[
+ 25G\succ36I,\qquad 289G\succ24\,H_{\rm p}\otimes I_{\vv},
+ \qquad 129G\succ (b_sb_s^{\mathsf T})\otimes I_{\vv}\quad (1\le s\le11). \tag{3}
+\]
+In particular \(\norm R\le5/6\). The physical matrix in (3) is
+\[
+ H_{\rm p}=
+ \begin{pmatrix}
+ 4\lambda_1&0&2\lambda_3&2\lambda_4\\
+ 0&4\lambda_2&2\lambda_3&2\lambda_4\\
+ 2\lambda_3&2\lambda_3&\lambda_1+\lambda_2&0\\
+ 2\lambda_4&2\lambda_4&0&\lambda_1+\lambda_2
+ \end{pmatrix}.
+\]
+
+\sub{Physical perturbations at the base frame}
+Write \(A_0=AX,\ B_0=BX\).
+For arbitrary complex \(11\times3\) matrices \(S,T_0\), with no horizontal
+constraint, put \(J=S^*B_0+A_0^*T_0\). Define the real-linear map
+\[
+ P(S,T_0)=\tf\big(2\RE(A_0^*S),2\RE(B_0^*T_0),\RE J,\IM J\big).
+\]
+The real inner product gives
+\[
+ P^*Y=(2A_0Y_1+B_0Y_3-iB_0Y_4,\ 2B_0Y_2+A_0Y_3+iA_0Y_4).
+\]
+In its squared norm use \(A_0^*A_0=\lambda_1I,\ B_0^*B_0=\lambda_2I\),
+\(A_0^*B_0=(\lambda_3+i\lambda_4)I\), and reality of \(\tr(Y_aY_b)\).
+This gives \(PP^*=H_{\rm p}\otimes I_{\vv}\).
+The term in \(\tf(X^*\Delta X)\) linear in the errors is \(P(EX,FX)\).
+By (2)--(3) its image under \(R\) has norm at most
+\(\sqrt{289/24}\sqrt6\,\delta=17\delta/2\).
+The remaining four compressed products of perturbations have pooled norm
+at most \(\sqrt{12}\,\delta^2\) before applying \(R\).
+
+\sub{Centered quadratic term}
+Let \(z_s\) be row \(s\) of \(Z\), and define \(D_sY=b_s\otimes Y\) for
+\(Y\in\vv\). Then \(D_sD_s^*=(b_sb_s^{\mathsf T})\otimes I_{\vv}\).
+Since \(\norm{\tf(z_s^*z_s)}_F=\sqrt{2/3}\,\norm{z_s}_2^2\), we obtain
+\[
+ \mathcal B(Z)=R\tf((Z^*B_aZ)_a)=\sum_s RD_s\tf(z_s^*z_s),\qquad
+ \norm{\mathcal B(Z)}_F\le\sqrt{86}\,\norm Z_F^2\le K\norm Z_F^2,\quad K=93/10.
+\]
+
+For unit \(u,v\), the symmetric real polar form
+\((\mathcal B(u+v)-\mathcal B(u-v))/4\) has norm at most \(K\) by the parallelogram
+identity. Rescale both inputs and evaluate at \(Z+Z',Z-Z'\) to get
+\(\Lip(\mathcal B)\le2Kr\) on the radius-\(r\) ball.
+
+\newpage
+\heading{4}{The closed ball of radius \(1/400\)}
+We now fix \(\delta=1/400,\ \epsilon=9/400,\ r=1/24\). The perturbation
+radius \(\delta\) concerns the operator norm of each physical error. The iteration
+radius \(r\) concerns the Frobenius norm of the change in frame.
+
+\sub{The trace ratio as a four-vector}
+Put \(N=(\tr K_a)_a\) and \(t=\tr Q=3+\norm Z_F^2\).
+The linear part of \(N\) coming from \(B_a\) has Euclidean norm at most
+\[
+ 2\Big(\sum_a\norm{B_aX}_F^2\Big)^{1/2}\norm Z_F
+ =2\Big(\sum_j\tr C_j\Big)^{1/2}\norm Z_F \le 33\norm Z_F.
+\]
+The centered quadratic trace is \(\sum_s b_s\norm{z_s}_2^2\), of norm at most
+\(21r^2\) and Lipschitz constant at most \(42r\) by Cauchy--Schwarz.
+The disturbance trace vector has norm at most \(2\epsilon t\). Its difference
+between frames is bounded by \(2\epsilon(\norm W_F+\norm{W'}_F)\norm{Z-Z'}_F\)
+by splitting each product. With \(\Lip(t)\le2r\), the quotient identity from
+Section 2 now gives
+\begin{align*}
+ \norm c_2 &\le (33r+21r^2)/3+2\epsilon
+ =7423/14400<C=3/5,\\
+ \Lip(c)&\le [33+42r+2\epsilon(7/2+2r)+2rC]/3
+ =9323/800<J_0=12 .
+\end{align*}
+
+\sub{Closing the estimates}
+The part of \(W^*\Delta W\) beyond \(X^*\Delta X\) consists of two mixed terms
+and \(Z^*\Delta Z\). For each component the Frobenius norm is at most
+\(\epsilon(2r+r^2)\) and the difference per unit distance is at most
+\(2\epsilon(1+r)\). Pooling four components doubles each bound.
+For \((c_aZ^*Z)_a\) the corresponding bounds are \(Cr^2\) and \(2Cr+J_0r^2\).
+Since \(\tf\) is nonexpansive, (1)--(3) give
+\begin{align*}
+ \norm{T(Z)}_F
+ &\le \tfrac{17}2\delta+Kr^2
+ +\tfrac56\big[\tfrac72\delta^2+2\epsilon(2r+r^2)+Cr^2\big]
+ =\tfrac{1493}{36000}<\tfrac1{24},\\[3pt]
+ \Lip(T)&\le 2Kr+\tfrac56\big[4\epsilon(1+r)+2Cr+J_0r^2\big]
+ =\tfrac{2627}{2880}=q<1 .
+\end{align*}
+
+\boxnote{\textbf{Conclusion.} The closed horizontal ball is complete and invariant.
+The contraction theorem gives a fixed point \(Z_*\) and an exact correction
+frame \(U=(X+Z_*)(I+Z_*^*Z_*)^{-1/2}\). Starting at zero,
+\(\norm{Z_j-Z_*}_F\le q^j/24\). The radius is \(200\) times the previous
+\(1/80000\).}
+
+Uniqueness concerns this fixed point in the chosen ball. Other correcting
+subspaces may exist. The error estimate applies to exact iteration. Section 5
+separates the rational verification from the floating-point illustration.
+
+\sub{The identity stays independent of the four products}
+Let \(D_5\) have rows \((1,h_s^{\mathsf T})\) for \(1\le s\le5\). Exact elimination
+gives \(|\det D_5|=8656\) and \(\norm{D_5^{-1}}_\infty=1225/541\) in the maximum
+absolute row-sum norm. The change in these diagonal entries has row-sum norm
+at most \(4\epsilon\). Since \(4\epsilon(1225/541)<1\), the perturbed restriction
+remains invertible even if the full products acquire off-diagonal entries.
+The Hermitian cross parts and the two ordered cross-products have the same
+complex span. Thus the four products and the identity span a complex space
+of dimension five. In particular,
+no change of basis in the error span makes these two errors a trace-preserving
+Kraus pair.
+
+\newpage
+\heading{5}{How to verify the matrix inequalities}
+From diagonality and the disjoint column supports,
+\(X^*B_a B_b X=\operatorname{diag}((C_j)_{ab})_{j=1}^3\).
+Consequently
+\[
+ \langle Y,GY\rangle=\norm{L^*Y}_F^2
+ =4\sum_{j,k}\sum_{a,b}(C_j)_{ab}\,
+ \RE\big(\overline{(Y_a)_{jk}}(Y_b)_{jk}\big).
+\]
+To test \(\alpha G-M\otimes I_{\vv}\succ0\), use the following four real
+symmetric matrices. Each off-diagonal block acts twice, on the normalized real
+and imaginary entries of a Hermitian matrix. The diagonal four-vectors are
+\(u,v,-u-v\). Hence their metric has diagonal blocks \(2I_4\) and cross
+blocks \(I_4\), giving
+\[
+ 2\alpha(C_i+C_j)-M\ (i<j),\qquad
+ 4\alpha\begin{pmatrix}C_1+C_3&C_3\\C_3&C_2+C_3\end{pmatrix}
+ -\begin{pmatrix}2M&M\\ M&2M\end{pmatrix}.
+\]
+Multiplying by \(d^3\) makes all entries integral since
+\(d^3 C_j=\sum_{s\in j}n_s(dh_s-\ell)(dh_s-\ell)^{\mathsf T}\).
+Unpivoted Bareiss elimination gives the leading minors. Each trailing entry
+is replaced by \((a_{kk}a_{ij}-a_{ik}a_{kj})/p\), with \(p\) the previous
+pivot, initially one. All divisions are exact. All pivots are positive, so
+Sylvester's criterion gives strict positivity.
+\begin{center}
+\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Test & \(\alpha\) & \(M\) & Positive leading minors\\ \midrule
+Basic inverse & 1 & \(I_4\) & 20\\
+Stronger inverse & 25 & \(36I_4\) & 20\\
+Physical derivative & 289 & \(24H_{\rm p}\) & 20\\
+Site maps & 129 & \(b_sb_s^{\mathsf T}\) & \(11\times20=220\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Run \texttt{python certify.py} beside \texttt{sites.csv} to reproduce all inequalities
+with integers and rational numbers. Use \texttt{python certify.py --minors} for the
+280 determinants. The independent \texttt{audit.py} uses the full real Gram form.
+The optional \texttt{iterate.py} uses NumPy to test two boundary examples.
+These finite checks support the analytical proof. No Lean verdict is claimed.
+
+\sub{Scope and sources}
+{\small
+The operator system has dimension five throughout the ball. At \(k=3,D=5\)
+the sufficient thresholds in [3] and [4] are respectively \(14\) and \(13\).
+The present estimate in dimension eleven is specific to Table 1. The use of a
+derivative and of covariance matrices has precedents, including [5]. The
+quantitative claim here is the certified radius for this fixed error pair.
+\par\smallskip
+[1] E. Knill and R. Laflamme, \href{https://arxiv.org/abs/quant-ph/9604034}{A theory of quantum error-correcting codes}.\par
+[2] Y. Soga, \issue{29} (rank two), \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29\#issuecomment-7346563396}{rank-three supplement} and \issue{943}.
+\href{https://github.com/gawakkyu0603-bit/physics/blob/f96101ce7ab1d71437ae2a7e1804802de157bf4f/OpenRSI-Physics/physics-commons-pc273/qutrit-stability/ball.md}{Pinned center and original radius}.\par
+[3] Y. Zhang, \href{https://yuxuanzhang1995.github.io/agentic-research/tough-error-models/}{Scalar compressions and asymptotically optimal tough error models}.\par
+[4] S. Abylkairov, \issue{945}, \href{https://github.com/sultan11th/rankk-scalar-compressions/tree/v1.0}{Rank-\(k\) scalar compressions below the \(kD-1\) threshold}.\par
+[5] A. Nadiger, \href{https://ayushnadiger.github.io/projects/covariance-geometry-qec.html}{Covariance geometry of linearized quantum erasure correction}.\par}
+\end{document}

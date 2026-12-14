@@ -97,6 +97,16 @@
       "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
     },
     {
+      "path": "downloads/pc273-qutrit-radius.pdf",
+      "role": "document",
+      "sha256": "8fa93abcf6083db1b12149ac87f286e54f1624276431536d921b4d5ffbfb3d94"
+    },
+    {
+      "path": "downloads/pc273-qutrit-radius.zip",
+      "role": "document",
+      "sha256": "91d97737cdebaab632952c19cd9bd966620663565e90860e63549b07d1e7990a"
+    },
+    {
       "path": "downloads/pc273-qutrit.pdf",
       "role": "document",
       "sha256": "46d097ec89a9e0c4ea554a5588aa71c89655bd4e10a3b0d4efae6a136a49c1f0"
@@ -459,22 +469,22 @@
     {
       "path": "en/openrsi-physics/pc273/expert.html",
       "role": "page",
-      "sha256": "96f5ced64794a3b317c503d489d243dbf4671a2c39f6afd92be7bfa2b1994db4"
+      "sha256": "9a3a6ba84a357909d23e498dd70942bc59d51a389c7f744bfb2853578f56f73c"
     },
     {
       "path": "en/openrsi-physics/pc273/general.html",
       "role": "page",
-      "sha256": "75bd2193101ce3834b91ce03ea3e1d3dca4023af119dda466aadff9371289f49"
+      "sha256": "3f231a10b2d2c49e115322904c9bd1509f11f5658f71aeabf3b92b8ee6f92580"
     },
     {
       "path": "en/openrsi-physics/pc273/index.html",
       "role": "page",
-      "sha256": "e59b4ed91cf8614ddd066c35de1393efda17b2b77e8702a95e2aeb1007134ffe"
+      "sha256": "e1fc00782eb8577810ed0cc7de25b010f25c12666c7cd5622bf9720c8ea48eaf"
     },
     {
       "path": "en/openrsi-physics/pc273/student.html",
       "role": "page",
-      "sha256": "f8320a8cc72b57507001700a4a705e81f3808773dd35fadb0eef24fca988b9f0"
+      "sha256": "3925a3926d2db7ac97777929ce5a105a959933bc42d0ee18c71879569708c189"
     },
     {
       "path": "en/openrsi-physics/pc277/expert.html",

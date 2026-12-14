@@ -1,0 +1,17 @@
+{
+  "problem": "PC-273",
+  "issue": 943,
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "github": "gawakkyu0603-bit",
+  "submission_type": "Analytical supplement to a partial result",
+  "posted_at_utc": "2026-12-14T11:27:35Z",
+  "posted_at_jst": "2026-12-14T20:27:35+09:00",
+  "comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943#issuecomment-7697223307",
+  "original_submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943",
+  "source_commit": "51ce1ad79a9997004eded508aa633f1d3c48bcde",
+  "sources": "https://github.com/gawakkyu0603-bit/physics/tree/51ce1ad79a9997004eded508aa633f1d3c48bcde/OpenRSI-Physics/physics-commons-pc273/qutrit-radius",
+  "manifest_sha256": "6544a41402f6b45069ae8754d694bd06128993c7c7e7fedac9647a3eacec3360",
+  "comment_text_sha256": "fd1919b290ce7eab212bcf6a3fd3e3dc3e83d28e65689c3df6c002e6a0c2bd0f",
+  "relative_to_preview": "One link separator changed from U+00B7 to U+30FB. The mathematics, authorship, links and digest are identical."
+}
