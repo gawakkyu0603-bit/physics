@@ -4,7 +4,7 @@
     {
       "path": "downloads/ostqd-background-independent-ikkt.pdf",
       "role": "document",
-      "sha256": "a222afcde13a0976c6b400237665eda34b992baeb8bb2be3be3f119b7d8686b1"
+      "sha256": "6cde76b0f691bf3b9b202102a87eaefb2c9f519a034760540ed7871db786c1de"
     },
     {
       "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
@@ -419,7 +419,7 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "9fc92023a32bf4b7de7de69a93a76f34e938eefd006772471aa3b1675b560833"
+      "sha256": "e144f9c0f56058f14403233f514d5f6fbadde14b4ab5f50b42a72a7c0a640fc4"
     },
     {
       "path": "en/openrsi-physics/index.html",
@@ -929,27 +929,27 @@
     {
       "path": "en/quantum-gravity/index.html",
       "role": "page",
-      "sha256": "18fd23718b576b3a716a4377acb241ad0d7ca2162e8eb5727c825ffee6f86be4"
+      "sha256": "594f1e5dd3825afd7ff73c23c18d295ab0e22cf86a63972b1d45810c3a68cfe3"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/expert.html",
       "role": "page",
-      "sha256": "912aa12c01bfea0d4bed76dfbe46c44695f90fad661bd9c4f5ecc7e449e2b36e"
+      "sha256": "04f890f6a64278865c47b8638cfe5f0954c67b2236e7d83fe577cd90a9851cd1"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/general.html",
       "role": "page",
-      "sha256": "591d3ede345cbff2e9b1c8bf35701169f13019faf932782bdc67731600281aae"
+      "sha256": "4331ffc7683d1a0ac75f1aae8959fc2d890427d2f00318f590b31c90a96d23af"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/index.html",
       "role": "page",
-      "sha256": "74a7360893380874f5caf33add7c3c0fcf3c7098c2b68f1071c3d27ba35b61d6"
+      "sha256": "313471222aeb2b2ffa3657ed3c419fd552703dbe1dbc3a977d3f69be25647aad"
     },
     {
       "path": "en/quantum-gravity/ostqd-background-independent-ikkt/student.html",
       "role": "page",
-      "sha256": "8e8b6e523f4a40c0b2b0f0fc42fc1d89f0dcd75999dd718860431fb7659d1a32"
+      "sha256": "b59d9eaa014ef1624fac5a6050f02be1634f5d6c67989cef77340e88ff21df0c"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/expert.html",
@@ -1154,7 +1154,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "2bd9824c7d60083bb93dc18df533a3b274e78a3024e83b60e9b82656324fc376"
+      "sha256": "7a42650f18243ba034daa56832f743c1f2de807cddd53d559d97628db8d5784c"
     },
     {
       "path": "sitemap.xml",
