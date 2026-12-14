@@ -4,12 +4,12 @@
 
 ## Manuscript and provenance
 
-- [Original PDF](paper/main.pdf), 74 pages; [TeX source](paper/main.tex); [bibliography](paper/references.bib), 210 entries.
+- [Original PDF](paper/main.pdf), 75 pages; [TeX source](paper/main.tex); [bibliography](paper/references.bib), 210 entries.
 - [Prior-art analysis](PRIOR_ART.md), [verification report](VERIFICATION.md), [formal-to-claim map](lean4/FORMAL_TO_CLAIM_MAP.md), [checksums](SHA256SUMS).
 - Four original vector PDFs in [paper/figures](paper/figures/), with accessible figures in the reading guides.
 - [Lean 4 project](lean4/), [Python scripts](scripts/) and [numerical results and audit manifests](data/).
 
-The supplied report records 138 audited Lean declarations (90 theorems and 48 definitions) and 86 checks (84 computational and 2 figure checks). These are author-supplied audit results, not an independent rerun by the website publisher. The manuscript distinguishes formal algebraic cores, conditional implications, finite-dimensional numerical evidence and unresolved continuum hypotheses. Some author-side governance records referenced in the supplied audit are not included in this distribution.
+The supplied report records 138 audited Lean declarations (90 theorems and 48 definitions) and 86 checks (84 computational and 2 figure checks). These are author-supplied audit results, not an independent rerun by the website publisher. The manuscript distinguishes formal algebraic cores, conditional implications, finite-dimensional numerical evidence and unresolved continuum hypotheses.
 
 ## Reproduction
 
@@ -30,4 +30,4 @@ python -B -W error scripts/generate_figures.py
 bash scripts/build_pdf.sh
 ```
 
-Regenerated files may differ in byte-level metadata. The published manuscript, TeX, bibliography, Lean code, numerical data, scripts and original figures retain their supplied bytes. Only editorial publication wording in VERIFICATION.md is adjusted, as recorded in the checksum-pinned import manifest. One editorial-only file is excluded.
+Regenerated files may differ in byte-level metadata. The published manuscript, TeX, bibliography, Lean code, numerical data, scripts and original figures retain their supplied bytes. The verification report documents the scope of the checks. SHA256SUMS lists the 50 research files.

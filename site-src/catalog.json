@@ -573,7 +573,7 @@
       "archive_slug": "bfss-kms-hsmi-foundation",
       "title": "Nonperturbative Modular Nuclearity, Non-Tracial KMS Obstructions, and Observer-Separated Bridge Foundations in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
       "author": "Yohtaro Soga",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "version": "1",
       "series": "ostqd",
       "series_order": 11,
@@ -589,7 +589,7 @@
       ],
       "short_title": "BFSS Modular Nuclearity and Non-Tracial KMS Obstructions",
       "summary": {
-        "en": "Isolated-core modular nuclearity, hard-wall and compact-map obstructions, conditional non-tracial KMS bounds, and observer-separated continuum bridge foundations."
+        "en": "Modular nuclearity and trivial half-sided inclusions for an isolated Dirichlet core, a divergent cubic sum and conditional KMS moment bounds."
       },
       "audience_descriptions": {
         "general": {
@@ -604,6 +604,7 @@
       },
       "scope": {
         "en": [
+          "Theorem 1(c) bounds the heat trace and gives a nuclear modular map. The same Dirichlet boundary forces divergence of the thermal cubic sum. A positive measure satisfying the baseline moments does not establish an interacting BFSS realization.",
           "Isolated-core nuclearity and finite-box obstructions are distinct from an interacting continuum HSMI construction.",
           "Non-tracial KMS, large-N, modular-Poincaré and operational claims are conditional where stated; exact finite-dimensional and numerical certificates are not continuum existence proofs."
         ]
@@ -615,8 +616,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-bfss-kms-hsmi-foundation.pdf",
           "source_path": "quantum-gravity/bfss-kms-hsmi-foundation/materials/paper/main.pdf",
-          "sha256": "c631cd98e6701b189348320d3da30e2a9c66a395cdb93898781e4473e3c997e9",
-          "page_count": 74
+          "sha256": "c81f6abfde67cfaa3ff1f26a5edc9fa65e87298543720f85a0529ca3a9cc7db2",
+          "page_count": 75
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."

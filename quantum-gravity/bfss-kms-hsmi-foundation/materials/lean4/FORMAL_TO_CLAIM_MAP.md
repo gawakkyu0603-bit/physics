@@ -18,6 +18,18 @@
 
 ---
 
+## 0A. Centerpiece Result-Level Scope Summary (Lean 4.36.0 vs. Manuscript Analytical Proof)
+
+Supplementing the module-level overview and the complete 138-declaration table below, the following three-row summary states directly what is formalized inside Lean 4.36.0 versus what relies on the manuscript analytical proof for the three centerpiece Finite-Box Dilemma results (the 86 deterministic Python checks [$84$ computational $+$ $2$ figure-pipeline] are tracked separately in `VERIFICATION.md`):
+
+| Centerpiece Result | Formalized Directly in Lean 4.36.0 | Relies on Manuscript Analytical Proof |
+|---|---|---|
+| **Heat-trace upper bound & modular nuclearity (Thm. 1(c)(i,ii))** | Scalar $\theta$-optimization, IR/UV two-regime splitting, explicit $\Theta(M_O^2)$ sign-reversal expressions, finite-sum Gibbs ratio $Z(\beta/4)^2/\sqrt{Z(\beta)}$ and shift invariance (`BFSSNuclearityResonance`). | Friedrichs quadratic-form closure of $H_R$, Weyl min-max eigenvalue comparison, Kac Dirichlet heat-kernel trace bound, and infinite-sum nuclearity convergence of $\Xi$. |
+| **HSMI triviality (Thm. 1(c)(iii))** | Unit-vector fixation $U(s)\xi=\xi$ assuming continuity and scale-invariant contraction of $\langle\xi, U(s)\xi\rangle$ (`BFSSNuclearityResonance`). | Existence of Borchers–Wiesbrock translation group $U(s)$, compact-orbit recurrence (via analytic continuation or spectral cutoff $P_\varepsilon$), density of $\Delta^{1/4}\mathcal{N}\Omega$ / $\mathcal{N}\Omega$, and $\mathcal{N}=\mathcal{M}$. |
+| **Cubic spectral sum divergence (Thm. 4(e))** | Single-term lower bound $>8/\pi^2$ and divergence of full/even-mode 1D box partial sums, plus the separate formal algebraic identity $c_3 = 8\lambda m_0$ (`GaugedSingletKMSPalais`). | 1D matrix-element integration and parity selection rule, 16F Dirichlet ball boundary-trace obstruction on $H^2 \cap H^1_0$, and divergence of the thermal spectral sum. |
+
+---
+
 ## 0. The 5 Missing Mathlib4 v4.36.0 Library Boundaries (Explicit Non-Formalized Scope)
 
 Every claim in this monograph is strictly separated across three layers: (1) machine-checked in **Lean 4.36.0**, (2) certified numerically/rationally in **deterministic WSL2 Python / SymPy / SDP**, and (3) **analytical / conditional** where Mathlib4 v4.36.0 currently lacks the underlying functional-analytic library. None of the five missing libraries below is stubbed via custom axioms:

@@ -1,14 +1,14 @@
 # Nonperturbative Modular Nuclearity, Non-Tracial KMS Obstructions, and Observer-Separated Bridge Foundations in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
-**OSTQD research series — Paper 11** · Yohtaro Soga · 2026-12-13
+**OSTQD research series — Paper 11** · Yohtaro Soga · 2026-12-14
 
-Isolated-core modular nuclearity, hard-wall and compact-map obstructions, conditional non-tracial KMS bounds, and observer-separated continuum bridge foundations.
+Modular nuclearity and trivial half-sided inclusions for an isolated Dirichlet core, a divergent cubic sum and conditional KMS moment bounds.
 
 This paper distinguishes an isolated hard-walled BFSS core, conditional interacting KMS assumptions, finite-dimensional certificates and an unresolved continuum observer-separated construction. Modular nuclearity in the isolated core does not construct a nontrivial half-sided modular inclusion; compactness and boundary sum-rule obstructions delimit the bridge. See the original manuscript for theorem hypotheses, evidence tiers, authorship and AI disclosure.
 
 ## Read and cite
 
-- [Original manuscript (74 pages)](materials/paper/main.pdf)
+- [Original manuscript (75 pages)](materials/paper/main.pdf)
 - [General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/general.html) · [STEM readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/expert.html)
 - [Research materials and reproduction instructions](materials/README.md)
 - [Citation metadata](CITATION.cff)
