@@ -29,7 +29,7 @@
     {
       "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
       "role": "document",
-      "sha256": "bfbe42a192c0d17146a715446fb7579cbacddec01b865b2a8b781fa264334759"
+      "sha256": "41d98a8cadc7e13d01128099e7b25e8289bfedf0ec5d65bc066dbaa158c900c2"
     },
     {
       "path": "downloads/ostqd-matrix-qrf-rs.pdf",
@@ -1034,22 +1034,22 @@
     {
       "path": "en/quantum-gravity/ostqd-matrix-kms-hsmi/expert.html",
       "role": "page",
-      "sha256": "0b3c23fc2850ef270bd1f74f46fd18670a7e32ecd1edf4a044e4c69304674245"
+      "sha256": "3146168c045dd77fea0313d375fd8be94233f9f77ff6c7f15b2cd6b7cb4f6fbc"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-kms-hsmi/general.html",
       "role": "page",
-      "sha256": "15a4e7f1af443bc469a544cb1a21e40a90da4ff5d049932cc3b801ac4c66af90"
+      "sha256": "06d98d69dd4e4cd6ee7827a5b1ed35d1b0b7427018055e64002f58ccf356acd4"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html",
       "role": "page",
-      "sha256": "cac670dbc673517e7a9ef5b2e996cd444c04d06de8aef2f3ee6eb675765759b9"
+      "sha256": "e8761e90e62b714523661c2ce592815eb7c3fe2e12bfb7d9eda76ee17789389f"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-kms-hsmi/student.html",
       "role": "page",
-      "sha256": "b463cdc59d6cab6727300d5a45a3aae1325a9fd43993f5e803f4c4eca1cc7ae8"
+      "sha256": "142c82654b9309cc9c4f2176c5920af8cadf9a8f906c6ccaf1f0302058070ffe"
     },
     {
       "path": "en/quantum-gravity/ostqd-matrix-qrf-rs/expert.html",
