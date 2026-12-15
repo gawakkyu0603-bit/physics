@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 148,
     "article_pages": 108,
-    "local_links": 5323,
+    "local_links": 5369,
     "paper_source_links": 242,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -34,6 +34,8 @@
       "downloads/pc273-qutrit.zip": "28ada41ad9704390fc9dfac9668cf709339fab6351a817788f7cdbb87ad042a7",
       "downloads/pc273-qutrit-radius.pdf": "8fa93abcf6083db1b12149ac87f286e54f1624276431536d921b4d5ffbfb3d94",
       "downloads/pc273-qutrit-radius.zip": "91d97737cdebaab632952c19cd9bd966620663565e90860e63549b07d1e7990a",
+      "downloads/pc273-exact-ranges.pdf": "97da6fe75fc784172764c5b33cb7b2a7805b069617d8b02b9488cf391eebdf25",
+      "downloads/pc273-exact-ranges.zip": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28",
       "downloads/pc277.pdf": "4973b1a9a49847c7823721fe77bd567745959d94eb88af262dd2fa2c5b8e31d6",
       "downloads/pc277.zip": "ae94ba35c428b02e31defbb5931dd0ecd5fc522da12a2e4ab9ccd39b6b494e31",
       "downloads/pc306.pdf": "20bdea1fb8e1eefd18edd4fed45e572c3a02bf4a7cb277e1381d1df841e4b196",
@@ -91,7 +93,9 @@
       "downloads/problem-63-arboreal-gas-rank-one.pdf": "a8212ad058163aa20595188ab52c8dca053170a6df162b7569d322b411ba9a99",
       "downloads/problem-63-arboreal-gas-rank-one.zip": "3aca2c6dda620b32b9694ec986213e11611e6e6045bd1bce2fddd2e41e889eda",
       "downloads/problem-99-ppt-sharing.pdf": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514",
-      "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
+      "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82",
+      "downloads/problem-99-ppt-sharing-horodecki.pdf": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439",
+      "downloads/problem-99-ppt-sharing-horodecki.zip": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -288,6 +292,22 @@
       },
       "openrsi-physics/pc273/v1/qutrit-radius-archive": {
         "path": "downloads/pc273-qutrit-radius.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/exact-ranges": {
+        "path": "downloads/pc273-exact-ranges.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/exact-ranges-archive": {
+        "path": "downloads/pc273-exact-ranges.zip",
         "identity": "verified",
         "methods": [
           "sha256",
@@ -752,6 +772,22 @@
       },
       "openrsi-physics/problem-99-ppt-sharing/v1/reproducibility": {
         "path": "downloads/problem-99-ppt-sharing.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-99-ppt-sharing/v1/horodecki": {
+        "path": "downloads/problem-99-ppt-sharing-horodecki.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/problem-99-ppt-sharing/v1/horodecki-archive": {
+        "path": "downloads/problem-99-ppt-sharing-horodecki.zip",
         "identity": "verified",
         "methods": [
           "sha256",

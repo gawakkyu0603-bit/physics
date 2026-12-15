@@ -1,0 +1,34 @@
+Python 3.14.7 / standard library / assertion checks enabled
+
+$ python -B pc273_exact_ranges.py
+TP=False, n=13, blocks=[3, 3, 3, 2, 2], guaranteed_dimension=3
+TP=False, n=14, blocks=[3, 3, 3, 3, 2], guaranteed_dimension=3
+TP=False, n=15, blocks=[3, 3, 3, 3, 3], guaranteed_dimension=3
+TP=True, n=10, blocks=[3, 3, 2, 2], guaranteed_dimension=3
+TP=True, n=11, blocks=[3, 3, 3, 2], guaranteed_dimension=3
+TP=True, n=12, blocks=[3, 3, 3, 3], guaranteed_dimension=3
+
+$ python -B certify.py
+Verified six block lists, projector coefficients and two normalization examples.
+
+$ python -B audit_ranges.py
+Projection certificates, two determinant coefficients and normalized labels verified.
+D=4 n=10 blocks=[3, 3, 2, 2]
+D=4 n=11 blocks=[3, 3, 3, 2]
+D=4 n=12 blocks=[3, 3, 3, 3]
+D=5 n=13 blocks=[3, 3, 3, 2, 2]
+D=5 n=14 blocks=[3, 3, 3, 3, 2]
+D=5 n=15 blocks=[3, 3, 3, 3, 3]
+Balanced-block sizes verified, k=2..999.
+Median construction verified on 2379 positive diagonal spectra including ties.
+
+$ python -B -m unittest -v
+test_projectors (test_ranges.Ranges.test_projectors) ... ok
+test_sharpness_and_collision (test_ranges.Ranges.test_sharpness_and_collision) ... ok
+test_six_witnesses (test_ranges.Ranges.test_six_witnesses) ... ok
+test_uniform_ranges (test_ranges.Ranges.test_uniform_ranges) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.028s
+
+OK

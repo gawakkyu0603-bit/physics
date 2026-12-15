@@ -1,0 +1,114 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.91]{helvet}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{17344D}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{pale}{HTML}{ECF5F4}
+\hypersetup{pdftitle={Sharp code loss on reversing Kraus normalization and exact two-error ranges},pdfauthor={Yohtaro Soga}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{teal}\bfseries PC-273\quad /\quad QUANTUM ERROR CORRECTION}
+\fancyhead[R]{\sffamily\footnotesize\color{ink}\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/1045}{OpenRSI-Physics\quad /\quad \#1045}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Yohtaro Soga\quad / \quad Independent researcher}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\large\bfseries\color{ink}\textcolor{teal}{#1}\quad #2\par}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\issue}[1]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/#1}{\##1}}
+\linespread{1.135}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{22}{26}\selectfont
+How much code dimension can\\right normalization gain?\par}
+{\sffamily\color{teal}Yohtaro Soga\quad / \quad Independent researcher\quad / \quad Partial result\par}
+{\sffamily\small\color{ink}Submitted to OpenRSI-Physics on 15 December 2026 at 09:53:03 UTC\quad\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/1045}{Issue \#1045}\par}
+\smallskip
+
+A tempting way to study two arbitrary errors is to normalize them into a channel and use its correction guarantee. The missing constraint is the original inner product on the code. We quantify the loss when restoring it and give examples attaining the bound even for invertible errors arbitrarily close to satisfying trace preservation. We also record six exact worst-case dimensions using an external compression theorem.
+
+\heading{1}{Transferring a fixed code}
+Let $A=(A_i)$ be a finite nonempty family of maps from $\CC^n$ to a common finite-dimensional output. Write $\kappa(A)$ for the largest $k$ admitting an isometry $Q$ with
+\[
+ Q^*A_i^*A_jQ=\lambda_{ij} I_k\qquad\text{for all }i,j.
+\]
+These are the Knill--Laflamme equations for the specified family. We do not adjoin the identity as an extra error. Suppose $G=\sum_i A_i^*A_i$ is positive definite. Right normalization gives $B_i=A_iG^{-1/2}$, so $\sum_i B_i^*B_i=I_n$.
+
+\boxnote{\textbf{Theorem 1.} For every such family,
+$\kappa(A)\leq\kappa(B)\leq 2\kappa(A)$.
+A given $B$-code with orthonormal frame $U$ pulls back in full to an $A$-code on
+$\operatorname{ran}(G^{-1/2}U)$ exactly when $U^*G^{-1}U$ is scalar.}
+
+\sub{Proof}
+If $Q$ encodes for $A$, summing the diagonal equations gives $Q^*GQ=cI$, with $c>0$. Thus $G^{1/2}Q/\sqrt c$ is an isometry encoding for $B$. Conversely, let $U$ encode for $B$ with dimension $k$. Put $H=U^*G^{-1}U$ and $W=G^{-1/2}U$. Each $W^*A_i^*A_jW$ is scalar. The orthonormal frame $WH^{-1/2}$ changes these compressions to multiples of $H^{-1}$, and their diagonal sum to $H^{-1}$. This proves the full-subspace criterion, since a change of orthonormal basis preserves scalarity.
+
+There is an isometry $V$ of rank $\lceil k/2\rceil$ with $V^*HV=dI$ for $d>0$. This is the Hermitian compression interval of Choi, Kribs and \.{Z}yczkowski [1]. For a direct construction, sort the eigenvalues and take a median $d$. Pair the extremes inwards. For each pair $x\le d\le y$ use a unit vector on those two eigenvectors with squared weight $(y-d)/(y-x)$ on the first if $x<y$. For a tie use either eigenvector. Keep the middle vector for odd $k$. Disjoint supports give the desired compression. Then $WV/\sqrt d$ encodes for $A$, proving the bound. \hfill$\square$
+
+\newpage
+\heading{2}{Block certificates and sharpness}
+Take a direct sum of nonempty coordinate blocks. On block $s$ let two square errors act by a pair of scalars $(x_s,y_s)$. For one such label write
+\[
+ f(x,y)=(|x|^2,|y|^2,\operatorname{Re}(\bar x y),\operatorname{Im}(\bar x y)).
+\]
+The four coordinates are values of Hermitian combinations of the four products. Include a leading constant $1$ for the identity unless all labels have norm one, when it is already the sum of the first two coordinates.
+
+\sub{Why a block gives the maximum}
+If the resulting matrix of feature rows is square and invertible, column $s$ of its inverse gives the coefficients of the block projector $P_s$. Thus every admissible frame satisfies $Q^*P_sQ=\mu_s I_k$, with $\mu_s\ge0$ and $\sum_s\mu_s=1$. Some $\mu_s>0$, whence $k\le\operatorname{rank}P_s$ for that block. Conversely every block is itself a code. The maximum is exactly the largest block size, even for codes that mix blocks.
+
+\sub{Four trace-preserving labels}
+Use the following list $L$ and its matrix of rows $f$:
+\[
+ L=\left((1,0),(0,1),\frac{(1,1)}{\sqrt2},\frac{(1,\mathrm i)}{\sqrt2}\right),
+ \qquad F=\begin{pmatrix}1&0&0&0\\0&1&0&0\\
+ 1/2&1/2&1/2&0\\1/2&1/2&0&1/2\end{pmatrix}.
+\]
+Here $\det F=1/4$. This is the normalized label construction in [2,3]. For Zhang's unrestricted five-label example [5, Prop.~3.1, Eq.~(3.8)] with two errors, prepend $(0,0)$ and use the four nonzero labels without their normalizing divisors. With the leading constant column the determinant is $1$.
+
+\sub{Doubling with arbitrarily small trace defect}
+Use five blocks of equal size $h\ge1$, now with labels $(1+t,0)$ followed by $L$, for $t>0$. Put $c=(1+t)^2$. Subtracting $c$ times the second row from the first gives determinant $(1-c)/4$ in the five-feature matrix. Thus $\kappa(A)=h$, and $G=I+(c-1)P_0$ for the first projector $P_0$. After right normalization the first two labels coincide. The remaining four distinct rows form $F$, with block sizes $2h,h,h,h$. Therefore $\kappa(B)=2h$, even as $\|G-I\|_{\rm op}=c-1$ tends to zero.
+
+Replace every label by $((x+2y)/\sqrt5,(-2x+y)/\sqrt5)$. This unitary change of error coordinates preserves the product span and $G$, and commutes with right normalization. For all these labels both new components have squared modulus at least $1/10$, before and after normalization. Both errors may therefore be invertible. In dimension ten the maximum can change from two to four.
+
+\newpage
+\heading{3}{Exact ranges for two errors}
+For two square errors on $\CC^n$, let $c_2(n)$ be the minimum of $\kappa(A)$ over pairs, and $c_{\rm TP}(n)$ the corresponding minimum over trace-preserving pairs. All upper witnesses below have two linearly independent errors.
+
+\boxnote{\textbf{Corollary 2 (using [4]).} For every integer $k\ge2$,
+\[
+\begin{array}{ll}
+ c_2(n)=k &\text{if } 5k-2\le n\le5k,\\
+ c_{\rm TP}(n)=k &\text{if }4k-2\le n\le4k .
+\end{array}
+\]}
+
+\sub{Guarantee and attainment}
+The complex operator system $S=\operatorname{span}_{\CC}\{I_n,A_i^*A_j:1\le i,j\le2\}$ has dimension at most $D=5$, or at most $D=4$ in the trace-preserving case. Its scalar compressions are precisely the desired codes. Abylkairov [4], Theorem 1.1(a) in the Hermitian formulation and Corollary 1.2(a) for systems of dimension \emph{at most} $D$, gives a rank-$k$ compression for $D\ge4$, $k\ge2$ and $n\ge kD-2$. This includes smaller actual dimension. Equivalently one can pad a Hermitian generating list by zeros.
+
+For the upper bound give the $D$ labels in Section 2 balanced sizes, each $\lfloor n/D\rfloor$ or $\lceil n/D\rceil$. The maximum is then $k$. The unrestricted witness may also use $(1+t,0)$ followed by $L$. Thus the first minimum stays $k$ even with both errors invertible and $0<\|G-I\|_{\rm op}<\varepsilon$ for any $\varepsilon>0$. The unitary mixing also works in the trace-preserving case. \hfill$\square$
+
+\begin{center}\small
+\begin{tabular}{@{}lcccl@{}}\toprule
+Pair & $D$ & $n$ & Minimum & Balanced block sizes\\ \midrule
+Arbitrary &5&13&3&$(3,3,3,2,2)$\\
+ &5&14&3&$(3,3,3,3,2)$\\
+ &5&15&3&$(3,3,3,3,3)$\\ \midrule
+Trace preserving &4&10&3&$(3,3,2,2)$\\
+ &4&11&3&$(3,3,3,2)$\\
+ &4&12&3&$(3,3,3,3)$\\ \bottomrule
+\end{tabular}
+\end{center}
+{\small Zhang's $kD-1$ bound [5] already suffices for the last two dimensions in each group. The first dimension in each group uses [4]. We claim no priority for these direct applications. Neither $c_2(11)$ nor $c_2(12)$ is determined here. The local stability result in \issue{943} concerns particular pairs.}
+
+\sub{Sources and reproducibility}
+{\small
+{}[1] Choi, Kribs and \.{Z}yczkowski, \href{https://arxiv.org/abs/math/0511278}{Higher-Rank Numerical Ranges and Compression Problems}, Thm.~2.4.\\
+{}[2] Soga, \issue{29}, normalized Kraus family. \quad [3] Liu, \href{https://arxiv.org/abs/2612.14414}{arXiv:2612.14414}, p.~3.\\
+{}[4] Abylkairov, \issue{945} (PC-862), \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/d8bcc4b0ca744aef3b9e32019cec83e579c68843/paper/main.tex}{v1.0 paper}, Cor.~1.2(a).\\
+{}[5] Zhang, \href{https://yuxuanzhang1995.github.io/agentic-research/tough-error-models/}{Scalar compressions and asymptotically optimal tough error models}, v2.0.\\
+See \texttt{certificates.json} for rational recovery coefficients. The lower bound is cited. No new Lean verification is claimed. Research and verification assisted by Codex. Text licensed under CC BY 4.0.\par}
+\end{document}

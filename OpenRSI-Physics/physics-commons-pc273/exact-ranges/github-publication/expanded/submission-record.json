@@ -1,0 +1,17 @@
+{
+  "problem": "PC-273",
+  "issue": 1045,
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "github": "gawakkyu0603-bit",
+  "submission_type": "partial result",
+  "posted_at_utc": "2026-12-15T09:53:03Z",
+  "posted_at_jst": "2026-12-15T18:53:03+09:00",
+  "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1045",
+  "title": "[PC-273] Solution: Sharp factor two under right normalization and exact two-error code dimensions",
+  "source_commit": "6ff39731f97200d61dbf6bd6e95daef4b2f83df3",
+  "sources": "https://github.com/gawakkyu0603-bit/physics/tree/6ff39731f97200d61dbf6bd6e95daef4b2f83df3/OpenRSI-Physics/physics-commons-pc273/exact-ranges",
+  "manifest_sha256": "ebe864ed102373385f9139b07bcdc7d029593967f9a1bf5fc7a80538c3fe35fc",
+  "issue_file_sha256": "5230074f3239533046128cc40ec71af0cbd171e31ac4ea60fe25f576a7f80dce",
+  "relative_to_preview": "All completed fields match. The form added four optional fields with no response."
+}

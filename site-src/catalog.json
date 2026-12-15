@@ -766,7 +766,8 @@
           "The proof settles the registered six-dimensional instance analytically and gives the sharp threshold for a two-dimensional code for every error-space dimension. The unrestricted higher-rank optimum remains open. The submitted materials contain no kernel-checked Lean certificate.",
           "A follow-up establishes an exact qutrit code for a specific open family of two-error models in dimension eleven. The code can be recovered after independent changes in either error of operator norm at most 1/80000.",
           "The first official Lean check of the earlier six-dimensional submission returned valid: false because the full Solution.lean was absent. The accompanying analytical qutrit result concerns a different rank.",
-          "A supplement to Issue 943 increases the guaranteed radius for the same two errors from 1/80000 to 1/400. The code can change with the perturbations. This analytical result leaves the best possible radius and the guarantee for arbitrary pairs open."
+          "A supplement to Issue 943 increases the guaranteed radius for the same two errors from 1/80000 to 1/400. The code can change with the perturbations. This analytical result leaves the best possible radius and the guarantee for arbitrary pairs open.",
+          "Issue 1045 gives a sharp bound on the gain from right normalization. It also identifies six input dimensions with a worst-case code dimension of three, using the compression theorem of Abylkairov in Issue 945."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
@@ -826,6 +827,21 @@
           "path": "downloads/pc273-qutrit-radius.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc273/qutrit-radius/github-publication/PC-273-qutrit-radius-reproducibility.zip",
           "sha256": "91d97737cdebaab632952c19cd9bd966620663565e90860e63549b07d1e7990a"
+        },
+        {
+          "id": "exact-ranges",
+          "label": "Sharp bounds under right normalization",
+          "path": "downloads/pc273-exact-ranges.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/exact-ranges/github-publication/expanded/paper/main.pdf",
+          "sha256": "97da6fe75fc784172764c5b33cb7b2a7805b069617d8b02b9488cf391eebdf25",
+          "page_count": 3
+        },
+        {
+          "id": "exact-ranges-archive",
+          "label": "Sharp bounds under right normalization — reproducibility files",
+          "path": "downloads/pc273-exact-ranges.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/exact-ranges/github-publication/PC-273-exact-ranges-reproducibility.zip",
+          "sha256": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28"
         }
       ]
     },
@@ -1929,7 +1945,8 @@
       "scope": {
         "en": [
           "For a state on systems of dimensions r and s, an unextendible family of product vectors in its kernel rules out sharing the same marginal with r receivers on the second system. A quantitative witness also applies to states with small positive overlap.",
-          "Normalized complement projectors of orthogonal two-qutrit unextendible product bases admit two receivers and exclude three in either direction. The benchmark asks for a composition of two PPT channels that already excludes two receivers; that objective remains open."
+          "Normalized complement projectors of orthogonal two-qutrit unextendible product bases admit two receivers and exclude three in either direction. The benchmark asks for a composition of two PPT channels that already excludes two receivers; that objective remains open.",
+          "Issue 1046 determines the exact sharing interval for every receiver count in the two-qutrit Horodecki family. This is a single-channel result. The general question about two PPT channels remains open here."
         ]
       },
       "source_path": "OpenRSI-Physics/problem-99-ppt-sharing",
@@ -1959,6 +1976,21 @@
           "path": "downloads/problem-99-ppt-sharing.zip",
           "source_path": "OpenRSI-Physics/problem-99-ppt-sharing/github-publication/Problem-99-ppt-sharing-reproducibility.zip",
           "sha256": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
+        },
+        {
+          "id": "horodecki",
+          "label": "Exact receiver thresholds for the Horodecki family",
+          "path": "downloads/problem-99-ppt-sharing-horodecki.pdf",
+          "source_path": "OpenRSI-Physics/problem-99-ppt-sharing/horodecki/github-publication/expanded/paper/main.pdf",
+          "sha256": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439",
+          "page_count": 3
+        },
+        {
+          "id": "horodecki-archive",
+          "label": "Exact receiver thresholds for the Horodecki family — reproducibility files",
+          "path": "downloads/problem-99-ppt-sharing-horodecki.zip",
+          "source_path": "OpenRSI-Physics/problem-99-ppt-sharing/horodecki/github-publication/Problem-99-horodecki-reproducibility.zip",
+          "sha256": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0"
         }
       ]
     }

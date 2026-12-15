@@ -97,6 +97,16 @@
       "sha256": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b"
     },
     {
+      "path": "downloads/pc273-exact-ranges.pdf",
+      "role": "document",
+      "sha256": "97da6fe75fc784172764c5b33cb7b2a7805b069617d8b02b9488cf391eebdf25"
+    },
+    {
+      "path": "downloads/pc273-exact-ranges.zip",
+      "role": "document",
+      "sha256": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28"
+    },
+    {
       "path": "downloads/pc273-qutrit-radius.pdf",
       "role": "document",
       "sha256": "8fa93abcf6083db1b12149ac87f286e54f1624276431536d921b4d5ffbfb3d94"
@@ -407,6 +417,16 @@
       "sha256": "f89fc1e26a0677d39fa20beddf1717ca86659cdf5a07649c2dd8e1b0f2d994fd"
     },
     {
+      "path": "downloads/problem-99-ppt-sharing-horodecki.pdf",
+      "role": "document",
+      "sha256": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439"
+    },
+    {
+      "path": "downloads/problem-99-ppt-sharing-horodecki.zip",
+      "role": "document",
+      "sha256": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0"
+    },
+    {
       "path": "downloads/problem-99-ppt-sharing.pdf",
       "role": "document",
       "sha256": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514"
@@ -469,22 +489,22 @@
     {
       "path": "en/openrsi-physics/pc273/expert.html",
       "role": "page",
-      "sha256": "9a3a6ba84a357909d23e498dd70942bc59d51a389c7f744bfb2853578f56f73c"
+      "sha256": "ef4cb65895702f3834cf703fb46803047e154e572f089590f1894cd2b8d97dd5"
     },
     {
       "path": "en/openrsi-physics/pc273/general.html",
       "role": "page",
-      "sha256": "3f231a10b2d2c49e115322904c9bd1509f11f5658f71aeabf3b92b8ee6f92580"
+      "sha256": "1ad0946d81ef18176ae8fa40780e189f138343f0a4e0852344caa02c0c332e15"
     },
     {
       "path": "en/openrsi-physics/pc273/index.html",
       "role": "page",
-      "sha256": "e1fc00782eb8577810ed0cc7de25b010f25c12666c7cd5622bf9720c8ea48eaf"
+      "sha256": "30e7965dc723d235954a995fedc8cc0607372addadea2713cdb021f2fe3704f1"
     },
     {
       "path": "en/openrsi-physics/pc273/student.html",
       "role": "page",
-      "sha256": "3925a3926d2db7ac97777929ce5a105a959933bc42d0ee18c71879569708c189"
+      "sha256": "d0167eded74fd92a9a73ab3e388d6e5195a55a4d1bef8bb197af6c6d4a396fe9"
     },
     {
       "path": "en/openrsi-physics/pc277/expert.html",
@@ -909,22 +929,22 @@
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/expert.html",
       "role": "page",
-      "sha256": "7ccacfae691c981b71aec9a385cc6f8ff00f5caf34e782c6a8fdcfc53c68b3ef"
+      "sha256": "d0498026da6a2f83e00fbf67643ec103937043cd84c4920186770865489a23b4"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/general.html",
       "role": "page",
-      "sha256": "c802961efc286ded4665b611314386b85b8ce0edf37c1683784b27f06ccd0e19"
+      "sha256": "03dc1e1108deabcd77dcb57dc0b6a29b96111d3f964cfd0fb156d80bd4cd083c"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/index.html",
       "role": "page",
-      "sha256": "00e0a17afa2044bdc26217c809d994ad7f3d98febc7ca454e3ac5ad997b4a417"
+      "sha256": "5d97de83e6a001fad1ce628b592faeca05bb957eee4c4b7f78d89ac746e59903"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/student.html",
       "role": "page",
-      "sha256": "d42d13bcbb119d3b1513f65da6f8397bab59315f665a04cac7e5dcd48834fe7f"
+      "sha256": "364490577b80b46cfb5082b11bfc3c3715402c30a72a9f95236f8be7b08e3019"
     },
     {
       "path": "en/quantum-gravity/index.html",

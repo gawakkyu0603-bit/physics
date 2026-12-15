@@ -1,0 +1,17 @@
+{
+  "problem": "Problem 99",
+  "issue": 1046,
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "github": "gawakkyu0603-bit",
+  "submission_type": "partial result",
+  "posted_at_utc": "2026-12-15T09:53:59Z",
+  "posted_at_jst": "2026-12-15T18:53:59+09:00",
+  "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1046",
+  "title": "[Problem 99] Solution: Exact receiver thresholds for the two-qutrit Horodecki family",
+  "source_commit": "6ff39731f97200d61dbf6bd6e95daef4b2f83df3",
+  "sources": "https://github.com/gawakkyu0603-bit/physics/tree/6ff39731f97200d61dbf6bd6e95daef4b2f83df3/OpenRSI-Physics/problem-99-ppt-sharing/horodecki",
+  "manifest_sha256": "4d21ad7cb9f9ad732501ecc983ea7af8239bb8602af595af379e2d344bfdedce",
+  "issue_file_sha256": "8ef48223ee5c18f4cca82e4f01b8cb36d17c4cca5e97cc63f86f7c3a812fd525",
+  "relative_to_preview": "All completed fields match. The form added four optional fields with no response."
+}
