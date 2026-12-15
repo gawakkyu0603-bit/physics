@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 148,
-    "article_pages": 108,
-    "local_links": 5369,
-    "paper_source_links": 242,
+    "html_pages": 153,
+    "article_pages": 111,
+    "local_links": 5484,
+    "paper_source_links": 252,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -95,7 +95,8 @@
       "downloads/problem-99-ppt-sharing.pdf": "e2941c1861266d6e4f351799059d6b5795ee24677c99327af760a2091df31514",
       "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82",
       "downloads/problem-99-ppt-sharing-horodecki.pdf": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439",
-      "downloads/problem-99-ppt-sharing-horodecki.zip": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0"
+      "downloads/problem-99-ppt-sharing-horodecki.zip": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0",
+      "downloads/dctc-schur-weyl.pdf": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -793,6 +794,14 @@
           "sha256",
           "source_bytes"
         ]
+      },
+      "independent-letters/dctc-schur-weyl/v1/main": {
+        "path": "downloads/dctc-schur-weyl.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
       }
     },
     "configured_languages": [
@@ -834,11 +843,12 @@
       "openrsi-physics/problem-34-central-configurations": "1",
       "openrsi-physics/problem-42-gluon-colour": "1",
       "openrsi-physics/problem-63-arboreal-gas": "1",
-      "openrsi-physics/problem-99-ppt-sharing": "1"
+      "openrsi-physics/problem-99-ppt-sharing": "1",
+      "independent-letters/dctc-schur-weyl": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 150,
-    "sitemap_urls": 148
+    "hreflang_links": 155,
+    "sitemap_urls": 153
   },
   "error_count": 0,
   "errors": []

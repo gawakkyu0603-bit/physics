@@ -970,5 +970,32 @@
     "figures": 0,
     "tables": 0,
     "h2_sections": 10
+  },
+  "en/independent-letters/dctc-schur-weyl/general.html": {
+    "source_text_characters_including_tex": 6597,
+    "source_words_including_tex": 1064,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 2,
+    "tables": 1,
+    "h2_sections": 7
+  },
+  "en/independent-letters/dctc-schur-weyl/student.html": {
+    "source_text_characters_including_tex": 7455,
+    "source_words_including_tex": 1115,
+    "math_expressions": 24,
+    "display_equations": 1,
+    "figures": 2,
+    "tables": 1,
+    "h2_sections": 7
+  },
+  "en/independent-letters/dctc-schur-weyl/expert.html": {
+    "source_text_characters_including_tex": 9268,
+    "source_words_including_tex": 1306,
+    "math_expressions": 41,
+    "display_equations": 2,
+    "figures": 1,
+    "tables": 1,
+    "h2_sections": 7
   }
 }

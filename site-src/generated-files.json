@@ -2,6 +2,11 @@
   "schema_version": 1,
   "files": [
     {
+      "path": "downloads/dctc-schur-weyl.pdf",
+      "role": "document",
+      "sha256": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e"
+    },
+    {
       "path": "downloads/ostqd-background-independent-ikkt.pdf",
       "role": "document",
       "sha256": "6cde76b0f691bf3b9b202102a87eaefb2c9f519a034760540ed7871db786c1de"
@@ -437,9 +442,34 @@
       "sha256": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82"
     },
     {
+      "path": "en/independent-letters/dctc-schur-weyl/expert.html",
+      "role": "page",
+      "sha256": "4b1dbb9b31e6672b74de020dbc15bcc74aae20ca75fa455a693856100abb0565"
+    },
+    {
+      "path": "en/independent-letters/dctc-schur-weyl/general.html",
+      "role": "page",
+      "sha256": "1148d749dc3edcb1f068caaabd68c98a130b266fd80a49fd5ef071bdae86115e"
+    },
+    {
+      "path": "en/independent-letters/dctc-schur-weyl/index.html",
+      "role": "page",
+      "sha256": "28cfbd54ffe03dc1c52c504b1224c63388aebbe5d461f3d86343af317846841c"
+    },
+    {
+      "path": "en/independent-letters/dctc-schur-weyl/student.html",
+      "role": "page",
+      "sha256": "5bd8084b3e64503c790493e24fc55cbca23151e2982348e4873c360d4a3af354"
+    },
+    {
+      "path": "en/independent-letters/index.html",
+      "role": "page",
+      "sha256": "7f41806a2c62eb1839376ff1f28d39a5bb324a2674de91f9b16e6de3cd9e31b7"
+    },
+    {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "e144f9c0f56058f14403233f514d5f6fbadde14b4ab5f50b42a72a7c0a640fc4"
+      "sha256": "55e7629e5237ae30931d8ee2fef8877a9ff6e3c674c59fa822d43e80e174b984"
     },
     {
       "path": "en/openrsi-physics/index.html",
@@ -1174,12 +1204,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "7a42650f18243ba034daa56832f743c1f2de807cddd53d559d97628db8d5784c"
+      "sha256": "c787a6d253ea50d14329eba5686d34105a513530b20de4aadce64b5e30757046"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "9016b2599c3f53cdfe4bb028c4369c67f4c6281e92dcc52a9543448a8c46daec"
+      "sha256": "d1c2c1154dc09dd8ecc9a0c1f5b655e7097e63edb0b978efe854cd7ee218753f"
     }
   ]
 }
