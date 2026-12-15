@@ -1,0 +1,114 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.91]{helvet}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{17344D}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{pale}{HTML}{ECF5F4}
+\hypersetup{pdftitle={Exact receiver thresholds for the two-qutrit Horodecki family},pdfauthor={Yohtaro Soga}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{teal}\bfseries PROBLEM 99\quad /\quad CHANNEL SHARING}
+\fancyhead[R]{\sffamily\footnotesize\color{ink}Research note\quad /\quad 15 December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Yohtaro Soga\quad / \quad Independent researcher}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\large\bfseries\color{ink}\textcolor{teal}{#1}\quad #2\par}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\issue}[1]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/#1}{\##1}}
+\linespread{1.10}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{22}{26}\selectfont
+Exact receiver thresholds for the\\two-qutrit Horodecki family\par}
+{\sffamily\color{teal}Yohtaro Soga\quad / \quad Independent researcher\quad / \quad Partial result\par}
+\medskip
+
+At the PPT endpoint $\alpha=4$, can one channel have four outputs, each with the Horodecki channel as its marginal? With five? We obtain four and exclude five. The same argument gives an exact interval for every receiver count. It uses the equalities in a rank-one marginal block to count how much probability the remaining diagonal entries must supply.
+
+\heading{1}{State and main result}
+Use reference $R$ first, receiver $B$ second, labels in $\mathbb Z/3\mathbb Z$ and $P_{ab}=|ab\rangle\langle ab|$. Extend the formula of Horodecki, Horodecki and Horodecki [1] to $0\le\alpha\le5$:
+\[
+ J_\alpha=\frac1{21}\left(2\sum_{a,b}|aa\rangle\langle bb|
+       +\sum_a \big[\alpha P_{a,a+1}+(5-\alpha)P_{a,a-1}\big]\right).
+\]
+This is a positive matrix of trace one with $\tr_B J_\alpha=I_3/3$, hence a normalized channel Choi state. Its partial transpose, scaled by 21, has three scalar entries 2 and three blocks $\left(\begin{smallmatrix}\alpha&2\\2&5-\alpha\end{smallmatrix}\right)$. Thus it is PPT exactly on $[1,4]$. At 4 these blocks have eigenvalues 0 and 5. The original $J_4$ has rank seven, from a rank-one block and six positive diagonal entries.
+
+An $m$-receiver extension is any state on $RB_1\cdots B_m$ with each $RB_s$ marginal equal to $J_\alpha$. Neither independence nor PPT of the extension is required. We impose no symmetry in the necessity proof.
+
+\boxnote{\textbf{Theorem.} Let $m\ge1$ be integral, $N=m-1=3q+r$ and $r\in\{0,1,2\}$. An extension exists exactly when
+\[
+ \min(\alpha,5-\alpha)\ \ge\ L_m=\tfrac23 R_N,\qquad
+ R_N=\begin{cases}
+ 3q/(q+1)& r=0,\\
+ 1+q/(q+1)+q/(q+2)& r=1,\\
+ 3(q+1)/(q+2)& r=2 .
+ \end{cases}
+\]}
+
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}\toprule
+Receivers $m$ &1&2&3&4&5&6\\ \midrule
+Lower endpoint $L_m$ &0&$2/3$&1&1&$11/9$&$4/3$\\
+Upper endpoint $5-L_m$ &5&$13/3$&4&4&$34/9$&$11/3$\\ \bottomrule
+\end{tabular}
+\end{center}
+In particular every PPT member has four receivers. At $\alpha=4$, five are impossible and so are all larger counts, by discarding receivers. Section 4 gives explicit boundary states.
+
+\newpage
+\heading{2}{A constraint on every extension}
+Purify a proposed extension and expand the purification as
+$\sum_{a,\mathbf b}|a;\mathbf b\rangle\psi_{a,\mathbf b}$, where the coefficients are vectors on the purifying space. Fix a slot $s$. For each $a$ collect into one vector all coefficients with reference and slot both equal to $a$, indexed by the ordered remaining word. Their Gram matrix is the correlated block, with every entry $2/21$. Consequently the squared norm of any difference is zero. At each fixed remaining word we may change the reference and a matching slot simultaneously to any common label without changing the coefficient.
+
+\sub{Which coefficients must agree?}
+In a word with a match, remove one matching slot and denote the remaining counts by $t=(t_0,t_1,t_2)$, with $\sum_i t_i=N$. Equivalently the full counts are $t+e_a$ for reference $a$. Changing the reference with a match preserves $t$. To exchange the marked match with a slot of label $b$, change the reference and the match to $b$, then the reference and the other slot back to $a$. The mark moves to the other slot. For equal labels just move the mark. To exchange two other slots, move the mark successively to the first, the second and its original position. These moves generate every permutation. They also allow an arbitrary final reference. Thus the vector is a single $\psi_t$ throughout this class. Words without a match are excluded from this assertion.
+
+Set $M_t=N!/\prod_i t_i!$ and $w_t=M_t\|\psi_t\|^2$. The matched diagonal for a fixed slot and reference gives $\sum_t w_t=2/21$. For $j\ne a$ the number of remaining words contributing at $(a,j)$ in the same class is $M_t t_j/(t_a+1)$, by taking counts $t+e_a-e_j$ (zero words if $t_j=0$). Unmatched words add only nonnegative mass to that diagonal. With $\alpha_+=\alpha$ and $\alpha_-=5-\alpha$, summing over $a$ gives
+\[
+ \frac{3\alpha_\pm}{21}\ \ge\ \sum_t w_t F_\pm(t),\qquad
+ F_\pm(t)=\sum_a\frac{t_{a\pm1}}{t_a+1}.
+\]
+
+\heading{3}{Minimization over integer counts}
+Both costs on a balanced triple (entries differing by at most one) equal $R_N$ by substitution. For $N=0,1$ every triple is balanced. For $N\ge2$, Cauchy--Schwarz gives, writing $t=(x,y,z)$,
+\[
+ F_\pm(t)\ \ge\ \frac{N^2}{\sum_a t_{a\pm1}(t_a+1)}
+ =\frac{N^2}{N+xy+yz+zx}.
+\]
+Zero numerators can be omitted. Moving one unit from the largest count to the smallest when they differ by at least two strictly increases the integer $xy+yz+zx$, whose balanced value is $\lfloor N^2/3\rfloor$. For any unbalanced triple the denominator is therefore at most $D=N+\lfloor N^2/3\rfloor-1>0$. For $r=0,1,2$ respectively, $N^2-D R_N$ equals
+\[
+ R_N,\qquad (q^2+5q+2)/((q+1)(q+2)),\qquad 1.
+\]
+All are positive in the cases at hand. This proves both minima and the necessity of the stated bound.
+
+\newpage
+\heading{4}{Attaining both endpoints}
+Take the $u=1$ or $3$ distinct cyclic shifts $t$ of a balanced triple. Write $v_t$ for the unnormalized sum of all basis vectors $|a;\mathbf b\rangle$ with word counts $t+e_a$. Use the positive operator
+\[
+ X_0=\sum_t\frac{2}{21uM_t}|v_t\rangle\langle v_t|.
+\]
+Within each outer product, a surviving marginal entry between $(a,j)$ and $(b,k)$ needs $e_a-e_j=e_b-e_k$ by equality of the remaining words. Thus either both are matched or the pairs are identical. Each correlated entry gets $M_t$ contributions per sector before scaling, giving $2/21$ in total. By the counts of Section 2 and cyclic averaging each of the six unmatched diagonal entries gets $2R_N/63=L_m/21$. For each $a$ and sign add the projector on $|a;(a\pm1)^m\rangle$ with weight $(\alpha_\pm-L_m)/21$, where the superscript denotes a constant word. These weights are nonnegative under the bound. Every marginal is now $J_\alpha$, so the trace is one. This proves sufficiency. \hfill$\square$
+
+\sub{Four and five receivers}
+For $m=4$, $t=(1,1,1)$ gives a 36-term vector $v$ and $M_t=6$. At $\alpha=4$ the extension is
+\[
+ X_4=\tfrac1{63}|v\rangle\langle v|
+ +\tfrac17\sum_a |a;(a+1)^4\rangle\langle a;(a+1)^4|.
+\]
+For $m=5$, only permutations of $(2,1,1)$ minimize either cost among the 15 triples. The three weak diagonals together require $(2/21)(11/6)=11/63$, whereas $J_4$ supplies $9/63$, a deficit of $2/63$. At $\alpha=34/9$, use three 80-term sectors with weight $1/378$ each and three positive-direction projectors with weight $23/189$ each. The files verify all $4\cdot81$ and $5\cdot81$ marginal entries exactly, including the reflected endpoints.
+
+\sub{Relation to Problem 99 and earlier work}
+{\small This is a single-channel threshold. A four-output realization stays available under arbitrary channel preprocessing and identical postprocessing on each output. This gives a restricted exclusion for compositions with a PPT member of this family as one factor. Keep two outputs and dilate the joint channel to an isometry. The environment for the first output contains the second, so discarding the rest simulates the original channel. This is antidegradability. Failure at five need not survive composition. For two PPT maps on $M_3$, the stronger entanglement-breaking conclusion is already known [5]. We do not decide the unrestricted composition question.
+
+The numerical extension columns in [2] give upper endpoints 4.33 and 4.00 for two and three receivers. For two, Ranade [3] already implies $L_2=2/3$: diagonal-unitary invariance holds, and a positive decomposition of the correlated rank-one block splits its all-ones matrix into multiples with coefficients summing to $2/21$, each bounded by $\min(2,\alpha,5-\alpha)/21$. At $m=2$, $\alpha=7/2$, our construction coincides with Leditzky [4], including weights $2/63,17/126,5/126$. Jiang's \issue{1028} concerns entanglement at 4. The rank-four examples in \issue{462} differ from $J_4$, whose kernel consists of diagonal coefficient vectors summing to zero and contains no nonzero product vector.\par}
+\smallskip
+{\footnotesize
+[1] Horodecki et al., \href{https://arxiv.org/abs/quant-ph/9904092}{quant-ph/9904092}, Ex.~1. \quad [2] Terhal et al., \href{https://arxiv.org/abs/quant-ph/0210053}{quant-ph/0210053}, Table II.\\
+{}[3] Ranade, \href{https://arxiv.org/abs/0906.5255}{0906.5255}, Thm.~1. \quad [4] Leditzky, \href{https://felixleditzky.info/ppt_entangled_two_extendible/}{two-extendible PPT example}.\\
+{}[5] Christandl, M\"uller-Hermes and Wolf, \href{https://arxiv.org/abs/1807.01266}{1807.01266}, Cor.~III.1. \quad Codex assisted. CC BY 4.0.\par}
+\end{document}

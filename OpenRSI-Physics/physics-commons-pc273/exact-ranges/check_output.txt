@@ -1,0 +1,1 @@
+No official verdict for this partial result. The PC-273 V1 Lean target twoErrorCodeInDimensionSix asks for rank two in dimension six. The present submission is a written argument on normalization and two higher-rank ranges. No Solution.lean is submitted. See verification.txt for the finite checks.
