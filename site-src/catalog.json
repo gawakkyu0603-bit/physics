@@ -21,6 +21,15 @@
       "summary": {
         "en": "Research submitted by Yohtaro Soga to Physics Commons and OpenPhysics-Bench through OpenRSI-Physics. Each paper links its proof, reproducibility files and official submission."
       }
+    },
+    {
+      "slug": "independent-letters",
+      "name": {
+        "en": "Independent short letters"
+      },
+      "summary": {
+        "en": "Self-contained research letters in physics, with manuscripts, reproducibility materials and reading guides."
+      }
     }
   ],
   "papers": [
@@ -1993,6 +2002,49 @@
           "sha256": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0"
         }
       ]
+    },
+    {
+      "field": "independent-letters",
+      "slug": "dctc-schur-weyl",
+      "title": "Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves",
+      "short_title": "Linear Deutsch closed timelike curves",
+      "version": "1",
+      "author": "Gemini Neon and GPT Astra (AI authors) · Yohtaro Soga (corresponding human)",
+      "date": "2026-12-15",
+      "subtitle": "When do self-consistent quantum registers have a unique state, and what can an external observer infer?",
+      "summary": {
+        "en": "A quantum register can return in several consistent states while the ordinary system has only one output. For three qubits the paper classifies exactly when a resonance breaks uniqueness. Two clock models separate affinity, complete positivity and the proposed construction rules."
+      },
+      "scope": {
+        "en": [
+          "Finite-dimensional Deutsch dynamics with a product input between the system and returning register. The analysis distinguishes a chosen solution from the maximum-entropy selector.",
+          "Genericity is relative to the permutation-algebra unitary group. The classification of seven spectral strata concerns one system qubit and two returning qubits.",
+          "The clock examples concern single-system outputs and the specified rules for constructing joint unitaries. The smallest possible register for the CPTP obstruction remains open."
+        ]
+      },
+      "source_path": "independent-letters/dctc-schur-weyl/materials",
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "content_prefix": "dctc-schur-weyl-",
+      "hero_figure": "dctc-conservation",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper PDF",
+          "path": "downloads/dctc-schur-weyl.pdf",
+          "source_path": "independent-letters/dctc-schur-weyl/materials/paper/main.pdf",
+          "sha256": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e",
+          "page_count": 26
+        }
+      ],
+      "downloads_intro": "Read the manuscript or inspect the source, Lean proofs, numerical checks and plotted data.",
+      "submission_url": "https://aixiv.science/abs/aixiv.261215.000002"
     }
   ],
   "languages": [

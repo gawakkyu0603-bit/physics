@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" role="img" aria-labelledby="dctc-overview-title dctc-overview-detail">
+  <title id="dctc-overview-title">A conserved signal in a self-consistent quantum circuit</title>
+  <desc id="dctc-overview-detail">A system state enters a permutation-algebra interaction. A lower register loops back with its marginal unchanged, so the undressed system marginal must equal its input.</desc>
+  <defs><marker id="dctc-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#155dbc"/></marker><marker id="dctc-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#06736b"/></marker></defs>
+  <rect width="860" height="448" fill="#f5f8fc" rx="24"/>
+  <g font-family="Arial, sans-serif" fill="#132949">
+    <text x="40" y="48" font-size="19" font-weight="bold" letter-spacing="2">THE UNDRESSED INTERACTION</text>
+    <rect x="40" y="86" width="173" height="79" rx="15" fill="#dceafe"/>
+    <rect x="647" y="86" width="173" height="79" rx="15" fill="#dceafe"/>
+    <rect x="310" y="79" width="240" height="185" rx="18" fill="#122c52"/>
+    <g fill="none" stroke-width="4">
+      <path d="M213 125H304" stroke="#155dbc" marker-end="url(#dctc-arrow)"/>
+      <path d="M550 125H641" stroke="#155dbc" marker-end="url(#dctc-arrow)"/>
+      <path d="M550 220H716Q735 220 735 239V303Q735 323 715 323H145Q125 323 125 303V240Q125 220 145 220H304" stroke="#06736b" marker-end="url(#dctc-return)"/>
+    </g>
+    <g text-anchor="middle">
+      <g font-size="18"><text x="126" y="115">System in</text><text x="734" y="115">System out</text></g>
+      <g font-family="Georgia,serif" font-size="29"><text x="126" y="146">ρ</text><text x="734" y="146">ρ</text></g>
+      <g fill="white"><text x="430" y="132" font-size="29" font-weight="bold">Unitary U</text><text x="430" y="175" font-size="20">Preserves every</text><text x="430" y="202" font-size="20">sum of identical</text><text x="430" y="229" font-size="20">one-body probes</text></g>
+      <g fill="#06675d" font-size="19"><text x="215" y="206">Register in</text><text x="646" y="206">Register out</text><text x="430" y="299" font-size="21" font-weight="bold">Same register marginal σ</text></g>
+      <text x="430" y="378" font-size="21" font-weight="bold">The output is fixed even if the register has choices.</text>
+      <text x="430" y="411" font-size="19">For k = 2, one solution is σ = ρ ⊗ ρ. Mixing inputs changes its correlations.</text>
+    </g>
+  </g>
+</svg>

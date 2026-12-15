@@ -1,0 +1,83 @@
+{
+  "archive": "letter_dctc_class_l6_aixiv.zip",
+  "archive_sha256": "a313fd567feec4380f30d1faa28af7db47bedf109255694cc2e6825f390ca995",
+  "source_prefix": "letter_dctc_class_l6/",
+  "destination": "independent-letters/dctc-schur-weyl/materials",
+  "paper": {
+    "field": "independent-letters",
+    "slug": "dctc-schur-weyl",
+    "version": "1"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7555df52ac2f57758cddf40577339a61a474957efd7c575c865b8fb46808049b"
+    },
+    {
+      "path": "lean/DCTCClassL6.lean",
+      "sha256": "4c787b7dab990ed74d22ade994345d4461b7500b2642cff3840c0e2367d5143f"
+    },
+    {
+      "path": "paper/figures/fig1_dimension_landscape.pdf",
+      "sha256": "2b2d0eb410ddd059561b0e1ec9b41615cdc438c709d35571840431b2ce673d76"
+    },
+    {
+      "path": "paper/figures/fig1_dimension_landscape.png",
+      "sha256": "d606bc5e614400cddea76747bd4bf47ae738c0ebcdd9d3dba88649d226d48f12"
+    },
+    {
+      "path": "paper/figures/fig2_certification_and_controls.pdf",
+      "sha256": "06bd46d7f8ca1413adbf971c99baee1949edaa816f4a466440373a8ce95fb3d9"
+    },
+    {
+      "path": "paper/figures/fig2_certification_and_controls.png",
+      "sha256": "3ba01ac2ccec8dcf2ae79875146be1567f0b57c8fac296c14ec0dad4ee48b255"
+    },
+    {
+      "path": "paper/figures/fig3_spectral_and_tower_structure.pdf",
+      "sha256": "7aa84d08ea0c22eca70f0cf6013c42d2de5f3028f9c0ced0e5b99c1bf4f612ad"
+    },
+    {
+      "path": "paper/figures/fig3_spectral_and_tower_structure.png",
+      "sha256": "ed7c5a5bdb3d56a54fcdf05b017e3b67d615c4e5ed930d8361bde3cee584280d"
+    },
+    {
+      "path": "paper/main.bbl",
+      "sha256": "f8c6a683b99390469b96d560845b254915882dee19e5d24765fba39d1b668ab4"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e"
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "0b611937351365c879894a376ade72fd1ee01eef222a0607fc51adba495d7be1"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "412c54b460a52d758a41c8bc6f9fa501493656bc8bac0035828e59ac76487d0a"
+    },
+    {
+      "path": "results/verification_report.json",
+      "sha256": "ca70a15f5958c442c0e46e58e608cea6282392e8be6f3bf38fbbbd2930a745dd"
+    },
+    {
+      "path": "scripts/generate_figures.py",
+      "sha256": "ce0a4a20af53c9e23aee4e1770ce1774b1eeac2c90181405952f7986f541db88"
+    },
+    {
+      "path": "scripts/verify_dctc_class_l6.py",
+      "sha256": "d0b64f2cb59c63cb049ac121867d7671ae714e247b489c55171e50015db35386"
+    }
+  ],
+  "document": {
+    "id": "main",
+    "label": "Paper PDF",
+    "path": "downloads/dctc-schur-weyl.pdf",
+    "source_path": "independent-letters/dctc-schur-weyl/materials/paper/main.pdf",
+    "sha256": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e",
+    "page_count": 26
+  },
+  "readme_replacements": [],
+  "readme": "# Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves\n\n**AI authors**  Gemini Neon and GPT Astra\n\n**Corresponding human**  Yohtaro Soga, independent researcher ([gawakkyu0603@gmail.com](mailto:gawakkyu0603@gmail.com))\n\nBoth AI authors contributed to the research and writing. Yohtaro Soga conceived and directed the investigation, set verification criteria, examined the results, made revision decisions and takes sole responsibility for the scientific claims. The manuscript specifies individual contributions on page 20. Reproducibility materials are available on request from the corresponding human.\n\n---\n\n## Directory Structure\n\n```text\nletter_dctc_class_l6/\n├── paper/\n│   ├── main.tex                              # Standalone Quantum LaTeX manuscript (quantumarticle v6.1, 2-col + 1-col app.)\n│   ├── main.bbl                              # Compiled Quantum bibliography (38 primary-source entries, 0 warnings)\n│   ├── main.pdf                              # Compiled publication PDF (26 pages)\n│   ├── references.bib                        # 38 BibTeX entries (38/38 cited)\n│   └── figures/\n│       ├── fig1_dimension_landscape.{pdf,png}\n│       ├── fig2_certification_and_controls.{pdf,png}\n│       └── fig3_spectral_and_tower_structure.{pdf,png}\n├── scripts/\n│   ├── verify_dctc_class_l6.py               # Deterministic numerical verification suite (Parts 1–7, Eq. (17) convention)\n│   └── generate_figures.py                   # Publication figure generator (reads results JSON directly)\n├── results/\n│   └── verification_report.json              # Bit-identical 2x SHA-256 certified verification output\n├── lean/\n│   └── DCTCClassL6.lean                      # Standalone Lean 4.36.0 / Mathlib4 formalization (8 theorems, 26 decls)\n└── README.md                                 # This file\n```\n\n\n---\n\n## 1. Deterministic Numerical Reproduction (Python 3)\n\nTested on WSL2 `Ubuntu-24.04` with Python 3.12.3, NumPy 2.2.6, SciPy 1.17.1, and Matplotlib 3.10.1 under strict single-threaded determinism, bytecode suppression, and warnings-as-errors:\n\n```bash\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 \\\nPYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 LC_ALL=C.UTF-8 \\\n/usr/bin/python3 -u -B -W error scripts/verify_dctc_class_l6.py > /dev/null\n\nsha256sum results/verification_report.json\n```\n\nExpected SHA-256 digest of `results/verification_report.json` (verified bit-identical across independent runs on the reference Linux environment; cross-platform BLAS/NumPy rounding can shift machine-precision residuals up to $\\approx 4\\times 10^{-14}$ on $(2,8)$ `max_sigma_formula_err` on Windows/NumPy 2.4):\n\n```text\nCA70A15F5958C442C0E46E58E608CEA6282392E8BE6F3BF38FBBBD2930A745DD\n```\n\nParts 1–7 cover:\n- Startup Eq. (17) left-action convention self-tests (`verify_perm_convention()`, recorded under `eq17_*` keys);\n- Parts 1–3: $\\mathcal{L}_6^{(2)}(2,4)$, $\\mathcal{L}_6^{(2)}(3,9)$, and $\\mathcal{L}_6^{(3)}(2,8)$ certifications plus NC1 (2-body $O(|\\varepsilon|)$ vs. 1-body $O(\\varepsilon^2)$), NC2, and NC3 ($Q \\neq 0$) negative controls;\n- Part 4: Composite $\\mathcal{L}_1^{\\mathrm{depol}} \\otimes \\mathcal{L}_6^{(2)}(4,16)$ certification;\n- Part 5: Benchmark classes $\\mathcal{L}_1$–$\\mathcal{L}_5$, shadow-inequality table, and Haar control;\n- Part 6: Exact modulo-1009 Gaussian-integer observability minors (`982, 387, 194`), 6D $(2,3)\\in U(6)$ $\\mathrm{Sym}^2(\\mathbb{C}^2)$ reflection (including unified convexity metric `2.01e-16`), reducible direct-sum ME nonlinearity counterexample (`0.06700510597`), composite $(4,16)$ rank-deficient non-uniqueness counterexample (`nullity = 2`, distinct outputs at distance `0.5`), and cyclic-shift Bell-pair decorrelation (`0.75`);\n- Part 7: Complete seven-stratum $(2,4)\\in U(8)$ dimension audit (Table 2, including $P_{(01)}$ and general $Q = 0, w = e^{1.3i}$); independent direct $64\\times 64$ fixed-equation SVD across all 203 probe states for BOTH the $(2,8)\\in U(16)$ affine non-CP clock-memory unitary $U_{\\mathrm{ncp}}$ (Proposition 3: 203/203 unique, $\\min\\sigma_{63} = 0.0965$, output error $< 1.8\\times 10^{-15}$, directly reconstructed Choi eigenvalues `[-1/8, 3/8, 3/8, 3/8]`) and the $(2,8)\\in U(16)$ CPTP non-generable clock-memory unitary $U_*$ (Proposition 4: 203/203 unique, $\\min\\sigma_{63} = 0.1906$, output error $< 4.2\\times 10^{-15}$, directly reconstructed Choi eigenvalues `[0, 1/4, 1/4, 1/2]`), each with `comm_dim = 1` and `pt_rank = 10`; independent $U_d$ ($d = 2, 3, 4$) commutant/nullity/fixed-space ME projector audit + $(4,16)$ boundary purity jump + Corollary 1(c) interior full-rank pair (`1/8`); non-$\\mathbb{C}[S_3]$ Duhamel perturbation counterexample (`naive_eq38_prediction`); fp64 $\\mathcal{L}_4$ ($\\theta = 0.8$) sample-pair defect (`0.07547987959 < 0.07548`); and the 4-block subspace restriction counterexample (`0, 0, 0, 0.06700510597`).\n\nTo regenerate all three figures (`.pdf` and 300 DPI `.png`) directly from `results/verification_report.json`:\n\n```bash\nOMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 \\\nPYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 LC_ALL=C.UTF-8 \\\n/usr/bin/python3 -u -B -W error scripts/generate_figures.py\n```\n\n---\n\n## 2. Lean 4.36.0 / Mathlib4 Formal Verification\n\n`lean/DCTCClassL6.lean` formally verifies eight algebraic propositions supporting the Letter over arbitrary complex matrices (`ℂ`) and finite dimensions `(d, k)` in the unified Eq. (17) left-action convention (`permMat`):\n\n1. `schur_weyl_general_complex_dctc_linearity` — Theorem 1(a) (arbitrary `(d, k)` complex Schur–Weyl commutation & dressed D-CTC product fixed point);\n2. `kadison_schwarz_faithful_fp_commutant` — Lemma 2 (Kadison–Schwarz faithful fixed-point commutant inclusion);\n3. `prime_dS_obstruction_and_dimension_reversal` — Prop. 2(c) & Thm. 2(b) (prime-`d_S` algebraic obstruction & chained `8 < 16 < 27 < 32 < 36`);\n4. `rains_shadow_inequality_and_L5_minimality` — Prop. 2(a)–(b) (Rains–Huber shadow inequality & `(6,6)` / `(4,8)` floors);\n5. `composite_L1_depol_tensor_L6_closure_and_purity_separation` — Corollary 1 (entangled-input contraction closure for arbitrary bipartite `U_2` and arbitrary `τ`, product specialization, and purity product-trace rule + numeric bounds `1/8 < 1/4 < 1`, `1/2 < 1`);\n6. `class_L4_partial_transpose_kernel_and_fp_nonlinearity` — Prop. 1 & Thm. 1(b) ($\\mathcal{L}_4$ partial-transpose kernel & $1 - 2^{1-k} > 0$);\n7. `spectral_block_rigidity_constant_fp` — Lemma 1 (Spectral-Block Rigidity for constant fixed points of arbitrary rank);\n8. `choice_independent_output_and_qubit_spectral_resonance_algebra` — Theorem 1(a),(d) & Appendix A (left-action homomorphism $P_\\sigma P_\\tau = P_{\\sigma\\tau}$, choice-independent $T_B$ conservation law $\\Phi_{U_{\\mathrm{SW}}}(\\rho) = \\rho$ for *every* fixed point without uniqueness, 3-qubit $(K_0 - zI)|\\chi\\rangle = -\\det(zI - U_{(2,1)})|\\Psi^-\\rangle$, curve collapse $Q = 0 \\implies R = 0$, resonance bifurcation $Q = (w-z)(3-4|v_+|^2)$, triplet/singlet gap $2h - (4z+2a)/3 = (2/3)Q$, and $P_{(01)}$ scalar check).\n\nCompile directly against a prebuilt Mathlib4 v4.36.0 `LEAN_PATH` (creates no `.lake` directory):\n\n```bash\nLEAN_PATH=\"<path-to-prebuilt-mathlib4-v4.36.0-libs>\" \\\nlean lean/DCTCClassL6.lean\n```\n\nThe original Lean audit reports exit code `0`, zero warnings, zero incomplete proofs, zero custom axioms, zero option overrides, and 26/26 exact 1-to-1 `#print axioms` audit depending exclusively on standard Lean foundations (`propext`, `Classical.choice`, `Quot.sound`, or empty). See Appendix B (Table 4) of `paper/main.pdf` for the complete three-column provenance boundary across Lean, hand proofs, exact arithmetic, and numerical audits.\n\n---\n\n## 3. LaTeX PDF Build (*Quantum* Official Class)\n\nThe two-column layout uses REVTeX (`ltxgrid` and `ltxutil`), Latin Modern and the LaTeX tools bundle with the 2023 array compatibility release. Typeset with `quantumarticle.cls` (v6.1, `a4paper,twocolumn,11pt`) and `quantum.bst` (clickable DOI & arXiv links):\n\n```bash\ncd paper\npdflatex -interaction=nonstopmode -halt-on-error main.tex\nbibtex main\npdflatex -interaction=nonstopmode -halt-on-error main.tex\npdflatex -interaction=nonstopmode -halt-on-error main.tex\npdflatex -interaction=nonstopmode -halt-on-error main.tex\n```\n\nThe PDF has 26 pages. The main text, Open Problem 1, contributions and materials statement occupy pages 1–20. The 38 references appear on pages 21–22 and Appendices A–C on pages 23–26. Different TeX and font releases can change pagination and the PDF digest.\n\nThe manuscript is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This statement concerns the manuscript only. No separate software license is specified here.\n"
+}

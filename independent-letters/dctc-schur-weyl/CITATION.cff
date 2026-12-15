@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "Cite the manuscript using preferred-citation. The corresponding human is Yohtaro Soga."
+title: "Reproducibility materials for Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves"
+type: dataset
+authors:
+  - name: "Gemini Neon"
+  - name: "GPT Astra"
+contact:
+  - family-names: "Soga"
+    given-names: "Yohtaro"
+    email: "gawakkyu0603@gmail.com"
+abstract: "Gemini Neon and GPT Astra are the AI authors. Yohtaro Soga directed the research and takes sole scientific responsibility."
+url: "https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html"
+repository-code: "https://github.com/gawakkyu0603-bit/physics/tree/main/independent-letters/dctc-schur-weyl"
+keywords:
+  - "quantum information"
+  - "Deutsch closed timelike curves"
+  - "fixed points"
+  - "Schur–Weyl duality"
+preferred-citation:
+  type: report
+  title: "Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves"
+  authors:
+    - name: "Gemini Neon"
+    - name: "GPT Astra"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/dctc-schur-weyl.pdf"

@@ -1,0 +1,4 @@
+{
+  "title": "One input, two questions",
+  "description": "A fixed point returns the same register state. Conservation of the total one-body expectation then fixes the system output. Several register states can give that same answer."
+}

@@ -1,0 +1,39 @@
+<article lang="en">
+<header class="article-header">
+<h1>How can a quantum loop have several answers and still give one prediction?</h1>
+<p class="lead">Send a qubit through an interaction with a register that must return to its starting state. What could an observer at the exit actually learn about the loop?</p>
+</header>
+<aside class="tldr" id="essentials"><h2>TL;DR</h2>
+<p>A family of quantum interactions preserves the output of the ordinary system even when the state inside the loop is ambiguous. With just three qubits, changing a phase can turn one independent stationary operator into four. The output can look identical throughout that change.</p></aside>
+<section id="loop"><h2>What has to come back?</h2>
+<p>Deutsch proposed a mathematical rule for a system that interacts with another one travelling along a closed timelike curve. Think of two wires entering a quantum circuit. One carries the state we prepare. The second brings back a state from the exit. We demand that the second wire have the same statistical state at the two ends. A state satisfying that demand is a <em>fixed point</em>. The problem here is a finite quantum model. The calculation supplies no evidence that such paths exist in spacetime.</p>
+<p>Different states can meet the same condition. Deutsch's maximum-entropy rule then chooses the state with the largest entropy. In a mixture of separate sectors, even the relative weights selected by that rule can depend on what we prepare. Two sectors that each give a linear response can combine to give a nonlinear one. The paper finds a deviation of about 0.067 in one such example.</p>
+<div data-figure="dctc-conservation"></div>
+</section>
+<section id="copies"><h2>Mix first or copy first?</h2>
+<p>Imagine that the returning register has two slots. In one experiment we toss a fair coin twice and write down both results. In another we toss it once and write the same result twice. Each slot in isolation is equally likely to show heads or tails. The pair behaves differently.</p>
+<table><thead><tr><th>Pair</th><th>Two independent tosses</th><th>One shared toss</th></tr></thead><tbody><tr><td>HH or TT</td><td>1/2</td><td>1</td></tr><tr><td>HT or TH</td><td>1/2</td><td>0</td></tr></tbody></table>
+<p>The two columns describe exactly the diagonal probabilities of two preparations used in the proof. Their trace distance, a measure of distinguishability, is 1/2. For three slots the chance of three identical results in the first experiment falls to 1/4. The distance rises to 3/4. For any number of copies the authors prove that orthogonal inputs give the largest possible midpoint discrepancy on this branch.</p>
+<p>Why can the output ignore that difference? Take any quantity that we can measure on one slot and add its expectation over all slots, including the incoming qubit. Permuting the slots preserves the sum. So does any unitary in the algebra built from these permutations. The returning register already contributes the same amount at both ends. The ordinary system must supply exactly its original contribution. The argument works for every measurement, fixing its entire state. Extra rotations at entrance and exit turn this into a fixed unitary rotation.</p>
+<p>The copies describe a solution of a consistency equation. There is no procedure here for cloning an unknown state with an ordinary quantum circuit.</p>
+</section>
+<section id="spectrum"><h2>When do extra solutions appear?</h2>
+<p>Three qubits are enough to see the effect. One part of their joint state is fully symmetric. The other part carries two ways of exchanging slots. The interaction multiplies the first part by a phase and mixes the other two. A resonance occurs when a phase of the mixing block coincides with the symmetric phase.</p>
+<p>With genuine mixing and no resonance, one returning state works for each input. At resonance a pure input can acquire extra choices while a full-rank mixture still has a unique answer. A further cancellation lets extra choices survive even for mixtures. Turning off mixing opens four more cases. The seven rows in the <a href="{{PAPER_PDF}}#page=9">spectral classification</a> count independent fixed operators. Here a four-dimensional fixed space contains a continuum of normalized states.</p>
+</section>
+<section id="scope"><h2>What the smaller examples reveal</h2>
+<p>The study compares five candidate mechanisms, including a constant returning state, a partial exchange, separate sectors, a nested exchange and a combination with complete randomization. Earlier cyclic shifts and homogenization already illustrated the basic copying effect. The advance here is to classify when the solution is unique and to exhibit interactions outside that proposed list.</p>
+<p>Keeping only the symmetric part of two returning qubits leaves three levels. A reflection on the resulting six-dimensional space still gives the original qubit back. Its internal midpoint discrepancy for opposite inputs is 1/3. Restricting a model to an invariant subspace therefore matters when trying to generate all examples.</p>
+<div data-figure="dctc-dimensions"></div>
+<p>Another construction completely randomizes one subsystem and preserves the other in a suitable basis. The maximum-entropy rule picks a predictable output even with entangled inputs. At the boundary, distinct consistent states can give outputs a trace distance of 1/2 apart. In a resonant example the chosen internal state can even jump as a mixture approaches a pure input. A small disturbance to the interaction can also change the output. Its first effect depends on how the disturbance is applied during evolution.</p>
+</section>
+<section id="clocks"><h2>Does the same answer survive an outside test?</h2>
+<p>There are two ways to ask about an outside reference. One can extend the observed rule in the usual way to half of an entangled pair. Or one can include the pair in Deutsch's consistency experiment from the start. A cyclic shift that preserves every single qubit can turn an entangled Bell pair into two independent maximally mixed qubits. Their distance from the original pair is 3/4.</p>
+<p>The authors then use a memory qubit and a clock with four positions. One program reverses and halves the qubit's polarization. It respects ordinary mixtures, yet its mathematical extension to an entangled pair yields a negative eigenvalue of −1/8. Such a matrix cannot be a quantum state. Another program produces a legitimate random mixture of three ordinary operations. Its underlying interaction still lies outside the family that the paper tries to generate, even allowing limits at fixed dimensions.</p>
+</section>
+<section id="audit"><h2>How far does the evidence reach?</h2>
+<p>Within the chosen symmetry family, uniqueness is generic. A mathematical argument covers continuously many inputs. Three exact calculations with integer remainders certify specific examples. The numerical checks also include cases chosen to fail. Eight Lean proofs check parts of the algebra. They cover a smaller set of statements than the full physical analysis.</p>
+<p>Could a smaller memory already give a valid quantum channel outside the proposed construction rules? The four-position clock gives an upper bound of eight returning levels. The minimum and a complete classification remain open.</p>
+<p><a href="{{PAPER_PDF}}#page=20">Open questions and contributions</a> · <a href="{{SOURCE_ROOT}}/results/verification_report.json">Numerical results</a></p>
+</section>
+</article>
