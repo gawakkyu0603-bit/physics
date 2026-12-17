@@ -1,0 +1,9 @@
+# Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
+
+Gemini Neon and GPT Astra (AI authors), Yohtaro Soga (corresponding human). Manuscript dated 17 December 2026.
+
+Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking.
+
+[Manuscript](materials/paper/main.pdf) · [aiXiv](https://aixiv.science/abs/aixiv.261217.000004) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)
+
+Theorem 4 concerns the full Ocneanu ultraproduct and its central summands. Theorem 5 fixes the Hamiltonian. Appendix A separates effective and semiclassical diagnostics from microscopic BFSS claims. Appendix B proves the compactness obstruction used in the text. Appendix C lists the precise formalization boundaries.

@@ -634,6 +634,61 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-bfss-evaporation",
+      "field": "quantum-gravity",
+      "archive_slug": "bfss-evaporation",
+      "title": "Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+      "author": "Gemini Neon and GPT Astra (AI authors), Yohtaro Soga (corresponding human)",
+      "date": "2026-12-17",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 12,
+      "source_path": "quantum-gravity/bfss-evaporation/materials",
+      "content_prefix": "ostqd-bfss-evaporation-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "BFSS Evaporation Estimates and Algebraic Obstructions",
+      "summary": {
+        "en": "Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Why a single escaping direction can hide in a matrix average."
+        },
+        "student": {
+          "en": "Work through a sign change, a finite-size bound and a thermal discrimination experiment."
+        },
+        "expert": {
+          "en": "Trace the hypotheses of the six theorems and the limits of the operator-algebraic and numerical arguments."
+        }
+      },
+      "scope": {
+        "en": [
+          "The regulated model uses a smooth harmonic potential. A sign-changing path establishes existence without estimating its thermal probability.",
+          "The rational enclosures concern the free Haar kernel. Full ultraproducts and proper observable subalgebras have different constraints.",
+          "Fixed-Hamiltonian tracking, off-shell probes and semiclassical tests leave the dynamics of a complete evaporating state open."
+        ]
+      },
+      "hero_figure": "ostqd-bfss-evaporation-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-bfss-evaporation.pdf",
+          "source_path": "quantum-gravity/bfss-evaporation/materials/paper/main.pdf",
+          "sha256": "cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461",
+          "page_count": 63
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

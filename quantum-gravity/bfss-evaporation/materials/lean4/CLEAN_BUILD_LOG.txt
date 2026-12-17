@@ -1,0 +1,651 @@
+⚠ [7224/7248] Built OSTQD_P12.HyperfiniteFoliation (26s)
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Real.Hyperreal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7225/7248] Ran OSTQD_P12.HyperfiniteFoliation:irArts
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.Real.Hyperreal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/HyperfiniteFoliation.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7226/7248] Built OSTQD_P12.OperatorPerspectiveCStarGNS (32s)
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.CStarAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.InnerProductSpace.Adjoint` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Quotient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7227/7248] Ran OSTQD_P12.OperatorPerspectiveCStarGNS:irArts
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.CStarAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.InnerProductSpace.Adjoint` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.LinearAlgebra.Quotient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/OperatorPerspectiveCStarGNS.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7228/7248] Built OSTQD_P12.KMSPassivityDiscreteKruskal (33s)
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.InnerProductSpace.Adjoint` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7229/7248] Ran OSTQD_P12.KMSPassivityDiscreteKruskal:irArts
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.InnerProductSpace.Adjoint` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/KMSPassivityDiscreteKruskal.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7230/7248] Built OSTQD_P12.GluingObstruction (33s)
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Algebra.Algebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Normed.Algebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7231/7248] Ran OSTQD_P12.GluingObstruction:irArts
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Algebra.Algebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Analysis.Normed.Algebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/GluingObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7232/7248] Built OSTQD_P12.VaidyaQESHSMIRecoil (37s)
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7233/7248] Ran OSTQD_P12.VaidyaQESHSMIRecoil:irArts
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/VaidyaQESHSMIRecoil.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7234/7248] Built OSTQD_P12.NonstandardTrichotomyLoeb (44s)
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Real.Hyperreal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7235/7248] Ran OSTQD_P12.NonstandardTrichotomyLoeb:irArts
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.Real.Hyperreal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/NonstandardTrichotomyLoeb.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7236/7248] Built OSTQD_P12.UltraproductHSMIAndHaar (14s)
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7237/7248] Ran OSTQD_P12.UltraproductHSMIAndHaar:irArts
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/UltraproductHSMIAndHaar.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7238/7248] Built OSTQD_P12.DynamicFoliationHJXQOT (15s)
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7239/7248] Ran OSTQD_P12.DynamicFoliationHJXQOT:irArts
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Data.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Topology.MetricSpace.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DynamicFoliationHJXQOT.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7240/7248] Built OSTQD_P12.EvaporationEndpointCensorship (55s)
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Dimension.Finrank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7241/7248] Ran OSTQD_P12.EvaporationEndpointCensorship:irArts
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Dimension.Finrank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/EvaporationEndpointCensorship.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7242/7248] Built OSTQD_P12.DiamondGluingCrossedProduct (65s)
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Normed.Algebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7243/7248] Ran OSTQD_P12.DiamondGluingCrossedProduct:irArts
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Asymptotics.AsymptoticEquivalent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Complex.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.Normed.Algebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OSTQD_P12/DiamondGluingCrossedProduct.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7244/7248] Built OSTQD_P12.AxiomsCheck (2.1s)
+info: OSTQD_P12/AxiomsCheck.lean:30:0: 'OSTQD_P12.DiamondGluingCrossedProduct.matCpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:31:0: 'OSTQD_P12.DiamondGluingCrossedProduct.modularFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:32:0: 'OSTQD_P12.DiamondGluingCrossedProduct.connesCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:33:0: 'OSTQD_P12.DiamondGluingCrossedProduct.crossed_product_trace_cyclicity_and_tw_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:34:0: 'OSTQD_P12.DiamondGluingCrossedProduct.shannonEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:35:0: 'OSTQD_P12.DiamondGluingCrossedProduct.araki_woods_bare_divergence_vs_crossed_product_uv_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:36:0: 'OSTQD_P12.DiamondGluingCrossedProduct.connes_cocycle_unitary_chain_rule_and_intertwining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:37:0: 'OSTQD_P12.DiamondGluingCrossedProduct.quadratic_holonomy_commutator_and_nonabelian_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:38:0: 'OSTQD_P12.DiamondGluingCrossedProduct.groupAvgExpect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:39:0: 'OSTQD_P12.DiamondGluingCrossedProduct.pimsner_popa_group_averaging_posSemidef_and_infinite_index_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:40:0: 'OSTQD_P12.DiamondGluingCrossedProduct.klRelativeEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:41:0: 'OSTQD_P12.DiamondGluingCrossedProduct.kmsEntropyProduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:42:0: 'OSTQD_P12.DiamondGluingCrossedProduct.nontracial_kms_spohn_ep_nonneg_and_kl_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:43:0: 'OSTQD_P12.DiamondGluingCrossedProduct.rotatedPetz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:44:0: 'OSTQD_P12.DiamondGluingCrossedProduct.tensorIdMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:45:0: 'OSTQD_P12.DiamondGluingCrossedProduct.rotated_petz_modular_intertwining_recovery_and_cp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:46:0: 'OSTQD_P12.DiamondGluingCrossedProduct.PimsnerPopaBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:47:0: 'OSTQD_P12.DiamondGluingCrossedProduct.pimsner_popa_basis_qsystem_frobenius_and_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:48:0: 'OSTQD_P12.DiamondGluingCrossedProduct.matExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:49:0: 'OSTQD_P12.DiamondGluingCrossedProduct.araki_split_perturbation_modular_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:50:0: 'OSTQD_P12.DiamondGluingCrossedProduct.frConstraintMatrix' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:51:0: 'OSTQD_P12.DiamondGluingCrossedProduct.frConstraintRhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:52:0: 'OSTQD_P12.DiamondGluingCrossedProduct.frFarkasDual' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:53:0: 'OSTQD_P12.DiamondGluingCrossedProduct.frauchiger_renner_global_aoe_nogo_and_l1_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:56:0: 'OSTQD_P12.DynamicFoliationHJXQOT.gnsInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:57:0: 'OSTQD_P12.DynamicFoliationHJXQOT.lindblad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:58:0: 'OSTQD_P12.DynamicFoliationHJXQOT.commutatorDirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:59:0: 'OSTQD_P12.DynamicFoliationHJXQOT.kms_detailed_balance_dirichlet_identity_and_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:60:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:61:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjx_pinching_conditional_expectation_and_inheritance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:62:0: 'OSTQD_P12.DynamicFoliationHJXQOT.bakry_emery_intertwining_implies_discrete_and_continuous_mlsi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:63:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxFiberWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:64:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjx_fiber_trace_cancellation_and_dyadic_cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:65:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxLiftInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:66:0: 'OSTQD_P12.DynamicFoliationHJXQOT.twistedComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:67:0: 'OSTQD_P12.DynamicFoliationHJXQOT.twistedLindblad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:68:0: 'OSTQD_P12.DynamicFoliationHJXQOT.twistedDirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:69:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxTrueLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:70:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxLiftDirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:71:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxShiftedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:72:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjx_true_lift_tracial_symmetry_and_shifted_leibniz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:73:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:74:0: 'OSTQD_P12.DynamicFoliationHJXQOT.hjxTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:75:0: 'OSTQD_P12.DynamicFoliationHJXQOT.bfss_hjx_shift_invariance_and_partial_deconfinement_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:76:0: 'OSTQD_P12.DynamicFoliationHJXQOT.matLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:77:0: 'OSTQD_P12.DynamicFoliationHJXQOT.qRelEnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:78:0: 'OSTQD_P12.DynamicFoliationHJXQOT.petzMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:79:0: 'OSTQD_P12.DynamicFoliationHJXQOT.petz_metric_commuting_gibbs_collapse_and_product_additivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:80:0: 'OSTQD_P12.DynamicFoliationHJXQOT.mlsi_donsker_varadhan_tracking_envelope_and_theta_opt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:81:0: 'OSTQD_P12.DynamicFoliationHJXQOT.concave_vs_convex_entropy_detailed_balance_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:84:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.algComm' does not depend on any axioms
+info: OSTQD_P12/AxiomsCheck.lean:85:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.hsmiDef1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:86:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.hsmiDef2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:87:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.qes_first_order_hsmi_cancellation_and_quadratic_recoil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:88:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.hsmi_recoil_kms_slope_obstruction_and_nonvacuity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:89:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.horizonShiftEig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:90:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.shearSquaredEig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:91:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.vaidyaQESEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:92:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.vaidya_spin_bundle_operators_3class_and_qes_maximin_saddle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:93:0: 'OSTQD_P12.VaidyaQESHSMIRecoil.evaporating_kruskal_ratio_second_order_curvature_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:96:0: 'OSTQD_P12.EvaporationEndpointCensorship.myersTachyonRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:97:0: 'OSTQD_P12.EvaporationEndpointCensorship.landauZenerProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:98:0: 'OSTQD_P12.EvaporationEndpointCensorship.myers_tachyon_aehpv_null_collision_and_landau_zener' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:99:0: 'OSTQD_P12.EvaporationEndpointCensorship.cloningBellSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:100:0: 'OSTQD_P12.EvaporationEndpointCensorship.buzekHilleryIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:101:0: 'OSTQD_P12.EvaporationEndpointCensorship.bh_merger_area_cloning_5_6_and_kerr_ch_h1_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:102:0: 'OSTQD_P12.EvaporationEndpointCensorship.ymSpinOrbitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:103:0: 'OSTQD_P12.EvaporationEndpointCensorship.ymBFGMassSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:104:0: 'OSTQD_P12.EvaporationEndpointCensorship.fuzzy_sphere_3d_ym_bfg_transverse_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:107:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.matPerspective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:108:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.matHarmonicMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:109:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.krausMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:110:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.noncommutative_perspective_joint_convexity_and_harmonic_concavity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:111:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.kraus_monotonicity_perspective_harmonic_kadison_choi_and_chi2_dpi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:112:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.CStarState' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:113:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.gnsLeftIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:114:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.GNSQuot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:115:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.gnsCyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:116:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.gnsInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:117:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.gnsRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:118:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.cstar_gns_quotient_prehilbert_and_star_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:119:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.fordSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:120:0: 'OSTQD_P12.OperatorPerspectiveCStarGNS.cstar_gns_representation_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:123:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.CStarState' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:124:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.cstar_gns_hermitian_cauchy_schwarz_and_left_ideal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:125:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.hilbertVectorState' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:126:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.hilbert_vector_state_cstar_and_cayley_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:127:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.matGibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:128:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.kms_pusz_woronowicz_passivity_and_modular_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:129:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.discreteKruskalReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:130:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.kruskalGreenReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:131:0: 'OSTQD_P12.KMSPassivityDiscreteKruskal.discrete_kruskal_greens_identity_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:134:0: 'OSTQD_P12.GluingObstruction.BimoduleCondExp' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:135:0: 'OSTQD_P12.GluingObstruction.perpFluct' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:136:0: 'OSTQD_P12.GluingObstruction.overlapCocycleDefect' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:137:0: 'OSTQD_P12.GluingObstruction.overlap_three_patch_cocycle_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:138:0: 'OSTQD_P12.GluingObstruction.overlap_cocycle_multiplicative_domain_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:139:0: 'OSTQD_P12.GluingObstruction.overlap_cocycle_araki_dyson_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:140:0: 'OSTQD_P12.GluingObstruction.matrixPartialTraceMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:141:0: 'OSTQD_P12.GluingObstruction.matrixPartialTraceCondExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:142:0: 'OSTQD_P12.GluingObstruction.matrix_partial_trace_nonzero_cocycle_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:143:0: 'OSTQD_P12.GluingObstruction.commutative_record_center_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:144:0: 'OSTQD_P12.GluingObstruction.perturbedCommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:145:0: 'OSTQD_P12.GluingObstruction.two_patch_bch_plaquette_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:146:0: 'OSTQD_P12.GluingObstruction.two_patch_hermitian_3x3_obstruction_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:149:0: 'OSTQD_P12.HyperfiniteFoliation.FoliationRegime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:150:0: 'OSTQD_P12.HyperfiniteFoliation.hyperfinite_simultaneous_foliation_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:151:0: 'OSTQD_P12.HyperfiniteFoliation.hyperfinite_separation_nonvacuity_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:152:0: 'OSTQD_P12.HyperfiniteFoliation.counterexample_gapped_freezeout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:153:0: 'OSTQD_P12.HyperfiniteFoliation.counterexample_critical_blowup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:154:0: 'OSTQD_P12.HyperfiniteFoliation.counterexample_cross_barrier_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:155:0: 'OSTQD_P12.HyperfiniteFoliation.ultrafilter_independence_of_sequential_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:156:0: 'OSTQD_P12.HyperfiniteFoliation.logPartitionFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:157:0: 'OSTQD_P12.HyperfiniteFoliation.gibbsMeanEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:158:0: 'OSTQD_P12.HyperfiniteFoliation.cumulantGenFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:159:0: 'OSTQD_P12.HyperfiniteFoliation.gibbsVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:160:0: 'OSTQD_P12.HyperfiniteFoliation.cumulant_gen_phi_identity_and_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:161:0: 'OSTQD_P12.HyperfiniteFoliation.cumulant_gen_quadratic_variance_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:162:0: 'OSTQD_P12.HyperfiniteFoliation.corrected_mlsi_dv_gronwall_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:165:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.virialMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:166:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.quadrupoleC3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:167:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.virial_quadrupole_c3_and_all_N_yukawa_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:168:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.gaussianTrialEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:169:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.gaussian_trial_stationarity_and_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:170:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.yukawaExplicitC0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:171:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.yukawa_implicit_to_explicit_log_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:172:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.phaseThreeLegendreConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:173:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.phase_three_logarithmic_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:174:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.NonstandardPhase' does not depend on any axioms
+info: OSTQD_P12/AxiomsCheck.lean:175:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.nonstandard_three_phase_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:176:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.phase_one_massless_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:177:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.sharp_one_way_detector_and_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:178:0: 'OSTQD_P12.NonstandardTrichotomyLoeb.loeb_two_atom_uv_defect_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:181:0: 'OSTQD_P12.UltraproductHSMIAndHaar.orthogonal_projection_best_approximation_and_strong_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:182:0: 'OSTQD_P12.UltraproductHSMIAndHaar.productStateL2Sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:183:0: 'OSTQD_P12.UltraproductHSMIAndHaar.cond_exp_strong_star_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:184:0: 'OSTQD_P12.UltraproductHSMIAndHaar.takesaki_hsmi_kill_and_matrix_counterexamples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:185:0: 'OSTQD_P12.UltraproductHSMIAndHaar.haarFourierCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:186:0: 'OSTQD_P12.UltraproductHSMIAndHaar.haarUpperEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:187:0: 'OSTQD_P12.UltraproductHSMIAndHaar.pfaffianOrder9LogSeriesTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:188:0: 'OSTQD_P12.UltraproductHSMIAndHaar.haar_collapse_exact_rationals_and_pfaffian_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:189:0: 'OSTQD_P12.UltraproductHSMIAndHaar.haar_pairwise_sharp_maximum_and_superexp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:190:0: 'OSTQD_P12.UltraproductHSMIAndHaar.planarMomentumNormBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:191:0: 'OSTQD_P12.UltraproductHSMIAndHaar.planar_momentum_uniform_holonomy_bound_and_high_T_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:192:0: 'OSTQD_P12.UltraproductHSMIAndHaar.stieltjesIRRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:193:0: 'OSTQD_P12.UltraproductHSMIAndHaar.stieltjes_ir_ratio_strict_antitone_and_boundaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:194:0: 'OSTQD_P12.UltraproductHSMIAndHaar.collectiveBathEnergyScaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P12/AxiomsCheck.lean:195:0: 'OSTQD_P12.UltraproductHSMIAndHaar.collective_bath_stieltjes_degeneracy_three_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [7246/7248] Built OSTQD_P12 (2.0s)
+Build completed successfully (7248 jobs).

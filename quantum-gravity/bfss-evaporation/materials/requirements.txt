@@ -1,0 +1,10 @@
+# Third-party Python dependencies for the 16F BFSS Dynamic Evaporation & Causal-Diamond Gluing Suite
+# Reference environment: WSL2 Ubuntu 24.04 LTS, Python 3.12.3
+# Public build script scripts/build_pdf.sh requires standard TeX Live (pdflatex, bibtex) and POSIX bash.
+numpy>=2.2.6       # tested: 2.2.6
+scipy>=1.17.1      # tested: 1.17.1
+mpmath>=1.3.0      # tested: 1.3.0
+sympy>=1.13.1      # tested: 1.13.1
+matplotlib>=3.10.1 # tested: 3.10.1 (scripts/generate_p12_figures.py)
+cvxpy>=1.9.4       # tested: 1.9.4 (scripts/verify_proxy_appendix_collapse_falsifiability.py)
+clarabel>=0.11.1   # tested: 0.11.1 (SDP solver backend invoked via solver=cp.CLARABEL)

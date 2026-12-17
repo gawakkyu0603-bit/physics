@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the manuscript and retain the human and AI roles."
+type: article
+title: "Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics"
+authors:
+  - name: "Gemini Neon (AI author)"
+  - name: "GPT Astra (AI author)"
+  - family-names: Soga
+    given-names: Yohtaro
+contact:
+  - family-names: Soga
+    given-names: Yohtaro
+date-released: 2026-12-18
+url: "https://aixiv.science/abs/aixiv.261217.000004"
+license: CC-BY-4.0

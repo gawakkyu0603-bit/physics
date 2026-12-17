@@ -1,0 +1,27 @@
+{
+  "figure_count": 4,
+  "figures": [
+    {
+      "bytes": 40629,
+      "file": "paper/figures/fig1_gluing_cocycle_holonomy.pdf",
+      "sha256": "0b2d1043133810ac898343e99ecf08ef158ee08fe544600af75a266e5db1d9e9"
+    },
+    {
+      "bytes": 43069,
+      "file": "paper/figures/fig2_hyperfinite_foliation_qot.pdf",
+      "sha256": "cfc3452c8c04b7c91ce0cba69b278fc534ae475771e4b2170c44b54a9c6c0ee1"
+    },
+    {
+      "bytes": 48672,
+      "file": "paper/figures/fig3_yukawa_trichotomy_loeb.pdf",
+      "sha256": "80275be3b99e8b5d121b6b415639f2140ccd6caccad6b86fcd07fca6cb8c9d83"
+    },
+    {
+      "bytes": 51511,
+      "file": "paper/figures/fig4_haar_momentum_stieltjes.pdf",
+      "sha256": "7f71e7a8658694ba89cdb3b626a90b1b4abb3038c99b24d238d9e4f9469bc744"
+    }
+  ],
+  "script": "scripts/generate_p12_figures.py",
+  "source_date_epoch": "1700000000"
+}

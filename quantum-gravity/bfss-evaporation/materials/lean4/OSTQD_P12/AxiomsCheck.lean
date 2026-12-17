@@ -1,0 +1,195 @@
+import OSTQD_P12.VaidyaQESHSMIRecoil
+import OSTQD_P12.DiamondGluingCrossedProduct
+import OSTQD_P12.DynamicFoliationHJXQOT
+import OSTQD_P12.EvaporationEndpointCensorship
+import OSTQD_P12.OperatorPerspectiveCStarGNS
+import OSTQD_P12.KMSPassivityDiscreteKruskal
+import OSTQD_P12.GluingObstruction
+import OSTQD_P12.HyperfiniteFoliation
+import OSTQD_P12.NonstandardTrichotomyLoeb
+import OSTQD_P12.UltraproductHSMIAndHaar
+
+/-!
+# OSTQD_P12.AxiomsCheck
+
+Unified entry point and exact 1-to-1 `#print axioms` audit for all 148 public declarations
+(66 theorems and 82 mathematical definitions/types) across the ten core modules:
+1. `OSTQD_P12.DiamondGluingCrossedProduct` (24 public declarations: 10 theorems, 14 defs/types)
+2. `OSTQD_P12.DynamicFoliationHJXQOT` (26 public declarations: 9 theorems, 17 defs/types)
+3. `OSTQD_P12.VaidyaQESHSMIRecoil` (10 public declarations: 4 theorems, 6 defs/types)
+4. `OSTQD_P12.EvaporationEndpointCensorship` (9 public declarations: 3 theorems, 6 defs/types)
+5. `OSTQD_P12.OperatorPerspectiveCStarGNS` (14 public declarations: 4 theorems, 10 defs/types)
+6. `OSTQD_P12.KMSPassivityDiscreteKruskal` (9 public declarations: 4 theorems, 5 defs/types)
+7. `OSTQD_P12.GluingObstruction` (13 public declarations: 7 theorems, 6 defs/types)
+8. `OSTQD_P12.HyperfiniteFoliation` (14 public declarations: 9 theorems, 5 defs/types)
+9. `OSTQD_P12.NonstandardTrichotomyLoeb` (14 public declarations: 8 theorems, 6 defs/types)
+10. `OSTQD_P12.UltraproductHSMIAndHaar` (15 public declarations: 8 theorems, 7 defs/types)
+-/
+
+-- Module 1: OSTQD_P12.DiamondGluingCrossedProduct (24 declarations)
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.matCpow
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.modularFlow
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.connesCocycle
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.crossed_product_trace_cyclicity_and_tw_uniqueness
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.shannonEntropy
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.araki_woods_bare_divergence_vs_crossed_product_uv_invariance
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.connes_cocycle_unitary_chain_rule_and_intertwining
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.quadratic_holonomy_commutator_and_nonabelian_witness
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.groupAvgExpect
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.pimsner_popa_group_averaging_posSemidef_and_infinite_index_nogo
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.klRelativeEntropy
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.kmsEntropyProduction
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.nontracial_kms_spohn_ep_nonneg_and_kl_decay
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.rotatedPetz
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.tensorIdMap
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.rotated_petz_modular_intertwining_recovery_and_cp
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.PimsnerPopaBasis
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.pimsner_popa_basis_qsystem_frobenius_and_index
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.matExp
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.araki_split_perturbation_modular_invariance
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.frConstraintMatrix
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.frConstraintRhs
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.frFarkasDual
+#print axioms OSTQD_P12.DiamondGluingCrossedProduct.frauchiger_renner_global_aoe_nogo_and_l1_bound
+
+-- Module 2: OSTQD_P12.DynamicFoliationHJXQOT (26 declarations)
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.gnsInner
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.lindblad
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.commutatorDirichlet
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.kms_detailed_balance_dirichlet_identity_and_positivity
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxPinch
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjx_pinching_conditional_expectation_and_inheritance
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.bakry_emery_intertwining_implies_discrete_and_continuous_mlsi
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxFiberWeight
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjx_fiber_trace_cancellation_and_dyadic_cauchy
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxLiftInner
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.twistedComm
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.twistedLindblad
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.twistedDirichlet
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxTrueLift
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxLiftDirichlet
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxShiftedDeriv
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjx_true_lift_tracial_symmetry_and_shifted_leibniz
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxShift
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.hjxTrace
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.bfss_hjx_shift_invariance_and_partial_deconfinement_barrier
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.matLog
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.qRelEnt
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.petzMetric
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.petz_metric_commuting_gibbs_collapse_and_product_additivity
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.mlsi_donsker_varadhan_tracking_envelope_and_theta_opt
+#print axioms OSTQD_P12.DynamicFoliationHJXQOT.concave_vs_convex_entropy_detailed_balance_dichotomy
+
+-- Module 3: OSTQD_P12.VaidyaQESHSMIRecoil (10 declarations)
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.algComm
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.hsmiDef1
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.hsmiDef2
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.qes_first_order_hsmi_cancellation_and_quadratic_recoil
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.hsmi_recoil_kms_slope_obstruction_and_nonvacuity
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.horizonShiftEig
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.shearSquaredEig
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.vaidyaQESEntropy
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.vaidya_spin_bundle_operators_3class_and_qes_maximin_saddle
+#print axioms OSTQD_P12.VaidyaQESHSMIRecoil.evaporating_kruskal_ratio_second_order_curvature_shift
+
+-- Module 4: OSTQD_P12.EvaporationEndpointCensorship (9 declarations)
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.myersTachyonRadius
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.landauZenerProb
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.myers_tachyon_aehpv_null_collision_and_landau_zener
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.cloningBellSum
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.buzekHilleryIso
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.bh_merger_area_cloning_5_6_and_kerr_ch_h1_divergence
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.ymSpinOrbitBlock
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.ymBFGMassSq
+#print axioms OSTQD_P12.EvaporationEndpointCensorship.fuzzy_sphere_3d_ym_bfg_transverse_saturation
+
+-- Module 5: OSTQD_P12.OperatorPerspectiveCStarGNS (14 declarations)
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.matPerspective
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.matHarmonicMean
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.krausMap
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.noncommutative_perspective_joint_convexity_and_harmonic_concavity
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.kraus_monotonicity_perspective_harmonic_kadison_choi_and_chi2_dpi
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.CStarState
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.gnsLeftIdeal
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.GNSQuot
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.gnsCyclic
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.gnsInner
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.gnsRep
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.cstar_gns_quotient_prehilbert_and_star_representation
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.fordSeq
+#print axioms OSTQD_P12.OperatorPerspectiveCStarGNS.cstar_gns_representation_bounded
+
+-- Module 6: OSTQD_P12.KMSPassivityDiscreteKruskal (9 declarations)
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.CStarState
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.cstar_gns_hermitian_cauchy_schwarz_and_left_ideal
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.hilbertVectorState
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.hilbert_vector_state_cstar_and_cayley_isometry
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.matGibbs
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.kms_pusz_woronowicz_passivity_and_modular_identity
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.discreteKruskalReal
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.kruskalGreenReal
+#print axioms OSTQD_P12.KMSPassivityDiscreteKruskal.discrete_kruskal_greens_identity_real
+
+-- Module 7: OSTQD_P12.GluingObstruction (13 declarations)
+#print axioms OSTQD_P12.GluingObstruction.BimoduleCondExp
+#print axioms OSTQD_P12.GluingObstruction.perpFluct
+#print axioms OSTQD_P12.GluingObstruction.overlapCocycleDefect
+#print axioms OSTQD_P12.GluingObstruction.overlap_three_patch_cocycle_identity
+#print axioms OSTQD_P12.GluingObstruction.overlap_cocycle_multiplicative_domain_vanishing
+#print axioms OSTQD_P12.GluingObstruction.overlap_cocycle_araki_dyson_second_order
+#print axioms OSTQD_P12.GluingObstruction.matrixPartialTraceMap
+#print axioms OSTQD_P12.GluingObstruction.matrixPartialTraceCondExp
+#print axioms OSTQD_P12.GluingObstruction.matrix_partial_trace_nonzero_cocycle_witness
+#print axioms OSTQD_P12.GluingObstruction.commutative_record_center_invariance
+#print axioms OSTQD_P12.GluingObstruction.perturbedCommutator
+#print axioms OSTQD_P12.GluingObstruction.two_patch_bch_plaquette_obstruction
+#print axioms OSTQD_P12.GluingObstruction.two_patch_hermitian_3x3_obstruction_witnesses
+
+-- Module 8: OSTQD_P12.HyperfiniteFoliation (14 declarations)
+#print axioms OSTQD_P12.HyperfiniteFoliation.FoliationRegime
+#print axioms OSTQD_P12.HyperfiniteFoliation.hyperfinite_simultaneous_foliation_separation
+#print axioms OSTQD_P12.HyperfiniteFoliation.hyperfinite_separation_nonvacuity_witness
+#print axioms OSTQD_P12.HyperfiniteFoliation.counterexample_gapped_freezeout
+#print axioms OSTQD_P12.HyperfiniteFoliation.counterexample_critical_blowup
+#print axioms OSTQD_P12.HyperfiniteFoliation.counterexample_cross_barrier_collapse
+#print axioms OSTQD_P12.HyperfiniteFoliation.ultrafilter_independence_of_sequential_limits
+#print axioms OSTQD_P12.HyperfiniteFoliation.logPartitionFn
+#print axioms OSTQD_P12.HyperfiniteFoliation.gibbsMeanEnergy
+#print axioms OSTQD_P12.HyperfiniteFoliation.cumulantGenFn
+#print axioms OSTQD_P12.HyperfiniteFoliation.gibbsVariance
+#print axioms OSTQD_P12.HyperfiniteFoliation.cumulant_gen_phi_identity_and_nonneg
+#print axioms OSTQD_P12.HyperfiniteFoliation.cumulant_gen_quadratic_variance_bound
+#print axioms OSTQD_P12.HyperfiniteFoliation.corrected_mlsi_dv_gronwall_envelope
+
+-- Module 9: OSTQD_P12.NonstandardTrichotomyLoeb (14 declarations)
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.virialMomentum
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.quadrupoleC3
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.virial_quadrupole_c3_and_all_N_yukawa_cancellation
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.gaussianTrialEnergy
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.gaussian_trial_stationarity_and_positivity
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.yukawaExplicitC0
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.yukawa_implicit_to_explicit_log_bound
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.phaseThreeLegendreConst
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.phase_three_logarithmic_ceiling
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.NonstandardPhase
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.nonstandard_three_phase_trichotomy
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.phase_one_massless_closure
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.sharp_one_way_detector_and_witnesses
+#print axioms OSTQD_P12.NonstandardTrichotomyLoeb.loeb_two_atom_uv_defect_witness
+
+-- Module 10: OSTQD_P12.UltraproductHSMIAndHaar (15 declarations)
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.orthogonal_projection_best_approximation_and_strong_star
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.productStateL2Sq
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.cond_exp_strong_star_contraction
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.takesaki_hsmi_kill_and_matrix_counterexamples
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.haarFourierCoeff
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.haarUpperEnvelope
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.pfaffianOrder9LogSeriesTerm
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.haar_collapse_exact_rationals_and_pfaffian_sign
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.haar_pairwise_sharp_maximum_and_superexp_decay
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.planarMomentumNormBound
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.planar_momentum_uniform_holonomy_bound_and_high_T_limit
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.stieltjesIRRatio
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.stieltjes_ir_ratio_strict_antitone_and_boundaries
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.collectiveBathEnergyScaling
+#print axioms OSTQD_P12.UltraproductHSMIAndHaar.collective_bath_stieltjes_degeneracy_three_exponents
