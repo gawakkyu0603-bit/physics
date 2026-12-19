@@ -1,0 +1,50 @@
+python -B certificate.py
+Basis, frame, horizontal error and four norm bounds passed.
+Endpoint 38/125 sum of coefficient-norm errors below 1/250000. Grid ceilings 2985290983 12022365178
+Endpoint 166667/500000 sum of coefficient-norm errors below 1/250000. Grid ceilings 3017081726 12086292334
+Reference polynomial certified at 0.07868. Use limits.py for 0.07892.
+
+python -B interpolate.py
+PASS. Frame, basis and norm checks.
+rho 38/125 degree 3 total coefficients 5984 l2 error units of 1e-12, rounded up 298530
+rho 38/125 degree 4 total coefficients 52360 l2 error units of 1e-12, rounded up 1202237
+rho 166667/500000 degree 3 total coefficients 5984 l2 error units of 1e-12, rounded up 301709
+rho 166667/500000 degree 4 total coefficients 52360 l2 error units of 1e-12, rounded up 1208630
+PASS. Each endpoint polynomial exceeds 0.00001 - 2/500000.
+
+python -B rank.py
+Rank four excluded through 12171/50000 with summed slack exceeding 78388 units of 1/1000 in the integer scaling.
+Polar correction gives a rank-four code strictly inside radius 0.3443.
+
+python -B cover.py
+Face 0 subdivisions 6 excluded 43 local 0 max depth 3
+Face 1 subdivisions 378 excluded 2585 local 62 max depth 43
+Face 2 subdivisions 7 excluded 50 local 0 max depth 4
+Face 3 subdivisions 1 excluded 8 local 0 max depth 1
+All four faces covered at radius 720647187050608 / 1000000000000000
+
+python -B boundary.py
+Five active rows, six strict crossings and the local inverse tests passed.
+All five entries of the last inverse row exceed 1/200.
+Independence threshold strictly between 720647187048608 and 720647187050608 in units of 10^-15.
+
+python -B bracket.py
+All eleven rows straddle zero. Minimum absolute residual times 10^21, rounded down 6
+Negative face 0 excluded leaves 43 depth 3
+Negative face 1 excluded leaves 4152 depth 70
+Negative face 2 excluded leaves 50 depth 4
+Negative face 3 excluded leaves 8 depth 1
+Strict bracket 720647187049608065004 720647187049608065006 in units of 1/10^21.
+
+python -B limits.py
+Closed radius 0.07892. Certified outward margin above 2.7e-6.
+Radius 1973/25000 polynomial at upper endpoint and actual rho, floors in 1e-9 units 46816 2782463
+Radius 3947/50000 polynomial at upper endpoint and actual rho, floors in 1e-9 units -45574 2690073
+Negative radial component inside 0.0931. Floor in 1e-9 units -84334
+The same physical pair has a rank-three code by the local right-inverse test.
+
+python -B search.py
+Adversarial directions from 192 starts.
+Minimum linearized directional value observed 0.0620693628904143
+Minimum value including pure terms observed 0.06176024771119479
+Sampled quantities only. See interpolate.py for the universal tests.
