@@ -1,0 +1,75 @@
+Python 3.14.11 NumPy 2.4.2
+
+python -B certificate.py
+Basis, frame, horizontal error and four norm bounds passed.
+Endpoint 263/1000 sum of coefficient-norm errors below 1/250000. Grid ceilings 2944663077 11827817935
+Endpoint 166667/500000 sum of coefficient-norm errors below 1/250000. Grid ceilings 2908363388 11940700558
+Lifted lower polynomial certified at 9441/100000
+
+python -B limits.py
+Endpoint test at 4721087/50000000 and actual rho. Floors in 1e-9 units -73 19703
+Negative radial component inside 0.10003784. Floor in 1e-9 units -27
+The same physical pair has a rank-three code by the local right-inverse test.
+
+python -B lower27.py
+Rank four excluded through 217/800 using 11 leaves and 605 restricted positive definite matrices.
+
+python -B upper.py
+Polar correction gives a rank-four code strictly inside radius 0.343939591.
+
+python -B conditional.py
+site  1  squared residual <= 2529768035994329/625000000000000  slack 2.746797193
+site  2  squared residual <= 600884571743158738137097/88437870625000000000000  slack 3.461784805e-09
+site  3  squared residual <= 120999668673835541/18125000000000000  slack 0.1185822619
+site  4  squared residual <= 3647747815994329/625000000000000  slack 0.9580295452
+site  5  squared residual <= 11141747557803701/2000000000000000  slack 1.223552272
+site  6  squared residual <= 0  slack 6.794426051
+site  7  squared residual <= 9451888997803701/2000000000000000  slack 2.068481552
+site  8  squared residual <= 2414100625994329/625000000000000  slack 2.931865049
+site  9  squared residual <= 2315983765994329/625000000000000  slack 3.088852025
+site 10  squared residual <= 4039341352464261140650153/594508106000000000000000  slack 1.73880099e-08
+site 11  squared residual <= 49390793267820913183113/7269310625000000000000  slack 2.941591408e-08
+smallest squared slack: 489844602742429017/141500593000000000000000000
+All scalar inequalities verified.
+
+python -B refined.py . --pole-radius .09442174
+frame.json c57d1813443df3f4003a1fd759b886ca6a6691390db47aa31ae5d8dabf18ec48
+parameters.json 369b2e2cf776340898dec771c946e056c1add0571931f5c187cb547069ce5677
+Parameters 17/40 9441/100000 30689/1000000 134/5 15213/100000 488 111/200 4/5 14359/1000 4071/500 261/250 263/1000
+Exact scalar, frame and Gram bounds passed.
+lift.csv 694798116ca91f379098fd1237eb287a2c87e386ff964aa9972ca74c9319dc92
+Exact lift contraction passed for 5984 monomials x 4 components.
+witness.json 949a07eac1ed0946997be8d10d50ab7d858c1f558c48d97bcc1b8bed5fc75553
+Endpoint/actual, floor in 1e-15: -72635486 19703266580 rho 0.2632205959067274
+Actual radial component, floor in 1e-15: -26060514
+Validated both operator bounds and local right inverse by exact central differences.
+factor0.csv a40ce47cfffbfa7634e458fd96b731195dea12861ca306fe3d26e4b7e8bcc004
+Endpoint 263/1000 ceilings in units of 1e-16: 2944663075 11827817928 total 14772481003
+factor1.csv 1fb47ce93de05f7db4dbd7d87b99193dbdf1a24dfe73132b6defde8b91948fe5
+Endpoint 166667/500000 ceilings in units of 1e-16: 2908363388 11940700542 total 14849063930
+
+python -B reference/certificate.py
+Basis, frame, horizontal error and four norm bounds passed.
+Endpoint 38/125 sum of coefficient-norm errors below 1/250000. Grid ceilings 2985290983 12022365178
+Endpoint 166667/500000 sum of coefficient-norm errors below 1/250000. Grid ceilings 3017081726 12086292334
+Reference polynomial certified at 0.07868. Use limits.py for 0.07892.
+
+python -B reference/interpolate.py
+PASS. Frame, basis and norm checks.
+rho 38/125 degree 3 total coefficients 5984 l2 error units of 1e-12, rounded up 298530
+rho 38/125 degree 4 total coefficients 52360 l2 error units of 1e-12, rounded up 1202237
+rho 166667/500000 degree 3 total coefficients 5984 l2 error units of 1e-12, rounded up 301709
+rho 166667/500000 degree 4 total coefficients 52360 l2 error units of 1e-12, rounded up 1208630
+PASS. Each endpoint polynomial exceeds 0.00001 - 2/500000.
+
+python -B reference/rank.py
+Rank four excluded through 12171/50000 with summed slack exceeding 78388 units of 1/1000 in the integer scaling.
+Polar correction gives a rank-four code strictly inside radius 0.3443.
+
+python -B transfer_limits.py reference/frame.json
+Fixed q: 0.0794485631385877279734731498726634886079 < R < 0.0794485631385877279734731498726634886080
+Optimal q: 0.0794485648102406578660248242798839817275 < R < 0.0794485648102406578660248242798839817276
+0.207375056954830799 < optimal q < 0.207375056954830800
+Centered: 0.0794579523125316016217256681399586913469 < R < 0.0794579523125316016217256681399586913470
+
+All arithmetic checks passed.
