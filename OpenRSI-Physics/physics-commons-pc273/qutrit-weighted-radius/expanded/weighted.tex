@@ -1,0 +1,351 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.91]{helvet}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{17344D}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{pale}{HTML}{ECF5F4}
+\hypersetup{pdftitle={An exact qutrit code within radius 1/75 of two prescribed errors},pdfauthor={Yohtaro Soga}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{teal}\bfseries PC-273\quad /\quad QUANTUM ERROR CORRECTION}
+\fancyhead[R]{\sffamily\footnotesize\color{ink}Building on \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Issue \#943}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Yohtaro Soga\quad / \quad Independent researcher}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\large\bfseries\color{ink}\textcolor{teal}{#1}\quad #2\par}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\RE}{\operatorname{Re}}
+\newcommand{\IM}{\operatorname{Im}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\D}{\mathcal D}
+\newcommand{\vv}{\mathcal V}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\issue}[1]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/#1}{\##1}}
+\begin{document}
+{\raggedright\sffamily\bfseries\color{ink}\fontsize{22}{26}\selectfont
+Exact qutrit correction within radius \(1/75\)\\of two prescribed errors\par}
+{\sffamily Yohtaro Soga\enspace$\cdot$\enspace Independent researcher\hfill 19 December 2026\par}
+\medskip
+\boxnote{\textbf{Theorem.} Let \(A,B\) be the two complex diagonal matrices in Table 1.
+For every pair of complex \(11\times11\) matrices \(E,F\) with
+\(\max(\norm E_{\op},\norm F_{\op})\le1/75\), there is an isometry
+\(U:\CC^3\to\CC^{11}\) such that each \(U^*M_i^*M_jU\) is scalar for
+\(M_1=A+E,\ M_2=B+F\) and \(1\le i,j\le2\). The four products and the
+identity remain linearly independent.}
+
+This gives the Knill--Laflamme conditions [1] for the span of the two errors.
+The code can depend on the perturbations, which may have full rank and need
+not commute. We impose no trace-preservation condition.
+
+\sub{What changes}
+The pair and its scale are from [2]. Soga's previous bounds were \(1/80000\)
+and \(1/400\) [2,3]. Zhang and Cui [4] obtained \(1/120\) by changing the
+partition and the physical estimate. We keep their base code. The new
+radius is \(8/5\) times theirs.
+
+A scalar cost per row loses information about which column of the code is
+being moved. We charge each entry of the displacement separately and use
+six weights for the physical inputs. A rank-one calculation then lets the
+quadratic and mixed terms share one bound. Brouwer's theorem gives existence
+on the closed ball. We claim neither convergence of an iteration, optimality
+of the radius, nor a result for every pair in dimension eleven.
+
+\heading{1}{The fixed matrices and the moving code}
+Set \(A_{ss}=x_s+i y_s,\ B_{ss}=u_s+i v_s\). Columns are numbered \(0,1,2\).
+The last three columns specify the metric in Section 2.
+\begin{center}
+\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rr|rrrr|rrr@{}}
+\toprule
+\(s\)&\(j(s)\)&\(x_s\)&\(y_s\)&\(u_s\)&\(v_s\)&\(100d_{s0}\)&\(100d_{s1}\)&\(100d_{s2}\)\\ \midrule
+1&0&-1&-1&0&-2&512&100&117\\
+2&1&3&1&-1&0&130&167&125\\
+3&2&-2&3&3&3&460&482&334\\
+4&2&-3&-2&1&-2&300&350&116\\
+5&1&-3&1&0&2&123&188&193\\
+6&2&3&3&-2&-3&408&531&319\\
+7&2&1&-1&0&1&141&132&100\\
+8&0&-2&3&1&1&128&100&231\\
+9&1&0&-1&2&1&100&100&100\\
+10&1&-3&1&-3&-3&570&550&324\\
+11&0&0&-3&-1&2&100&153&329\\
+\bottomrule
+\end{tabular*}\par
+{\footnotesize\sffamily Table 1.\quad Physical inputs, partition \(01221220110\) [4] and metric.}
+\end{center}
+Define the four Hermitian tests by
+\[
+ H=(A^*A,B^*B,\RE(A^*B),\IM(A^*B)),\quad
+ \RE J=(J+J^*)/2,\quad \IM J=(J-J^*)/(2i).
+\]
+Let \(h_s\in\RR^4\) collect their diagonal entries at site \(s\).
+Solve for \(p_s\) so that each group has mass one
+and \(\sum_{j(s)=j}p_s h_s\) has the same value \(\lambda\) in all groups.
+The eleven equations (compare groups 0 and 1 to group 2) have determinant of
+magnitude \(841793640\) and \(\min_s p_s=2189957/210448410>0\).
+Thus \(X_{sk}=\sqrt{p_s}\,\mathbf1_{j(s)=k}\) defines an isometry with
+\(X^*H_aX=\lambda_a I\).
+
+\newpage
+\heading{2}{An entrywise metric and a right inverse}
+Write \(b_s=h_s-\lambda\), \(B_a=H_a-\lambda_a I\), and \(H+\Delta\) for the
+same four tests with the errors perturbed. On the real vector space of
+horizontal matrices \(Z\in\CC^{11\times3}\), meaning \(X^*Z=0\), use
+\[
+ \norm Z_d^2=\sum_{s,k}d_{sk}|Z_{sk}|^2\ge\norm Z_F^2.
+\]
+Elsewhere use real Frobenius inner products, summed on tuples. Write
+\(\vv\) for traceless Hermitian \(3\times3\) matrices and
+\(\tf J=J-I\tr(J)/3\) for orthogonal projection on this space for Hermitian
+\(J\). As in [3], set
+\[
+ W=X+Z,\quad Q=W^*W=I+Z^*Z,\quad K_a=W^*(B_a+\Delta_a)W,
+ \quad c_a=\frac{\tr K_a}{\tr Q},\quad g_a=K_a-c_aQ .
+\]
+If \(g=0\), then \(U=WQ^{-1/2}\) compresses the four perturbed tests to
+\((\lambda_a+c_a)I\). This is equivalent to the required product conditions.
+The derivative of \(g\) at \(Z=0,\ E=F=0\) is
+\[
+ (LZ)_a=\tf(X^*B_aZ+Z^*B_aX).
+\]
+Indeed, the derivative of \(Q\) vanishes there, and the trace ratio
+subtracts exactly the scalar part of the derivative of \(K_a\).
+
+\sub{Weighted adjoint}
+For each group \(j\) and column \(k\), set
+\[
+ v_{sk}=p_s/d_{sk},\qquad
+ \mu_{jk}=\frac{\sum_{s\in j}v_{sk}b_s}{\sum_{s\in j}v_{sk}},\qquad
+ C_{jk}=\sum_{s\in j}v_{sk}(b_s-\mu_{jk})(b_s-\mu_{jk})^{\mathsf T},
+\]
+where \(s\in j\) means \(j(s)=j\). For \(Y\in\vv^4\) and \(s\in j\),
+\[
+ (L_d^*Y)_{sk}=\frac{2\sqrt{p_s}}{d_{sk}}\sum_a
+           (b_s-\mu_{jk})_a (Y_a)_{jk}.
+\]
+Indeed, the subtraction makes the output horizontal. In pairing with \(Z\)
+it contributes zero because \(\sum_{s\in j}\sqrt{p_s}Z_{sk}=0\).
+Thus for \(G=LL_d^*\) and \(y_{jk}=((Y_a)_{jk})_a\),
+\(\langle Y,GY\rangle=4\sum_{j,k}y_{jk}^*C_{jk}y_{jk}\).
+
+\sub{Four blocks}
+Use the coordinates \(\sqrt2\,y_{ij}\) for \(i<j\) and \(u,v,-u-v\)
+for the diagonal four-vectors. Define
+\[
+ D(M)=\begin{pmatrix}M_0+M_2&M_2\\M_2&M_1+M_2\end{pmatrix},
+ \qquad G_{ij}=2(C_{ij}+C_{ji}),\qquad G_D=4D((C_{kk})_k).
+\]
+These are the form matrices of \(G\). The diagonal metric is \(D((I_4)_k)\).
+The exact tests in Section 5 give \(R_0^2G\succ I\), \(R_0=0.862\).
+Hence \(R=L_d^*G^{-1}\) satisfies
+\[
+ LR=I,\qquad \norm{Rf}_d^2=\langle f,G^{-1}f\rangle\le R_0^2\norm f_F^2.
+\]
+We use the continuous map
+\[
+ \mathcal T(Z)=-R(g-LZ),\qquad
+ (g-LZ)_a=\tf\big(Z^*B_aZ+W^*\Delta_aW-c_aZ^*Z\big).
+ \tag{1}
+\]
+Any fixed point gives \(g=0\) on applying \(L\).
+
+\newpage
+\heading{3}{Six physical weights}
+Fix \(\delta=1/75,\ r=0.197,\ \omega=1.02\). Throughout \(\norm Z_d\le r\)
+we have \(\norm W_{\op}\le\sqrt{1+r^2}<\omega\).
+Use \(A_0=AX,\ B_0=BX\) in this section. Put \(S=EW,\ T=FW\).
+In the perturbed physical columns \(A_0+AZ+S,\ B_0+BZ+T\), collect
+all terms pairing \(A_0,B_0\) with \(S,T\) as in [4]. The resulting map is
+\[
+ P(S,T)=\tf(2\RE(A_0^*S),2\RE(B_0^*T),\RE J,\IM J),
+ \qquad J=S^*B_0+A_0^*T .
+\]
+Write \(S_k,T_k\) for columns. We will prove
+\[
+ \norm{RP(S,T)}_d^2\le P_0^2\sum_{k=0}^2(q_{1k}\norm{S_k}^2+q_{2k}\norm{T_k}^2),
+ \quad P_0=7.05,\quad
+ q=\frac1{1000}\begin{pmatrix}145&162&53\\302&285&53\end{pmatrix}. \tag{2}
+\]
+Each column norm on the right is at most \(\delta\norm{W_k}\).
+The six weights sum to one and the largest column sum is \(0.447\).
+Since \(\norm{W_k}^2=1+\norm{Z_k}^2\), this gives
+\[
+ \norm{RP(EW,FW)}_d\le P_0\delta\sqrt{1+0.447r^2}<1.009P_0\delta .
+\]
+
+\sub{Exact test for (2)}
+The unweighted real adjoint of \(P\) is
+\[
+ P^*Y=(2A_0Y_1+B_0(Y_3-iY_4),\ 2B_0Y_2+A_0(Y_3+iY_4)).
+\]
+The joint Gram of the columns of \(A_0,B_0\) is \(\Lambda\otimes I_3\), where
+\[
+ \Lambda=\begin{pmatrix}\lambda_1&\lambda_3+i\lambda_4\\
+ \lambda_3-i\lambda_4&\lambda_2\end{pmatrix},\quad
+ U_1=\begin{pmatrix}2&0&0&0\\0&0&1&-i\end{pmatrix},\quad
+ U_2=\begin{pmatrix}0&0&1&i\\0&2&0&0\end{pmatrix}.
+\]
+For instance, the first adjoint column at \(k\) is the sum over \(j\) of
+\([A_0e_j,\ B_0e_j]U_1y_{jk}\). Different \(j\)'s are orthogonal. Therefore
+the squared dual norm with the weights in (2) equals
+\[
+ \sum_{j,k} y_{jk}^*J_k y_{jk},\qquad
+ J_k=q_{1k}^{-1}U_1^*\Lambda U_1+q_{2k}^{-1}U_2^*\Lambda U_2.
+\]
+For example, writing \(z=\lambda_3+i\lambda_4\), the entries in positions
+\((1,4),(2,4),(3,4)\) of \(J_k\), with tests numbered 1 through 4, are
+\[
+ -2iz/q_{1k},\quad 2i\bar z/q_{2k},\quad
+ i(\lambda_1/q_{2k}-\lambda_2/q_{1k}).
+\]
+Keeping the imaginary parts matters because the weights depend on \(k\).
+Here \(y_{ji}=\overline{y_{ij}}\). The two entries in a pair give
+\(y_{ij}^*(J_j+\overline{J_i})y_{ij}\). Diagonal entries are real.
+Section 5 checks
+\[
+ 2P_0^2 G_{ij}\succ J_j+\overline{J_i}\quad (i<j),\qquad
+ P_0^2 G_D\succ D((\RE_{\rm ent}J_k)_k),
+\]
+where \(\RE_{\rm ent}\) takes entrywise real parts. Hence the dual norm
+squared is bounded by \(P_0^2\langle Y,GY\rangle\).
+Taking \(Y=G^{-1}P(S,T)\) and applying weighted Cauchy--Schwarz proves (2).
+
+\sub{Products of two physical perturbations}
+For \(S^*S,T^*T\) each Frobenius norm is at most \(\sqrt3\,\delta^2\omega^2\).
+The two parts of \(S^*T\) together have squared norm \(\norm{S^*T}_F^2\)
+by orthogonality of the Hermitian and skew-Hermitian parts. Thus the
+four components together cost at most \(3R_0\delta^2\omega^2\) after \(\tf\)
+and \(R\).
+
+\newpage
+\heading{4}{Sharing the quadratic bound}
+Write \(z_s\) for row \(s\) of \(Z\) and \(l_s=|A_{ss}|^2+|B_{ss}|^2\).
+The three remaining terms in (1) depend on the same rows. Estimating them
+separately by worst-case constants would charge different rows as though
+each carried the entire displacement.
+
+\sub{The scalar correction}
+Each \(\norm{\Delta_a}_{\op}\le 2\sqrt{18}\delta+\delta^2<\epsilon=8.5\delta\).
+The four-vector of linear traces before division by \(\tr Q\) is
+\(2\sum_s\sqrt{p_s}\,b_s\RE Z_{s,j(s)}\). Subtracting \(\mu_{jj}\) from \(b_s\)
+on group \(j\) leaves this unchanged by horizontality. Its norm is at most
+\(13.76r\) by Cauchy--Schwarz against a unit real four-vector, since
+\[
+ 4\sum_j C_{jj}\prec 13.76^2 I_4,\qquad
+ \norm{b_s}_2<9.87\min_k d_{sk}.
+\]
+The second test bounds \(\norm{\sum_s b_s\norm{z_s}^2}\) by \(9.87r^2\).
+Each disturbance trace is bounded by \(\epsilon\tr Q\). As \(\tr Q\ge3\),
+\[
+ \norm c_2\le(13.76r+9.87r^2)/3+2\epsilon<C=1.26.
+\]
+For a rank-one matrix \(z_s^*z_s\), its traceless part has norm
+\(\sqrt{2/3}\norm{z_s}^2\). Hence the scalar correction costs at most
+\(0.817R_0 C\sum_s\norm{z_s}^2\) after \(R\).
+
+\sub{Mixed terms}
+Put \(\alpha=\norm{AZ}_F,\ \beta=\norm{BZ}_F\).
+Pairing \(AZ,BZ\) with \(S,T\) costs at most \(2\alpha\delta\omega\)
+and \(2\beta\delta\omega\) for the two squares. The two cross components
+together cost at most \((\alpha+\beta)\delta\omega\) by the same
+Hermitian-parts identity as in Section 3, applied to
+\((AZ)^*T+S^*BZ\). Write \(t=\alpha^2+\beta^2=\sum_s l_s\norm{z_s}^2\).
+After \(\tf\) and \(R\), the cost is bounded by
+\[
+ R_0\delta\omega\sqrt{4\alpha^2+4\beta^2+(\alpha+\beta)^2}
+ \le R_0\delta\omega\sqrt{6t}\le R_0\delta\omega\left(3r+\frac{t}{2r}\right).
+\]
+The last step uses \((\sqrt t-\sqrt6\,r)^2\ge0\). In particular, the
+variable part of this estimate is now a sum of row costs. This is what
+allows it to be combined with the centered quadratic term.
+
+\sub{One row at a time}
+Choose \(K=2.43\). Reserve the two row-dependent costs above by defining
+\[
+ \tau_s=R_0\left(0.817 C+\frac{\delta\omega l_s}{2r}\right),\qquad
+ a_{sk}=Kd_{sk}-\tau_s>0 .
+\]
+The central estimate, verified in Section 5, holds for every complex row \(z\):
+\[
+ \left\|R\big(b_s\otimes\tf(z^*z)\big)\right\|_d
+ \le\sum_{k=0}^2 a_{sk}|z_k|^2 . \tag{3}
+\]
+Indeed the centered quadratic tuple is the sum of the inputs in (3) for
+\(z=z_s\). Adding the reserved costs cancels the subtraction in \(a_{sk}\).
+Thus the centered, scalar and mixed terms together cost at most
+\(K\norm Z_d^2+3R_0\delta\omega r\).
+Explicitly, the contribution at site \(s\), excluding the single constant
+term, is bounded by
+\[
+ \sum_k a_{sk}|Z_{sk}|^2+\tau_s\norm{z_s}^2
+ =K\sum_k d_{sk}|Z_{sk}|^2.
+\]
+
+\newpage
+\heading{5}{The certificate and the fixed point}
+\sub{A finite test of (3)}
+Set \(x_i=|z_i|^2\). As real eight-vectors put
+\(v_0=(b_s,0),\ v_1=(0,b_s),\ v_2=(-b_s,-b_s)\).
+In pairing \(b_s\otimes\tf(z^*z)\) with \(Y\), its trace subtraction vanishes
+because \(Y_a\) is traceless. The diagonal functional on \((u,v)\) has
+coefficient \(\sum_i x_i v_i\). For pair \(i<j\) the coefficient on the
+normalized complex coordinate is \(\sqrt2\,\bar z_i z_j b_s\), using the
+real inner product. Its squared contribution under the inverse form is
+\(2x_ix_j b_s^{\mathsf T}G_{ij}^{-1}b_s\).
+By Section 2 the squared left side of (3) is \(x^{\mathsf T}N_s x\), where
+\(N_s\) is symmetric and for \(i\le j\)
+\[
+ (N_s)_{ij}=v_i^{\mathsf T}G_D^{-1}v_j+
+ \begin{cases} b_s^{\mathsf T}G_{ij}^{-1}b_s & i<j,\\ 0&i=j.\end{cases}
+\]
+This uses the inverse of the diagonal \emph{form} on the dual coefficients.
+No further diagonal metric is needed. The 66 exact tests
+\(a_{si}a_{sj}-(N_s)_{ij}>0.025\) suffice since \(x_i x_j\ge0\)
+and \(a_{si}>0\). The smallest gap is at site 8, \(i=j=1\), with indices
+starting at zero for the columns.
+
+\sub{Checking the inequalities}
+Every terminating decimal denotes an exact rational. The script
+\texttt{verify.py} constructs the four blocks, compares \(R_0^2 G\)
+with the metric of Section 2, and checks the trace, physical and row tests.
+It replaces a complex Hermitian matrix \(D+iE'\) by the real block matrix
+with diagonal blocks \(D,D\) and upper and lower blocks \(-E',E'\).
+Positive Schur pivots certify strict positivity. The separate \texttt{audit.py}
+reconstructs the full real derivative and verifies the bounds independently.
+
+\boxnote{\textbf{Conclusion.} Sections 3 and 4 give
+\[
+ \norm{\mathcal T(Z)}_d
+ \le 1.009P_0\delta+Kr^2+3R_0\delta\omega(r+\delta\omega)
+ =\frac{2456982347}{12500000000}<r .
+\]
+The closed horizontal ball is compact and convex. Brouwer's fixed point
+theorem and (1) give the required isometry, including at \(\delta=1/75\).}
+
+\sub{Independence of the products}
+Restrict the rows \((1,h_s^{\mathsf T})\) to sites \(3,6,7,9,10\).
+The resulting matrix has determinant \(30864\) and inverse maximum
+absolute row-sum norm \(2636/1929\). The difference after perturbation
+has row-sum norm at most \(4\epsilon\), and
+\(4\epsilon(2636/1929)<1\). The restriction stays invertible. Switching
+from Hermitian parts to ordered products is an invertible complex change
+of coordinates. This proves the claimed independence.
+
+\sub{Sources}
+{\small
+[1] E. Knill and R. Laflamme, \href{https://arxiv.org/abs/quant-ph/9604034}{A theory of quantum error-correcting codes}.\par
+[2] Y. Soga, \issue{29} (\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29\#issuecomment-7346563396}{rank-three supplement}) and \issue{943}, original pair and \(1/80000\).\par
+[3] Y. Soga, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-7697223307}{\(1/400\) supplement to \#943}, trace elimination and Gram tests.\par
+[4] X. Zhang and Z. Cui, \issue{2632}, review of \issue{943}, new partition and \(1/120\) proof.\par}
+\end{document}

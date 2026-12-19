@@ -1,0 +1,19 @@
+python -B verify.py
+Base determinant -841793640 minimum weight 2189957/210448410
+Common mean 37284221/7014947 85793252/21044841 -17630237/35074735 -9560797/35074735
+Right inverse, trace and scalar bounds passed
+Physical test passed in four real blocks of order 8
+66 positive gaps. Minimum at site 8 columns 1 1
+Minimum gap times 10^6, rounded down 25089
+Self-map bound 2456982347/12500000000 slack 5517653/12500000000
+Independence determinant 30864 inverse norm 2636/1929
+All rational checks passed for radius 1/75
+
+python -B audit.py
+15 moment equations: minimum positive site weight 2189957/210448410
+Right inverse: 32 positive rational pivots
+Physical derivative: 32 positive rational pivots
+Linear trace: 4 positive rational pivots
+66 strict coefficient tests: smallest absolute gap at site 8, zero-based columns 1,1 exceeds 125447/5000000
+Ball bound 2456982347/12500000000 < 197/1000, margin 5517653/12500000000
+Five independent columns on rows 3,6,7,9,10: inverse infinity norm 2636/1929
