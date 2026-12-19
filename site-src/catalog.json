@@ -823,7 +823,7 @@
       "author": "Yohtaro Soga",
       "date": "2026-12-02",
       "summary": {
-        "en": "Two arbitrary errors on six complex dimensions always leave a correctable qubit. The sharp threshold for an error space of dimension e is an ambient dimension of e² + 2. For one pair in dimension eleven, the maximum code dimension remains three throughout a closed ball of radius 0.07892."
+        "en": "Two arbitrary errors on six complex dimensions always leave a correctable qubit. The sharp threshold for an error space of dimension e is an ambient dimension of e² + 2. For one pair in dimension eleven, the maximum code dimension remains three throughout a closed ball of radius 0.09441."
       },
       "scope": {
         "en": [
@@ -832,7 +832,8 @@
           "The first official Lean check of the earlier six-dimensional submission returned valid: false because the full Solution.lean was absent. The accompanying analytical qutrit result concerns a different rank.",
           "A supplement to Issue 943 increases the guaranteed radius for the same two errors from 1/80000 to 1/400. The code can change with the perturbations. This analytical result leaves the best possible radius and the guarantee for arbitrary pairs open.",
           "Issue 1045 gives a sharp bound on the gain from right normalization. It also identifies six input dimensions with a worst-case code dimension of three, using the compression theorem of Abylkairov in Issue 945.",
-          "The 19 December 2026 supplement to Issue 943 proves that the largest exact code has dimension three when each of the two specified errors changes by at most 0.07892 in operator norm. The code can depend on both changes. A four-dimensional code first becomes possible at a distance strictly between 0.24342 and 0.3443. The optimal radius for the existence of a three-dimensional code remains open."
+          "The 19 December 2026 supplement to Issue 943 proves that the largest exact code has dimension three when each of the two specified errors changes by at most 0.07892 in operator norm. The code can depend on both changes. A four-dimensional code first becomes possible at a distance strictly between 0.24342 and 0.3443. The optimal radius for the existence of a three-dimensional code remains open.",
+          "A further supplement to Issue 943 extends the guarantee from Zhang and Cui’s 0.07944 to 0.09441 for the same pair. Each error can change independently by that much in operator norm, and the code may change with the pair. The first distance to a four-dimensional code lies strictly between 0.27125 and 0.343939591. Whether every pair in dimension eleven admits a three-dimensional code remains open."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
@@ -922,6 +923,21 @@
           "path": "downloads/pc273-deep-radius.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc273/deep-radius/github-publication/PC-273-deep-radius-reproducibility.zip",
           "sha256": "e6798fed10cac06a8856b3cac9e30464bdedce2c601c06b4f36f019cb2e20d71"
+        },
+        {
+          "id": "lifted-radius",
+          "label": "Exact code dimension three within radius 0.09441",
+          "path": "downloads/pc273-lifted-radius.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/lifted-radius/github-publication/expanded/paper/main.pdf",
+          "sha256": "04cef8581d741cc537da0872e40c652ef01c5ed2a04951e31107d57bf2acbc32",
+          "page_count": 10
+        },
+        {
+          "id": "lifted-radius-archive",
+          "label": "Radius 0.09441 reproducibility archive",
+          "path": "downloads/pc273-lifted-radius.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/lifted-radius/github-publication/PC-273-lifted-radius-reproducibility.zip",
+          "sha256": "f3586ec1d4b9c2e7c76deac42aebd48bbb45320b6bd751ea5adff9d45a90fcd2"
         }
       ]
     },

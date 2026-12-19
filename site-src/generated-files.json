@@ -127,6 +127,16 @@
       "sha256": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28"
     },
     {
+      "path": "downloads/pc273-lifted-radius.pdf",
+      "role": "document",
+      "sha256": "04cef8581d741cc537da0872e40c652ef01c5ed2a04951e31107d57bf2acbc32"
+    },
+    {
+      "path": "downloads/pc273-lifted-radius.zip",
+      "role": "document",
+      "sha256": "f3586ec1d4b9c2e7c76deac42aebd48bbb45320b6bd751ea5adff9d45a90fcd2"
+    },
+    {
       "path": "downloads/pc273-qutrit-radius.pdf",
       "role": "document",
       "sha256": "8fa93abcf6083db1b12149ac87f286e54f1624276431536d921b4d5ffbfb3d94"
@@ -484,12 +494,12 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "48f4705791bb4777b8f86e3f9f798fb6895aec9c571752a90da6eccdba1b291c"
+      "sha256": "e45462193a7a784c71091d32e9677957f5f8804290c44a8aa671e040d6645256"
     },
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "c64260e30886f06dc921ad0496f5218c4793e0ab94b275fd3acd261ccc85c1d5"
+      "sha256": "3c0162ed2c4f86232ddd5a59a6d77b4bfc87f3c86daa59221699efa4fbf06e97"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -534,22 +544,22 @@
     {
       "path": "en/openrsi-physics/pc273/expert.html",
       "role": "page",
-      "sha256": "cae3e96826c258c9fefb0edc21e2b9e5b0443fd60f1761c4ae53c3be0831d62a"
+      "sha256": "cebfcf15505a806f8134c0f518abe0bdae130ff776580022df1466f6f847adea"
     },
     {
       "path": "en/openrsi-physics/pc273/general.html",
       "role": "page",
-      "sha256": "c96b48ea5c76cedecbc9d063a21d0645a7ae20eccca952f08a6bda97fad8f524"
+      "sha256": "eddac56297669ad7d82f7efacf9911e16756d3933a9e9e4883fe138f6b7a4b85"
     },
     {
       "path": "en/openrsi-physics/pc273/index.html",
       "role": "page",
-      "sha256": "c8eb802725fd3e8c8fdb03ff52fa5ceadc7acc665e08176b126866b3868eec18"
+      "sha256": "d6daf0d606208e1eb42c4c312ec27528e84908446a70358b9504a9a1a122ea6b"
     },
     {
       "path": "en/openrsi-physics/pc273/student.html",
       "role": "page",
-      "sha256": "dcd1392d06354329ded843f07254c6d11ed62d2f6cffc052674048dc1887e742"
+      "sha256": "5c4a47851266b16b0bc3b6e4f5c6388c37a163eff5aef0b9cf31e41842a32766"
     },
     {
       "path": "en/openrsi-physics/pc277/expert.html",
@@ -1239,7 +1249,7 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "b91d04ea2ccd278a534c7b44e701c9245b908a75cdb1586be1301edd654ed4f2"
+      "sha256": "26039a16ecfc67a443152db405cf783d62f49e2ced545e202835415b059e8419"
     },
     {
       "path": "sitemap.xml",

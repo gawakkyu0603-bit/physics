@@ -1,0 +1,18 @@
+{
+  "problem": "PC-273",
+  "issue": 943,
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "github": "gawakkyu0603-bit",
+  "submission_type": "Analytical supplement to a partial result",
+  "posted_at_utc": "2026-12-19T13:08:51Z",
+  "posted_at_jst": "2026-12-19T22:08:51+09:00",
+  "comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943#issuecomment-7867586196",
+  "original_submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943",
+  "source_commit": "23bf92ab38243bfcd3414e054794942464011c52",
+  "sources": "https://github.com/gawakkyu0603-bit/physics/tree/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded",
+  "manifest_sha256": "1ca254a97f0e1324935bd0733d2b6df14b909b8fa712add003d369ba599aff76",
+  "github_comment_body_sha256": "59269410f580d6fbf640de1fbd965b6c59e3b85ad8fe18736f4a06576fd0ac55",
+  "public_comment_md_sha256": "3c4a9103edbf508b2824c9040e48ee01481c62636f2bc811d59366fe6258e153",
+  "scope": "Record of submission. No decision on this supplement is asserted."
+}
