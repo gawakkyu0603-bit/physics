@@ -1,0 +1,18 @@
+{
+  "problem": "PC-273",
+  "issue": 943,
+  "author": "Yohtaro Soga",
+  "affiliation": "Independent researcher",
+  "github": "gawakkyu0603-bit",
+  "submission_type": "Analytical supplement to a partial result",
+  "posted_at_utc": "2026-12-19T12:12:55Z",
+  "posted_at_jst": "2026-12-19T21:12:55+09:00",
+  "comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943#issuecomment-7866835552",
+  "original_submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/943",
+  "source_commit": "1cbf94dd919166d0887d281200d320338982a316",
+  "sources": "https://github.com/gawakkyu0603-bit/physics/tree/1cbf94dd919166d0887d281200d320338982a316/OpenRSI-Physics/physics-commons-pc273/deep-radius/expanded",
+  "manifest_sha256": "53a9683ae70349bf21f8fa17928605f5ee392c9fa13611145d6473c998b043d7",
+  "github_comment_body_sha256": "44abb05b6dd224d53cc277227d32d10534e9816c77dcc341c69e1b720a6ccd78",
+  "public_comment_md_sha256": "b578ce8875ffaa6775f25c99f670f49b09c1ef913a9088563c7b3747b9465078",
+  "scope": "Record of submission. No decision on this supplement is asserted."
+}

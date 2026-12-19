@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 157,
     "article_pages": 114,
-    "local_links": 5674,
+    "local_links": 5709,
     "paper_source_links": 256,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -37,6 +37,8 @@
       "downloads/pc273-qutrit-radius.zip": "91d97737cdebaab632952c19cd9bd966620663565e90860e63549b07d1e7990a",
       "downloads/pc273-exact-ranges.pdf": "97da6fe75fc784172764c5b33cb7b2a7805b069617d8b02b9488cf391eebdf25",
       "downloads/pc273-exact-ranges.zip": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28",
+      "downloads/pc273-deep-radius.pdf": "ebe9be5043f32d6782136f80d38b43eab919c2c18b7f85c27e712478e5bab637",
+      "downloads/pc273-deep-radius.zip": "e6798fed10cac06a8856b3cac9e30464bdedce2c601c06b4f36f019cb2e20d71",
       "downloads/pc277.pdf": "4973b1a9a49847c7823721fe77bd567745959d94eb88af262dd2fa2c5b8e31d6",
       "downloads/pc277.zip": "ae94ba35c428b02e31defbb5931dd0ecd5fc522da12a2e4ab9ccd39b6b494e31",
       "downloads/pc306.pdf": "20bdea1fb8e1eefd18edd4fed45e572c3a02bf4a7cb277e1381d1df841e4b196",
@@ -318,6 +320,22 @@
       },
       "openrsi-physics/pc273/v1/exact-ranges-archive": {
         "path": "downloads/pc273-exact-ranges.zip",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/deep-radius": {
+        "path": "downloads/pc273-deep-radius.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "openrsi-physics/pc273/v1/deep-radius-archive": {
+        "path": "downloads/pc273-deep-radius.zip",
         "identity": "verified",
         "methods": [
           "sha256",

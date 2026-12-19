@@ -823,7 +823,7 @@
       "author": "Yohtaro Soga",
       "date": "2026-12-02",
       "summary": {
-        "en": "Two arbitrary errors on six complex dimensions always leave a correctable qubit. The sharp threshold for an error space of dimension e is an ambient dimension of e² + 2."
+        "en": "Two arbitrary errors on six complex dimensions always leave a correctable qubit. The sharp threshold for an error space of dimension e is an ambient dimension of e² + 2. For one pair in dimension eleven, the maximum code dimension remains three throughout a closed ball of radius 0.07892."
       },
       "scope": {
         "en": [
@@ -831,7 +831,8 @@
           "A follow-up establishes an exact qutrit code for a specific open family of two-error models in dimension eleven. The code can be recovered after independent changes in either error of operator norm at most 1/80000.",
           "The first official Lean check of the earlier six-dimensional submission returned valid: false because the full Solution.lean was absent. The accompanying analytical qutrit result concerns a different rank.",
           "A supplement to Issue 943 increases the guaranteed radius for the same two errors from 1/80000 to 1/400. The code can change with the perturbations. This analytical result leaves the best possible radius and the guarantee for arbitrary pairs open.",
-          "Issue 1045 gives a sharp bound on the gain from right normalization. It also identifies six input dimensions with a worst-case code dimension of three, using the compression theorem of Abylkairov in Issue 945."
+          "Issue 1045 gives a sharp bound on the gain from right normalization. It also identifies six input dimensions with a worst-case code dimension of three, using the compression theorem of Abylkairov in Issue 945.",
+          "The 19 December 2026 supplement to Issue 943 proves that the largest exact code has dimension three when each of the two specified errors changes by at most 0.07892 in operator norm. The code can depend on both changes. A four-dimensional code first becomes possible at a distance strictly between 0.24342 and 0.3443. The optimal radius for the existence of a three-dimensional code remains open."
         ]
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
@@ -906,6 +907,21 @@
           "path": "downloads/pc273-exact-ranges.zip",
           "source_path": "OpenRSI-Physics/physics-commons-pc273/exact-ranges/github-publication/PC-273-exact-ranges-reproducibility.zip",
           "sha256": "2b2f0d3715147693149f120ac87ffe2f6754f91e5a5fba4b63c312c46ef9ce28"
+        },
+        {
+          "id": "deep-radius",
+          "label": "Exact code dimension three within radius 0.07892",
+          "path": "downloads/pc273-deep-radius.pdf",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/deep-radius/github-publication/expanded/paper/main.pdf",
+          "sha256": "ebe9be5043f32d6782136f80d38b43eab919c2c18b7f85c27e712478e5bab637",
+          "page_count": 12
+        },
+        {
+          "id": "deep-radius-archive",
+          "label": "Radius 0.07892 reproducibility archive",
+          "path": "downloads/pc273-deep-radius.zip",
+          "source_path": "OpenRSI-Physics/physics-commons-pc273/deep-radius/github-publication/PC-273-deep-radius-reproducibility.zip",
+          "sha256": "e6798fed10cac06a8856b3cac9e30464bdedce2c601c06b4f36f019cb2e20d71"
         }
       ]
     },

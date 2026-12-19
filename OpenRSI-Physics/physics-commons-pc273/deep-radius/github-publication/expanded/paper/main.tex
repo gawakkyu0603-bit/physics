@@ -1,0 +1,746 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.91]{helvet}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{ink}{HTML}{17344D}
+\definecolor{teal}{HTML}{00675F}
+\definecolor{pale}{HTML}{ECF5F4}
+\hypersetup{pdftitle={Exact code dimension three on a closed operator-norm ball of radius 0.07892},pdfauthor={Yohtaro Soga}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{teal}\bfseries PC-273\quad /\quad QUANTUM ERROR CORRECTION}
+\fancyhead[R]{\sffamily\footnotesize\color{ink}Building on \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Issue \#943}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Yohtaro Soga\quad / \quad Independent researcher}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\heading}[2]{{\sffamily\large\bfseries\color{ink}\textcolor{teal}{#1}\quad #2\par}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\par\nobreak}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\RE}{\operatorname{Re}}
+\newcommand{\IM}{\operatorname{Im}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\D}{\mathcal D}
+\newcommand{\vv}{\mathcal V}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\issue}[1]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/#1}{\##1}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\rr}{\mathcal R}
+\newcommand{\sbp}[2]{\mathsf{P}_{#1}(#2)}
+\newcommand{\ih}{\mathcal I}
+\newcommand{\kg}{\kappa}
+\newcommand{\linkc}[2]{\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-#1}{#2}}
+\begin{document}
+{\raggedright\sffamily\bfseries\color{ink}\fontsize{22}{26}\selectfont
+Exact code dimension three on a closed\\operator-norm ball of radius \(0.07892\)\par}
+{\sffamily Yohtaro Soga\enspace$\cdot$\enspace Independent researcher\hfill 19 December 2026\par}
+{\sffamily\small\color{teal}Submitted to OpenRSI-Physics on
+\linkc{7866835552}{19 December 2026 at 12:12:55 UTC, Issue \#943}.\par}
+\medskip
+\boxnote{\textbf{Theorem 1.} Let \(A,B\) be the two diagonal matrices in Table 1.
+For every pair \(C=A+E,\ D=B+F\) with \(E,F\) arbitrary complex
+\(11\times11\) matrices and
+\[
+             \max(\norm E_{\op},\norm F_{\op})\le 0.07892,
+\]
+the maximum dimension of an exactly correcting code for the span of \(C,D\)
+is \textbf{three}. The correcting subspace may depend on both perturbations.}
+
+\sub{Three radii for one fixed pair}
+Write \(\kg(C,D)\) for the largest \(k\) admitting an isometry
+\(U:\CC^k\to\CC^{11}\) such that \(U^*M^*NU\) is scalar for
+\(M,N\in\{C,D\}\) [1]. We do not add the identity as an error or require
+trace preservation. The distance of a pair from the center is the maximum
+of the two operator norms above. Denote by \(R_3\) the supremum of radii
+guaranteeing \(\kg\ge3\) everywhere on the closed ball. Two other distances
+are the first occurrence of \(\kg\ge4\), denoted \(d_4\), and the first
+linear dependence among \(I,C^*C,D^*D,C^*D,D^*C\), denoted \(d_5\).
+The subscript on \(d_5\) counts operators, not code dimensions.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Quantity & Certified information & Proof\\ \midrule
+\(R_3\) & \(R_3\ge0.07892\) & Sections 2--5\\
+\(d_4\) & \(0.24342<d_4<0.3443\) & Section 6\\
+\(d_5\) & \(0.720647187049608065005\ \pm 10^{-21}\) & Sections 7--8\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Both endpoints for \(d_5\) are strict. We also identify \(d_5\) as a unique
+local root with a global exclusion certificate. The loss of independence is
+attained by a diagonal perturbation admitting a three-dimensional code.
+It gives no upper bound on \(R_3\). Section 9 proves the dichotomy
+\(R_3<\sqrt{18}\) or \(R_3=\infty\) and explains what is unresolved. Section 10 distinguishes
+the failure of our tests from failure of error correction.
+
+\sub{Table 1.\quad Physical inputs}
+The row \(s\) gives \(A_{ss}=x+iy,\ B_{ss}=u+iv\). All entries, their order
+and the physical scale agree with [2--6].
+\begin{center}\small
+\begin{tabular*}{.90\linewidth}{@{\extracolsep{\fill}}rrrrr@{\qquad\quad}rrrrr@{}}
+\toprule
+\(s\)&\(x\)&\(y\)&\(u\)&\(v\)&\(s\)&\(x\)&\(y\)&\(u\)&\(v\)\\ \midrule
+1&-1&-1&0&-2&7&1&-1&0&1\\
+2&3&1&-1&0&8&-2&3&1&1\\
+3&-2&3&3&3&9&0&-1&2&1\\
+4&-3&-2&1&-2&10&-3&1&-3&-3\\
+5&-3&1&0&2&11&0&-3&-1&2\\
+6&3&3&-2&-3&&&&&\\ \bottomrule
+\end{tabular*}
+\end{center}
+\small
+The center is from Soga [2]. The most recent comparison used here is
+Zhang and Cui's \(1/72\) [6]. The certified existence radius increases by a factor
+\(5.68224\). This is a local, computer-assisted analytical result.
+\normalsize
+
+\newpage
+\heading{1}{Strategy and comparison}
+Soga [2,3] gave \(1/80000\) and \(1/400\). Zhang and Cui [4] obtained
+\(1/120\) with a new partition. Soga [5] used entry weights and physical
+column weights to reach \(1/75\). Zhang and Cui [6] confirmed that proof
+and obtained \(1/72\) by bounding a composition involving the trace map.
+The latter result belongs to those reviewers.
+
+The starting point here is a different frame. The search allowed several
+code columns to use the same physical row. A useful pattern placed one
+column almost entirely on sites 1, 6 and 8, with the other two sharing the
+remaining sites. The certificate uses rational data and requires no exact sparsity.
+The search then varied both the displacement and the test functional. They
+need not be adjoints or come from a fixed right inverse.
+
+Earlier estimates controlled the entire image of a frame ball. We need only
+a strictly positive radial component on its boundary. Retaining its sign
+allows cancellations. A quadratic and a cubic contribution are combined
+with the physical disturbance before taking a polynomial lower bound. Two
+sum-of-squares certificates with explicit error budgets prove positivity.
+
+\sub{Notation}
+All scalar products on complex matrices are real Frobenius products
+\(\ip UV=\RE\tr(U^*V)\), summed over tuples. Norms without a subscript are
+Euclidean or Frobenius. On matrices use Hermitian parts
+\(\RE M=(M+M^*)/2,\ \IM M=(M-M^*)/(2i)\).
+Set
+\[
+ H=(A^*A,B^*B,\RE(A^*B),\IM(A^*B)),\qquad B_a=H_a-\lambda_a I.
+\]
+Here \(\lambda\) is a rational four-vector specified with the frame.
+Let \(H+\Delta\) be the analogous tuple for \(C,D\). Scalar compression of
+this tuple is equivalent to the four product conditions. Define
+\(\tf M=M-I\tr(M)/3\) on Hermitian \(3\times3\) matrices. The tuple space
+\(\vv=(\mathrm{Herm}_0(3))^4\) has real dimension 32.
+
+\sub{The rational data}
+In \texttt{frame.json}, divide every entry of \texttt{X}, \texttt{lam},
+\texttt{Yre}, \texttt{Yim}, \texttt{Vre} and \texttt{Vim} by \(10^{12}\).
+The first two give \(X\in\RR^{11\times3}\) and \(\lambda\).
+Real and imaginary parts of the remaining arrays give two real-linear maps
+on \(\RR^{32}\). Row \(j\) lists \(Y(e_j)\in\vv\) and
+\(V(e_j)\in\CC^{11\times3}\) in row-major order with the test index first
+for \(Y\). Section 5 verifies their properties. The arrays are part of the
+certificate. No step requires reproducing the optimization that found them.
+
+\sub{Endpoint conventions}
+The property \(\kg\ge k\) is closed in the pair because the isometry space is
+compact and the compression equations are continuous. Dependence of five
+operators is also closed. Thus finite first occurrences \(d_4,d_5\) are
+attained. If \(R_3\) is finite, its closed ball still has \(\kg\ge3\):
+approach each boundary pair from the interior along its radial segment.
+Theorem 1 follows from \(R_3\ge0.07892\) and \(d_4>0.24342\).
+
+\newpage
+\heading{2}{An outward-pointing test}
+For \(\norm u\le1\) in \(\RR^{32}\), abbreviate \(V=V(u),Y=Y(u)\).
+Set
+\[
+ W=X+V,\quad Q=W^*W,\quad \rho=1/\tr Q,\qquad
+ \ih h=(h_a I_3)_{a=1}^4.
+\]
+We use the following bounds. All terminating decimals are exact rationals.
+\begin{align*}
+ \eta&=10^{-8},\quad R=0.46,\quad v=0.28,\qquad
+ \norm Y\le R,\quad \norm V^2\le v,\\
+ \norm{Q-I-V^*V}&\le\eta,\quad
+ \norm{(X^*B_a X)_a}\le\eta,\quad \max_a\norm{B_a}_{\op}\le24 .
+\end{align*}
+They imply \(Q\succeq(1-\eta)I\), \(\norm Q_{\op}<1.281\) and
+\[
+ 3-2\eta\le\tr Q\le3+v+2\eta,\qquad
+ 0.304\le\rho\le0.333334 .
+\]
+For each \(u\) define the linear functional on \(\RR^{32}\)
+\[
+ f(u)\cdot z=
+ \sum_a\ip{Y_a(z)-\rho\tr(Y_a(z)Q)I}{W^*(B_a+\Delta_a)W}.
+\]
+This is continuous in \(u\). If \(f(u)=0\), surjectivity of \(Y\) implies
+that for each \(K_a=W^*(B_a+\Delta_a)W\) the matrix
+\(K_a-\rho\tr(K_a)Q\) is orthogonal to every traceless Hermitian matrix.
+It has trace zero, so it vanishes. Then \(WQ^{-1/2}\) is a correcting
+isometry. It suffices to prove \(f(u)\cdot u>0\) on the unit sphere.
+Indeed, if there were no zero, the continuous map
+\(u\mapsto-f(u)/\norm{f(u)}\) of the closed ball into itself would have a
+fixed point by Brouwer's theorem, contradicting this boundary inequality.
+
+\sub{The scalar adjustment}
+On the sphere write
+\[
+ M=V^*V,\quad D_0=\tf M,\quad m_a=\tr(Y_aM),\quad
+ h_a=\rho\tr(Y_a Q),\quad Y'=Y-\ih h .
+\]
+Each \(Y'_a\) is orthogonal to \(Q\). Since \(Y_a\) is traceless,
+\(h=\rho(m+e)\) with \(\norm e\le R\eta\) and \(\norm m\le R\norm{D_0}\).
+As \(M\succeq0\), \(\norm{D_0}^2\le(2/3)(\tr M)^2\le(2/3)v^2\).
+Using \(\rho\le1/(3-2\eta)\le 1/3+\eta\) gives
+\[
+ \norm h^2\le R^2\norm{D_0}^2/9+\eta,\qquad
+ \norm{Y'}^2=\norm Y^2+3\norm h^2<0.465^2 .
+\]
+For example, the excess in the first inequality is bounded by
+\(R^2[(v+\eta)^2/(3-2\eta)^2-v^2/9]<\eta\).
+
+\sub{Why this adjustment matters}
+The physical bound below is evaluated on \(Y'\). The small scalar correction
+is treated jointly with the unperturbed test, and its mixed term is retained
+to second order. Ignoring the scalar adjustment would test compression
+against \(I\) when the frame Gram is \(Q\).
+
+\newpage
+\heading{3}{The radial polynomial}
+All tuples below are indexed by \(a=1,\ldots,4\).
+Let \(L_a=X^*B_aV+V^*B_aX,\ N_a=V^*B_aV\), and
+\(\ell=(\tr L_a)_a,\ b=(\tr N_a)_a\). With \(\beta=5.6\), set
+\[
+ U_\rho=\ip Y{L+N}-\rho\,\ell\cdot m
+ -\frac R6\left(\beta\norm{D_0}^2+\norm b^2/\beta\right).
+\]
+The unperturbed part of \(f(u)\cdot u\) is at least \(U_\rho-200\eta\).
+Indeed, the constant frame term costs less than \(\eta\). We have
+\(\norm\ell\le 192,\ \norm b\le48\) using \(\norm X\le2,\ \norm V\le1\).
+The contribution of \(e\) to \(h\cdot(\ell+b)\) costs at most \(40\eta\).
+In \(\rho m\cdot b\) use \(\rho\le1/3+\eta\) and
+\(\norm m\le R\norm{D_0}\). The excess costs at most \(24\eta\).
+Young's inequality gives the displayed quadratic penalty. We retain the
+signed term \(-\rho\,\ell\cdot m\).
+
+\sub{The physical linear term}
+Write \(S=EW,\ T=FW\). Bound both perturbations by \(r\).
+Use a fixed Young parameter \(\delta=0.07868\), even at \(r=0.07892\).
+For a frame \(Z\) and Hermitian
+tuple \(J\), define the pair
+\[
+ \sbp ZJ=(2AZJ_1+BZ(J_3-iJ_4),\
+             2BZJ_2+AZ(J_3+iJ_4)).
+\]
+Expanding the linear terms in the products and taking the unweighted real
+inner product with \(Y'\) gives
+\(\ip{\sbp W{Y'}}{(S,T)}\). In particular the imaginary cross term comes
+from \(S^*BW+(AW)^*T\), giving opposite signs in the two entries.
+For pairs use the weighted dual norm
+\[
+ \norm{(P_1,P_2)}_*^2=\norm{P_1}^2/t+\norm{P_2}^2/(1-t),\quad t=0.414.
+\]
+The corresponding inner product is denoted by a star. Since
+\(t\norm S^2+(1-t)\norm T^2\le r^2\tr Q\), the absolute linear cost
+for \(\alpha=1.37\) is at most
+\[
+ \frac{\delta}{2\alpha}\norm{\sbp W{Y'}}_*^2+
+ \frac{\alpha r^2}{2\delta}(3+\norm V^2+2\eta).
+\]
+
+\sub{Joint control of the pure physical products}
+For \(r>0\), write \(S=rS_0 Q^{1/2},\ T=rT_0 Q^{1/2}\). Both \(S_0,T_0\)
+are contractions. Put \(P=S_0^*S_0,\ P'=T_0^*T_0\).
+In each diagonal term remove the normalized trace before conjugating by
+\(Q^{1/2}\), since \(Y'_a\perp Q\). The cross-term squared norms use
+\(\norm{\RE M}^2+\norm{\IM M}^2=\norm M^2\). By Cauchy--Schwarz,
+\[
+ \norm{S_0^*T_0}^2=\ip{S_0 S_0^*}{T_0 T_0^*}
+ \le(\norm P^2+\norm{P'}^2)/2.
+\]
+Each block contributes \(\frac32\tr(P^2)-(\tr P)^2/3\le5/3\) including
+its share of this bound. Indeed the expression is convex in the three
+eigenvalues, so check the cube vertices with \(k=0,1,2,3\) ones.
+More explicitly, put \(M=S_0^*T_0\). The tuple paired against \(Y'\)
+before scaling and conjugation has squared norm
+\[
+ \norm{\tf P}^2+\norm{\tf{(P')}}^2+\norm{\RE M}^2+\norm{\IM M}^2\le10/3 .
+\]
+Conjugating each block by \(Q^{1/2}\) costs at most \(\norm Q_{\op}\)
+in norm.
+Thus the total cost is at most
+\(\sqrt{10/3}\,r^2\norm Q_{\op}\norm{Y'}\le
+c(r)=1.826\,r^2(1.281)(0.465)\), also at zero.
+
+\sub{Sharp constant for the isolated product estimate}
+The coefficient \(\sqrt{10/3}\) cannot be reduced for arbitrary contractions
+and arbitrary unit test tuples orthogonal to \(Q\) in each component.
+Take \(Q=I\) and \(S_0,T_0\) equal to
+\(\operatorname{diag}(1,1,0),\operatorname{diag}(1,-1,0)\) padded with
+zero rows. Each centered diagonal block has squared norm \(2/3\), and
+the cross block is traceless with squared norm 2. Test along the normalized
+tuple itself. This example does not impose the specific maps in Section 1.
+
+\newpage
+\heading{4}{A fourth-degree lower bound}
+Write \(p_X=\sbp XY,\ p_V=\sbp VY\). Use \(J_X=14.55,\ J_V=5.08\).
+For \(\norm u\le1\), the rational tests give
+\[
+ \norm{\sbp X{\ih z}}_*\le J_X\norm z,\qquad
+ \norm{\sbp V{\ih z}}_*\le J_V\norm z \quad (z\in\RR^4).
+\]
+For \(a=1,\ldots,4\) define \(i_a=\ih e_a\) and
+\begin{align*}
+ (k_0)_a&=\ip{\sbp X{i_a}}{p_X}_*,\\
+ (k_1)_a&=\ip{\sbp V{i_a}}{p_X}_*+\ip{\sbp X{i_a}}{p_V}_*,\\
+ (k_2)_a&=\ip{\sbp V{i_a}}{p_V}_* .
+\end{align*}
+The first term has norm at most \(\eta\), verified directly. The third has
+norm at most \(J_V\norm{p_V}_*\). Expanding the square gives
+\[
+ \norm{\sbp W{Y'}}_*^2
+ =\norm{p_X+p_V}_*^2-2h\cdot(k_0+k_1+k_2)
+       +\norm{\sbp W{\ih h}}_*^2 .
+\]
+Use \(2ab\le s a^2+b^2/s\) on the terms involving \(k_1,k_2\), with
+\(s=\theta=225\) and \(s=\tau=130\), respectively. Put
+\[
+ \begin{split}
+ \Phi={}&\norm{p_X+p_V}_*^2+\norm{k_1}^2/\theta+
+              (J_V^2/\tau)\norm{p_V}_*^2\\
+ &+\big((J_X+J_V)^2+\theta+\tau\big)R^2\norm{D_0}^2/9.
+ \end{split}
+\]
+Then \(\norm{\sbp W{Y'}}_*^2\le\Phi+750\eta\) by Section 2,
+since \(2\norm h+(J_X+J_V)^2+\theta+\tau<750\).
+
+\sub{Reduction to two sphere tests}
+For an independent scalar parameter \(s\) define
+\[
+ P_{s,r}(u)=U_s-\frac{\delta}{2\alpha}\Phi
+ -\frac{\alpha r^2}{2\delta}(3+\norm V^2)-c(r).
+\]
+On the unit sphere for \(r\le0.07894\),
+\[
+ f(u)\cdot u\ge P_{\rho,r}(u)-300\eta,\qquad \rho=1/\tr Q .
+\]
+Indeed the discarded terms cost at most
+\([200+750\delta/(2\alpha)+\alpha r^2/\delta]\eta\).
+The polynomial has degree at most four and is affine in \(s\). It suffices
+to bound it below at \(s=0.304\) and \(s=0.333334\). The actual \(\rho\)
+can vary on the sphere.
+
+\sub{Reusing a reference polynomial}
+The two supplied factors certify
+\(p_s=P_{s,\delta}+c(\delta)-c_0\), with
+\(c_0=2.13\,\delta^2(1.281)(0.465)\). This larger reference penalty was
+used before jointly estimating the physical products. For \(r=0.07892\),
+\[
+ P_{s,r}-p_s\ge c_0-c(r)-\frac{\alpha(r^2-\delta^2)}{2\delta}\,3.28
+ >-3\cdot10^{-7}.
+\]
+This follows from \(\norm V^2\le0.28\) and rational arithmetic in
+\texttt{limits.py}. Thus the same two factors still suffice.
+
+\newpage
+\heading{5}{How positivity is certified}
+\sub{Frame and operator checks}
+The script \texttt{certificate.py} checks \(\norm{X^*X-I}\le\eta/2\),
+\(\sum_j\norm{X^*V(e_j)}^2\le(\eta/4)^2\), and the base test in Section 2.
+Real Gram matrices certify the norm bounds on \(Y,V\) and positive
+definiteness for \(Y\). For \(J_X\) use the four input directions of
+\(\ih\). For \(J_V\) bound the linear map on all 128 tensor coordinates
+\(e_i\otimes e_a\mapsto\sbp{V(e_i)}{i_a}\). Its norm bounds the value
+on \(u\otimes z\). The coefficient Frobenius norm suffices for \(k_0\).
+
+For each symmetric integer matrix tested for strict positivity, eliminate a
+positive pivot by a Schur complement. Rounding each subtracted quotient
+down increases the remaining matrix by a symmetric error of absolute row
+sum at most the remaining order. Subtract this order times the identity.
+Positivity of the resulting lower bound implies positivity of the true Schur
+complement. All checks use integer arithmetic.
+
+\sub{The two factors}
+Write \(w=(u_i u_j)_{1\le i\le j\le32}\) in lexicographic order, without
+square-root factors, and \(z=(u,w)\in\RR^{560}\). For endpoint index \(i=0,1\)
+let \(F_i\) be the integer array in \texttt{factor0.csv} or \texttt{factor1.csv}.
+On \(\norm u=1\), the certificate takes the form
+\[
+ p_{s_i}(u)=0.00001+\norm{F_i^{\mathsf T} z/10^8}^2+
+            e_{3,i}(u)+e_{4,i}(u).
+\]
+Here the residuals are homogeneous of degree three and four. Multiply
+constant terms by \((\sum u_j^2)^2\) and quadratic terms by \(\sum u_j^2\).
+Combine equal commuting monomials before taking coefficient norms.
+Each vector of distinct degree-\(k\) monomials has norm at most one on the
+sphere by the multinomial theorem. For each endpoint the sum of the two
+residual coefficient norms is below \(4\cdot10^{-6}\).
+
+The main program expands the products on an integer grid of spacing
+\(10^{-16}\). It rounds each of four \(32^2\), two \(32\cdot528\) and five
+\(528^2\) arrays with error less than one grid unit per entry.
+Counting each lifted quadratic entry 32 times gives at most
+1,558,784 contributions to the coefficient error in absolute sum.
+This costs less than \(10^{-8}\), included in the bound.
+The integer product \(F_iF_i^{\mathsf T}\) has an explicit overflow check.
+The separate \texttt{interpolate.py} recovers all 5,984 cubic and 52,360
+quartic coefficients at each endpoint by exact discrete polarization.
+
+\boxnote{\textbf{Conclusion for rank three.} The two endpoint certificates
+give \(p_\rho>10^{-5}-4\cdot10^{-6}\). At \(r=0.07892\) we get
+\[
+ f(u)\cdot u>6\cdot10^{-6}-3\cdot10^{-7}-300\eta=2.7\cdot10^{-6}.
+\]
+Thus Section 2 applies for every permitted complex perturbation, including
+the boundary. Section 10 tests the limits of this method.}
+
+\newpage
+\heading{6}{Excluding and realizing a fourth dimension}
+For real \(a,b,c,d\), put
+\[
+ H=\begin{pmatrix}a&(c-id)/2\\(c+id)/2&b\end{pmatrix},\qquad
+ T=\operatorname{diag}(\alpha,\beta)\succeq0,\quad T-H\succ0.
+\]
+Here these letters denote local \(2\times2\) matrices and multipliers.
+For any unit vector \(z\), put \(s=(Az,Bz),\ w=(Cz,Dz)\).
+Tensor action with the identity on the physical space is implicit.
+Completing the square in \(w\), with \(r\) bounding both perturbations, gives
+\[
+ w^*Hw\le r^2\tr T+s^*\big[T(T-H)^{-1}T-T\big]s. \tag{1}
+\]
+Indeed, \((w-s)^*T(w-s)\le r^2\tr T\). Write \(g_j\) for the last
+quadratic form at \(s=(A_{jj},B_{jj})\). By diagonality the last term
+for a general \(z\) is \(\sum_j |z_j|^2g_j\).
+
+\sub{Five separating tests}
+A four-dimensional code intersects the span of the eight sites with
+smallest \(g_j\) nontrivially, since \(4+8>11\). The left side of (1)
+is constant on the code's unit sphere for each \(H\). Thus it cannot
+exceed \(r^2\tr T+g_{(8)}\), with \(g_{(8)}\) the eighth smallest.
+Use these five rows, with no scaling necessary:
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+\(a\)&\(b\)&\(c\)&\(d\)&\(\alpha\)&\(\beta\)\\ \midrule
+$-470540$&$-47569$&66131&25234&5606775&618925\\
+93865&39601&$-675249$&$-17023$&3229732&4058633\\
+127034&115715&233675&242929&1984419&2146758\\
+173135&$-13971$&368632&$-315851$&2645129&2888328\\
+76506&$-93776$&6811&64711&953858&867443\\ \bottomrule
+\end{tabular}
+\end{center}
+The five \(H\)'s sum to zero. At \(r=0.24342\), the five upper bounds
+sum to less than \(-78\) by \texttt{rank.py}. This contradiction proves
+\(d_4>0.24342\) and completes Theorem 1.
+
+\sub{An explicit pair admitting a four-dimensional code}
+In \texttt{rank4.json} divide the real and imaginary arrays for \(X,U\)
+and the list \((a,b,c,d)\) by \(10^{10}\). These local matrices have sizes
+\(11\times4,11\times8\). Put \(T=\left(\begin{smallmatrix}a&b+ic\\0&d\end{smallmatrix}\right)
+\otimes I_4=[T_1,T_2]\).
+The two Grams differ from the respective identities by less than \(10^{-8}\)
+in Frobenius norm. Also \(\norm T_{\op}<4\) and both
+\(\norm{UT_1-AX}_{\op},\norm{UT_2-BX}_{\op}<0.34426\) by exact Gram tests.
+Replace \(X,U\) by their polar isometries \(\widehat X,\widehat U\).
+Each operator change is below \(10^{-8}\) since \(|s-1|\le|s^2-1|\) for
+singular values \(s\ge0\). Put
+\[
+ E=(\widehat U T_1-A\widehat X)\widehat X^*,\qquad
+ F=(\widehat U T_2-B\widehat X)\widehat X^* .
+\]
+Each norm is below \(0.34426+9\cdot10^{-8}<0.3443\).
+The joint output Gram is \(T^*T\), whose four blocks are scalar.
+
+\newpage
+\heading{7}{First loss of product independence}
+\textbf{Reduction to scalar discs.} For any diagonal center, a pair in the
+ball makes the five operators dependent exactly when there exist a nonzero
+Hermitian \(H\) as in Section 6 and a real \(t\) such that, at every site \(j\),
+\[
+ t\in I_j(H,r)=
+ \{w^*Hw:w=s_j+rz,\ s_j=(A_{jj},B_{jj})^{\mathsf T},\
+                 z\in\CC^2,\ |z_1|,|z_2|\le1\}.
+\]
+In this equivalence the pair is existentially quantified. Each set on the
+right is a closed interval, by compactness and connectedness.
+
+Indeed, switching to the four Hermitian products and taking real or
+imaginary parts of a relation gives
+\(\binom{C}{D}^{\!*}(H\otimes I)\binom{C}{D}=tI\), where the two errors are stacked vertically.
+Take its expectation in the \(j\)-th basis vector. For \(r>0\), this is a
+real-linear function of the complex Gram matrix of \(e_j,Ee_j/r,Fe_j/r\).
+That matrix is positive semidefinite with first diagonal entry one and
+the other two at most one. Every extreme point of this compact convex set
+has rank one. If it had rank \(q\ge2\), factor it as \(L^*L\) with \(L\)
+of full row rank. Among \(q^2>3\) real Hermitian degrees of freedom there
+is a nonzero \(K\) such that \(L^*KL\) has zero diagonal. Using
+\(I\pm\epsilon K\) between the factors contradicts extremality. The two
+extrema are therefore attainable with scalar displacements, so \(t\) lies
+in the interval. Conversely choose scalar witnesses independently to
+obtain diagonal perturbations obeying both operator bounds. At \(r=0\)
+the assertion is immediate.
+
+\sub{A global integer bracket}
+Let \(r_-,r_+\) be \(0.720647187049608065005\mp10^{-21}\), respectively.
+Normalize one coefficient of \(H\) to \(-1\) by sign and scale, with the
+other three in \([-1,1]\). At \(r_-\), \texttt{bracket.py} divides each of the
+four cubes into octants recursively. For a leaf, one ordered pair \(i,j\)
+works at all eight vertices. The sum of the bounds (1) for \(H,s_i\) and
+\(-H,s_j\) is strictly negative. Multipliers can differ across vertices.
+For each fixed pair of displacements the difference of values is linear
+in \(H\), hence strictly negative throughout the leaf. Thus no common
+\(t\) exists. Integer bounds with upward division suffice, including for
+choosing and checking the multipliers. Leaf counts are 43, 4152, 50 and 8,
+at depths up to 70. By attainment, \(d_5>r_-\).
+
+At \(r_+\) the same script fixes \(b=-1\) and uses
+\[
+ 10^{21}(a,c,d,t)=
+ \begin{pmatrix}
+ 759898502535777871540\\667693832246047511170\\
+ 293123448210557518990\\238738176031434015382
+ \end{pmatrix}^{\mathsf T}.
+\]
+At each site, the value before and after a specified displacement strictly
+straddles \(t\). Interpolation at all eleven sites gives \(d_5<r_+\).
+
+\newpage
+\heading{8}{An exact characterization of the threshold}
+Set \(b=-1,\ v=(a,c,d,t,r)\), and denote by \(v_0\) the list
+\[
+ 10^{-15}(759898502535778,667693832246047,293123448210557,
+\]
+\vspace{-2ex}
+\[
+                 238738176031432,720647187049608).
+\]
+For sites \(j=(3,4,6,8,9)\) use signs \(\sigma_j=(+,-,+,-,+)\), respectively.
+On the same bidisc as in Section 7 define
+\[
+ f_j(v,z)=\sigma_j(w^*Hw-t),\qquad w=s_j+rz,\qquad
+ F_j(v)=\max_z f_j(v,z).
+\]
+\textbf{Theorem 2.} The five equations \(F_j(v)=0\) have a unique solution
+\(v_*\) in \(\norm{v-v_0}_\infty\le\eta=10^{-8}\). Its last coordinate is
+\(d_5\). In particular, independence holds uniformly precisely for closed
+radii \(0\le r<d_5\).
+
+\sub{A quantitative local inverse}
+At each active site, \texttt{boundary.py} specifies a rational test \(z_0\)
+on both unit circles and a positive diagonal \(T\). The two coordinates
+use the parametrization \((1-u^2+2iu)/(1+u^2)\).
+Write \(\xi(v)=\sigma_jrH(s_j+rz_0)-Tz_0\). At \(v_0\) the checks are
+\[
+ T-\sigma_j r_0^2H_0\succ0.6I,\qquad \norm{\xi(v_0)}<10^{-12},\qquad
+ |f_j(v_0,z_0)|+2\cdot10^{-24}<10^{-13}.
+\]
+In the box, \(r<1,\ \norm H_{\op}\le2,\ \norm{H-H_0}_{\op}\le2\eta\),
+\(\norm{s_j}\le6,\ \norm w\le8\). Thus the first matrix at \(v\) still
+exceeds \(0.5I\), since the change is at most \(6\eta\), and
+\(\norm{\xi(v)}<10^{-12}+36\eta<4\cdot10^{-7}\). For \(h=z-z_0\), expansion
+and \(2\RE(h^*Tz_0)\le-h^*Th\) give
+\[
+ f_j(v,z)-f_j(v,z_0)\le2\norm{\xi(v)}\norm h-\tfrac12\norm h^2 .
+\]
+Consequently \(\norm{F(v_0)}_\infty<10^{-13}\) and every maximizing
+\(z\) in the box has \(\norm h<2\cdot10^{-6}\).
+
+Let \(J\) have rows \(\partial_v f_j(v_0,z_0)\). The gradient at fixed \(z\) is
+\[
+ \sigma_j\big(|w_1|^2,\RE(\overline w_1 w_2),\IM(\overline w_1 w_2),
+ -1,2\RE(z^*Hw)\big).
+\]
+Rational inversion gives \(\norm{J^{-1}}_\infty<2\) in maximum absolute row
+sum and every last-row entry of \(J^{-1}\) exceeds \(0.005\).
+For a maximizer at either endpoint of a segment in the box, hold it fixed
+along the segment. Its \(w\) stays within \(3\cdot10^{-6}\) of the reference.
+The absolute row change sums to at most
+\[
+ 3(16)(3\cdot10^{-6})+
+ 2(16\cdot2\cdot10^{-6}+32\eta+4\cdot3\cdot10^{-6})<0.0005.
+\]
+
+\newpage
+\heading{8.1}{Attainment and global exclusion}
+For two points in the box each difference of maxima is sandwiched between
+the two differences using fixed maximizers at the endpoints. Integrating
+the fixed gradients and taking a convex combination for each row gives
+\[
+ F(v)-F(v')=(J+E)(v-v'),\qquad \norm E_\infty<0.0005 .
+\]
+This avoids differentiating the maximizing choices. The map
+\(v\mapsto v-J^{-1}F(v)\) has Lipschitz constant at most \(0.001\) and moves
+the center by at most \(2\cdot10^{-13}\). It maps the closed box to itself.
+Its unique fixed point \(v_*\) lies within \(10^{-12}\) of \(v_0\).
+
+For any feasible \(v\) in the box we have \(F(v)\ge0\) componentwise.
+Take \(v'=v_*\). By the Neumann series,
+\[
+ \norm{(J+E)^{-1}-J^{-1}}_\infty
+ \le 2(0.001)/(1-0.001)<0.005 .
+\]
+The last row stays strictly positive. Thus \(r-r_*\ge0\), with equality only at
+\(v_*\). At the root, the five maximizing values attain the desired
+equalities. For the other six sites the test displacements in
+\texttt{boundary.py} and zero straddle the target by more than \(0.08\) at
+the center. Each value relative to the target changes by at most
+\(193\eta\) in the box, since the change in the quadratic form is at most
+\(2\eta\cdot8^2+2\cdot 8\cdot2\cdot2\eta\).
+This proves feasibility at the root.
+
+\sub{Why a distant direction cannot improve the radius}
+At radius \(r_0+10^{-12}\), \texttt{cover.py} uses the cube argument of
+Section 7, this time on the four positive faces. Floating-point proposals
+for the multipliers are checked as integers, with the inverse bound
+expanded in the displacement variable. The numbers of excluded leaves
+are 43, 2585, 50 and 8. All 62 remaining leaves are on the \(b=1\) face
+and after negation satisfy
+\[
+ \norm{(a,c,d)-(a_0,c_0,d_0)}_\infty\le10^{-11}.
+\]
+Here \(c_0,d_0\) denote coordinates of the center. Change the sign of \(t\)
+as well. If a smaller radius than \(r_*\) were feasible, the same
+direction and target would be feasible at the covering radius. Increase
+the proposed smaller radius if necessary to at least \(r_0-10^{-11}\),
+still below \(r_*\). At this adjusted radius each active support with
+target held at \(t_0\) differs from its central value by at most
+\(192\cdot10^{-11}\), uniformly in the displacement. Since the signs
+include both choices, feasibility forces
+\[
+ |t-t_0|\le10^{-13}+192\cdot10^{-11}<10^{-8}.
+\]
+Thus the adjusted point lies in the local box, contradicting local
+minimality. This proves Theorem 2 independently of the narrow bracket.
+
+\boxnote{The first failure of the five-operator condition can be realized
+diagonally. Every diagonal pair has a rank-three code by Tverberg's
+theorem [7] applied to eleven four-component rows. The common convex
+mean gives three orthonormal columns supported on disjoint groups with
+entries equal to square roots of the weights.}
+
+\newpage
+\heading{9}{Which radius can have an upper bound?}
+Write \(R_{=3}\) for the supremum guaranteeing \(\kg=3\). By monotonicity
+and attainment of \(d_4\),
+\[
+ R_{=3}=\min(R_3,d_4),\qquad 0.07892\le R_{=3}<0.3443.
+\]
+At \(R_{=3}\) the closed-ball guarantee holds exactly if \(R_3<d_4\).
+At a first rank-four pair there are still rank-three subcodes. The
+threshold \(d_5\) is sharp for independence, and bounds any guarantee that
+requires independence as well. For existence alone, \(R_3=\infty\) is
+equivalent to the universal two-error assertion in dimension eleven,
+since the balls exhaust the space. This would follow from Weaver's
+conjecture [8] at \(n=11,\ D=5\). The bound \(n\ge kD-2\) for \(D\ge4\)
+reported in [9] gives 13 here. For product dimension at most four
+including the identity, enlarge the operator system to dimension four if
+necessary. Then [9] gives a rank-three code for all \(n\ge10\).
+
+\sub{A strict upper bound conditional on a finite threshold}
+Suppose a pair without a rank-three code exists. By openness one can take
+both matrices \(C,D\) invertible. A common right unitary \(V\), a common
+left unitary \(U\) and common nonzero scaling preserve failure, by the
+compression equations. Choose \(Ve_6=v_6\) arbitrarily of unit norm and
+\(Ve_3=v_3, Ve_{10}=v_{10}\) orthonormal in
+\(\operatorname{span}(v_6,D^*Cv_6)^\perp\). Then \(Cv_6\) is orthogonal to the
+range of \(D[v_3,v_{10}]=LP\), with \(L\) isometric and \(P\succ0\).
+Choose \(U\) taking the normalized \(Cv_6\) to \(e_6 A_{66}/|A_{66}|\)
+and the columns of \(L\) to \(e_j B_{jj}/|B_{jj}|\) for \(j=3,10\).
+
+At \(\epsilon=0\) the squared Grams of \(A-\epsilon UCV\) and
+\(B-\epsilon UDV\) both have largest eigenvalue \(18\). On the respective
+top spaces their first derivatives compress to
+\(-2\sqrt{18}\norm{Cv_6}\) and \(-2\sqrt{18}P\). Both are strictly negative.
+Hence each largest eigenvalue drops for all sufficiently small positive
+\(\epsilon\). Otherwise maximizing unit vectors along a sequence tending to
+zero would limit along a subsequence to a top vector with nonnegative
+derivative. This places a failing pair strictly inside radius \(\sqrt{18}\).
+Thus \(R_3<\sqrt{18}\) or \(R_3=\infty\). The alternative remains open here.
+
+\sub{How the bounds fit together}
+A perturbation of size below \(0.3443\) can increase the maximum code
+dimension while the five operators remain independent. In the opposite
+direction, dependence cannot obstruct a qutrit code in this dimension
+by [9]. Thus the first encounter with a larger code and the first
+dependence are distinct geometric questions. For the local guarantee,
+one must also separate two more possibilities. A failed polynomial bound alone need not invalidate the radial
+test in the same direction. A negative radial value need not rule out
+a code for that pair. We test these obstructions directly in Section 10.
+
+
+\newpage
+\heading{10}{Limits of the fixed proof tests}
+We give two different obstructions using \texttt{witness.json} and
+\texttt{limits.py}. Neither rules out other frames or proves a finite
+upper bound on \(R_3\). For each of the two 31-entry lists \texttt{p,u},
+divide by \(10^9\) to obtain \(q\), and use the exact unit vector
+\[
+                 (2q,1-\norm q^2)/(1+\norm q^2).
+\]
+
+\sub{The polynomial relaxation}
+Keep the Section 4 parameters fixed, varying only \(r\). In direction
+\texttt{p}, the value of \(P_{0.333334,r}\) is below \(-0.00004\) at
+\(r=0.07894\). It decreases with \(r\ge0\). Thus the supremum for positivity
+at both endpoints is between \(0.07892\) and \(0.07894\). At the same
+direction and radius \(0.07894\), using the actual \(\rho=1/\tr Q\)
+gives \(P_{\rho,r}>0.0026\), so the radial component is strictly positive
+there for every permitted perturbation. This comparison is directional.
+We do not determine the first failure radius of either test.
+
+\sub{The actual radial inequality}
+Divide all other witness entries by \(10^{12}\), with real and imaginary
+parts stored last for the matrices. At direction \texttt{u}, use \(E,F\)
+from the witness. By realifying the Hermitian tests for their squared
+Grams, both norms are strictly below \(0.0931\). Direct substitution
+using \(Y'_a\perp Q\) to omit scalar shifts gives
+\[
+        f(u)\cdot u<-0.00007 .
+\]
+Thus the strict outward inequality itself fails on this larger ball for
+the fixed frame and test maps.
+
+\sub{The same pair nevertheless has an exact code}
+Write \(K\) for the four Hermitian products of this perturbed pair and
+\(H_j=K_j-\mu_jI\) using \texttt{lam} in the witness. Write \(\pi\) for the
+real coordinates listing each diagonal and the real and imaginary parts
+above the diagonal, once each. This is injective with norm at most one
+on Hermitian tuples. For \(G(Z)=\pi((Z^*H_jZ)_j)\), the script checks at
+the supplied \(Z\) that
+\[
+ \max_j\norm{H_j}<60,\quad \norm{Z^*Z-I}<10^{-8},\quad
+ \norm{G(Z)}<10^{-9},\quad G'(Z)G'(Z)^{\mathsf T}\succ 0.01^2 I_{36}.
+\]
+The derivative uses the real and imaginary matrix units in the domain.
+It has a right inverse \(L\) of norm at most 100. On \(\norm h\le10^{-6}\)
+the continuous map \(h\mapsto-L(G(Z)+G(h))\) has norm at most
+\(100(10^{-9}+120\cdot10^{-12})<10^{-6}\). At any Brouwer fixed point,
+quadratic expansion gives \(G(Z+h)=0\). Since \(Z+h\) has full column
+rank, normalizing its Gram produces the code. By Section 6 it has maximum
+dimension. This counterexample concerns a sufficient test only.
+
+\sub{References and provenance}
+\footnotesize
+{}[1] E. Knill and R. Laflamme, \href{https://arxiv.org/abs/quant-ph/9604034}{Theory of quantum error-correcting codes} (1997).\\
+{}[2] Y. Soga, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29\#issuecomment-7346563396}{rank-three supplement to \#29} and \issue{943} (initial radius).\\
+{}[3] Y. Soga, \linkc{7697223307}{supplement at \(1/400\)}. \quad
+{}[4] X. Zhang and Z. Cui, \issue{2632} (\(1/120\)).\\
+{}[5] Y. Soga, \linkc{7865838644}{weighted certificate at \(1/75\)}. \quad
+{}[6] X. Zhang and Z. Cui, \linkc{7865937151}{review and \(1/72\)}.\\
+{}[7] H. Tverberg, \href{https://academic.oup.com/jlms/article-abstract/s1-41/1/123/912427}{A generalization of Radon's theorem} (1966).\\
+{}[8] N. Weaver, \href{https://arxiv.org/abs/1802.07394}{The ``quantum'' Tur\'an problem for operator systems} (2018).
+\quad [9] S. Abylkairov, \issue{945}.
+
+OpenAI Codex assisted with derivations, search, drafting, checks and internal critique.
+See the accompanying code and work log. No formal verification or external review of
+these new proofs is claimed.
+\end{document}
