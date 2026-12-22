@@ -1,0 +1,69 @@
+<article lang="en"><header class="article-header"><h1>Four calculations that connect a quantum clock to matrix dynamics</h1></header>
+<aside class="tldr" id="tldr"><h2>TL;DR</h2><p>A two-level system gives an explicit test for a local clock. Differentiating a scaling law predicts heating or cooling. Energy positivity bounds the spread of the matrices. A polynomial determines when a fermion weight turns negative. The derivations use different assumptions, which the examples below make explicit.</p></aside>
+<section id="question"><h2>Start with one scale</h2>
+<p>The BFSS degrees of freedom include nine traceless Hermitian \(N\times N\) matrices \(X_I\), their momenta and sixteen fermionic components per color generator. The gauge constraint selects physical states. When all the matrices commute, their mutual commutators vanish and the quartic bosonic potential has flat directions.</p>
+<p>Write \(\lambda=g_{\rm YM}^2N\). In units with \(\hbar=k_B=1\), \(\lambda^{1/3}\) has energy units and \(u=\beta\lambda^{1/3}\) is dimensionless. A harmonic regulator confines the matrices at positive frequency. Whether a uniform bound survives removing it is a separate question. The paper also uses lower-dimensional models and abstract quantum channels to test specific implications.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript, p. 2</a></p></section>
+<section id="overlap"><h2>Test an overlap with a two-level system</h2>
+<p>Let \(\rho=(I+a\sigma_x)/2\) with \(0&lt;a&lt;1\). Because both eigenvalues \((1\pm a)/2\) are positive we can form the modular evolution \(\rho^{is}A\rho^{-is}\). Suppose the observer can measure only diagonal matrices in the z basis. If the evolved \(\sigma_z\) acquires an off-diagonal entry, the observable has escaped this algebra.</p>
+<div class="equation">\[\left|(\rho^{is}\sigma_z\rho^{-is})_{01}\right|=\left|\sin\!\left(s\log\frac{1+a}{1-a}\right)\right|.\]</div>
+<p>For \(a=0.6\) the eigenvalue ratio equals 4. At \(s=1/2\) the leakage is about 0.638961, and at \(s=\pi/(2\log 4)\) it reaches one. A state-preserving conditional expectation onto the diagonal algebra would require it to remain invariant under the modular flow.</p>
+<p>The singlet construction repeats the test with a full shared matrix algebra B. For a faithful product state on AB, the A factors cancel when the evolved observable acts only on B. The correlated example gives equal Born probabilities of 0.63019856 and nonzero exits from both patches. Two different product states preserve B yet have a minimum trace distance of 0.07023952 after optimizing the basis.</p>
+<p>For a noisy code the Petz recovery estimate addresses a separate question. A smaller deviation from the exact quantum error-correction conditions helps, but a small positive eigenvalue of the error overlap matrix weakens the guarantee.</p>
+<p><a href="{{PAPER_PDF}}#page=13">Manuscript, p. 13</a></p></section>
+<section id="clock"><h2>Compute a clock reading</h2>
+<p>For \(\rho=e^{-\beta H}/Z\) the normalization drops out of conjugation. Comparing with Heisenberg evolution gives \(t=-\beta s\). For a changing temperature, the paper uses the opposite orientation to count positive elapsed modular time. Choose \(\beta(\tau)=\beta_0e^{-\alpha\tau}\) and integrate.</p>
+<div class="equation">\[s_{\rm elapsed}=\int_0^T\frac{d\tau}{\beta(\tau)}=\frac{e^{\alpha T}-1}{\alpha\beta_0}.\]</div>
+<p>With \(\beta_0=T=1\) and \(\alpha=\log 2\), this is \(1/\log 2\approx1.443\). Dividing by the arithmetic mean of the endpoints gives 1.333, while using their harmonic mean gives 1.5. The harmonic mean over the whole path gives the exact result.</p>
+<p>For three frames \(u_{ij}=u_i u_j^\dagger\), adjacent factors cancel in \(u_{12}u_{23}=u_{13}\). Insert a proper projection at the intermediate site and the product around a triangle can become a projection. The norm of its difference from the identity is one, however small the discarded probability.</p>
+<p><a href="{{PAPER_PDF}}#page=21">Manuscript, p. 21</a></p></section>
+<section id="escape"><h2>Separate a block and count the heat it removes</h2>
+<p>For two ordered, separated spectral intervals, let \(r_{\min}\) be the gap and let \(y\) be the largest transverse link norm divided by that gap. Theorem 3 gives a lower bound proportional to \(1-8(D-2)y^2\) in the general two-cluster case. At \(D=9\) this is positive for \(y&lt;1/\sqrt{56}\approx0.134\). The sharp single-probe coefficient is \(9/2\) in the specified geometry. Interleaved spectra require extra care even if individual eigenvalues never coincide.</p>
+<p>For the thermodynamic calculation fix \(g_{\rm YM}^2\) while N changes. Put \(E=N^2\lambda^{1/3}f(u)\) and \(c=-uf'(u)/f(u)\). Then \(d\log\lambda=d\log N\) and \(d\log f=-c(d\log\beta+d\log N/3)\). Substitution gives</p>
+<div class="equation">\[d\log E=\frac{7-c}{3}d\log N-c\,d\log\beta,\qquad \epsilon_*=\frac{7-c}{3}\frac{E}{N}.\]</div>
+<p>Set \(dE=\epsilon\,dN\) for an emitted brane, with \(dN&lt;0\) and \(0&lt;c&lt;7\). At \(c=14/5\) and \(E/N=10\), the threshold is 14.</p>
+<table><thead><tr><th scope="col">Energy carried away</th><th scope="col">Sign of the change in inverse temperature</th><th scope="col">Remainder</th></tr></thead><tbody><tr><td>12</td><td>Negative</td><td>Heats</td></tr><tr><td>14</td><td>Zero to first order</td><td>Isothermal to first order</td></tr><tr><td>16</td><td>Positive</td><td>Cools</td></tr></tbody></table>
+<p>The separate turning point at \(p=4\) concerns the rank derivative of the chemical potential for a power-law free energy. Neither calculation supplies the rate at which emission happens.</p>
+<div data-figure="ostqd-bfss-equivalence-map-fig1"></div>
+<p><a href="{{PAPER_PDF}}#page=24">Manuscript, p. 24</a></p></section>
+<section id="thermal"><h2>Use positivity before assuming a virial theorem</h2>
+<p>Let K and V be the normalized kinetic and Yang–Mills energies and Y the fermionic interaction. Supersymmetric positivity implies \(Y^2\le4KV\). At zero energy \(Y=-(K+V)\), so \((K-V)^2\le0\). Thus \(K=V=-Y/2\). The uncertainty relation and a force estimate for the normalized second moment \(x_2\) now give</p>
+<div class="equation">\[\frac{9}{4x_2}\le 2K=|Y|\le\sqrt{288\lambda x_2}\quad\Longrightarrow\quad \lambda x_2^3\ge\frac{9}{512}.\]</div>
+<p>Theorem 5 strengthens the force argument by combining positions and momenta before estimating their norms. The resulting dimensionless floor for \(\lambda^{1/3}x_2\) is \((2025/86528)^{1/3}\approx0.286037\). Compared with 0.260010, the increase is 10.01%. A finite scalar relaxation that omits constraints can have infimum zero without attaining it. The missing constraints explain why that calculation cannot refute the analytic bound.</p>
+<p><a href="{{PAPER_PDF}}#page=36">Manuscript, p. 36</a></p></section>
+<section id="moments"><h2>Bound an integral with triangles and four moments</h2>
+<p>Arrange the nine directions as a three-by-three grid with arithmetic modulo three. Horizontal lines, vertical lines and the two diagonal slopes each partition the grid into three triples. Each triple accounts for three pairs. The count \(4\cdot3\cdot3=36\) exhausts the edges of the complete graph. Hölder’s inequality groups the exponential weight into four factors. The convergence argument for the resulting triangle integrals uses \(N\ge4\).</p>
+<p>Another estimate replaces a function by a cubic. Let \(H_3\) match \(g(z)=z/(z+a)\) and its first derivative at two distinct nonnegative nodes. For positive a the identity</p>
+<div class="equation">\[H_3(z)-g(z)=\frac{a(z-z_1)^2(z-z_2)^2}{(z+a)(z_1+a)^2(z_2+a)^2}\ge0\]</div>
+<p>shows why four moments through degree three bound the average from above. This is a scalar result. The paper separately analyzes Mehler kernels for propagation between slices and distinguishes variational estimates from rigorous upper bounds.</p>
+<div data-figure="ostqd-bfss-equivalence-map-fig2"></div>
+<p><a href="{{PAPER_PDF}}#page=44">Manuscript, p. 44</a></p></section>
+<section id="spectra"><h2>Read a spectral tail and follow an eigenvector</h2>
+<p>For spectral density \(\rho>0\) with finite mass and locally integrable logarithm, consider the tail \(\log\rho(\omega)\sim-c|\omega|^\alpha\). The weighted logarithmic integral behaves at large frequency like \(\int_1^\infty\omega^{\alpha-2}d\omega\). It converges for \(\alpha&lt;1\) and diverges logarithmically at 1. Using this in a statement about a horizon requires identifying the past observables with a specific cyclic subspace.</p>
+<p>For scattering estimates a cluster of size m carries weight \(m^3-m\). Merging sizes a and b adds \(3ab(a+b)>0\), a useful gap for smoothing the cluster geometry. Control of the full interacting spectrum still requires analytic input.</p>
+<p>In a principal SU(2) background the adjoint representation contains spins 1 through \(N-1\). Each reduced spin block obeys \(h^2+h=\ell(\ell+1)I\). The roots \(\ell,-(\ell+1)\) are nonzero, giving a background with invertible Yukawa operator. The determinant polynomial therefore cannot vanish identically. Ordered, simple eigenvalues cannot exchange on a real loop, although the phase of an eigenvector can change.</p>
+<p><a href="{{PAPER_PDF}}#page=53">Manuscript, p. 53</a></p></section>
+<section id="sign"><h2>Factor the fermion weight</h2>
+<p>For the SU(2) first-harmonic example with six active directions, zero holonomy and \(m_{\rm cut}=1\), Theorem 11 obtains the normalized Pfaffian</p>
+<div class="equation">\[P(t)=(1-4t^2)^8(1-8t^2)^6(1-16t^2).\]</div>
+<p>Only the final factor has odd multiplicity. The first positive zero is \(t=1/4\). At \(t=1\), multiplication gives \((-3)^8(-7)^6(-15)=-11{,}578{,}426{,}335\). The determinant is its square and loses the sign.</p>
+<p>For complex weights, the logarithm expansion leaves an odd-power tail starting at nine under the stated Clifford cancellations. Summing over order \(N^2\) terms of size \(r^9\) suggests \(r\) of order \(N^{-2/9}\). Theorem 12 supplies bounds in both directions for the worst-case problem at the specified cutoff. Ensemble averages would require a probability distribution over backgrounds.</p>
+<div data-figure="ostqd-bfss-equivalence-map-fig3"></div>
+<p><a href="{{PAPER_PDF}}#page=67">Manuscript, p. 67</a></p></section>
+<section id="motion"><h2>Balance two competing scales</h2>
+<p>For a dimensionless pair model with \(\lambda=1\), solve \(\sqrt N/r^3+N/r^5=1/2\). Keeping only the first term suggests a power of \(1/6\). Instead insert \(r=(2N)^{1/5}\). The second term equals one half, and the first is \(2^{-3/5}N^{-1/10}\), which vanishes slowly. The full root approaches this fifth-root scale from above.</p>
+<p>For a moving Hamiltonian the paper bounds deviations from instantaneous equilibrium by a competition between relaxation and driving. In a rotating frame the relevant energy is \(H-\Omega J\). If H and J commute and the thermal state exists, a bosonic mode sees the shifted frequency \(\omega-m\Omega\). A continuous positive spectral density at the threshold is essential for a nonzero limiting flux.</p>
+<p><a href="{{PAPER_PDF}}#page=77">Manuscript, p. 77</a></p></section>
+<section id="geometry"><h2>Check which disturbance grows</h2>
+<p>In the four-plane rotating fuzzy sphere of Theorem 15, a selected perturbation grows exponentially exactly when \(n>1+2(q/p)^2\). For \(p=q\), n equal to three is at threshold and n equal to four lies above it. A complementary mode at \(n=p=q=g=1\) grows with rate \(\sqrt{8\sqrt{13}-28}\approx0.919\). A single stable direction is insufficient to conclude stability.</p>
+<p>For two distinct coordinates in a real coherent-state symbol, \(n(n-1)\) of the \(n^2\) tensor-factor pairs contribute the classical product. The error is \(|x_ix_j|/n\le1/(2n)\) on the unit sphere. The paper gives operators with the same symbol at every finite n. A small product error and unique reconstruction are different properties.</p>
+<div data-figure="ostqd-bfss-equivalence-map-fig4"></div>
+<p><a href="{{PAPER_PDF}}#page=82">Manuscript, p. 82</a></p></section>
+<section id="valley"><h2>Test a candidate bound state</h2>
+<p>A finite basis discretizes even a continuous spectrum. Appendix B changes the basis size and the angle of complex scaling in a two-dimensional valley model to track a putative embedded eigenstate. A special angle \(\pi/3\) collapses the homogeneous adiabatic scaling argument. The omitted spin-flip term has a different scaling, so that argument has a precise boundary. A separate radial model gives a \(t^{-9/2}\) decay law under its own assumptions.</p>
+<div data-figure="ostqd-bfss-equivalence-map-fig5"></div>
+<p><a href="{{PAPER_PDF}}#page=100">Manuscript, p. 100</a></p></section>
+<section id="evidence"><h2>Choose a reproducible next step</h2>
+<p>One short exercise is to reproduce the off-diagonal clock amplitude and the Pfaffian polynomial, then compare the results with the first two verification scripts. The saved outputs distinguish 116 numerical tests and 28 algebraic checks. The Lean map identifies exactly which steps have been formalized. In particular, neither a finite spectral computation nor the formalized algebra supplies a construction of unregulated thermal states or the interacting observer algebra.</p>
+<p><a href="{{PAPER_PDF}}#page=96">Formal scope and tests</a> · <a href="{{PAPER_PDF}}#page=103">Detailed proofs</a> · <a href="{{SOURCE_ROOT}}/lean4/FORMAL_TO_CLAIM_MAP.md">Lean claim map</a> · <a href="{{SOURCE_ROOT}}/VERIFICATION.md">Reproduction record</a> · <a href="{{SOURCE_ROOT}}/PRIOR_ART.md">Prior work</a></p><p><a href="{{PAPER_PDF}}#page=90">Manuscript, p. 90</a></p></section>
+</article>

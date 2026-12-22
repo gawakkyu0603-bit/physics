@@ -1,0 +1,385 @@
+{
+  "archive": "paper13_bfss_bgind_sixwalls_t_elim.zip",
+  "archive_sha256": "13caba3ceed9ea0fff0a2b61f42a1bc2f11cd2271e9b48cf047866612915f593",
+  "source_prefix": "paper13_bfss_bgind_sixwalls_t_elim/",
+  "destination": "quantum-gravity/bfss-equivalence-map/materials",
+  "paper": {
+    "slug": "ostqd-bfss-equivalence-map",
+    "field": "quantum-gravity",
+    "version": "1"
+  },
+  "activate_paper": {
+    "slug": "ostqd-bfss-equivalence-map",
+    "field": "quantum-gravity",
+    "archive_slug": "bfss-equivalence-map",
+    "title": "Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+    "author": "Yohtaro Soga",
+    "date": "2026-12-22",
+    "version": "1",
+    "series": "ostqd",
+    "series_order": 13,
+    "source_path": "quantum-gravity/bfss-equivalence-map/materials",
+    "content_prefix": "ostqd-bfss-equivalence-map-",
+    "audiences": [
+      "general",
+      "student",
+      "expert"
+    ],
+    "languages": [
+      "en"
+    ],
+    "short_title": "BFSS Equivalence Maps and Modular Time",
+    "summary": {
+      "en": "When do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS."
+    },
+    "audience_descriptions": {
+      "general": {
+        "en": "Follow two observers who predict the same odds but disagree about which measurements stay local."
+      },
+      "student": {
+        "en": "Compute a clock drift, a heating threshold and the sign of a finite fermion weight."
+      },
+      "expert": {
+        "en": "Trace the assumptions behind the overlap maps, spectral estimates, phase bounds and stability tests."
+      }
+    },
+    "scope": {
+      "en": [
+        "The overlap example uses a compressed SU(2) gauge singlet. Deriving the full observer algebras from the untruncated dynamics remains open.",
+        "The energy balance assumes planar scaling. The sign witness uses a finite frequency cutoff. The rotating solution is classical, with a growth threshold for one mode.",
+        "The manuscript distinguishes the bare action, harmonic confinement, surrogate models and abstract algebraic tests. Its appendices map the Lean results and numerical checks to specific claims."
+      ]
+    },
+    "hero_figure": "ostqd-bfss-equivalence-map-overview",
+    "documents": [
+      {
+        "id": "main",
+        "label": "Paper",
+        "path": "downloads/ostqd-bfss-equivalence-map.pdf",
+        "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
+        "sha256": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a",
+        "page_count": 134
+      }
+    ]
+  },
+  "document": {
+    "id": "main",
+    "label": "Paper",
+    "path": "downloads/ostqd-bfss-equivalence-map.pdf",
+    "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
+    "sha256": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a",
+    "page_count": 134
+  },
+  "files": [
+    {
+      "path": "PRIOR_ART.md",
+      "sha256": "31e09fc1bbbee4ed39fe78b889453bf2a595eb7cf43046f2f6fbc7e23aa67ca4"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "34c1749de616daf0b26a86fc7e14890b0a365bd84a58fc4e22a62299451d6a54"
+    },
+    {
+      "path": "lean4/CLEAN_BUILD_LOG.txt",
+      "sha256": "8e32d2fcb4d25ecf5ab2c334618ec13e470f36811fa8a6891618752f6d485642"
+    },
+    {
+      "path": "lean4/FORMAL_TO_CLAIM_MAP.md",
+      "sha256": "2f1f94fe8dfaafbbc4c737e13a89d7aa9d82b58e32c8b57083fbbbe30a131df0"
+    },
+    {
+      "path": "lean4/OSTQD_P13.lean",
+      "sha256": "4c8b24ced8cb164884ff532a954f6d6d8e3aef37b37c36b167b7341d79fefd5b"
+    },
+    {
+      "path": "lean4/OSTQD_P13/AxiomsCheck.lean",
+      "sha256": "7ee7927189a814a840d02d7be071d0bdd5d0e29d1b53fd366247273dbf1eac6b"
+    },
+    {
+      "path": "lean4/OSTQD_P13/DynamicEvapRotKMSFuzzyS3.lean",
+      "sha256": "888faadfbb54b7cce038c7c867f4f491015beaa36851fc9a623734c82c84c6c7"
+    },
+    {
+      "path": "lean4/OSTQD_P13/MasterEquivalence.lean",
+      "sha256": "d531212a8c3f3816920e30021c895cfbdeffdbf2a99344f2614b17b89211e945"
+    },
+    {
+      "path": "lean4/OSTQD_P13/NonStar3K3AndStieltjes.lean",
+      "sha256": "89d615d42f30c1daf57d9bd2e476e3a159a49a1eba5719b354b24afc1674fa60"
+    },
+    {
+      "path": "lean4/OSTQD_P13/PfaffianLeeYangAndHaar.lean",
+      "sha256": "1bbb145c35dd34dc9277b61d813540a33c9635fb4e2a99c2a7eda702382e8806"
+    },
+    {
+      "path": "lean4/OSTQD_P13/SpectrumMourreGaloisValley.lean",
+      "sha256": "075bb1b2feebf819d1900ce06d2195c9162c688db6a695bea6619a2384782fcc"
+    },
+    {
+      "path": "lean4/OSTQD_P13/Z2LocalLPAndEvaporation.lean",
+      "sha256": "6f918c1df0cbe6435eb5086a0597d3273e65486a43db7ba1936401b20afbc099"
+    },
+    {
+      "path": "lean4/audit_lean_kernel.lean",
+      "sha256": "40369232b75bc17680069b480d99f9062966d1871f54864b881b3bf2d2e831cd"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "c3df07ba26ad9560966fe6bdfc6492533471bd6de09d1381d4d3092f2f9fb341"
+    },
+    {
+      "path": "lean4/lakefile.toml",
+      "sha256": "022f7025683bb7f3caba7de95ff2d635101e795ee63bdc70564105df545bed98"
+    },
+    {
+      "path": "lean4/lean-toolchain",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "paper/figures/fig1_modular_map_lp_evap.pdf",
+      "sha256": "9616878bde9e133e97b42e94ccf5edc6740bd12f0f3033a9ef57727bdb1c16e4"
+    },
+    {
+      "path": "paper/figures/fig1_modular_map_lp_evap.png",
+      "sha256": "2fb252b9cdb42e1f743ec4b12cbfe7c1595e45f735a63eae5d8229749c90eb2d"
+    },
+    {
+      "path": "paper/figures/fig2_susy_3k3_stieltjes.pdf",
+      "sha256": "b5071e471625976688de93d3cab6b13612c66797a9addd5fc082534d99bd9c84"
+    },
+    {
+      "path": "paper/figures/fig2_susy_3k3_stieltjes.png",
+      "sha256": "52b18dad13ebd4778c54974c8e903f23b22e1384c90d097094a76095f2f1c9e5"
+    },
+    {
+      "path": "paper/figures/fig3_pfaffian_d6_fredholm.pdf",
+      "sha256": "da512b1b2f2b2628f37fa208fbffe7d76cea2102519de402bb796ebd2ca07181"
+    },
+    {
+      "path": "paper/figures/fig3_pfaffian_d6_fredholm.png",
+      "sha256": "05a74d176b9e3ac6ccb1e30894e01bce98d8f88bea55717e3a7d3595425cb0ac"
+    },
+    {
+      "path": "paper/figures/fig4_fuzzys3_connes_radial.pdf",
+      "sha256": "7eb2ea12cad98b4d8282327c01c71ab35f99e0f741f29317e10a49002f910b22"
+    },
+    {
+      "path": "paper/figures/fig4_fuzzys3_connes_radial.png",
+      "sha256": "be2a7979c1c3de3117c923d558b665eca05c1c6941c106e1ecbe245090c7f87f"
+    },
+    {
+      "path": "paper/figures/fig5_valley_complex_scaling_bic.pdf",
+      "sha256": "ecbef4f4d3732e766e5bc4a83454a3b5cdc3e4eb8b9a4ff95d0cf2bc9816e53e"
+    },
+    {
+      "path": "paper/figures/fig5_valley_complex_scaling_bic.png",
+      "sha256": "8a06030e7adfaba9ab68ad1b776bcc9bfbf44b19d46936b7e9959586a5ef20a5"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a"
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "af216b4b347126fbb9d1da6c8febc6f8c3b2655e1d26ce396697f460ea0aaa81"
+    },
+    {
+      "path": "paper/references.bib",
+      "sha256": "779fe987fa632ec4b337280ebcdbbf6f32599065e5e5de395bba406108e98cbe"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "a51a928bf56bde373f70ff871db4c8e8c344e3ffadaaed3a98519c7382ebbf5e"
+    },
+    {
+      "path": "results/p13_figures_manifest.json",
+      "sha256": "30368e0ab8a5ae98252ca7479d7cea25aa88ac2fb6af2cdc56ce0a1ffa4879b8"
+    },
+    {
+      "path": "results/p13_master_verification_manifest.json",
+      "sha256": "bdeba5092ba07ba26226e57fbb38ca41d9967155e80548d08685ffa4ee0b76a9"
+    },
+    {
+      "path": "results/verify_01_equiv_map_local_lp_evap.json",
+      "sha256": "0c3ba2826a00a18eec32106783e44815732b2f85eb33d753ce582faf9b9b5d0a"
+    },
+    {
+      "path": "results/verify_02_pfaffian_d6_leeyang_envelope.json",
+      "sha256": "689e9b75890f4d74b50690bf403e386b1fae4f4ba1bcf5b972197685791aaea3"
+    },
+    {
+      "path": "results/verify_03_nonstar_3k3_mehler_stieltjes.json",
+      "sha256": "48636d5689be59bf365b7020747e2fccc76f961c3178bf892beeae20060bd99c"
+    },
+    {
+      "path": "results/verify_04_valley_complex_scaling_galois.json",
+      "sha256": "82a29d5ca6e2d6f7b36ba4cdbf7317620c16bf2f5b138892bb250839a30fbc60"
+    },
+    {
+      "path": "results/verify_06_ch2_clocks_cocycle_bundle.json",
+      "sha256": "b9053251009e1c8b839c2e764be5be211ea10f8e10d56fdcac2798581622bda8"
+    },
+    {
+      "path": "results/verify_07_ch3_kms_susy_cs_sdp_k9.json",
+      "sha256": "c2048d1507ccd12de19ebf39bda937778db140d95471d4dc01c8e9b443d2c05e"
+    },
+    {
+      "path": "results/verify_08_ch4_hsmi_mourre_hypoelliptic_yukawa.json",
+      "sha256": "d367511849f08bd8093610d6034935aba368cb1607672ae30436bfaf367c1f6a"
+    },
+    {
+      "path": "results/verify_09_ch5_pfaffian_4tier_s9_leeyang.json",
+      "sha256": "2e775b1be9f55c0772fcf36a819ed7fd51c000ee5b8d24376aadbb017a8fc7d7"
+    },
+    {
+      "path": "results/verify_10_ch6_evap_rotkms_fuzzys3_berezin.json",
+      "sha256": "806b6cd966d17761cc91ec60f9c268177e10e8b9e1b8602d76a74db2973f1fbe"
+    },
+    {
+      "path": "scripts/build_pdf.sh",
+      "sha256": "558b5f97fd2eaaccf9d0f520610e520344a7ff287037da9bd63395a107599c84"
+    },
+    {
+      "path": "scripts/generate_p13_figures.py",
+      "sha256": "baf23ebda853c10f548bf75453c885193028742e95cce6b11eefedac168c3863"
+    },
+    {
+      "path": "scripts/run_p13_verification.py",
+      "sha256": "6402d6a5262eafcb450b8b34e89b3e431198f4dac990c6caaa8d00d2bc36fbc8"
+    },
+    {
+      "path": "scripts/verify_01_equiv_map_local_lp_evap.py",
+      "sha256": "97d28e04ce703a6cc67f52dc1b78069124e693a50971fd66b276a97f8c09a9e0"
+    },
+    {
+      "path": "scripts/verify_02_pfaffian_d6_leeyang_envelope.py",
+      "sha256": "750d3e270f10cc4c17a3e961368d788f0dabf88d831fee57e42a3a684f70d77c"
+    },
+    {
+      "path": "scripts/verify_03_nonstar_3k3_mehler_stieltjes.py",
+      "sha256": "e1c8c11d71d204f4522b1c61849616c9817c44dc16a54e9d57c4a35987b5da89"
+    },
+    {
+      "path": "scripts/verify_04_valley_complex_scaling_galois.py",
+      "sha256": "f361f98245834c891afb2961bdc330f43d94c602ac84d5dca69a8f8878426e90"
+    },
+    {
+      "path": "scripts/verify_06_ch2_clocks_cocycle_bundle.py",
+      "sha256": "4ca372cf434865806b507ac38827fc1bd66016d9490bbadd696c735bacf5a91d"
+    },
+    {
+      "path": "scripts/verify_07_ch3_kms_susy_cs_sdp_k9.py",
+      "sha256": "1a129370023a4947a76f7cef5f6bf07e0501c6dbe1cb86b91819b396ccb16c1a"
+    },
+    {
+      "path": "scripts/verify_08_ch4_hsmi_mourre_hypoelliptic_yukawa.py",
+      "sha256": "8648fa43fab1515d6ee15c9f15347b2008defa7a36965058e5a91e0773759689"
+    },
+    {
+      "path": "scripts/verify_09_ch5_pfaffian_4tier_s9_leeyang.py",
+      "sha256": "bd089fa935834d1a608fbb7d915cd3e57a0dc33e3e6c9f7e7ddd07cff3786798"
+    },
+    {
+      "path": "scripts/verify_10_ch6_evap_rotkms_fuzzys3_berezin.py",
+      "sha256": "bae9b1bf9f4f382a4e1a0197360f2ba4f5fcd323828ea49c7d382f0271478719"
+    }
+  ],
+  "editorial_replacements": [
+    {
+      "path": "VERIFICATION.md",
+      "published_sha256": "11cb3d8ceb272148d4f017e17b1932bbbfba4ed214757d1c9aefd64d853ccd67",
+      "replacements": [
+        {
+          "old": "- `EXTERNAL_REVIEW_RESPONSE.md` -- `343,960` B, `1,078` L, SHA-256 `1e7c810472db3e1056b86d5ce46ab50599f743564f3a6cb251a38dea767aa88b` (pure ASCII, LF, 0 BOM)\n",
+          "new": "",
+          "count": 1
+        },
+        {
+          "old": " EXTERNAL_REVIEW_RESPONSE.md requirements.txt",
+          "new": " requirements.txt",
+          "count": 1
+        },
+        {
+          "old": ", `EXTERNAL_REVIEW_RESPONSE.md`,",
+          "new": ",",
+          "count": 1
+        },
+        {
+          "old": "53/53",
+          "new": "52/52",
+          "count": 2
+        },
+        {
+          "old": "`35` Section 2 frozen artifacts",
+          "new": "`34` Section 2 frozen artifacts",
+          "count": 1
+        },
+        {
+          "old": "\ncd lean4 && rm -rf .lake/build && lake build OSTQD_P13 OSTQD_P13.AxiomsCheck && lake env lean audit_lean_kernel.lean && lake env lean OSTQD_P13/AxiomsCheck.lean\n",
+          "new": "\n(cd lean4 && rm -rf .lake/build && lake build OSTQD_P13 OSTQD_P13.AxiomsCheck && lake env lean audit_lean_kernel.lean && lake env lean OSTQD_P13/AxiomsCheck.lean)\n",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "readme_replacements": [
+    {
+      "path": "README.md",
+      "old": "| **Paper 12.** [Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](quantum-gravity/bfss-evaporation/README.md) | Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/index.html) · [PDF](quantum-gravity/bfss-evaporation/materials/paper/main.pdf) · [Research materials](quantum-gravity/bfss-evaporation/materials/README.md) · [Citation metadata](quantum-gravity/bfss-evaporation/CITATION.cff) |",
+      "new": "| **Paper 12.** [Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](quantum-gravity/bfss-evaporation/README.md) | Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/index.html) · [PDF](quantum-gravity/bfss-evaporation/materials/paper/main.pdf) · [Research materials](quantum-gravity/bfss-evaporation/materials/README.md) · [Citation metadata](quantum-gravity/bfss-evaporation/CITATION.cff) |\n| **Paper 13.** [Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](quantum-gravity/bfss-equivalence-map/README.md) | When do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [PDF](quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf) · [Research materials](quantum-gravity/bfss-equivalence-map/materials/README.md) · [Citation metadata](quantum-gravity/bfss-equivalence-map/CITATION.cff) |"
+    },
+    {
+      "path": "quantum-gravity/README.md",
+      "old": "| **Paper 12.** [Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](bfss-evaporation/README.md) | Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/index.html) · [PDF](bfss-evaporation/materials/paper/main.pdf) · [Research materials](bfss-evaporation/materials/README.md) · [Citation metadata](bfss-evaporation/CITATION.cff) |",
+      "new": "| **Paper 12.** [Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](bfss-evaporation/README.md) | Regulated BFSS sum rules, Pfaffian sign changes, a free Haar equilibrium, an ultraproduct obstruction and limits on thermal tracking. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/index.html) · [PDF](bfss-evaporation/materials/paper/main.pdf) · [Research materials](bfss-evaporation/materials/README.md) · [Citation metadata](bfss-evaporation/CITATION.cff) |\n| **Paper 13.** [Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics](bfss-equivalence-map/README.md) | When do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS. | [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [PDF](bfss-equivalence-map/materials/paper/main.pdf) · [Research materials](bfss-equivalence-map/materials/README.md) · [Citation metadata](bfss-equivalence-map/CITATION.cff) |"
+    },
+    {
+      "path": "site-src/COVERAGE.md",
+      "old": "| §8 and Appendices A–C | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/general.html#audit) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/student.html#audit) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/expert.html#audit) |",
+      "new": "| §8 and Appendices A–C | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/general.html#audit) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/student.html#audit) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-evaporation/expert.html#audit) |\n\n## Paper 13 · BFSS equivalence maps and modular time\n\n[Manuscript](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-equivalence-map.pdf) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html)\n\n| Manuscript topic | General | Student | Expert |\n|---|---|---|---|\n| §1 · Model, continuity and scope | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#question) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#question) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#question) |\n| §2 · T1, P1 and Appendix C · Overlaps and recovery | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#overlap) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#overlap) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#overlap) |\n| §2 · T2 and Appendix C · Clocks and cocycles | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#clock) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#clock) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#clock) |\n| §2 · T3–4, P2 and Appendix C · Clusters and heat | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#escape) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#escape) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#escape) |\n| §3 · T5, P3 · Supersymmetry and equilibrium bounds | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#thermal) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#thermal) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#thermal) |\n| §3 · T6–7 and Appendix C · Covers, variational estimates and moments | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#moments) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#moments) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#moments) |\n| §4 · T8–10, Conjecture 1 and Appendix C · Inclusions, scattering and Yukawa spectra | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#spectra) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#spectra) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#spectra) |\n| §5 · T11–12, P4 and Appendix C · Pfaffian sign and phase | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#sign) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#sign) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#sign) |\n| §6 · T13–14 · Dissolution, tracking and rotating states | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#motion) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#motion) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#motion) |\n| §6 · T15–16 and Appendix C · Matrix spheres and symbols | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#geometry) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#geometry) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#geometry) |\n| Appendix B · T17 · Valley and radial controls | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#valley) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#valley) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#valley) |\n| §7 and Appendices A, C · Evidence, methods and open questions | [General](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/general.html#evidence) | [Student](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/student.html#evidence) | [Expert](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html#evidence) |"
+    }
+  ],
+  "additional_text_files": [
+    {
+      "path": "quantum-gravity/bfss-equivalence-map/README.md",
+      "content": "# Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics\n\nYohtaro Soga · 22 December 2026 · 134 pages\n\n[Manuscript](materials/paper/main.pdf) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)\n\nWhen do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS.\n\n## Where to start\n\n- Theorem 1 compares the statistics of a shared observable with the ability of each observer's modular evolution to preserve the shared algebra. Theorem 4 gives a conditional threshold for the temperature response to energy loss.\n- Theorems 5–10 develop bounds on matrix spread, integral convergence and spectral structure. Theorems 11–12 distinguish real and positive fermion weights at a finite cutoff.\n- Theorems 13–16 separate thermal tracking, rotation and stability. Theorem 17 studies a two-dimensional surrogate. Section 7 lists the open problems, including the construction of the interacting observer algebra.\n\nThe [prior work comparison](materials/PRIOR_ART.md) and [formalization map](materials/lean4/FORMAL_TO_CLAIM_MAP.md) specify which results are inherited and which steps have machine-checked support. See the manuscript's Author Contributions and AI Disclosure for the author's account of AI assistance and responsibility.\n"
+    },
+    {
+      "path": "quantum-gravity/bfss-equivalence-map/CITATION.cff",
+      "content": "cff-version: 1.2.0\nmessage: \"Please cite the manuscript when using these research materials.\"\ntitle: \"Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics\"\nauthors:\n  - family-names: Soga\n    given-names: Yohtaro\ndate-released: 2026-12-22\nurl: \"https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html\"\npreferred-citation:\n  type: unpublished\n  authors:\n    - family-names: Soga\n      given-names: Yohtaro\n  title: \"Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics\"\n  year: 2026\n  url: \"https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-equivalence-map.pdf\"\n"
+    }
+  ],
+  "web_figures": [
+    {
+      "source": "paper/figures/fig1_modular_map_lp_evap.pdf",
+      "id": "ostqd-bfss-equivalence-map-fig1",
+      "title": "Agreement, local evolution and evaporation",
+      "description": "The three singlet comparisons test distinct requirements. Spectral separation controls the local estimate, while a power law sets the turning point in the thermal calculation."
+    },
+    {
+      "source": "paper/figures/fig2_susy_3k3_stieltjes.pdf",
+      "id": "ostqd-bfss-equivalence-map-fig2",
+      "title": "Bounds on spread and thermal integrals",
+      "description": "The panels compare the supersymmetric energy bounds, triangular covers of nine directions, Mehler estimates and scalar moment inequalities."
+    },
+    {
+      "source": "paper/figures/fig3_pfaffian_d6_fredholm.pdf",
+      "id": "ostqd-bfss-equivalence-map-fig3",
+      "title": "When the fermion weight changes sign",
+      "description": "The six-axis example crosses a zero. A separate phase estimate uses odd powers of the frequency operator and distinguishes spectral radius from operator norm."
+    },
+    {
+      "source": "paper/figures/fig4_fuzzys3_connes_radial.pdf",
+      "id": "ostqd-bfss-equivalence-map-fig4",
+      "title": "Rotation, distance and decay",
+      "description": "The fuzzy-sphere diagnostics compare mode stability and spectral distances. The radial decay test belongs to a reduced model."
+    },
+    {
+      "source": "paper/figures/fig5_valley_complex_scaling_bic.pdf",
+      "id": "ostqd-bfss-equivalence-map-fig5",
+      "title": "A two-dimensional valley model",
+      "description": "Complex scaling and several basis sizes test a candidate embedded state. Finite basis tracking leaves the infinite-dimensional spectral question open."
+    }
+  ],
+  "readme": "# Reproducing the BFSS equivalence-map calculations\n\nStart here in a disposable working copy of the materials. Check the published files first. The hash list covers all 53 supplied files, including the public verification record. That record inventories the other 52 files.\n\n```sh\nsha256sum -c SHA256SUMS\n```\n\n## Run the checks\n\nUse Python 3.12.3 and the pinned packages for the closest comparison. The paper build requires TeX Live, BibTeX and Poppler. Lean requires the toolchain and Mathlib versions pinned in [lean4](lean4/).\n\n```sh\npython3 -m venv .venv\n. .venv/bin/activate\npython3 -m pip install -r requirements.txt\npython3 -B -W error scripts/run_p13_verification.py\npython3 -B -W error scripts/generate_p13_figures.py\nbash scripts/build_pdf.sh\n(cd lean4 && lake exe cache get && lake build OSTQD_P13 OSTQD_P13.AxiomsCheck && lake env lean audit_lean_kernel.lean && lake env lean OSTQD_P13/AxiomsCheck.lean)\n```\n\nThe [verification record](VERIFICATION.md) describes the reference environment, accuracy limits and clean builds. Compare the [script results](results/p13_master_verification_manifest.json), [figure hashes](results/p13_figures_manifest.json) and [Lean log](lean4/CLEAN_BUILD_LOG.txt). Floating-point outputs and typeset bytes can depend on the environment.\n\nThe [formalization map](lean4/FORMAL_TO_CLAIM_MAP.md) relates the finite and algebraic statements to the analytic arguments. See [prior work](PRIOR_ART.md) and [the manuscript](paper/main.pdf) for physical assumptions and open questions.\n"
+}
