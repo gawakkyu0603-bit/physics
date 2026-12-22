@@ -1,0 +1,1668 @@
+✔ [7286/7302] Built OSTQD_P13.MasterEquivalence (183s)
+✔ [7288/7302] Built OSTQD_P13.PfaffianLeeYangAndHaar (189s)
+✔ [7290/7302] Built OSTQD_P13.Z2LocalLPAndEvaporation (196s)
+✔ [7292/7302] Built OSTQD_P13.SpectrumMourreGaloisValley (200s)
+✔ [7294/7302] Built OSTQD_P13.NonStar3K3AndStieltjes (205s)
+✔ [7296/7302] Built OSTQD_P13.DynamicEvapRotKMSFuzzyS3 (211s)
+✔ [7298/7302] Built OSTQD_P13 (1.3s)
+ℹ [7301/7302] Built OSTQD_P13.AxiomsCheck (1.6s)
+info: OSTQD_P13/AxiomsCheck.lean:24:0: 'OSTQD_P13.MasterEquivalence.frobSqC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:25:0: 'OSTQD_P13.MasterEquivalence.frobSqRect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:26:0: 'OSTQD_P13.MasterEquivalence.pairCocycle' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:27:0: 'OSTQD_P13.MasterEquivalence.cocycleChain' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:28:0: 'OSTQD_P13.MasterEquivalence.equivalence_map_telescoping_path_independent_reconstruction' depends on axioms: [propext]
+info: OSTQD_P13/AxiomsCheck.lean:29:0: 'OSTQD_P13.MasterEquivalence.frobSqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:30:0: 'OSTQD_P13.MasterEquivalence.seam_a_link_commutant_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:31:0: 'OSTQD_P13.MasterEquivalence.seam_c_nonfaithful_projection_chain_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:32:0: 'OSTQD_P13.MasterEquivalence.petz_infidelity_sharp_dcode_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:33:0: 'OSTQD_P13.MasterEquivalence.nonautonomous_tolman_mean_failure_and_sync_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:34:0: 'OSTQD_P13.MasterEquivalence.susyHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:35:0: 'OSTQD_P13.MasterEquivalence.susy_positivity_nogo_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:36:0: 'OSTQD_P13.MasterEquivalence.bps_kernel_freezes_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:37:0: 'OSTQD_P13.MasterEquivalence.pauli_finite_dim_hs_pythagoras_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:38:0: 'OSTQD_P13.MasterEquivalence.pauli_bounded_weyl_shift_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:39:0: 'OSTQD_P13.MasterEquivalence.radial_dilation_log_energy_exact_weyl_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:40:0: 'OSTQD_P13.MasterEquivalence.relational_crossed_product_invariance_and_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:41:0: 'OSTQD_P13.MasterEquivalence.bfss_way_backreaction_optimal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:42:0: 'OSTQD_P13.MasterEquivalence.fuzzyDirac3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:43:0: 'OSTQD_P13.MasterEquivalence.gaugeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:44:0: 'OSTQD_P13.MasterEquivalence.fuzzy_dirac_gauge_covariance_and_trace_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:45:0: 'OSTQD_P13.MasterEquivalence.fuzzy_dirac_exact_zero_mode_all_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:46:0: 'OSTQD_P13.MasterEquivalence.tripleCocycle' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:47:0: 'OSTQD_P13.MasterEquivalence.nonabelian_twisted_cech_3cocycle_identity' depends on axioms: [propext]
+info: OSTQD_P13/AxiomsCheck.lean:48:0: 'OSTQD_P13.MasterEquivalence.central_cech_coboundary_and_delta_sq_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:49:0: 'OSTQD_P13.MasterEquivalence.chainProd' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:50:0: 'OSTQD_P13.MasterEquivalence.loopHol' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:51:0: 'OSTQD_P13.MasterEquivalence.fanTriProd' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:52:0: 'OSTQD_P13.MasterEquivalence.m_gon_telescoping_factorization_and_4diamond_coherence' depends on axioms: [propext]
+info: OSTQD_P13/AxiomsCheck.lean:53:0: 'OSTQD_P13.MasterEquivalence.ringComm' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:54:0: 'OSTQD_P13.MasterEquivalence.bch_triple_and_tetrahedral_o_eps3_central_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:55:0: 'OSTQD_P13.MasterEquivalence.sw_order3_homological_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:56:0: 'OSTQD_P13.MasterEquivalence.sw_dressed_observable_unitary_commutator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:57:0: 'OSTQD_P13.MasterEquivalence.araki_dyson_series_convergence_and_stability_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:58:0: 'OSTQD_P13.MasterEquivalence.modFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:59:0: 'OSTQD_P13.MasterEquivalence.arakiCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:60:0: 'OSTQD_P13.MasterEquivalence.arakiRevCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:61:0: 'OSTQD_P13.MasterEquivalence.arakiCocycleInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:62:0: 'OSTQD_P13.MasterEquivalence.araki_connes_cocycle_exact_identities_and_ode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:63:0: 'OSTQD_P13.MasterEquivalence.araki_reversed_cocycle_and_right_ode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:64:0: 'OSTQD_P13.MasterEquivalence.tripleOm' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:65:0: 'OSTQD_P13.MasterEquivalence.quadDeltaAb' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:66:0: 'OSTQD_P13.MasterEquivalence.interacting_multidiamond_cocycle_center_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:67:0: 'OSTQD_P13.MasterEquivalence.sharpThreeDiamondPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:68:0: 'OSTQD_P13.MasterEquivalence.sharpFourDiamondPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:69:0: 'OSTQD_P13.MasterEquivalence.affiliated_duhamel_sot_interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:70:0: 'OSTQD_P13.MasterEquivalence.isometry_three_diamond_sot_telescoping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:71:0: 'OSTQD_P13.MasterEquivalence.three_and_four_diamond_sot_telescoping_sharp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:72:0: 'OSTQD_P13.MasterEquivalence.eth_frobenius_kl_error_from_diag_offdiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:73:0: 'OSTQD_P13.MasterEquivalence.pr_micro_gram_posdef_iff_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:74:0: 'OSTQD_P13.MasterEquivalence.tolmanCyclicHolonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:75:0: 'OSTQD_P13.MasterEquivalence.tolman_three_clock_holonomy_nonneg_and_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:76:0: 'OSTQD_P13.MasterEquivalence.dynamic_tolman_cumulative_holonomy_nonneg_and_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:77:0: 'OSTQD_P13.MasterEquivalence.finite_time_dynamic_holonomy_sign_indefinite_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:78:0: 'OSTQD_P13.MasterEquivalence.evapGroupoidCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:79:0: 'OSTQD_P13.MasterEquivalence.evapAutomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:80:0: 'OSTQD_P13.MasterEquivalence.nonautonomous_groupoid_cocycle_and_cech_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:81:0: 'OSTQD_P13.MasterEquivalence.adiabatic_mismatch_ibp_and_quadratic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:82:0: 'OSTQD_P13.MasterEquivalence.magnusCommCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:83:0: 'OSTQD_P13.MasterEquivalence.magnus_generalized_equivalence_principle_ibp_and_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:84:0: 'OSTQD_P13.MasterEquivalence.nonautonomous_proper_time_duhamel_sot_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:85:0: 'OSTQD_P13.MasterEquivalence.kato_spectral_integral_half_and_l2_nplus_gronwall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:86:0: 'OSTQD_P13.MasterEquivalence.innerAut' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:87:0: 'OSTQD_P13.MasterEquivalence.connes_cocycle_flow_shift_and_typeIII_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:88:0: 'OSTQD_P13.MasterEquivalence.buresNegLogFidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:89:0: 'OSTQD_P13.MasterEquivalence.buresFidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:90:0: 'OSTQD_P13.MasterEquivalence.bures_fidelity_quadratic_lower_bound_and_overlap_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:91:0: 'OSTQD_P13.MasterEquivalence.hetero_single_factor_exponential_orthogonality_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:92:0: 'OSTQD_P13.MasterEquivalence.wittenClockDil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:93:0: 'OSTQD_P13.MasterEquivalence.wittenClockTrans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:94:0: 'OSTQD_P13.MasterEquivalence.witten_typeIIinf_clock_dilation_translation_weyl_commutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:95:0: 'OSTQD_P13.MasterEquivalence.k_step_dissipation_cauchy_schwarz_optimal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:96:0: 'OSTQD_P13.MasterEquivalence.imsy10DBKMIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:97:0: 'OSTQD_P13.MasterEquivalence.imsy10D_bkm_thermodynamic_length_exact_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:98:0: 'OSTQD_P13.MasterEquivalence.single_jump_vs_optimal_k_step_bkm_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:99:0: 'OSTQD_P13.MasterEquivalence.kato_davis_kahan_gap_radius_and_breakdown' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:100:0: 'OSTQD_P13.MasterEquivalence.heavytail_fourier_sqrt_blowup_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:101:0: 'OSTQD_P13.MasterEquivalence.static_ratio_evap_holonomy_nonzero_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:102:0: 'OSTQD_P13.MasterEquivalence.haag_bulk_n4_vs_local_linear_probe_o1_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:103:0: 'OSTQD_P13.MasterEquivalence.su2_singlet_compressed_local_algebra_noncomm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:104:0: 'OSTQD_P13.MasterEquivalence.m2_diagonal_non_takesaki_modular_exit_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:105:0: 'OSTQD_P13.MasterEquivalence.flat_transition_three_and_four_diamond_sot_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:106:0: 'OSTQD_P13.MasterEquivalence.two_observer_born_discrepancy_vs_same_state_flow_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:107:0: 'OSTQD_P13.MasterEquivalence.two_by_two_unitary_min_trace_dist_ge_eig_gap_and_product_flow_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:108:0: 'OSTQD_P13.MasterEquivalence.two_by_two_general_eigenbasis_unitary_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:109:0: 'OSTQD_P13.MasterEquivalence.petz_orthogonal_diagonal_nonuniversal_lower_bound_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:110:0: 'OSTQD_P13.MasterEquivalence.two_by_two_minimizing_unitary_torus_and_unique_conjugated_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:113:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.ymComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:114:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.ymFrobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:115:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.ymInnerRe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:116:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.z2Involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:117:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.daviesSpohnRateOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:118:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.spohnEntropyProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:119:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.so9QuadrupoleMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:120:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.susyNilpotentHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:121:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.z2_graded_ym_cubic_vanishing_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:122:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.general_two_cluster_lp_sharp_minus_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:123:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.single_probe_lp_1d_exact_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:124:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.radon_nikodym_exit_threshold_single_vs_equal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:125:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.ym_nongaussian_completion_of_squares_and_young_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:126:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.ym_potential_nonneg_and_unitary_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:127:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.bare_ym_banach_constants_and_bipartite_linear_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:128:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.rotated_quartic_lp_quadratic_form_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:129:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.trotter_heat_kernel_contraction_preservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:130:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.hs_integral_convergence_two_gamma_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:131:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.yukawa_fermion_effective_potential_lipschitz_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:132:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.holley_stroock_nongaussian_mlsi_perturbation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:133:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_symplectic_dlnbeta_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:134:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_chempot_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:135:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_powerlaw_neg_compressibility_iff_p_lt_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:136:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_three_way_evaporation_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:137:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_grand_canonical_thermo_and_d0_chempot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:138:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_two_channel_beta_inversion_and_critical_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:139:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.fixed_n_blind_to_d0_heating_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:140:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.homogeneous_powerlaw_hessian_det_and_ruppeiner_flatness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:141:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_neg_compressibility_superadditivity_and_fission_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:142:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.extensive_ideal_gas_flat_additive_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:143:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.kms_detailed_balance_implies_gibbs_stationarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:144:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.spohn_entropy_production_nonneg_and_gibbs_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:145:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.non_kms_detailed_balance_neg_sigma_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:146:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.singlet_quadrupole_wigner_eckart_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:147:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.quadrupole_normalization_conversion_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:148:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.thermal_gaussian_zero_cumulant_not_free_eth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:149:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.unprojected_so9_eth_spread_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:150:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_gram_weyl_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:151:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_capacity_threshold_quarter_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:152:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_page_capacity_violation_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:153:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.cartan_valley_quadrupole_nondomination_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:154:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.haag_bulk_extensive_modular_orthogonality_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:155:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.susy_qm_nilpotent_supercharge_positivity_and_bps_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:156:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.susy_isospectral_fermion_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:157:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.su5_interleaved_eigenvalues_opnorm_counterexample_and_interval_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:158:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.single_probe_noncollinear_all_n_sharp_nine_halves_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:159:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.lp_max_support_q_limit_optimality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:160:0: 'OSTQD_P13.Z2LocalLPAndEvaporation.three_state_cyclic_non_db_stationary_spohn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:163:0: 'OSTQD_P13.NonStar3K3AndStieltjes.ag23LinePoint' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:164:0: 'OSTQD_P13.NonStar3K3AndStieltjes.ag23PointIdx' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:165:0: 'OSTQD_P13.NonStar3K3AndStieltjes.ag23ParallelClassEdge' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:166:0: 'OSTQD_P13.NonStar3K3AndStieltjes.k9NearFactorEdge' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:167:0: 'OSTQD_P13.NonStar3K3AndStieltjes.ag23CherryEdge' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:168:0: 'OSTQD_P13.NonStar3K3AndStieltjes.hybridK9ForestEdge' depends on axioms: [propext, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:169:0: 'OSTQD_P13.NonStar3K3AndStieltjes.spectralMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:170:0: 'OSTQD_P13.NonStar3K3AndStieltjes.spectralVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:171:0: 'OSTQD_P13.NonStar3K3AndStieltjes.holleyStroockVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:172:0: 'OSTQD_P13.NonStar3K3AndStieltjes.rational_hermite_stieltjes_nonneg_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:173:0: 'OSTQD_P13.NonStar3K3AndStieltjes.gauss_stieltjes_two_point_four_moment_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:174:0: 'OSTQD_P13.NonStar3K3AndStieltjes.star_forest_ln_r2_vertex_cover_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:175:0: 'OSTQD_P13.NonStar3K3AndStieltjes.three_k3_ln_r2_beats_sphere_all_n_ge_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:176:0: 'OSTQD_P13.NonStar3K3AndStieltjes.austing_wheater_d3_all_n4_partitions_converge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:177:0: 'OSTQD_P13.NonStar3K3AndStieltjes.ag23_four_parallel_classes_k9_exact_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:178:0: 'OSTQD_P13.NonStar3K3AndStieltjes.k9_near_one_factorization_cardinality_bijection_and_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:179:0: 'OSTQD_P13.NonStar3K3AndStieltjes.kirkman_ag23_twelve_three_cherry_forests_twofold_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:180:0: 'OSTQD_P13.NonStar3K3AndStieltjes.hybrid_k9_36_forests_exact_fivefold_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:181:0: 'OSTQD_P13.NonStar3K3AndStieltjes.yukawa_fermion_kostant_casimir_n_uniform_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:182:0: 'OSTQD_P13.NonStar3K3AndStieltjes.real_gram_kills_antisymmetric_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:183:0: 'OSTQD_P13.NonStar3K3AndStieltjes.susy_cauchy_schwarz_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:184:0: 'OSTQD_P13.NonStar3K3AndStieltjes.thermal_16f_susy_cs_energy_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:185:0: 'OSTQD_P13.NonStar3K3AndStieltjes.thermal_susy_cs_heisenberg_kostant_bps_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:186:0: 'OSTQD_P13.NonStar3K3AndStieltjes.susy_klmn_subcritical_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:187:0: 'OSTQD_P13.NonStar3K3AndStieltjes.susy_klmn_critical_infimum_bound_eq_one_and_supercritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:188:0: 'OSTQD_P13.NonStar3K3AndStieltjes.choquet_convex_mixture_variance_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:189:0: 'OSTQD_P13.NonStar3K3AndStieltjes.falk_bruch_sharp_sinh_cosh_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:190:0: 'OSTQD_P13.NonStar3K3AndStieltjes.quantum_classical_susceptibility_sandwich_bfss_corrected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:191:0: 'OSTQD_P13.NonStar3K3AndStieltjes.kbrane_exact_reduced_mass_symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:192:0: 'OSTQD_P13.NonStar3K3AndStieltjes.low_t_gapped_state_exponential_beats_imsy_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:193:0: 'OSTQD_P13.NonStar3K3AndStieltjes.frullani_bochner_p1_weight_pos_antitone_and_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:194:0: 'OSTQD_P13.NonStar3K3AndStieltjes.fenchel_bochner_dual_lower_bound_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:195:0: 'OSTQD_P13.NonStar3K3AndStieltjes.young_holder_power_domination_exact_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:196:0: 'OSTQD_P13.NonStar3K3AndStieltjes.mehta_selberg_gamma1_superfactorial_and_finite_n_slope_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:197:0: 'OSTQD_P13.NonStar3K3AndStieltjes.mehta_selberg_free_energy_optimal_coupling_stationary_and_global_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:198:0: 'OSTQD_P13.NonStar3K3AndStieltjes.yukawa_ym_fourth_order_spectral_variance_identity_and_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:199:0: 'OSTQD_P13.NonStar3K3AndStieltjes.holley_stroock_brascamp_lieb_duhamel_susceptibility_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:200:0: 'OSTQD_P13.NonStar3K3AndStieltjes.two_slice_mehler_diagonal_factorization_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:201:0: 'OSTQD_P13.NonStar3K3AndStieltjes.kms_cauchy_schwarz_trace_ratio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:202:0: 'OSTQD_P13.NonStar3K3AndStieltjes.quantum_boson_entropy_strictly_below_classical_and_commuting_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:203:0: 'OSTQD_P13.NonStar3K3AndStieltjes.bochner_all_p_convex_minorization_and_log_consequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:204:0: 'OSTQD_P13.NonStar3K3AndStieltjes.austing_wheater_d3_all_n_ge_4_discrete_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:205:0: 'OSTQD_P13.NonStar3K3AndStieltjes.bps_virial_free_susy_cs_forces_k_eq_v_and_512_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:206:0: 'OSTQD_P13.NonStar3K3AndStieltjes.regulated_omega_virial_susy_cs_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:207:0: 'OSTQD_P13.NonStar3K3AndStieltjes.regulated_omega_virial_tighter_half_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:208:0: 'OSTQD_P13.NonStar3K3AndStieltjes.regulated_virial_two_thirds_ratio_nonzero_uy_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:209:0: 'OSTQD_P13.NonStar3K3AndStieltjes.static_holonomy_scalar_sdp_inf_zero_unattained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:210:0: 'OSTQD_P13.NonStar3K3AndStieltjes.obs2_positive_energy_fermion_bound_and_quantile_schur_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:211:0: 'OSTQD_P13.NonStar3K3AndStieltjes.bps_virial_free_sharpened_radius_floor_and_chebyshev_tail_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:214:0: 'OSTQD_P13.SpectrumMourreGaloisValley.lorentzOuterHardy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:215:0: 'OSTQD_P13.SpectrumMourreGaloisValley.lorentzOuterImpulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:216:0: 'OSTQD_P13.SpectrumMourreGaloisValley.mulIMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:217:0: 'OSTQD_P13.SpectrumMourreGaloisValley.hsmiDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:218:0: 'OSTQD_P13.SpectrumMourreGaloisValley.hsmiTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:219:0: 'OSTQD_P13.SpectrumMourreGaloisValley.cubicClusterEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:220:0: 'OSTQD_P13.SpectrumMourreGaloisValley.ymHypoellipticCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:221:0: 'OSTQD_P13.SpectrumMourreGaloisValley.bfssYukawaDomConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:222:0: 'OSTQD_P13.SpectrumMourreGaloisValley.hardyRadialDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:223:0: 'OSTQD_P13.SpectrumMourreGaloisValley.su2AdjFermionGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:224:0: 'OSTQD_P13.SpectrumMourreGaloisValley.d2N2YukawaCasimirOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:225:0: 'OSTQD_P13.SpectrumMourreGaloisValley.anisotropic_scaling_virial_pi_over_3_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:226:0: 'OSTQD_P13.SpectrumMourreGaloisValley.carleman_window_pinch_zero_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:227:0: 'OSTQD_P13.SpectrumMourreGaloisValley.valley_antiunitary_tr_commutation_codim1_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:228:0: 'OSTQD_P13.SpectrumMourreGaloisValley.valley_first_order_current_conservation_algebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:229:0: 'OSTQD_P13.SpectrumMourreGaloisValley.krein_szego_linear_and_gaussian_uv_diverge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:230:0: 'OSTQD_P13.SpectrumMourreGaloisValley.polynomial_uv_krein_szego_integrableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:231:0: 'OSTQD_P13.SpectrumMourreGaloisValley.subexponential_uv_krein_szego_integrableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:232:0: 'OSTQD_P13.SpectrumMourreGaloisValley.wiener_hopf_lorentzian_outer_and_szego_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:233:0: 'OSTQD_P13.SpectrumMourreGaloisValley.finite_dim_no_strict_standard_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:234:0: 'OSTQD_P13.SpectrumMourreGaloisValley.unilateral_shift_strict_hsmi_and_trivial_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:235:0: 'OSTQD_P13.SpectrumMourreGaloisValley.periodic_flow_blocks_strict_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:236:0: 'OSTQD_P13.SpectrumMourreGaloisValley.araki_symplectic_modular_eigenvalue_and_kms_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:237:0: 'OSTQD_P13.SpectrumMourreGaloisValley.borchers_wiesbrock_minus_hsmi_unitary_and_lie_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:238:0: 'OSTQD_P13.SpectrumMourreGaloisValley.gram_metric_weyl_perturbation_szego_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:239:0: 'OSTQD_P13.SpectrumMourreGaloisValley.kato_subspace_gap_szego_stability_hilbert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:240:0: 'OSTQD_P13.SpectrumMourreGaloisValley.araki_connes_cocycle_hsmi_deformation_and_chain_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:241:0: 'OSTQD_P13.SpectrumMourreGaloisValley.graf_n3_pair_competition_compact_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:242:0: 'OSTQD_P13.SpectrumMourreGaloisValley.graf_lse_hessian_psd_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:243:0: 'OSTQD_P13.SpectrumMourreGaloisValley.graf_exact_compact_mollified_max_zero_leakage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:244:0: 'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_merge_split_exact_perfect_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:245:0: 'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_n_uniform_intercluster_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:246:0: 'OSTQD_P13.SpectrumMourreGaloisValley.quadratic_graf_collision_swap_transfer_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:247:0: 'OSTQD_P13.SpectrumMourreGaloisValley.bfss16f_tail_virial_defect_and_mourre_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:248:0: 'OSTQD_P13.SpectrumMourreGaloisValley.banach_klmn_unbounded_norm_resolvent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:249:0: 'OSTQD_P13.SpectrumMourreGaloisValley.nelson_twosided_imaginary_resolvent_banach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:250:0: 'OSTQD_P13.SpectrumMourreGaloisValley.nelson_gronwall_twosided_energy_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:251:0: 'OSTQD_P13.SpectrumMourreGaloisValley.complete_graph_traceless_l1_l2_sharp_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:252:0: 'OSTQD_P13.SpectrumMourreGaloisValley.ym_hypoelliptic_square_domination_coeff_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:253:0: 'OSTQD_P13.SpectrumMourreGaloisValley.bfss_yukawa_hbos_domination_lambda_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:254:0: 'OSTQD_P13.SpectrumMourreGaloisValley.hardy_radial_commutator_negative_defect_n_ge_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:255:0: 'OSTQD_P13.SpectrumMourreGaloisValley.quartic_amgm_polynomial_nonneg_and_hypoelliptic_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:256:0: 'OSTQD_P13.SpectrumMourreGaloisValley.bfss_quadrupole_o_inv_n2_operator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:257:0: 'OSTQD_P13.SpectrumMourreGaloisValley.faris_lavine_exact_commutator_shift_no_lambda' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:258:0: 'OSTQD_P13.SpectrumMourreGaloisValley.faris_lavine_sharp_nelson_rate_and_optimal_omega' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:259:0: 'OSTQD_P13.SpectrumMourreGaloisValley.weyl_limit_point_vs_limit_circle_degree_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:260:0: 'OSTQD_P13.SpectrumMourreGaloisValley.d9_all_n_yukawa_clifford_zero_kernel_and_jordan_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:261:0: 'OSTQD_P13.SpectrumMourreGaloisValley.d2_yukawa_kernel_casimir_strict_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:262:0: 'OSTQD_P13.SpectrumMourreGaloisValley.so9_psun_moduli_one_jet_dimension_pos_all_n_ge_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:263:0: 'OSTQD_P13.SpectrumMourreGaloisValley.two_jet_positive_singular_value_cert_and_perturbation_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:264:0: 'OSTQD_P13.SpectrumMourreGaloisValley.clifford_s8c_boost_projector_and_fock_kronecker_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:265:0: 'OSTQD_P13.SpectrumMourreGaloisValley.su2_irrep_all_n_yukawa_nonzero_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:266:0: 'OSTQD_P13.SpectrumMourreGaloisValley.galois_wd8d_mackey_fock_and_bdi_vs_class_d_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:267:0: 'OSTQD_P13.SpectrumMourreGaloisValley.su2_adjoint_operator_capacity_sharp_3_over_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:268:0: 'OSTQD_P13.SpectrumMourreGaloisValley.adjoint_capacity_hermitian_psd_and_su2_sharp_64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:269:0: 'OSTQD_P13.SpectrumMourreGaloisValley.galois_charpoly_square_vs_even_degree_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:270:0: 'OSTQD_P13.SpectrumMourreGaloisValley.n3_adjoint_capacity_exact_formula_and_r_inv_half_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:271:0: 'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_per_branch_shift_strong_constant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:272:0: 'OSTQD_P13.SpectrumMourreGaloisValley.galois_wd_m_closure_from_primitivity_transposition_and_nonconst_sign_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:273:0: 'OSTQD_P13.SpectrumMourreGaloisValley.n3_adjoint_capacity_exact_asymptotic_ratio_to_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:274:0: 'OSTQD_P13.SpectrumMourreGaloisValley.geometric_galois_wd_m_normal_subgroup_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:275:0: 'OSTQD_P13.SpectrumMourreGaloisValley.su3_rank8_rotating_normal_fixed_antiunitary_commutation_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:276:0: 'OSTQD_P13.SpectrumMourreGaloisValley.real_hermitian_simple_spectrum_ordered_branch_trivial_permutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:277:0: 'OSTQD_P13.SpectrumMourreGaloisValley.n2_yukawa_cubic_galois_structure_and_local_ball_holonomy_const_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:280:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.realComplexBlockMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:281:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.realSymBlockMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:282:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.matsubaraStaticBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:283:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffianFreeEnergy9D' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:284:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.supertrace16F' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:285:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.supertraceBos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:286:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.supertrace8F' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:287:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:288:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:289:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV''' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:290:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.gwwHaarUngapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:291:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.gwwHaarGapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:292:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.d5_quaternionic_kramers_vs_d6_real_structure_algebraic' depends on axioms: [propext,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:293:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_anti_reality_even_trace_imag_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:294:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.odd_lattice_leeyang_envelope_strictly_improves_one_minus_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:295:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.curved_s3_16f_supertrace_m0_to_m6_vanish_and_m8_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:296:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.complex_structure_real_block_det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:297:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.octonionic_d6_symmetric_reduction_real_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:298:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.reflection_conjugation_real_pfaffian_and_multilinear_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:299:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.commuting_cartan_matsubara_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:300:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.leeyang_zero_gap_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:301:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_static_block_exact_det_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:302:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_phase_reweighting_cosine_variance_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:303:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.fredholm_schatten_s9_phase_envelope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:304:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_four_tier_highT_and_largeN_8_over_27_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:305:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_beta_weighted_9d_vs_s3_crossing_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:306:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_phase_penalty_lower_bound_and_low_dim_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:307:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.sw_susy_16f_supertrace_cancellation_and_neg_ctrl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:308:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_markov_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:309:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:310:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV'_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:311:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_second_deriv_uniform_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:312:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_convex_on_Ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:313:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_global_min_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:314:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_ge_half_pi_on_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:315:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_helly_triple_analytic_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:316:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.polyakov_16f_even_harmonic_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:317:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.gww_haar_entropy_c2_transition_and_hagedorn_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:318:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.bosonic_0f_confining_global_minimum_and_hagedorn_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:319:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.su2_d6_mcut1_exact_pfaffian_ratio_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:320:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.leeyang_r09_spectrum_dependent_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:321:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_cutoff_worst_case_radius_theta_n_minus_two_ninths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:322:0: 'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_sharpened_w20_13_upper_constant_and_odd_block_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:325:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.matComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:326:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.frobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:327:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.matCommC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:328:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.ymFrobSqC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:329:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.harmMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:330:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.logMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:331:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.arithMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:332:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.mu16FDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:333:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfssBosonGreybody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:334:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfssFermionGreybody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:335:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.oddDoubleFact' does not depend on any axioms
+info: OSTQD_P13/AxiomsCheck.lean:336:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezinSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:337:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.spin4Spinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:338:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.diracGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:339:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.diracGamma5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:340:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.universal_ym_hyperbolic_squeezing_negative_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:341:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.separated_cluster_transverse_positive_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:342:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.anisotropic_ellipsoid_dual_squeezing_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:343:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.logMean_strict_between_harmMean_and_arithMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:344:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.dynamic_mlsi_sqrt_gronwall_tracking_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:345:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.dynamic_mlsi_constant_rate_ceiling_and_talagrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:346:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.type_ii_bfss_dissolution_threshold_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:347:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.herbst_exponential_and_subgaussian_blowup_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:348:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.herbst_partial_integral_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:349:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rockner_wang_weak_poincare_algebraic_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:350:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfss_rotating_kms_bosonic_superradiance_and_pole_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:351:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfss_rotating_kms_fermionic_pauli_positivity_and_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:352:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rotating_kms_broken_and_nonrotating_contrasts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:353:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.kabat_taylor_superexponential_multipole_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:354:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.kubo_zero_frequency_transport_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:355:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_casimir_hilbert_dim_and_bfg_tachyon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:356:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_quad_over_lin_corner_supremum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:357:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s2_connes_spectral_distance_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:358:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_symbol_c_infinity_smoothness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:359:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.spin4_fuzzy_s3_coherent_state_exact_symbol_and_overlap_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:360:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.single_irrep_antipodal_blindness_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:361:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.metric_pullback_isometry_and_collar_untwisting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:362:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.inductive_exhaustion_global_bijection_and_homeomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:363:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_radial_foliation_global_cinf_diffeomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:364:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_rank2_zero_symbol_nonzero_square_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:365:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.two_term_pair_dissolution_root_n_one_fifth_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:366:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rotating_kms_endpoint_zero_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:367:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_berezin_all_n_nonuniqueness_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:368:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.two_bit_trajectory_mlsi_vs_slow_transport_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:369:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_real_part_star_product_exact_half_over_n_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:370:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_static_equal_radius_lambda_min_minus_4n_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:371:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_so5_branching_and_all_n_16f_yukawa_nullity_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:372:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_anisotropic_static_bfg_floor_and_two_bit_fast_trajectory_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OSTQD_P13/AxiomsCheck.lean:373:0: 'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_four_plane_rotating_stability_and_same_plane_necessary_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (7302 jobs).
+MODULE OSTQD_P13.MasterEquivalence: all_consts=261 public_decls=87 (theorems=56, defs_types=31)
+MODULE OSTQD_P13.Z2LocalLPAndEvaporation: all_consts=236 public_decls=48 (theorems=40, defs_types=8)
+MODULE OSTQD_P13.NonStar3K3AndStieltjes: all_consts=259 public_decls=49 (theorems=40, defs_types=9)
+MODULE OSTQD_P13.SpectrumMourreGaloisValley: all_consts=415 public_decls=64 (theorems=53, defs_types=11)
+MODULE OSTQD_P13.PfaffianLeeYangAndHaar: all_consts=143 public_decls=43 (theorems=31, defs_types=12)
+MODULE OSTQD_P13.DynamicEvapRotKMSFuzzyS3: all_consts=247 public_decls=49 (theorems=34, defs_types=15)
+AXIOMS_UNION [propext, Classical.choice, Quot.sound]
+SUMMARY total_all_consts=1561 total_public_decls=340 (theorems=254, defs_types=86) nonstandard_axiom_hits=0
+BIJECTION kernel_pub=340 axioms_check=340 missing_in_AC=0 extra_in_AC=0 dup_in_AC=false dup_short_names=0
+'OSTQD_P13.MasterEquivalence.frobSqC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.frobSqRect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.pairCocycle' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.cocycleChain' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.equivalence_map_telescoping_path_independent_reconstruction' depends on axioms: [propext]
+'OSTQD_P13.MasterEquivalence.frobSqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.seam_a_link_commutant_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.seam_c_nonfaithful_projection_chain_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.petz_infidelity_sharp_dcode_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.nonautonomous_tolman_mean_failure_and_sync_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.susyHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.susy_positivity_nogo_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.bps_kernel_freezes_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.pauli_finite_dim_hs_pythagoras_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.pauli_bounded_weyl_shift_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.radial_dilation_log_energy_exact_weyl_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.relational_crossed_product_invariance_and_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.bfss_way_backreaction_optimal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.fuzzyDirac3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.gaugeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.fuzzy_dirac_gauge_covariance_and_trace_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.fuzzy_dirac_exact_zero_mode_all_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.tripleCocycle' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.nonabelian_twisted_cech_3cocycle_identity' depends on axioms: [propext]
+'OSTQD_P13.MasterEquivalence.central_cech_coboundary_and_delta_sq_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.chainProd' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.loopHol' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.fanTriProd' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.m_gon_telescoping_factorization_and_4diamond_coherence' depends on axioms: [propext]
+'OSTQD_P13.MasterEquivalence.ringComm' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.bch_triple_and_tetrahedral_o_eps3_central_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.sw_order3_homological_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.sw_dressed_observable_unitary_commutator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.araki_dyson_series_convergence_and_stability_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.modFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.arakiCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.arakiRevCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.arakiCocycleInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.araki_connes_cocycle_exact_identities_and_ode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.araki_reversed_cocycle_and_right_ode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.tripleOm' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.quadDeltaAb' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.interacting_multidiamond_cocycle_center_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.sharpThreeDiamondPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.sharpFourDiamondPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.affiliated_duhamel_sot_interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.isometry_three_diamond_sot_telescoping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.three_and_four_diamond_sot_telescoping_sharp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.eth_frobenius_kl_error_from_diag_offdiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.pr_micro_gram_posdef_iff_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.tolmanCyclicHolonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.tolman_three_clock_holonomy_nonneg_and_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.dynamic_tolman_cumulative_holonomy_nonneg_and_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.finite_time_dynamic_holonomy_sign_indefinite_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.evapGroupoidCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.evapAutomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.nonautonomous_groupoid_cocycle_and_cech_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.adiabatic_mismatch_ibp_and_quadratic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.magnusCommCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.magnus_generalized_equivalence_principle_ibp_and_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.nonautonomous_proper_time_duhamel_sot_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.kato_spectral_integral_half_and_l2_nplus_gronwall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.innerAut' does not depend on any axioms
+'OSTQD_P13.MasterEquivalence.connes_cocycle_flow_shift_and_typeIII_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.buresNegLogFidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.buresFidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.bures_fidelity_quadratic_lower_bound_and_overlap_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.hetero_single_factor_exponential_orthogonality_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.wittenClockDil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.wittenClockTrans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.witten_typeIIinf_clock_dilation_translation_weyl_commutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.k_step_dissipation_cauchy_schwarz_optimal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.imsy10DBKMIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.MasterEquivalence.imsy10D_bkm_thermodynamic_length_exact_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.single_jump_vs_optimal_k_step_bkm_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.kato_davis_kahan_gap_radius_and_breakdown' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.heavytail_fourier_sqrt_blowup_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.static_ratio_evap_holonomy_nonzero_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.haag_bulk_n4_vs_local_linear_probe_o1_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.su2_singlet_compressed_local_algebra_noncomm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.m2_diagonal_non_takesaki_modular_exit_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.flat_transition_three_and_four_diamond_sot_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.two_observer_born_discrepancy_vs_same_state_flow_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.two_by_two_unitary_min_trace_dist_ge_eig_gap_and_product_flow_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.two_by_two_general_eigenbasis_unitary_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.petz_orthogonal_diagonal_nonuniversal_lower_bound_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.MasterEquivalence.two_by_two_minimizing_unitary_torus_and_unique_conjugated_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.ymComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.ymFrobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.ymInnerRe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.z2Involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.daviesSpohnRateOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.spohnEntropyProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.so9QuadrupoleMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.susyNilpotentHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.z2_graded_ym_cubic_vanishing_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.general_two_cluster_lp_sharp_minus_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.single_probe_lp_1d_exact_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.radon_nikodym_exit_threshold_single_vs_equal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.ym_nongaussian_completion_of_squares_and_young_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.ym_potential_nonneg_and_unitary_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.bare_ym_banach_constants_and_bipartite_linear_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.rotated_quartic_lp_quadratic_form_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.trotter_heat_kernel_contraction_preservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.hs_integral_convergence_two_gamma_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.yukawa_fermion_effective_potential_lipschitz_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.holley_stroock_nongaussian_mlsi_perturbation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_symplectic_dlnbeta_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_chempot_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_powerlaw_neg_compressibility_iff_p_lt_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.bare_bfss_three_way_evaporation_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_grand_canonical_thermo_and_d0_chempot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_two_channel_beta_inversion_and_critical_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.fixed_n_blind_to_d0_heating_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.homogeneous_powerlaw_hessian_det_and_ruppeiner_flatness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.imsy10d_neg_compressibility_superadditivity_and_fission_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.extensive_ideal_gas_flat_additive_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.kms_detailed_balance_implies_gibbs_stationarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.spohn_entropy_production_nonneg_and_gibbs_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.non_kms_detailed_balance_neg_sigma_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.singlet_quadrupole_wigner_eckart_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.quadrupole_normalization_conversion_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.thermal_gaussian_zero_cumulant_not_free_eth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.unprojected_so9_eth_spread_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_gram_weyl_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_capacity_threshold_quarter_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.free_eth_page_capacity_violation_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.cartan_valley_quadrupole_nondomination_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.haag_bulk_extensive_modular_orthogonality_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.susy_qm_nilpotent_supercharge_positivity_and_bps_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.susy_isospectral_fermion_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.su5_interleaved_eigenvalues_opnorm_counterexample_and_interval_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.single_probe_noncollinear_all_n_sharp_nine_halves_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.lp_max_support_q_limit_optimality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.Z2LocalLPAndEvaporation.three_state_cyclic_non_db_stationary_spohn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.ag23LinePoint' does not depend on any axioms
+'OSTQD_P13.NonStar3K3AndStieltjes.ag23PointIdx' depends on axioms: [propext, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.ag23ParallelClassEdge' depends on axioms: [propext, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.k9NearFactorEdge' depends on axioms: [propext, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.ag23CherryEdge' depends on axioms: [propext, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.hybridK9ForestEdge' depends on axioms: [propext, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.spectralMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.spectralVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.holleyStroockVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.rational_hermite_stieltjes_nonneg_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.gauss_stieltjes_two_point_four_moment_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.star_forest_ln_r2_vertex_cover_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.three_k3_ln_r2_beats_sphere_all_n_ge_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.austing_wheater_d3_all_n4_partitions_converge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.ag23_four_parallel_classes_k9_exact_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.k9_near_one_factorization_cardinality_bijection_and_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.kirkman_ag23_twelve_three_cherry_forests_twofold_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.hybrid_k9_36_forests_exact_fivefold_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.yukawa_fermion_kostant_casimir_n_uniform_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.real_gram_kills_antisymmetric_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.susy_cauchy_schwarz_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.thermal_16f_susy_cs_energy_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.thermal_susy_cs_heisenberg_kostant_bps_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.susy_klmn_subcritical_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.susy_klmn_critical_infimum_bound_eq_one_and_supercritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.choquet_convex_mixture_variance_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.falk_bruch_sharp_sinh_cosh_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.quantum_classical_susceptibility_sandwich_bfss_corrected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.kbrane_exact_reduced_mass_symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.low_t_gapped_state_exponential_beats_imsy_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.frullani_bochner_p1_weight_pos_antitone_and_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.fenchel_bochner_dual_lower_bound_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.young_holder_power_domination_exact_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.mehta_selberg_gamma1_superfactorial_and_finite_n_slope_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.mehta_selberg_free_energy_optimal_coupling_stationary_and_global_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.yukawa_ym_fourth_order_spectral_variance_identity_and_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.holley_stroock_brascamp_lieb_duhamel_susceptibility_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.two_slice_mehler_diagonal_factorization_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.kms_cauchy_schwarz_trace_ratio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.quantum_boson_entropy_strictly_below_classical_and_commuting_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.bochner_all_p_convex_minorization_and_log_consequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.austing_wheater_d3_all_n_ge_4_discrete_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.bps_virial_free_susy_cs_forces_k_eq_v_and_512_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.regulated_omega_virial_susy_cs_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.regulated_omega_virial_tighter_half_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.regulated_virial_two_thirds_ratio_nonzero_uy_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.static_holonomy_scalar_sdp_inf_zero_unattained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.obs2_positive_energy_fermion_bound_and_quantile_schur_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.NonStar3K3AndStieltjes.bps_virial_free_sharpened_radius_floor_and_chebyshev_tail_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.lorentzOuterHardy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.lorentzOuterImpulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.mulIMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.hsmiDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.hsmiTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.cubicClusterEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.ymHypoellipticCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.bfssYukawaDomConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.hardyRadialDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.su2AdjFermionGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.d2N2YukawaCasimirOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.anisotropic_scaling_virial_pi_over_3_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.carleman_window_pinch_zero_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.valley_antiunitary_tr_commutation_codim1_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.valley_first_order_current_conservation_algebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.krein_szego_linear_and_gaussian_uv_diverge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.polynomial_uv_krein_szego_integrableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.subexponential_uv_krein_szego_integrableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.wiener_hopf_lorentzian_outer_and_szego_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.finite_dim_no_strict_standard_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.unilateral_shift_strict_hsmi_and_trivial_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.periodic_flow_blocks_strict_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.araki_symplectic_modular_eigenvalue_and_kms_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.borchers_wiesbrock_minus_hsmi_unitary_and_lie_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.gram_metric_weyl_perturbation_szego_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.kato_subspace_gap_szego_stability_hilbert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.araki_connes_cocycle_hsmi_deformation_and_chain_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.graf_n3_pair_competition_compact_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.graf_lse_hessian_psd_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.graf_exact_compact_mollified_max_zero_leakage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_merge_split_exact_perfect_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_n_uniform_intercluster_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.quadratic_graf_collision_swap_transfer_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.bfss16f_tail_virial_defect_and_mourre_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.banach_klmn_unbounded_norm_resolvent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.nelson_twosided_imaginary_resolvent_banach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.nelson_gronwall_twosided_energy_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.complete_graph_traceless_l1_l2_sharp_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.ym_hypoelliptic_square_domination_coeff_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.bfss_yukawa_hbos_domination_lambda_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.hardy_radial_commutator_negative_defect_n_ge_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.quartic_amgm_polynomial_nonneg_and_hypoelliptic_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.bfss_quadrupole_o_inv_n2_operator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.faris_lavine_exact_commutator_shift_no_lambda' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.faris_lavine_sharp_nelson_rate_and_optimal_omega' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.weyl_limit_point_vs_limit_circle_degree_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.d9_all_n_yukawa_clifford_zero_kernel_and_jordan_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.d2_yukawa_kernel_casimir_strict_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.so9_psun_moduli_one_jet_dimension_pos_all_n_ge_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.two_jet_positive_singular_value_cert_and_perturbation_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.clifford_s8c_boost_projector_and_fock_kronecker_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.su2_irrep_all_n_yukawa_nonzero_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.galois_wd8d_mackey_fock_and_bdi_vs_class_d_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.su2_adjoint_operator_capacity_sharp_3_over_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.adjoint_capacity_hermitian_psd_and_su2_sharp_64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.galois_charpoly_square_vs_even_degree_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.n3_adjoint_capacity_exact_formula_and_r_inv_half_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.cubic_graf_per_branch_shift_strong_constant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.galois_wd_m_closure_from_primitivity_transposition_and_nonconst_sign_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.n3_adjoint_capacity_exact_asymptotic_ratio_to_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.geometric_galois_wd_m_normal_subgroup_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.su3_rank8_rotating_normal_fixed_antiunitary_commutation_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.real_hermitian_simple_spectrum_ordered_branch_trivial_permutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.SpectrumMourreGaloisValley.n2_yukawa_cubic_galois_structure_and_local_ball_holonomy_const_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.realComplexBlockMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.realSymBlockMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.matsubaraStaticBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffianFreeEnergy9D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.supertrace16F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.supertraceBos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.supertrace8F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV''' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.gwwHaarUngapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.gwwHaarGapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.d5_quaternionic_kramers_vs_d6_real_structure_algebraic' depends on axioms: [propext,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_anti_reality_even_trace_imag_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.odd_lattice_leeyang_envelope_strictly_improves_one_minus_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.curved_s3_16f_supertrace_m0_to_m6_vanish_and_m8_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.complex_structure_real_block_det_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.octonionic_d6_symmetric_reduction_real_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.reflection_conjugation_real_pfaffian_and_multilinear_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.commuting_cartan_matsubara_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.leeyang_zero_gap_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_static_block_exact_det_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_phase_reweighting_cosine_variance_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.fredholm_schatten_s9_phase_envelope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_four_tier_highT_and_largeN_8_over_27_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_beta_weighted_9d_vs_s3_crossing_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_phase_penalty_lower_bound_and_low_dim_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.sw_susy_16f_supertrace_cancellation_and_neg_ctrl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.matsubara_markov_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV'_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_second_deriv_uniform_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_convex_on_Ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_global_min_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_ge_half_pi_on_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bfssPairV_helly_triple_analytic_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.polyakov_16f_even_harmonic_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.gww_haar_entropy_c2_transition_and_hagedorn_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.bosonic_0f_confining_global_minimum_and_hagedorn_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.su2_d6_mcut1_exact_pfaffian_ratio_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.leeyang_r09_spectrum_dependent_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_cutoff_worst_case_radius_theta_n_minus_two_ninths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.PfaffianLeeYangAndHaar.pfaffian_sharpened_w20_13_upper_constant_and_odd_block_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.matComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.frobSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.matCommC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.ymFrobSqC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.harmMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.logMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.arithMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.mu16FDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfssBosonGreybody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfssFermionGreybody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.oddDoubleFact' does not depend on any axioms
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezinSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.spin4Spinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.diracGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.diracGamma5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.universal_ym_hyperbolic_squeezing_negative_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.separated_cluster_transverse_positive_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.anisotropic_ellipsoid_dual_squeezing_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.logMean_strict_between_harmMean_and_arithMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.dynamic_mlsi_sqrt_gronwall_tracking_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.dynamic_mlsi_constant_rate_ceiling_and_talagrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.type_ii_bfss_dissolution_threshold_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.herbst_exponential_and_subgaussian_blowup_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.herbst_partial_integral_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rockner_wang_weak_poincare_algebraic_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfss_rotating_kms_bosonic_superradiance_and_pole_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.bfss_rotating_kms_fermionic_pauli_positivity_and_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rotating_kms_broken_and_nonrotating_contrasts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.kabat_taylor_superexponential_multipole_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.kubo_zero_frequency_transport_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_casimir_hilbert_dim_and_bfg_tachyon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_quad_over_lin_corner_supremum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s2_connes_spectral_distance_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_symbol_c_infinity_smoothness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.spin4_fuzzy_s3_coherent_state_exact_symbol_and_overlap_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.single_irrep_antipodal_blindness_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.metric_pullback_isometry_and_collar_untwisting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.inductive_exhaustion_global_bijection_and_homeomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_radial_foliation_global_cinf_diffeomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_rank2_zero_symbol_nonzero_square_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.two_term_pair_dissolution_root_n_one_fifth_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.rotating_kms_endpoint_zero_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_berezin_all_n_nonuniqueness_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.two_bit_trajectory_mlsi_vs_slow_transport_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.berezin_real_part_star_product_exact_half_over_n_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_static_equal_radius_lambda_min_minus_4n_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_so5_branching_and_all_n_16f_yukawa_nullity_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_anisotropic_static_bfg_floor_and_two_bit_fast_trajectory_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OSTQD_P13.DynamicEvapRotKMSFuzzyS3.fuzzy_s3_four_plane_rotating_stability_and_same_plane_necessary_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1329 @@
+{
+  "algebraic_checks_passed": 5,
+  "algebraic_checks_total": 5,
+  "algebraic_consistency_checks": {
+    "ag23_four_parallel_classes_exact_partition_K9": 1,
+    "austing_wheater_D3_all_partition_convexity_N2_to_N12": 1,
+    "factor_of_2_ln_r2_and_3K3_N_ge_4_threshold": 1,
+    "rational_hermite_1line_identity_symbolic_and_500trials": 1,
+    "root_sum_node_confusion_counterexample_refuted": 1
+  },
+  "checks": {
+    "ag23_four_parallel_classes_exact_partition_K9": 1,
+    "austing_wheater_D3_all_partition_convexity_N2_to_N12": 1,
+    "exact_2pt_gauss_stieltjes_4moment_match_and_upper_bound": 1,
+    "factor_of_2_ln_r2_and_3K3_N_ge_4_threshold": 1,
+    "k3_numerical_su2_su3_divergence_vs_su4_convergence": 1,
+    "lem3d_gapped_degeneracy_limit_order_counterexample": 1,
+    "mehler_81cell_nonconvexity_and_schur_global_minimum_cert": 1,
+    "mehler_continuum_quantile_transport_enclosure": 1,
+    "mpmath_50dps_alternating_derivatives_k1_to_k6": 1,
+    "obs2_ceiling_exceeded_witness_at_x2_0p65_p2_1p15": 1,
+    "obs2_mpmath_free_pure_integer_interval_certification": 1,
+    "obs2_positive_energy_free_heisenberg_bounds": 1,
+    "prop3c_casimir_sum_rule_and_16F_spin_orbit_ratio_16": 1,
+    "rational_hermite_1line_identity_symbolic_and_500trials": 1,
+    "root_sum_node_confusion_counterexample_refuted": 1,
+    "separated_gaussian_closed_form_crossing": 1,
+    "separated_gt_ceiling_vs_quantum_gibbs_and_free_heisenberg": 1,
+    "two_body_81cell_45digit_interval_rational_witness_and_direct_saddle_roots": 1,
+    "two_body_mehler_kernel_2d_integral_match": 1,
+    "two_slice_mehler_both_factors_nogo_and_parallelogram_holder_drop": 1,
+    "two_slice_mehler_schur_diag_and_kms_cs": 1,
+    "two_temperature_active_branch_separation_T07_vs_T08": 1
+  },
+  "checks_passed": 22,
+  "checks_total": 22,
+  "independent_numerical_tests": {
+    "exact_2pt_gauss_stieltjes_4moment_match_and_upper_bound": 1,
+    "k3_numerical_su2_su3_divergence_vs_su4_convergence": 1,
+    "lem3d_gapped_degeneracy_limit_order_counterexample": 1,
+    "mehler_81cell_nonconvexity_and_schur_global_minimum_cert": 1,
+    "mehler_continuum_quantile_transport_enclosure": 1,
+    "mpmath_50dps_alternating_derivatives_k1_to_k6": 1,
+    "obs2_ceiling_exceeded_witness_at_x2_0p65_p2_1p15": 1,
+    "obs2_mpmath_free_pure_integer_interval_certification": 1,
+    "obs2_positive_energy_free_heisenberg_bounds": 1,
+    "prop3c_casimir_sum_rule_and_16F_spin_orbit_ratio_16": 1,
+    "separated_gaussian_closed_form_crossing": 1,
+    "separated_gt_ceiling_vs_quantum_gibbs_and_free_heisenberg": 1,
+    "two_body_81cell_45digit_interval_rational_witness_and_direct_saddle_roots": 1,
+    "two_body_mehler_kernel_2d_integral_match": 1,
+    "two_slice_mehler_both_factors_nogo_and_parallelogram_holder_drop": 1,
+    "two_slice_mehler_schur_diag_and_kms_cs": 1,
+    "two_temperature_active_branch_separation_T07_vs_T08": 1
+  },
+  "independent_tests_passed": 17,
+  "independent_tests_total": 17,
+  "part_a_nonstar_3k3_ag23": {
+    "ag23_parallel_classes": [
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      [
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ]
+    ],
+    "austing_wheater_D3_N4_to_N12_convexity_summary": [
+      {
+        "N": 4,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -4,
+        "partition_count_k_ge_2": 4,
+        "worst_alpha_adj": -4,
+        "worst_alpha_raw": -4
+      },
+      {
+        "N": 5,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -6,
+        "partition_count_k_ge_2": 6,
+        "worst_alpha_adj": -6,
+        "worst_alpha_raw": -6
+      },
+      {
+        "N": 6,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -8,
+        "partition_count_k_ge_2": 10,
+        "worst_alpha_adj": -8,
+        "worst_alpha_raw": -8
+      },
+      {
+        "N": 7,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -10,
+        "partition_count_k_ge_2": 14,
+        "worst_alpha_adj": -10,
+        "worst_alpha_raw": -10
+      },
+      {
+        "N": 8,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -12,
+        "partition_count_k_ge_2": 21,
+        "worst_alpha_adj": -12,
+        "worst_alpha_raw": -12
+      },
+      {
+        "N": 9,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -14,
+        "partition_count_k_ge_2": 29,
+        "worst_alpha_adj": -14,
+        "worst_alpha_raw": -14
+      },
+      {
+        "N": 10,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -16,
+        "partition_count_k_ge_2": 41,
+        "worst_alpha_adj": -16,
+        "worst_alpha_raw": -16
+      },
+      {
+        "N": 11,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -18,
+        "partition_count_k_ge_2": 55,
+        "worst_alpha_adj": -18,
+        "worst_alpha_raw": -18
+      },
+      {
+        "N": 12,
+        "convexity_envelope_exact": 1,
+        "expected_4_minus_2N": -20,
+        "partition_count_k_ge_2": 76,
+        "worst_alpha_adj": -20,
+        "worst_alpha_raw": -20
+      }
+    ],
+    "austing_wheater_D3_all_partitions": {
+      "N=2": [
+        {
+          "alpha_D3": 0,
+          "alpha_D3_recursive_adj": 0,
+          "k_clusters": 2,
+          "partition": [
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 0,
+          "su2_subcluster_count": 0
+        }
+      ],
+      "N=3": [
+        {
+          "alpha_D3": -2,
+          "alpha_D3_recursive_adj": -1,
+          "k_clusters": 2,
+          "partition": [
+            2,
+            1
+          ],
+          "strictly_lt_minus_1": 0,
+          "su2_subcluster_count": 1
+        },
+        {
+          "alpha_D3": -1,
+          "alpha_D3_recursive_adj": -1,
+          "k_clusters": 3,
+          "partition": [
+            1,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 0,
+          "su2_subcluster_count": 0
+        }
+      ],
+      "N=4": [
+        {
+          "alpha_D3": -4,
+          "alpha_D3_recursive_adj": -4,
+          "k_clusters": 2,
+          "partition": [
+            3,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 0
+        },
+        {
+          "alpha_D3": -6,
+          "alpha_D3_recursive_adj": -4,
+          "k_clusters": 2,
+          "partition": [
+            2,
+            2
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 2
+        },
+        {
+          "alpha_D3": -5,
+          "alpha_D3_recursive_adj": -4,
+          "k_clusters": 3,
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 1
+        },
+        {
+          "alpha_D3": -4,
+          "alpha_D3_recursive_adj": -4,
+          "k_clusters": 4,
+          "partition": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 0
+        }
+      ],
+      "N=5": [
+        {
+          "alpha_D3": -6,
+          "alpha_D3_recursive_adj": -6,
+          "k_clusters": 2,
+          "partition": [
+            4,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 0
+        },
+        {
+          "alpha_D3": -10,
+          "alpha_D3_recursive_adj": -9,
+          "k_clusters": 2,
+          "partition": [
+            3,
+            2
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 1
+        },
+        {
+          "alpha_D3": -9,
+          "alpha_D3_recursive_adj": -9,
+          "k_clusters": 3,
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 0
+        },
+        {
+          "alpha_D3": -11,
+          "alpha_D3_recursive_adj": -9,
+          "k_clusters": 3,
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 2
+        },
+        {
+          "alpha_D3": -10,
+          "alpha_D3_recursive_adj": -9,
+          "k_clusters": 4,
+          "partition": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 1
+        },
+        {
+          "alpha_D3": -9,
+          "alpha_D3_recursive_adj": -9,
+          "k_clusters": 5,
+          "partition": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "strictly_lt_minus_1": 1,
+          "su2_subcluster_count": 0
+        }
+      ]
+    },
+    "cartan_valley_radial_slopes": {
+      "SU(2)": 0.0002,
+      "SU(3)": -0.994,
+      "SU(3)_naive_full_S1_drop_X2X3": 1.0013,
+      "SU(4)": -3.9829
+    },
+    "cartan_valley_shell_rows": {
+      "SU(2)": [
+        {
+          "rho": 2.0,
+          "shell_weight": 0.47016
+        },
+        {
+          "rho": 4.0,
+          "shell_weight": 0.49805
+        },
+        {
+          "rho": 8.0,
+          "shell_weight": 0.49988
+        },
+        {
+          "rho": 16.0,
+          "shell_weight": 0.49999
+        },
+        {
+          "rho": 32.0,
+          "shell_weight": 0.5
+        }
+      ],
+      "SU(3)": [
+        {
+          "rho": 2.0,
+          "shell_weight": 0.69774
+        },
+        {
+          "rho": 4.0,
+          "shell_weight": 1.0368
+        },
+        {
+          "rho": 8.0,
+          "shell_weight": 0.58305
+        },
+        {
+          "rho": 16.0,
+          "shell_weight": 0.29383
+        },
+        {
+          "rho": 32.0,
+          "shell_weight": 0.14699
+        }
+      ],
+      "SU(4)": [
+        {
+          "rho": 2.0,
+          "shell_weight": 0.9409
+        },
+        {
+          "rho": 4.0,
+          "shell_weight": 1.2628
+        },
+        {
+          "rho": 8.0,
+          "shell_weight": 0.11004
+        },
+        {
+          "rho": 16.0,
+          "shell_weight": 0.0070324
+        },
+        {
+          "rho": 32.0,
+          "shell_weight": 0.00044014
+        }
+      ]
+    },
+    "sphere_growth_ln_r": 9.0,
+    "sphere_growth_ln_r2": 4.5,
+    "star_forest_ceiling_ln_r": 8.0,
+    "star_forest_ceiling_ln_r2": 4.0,
+    "su2_exact_3d_k3_shell_weights": [
+      {
+        "R": 2.0,
+        "shell_weight_W2": 0.655048
+      },
+      {
+        "R": 4.0,
+        "shell_weight_W2": 1.004002
+      },
+      {
+        "R": 8.0,
+        "shell_weight_W2": 1.000244
+      },
+      {
+        "R": 16.0,
+        "shell_weight_W2": 1.000015
+      }
+    ],
+    "three_K3_threshold_table": [
+      {
+        "N": 2,
+        "beats_sphere_growth": 0,
+        "margin_over_4p5_ln_r2": -0.5,
+        "slope_ln_r": 8.0,
+        "slope_ln_r2": 4.0
+      },
+      {
+        "N": 3,
+        "beats_sphere_growth": 0,
+        "margin_over_4p5_ln_r2": 0.0,
+        "slope_ln_r": 9.0,
+        "slope_ln_r2": 4.5
+      },
+      {
+        "N": 4,
+        "beats_sphere_growth": 1,
+        "margin_over_4p5_ln_r2": 0.3,
+        "slope_ln_r": 9.6,
+        "slope_ln_r2": 4.8
+      },
+      {
+        "N": 5,
+        "beats_sphere_growth": 1,
+        "margin_over_4p5_ln_r2": 0.5,
+        "slope_ln_r": 10.0,
+        "slope_ln_r2": 5.0
+      },
+      {
+        "N": 6,
+        "beats_sphere_growth": 1,
+        "margin_over_4p5_ln_r2": 0.642857,
+        "slope_ln_r": 10.285714,
+        "slope_ln_r2": 5.142857
+      },
+      {
+        "N": 10,
+        "beats_sphere_growth": 1,
+        "margin_over_4p5_ln_r2": 0.954545,
+        "slope_ln_r": 10.909091,
+        "slope_ln_r2": 5.454545
+      },
+      {
+        "N": 100,
+        "beats_sphere_growth": 1,
+        "margin_over_4p5_ln_r2": 1.440594,
+        "slope_ln_r": 11.881188,
+        "slope_ln_r2": 5.940594
+      }
+    ]
+  },
+  "part_b_t08_nonsep_mehler_both_factors": {
+    "F1_bochner_at_tk10": 0.971128,
+    "F1_bochner_small_tk_slope": 0.997954,
+    "analytic_upper_bound_E0_constraint": {
+      "E0_constraint_note": "Exact analytic free-Heisenberg (gamma = 0) upper bound valid under the E = 0 constraint; at T = 0.80 its crossing 0.483553 already exceeds s_IMSY(0.80) before x_2 = 0.65 (at T = 0.70 its crossing is 0.402655, which is the active branch).",
+      "free_heisenberg_gamma0": 0.483553,
+      "free_heisenberg_gamma0_T07": 0.402655,
+      "inequality_direction_note": "For an increasing entropy upper bound S_UB >= S_exact, x_crit^UB < 0.65 means S_UB(0.65) > s_IMSY(0.8) so the relaxation ceiling already exceeds the target before 0.65 and does NOT exclude x_2 = 0.65."
+    },
+    "dual_formula_numerical_estimates_NOT_certified_upper_bounds": {
+      "direct_coupled_saddle_exact_qp_324cell": 0.49850741376,
+      "direct_coupled_saddle_wigner_40pt": 0.49853342348,
+      "four_matching_1factor_bochner": 0.494165,
+      "four_matching_both_factors_rescaled_wigner": 0.498668,
+      "non_certification_reasons": "NOT certified upper bounds on S_max for three distinct reasons: (1) -4*F trial-restriction sign reversal (any trial upper bound F_trial >= F_exact gives -4*F_trial <= -4*F_exact, lowering the dual ceiling and raising x_crit), (2) rescaled-Wigner analytic non-optimality (strictly beaten by 45-digit interval rational witness 1.16545795745 < 1.16635459115 and 648-cell QP 1.16544400228), and (3) uncertified log-grid interpolation and local Nelder-Mead / scalar outer-maximization tolerances."
+    },
+    "f_both_81cell_2000iter_trial_at_tk10_w1": 1.16546188,
+    "gt_k9_xcrit_table": {
+      "T=0.7": 0.402655,
+      "T=0.8": 0.554858,
+      "T=0.9": 0.951711,
+      "T=1.0": 1.716481,
+      "T=1.2": 6.464993
+    },
+    "kms_cs_collapse_criterion_two_sided": {
+      "T07_below_threshold": {
+        "GB_feasibility_delta_over_GT": 0.005855,
+        "epistemological_scope": "GB_feasibility_threshold_x_crit_GB_ge_x_crit_exact_not_rigorous_nonGaussian_beats_GT",
+        "p2_saddle": 0.92435,
+        "six_times_x2_minus_u_times_p2": 0.347947,
+        "u_pot_saddle": 0.339917,
+        "x2_saddle": 0.402655
+      },
+      "T08_above_threshold": {
+        "p2_saddle": 1.108424,
+        "six_times_x2_minus_u_times_p2": 1.214592,
+        "u_pot_saddle": 0.372227,
+        "x2_saddle": 0.554858
+      }
+    },
+    "kms_cs_ratios": {
+      "SU(2)": 0.870019,
+      "SU(3)": 0.859428,
+      "SU(4)": 0.625058
+    },
+    "mehler_81cell_nonconvexity_and_schur_global_minimum_cert": {
+      "nonconvexity_48dps_dQd_lower": "[-2037.8032386815509354075243870333641743590316529113377437634888812590069664, -2037.8032386815509354075243870333641743590316529113377437634888812590069664]",
+      "nonconvexity_48dps_dQd_upper": "[-2037.80323868155093540752438703336417435903165277120789733100717416663400807, -2037.80323868155093540752438703336417435903165277120789733100717416663400807]",
+      "nonconvexity_midpoint_mean_gap_lower": "[0.155296695525190591023283370449120879009223567502739783585699162308336803179, 0.155296695525190591023283370449120879009223567502739783585699162308336803179]",
+      "schur_70dps_J0_lower": "[1.16545795745365556636559200754632397311747104632773524360074035437158414121, 1.16545795745365556636559200754632397311747104632773524360074035437158414121]",
+      "schur_70dps_J0_upper": "[1.16545795745365556636559200754632397311747104632773524360074035454196078444, 1.16545795745365556636559200754632397311747104632773524360074035454196078444]",
+      "schur_70dps_J0_width": 1.704e-64,
+      "schur_70dps_min_active_mass_lower": "[0.00450526848731154469733914712413085684037824481702699976622346838434710379918, 0.00450526848731154469733914712413085684037824481702699976622346838434710379918]",
+      "schur_70dps_min_pivot_lower": "[4.11566321698573828154231931980884210361246056555472385139326490291953190225, 4.11566321698573828154231931980884210361246056555472385139326490291953190225]",
+      "schur_70dps_min_reduced_grad_lower": "[0.0211239177911889299362326122389042745886413663145991949024315742820399949729, 0.0211239177911889299362326122389042745886413663145991949024315742820399949729]",
+      "schur_70dps_min_shifted_B_lower": "[0.0620294062650977629130580047728435199860898878619970694752955180318293456346, 0.0620294062650977629130580047728435199860898878619970694752955180318293456346]"
+    },
+    "mehler_continuum_quantile_transport_enclosure": {
+      "C_min_lower": "[0.67357201575577814885760195099999999999999999999971286, 0.67357201575577814885760195099999999999999999999971286]",
+      "N_quad": 160,
+      "bernstein_J_error_upper": 6.327e-35,
+      "bernstein_norm_error_upper": 1.752e-31,
+      "continuum_F_star_lower": "[1.1654439784659507340091966407757466215034020123096512, 1.1654439784659507340091966407757466215034020123096512]",
+      "continuum_F_star_upper": "[1.1654439784659507340101745213911436621964546470591397, 1.1654439784659507340101745213911436621964546470591397]",
+      "enclosure_width": 9.779e-22,
+      "iv_dps": 48,
+      "kappa_lower": "[0.56006784207985674946872169153268790388561164008970068, 0.56006784207985674946872169153268790388561164008970068]",
+      "mp55_crosscheck_lower": "1.165443978465950734009196641",
+      "mp55_crosscheck_upper": "1.165443978465950734010174521",
+      "mp55_vs_iv48_midpoint_abs_diff": 2.67e-49,
+      "mp_crosscheck_dps": 55,
+      "squared_residual_upper": 1.0954e-21
+    },
+    "obs2_ceiling_exceeded_witness_T08_x2_0p65_p2_1p15": {
+      "T": 0.8,
+      "bound_classification": "s_free is an analytic upper bound under the E=0 constraint (already exceeding s_IMSY at x_2 = 0.65); s_sep_gt is the separated Gaussian-formula value (NOT a rigorous upper bound due to the Eq. (40) [eq:sep-gauss-dual-gap] dual-sign gap 9 d alpha x + gamma d v + ln Z = h_diff(G_u) + 9 d alpha (x - u) + D_KL(G_u || mu)).",
+      "free_ub_exceeds_s_IMSY": 1,
+      "meaning": "x_crit_lt_0p65_on_increasing_upper_bound_branch_means_ceiling_already_exceeds_target_before_0p65_and_does_not_exclude_x2_0p65",
+      "p2": 1.15,
+      "s_IMSY_T08": 7.71080267,
+      "s_ferm": 2.96347448,
+      "s_free": 10.09184224,
+      "s_sep_gt": 8.22812413,
+      "sep_gt_exceeds_s_IMSY": 1,
+      "x2": 0.65
+    },
+    "obs2_method_classified_rows": [
+      {
+        "T": 0.8,
+        "method_class": "analytic_upper_bound_E0_constraint",
+        "name": "free_heisenberg_gamma0",
+        "rigorous_status": "analytic_upper_bound_under_E0_constraint_exceeded_before_0p65",
+        "x_crit": 0.483553
+      },
+      {
+        "T": 0.7,
+        "method_class": "analytic_upper_bound_E0_constraint",
+        "name": "free_heisenberg_gamma0_T07",
+        "rigorous_status": "analytic_upper_bound_under_E0_constraint_active_branch_at_T07",
+        "x_crit": 0.402655
+      },
+      {
+        "T": 0.8,
+        "method_class": "dual_formula_numerical_estimate",
+        "name": "four_matching_1factor_bochner",
+        "rigorous_status": "dual_formula_numerical_estimate_NOT_certified_upper_bound",
+        "x_crit": 0.494165
+      },
+      {
+        "T": 0.8,
+        "method_class": "dual_formula_numerical_estimate",
+        "name": "four_matching_both_factors_rescaled_wigner",
+        "rigorous_status": "dual_formula_numerical_estimate_NOT_certified_upper_bound",
+        "x_crit": 0.498668
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "four_matching_8mat_M2_GB_surrogate",
+        "rigorous_status": "gb_surrogate_below_0p65_not_rigorous_upper_bound",
+        "x_crit": 0.546667
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "four_matching_8mat_Minf_GB_surrogate",
+        "rigorous_status": "gb_surrogate_below_0p65_not_rigorous_upper_bound",
+        "x_crit": 0.570916
+      },
+      {
+        "T": 0.8,
+        "method_class": "separated_gaussian_formula_crossing",
+        "name": "separated_GT_crossing",
+        "rigorous_status": "separated_gaussian_formula_crossing_not_rigorous_upper_bound",
+        "x_crit": 0.554858
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "three_K3_1slice_kms_cs_collapse",
+        "rigorous_status": "gb_surrogate_collapses_to_GT",
+        "x_crit": 0.554858
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "three_K3_M2_decoupled_modes",
+        "rigorous_status": "gb_surrogate_below_0p65_not_rigorous_upper_bound",
+        "x_crit": 0.563216
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "K9_M2_exact_GB_surrogate",
+        "optimizer": "local_nelder_mead",
+        "rigorous_status": "gb_surrogate_above_0p65_not_rigorous_necessary_condition",
+        "x_crit": 0.665031
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "K9_M4_exact_GB_surrogate",
+        "optimizer": "local_nelder_mead",
+        "rigorous_status": "gb_surrogate_above_0p65_not_rigorous_necessary_condition",
+        "x_crit": 0.700797
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_surrogate",
+        "name": "K9_Minf_continuous_GB_surrogate",
+        "optimizer": "local_nelder_mead",
+        "rigorous_status": "gb_surrogate_above_0p65_not_rigorous_necessary_condition",
+        "x_crit": 0.71385
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gaussian_surrogate",
+        "name": "separated_Quantum_Gibbs_surrogate",
+        "rigorous_status": "gaussian_surrogate_above_0p65_not_rigorous_necessary_condition",
+        "x_crit": 0.71385
+      },
+      {
+        "T": 0.7,
+        "is_active_branch": 0,
+        "method_class": "separated_gaussian_formula_crossing",
+        "name": "T07_separated_gaussian_branch2_inactive",
+        "rigorous_status": "separated_gaussian_branch2_only_inactive_at_T07_active_crossing_0p402655_is_class_i_free_heisenberg_E0_UB",
+        "x_crit": 0.340557
+      },
+      {
+        "T": 0.7,
+        "method_class": "variational_gb_surrogate",
+        "name": "T07_3K3_1slice_GB_surrogate",
+        "optimizer": "local_nelder_mead",
+        "rigorous_status": "gb_surrogate_not_rigorous_necessary_condition",
+        "x_crit": 0.40851
+      },
+      {
+        "T": 0.8,
+        "method_class": "variational_gb_formula_test",
+        "name": "parallelogram_holder_9_4_ln2_drop",
+        "rigorous_status": "gb_formula_penalty_test_not_certified_upper_bound",
+        "x_crit": 0.483552
+      }
+    ],
+    "obs2_mpmath_free_pure_integer_interval_certification": {
+      "centered_basis_81cell_schur": {
+        "J0_global_min_bounds": [
+          "1.16545795745365556636559200754632",
+          "1.16545795745365556636559200754633"
+        ],
+        "active_pivots_count": 34,
+        "basis": "e_i - e_40",
+        "curvature_dQd_bounds": [
+          "-2037.8032386815509355",
+          "-2037.8032386815509354"
+        ],
+        "min_active_mass_lower": "0.0045052684873115",
+        "min_pivot_lower": "3.2955369749089295",
+        "min_reduced_grad_lower": "0.0211239177911889",
+        "min_shifted_schur_lower": "0.0620294062650977"
+      },
+      "crossings_e_Omega_rows": [
+        {
+          "T": 0.7,
+          "high_margin_lower_bound": "3.520719e-13",
+          "low_margin_lower_bound": "2.328299e-11",
+          "mode": "e0_free_heisenberg",
+          "x_center": ".402654512268"
+        },
+        {
+          "T": 0.7,
+          "high_margin_lower_bound": "2.910837e-11",
+          "low_margin_lower_bound": "1.288776e-11",
+          "mode": "cs_e_pos_free_heisenberg",
+          "x_center": ".213235866905"
+        },
+        {
+          "T": 0.7,
+          "high_margin_lower_bound": "2.080815e-11",
+          "low_margin_lower_bound": "9.076616e-12",
+          "mode": "virial_e_pos_free_heisenberg",
+          "x_center": ".302300089654"
+        },
+        {
+          "T": 0.8,
+          "high_margin_lower_bound": "8.988616e-12",
+          "low_margin_lower_bound": "8.736003e-12",
+          "mode": "e0_free_heisenberg",
+          "x_center": ".483552763276"
+        },
+        {
+          "T": 0.8,
+          "high_margin_lower_bound": "1.727729e-11",
+          "low_margin_lower_bound": "1.669002e-11",
+          "mode": "cs_e_pos_free_heisenberg",
+          "x_center": ".223637788972"
+        },
+        {
+          "T": 0.8,
+          "high_margin_lower_bound": "1.677939e-11",
+          "low_margin_lower_bound": "6.888504e-12",
+          "mode": "virial_e_pos_free_heisenberg",
+          "x_center": ".325854357119"
+        }
+      ],
+      "exact_kappa_bounds": [
+        "0.560067842079856749468721",
+        "0.560067842079856749468722"
+      ],
+      "min_crossing_margin_lower_bound": "3.520719e-13",
+      "one_factor_chebyshev_L190": {
+        "F_one_star_bounds": [
+          "0.971126237396450486949064280",
+          "0.971126237396450486949096483"
+        ],
+        "L_steps": 190,
+        "R": "1.2363235515920783",
+        "cmin_lower": "0.7023677302663104",
+        "kappa_exact": 1,
+        "n_coeffs": 24
+      },
+      "scale_power_of_10": 320,
+      "two_factor_chebyshev_L138": {
+        "F_two_star_bounds": [
+          "1.1654439784659507340091964973",
+          "1.1654439784659507340101746649"
+        ],
+        "L_steps": 138,
+        "cmin_lower": "0.6735720157557781",
+        "n_coeffs": 15
+      }
+    },
+    "obs2_positive_energy_free_heisenberg_bounds": {
+      "rows": [
+        {
+          "E_target": 2.72851659,
+          "S_target": 6.0633702,
+          "T": 0.7,
+          "ceiling_at_x2_0p65": 10.11346566,
+          "mode": "e0_free_heisenberg",
+          "p_opt": 0.92435008,
+          "r_opt": 0.77253197,
+          "x_crit": 0.4026545123
+        },
+        {
+          "E_target": 2.72851659,
+          "S_target": 6.0633702,
+          "T": 0.7,
+          "ceiling_at_x2_0p65": 13.9289327,
+          "mode": "cs_e_pos_free_heisenberg",
+          "p_opt": 1.5074291,
+          "r_opt": 0.63325016,
+          "x_crit": 0.2132358669
+        },
+        {
+          "E_target": 2.72851659,
+          "S_target": 6.0633702,
+          "T": 0.7,
+          "ceiling_at_x2_0p65": 11.82028923,
+          "mode": "virial_e_pos_free_heisenberg",
+          "p_opt": 1.09839351,
+          "r_opt": 0.66956422,
+          "x_crit": 0.3023000897
+        },
+        {
+          "E_target": 3.96555566,
+          "S_target": 7.71080267,
+          "T": 0.8,
+          "ceiling_at_x2_0p65": 10.11346566,
+          "mode": "e0_free_heisenberg",
+          "p_opt": 0.97577456,
+          "r_opt": 0.74417285,
+          "x_crit": 0.4835527633
+        },
+        {
+          "E_target": 3.96555566,
+          "S_target": 7.71080267,
+          "T": 0.8,
+          "ceiling_at_x2_0p65": 14.68869612,
+          "mode": "cs_e_pos_free_heisenberg",
+          "p_opt": 1.72762079,
+          "r_opt": 0.55370703,
+          "x_crit": 0.223637789
+        },
+        {
+          "E_target": 3.96555566,
+          "S_target": 7.71080267,
+          "T": 0.8,
+          "ceiling_at_x2_0p65": 12.47707228,
+          "mode": "virial_e_pos_free_heisenberg",
+          "p_opt": 1.22068263,
+          "r_opt": 0.58826165,
+          "x_crit": 0.3258543571
+        }
+      ]
+    },
+    "parallelogram_holder_9_4_ln2_drop": {
+      "after_holder_drop_to_free_heisenberg": 0.483552,
+      "before_holder_K9_M2_GB": 0.665031,
+      "classification_note": "GB-formula penalty sensitivity test (NOT a certified upper bound); adding (9/4) ln 2 to the K_9 M=2 GB formula drops its crossing back to the free-Heisenberg value 0.483553.",
+      "penalty_9_4_ln2": 1.559581
+    },
+    "s_IMSY_T08": 7.71080267,
+    "s_max_at_x2_065": {
+      "four_matching_both_factors": 9.465086,
+      "quantum_gibbs": 7.323199,
+      "s_IMSY_T08_target": 7.710803,
+      "three_K3_mehler_kms_cs_GB_surrogate": 8.244933
+    },
+    "separated_gaussian_closed_form_crossing_T08": {
+      "C_const": 9.69882570668,
+      "branch1_excess": 1.09324827,
+      "closed_form_vs_grid_err": 4.486e-07,
+      "p_hi_P_x": 1.40457354722,
+      "p_lo_1_over_4x": 0.45056609458,
+      "p_star": 1.10842408681,
+      "r_star": 0.78915346868,
+      "u_star": 0.3722270958,
+      "x_star": 0.554857551436
+    },
+    "separated_gaussian_formula_crossings_NOT_rigorous_upper_bounds": {
+      "T07_branch_separation_note": "At T = 0.70, Branch 2 (separated Gaussian formula alone) crosses at 0.340557 and is inactive (is_active_branch = 0); Branch 1 (0.402655) is the active T = 0.70 crossing and belongs exclusively to class (i) analytic_upper_bound_E0_constraint (free_heisenberg_gamma0_T07).",
+      "dual_sign_gap_note": "Matching Eq. (40) (eq:sep-gauss-dual-gap), 9 d alpha x + gamma d v + ln Z_{alpha,gamma} = h_diff(G_u) + 9 d alpha (x - u) + D_KL(G_u || mu_{alpha,gamma}) with v = (1/d) E_{G_u}[V_YM] and alpha >= 0 places h_diff(G_u) on the lower side of the Legendre dual whenever x >= u; hence the separated GT Gaussian-formula crossings are NOT rigorous upper bounds on S_max.",
+      "separated_GT_crossing_T07_branch2_inactive": 0.340557,
+      "separated_GT_crossing_T07_branch2_is_active_branch": 0,
+      "separated_GT_crossing_T08": 0.554858,
+      "separated_GT_crossing_T08_is_active_branch": 1
+    },
+    "two_body_81cell_45digit_interval_and_direct_saddle_roots": {
+      "direct_coupled_saddle_roots_no_interp": [
+        {
+          "gamma": 0.1565040426,
+          "max_residual": 1.73e-12,
+          "mode": "wigner_chebyu_40pt",
+          "n_cells_or_0_wigner": 0,
+          "p": 1.0253254242,
+          "r": 1.2341141024,
+          "w": 0.7443809108,
+          "x_crit": 0.49853342348
+        },
+        {
+          "final_qp_kkt_min": -4.44e-16,
+          "final_qp_kkt_ok": 1,
+          "gamma": 0.1562543975,
+          "max_residual": 1.33e-14,
+          "mode": "exact_qp_81cell",
+          "n_cells_or_0_wigner": 81,
+          "p": 1.0252511154,
+          "r": 1.2344742216,
+          "w": 0.744699037,
+          "x_crit": 0.49850856193
+        },
+        {
+          "final_qp_kkt_min": -8.88e-16,
+          "final_qp_kkt_ok": 1,
+          "gamma": 0.1561772694,
+          "max_residual": 2.04e-14,
+          "mode": "exact_qp_162cell",
+          "n_cells_or_0_wigner": 162,
+          "p": 1.025231165,
+          "r": 1.2345755901,
+          "w": 0.7447797931,
+          "x_crit": 0.49850758787
+        },
+        {
+          "final_qp_kkt_min": -1.78e-15,
+          "final_qp_kkt_ok": 1,
+          "gamma": 0.1561811147,
+          "max_residual": 1.95e-14,
+          "mode": "exact_qp_324cell",
+          "n_cells_or_0_wigner": 324,
+          "p": 1.0252319749,
+          "r": 1.2345707749,
+          "w": 0.7447761659,
+          "x_crit": 0.49850741376
+        }
+      ],
+      "direct_saddle_max_residual": 1.73e-12,
+      "exact_active_set_qp_1factor_tk10": [
+        {
+          "F1_exact_qp": 0.97112781417,
+          "kkt_min": -3.33e-16,
+          "n_cells": 100
+        },
+        {
+          "F1_exact_qp": 0.9711265083,
+          "kkt_min": -4.44e-16,
+          "n_cells": 200
+        }
+      ],
+      "exact_active_set_qp_2factor_tk10_w1": [
+        {
+          "F_both_exact_qp": 1.16545795745,
+          "kkt_min": -2.22e-16,
+          "n_cells": 81
+        },
+        {
+          "F_both_exact_qp": 1.16544627064,
+          "kkt_min": -8.88e-16,
+          "n_cells": 162
+        },
+        {
+          "F_both_exact_qp": 1.16544400228,
+          "kkt_min": -1.33e-15,
+          "n_cells": 648
+        }
+      ],
+      "gauss_chebyshev_wigner_2factor_tk10_w1": [
+        {
+          "F_both_wigner_chebyu": 1.16635459115,
+          "n_pts": 60,
+          "u_opt": 0.18130584615
+        },
+        {
+          "F_both_wigner_chebyu": 1.16635459115,
+          "n_pts": 120,
+          "u_opt": 0.18130583992
+        }
+      ],
+      "interval_45dps_rational_35cell_witness": {
+        "J_lower_bound": "[1.165457957453747998861140306153967081059053948711, 1.165457957453747998861140306153967081059053948711]",
+        "J_upper_bound": "[1.1654579574537479988611403061539670810590555892812, 1.1654579574537479988611403061539670810590555892812]",
+        "h_exact": "7/135",
+        "n_nonzero_cells": 35,
+        "strictly_below_2000iter_trial": 1,
+        "sum_weights": 10000000
+      }
+    },
+    "two_body_mehler_kernel_2d_check_tk10_w1": {
+      "F1_bochner_tk10": 0.97112781,
+      "F_both_wig_2d_gl60": 1.16635741,
+      "disc_qtot_on_wig_n81": 1.16628679,
+      "disc_vs_wig_abs_err": 7.062e-05,
+      "f_both_81cell_2000iter_trial": 1.16546188,
+      "u_opt_wig": 0.18130514
+    },
+    "two_slice_mehler_diag_err": 1.11e-14,
+    "two_slice_mehler_schur_err": 1.39e-16,
+    "two_temperature_active_branch_separation": {
+      "T07": {
+        "T": 0.7,
+        "branch1_free": {
+          "is_active_branch": 1,
+          "p": 0.9243500799,
+          "r": 0.772531974399,
+          "s2_minus_s1": 0.5609150083,
+          "six_p_x_minus_u": 0.34794697,
+          "x": 0.402654512268
+        },
+        "branch2_separated": {
+          "is_active_branch": 0,
+          "p": 0.8683809261,
+          "r_star": 0.789153468682,
+          "s1_minus_s2": -1.7324557007,
+          "x": 0.340557259868
+        },
+        "s_IMSY": 6.063370195
+      },
+      "T08": {
+        "T": 0.8,
+        "branch1_free": {
+          "is_active_branch": 0,
+          "p": 0.975774564,
+          "r": 0.744172854133,
+          "s2_minus_s1": -0.4958718158,
+          "six_p_x_minus_u": 0.78632669,
+          "x": 0.483552763276
+        },
+        "branch2_separated": {
+          "is_active_branch": 1,
+          "p": 1.1084240868,
+          "r_star": 0.789153468682,
+          "s1_minus_s2": 1.0932482722,
+          "x": 0.554857551436
+        },
+        "s_IMSY": 7.7108026716
+      }
+    },
+    "variational_gb_surrogate_thresholds_NOT_rigorous_bounds": {
+      "K9_M2_exact_GB_surrogate": 0.665031,
+      "K9_M4_exact_GB_surrogate": 0.700797,
+      "K9_Minf_continuous_GB_surrogate": 0.71385,
+      "T07_3K3_1slice_GB_surrogate": 0.40851,
+      "T07_3K3_GB_minus_GT_surrogate_delta": 0.005855,
+      "epistemological_warning": "Since F_GB >= F_exact lowers S_dual and raises x_crit^GB >= x_crit^exact, a Gibbs-Bogoliubov/saddle surrogate is NEITHER a rigorous upper bound on S_max NOR an exact necessary condition excluding x_2 = 0.65.",
+      "four_matching_8mat_M2_GB_surrogate": 0.546667,
+      "four_matching_8mat_Minf_GB_surrogate": 0.570916,
+      "separated_Quantum_Gibbs_surrogate": 0.71385,
+      "three_K3_1slice_kms_cs_collapse": 0.554858,
+      "three_K3_M2_decoupled_modes": 0.563216
+    },
+    "xcrit_T07_3K3_mehler_kms_cs_GB_feasibility": 0.40851,
+    "xcrit_T07_active_branch1_free_heisenberg": 0.402655,
+    "xcrit_T07_branch2_separated_gaussian_inactive": 0.340557
+  },
+  "part_c_casimir_spin_orbit_and_lem3d": {
+    "lem3d_gapped_degeneracy_counterexample": {
+      "A_param": 14.0,
+      "fixed_M100_low_T0p002_S_over_M": 1.11e-185,
+      "rows": [
+        {
+          "E_over_M": 0.107854,
+          "M": 100,
+          "S_over_M": 3.356118,
+          "T": 0.05,
+          "rel_err_to_limit": 0.009082,
+          "saddle_limit_A_9A14_pow_9_5_T_9_5": 3.325911,
+          "spectral_gap_Delta": 1.0
+        },
+        {
+          "E_over_M": 0.107142,
+          "M": 400,
+          "S_over_M": 3.335195,
+          "T": 0.05,
+          "rel_err_to_limit": 0.002792,
+          "saddle_limit_A_9A14_pow_9_5_T_9_5": 3.325911,
+          "spectral_gap_Delta": 1.0
+        },
+        {
+          "E_over_M": 0.746425,
+          "M": 100,
+          "S_over_M": 11.624869,
+          "T": 0.1,
+          "rel_err_to_limit": 0.003745,
+          "saddle_limit_A_9A14_pow_9_5_T_9_5": 11.581493,
+          "spectral_gap_Delta": 1.0
+        },
+        {
+          "E_over_M": 0.745,
+          "M": 400,
+          "S_over_M": 11.59407,
+          "T": 0.1,
+          "rel_err_to_limit": 0.001086,
+          "saddle_limit_A_9A14_pow_9_5_T_9_5": 11.581493,
+          "spectral_gap_Delta": 1.0
+        }
+      ],
+      "saddle_prefactor_A_times_9A14_pow_9_5": 730.742813,
+      "spectrum": "E_j = j (uniform gap Delta = 1), g_0 = 1, g_j = ceil(exp(M * A * (j/M)^{9/14}))"
+    },
+    "matrix_casimir_and_spin_orbit_checks": [
+      {
+        "D_herm_anti_transpose_err": 0.0,
+        "H_Yuk_signed_over_sqrta_spectrum_mults": {
+          "-2": 16,
+          "-4": 8,
+          "2": 16,
+          "4": 8
+        },
+        "H_Yuk_sq_over_a_spectrum_mults": {
+          "16": 16,
+          "4": 32
+        },
+        "N": 2,
+        "Tr_16d_H2_full_32lamT2": 326.25879,
+        "Tr_H_Yuk_over_sqrta_cubed": 7.11e-14,
+        "Tr_d_C_spin_averaged": 20.391175,
+        "casimir_Cplus_over_a_spectrum_mults": {
+          "8": 3
+        },
+        "casimir_eig_max_err": 2.66e-15,
+        "d_adj": 3,
+        "eight_copy_sigma_D_sq_match_err": 3.55e-14,
+        "eight_times_Tr_h_sig_over_sqrta_cubed": -768,
+        "om2_sp_over_scale": 8.0,
+        "om2_w_over_scale": 3.0,
+        "ratio_Tr16d_over_Trd": 16.0,
+        "signed_4copy_plus_minus_w_match_err": 5.33e-15,
+        "spin_orbit_16F_eig_max_err": 3.55e-14,
+        "sum_rule_18_d_dx2": 20.391175
+      },
+      {
+        "D_herm_anti_transpose_err": 0.0,
+        "H_Yuk_signed_over_sqrta_spectrum_mults": {
+          "-1": 48,
+          "-2": 16,
+          "-3": 16,
+          "-4": 8,
+          "0": 64,
+          "1": 48,
+          "2": 16,
+          "3": 16,
+          "4": 8
+        },
+        "H_Yuk_sq_over_a_spectrum_mults": {
+          "0": 64,
+          "1": 96,
+          "16": 16,
+          "4": 32,
+          "9": 32
+        },
+        "N": 4,
+        "Tr_16d_H2_full_32lamT2": 1031.72089,
+        "Tr_H_Yuk_over_sqrta_cubed": 4.55e-13,
+        "Tr_d_C_spin_averaged": 64.482556,
+        "casimir_Cplus_over_a_spectrum_mults": {
+          "0": 4,
+          "3": 8,
+          "8": 3
+        },
+        "casimir_eig_max_err": 3.55e-15,
+        "d_adj": 15,
+        "eight_copy_sigma_D_sq_match_err": 6.75e-14,
+        "eight_times_Tr_h_sig_over_sqrta_cubed": -1536,
+        "om2_sp_over_scale": 8.0,
+        "om2_w_over_scale": 3.0,
+        "ratio_Tr16d_over_Trd": 16.0,
+        "signed_4copy_plus_minus_w_match_err": 7.99e-15,
+        "spin_orbit_16F_eig_max_err": 7.46e-14,
+        "sum_rule_18_d_dx2": 64.482556
+      },
+      {
+        "D_herm_anti_transpose_err": 0.0,
+        "H_Yuk_signed_over_sqrta_spectrum_mults": {
+          "-1": 72,
+          "-2": 16,
+          "-3": 24,
+          "-4": 8,
+          "0": 144,
+          "1": 72,
+          "2": 16,
+          "3": 24,
+          "4": 8
+        },
+        "H_Yuk_sq_over_a_spectrum_mults": {
+          "0": 144,
+          "1": 144,
+          "16": 16,
+          "4": 32,
+          "9": 48
+        },
+        "N": 5,
+        "Tr_16d_H2_full_32lamT2": 1459.07368,
+        "Tr_H_Yuk_over_sqrta_cubed": -6.82e-13,
+        "Tr_d_C_spin_averaged": 91.192105,
+        "casimir_Cplus_over_a_spectrum_mults": {
+          "0": 9,
+          "3": 12,
+          "8": 3
+        },
+        "casimir_eig_max_err": 3.55e-15,
+        "d_adj": 24,
+        "eight_copy_sigma_D_sq_match_err": 1.31e-13,
+        "eight_times_Tr_h_sig_over_sqrta_cubed": -1920,
+        "om2_sp_over_scale": 8.0,
+        "om2_w_over_scale": 3.0,
+        "ratio_Tr16d_over_Trd": 16.0,
+        "signed_4copy_plus_minus_w_match_err": 1.07e-14,
+        "spin_orbit_16F_eig_max_err": 1.35e-13,
+        "sum_rule_18_d_dx2": 91.192105
+      }
+    ]
+  },
+  "part_d_hermite_gauss_stieltjes_mpmath": {
+    "gauss_stieltjes_100trials_max_rel_moment_err": 4.36e-15,
+    "gauss_stieltjes_100trials_max_ub_diff": -0.00162,
+    "gauss_stieltjes_N5_yukawa_with_zero_modes": {
+      "exact_F": 9.379793,
+      "exact_zero_modes": 144,
+      "gauss_stieltjes_UB": 9.452794,
+      "jensen_UB": 10.417118,
+      "jensen_gap_reduction_frac": 0.9296,
+      "mu1": 3.79967,
+      "z1": 1.24795,
+      "z2": 18.51034
+    },
+    "gauss_stieltjes_mean_jensen_sharpening": -0.728084,
+    "mpmath_50dps_derivatives": [
+      {
+        "d1_to_d6": [
+          0.19405,
+          -0.025039,
+          0.0077617,
+          -0.0036526,
+          0.0022946,
+          -0.001802
+        ],
+        "d4_matsubara_rel_err": 3.51e-22,
+        "z": 0.05
+      },
+      {
+        "d1_to_d6": [
+          0.18352,
+          -0.021884,
+          0.0063257,
+          -0.0027796,
+          0.0016308,
+          -0.0011962
+        ],
+        "d4_matsubara_rel_err": 4.62e-22,
+        "z": 0.5
+      },
+      {
+        "d1_to_d6": [
+          0.17331,
+          -0.019037,
+          0.0051173,
+          -0.0020943,
+          0.0011447,
+          -0.00078225
+        ],
+        "d4_matsubara_rel_err": 6.13e-22,
+        "z": 1.0
+      },
+      {
+        "d1_to_d6": [
+          0.12366,
+          -0.0081256,
+          0.001389,
+          -0.00036626,
+          0.00012934,
+          -5.7137e-05
+        ],
+        "d4_matsubara_rel_err": 3.5e-21,
+        "z": 5.0
+      },
+      {
+        "d1_to_d6": [
+          0.088855,
+          -0.0033457,
+          0.00034869,
+          -5.7226e-05,
+          1.2659e-05,
+          -3.5099e-06
+        ],
+        "d4_matsubara_rel_err": 2.24e-20,
+        "z": 11.7
+      },
+      {
+        "d1_to_d6": [
+          0.062259,
+          -0.0012151,
+          6.9167e-05,
+          -6.3778e-06,
+          8.0344e-07,
+          -1.2762e-07
+        ],
+        "d4_matsubara_rel_err": 2.01e-19,
+        "z": 25.0
+      }
+    ],
+    "rational_hermite_identity": {
+      "symbolic_diff_is_zero": 1,
+      "trials_500_max_abs_err": 1.71e-13,
+      "trials_500_min_diff": 1.16e-08
+    },
+    "root_sum_bug_counterexample": {
+      "bogus_0_s1_eval": 1.478794,
+      "exact_E_phi": 1.613568,
+      "upper_bound_violation": -0.134773
+    }
+  },
+  "script": "verify_03_nonstar_3k3_mehler_stieltjes.py"
+}

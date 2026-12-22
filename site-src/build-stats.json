@@ -323,6 +323,33 @@
     "tables": 1,
     "h2_sections": 8
   },
+  "en/quantum-gravity/ostqd-bfss-equivalence-map/general.html": {
+    "source_text_characters_including_tex": 10311,
+    "source_words_including_tex": 1656,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 13
+  },
+  "en/quantum-gravity/ostqd-bfss-equivalence-map/student.html": {
+    "source_text_characters_including_tex": 11371,
+    "source_words_including_tex": 1562,
+    "math_expressions": 89,
+    "display_equations": 6,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 13
+  },
+  "en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html": {
+    "source_text_characters_including_tex": 15221,
+    "source_words_including_tex": 1989,
+    "math_expressions": 84,
+    "display_equations": 8,
+    "figures": 5,
+    "tables": 1,
+    "h2_sections": 13
+  },
   "en/openrsi-physics/pc268/general.html": {
     "source_text_characters_including_tex": 11753,
     "source_words_including_tex": 1841,

@@ -689,6 +689,61 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-bfss-equivalence-map",
+      "field": "quantum-gravity",
+      "archive_slug": "bfss-equivalence-map",
+      "title": "Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-22",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 13,
+      "source_path": "quantum-gravity/bfss-equivalence-map/materials",
+      "content_prefix": "ostqd-bfss-equivalence-map-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "BFSS Equivalence Maps and Modular Time",
+      "summary": {
+        "en": "When do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Follow two observers who predict the same odds but disagree about which measurements stay local."
+        },
+        "student": {
+          "en": "Compute a clock drift, a heating threshold and the sign of a finite fermion weight."
+        },
+        "expert": {
+          "en": "Trace the assumptions behind the overlap maps, spectral estimates, phase bounds and stability tests."
+        }
+      },
+      "scope": {
+        "en": [
+          "The overlap example uses a compressed SU(2) gauge singlet. Deriving the full observer algebras from the untruncated dynamics remains open.",
+          "The energy balance assumes planar scaling. The sign witness uses a finite frequency cutoff. The rotating solution is classical, with a growth threshold for one mode.",
+          "The manuscript distinguishes the bare action, harmonic confinement, surrogate models and abstract algebraic tests. Its appendices map the Lean results and numerical checks to specific claims."
+        ]
+      },
+      "hero_figure": "ostqd-bfss-equivalence-map-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-bfss-equivalence-map.pdf",
+          "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
+          "sha256": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a",
+          "page_count": 134
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

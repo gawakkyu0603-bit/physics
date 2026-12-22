@@ -1,0 +1,41 @@
+{
+  "figures": [
+    {
+      "pdf_bytes": 45155,
+      "pdf_sha256": "9616878bde9e133e97b42e94ccf5edc6740bd12f0f3033a9ef57727bdb1c16e4",
+      "png_bytes": 326285,
+      "png_sha256": "2fb252b9cdb42e1f743ec4b12cbfe7c1595e45f735a63eae5d8229749c90eb2d",
+      "stem": "fig1_modular_map_lp_evap"
+    },
+    {
+      "pdf_bytes": 48124,
+      "pdf_sha256": "b5071e471625976688de93d3cab6b13612c66797a9addd5fc082534d99bd9c84",
+      "png_bytes": 390247,
+      "png_sha256": "52b18dad13ebd4778c54974c8e903f23b22e1384c90d097094a76095f2f1c9e5",
+      "stem": "fig2_susy_3k3_stieltjes"
+    },
+    {
+      "pdf_bytes": 45985,
+      "pdf_sha256": "da512b1b2f2b2628f37fa208fbffe7d76cea2102519de402bb796ebd2ca07181",
+      "png_bytes": 391127,
+      "png_sha256": "05a74d176b9e3ac6ccb1e30894e01bce98d8f88bea55717e3a7d3595425cb0ac",
+      "stem": "fig3_pfaffian_d6_fredholm"
+    },
+    {
+      "pdf_bytes": 43666,
+      "pdf_sha256": "7eb2ea12cad98b4d8282327c01c71ab35f99e0f741f29317e10a49002f910b22",
+      "png_bytes": 379170,
+      "png_sha256": "be2a7979c1c3de3117c923d558b665eca05c1c6941c106e1ecbe245090c7f87f",
+      "stem": "fig4_fuzzys3_connes_radial"
+    },
+    {
+      "pdf_bytes": 47800,
+      "pdf_sha256": "ecbef4f4d3732e766e5bc4a83454a3b5cdc3e4eb8b9a4ff95d0cf2bc9816e53e",
+      "png_bytes": 353427,
+      "png_sha256": "8a06030e7adfaba9ab68ad1b776bcc9bfbf44b19d46936b7e9959586a5ef20a5",
+      "stem": "fig5_valley_complex_scaling_bic"
+    }
+  ],
+  "figures_generated": 5,
+  "generator": "generate_p13_figures.py"
+}

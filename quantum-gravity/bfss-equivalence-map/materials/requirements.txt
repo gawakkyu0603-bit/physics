@@ -1,0 +1,12 @@
+# Third-party Python dependencies for the 16F SU(N) BFSS Background-Independent Equivalence-Map & Six-Wall Suite
+# Reference environment: WSL2 Ubuntu 24.04 LTS, Python 3.12.3
+# Non-Python system dependencies:
+#   - Lean 4.36.0 / Mathlib4 v4.36.0 (lean4/OSTQD_P13)
+#   - TeX Live 2023/Debian (pdflatex, bibtex), poppler-utils (pdftotext, pdfinfo), and POSIX bash (scripts/build_pdf.sh)
+numpy==2.2.6
+scipy==1.17.1
+mpmath==1.3.0
+sympy==1.13.1
+matplotlib==3.10.1
+cvxpy==1.9.4
+clarabel==0.11.1
