@@ -99,11 +99,11 @@
 \maketitle
 
 \begin{abstract}
-Black-hole evaporation in holographic matrix quantum mechanics connects nonperturbative bound-state estimates, path-integral phase structure, operator-algebraic limit theory, and open-system adiabatic tracking.
+Black-hole evaporation motivates the questions studied here. We derive no evaporation rate, horizon observable or Page curve.
 This monograph presents a unified collection of analytic theorems, operator-algebraic obstructions, and quarantined numerical diagnostics motivated by evaporation in sixteen-supercharge $SU(N)$ Banks--Fischler--Shenker--Susskind (BFSS) matrix quantum mechanics.
-First, for smooth harmonic regulation $\Omega>0$, we establish closed $SO(9)$ quadrupole sum rules, parity lower bounds, an all-$N$ uniform logarithmic Yukawa energy bound, and sequential small-$\Omega$ escape criteria with an explicit Cartan dilution caveat.
+First, for smooth harmonic regulation $\Omega>0$, we establish closed $SO(9)$ quadrupole sum rules, parity lower bounds, a logarithmic Yukawa energy bound with $N$-independent constants conditional on the bosonic spread $x$, and sequential small-$\Omega$ escape criteria with an explicit Cartan dilution caveat.
 Second, for the sixteen-fermion Pfaffian, we prove all-$N\ge 2$ sign reversal at Gram rank six and order-nine complex-phase onset along an explicit path.
-For the free-fermion $SU(N)$ Haar kernel, we prove uniqueness up to rotation and single-arc analytic density factorization of the global minimizer, pure-rational enclosures of the support endpoint $b_*$ and minimum energy $\gamma_{\mathrm{H}}$ of widths below $10^{-24}$ and $3\times 10^{-49}$, respectively, all-$N$ finite-size bounds $\gamma_{\mathrm{H}}-4/N\le F_N^{\mathrm{H}}\le \gamma_{\mathrm{H}}+7/N$, a full large-deviation principle, and zero-RNG fourth-order Wick bounds on $c_{10}$.
+For the free-fermion $SU(N)$ Haar kernel, we prove uniqueness up to rotation and single-arc analytic density factorization of the global minimizer, pure-rational enclosures of the support endpoint $b_*$ and minimum energy $\gamma_{\mathrm{H}}$ of widths below $10^{-24}$ and $3\times 10^{-49}$, respectively, all-$N$ finite-size bounds $\gamma_{\mathrm{H}}-4/N\le F_N^{\mathrm{H}}\le \gamma_{\mathrm{H}}+7/N$, a full large-deviation principle, and deterministic fourth-order Wick bounds on $c_{10}$.
 Third, using Connes' $S$-invariant and the continuous-core flow of weights, we prove that the full finite-matrix Ocneanu ultraproduct cannot be a Type~$\mathrm{III}_\lambda$ ($\lambda\in(0,1]$) factor or contain a nonzero Type~$\mathrm{III}_\lambda$ central direct summand, redirecting continuum local-algebra constructions to proper observable subalgebras.
 Fourth, we prove fixed-Hamiltonian modified logarithmic Sobolev--Donsker--Varadhan tracking bounds, simultaneous global-versus-local separation along a shared path, single-qubit amplitude-damping curvature stability, and an all-$N$ spectral window for an off-shell fuzzy-sphere probe mass matrix.
 Finally, we synthesize corner-symmetry, crossed-product clock, conditional-expectation, planar-momentum, and merger boundaries, isolate semiclassical and spin-chain diagnostics in Appendix~A, provide a self-contained proof of compact-nuclearity half-sided modular triviality in Appendix~B, and document the exact scope of machine-checked Lean~4 and deterministic Python verification in Appendix~C.
@@ -122,7 +122,7 @@ A central conceptual tension is reconciling observer-local effective description
 Ten preceding preprints~\cite{Soga2026OSTQD,Soga2026OSTQDSK,Soga2026OSTQDLayer2,Soga2026OSTQDMatrixGauss,Soga2026OSTQDMatrixQRF,Soga2026OSTQDSusyRCPL,Soga2026OSTQDTypeIIIComb,Soga2026OSTQDBFSSHolonomyQRF,Soga2026OSTQDBgIndIKKTCosmo,Soga2026OSTQDMatrixKMSHSMI} analyzed finite-dimensional open-system horizons, crossed-product clocks, and gauge-constrained matrix probes, and the eleventh preprint~\cite{Soga2026OSTQDBFSSKMSHSMI} formulated nonperturbative modular-nuclearity and KMS obstructions in sixteen-supercharge $SU(N)$ BFSS quantum mechanics.
 Because~\cite{Soga2026OSTQDBFSSKMSHSMI} is a provisional unrefereed preprint, the sole external theorem imported from it---compact-nuclearity triviality for half-sided modular inclusions---is reproduced with a self-contained proof in Appendix~\ref{app:hsmi-proof}.
 
-This monograph organizes the mathematical core of our evaporation-motivated analysis into a single self-contained five-part structure.
+\paragraph{Reader's guide.}
 Part~I (Sections~\ref{sec:bfss-sum-rules}--\ref{sec:mlsi-myers}) states and proves our primary rigorous results, each accompanied by an explicit four-item Scope block separating assumptions, machine-checked Lean~4 content, analytic proofs, and deterministic numerical verification.
 Part~II (Sections~\ref{sec:operator-frameworks}--\ref{sec:planar-merger}) synthesizes operator-algebraic frameworks, prior-art reviews, abstract gluing obstructions, free-probability bounds, bath spectral criteria, and finite-dimensional operational boundaries.
 Section~\ref{sec:discussion} summarizes six genuine open nonperturbative frontiers and discloses author contributions and AI assistance.
@@ -189,7 +189,18 @@ Part~(b) is the classical contrast between Simon's bosonic confinement theorem~\
 \subsection{Master Claims Table and Notation Conventions}
 \label{sec:master-table}
 
-Table~\ref{tab:master-claims} provides a single unified index of every major claim, review synthesis, and diagnostic in this monograph, together with its exact epistemic status, platform tier, and verification backing.
+Table~\ref{tab:master-claims} indexes the results. The following map separates proof inputs from possible applications. Neither Tier~IV theorem uses a Tier~I or II estimate. Matrix rank $N$ alone does not make the BFSS Hilbert space finite dimensional, and no changing-rank evaporation dynamics is identified with the fixed-$H$ evolution.
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{5.8cm}@{}}
+\toprule
+\textbf{Proof inputs} & \textbf{Consequence} & \textbf{Open BFSS question} \\
+\midrule
+Tier~II Thm.~\ref{thm:bfss-quadrupole} and spectral positivity in~\eqref{eq:delta1-def} & Prop.~\ref{prop:sequential-escape}(b), susceptibility criterion & Control of $x$ in the large-$N$ metastable regime \\
+Finite-dimensional algebras, faithful states, free ultrafilter & Thm.~\ref{thm:ultraproduct-nogo}, full-product obstruction & Construction and type of a physical observable subalgebra \\
+Fixed $H$, Gibbs-stationary GKSL evolution and hypotheses of \S\ref{sec:mlsi-tracking} & Thm.~\ref{thm:mlsi-tracking}(a), tracking bound & Justification of an effective generator and uniform dissipation \\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \begin{table}[tbp]
 \centering
@@ -204,7 +215,7 @@ Table~\ref{tab:master-claims} provides a single unified index of every major cla
 Thm.~\ref{thm:bfss-quadrupole}: Smooth-$\Omega$ $c_3(Q_{12})$, parity LB, all-$N$ Yukawa log bound & Analytic theorem & Tier~II ($\Omega>0$ 16F BFSS); log bound conditional on $x$; static box needs $x\le 1$ & Analytic proof (\S\ref{sec:bfss-sum-rules}); Lean~4 algebraic core (Mod.~9); $D=9$ bosonic $SU(2)$ Ritz benchmark (Table~\ref{tab:yukawa-quadrupole}) \\
 Prop.~\ref{prop:sequential-escape}: Sequential $\Omega_k\downarrow 0$ regimes, $\delta_1$ detector, Cartan dilution & Analytic proposition & Tier~II/IV sequences; $[0,\infty)$ measure space; all-sequence $\delta_1\to 0\iff G_E(0)\to\infty$; Cartan dilution & Sequential proof + $\bbR^*$/Loeb Remarks (\S\ref{sec:escape-regimes}); two-atom moment witness (Fig.~\ref{fig:yukawa}, Table~\ref{tab:yukawa-quadrupole}) \\
 Thm.~\ref{thm:pfaffian}: All-$N\ge 2$ Pfaffian $r=6$ sign flip \& order-9 complex phase & Analytic + exact algebraic theorem & Tier~I 16F Pfaffian along explicit $SU(2)\hookrightarrow SU(N)$ path (not typical large-$N$ phase) & $\bbQ(\sqrt{5},i)$ Bareiss proof, $\sigma_{\min}(T_+^{(+)})>0.4276$, off-slice $\mathfrak{su}(3)^6$, order-9 series (Table~\ref{tab:pfaffian-haar}) \\
-Thm.~\ref{thm:haar-global}: Free-fermion $SU(N)$ Haar minimizer, density, $b_*,\gamma_{\mathrm{H}}$, $O(1/N)$, LDP, $c_{10}$ & Analytic + pure-rational theorem & Tier~I free-fermion Haar weight (Weyl $1/N!$ conv.; distinct from interacting BFSS phase) & Chord-then-$L^2$ analytic proof (\S\ref{sec:haar-min}); pure-\code{Fraction} $28$-dp $b_*$, $51$-dp $\gamma_{\mathrm{H}}$ ($\kappa_{\mathrm{H}}, L^2, w_K$), Wick-$P^4$ $c_{10}$ (Fig.~\ref{fig:haar}, Table~\ref{tab:pfaffian-haar}) \\
+Thm.~\ref{thm:haar-global}: Free-fermion $SU(N)$ Haar minimizer, density, $b_*,\gamma_{\mathrm{H}}$, $O(1/N)$, LDP, $c_{10}$ & Analytic + pure-rational theorem & Tier~I free-fermion Haar weight (Weyl $1/N!$ conv.; distinct from interacting BFSS phase) & Chord-then-$L^2$ analytic proof (\S\ref{sec:haar-min}); pure-\code{Fraction} $28$-dp $b_*$, $51$-dp $\gamma_{\mathrm{H}}$ ($\kappa_{\mathrm{H}}, L^2, w_K$), $c_{10}$ via~\eqref{eq:wick-rec}--\eqref{eq:taylor4-bracket} (Fig.~\ref{fig:haar}, Table~\ref{tab:pfaffian-haar}) \\
 Thm.~\ref{thm:ultraproduct-nogo} \& Prop.~\ref{prop:obs-subalgebra}: Full-ultraproduct Type~$\mathrm{III}_\lambda$ no-go \& redirection & Analytic theorem & Tier~IV abstract operator algebra; full $\cM^\cU$ \& central summands blocked; $\cM_{\mathrm{obs}}$ open & Connes $S$-invariant \& continuous-core dual flow (\S\ref{sec:ultraproduct}); App.~\ref{app:hsmi-proof} compact-$\Xi$ HSMI; restricted-periodicity witness (Table~\ref{tab:ultraproduct-hsmi}) \\
 Thm.~\ref{thm:mlsi-tracking}: Fixed-$H$ MLSI--DV tracking \& global-vs.-local separation & Analytic theorem & Tier~IV fixed-$H$ finite-dim/tensorized ($Z_{4\mathrm{D}}=\infty$ excluded); reset $r_n=2/n^2, \alpha_{\mathrm{cert}}=r_n/2$ & Analytic proofs + 3 failure models (\S\ref{sec:mlsi-tracking}); Lean~4 Mod.~8; same-path $L_n=4n$ vs.\ $L=12$ (Fig.~\ref{fig:foliation}, Table~\ref{tab:foliation-mlsi}) \\
 Prop.~\ref{prop:qubit-mlsi}: Single-qubit amplitude-damping MLSI \& GNS-sym.\ HJX lift & Analytic proposition & Tier~IV fixed-timescale single qubit; GNS symmetry required for standard HJX lift & 3-line Bloch proof (exact $\alpha=\frac{1}{2}$) + $2\times 2$ non-GNS KMS exit witness (\S\ref{sec:qubit-mlsi}); Lean~4 Mod.~2/5 \\
@@ -217,9 +228,11 @@ Appendix~\ref{app:diagnostics}: Vaidya, HP, Myers ODE, spherical RN, $D=2$ ED/HM
 \end{table}
 
 \paragraph{Notation and Conventions.}
-To eliminate symbol overloading across sections, we fix the following notation globally before first use:
+Section~\ref{sec:haar-min} treats the free Haar weight and Section~\ref{sec:myers-window} the off-shell probe. Appendix~\ref{app:formal-repro} specifies what the computational checks cover.
 \begin{itemize}
-\item \emph{Ultrafilters, frequencies, and exponents:} $\cU$ always denotes a free ultrafilter on $\bbN$; $\omega_n := 2\pi n T$ ($n\in\bbZ$) denotes Matsubara frequencies at temperature $T=\beta^{-1}$; $\varpi\in\bbR^*$ denotes an unlimited positive hyperreal in Remarks mentioning nonstandard analysis; $\omega_\beta$ denotes a $\beta$-KMS state; $\gamma_{\mathrm{H}}$ denotes the global minimum of the free-fermion $SU(N)$ Haar energy functional; $\gamma_{\mathrm{tr}}>0$ denotes the adiabatic cooling/tracking speed in Section~\ref{sec:mlsi-myers}; and $\gamma^I$ ($I=1,\dots,9$) denote the $16\times 16$ $\mathrm{Spin}(9)$ Clifford matrices.
+\item \emph{Frequencies and states.} $\omega_n=2\pi nT$ is a scalar Matsubara frequency ($n\in\bbZ$, $T=\beta^{-1}$). The functional $\omega_\beta(\cdot)$ denotes a $\beta$-KMS state.
+\item \emph{Three uses of gamma.} $\gamma_{\mathrm H}$ is the free Haar minimum, $\gamma_{\mathrm{tr}}>0$ the tracking speed parameter in Section~\ref{sec:mlsi-tracking}, and $\gamma^I$ ($1\le I\le9$) the $16\times16$ $\mathrm{Spin}(9)$ Clifford matrices.
+\item \emph{Limits.} $\cU$ denotes a free ultrafilter on $\bbN$ and $\varpi\in\bbR^*$ an unlimited positive hyperreal.
 \item \emph{BFSS moments and spectral detectors:} For the $SO(9)$ $44$-plet quadrupole $Q_{12}:=X_1^a X_2^a$ (more generally symmetric traceless $Q_{IJ}$), $m_0 := \frac{1}{9d}\sum_{1\le I\le 9}\langle \Tr(X_I^2)\rangle = x$ is the normalized mean-square bosonic spread, $m_2 := \frac{1}{9d}\sum_{1\le I\le 9}\langle \Tr(P_I^2)\rangle = p$ is the normalized mean-square momentum, $c_1(Q_{12}) := \frac{1}{2d}\langle [Q_{12},[H_{\mathrm{BFSS}}(\Omega),Q_{12}]]\rangle = m_0 = x$ is the first spectral moment, $c_3(Q_{12}) := \frac{1}{2d}\langle [B,[H_{\mathrm{BFSS}}(\Omega),B]]\rangle = \frac{9 m_2 + \Omega^2 m_0}{2} - u$ (with $B := i[H_{\mathrm{BFSS}}(\Omega),Q_{12}]$) is the normalized third spectral moment, $u := \langle H_{\mathrm{BFSS}}(\Omega)\rangle/(9d)$ is the energy per bosonic degree of freedom, $y := g\langle\Tr(\Psi_\alpha \gamma^I_{\alpha\beta}[X_I,\Psi_\beta])\rangle/(18d)$ is the normalized Yukawa expectation, and $\delta_1$ is the dimensionless first-Matsubara quadrupole ratio defined in~\eqref{eq:delta1-def}.
 \item \emph{Operator-algebraic, clock, and thermodynamic quantities:} $\rho_{\mathrm{loc}}$ denotes a localized reduced density operator; $D_{\mathrm{coh}}:=D(\rho_{\mathrm{loc}}\|\mathcal{D}(\rho_{\mathrm{loc}}))$ denotes coherence relative entropy in the modular eigenbasis; $C_{\mathrm{clock}}:=\lim_{\sigma_x\to\infty}\sigma_x^2\Delta S(\sigma_x)$ is the asymptotic clock-spread entropy coefficient; $S_{\mathrm{edge}}(\beta)$ is the edge-mode entanglement entropy at inverse temperature $\beta$; $E_{\mathrm{cent}}$ denotes a conditional expectation onto a center or centralizer subalgebra; $K_u$ denotes a unitary intertwiner/embedding kernel or finite-rank partial-isometry operator; $N_{\mathrm{BH,eq}}$ denotes the equilibrium deconfined block rank in partial deconfinement; $\kappa_{\mathrm{spinodal}}$ and $\kappa_{\mathrm{coex}}$ denote the dimensionless spinodal and global-coexistence box thresholds in the 4D Hawking finite-box microcanonical stability diagnostic; $\|\Gamma\|_{L^2}$ denotes the $L^2$ Christoffel norm along an ingoing null geodesic; and \emph{(L0)/Gate~I} refers to the leading modular-nuclearity / split-property gate separating compact from non-compact nuclearity maps $\Xi_{\cN\subset\cM}$.
 \end{itemize}
@@ -237,6 +250,8 @@ To eliminate symbol overloading across sections, we fix the following notation g
 
 \subsection{Closed \texorpdfstring{$SO(9)$}{SO(9)} Quadrupole Sum Rules and All-\texorpdfstring{$N$}{N} Uniform Yukawa Bound}
 \label{sec:bfss-quadrupole}
+
+\noindent\textbf{Dependence on the spread.} Equation~\eqref{eq:yukawa-log-bound} holds for every regulated Gibbs state considered here. Using this estimate to obtain a uniform numerical ceiling on $u$ requires independent control of the mean-square spread $x$ as the regulator is removed. The static box uses $x\le1$. Establishing such control in the large-$N$ metastable regime remains open.
 
 At $\Omega>0$, the quadratic confining term $\frac{1}{2}\Omega^2\sum_{1\le I\le 9}\Tr(X_I^2)$ lifts the flat valleys of Definition~\ref{def:bfss} while avoiding hard-wall Dirichlet boundary anomalies in the third spectral sum rule~\cite{BelloniRobinett2008}.
 Because the Yukawa interaction is linear in $X_I$ and bounded in norm by $C_{N,g}\|X\|_F$ on the finite-dimensional fermionic Fock space $\cH_F$ ($\dim\cH_F=2^{8d}$), it is infinitesimally form-bounded relative to the bosonic harmonic oscillator $H_{\mathrm{HO}}(\Omega):=\frac{1}{2}\sum_I\Tr(P_I^2+\Omega^2 X_I^2)$, while the quartic commutator term $V_{\mathrm{YM}}:=-\frac{g^2}{4}\sum_{I,J}\Tr([X_I,X_J]^2)\ge 0$ is nonnegative.
@@ -337,7 +352,7 @@ G_E(\omega_n) &:= G_{\mathrm{zero}}\delta_{n,0} + 2\int_{(0,\infty)} \frac{1}{s+
 \label{eq:delta1-def}
 \end{align}
 where $\omega_n=2\pi n T$, the integrand $s\mapsto s^2/(s+\omega_n^2)$ is extended continuously to $0$ at $s=0$ (reducing to the kernel $s$ at $n=0$), and the singular infrared static susceptibility $G_E(0)=G_{\mathrm{zero}}+2\int_{(0,\infty)} s^{-1}\,d\mu_\Omega(s)$ is treated separately from $\Sigma_n$.
-We state the asymptotic small-$\Omega$ behavior directly in standard sequential form first.
+The equal-energy contribution $G_{\mathrm{zero}}$ is nonnegative. In an energy basis its terms are positive multiples of $\beta e^{-\beta E_a}|\langle a|Q_{12}|b\rangle|^2$ for $E_a=E_b$, with $\langle Q_{12}\rangle=0$ by isotropy.
 
 \begin{proposition}[Sequential Small-$\Omega$ Escape Regimes, $\delta_1$ Equivalence, and Cartan Dilution]
 \label{prop:sequential-escape}
@@ -377,18 +392,21 @@ In Phase~II, $x_k\to\infty$ with $w_k\to 0$ preserves $u_k\le c_0+\frac{3}{2}T\l
 In Phase~III, Lemma~\ref{lem:bfss-susy}(a) gives $H_{\mathrm{BFSS}}(\Omega_k)=H_{\mathrm{BFSS}}(0)+\frac{1}{2}\Omega_k^2\sum_I\Tr(X_I^2)=\frac{1}{16}\sum_{\alpha=1}^{16}Q_\alpha^2+\frac{1}{2}\Omega_k^2\sum_I\Tr(X_I^2)\ge \frac{1}{2}\Omega_k^2\sum_I\Tr(X_I^2)$, forcing $w_k\le u_k$ unconditionally.
 Substituting $x_k=2w_k/\Omega_k^2$ into~\eqref{eq:yukawa-log-bound} and applying $\ln(1+2w_k/\Omega_k^2)\le\ln(1+2w_k)+\ln(1+\Omega_k^{-2})$ together with the elementary Legendre bound $\frac{3}{2}T\ln(1+2w)\le\frac{1}{2}w+C(T)$ ($C(T):=\frac{1}{4}(6T\ln(6T)-6T+1)\ge 0$) yields $w_k \le 2c_0(\lambda,T,\Omega_k)+2C(T)+3T\ln(1+\Omega_k^{-2}) = O(\ln(1/\Omega_k))$.
 
-(b) Combining Theorem~\ref{thm:bfss-quadrupole}(a)--(c) with $|y|\le\frac{4}{3}\sqrt{2\lambda x}$ bounds $c_{3,k}=5u_k-\frac{9}{2}y_k-\Omega_k^2 x_k \le 5(c_0+\frac{3}{2}T\ln(1+x_k)) + 6\sqrt{2\lambda x_k}$.
-Together with $x_k c_{3,k}\ge\frac{15}{16}$, this implies first that $x_k$ is bounded away from $0$ uniformly in $k$, and second that $r_k:=c_{3,k}/x_k$ is uniformly bounded above and obeys $r_k\to 0$ whenever $x_k\to\infty$.
+(b) \emph{Uniformity in the ranks.} Fix $\lambda,T>0$. With $\Omega_k\le\Omega_1$, evaluating the minimum in~\eqref{eq:yukawa-log-bound} at any one fixed $a>0$ gives $C:=\sup_k c_0(\lambda,T,\Omega_k)<\infty$ independently of the ranks. Equations~\eqref{eq:c3-identity}--\eqref{eq:yukawa-log-bound} and $|y_k|\le\frac43\sqrt{2\lambda x_k}$ give
+\[
+\frac{15}{16x_k}\le c_{3,k}\le F(x_k),\qquad F(x):=5C+\tfrac{15}{2}T\ln(1+x)+6\sqrt{2\lambda x}.
+\]
+Since $xF(x)\to0$ at zero, $x_k\ge m>0$. Since $F(x)/x\to0$ at infinity, $r_k=c_{3,k}/x_k\le R:=\sup_{x\ge m}F(x)/x<\infty$ and $r_k\to0$ whenever $x_k\to\infty$. No relation between $N_k$ and $\Omega_k$ is required.
 On any subsequence with bounded $x_k\le X<\infty$, Cauchy--Schwarz bounds $G_E(\omega_1)$ both above ($\le X/\omega_1^2$) and strictly away from zero:
 \[
 G_E(\omega_1)
 \ge \frac{\bigl(2\int_{(0,\infty)} d\mu_{\Omega_k}(s)\bigr)^2}{2\int_{(0,\infty)}(s+\omega_1^2)\,d\mu_{\Omega_k}(s)}
 = \frac{x_k^2}{c_{3,k} + \omega_1^2 x_k}
-= \frac{x_k}{r_k + \omega_1^2} > 0,
+= \frac{x_k}{r_k + \omega_1^2} \ge \frac{m}{R+\omega_1^2}>0,
 \]
 so $\delta_1(\Omega_k)\to 0\iff G_E(0)\to\infty$.
 On any subsequence with $x_k\to\infty$, writing $u:=1/s$ and $\bar u:=\int_{(0,\infty)} s^{-1}\,d\bbP_{\Omega_k}(s)\ge 1/r_k$ (by Jensen's inequality on $s\mapsto s^{-1}$), concavity of $\phi(u):=u/(1+\omega_1^2 u)$ on $(0,\infty)$ yields by Jensen's inequality $G_E(\omega_1)/x_k \le \phi(\bar u) = \bar u/(1+\omega_1^2\bar u)$; since $G_E(0)/x_k = G_{\mathrm{zero}}/x_k + \bar u \ge \bar u \ge 1/r_k$, we obtain simultaneously $G_E(0)\ge x_k/r_k\to\infty$ and $\delta_1(\Omega_k) \le (1+\omega_1^2\bar u)^{-1} \le r_k/(r_k+\omega_1^2)\to 0$.
-Passing to subsequences establishes~\eqref{eq:delta1-equiv} along every sequence $(N_k,\Omega_k)$ with $\Omega_k\downarrow 0$.
+If either implication in~\eqref{eq:delta1-equiv} failed, one could extract a subsequence on which its conclusion fails by a fixed margin, then a further subsequence with bounded $x_k$ or $x_k\to\infty$. Both cases contradict the preceding bounds.
 
 (c) On the closed half-line $[0,\infty)$, compact sets are closed bounded subsets $[0,\Lambda_0]$, so Markov's inequality $\int_{s>\Lambda_0} s\,d\bbP_{\Omega_k}(s) \le \Lambda_0^{-\varepsilon}\int_{[0,\infty)} s^{1+\varepsilon}\,d\bbP_{\Omega_k}(s) \to 0$ as $\Lambda_0\to\infty$ uniformly in $k$ gives both tightness of $\{d\bbP_{\Omega_k}\}$ on $[0,\infty)$ (whereas on the open half-line $(0,\infty)$, the bounded-second-moment sequence $\frac{1}{2}(\delta_{1/k}+\delta_2)$ eventually sends at least half of its mass outside every compact subset) and $\Delta_{\mathrm{seq}}=0$.
 In particular, $\varepsilon=1$ corresponds to uniform boundedness of $\int_{[0,\infty)} s^2\,d\bbP_{\Omega_k}(s) = c_5(Q_{12})/x_k$, and uniform integrability of the continuous bounded-by-$s$ kernel $s\mapsto s^2/(s+\omega_n^2)$ on $[0,\infty)$ ensures that $\Sigma_n$ converges without UV loss along every weakly convergent subsequence of $d\bbP_{\Omega_k}$ on $[0,\infty)$.
@@ -501,6 +519,9 @@ Equation~\eqref{eq:pfaffian-order9} proves small-coupling complex-phase existenc
 \subsection{Free-Fermion \texorpdfstring{$SU(N)$}{SU(N)} Haar-Kernel Minimization, Analytic Density, Pure-Rational Bounds, LDP, and Zero-RNG \texorpdfstring{$c_{10}$}{c\_10}}
 \label{sec:haar-min}
 
+\paragraph{Relation to the interacting theory.}
+At fixed holonomy the normalized trace for eight complex adjoint fermions (sixteen real components) at $g=0$ gives the cosine product in~\eqref{eq:haar-cn}. Each conjugate root pair contributes $(1+e^{it})(1+e^{-it})/4=\cos^2(t/2)$ per complex species. The bosonic trace is absent. The finite-size estimate in~\eqref{eq:fn-bounds} compares this free integral with its own continuum minimum. We obtain no error bound for replacing the interacting Gibbs state by this weight at high temperature, weak coupling or large $N$.
+
 In the free-fermion limit ($g=0$, antiperiodic fermions on $S^1_\beta$) of $SU(N)$ BFSS, integrating out the sixteen adjoint Majorana fermions over the normalized group Haar measure $dU$ on $SU(N)$ and applying the Weyl integration formula~\cite{KatzSarnak1999} (p.~116; cf.~\cite{GrossWitten1980,Wadia1980,AharonyMarsanoMinwalla2004}) produces the nonnegative integral
 \begin{align}
 c_N
@@ -594,7 +615,7 @@ and the empirical spectral measures $L_N := N^{-1}\sum_{j=1}^N \delta_{\theta_j}
 8.70403912\times 10^{-64} \le c_{10} \le 8.70534700\times 10^{-64}
 \qquad (\text{relative width } \le 1.503\times 10^{-4}),
 \end{equation}
-giving the certified outward $6$-dp enclosure $\log_{10}c_{10}\in[-63.060280,-63.060213]$, strictly nested inside the first-order Jensen bracket $[8.63508\times 10^{-64}, 1.677284\times 10^{-63}]$ and cleanly separated from the leading-order asymptote $-100\gamma_{\mathrm{H}}/\ln 10\approx -64.63$.
+where the interval for $c_{10}$ in~\eqref{eq:c10-wick} lies strictly inside the first-order Jensen bracket $[8.63508\times10^{-64},1.677284\times10^{-63}]$. On the logarithmic scale, $\log_{10}c_{10}\in[-63.060280,-63.060213]$ (outward rounding), distinct from the leading estimate $-100\gamma_{\mathrm H}/\ln10\approx-64.63$. The proof of part~(d) gives the Wick recursion~\eqref{eq:wick-rec} and the Taylor remainder bounds~\eqref{eq:taylor4-bracket}.
 \end{enumerate}
 \end{theorem}
 
@@ -818,7 +839,7 @@ For any sequence of finite-dimensional von Neumann algebras $\{(\cM_N,\varphi_N)
 \begin{scopeblock}
 \item \emph{Assumptions:} Tier~IV abstract operator algebra; finite-dimensional $\cM_N$ with faithful states $\varphi_N$; arbitrary free ultrafilter $\cU$.
 \item \emph{Formalized:} Hilbert-space orthogonal-projection contraction, product-state conditional-expectation strong$^*$ contraction, and Takesaki/Borchers matrix no-go checks reside in Lean~4 Module~10 (\code{Ultraproduct\-HSMI\-AndHaar}; Appendix~\ref{app:formal-repro}); finite-dimensional spectral rounding, the periodic modular identity, and Connes' $S$-invariant classification lie outside Lean.
-\item \emph{Analytic:} Finite-dimensional spectral rounding, the periodic modular identity, and Connes' $S$-invariant classification~\cite{Connes1973,Connes1974AlmostPeriodic,AndoHaagerup2014} are proved directly below.
+\item \emph{Analytic:} Finite-dimensional spectral rounding, the periodic modular identity, and the resulting obstruction are proved below using Connes' classification and the modular action on ultraproducts~\cite{Connes1973,Connes1974AlmostPeriodic,AndoHaagerup2014}.
 \item \emph{Numerical:} Quantized modular periodicity $\max\|(\rho'_N)^{i2\pi/h}-e^{i\phi_N}\1\|_{\mathrm{op}}\le 4.43\times 10^{-15}$ audited in Table~\ref{tab:ultraproduct-hsmi}.
 \end{scopeblock}
 

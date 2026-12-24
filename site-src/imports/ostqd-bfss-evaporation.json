@@ -345,5 +345,23 @@
       "description": "A conditional expectation can change the product of two transports on a triple overlap."
     }
   ],
-  "readme": "# Reproducing the BFSS estimates\n\nRun these commands from this directory on a clean working copy. Check hashes before building.\n\n```sh\nsha256sum -c SHA256SUMS\nbash scripts/build_pdf.sh\npython3 -m venv .venv\n. .venv/bin/activate\npython3 -m pip install -r requirements.txt\npython3 -u -B -W error scripts/run_p12_verification.py --out /tmp/ostqd12-results.json\n(cd lean4 && lake exe cache get && lake build)\n```\n\nUse [the reproduction commands](VERIFICATION.md#6-independent-reproduction-commands) for the two-pass numerical run and figure generation. The standalone runner skips an optional internal hygiene scan. Compare the per-script hashes in [the numerical manifest](results/full_24_sha256.json). TeX installations can differ in their fonts and PDF bytes.\n\nConsult [the formal map](lean4/FORMAL_TO_CLAIM_MAP.md), [the recorded build](lean4/CLEAN_BUILD_LOG.txt) and [the prior work comparison](PRIOR_ART.md). Analytic limits and the physical identification of observable algebras require separate arguments.\n"
+  "readme": "# Reproducing the BFSS estimates\n\nRun these commands from this directory on a clean working copy. Check hashes before building.\n\n```sh\nsha256sum -c SHA256SUMS\nbash scripts/build_pdf.sh\npython3 -m venv .venv\n. .venv/bin/activate\npython3 -m pip install -r requirements.txt\npython3 -u -B -W error scripts/run_p12_verification.py --out /tmp/ostqd12-results.json\n(cd lean4 && lake exe cache get && lake build)\n```\n\nUse [the reproduction commands](VERIFICATION.md#6-independent-reproduction-commands) for the two-pass numerical run and figure generation. The standalone runner skips an optional internal hygiene scan. Compare the per-script hashes in [the numerical manifest](results/full_24_sha256.json). TeX installations can differ in their fonts and PDF bytes.\n\nConsult [the formal map](lean4/FORMAL_TO_CLAIM_MAP.md), [the recorded build](lean4/CLEAN_BUILD_LOG.txt) and [the prior work comparison](PRIOR_ART.md). Analytic limits and the physical identification of observable algebras require separate arguments.\n",
+  "published_correction": {
+    "basis": "b4f2f422149acbd7ccd02e912aaf7c438a6c1f49",
+    "scope": "Clarify the proof dependencies, uniformity and free-sector scope. Compare the Wick and Jensen intervals on the same scale. Original import hashes above refer to the archived upload.",
+    "files": [
+      {
+        "path": "VERIFICATION.md",
+        "sha256": "55b2a675286b0ebc562598451424a1c684094b83843a93d57bd9787b0b12f05a"
+      },
+      {
+        "path": "paper/main.pdf",
+        "sha256": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922"
+      },
+      {
+        "path": "paper/main.tex",
+        "sha256": "344d07f67d23dd036ffadece2b9b6addc7ec0c640696a18a9ad621da60e49aa3"
+      }
+    ]
+  }
 }

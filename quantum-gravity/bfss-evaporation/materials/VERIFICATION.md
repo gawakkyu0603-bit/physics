@@ -10,13 +10,15 @@
 
 ## 1. Executive Verification Summary
 
+The complete Python and Lean results below are the archived computational records. The manuscript build was repeated twice. Targeted checks independently reproduced the two-atom example, the Haar normalization at N = 2, and the fourth-order Wick bounds at N = 10. Both the Wick interval and the wider Jensen interval compare values of the integral on the same scale.
+
 | Verification Gate | Command / Target | Measured Outcome |
 |---|---|---|
 | **Lean 4.36.0 Clean Build** | `lake build` (`OSTQD_P12`, 10 core modules + `AxiomsCheck`) | `7,248` jobs in `77.92` seconds (reusing prebuilt Mathlib4 v4.36.0 `.olean` cache while compiling all `12` local `OSTQD_P12` files from scratch); `0 Replayed`; `0` errors; `0` non-module warnings (`344` upstream Mathlib4 `module`-system import warning lines grouped under `20` Lake `⚠` header glyphs); `148/148` public declarations (`66` theorems + `82` definitions/structures/inductives) |
 | **Lean Axiom & Bijection Audit** | `OSTQD_P12/AxiomsCheck.lean` + `scripts/audit_p12_hygiene.py` | Exact 1-to-1 `#print axioms` bijection (`148/148`); `0` forbidden tokens (`sorry`, `admit`, `axiom`, `unsafe`, `native_decide`, etc.); standard Lean axioms only (`propext`: 146, `Quot.sound`: 146, `Classical.choice`: 141, zero-axiom declarations: 2) |
 | **Deterministic Python Suite (24/24)** | `scripts/run_p12_verification.py` (2 consecutive runs; deps in `requirements.txt`) | `24/24` scripts pass; `100%` two-run bitwise-identical raw stdout & canonical JSON SHA-256; workspace manifest canonical SHA-256 `1d09a63c50905e535a4cef4422b6923bf82645492c7c679fdc0c1db2ab2ca496` (`audited_clean`) / standalone unpacked-archive canonical manifest SHA-256 `20041ba549dd8324e3142c58f9accd7e98e9bfd1bcaa09f38a7d60cc058fdd65` (`skipped_standalone`) |
 | **Deterministic Vector Figures (4/4)** | `scripts/generate_p12_figures.py` (2 consecutive runs) | `4/4` vector PDF figures (`fig1`--`fig4`) bitwise-identical across consecutive runs; `0` warnings under `-W error`; `0` internal IDs or path leaks (`results/figures_manifest.json` SHA-256 `ebebc00a...`; `fig4` `7f71e7a8...`) |
-| **4-Pass Deterministic Monograph PDF** | `bash scripts/build_pdf.sh` (2 consecutive runs) | `63` pages, `1,264,804` B; two-run bitwise-identical SHA-256 `cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461`; `ZERO_WARNINGS`; `BIB_CLEAN` |
+| **4-Pass Deterministic Monograph PDF** | `bash scripts/build_pdf.sh` (2 consecutive runs) | `63` pages, `1,270,369` B; two-run bitwise-identical SHA-256 `1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922`; `ZERO_WARNINGS`; `BIB_CLEAN` |
 
 ---
 
@@ -39,13 +41,13 @@ The Lean 4.36.0 package `OSTQD_P12` builds cleanly against Mathlib4 v4.36.0 (`la
 
 ## 3. Monograph PDF Build
 
-The monograph `paper/main.tex` compiles via the deterministic 4-pass script `scripts/build_pdf.sh` (`pdflatex` -> `bibtex` -> `pdflatex` -> `pdflatex` with `SOURCE_DATE_EPOCH=1700000000`):
+The monograph `paper/main.tex` compiles via the deterministic 4-pass script `scripts/build_pdf.sh` (`pdflatex` -> `bibtex` -> `pdflatex` -> `pdflatex` -> `pdflatex` with `SOURCE_DATE_EPOCH=1700000000`):
 
-- **Consecutive Build Determinism**: Run 1 and Run 2 produce bitwise-identical `paper/main.pdf` (`63` pages, `1,264,804` B, SHA-256 `cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461`).
+- **Consecutive Build Determinism**: Run 1 and Run 2 produce bitwise-identical `paper/main.pdf` (`63` pages, `1,270,369` B, SHA-256 `1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922`).
 
 ---
 
-The build produced no LaTeX or BibTeX warnings. All 215 bibliography keys are cited. The source contains 17 tables and four PDF figures.
+The build produced no LaTeX or BibTeX warnings. All 215 bibliography keys are cited. The source contains 17 numbered tables, one unnumbered dependency map and four PDF figures.
 
 ## 4. Cryptographic File Manifest (55 files, excluding this record)
 
@@ -53,9 +55,9 @@ The build produced no LaTeX or BibTeX warnings. All 215 bibliography keys are ci
 
 - `PRIOR_ART.md` -- `24,997` B, `56` lines, SHA-256 `b001b5698e5743d053b5f5674fb28693e8499aea2fb5555bca66680aeb16051d`
 - `requirements.txt` -- `662` B, `10` lines, SHA-256 `7d3573f16289e1fcd9fd03845c16928fd92fa42a44d1ee2d1b16084909410c5f`
-- `paper/main.tex` -- `255,471` B, `1,973` lines, SHA-256 `08d706aa009f04048e792ae9698f8850cd72587e28740bdfb1852c630767f15e`
+- `paper/main.tex` -- `258,073` B, `1,994` lines, SHA-256 `344d07f67d23dd036ffadece2b9b6addc7ec0c640696a18a9ad621da60e49aa3`
 - `paper/references.bib` -- `87,026` B, `2,497` lines, SHA-256 `bca3c912ec5eab9f2a6667c657db18ff5d74fef1a75a20c14eda2a9f971eb5dd`
-- `paper/main.pdf` -- `1,264,804` B, SHA-256 `cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461`
+- `paper/main.pdf` -- `1,270,369` B, SHA-256 `1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922`
 - `paper/figures/fig1_gluing_cocycle_holonomy.pdf` -- `40,629` B, SHA-256 `0b2d1043133810ac898343e99ecf08ef158ee08fe544600af75a266e5db1d9e9`
 - `paper/figures/fig2_hyperfinite_foliation_qot.pdf` -- `43,069` B, SHA-256 `cfc3452c8c04b7c91ce0cba69b278fc534ae475771e4b2170c44b54a9c6c0ee1`
 - `paper/figures/fig3_yukawa_trichotomy_loeb.pdf` -- `48,672` B, SHA-256 `80275be3b99e8b5d121b6b415639f2140ccd6caccad6b86fcd07fca6cb8c9d83`
