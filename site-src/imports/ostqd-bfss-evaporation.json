@@ -1,6 +1,6 @@
 {
-  "archive": "OSTQD12_aiXiv.zip",
-  "archive_sha256": "629c3688050281ef8c0369681e5d96832c46c415d30d5e3cf1ae20c5985b96d5",
+  "archive": "OSTQD12_materials.zip",
+  "archive_sha256": "ff249f68fb16b815284c6e84026cb6c72f4097eb5c37eab6fdd3d04af9437b0b",
   "source_prefix": "paper12_bfss_dynamic_evap_diamond_gluing/",
   "destination": "quantum-gravity/bfss-evaporation/materials",
   "paper": {
@@ -57,7 +57,7 @@
         "label": "Paper",
         "path": "downloads/ostqd-bfss-evaporation.pdf",
         "source_path": "quantum-gravity/bfss-evaporation/materials/paper/main.pdf",
-        "sha256": "cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461",
+        "sha256": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922",
         "page_count": 63
       }
     ],
@@ -68,7 +68,7 @@
     "label": "Paper",
     "path": "downloads/ostqd-bfss-evaporation.pdf",
     "source_path": "quantum-gravity/bfss-evaporation/materials/paper/main.pdf",
-    "sha256": "cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461",
+    "sha256": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922",
     "page_count": 63
   },
   "files": [
@@ -78,7 +78,7 @@
     },
     {
       "path": "VERIFICATION.md",
-      "sha256": "ae1b5d9f757e9856833d2f34b2d8cb2cde2985e2bf5c7255540cf098ba07a30f"
+      "sha256": "55b2a675286b0ebc562598451424a1c684094b83843a93d57bd9787b0b12f05a"
     },
     {
       "path": "lean4/CLEAN_BUILD_LOG.txt",
@@ -166,11 +166,11 @@
     },
     {
       "path": "paper/main.pdf",
-      "sha256": "cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461"
+      "sha256": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922"
     },
     {
       "path": "paper/main.tex",
-      "sha256": "08d706aa009f04048e792ae9698f8850cd72587e28740bdfb1852c630767f15e"
+      "sha256": "344d07f67d23dd036ffadece2b9b6addc7ec0c640696a18a9ad621da60e49aa3"
     },
     {
       "path": "paper/references.bib",
@@ -346,22 +346,9 @@
     }
   ],
   "readme": "# Reproducing the BFSS estimates\n\nRun these commands from this directory on a clean working copy. Check hashes before building.\n\n```sh\nsha256sum -c SHA256SUMS\nbash scripts/build_pdf.sh\npython3 -m venv .venv\n. .venv/bin/activate\npython3 -m pip install -r requirements.txt\npython3 -u -B -W error scripts/run_p12_verification.py --out /tmp/ostqd12-results.json\n(cd lean4 && lake exe cache get && lake build)\n```\n\nUse [the reproduction commands](VERIFICATION.md#6-independent-reproduction-commands) for the two-pass numerical run and figure generation. The standalone runner skips an optional internal hygiene scan. Compare the per-script hashes in [the numerical manifest](results/full_24_sha256.json). TeX installations can differ in their fonts and PDF bytes.\n\nConsult [the formal map](lean4/FORMAL_TO_CLAIM_MAP.md), [the recorded build](lean4/CLEAN_BUILD_LOG.txt) and [the prior work comparison](PRIOR_ART.md). Analytic limits and the physical identification of observable algebras require separate arguments.\n",
-  "published_correction": {
-    "basis": "b4f2f422149acbd7ccd02e912aaf7c438a6c1f49",
-    "scope": "Clarify the proof dependencies, uniformity and free-sector scope. Compare the Wick and Jensen intervals on the same scale. Original import hashes above refer to the archived upload.",
-    "files": [
-      {
-        "path": "VERIFICATION.md",
-        "sha256": "55b2a675286b0ebc562598451424a1c684094b83843a93d57bd9787b0b12f05a"
-      },
-      {
-        "path": "paper/main.pdf",
-        "sha256": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922"
-      },
-      {
-        "path": "paper/main.tex",
-        "sha256": "344d07f67d23dd036ffadece2b9b6addc7ec0c640696a18a9ad621da60e49aa3"
-      }
-    ]
+  "original_import": {
+    "archive_sha256": "629c3688050281ef8c0369681e5d96832c46c415d30d5e3cf1ae20c5985b96d5",
+    "pdf_sha256": "cdbdbf2510b8f15a445d85001a685cd3b7198f0072f8a22071e3571652a74461",
+    "source_commit": "b4f2f422149acbd7ccd02e912aaf7c438a6c1f49"
   }
 }
