@@ -1,0 +1,48 @@
+# aiXiv records and PDF timestamps
+
+The aiXiv links identify the papers and their public editions. Each [OpenTimestamps](https://opentimestamps.org/) file below covers the exact PDF in the same row. A link to an earlier edition does not extend a timestamp to that edition. Check the SHA-256 digest before using a receipt.
+
+## Repository PDFs
+
+| Paper | aiXiv record | Editions on aiXiv | Repository PDF | Timestamp |
+| --- | --- | --- | --- | --- |
+| [Paper 1](../quantum-gravity/observer-separated-two-time-quantum-dynamics/README.md) | [aixiv.261213.000001](https://aixiv.science/abs/aixiv.261213.000001) | [v1.0](https://aixiv.science/abs/aixiv.261213.000001v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261213.000001v1.1) · [v1.2](https://aixiv.science/abs/aixiv.261213.000001v1.2) | [PDF](../docs/downloads/ostqd.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd.pdf.ots) |
+| [Paper 2](../quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/README.md) | [aixiv.261213.000002](https://aixiv.science/abs/aixiv.261213.000002) | [v1.0](https://aixiv.science/abs/aixiv.261213.000002v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261213.000002v1.1) | [PDF](../docs/downloads/ostqd-sk-jt.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-sk-jt.pdf.ots) |
+| [Paper 3](../quantum-gravity/observer-separated-selective-instruments-type-ii/README.md) | [aixiv.261213.000003](https://aixiv.science/abs/aixiv.261213.000003) | [v1.0](https://aixiv.science/abs/aixiv.261213.000003v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261213.000003v1.1) | [PDF](../docs/downloads/ostqd-layer2-type2.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-layer2-type2.pdf.ots) |
+| [Paper 4](../quantum-gravity/autonomous-matrix-block-open-dynamics/README.md) | [aixiv.261213.000008](https://aixiv.science/abs/aixiv.261213.000008) | [v1.0](https://aixiv.science/abs/aixiv.261213.000008v1.0) | [PDF](../docs/downloads/ostqd-matrix-gauss.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-matrix-gauss.pdf.ots) |
+| [Paper 5](../quantum-gravity/cross-perspective-rigidity-matrix-qrf/README.md) | [aixiv.261213.000009](https://aixiv.science/abs/aixiv.261213.000009) | [v1.0](https://aixiv.science/abs/aixiv.261213.000009v1.0) | [PDF](../docs/downloads/ostqd-matrix-qrf-rs.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-matrix-qrf-rs.pdf.ots) |
+| [Paper 6](../quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/README.md) | [aixiv.261213.000010](https://aixiv.science/abs/aixiv.261213.000010) | [v1.0](https://aixiv.science/abs/aixiv.261213.000010v1.0) | [PDF](../docs/downloads/ostqd-susy-matrix-rcpl.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-susy-matrix-rcpl.pdf.ots) |
+| [Paper 7](../quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/README.md) | [aixiv.261213.000011](https://aixiv.science/abs/aixiv.261213.000011) | [v1.0](https://aixiv.science/abs/aixiv.261213.000011v1.0) | [PDF](../docs/downloads/ostqd-typeiii-comb-sym-bath.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-typeiii-comb-sym-bath.pdf.ots) |
+| [Paper 8](../quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/README.md) | [aixiv.261213.000012](https://aixiv.science/abs/aixiv.261213.000012) | [v1.0](https://aixiv.science/abs/aixiv.261213.000012v1.0) | [PDF](../docs/downloads/ostqd-bfss-holonomy-qrf-selection.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-holonomy-qrf-selection.pdf.ots) |
+| [Paper 9](../quantum-gravity/background-independent-matrix-obstructions/README.md) | [aixiv.261213.000013](https://aixiv.science/abs/aixiv.261213.000013) | [v1.0](https://aixiv.science/abs/aixiv.261213.000013v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261213.000013v1.1) | [PDF](../docs/downloads/ostqd-background-independent-ikkt.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-background-independent-ikkt.pdf.ots) |
+| [Paper 10](../quantum-gravity/matrix-kms-aliasing-hsmi/README.md) | [aixiv.261213.000014](https://aixiv.science/abs/aixiv.261213.000014) | [v1.0](https://aixiv.science/abs/aixiv.261213.000014v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261213.000014v1.1) | [PDF](../docs/downloads/ostqd-matrix-kms-hsmi.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-matrix-kms-hsmi.pdf.ots) |
+| [Paper 11](../quantum-gravity/bfss-kms-hsmi-foundation/README.md) | [aixiv.261214.000001](https://aixiv.science/abs/aixiv.261214.000001) | [v1.0](https://aixiv.science/abs/aixiv.261214.000001v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261214.000001v1.1) | [PDF](../docs/downloads/ostqd-bfss-kms-hsmi-foundation.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-kms-hsmi-foundation.pdf.ots) |
+| [Paper 12](../quantum-gravity/bfss-evaporation/README.md) | [aixiv.261217.000004](https://aixiv.science/abs/aixiv.261217.000004) | [v1.0](https://aixiv.science/abs/aixiv.261217.000004v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261217.000004v1.1) | [PDF](../docs/downloads/ostqd-bfss-evaporation.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-evaporation.pdf.ots) |
+| [Paper 13](../quantum-gravity/bfss-equivalence-map/README.md) | [aixiv.261224.000009](https://aixiv.science/abs/aixiv.261224.000009) | [v1.0](https://aixiv.science/abs/aixiv.261224.000009v1.0) | [PDF](../docs/downloads/ostqd-bfss-equivalence-map.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-equivalence-map.pdf.ots) |
+| [D-CTC](../independent-letters/dctc-schur-weyl/README.md) | [aixiv.261215.000002](https://aixiv.science/abs/aixiv.261215.000002) | [v1.0](https://aixiv.science/abs/aixiv.261215.000002v1.0) | [PDF](../docs/downloads/dctc-schur-weyl.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/dctc-schur-weyl.pdf.ots) |
+
+[SHA-256 checksums](SHA256SUMS) cover the 14 repository PDFs. The [independent D-CTC letter](../independent-letters/dctc-schur-weyl/README.md) is listed separately from the OSTQD series.
+
+## Paper 13
+
+The repository PDF and the aiXiv submission have different bylines and contribution statements. Choose the receipt for the file you have. The submission digest was computed from the file supplied to aiXiv. If a download has a different digest, this receipt cannot verify that copy.
+
+| PDF | SHA-256 | Timestamp |
+| --- | --- | --- |
+| [Repository](../docs/downloads/ostqd-bfss-equivalence-map.pdf) | `80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-equivalence-map.pdf.ots) |
+| [aiXiv submission](https://aixiv.science/pdf/aixiv.261224.000009v1.0.pdf) | `6e8a6b11367feaab79b923aef70a3965f9c0dda9089ec2444aa7825f3a841a6e` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/aixiv.261224.000009v1.0.pdf.ots) |
+
+## Verification
+
+These receipts were first requested on 25 December 2026 UTC. At issuance four calendars returned pending attestations. A pending receipt still needs a Bitcoin attestation for independent verification. Even a verified timestamp establishes a bound on when the exact file existed. It cannot establish authorship or an earlier submission date.
+
+From the repository root, check all repository PDFs with `sha256sum -c timestamps/SHA256SUMS`. To inspect one receipt, download the PDF and its matching `.ots` file into the same directory. Keep the PDF filename and add `.ots` to it for the receipt. For example, with the [OpenTimestamps client](https://github.com/opentimestamps/opentimestamps-client) installed, run the following on local copies.
+
+```sh
+sha256sum ostqd.pdf
+ots info ostqd.pdf.ots
+ots upgrade ostqd.pdf.ots
+ots verify ostqd.pdf.ots
+```
+
+The upgrade step checks the calendars for a Bitcoin attestation and may update the local receipt. If it is still pending, try again later. The client uses a local Bitcoin Core node for independent verification. A digest match alone only confirms the file identity.

@@ -164,6 +164,8 @@ Google and Bing ownership-verification files inside `docs/` are maintained separ
 
 ## 7. Publish the materials
 
+For each new paper or revision, link the public aiXiv record from the repository and paper indexes once it is live. Add the version-specific URL, PDF SHA-256 and matching OpenTimestamps file to the [timestamp index](timestamps/README.md). Reuse a matching receipt, keep earlier proofs, and timestamp distinct submission and repository PDFs separately. Check the published links and digests. Distinguish pending calendar receipts from verified Bitcoin attestations.
+
 Review the actual diff before committing. Include the intended research files, catalog and article sources, updated public documentation, generated `docs/` files, build records, and output manifest. Avoid committing temporary execution environments or review correspondence as public explanatory documents. Use a branch and pull request when appropriate to the repository's workflow, and publish the agreed changes to `main`.
 
 If a current materials directory has a `PUBLICATION_MANIFEST.json`, update its size and SHA-256 records to match that directory's current public files, excluding the manifest itself. Preserve independent source hashes and fixed manifests inside existing Release assets. Do not rebuild a fixed distribution merely because website descriptions changed.

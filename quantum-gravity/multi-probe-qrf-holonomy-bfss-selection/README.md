@@ -15,7 +15,7 @@ The eighth OSTQD study derives multi-probe readout rigidity and collective singl
 | Theorems 5–6 / Proposition 1 | Spin(9) Clifford identities, planar response, one-loop asymptotic BO bounds and BMN diagnostics. |
 | Propositions 2–4 | Restricted zero-dimensional reconstruction obstructions, literature-based BFSS selection and scoped collapse constraints. |
 
-[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-bfss-holonomy-qrf-selection.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000012) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

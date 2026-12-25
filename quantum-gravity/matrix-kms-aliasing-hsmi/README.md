@@ -14,7 +14,7 @@ Continuing the background-independent obstructions of Paper 9, this study examin
 | Theorem 4 / Proposition 2 | Matrix KMS operator perspectives, the finite-moment CAR bound, planar numerical intervals, conditional SOS certificates, exact BFSS/BMN sum-rule constraints and intrinsic-vs-ambient gauge tests. |
 | Theorem 5 | Universal finite-Gram compression positivity and inherited continuum shift composition. |
 
-[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-matrix-kms-hsmi.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000014) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

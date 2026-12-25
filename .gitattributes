@@ -6,3 +6,4 @@
 *.whl binary
 *.npz binary
 *.h5 binary
+*.ots binary

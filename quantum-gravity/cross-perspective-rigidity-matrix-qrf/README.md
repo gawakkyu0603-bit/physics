@@ -14,7 +14,7 @@ The fifth OSTQD study classifies exactly repeatable instruments and bounds every
 | Dressed dictionaries and finite rank | SW and radial-string comparisons, compatible-domain Pechukas criterion, degree-four fixed-N Gram rank, not dynamical evaporation. |
 | Controlled finite bath | Informative versus uninformative readout, near-peripheral modes, fresh reset and retained-bath memory. |
 
-[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-matrix-qrf-rs.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000009) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

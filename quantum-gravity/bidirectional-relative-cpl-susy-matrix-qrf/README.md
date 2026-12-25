@@ -14,7 +14,7 @@ The sixth OSTQD study establishes prior-free bidirectional relative repeatabilit
 | Theorem 4 | Centered commuting cluster overlaps, exterior crossovers, canonical coupling thresholds and reduced infall. |
 | Propositions 2–3 | Single-color graded Clifford selection, uniformly bounded perturbative families, reduced SYM controls; no continuum evaporation claim. |
 
-[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification boundary](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-susy-matrix-rcpl.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000010) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification boundary](materials/VERIFICATION.md)
 
 ## English reading guides
 

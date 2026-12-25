@@ -8,7 +8,7 @@ This paper distinguishes an isolated hard-walled BFSS core, conditional interact
 
 ## Read and cite
 
-- [Original manuscript (75 pages)](materials/paper/main.pdf)
+- [Original manuscript (75 pages)](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-bfss-kms-hsmi-foundation.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261214.000001)
 - [General readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/general.html) · [STEM readers](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/student.html) · [Specialists](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/expert.html)
 - [Research materials and reproduction instructions](materials/README.md)
 - [Citation metadata](CITATION.cff)

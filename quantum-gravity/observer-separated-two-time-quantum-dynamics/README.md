@@ -10,7 +10,7 @@ In a four-dimensional Hawking-pair model, two clock Hamiltonians commute globall
 
 State restriction and algebra closure, a sharp energy-variance bound for exterior dissipation, a two-qubit visibility test, joint recovery channels, spectral pinching and unassisted compression.
 
-[aiXiv](https://aixiv.science/abs/aixiv.261213.000001) · [PDF](v1/paper/main.pdf) · [Research materials and reproduction](v1/README.md) · [Prior literature](v1/PRIOR_ART.md) · [Verification scope](v1/VERIFICATION.md)
+[aiXiv](https://aixiv.science/abs/aixiv.261213.000001) · [PDF](v1/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd.pdf.ots) · [Research materials and reproduction](v1/README.md) · [Prior literature](v1/PRIOR_ART.md) · [Verification scope](v1/VERIFICATION.md)
 
 ## English reading guides
 

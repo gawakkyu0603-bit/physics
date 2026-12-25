@@ -6,7 +6,7 @@ Yohtaro Soga · December 13, 2026
 
 Conditional steering obstructions and contextual Born records; a general semifinite entropy split and conditional gravity identity; uniformly sharp polar pullback bounds; causal sequential emission and five distinct branch-coupling checks.
 
-[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-layer2-type2.pdf.ots) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

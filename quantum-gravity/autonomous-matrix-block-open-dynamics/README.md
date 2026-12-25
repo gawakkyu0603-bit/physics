@@ -14,7 +14,7 @@ The fourth OSTQD study tests earlier observer-separated constraints in gauged ma
 | Finite-N trace codes | Single-matrix bosonic trace relations, physical Gram matrices and exact intertwining criterion; specific interacting leakage. |
 | Selective records | Relative central-sector interference, joint mismatch bounds, existential Kraus freedom, sector entropy concentration and trace scaling. |
 
-[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-matrix-gauss.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000008) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

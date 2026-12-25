@@ -15,7 +15,7 @@ The microscopic scaling theorem and the conditional clock tests use separate ass
 | Theorem 4 | Weyl-invariant conditional clock sum rules and specified matter-frame DESI comparisons. |
 | Theorem 5 | Conditional thermal scaling, GW transfer benchmark, reduced orientifold holonomy. |
 
-[PDF](materials/paper/main.pdf) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-background-independent-ikkt.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000013) · [Materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 

@@ -6,7 +6,7 @@ A quantum register can return in several consistent states while the ordinary sy
 
 ## Reading and citation
 
-[Manuscript](materials/paper/main.pdf) · [Reading overview](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) · [aiXiv](https://aixiv.science/abs/aixiv.261215.000002) · [Citation](CITATION.cff)
+[Manuscript](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/dctc-schur-weyl.pdf.ots) · [Reading overview](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) · [aiXiv](https://aixiv.science/abs/aixiv.261215.000002) · [Citation](CITATION.cff)
 
 - [General readers](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/general.html) follow a two-slot example.
 - [Students](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/student.html) derive the midpoint bound and the Choi test.

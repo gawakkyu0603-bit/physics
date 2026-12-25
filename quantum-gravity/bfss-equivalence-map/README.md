@@ -2,7 +2,9 @@
 
 Yohtaro Soga · 22 December 2026 · 134 pages
 
-[Manuscript](materials/paper/main.pdf) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)
+[Manuscript](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-bfss-equivalence-map.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261224.000009) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)
+
+The aiXiv submission uses a different byline and contribution statement. For the [submitted PDF](https://aixiv.science/pdf/aixiv.261224.000009v1.0.pdf), use its [separate timestamp (.ots)](../../timestamps/aixiv.261224.000009v1.0.pdf.ots). Compare the [SHA-256 values](../../timestamps/README.md#paper-13) before verifying.
 
 When do two observers agree on a shared quantum measurement? A finite singlet example separates agreement from modular invariance. The paper also tests thermal bounds, fermion signs and rotating matrix geometries in BFSS.
 

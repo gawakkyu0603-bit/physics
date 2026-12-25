@@ -14,7 +14,7 @@ The seventh OSTQD study extends relative cross-perspective consistency to arbitr
 | Theorem 4 | Radial Riesz split, Sylvester/BFG identities, ordered partial FP slice, geometric relative-rate criterion and classical finite-matrix infall. |
 | Theorem 5 and Corollary 1 | Exact two-step Gaussian comb at zero probe splitting, constrained probability floor, effective unprojected planar baths and a conditional Type III1 classification of the bath CCR algebra. |
 
-[PDF](materials/paper/main.pdf) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
+[PDF](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-typeiii-comb-sym-bath.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000011) · [Research materials and reproduction](materials/README.md) · [Prior literature](materials/PRIOR_ART.md) · [Verification scope](materials/VERIFICATION.md)
 
 ## English reading guides
 
