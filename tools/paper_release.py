@@ -91,7 +91,8 @@ def build(tag):
     receipt(pdf, proof)
     files[proofname] = proof
     catalog = read("timestamps/README.md").decode().splitlines()
-    row, = (line for line in catalog if line.startswith("| [") and f"../docs/{doc['path']})" in line)
+    row, = (line for line in catalog if line.startswith("| [")
+            and "https://aixiv.science/abs/" in line and f"../docs/{doc['path']})" in line)
     urls = re.findall(r"\((https://aixiv\.science/abs/aixiv\.\d{6}\.\d{6}(?:v\d+\.\d+)?)\)", row)
     ensure(len(urls) >= 2 and all(v.startswith(urls[0] + "v") for v in urls[1:]), "aiXiv record mismatch")
     home = f"https://gawakkyu0603-bit.github.io/physics/en/{p['field']}/{p['slug']}/index.html"
