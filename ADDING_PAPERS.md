@@ -172,18 +172,9 @@ Review the actual diff before committing. Include the intended research files, c
 
 If a current materials directory has a `PUBLICATION_MANIFEST.json`, update its size and SHA-256 records to match that directory's current public files, excluding the manifest itself. Preserve independent source hashes and fixed manifests inside existing Release assets. Do not rebuild a fixed distribution merely because website descriptions changed.
 
-A GitHub Release is optional. When one is appropriate, tag the intended publication commit with a paper-specific name, prepare only the assets that actually exist, and describe their current contents and use. A paper without a supplement does not need a supplement asset. For example:
+For every new research paper and revision, follow the [signed release procedure](PAPER_RELEASES.md). Use a verified signed commit, a fresh signed paper tag, SHA-256 manifests and OpenTimestamps receipts. Stage the assets before publishing an immutable release, then verify GitHub's release attestation and each asset. Preserve all preceding tags and files.
 
-```sh
-git tag -a star-modes-v1.0.0 -m 'Publish the stellar oscillations paper'
-git push origin star-modes-v1.0.0
-gh release create star-modes-v1.0.0 --verify-tag \
-  --title 'Stellar oscillations paper' \
-  --notes-file /path/to/prepared-release-description.md \
-  /path/to/star-modes-v1-main.pdf /path/to/SHA256SUMS
-```
-
-Use actual filenames and a prepared description of the paper, resources, and usage. Existing tags and assets remain fixed. GitHub's automatic source ZIP and tarball contain the repository tree at the tag; they do not add runtimes omitted from Git. A paper-specific complete distribution should state its own contents.
+Request [Software Heritage Save Code Now](https://archive.softwareheritage.org/save/) for the public Git origin after each publication or revision. Confirm the archived revision and paper directory, retain their SWHIDs and record outstanding requests separately.
 
 Confirm that the `main` / `docs` Pages deployment succeeds and that the public URLs match the checked files. Publication is complete only after the repository and required live resources are available.
 
