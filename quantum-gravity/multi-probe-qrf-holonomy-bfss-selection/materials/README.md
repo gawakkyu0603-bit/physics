@@ -8,7 +8,7 @@ Yohtaro Soga · December 5, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript (PDF)](paper/main.pdf) | 54 pages, 144 references. |
+| [Manuscript (PDF)](paper/main.pdf) | 55 pages, 144 references. |
 | [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript source and four vector PDF figures. |
 | [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 66 audited declarations in five substantive modules; supplied Lean 4.36.0 clean-build record. |
 | [Numerical runner](python/run_all_paper8.py) · [Dependencies](scripts/requirements-lock.txt) · [Results](python/paper8_results.json) · [Verification JSON](docs/numerical_verification.json) | Four numerical modules; 27/27 programmatic verdicts and 5,245 scientific numeric leaves (plus two metadata leaves) in the supplied audit. |
@@ -43,3 +43,7 @@ The 42-case sensitivity scan imports the holonomy solver from the python directo
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=python python3 additional_check.py
 ```
+
+## Bandwidth sensitivity
+
+The [confined scan](bandwidth_check.py) and its [output](bandwidth_output.txt) include the full-band effective width and low-window weight at three input widths and three grid sizes. Run `PYTHONPATH=python python3 bandwidth_check.py` in this directory. The first three rows give the overlap example, followed by grid size, relative input width, residual, effective width and window weight.
