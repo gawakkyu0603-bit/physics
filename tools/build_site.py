@@ -23,12 +23,12 @@ from bs4 import BeautifulSoup
 
 try:
     from .site_catalog import (CatalogError, GENERATED_MANIFEST, document_for,
-                              generated_page_paths, is_ownership_file,
+                              generated_page_paths, standalone_guide_paths, is_ownership_file,
                               load_catalog, paper_documents, paper_page_path,
                               safe_relative_path, sitemap_filename)
 except ImportError:
     from site_catalog import (CatalogError, GENERATED_MANIFEST, document_for,
-                             generated_page_paths, is_ownership_file,
+                             generated_page_paths, standalone_guide_paths, is_ownership_file,
                              load_catalog, paper_documents, paper_page_path,
                              safe_relative_path, sitemap_filename)
 
@@ -291,7 +291,50 @@ def paper_index_list(papers,page,lang):
         items.append(f'<li><h3><a href="{url(page,papath(p,lang))}">{ea(label)}</a></h3>{description}</li>')
     return '<ul class="paper-index">'+''.join(items)+'</ul>'
 
+def series_papers(slug):
+    if slug=='openphysics-bench':
+        return [p for p in CATALOG['papers'] if p['field']=='openrsi-physics' and p['slug'].startswith('problem-')]
+    papers=[p for p in CATALOG['papers'] if p['field']==slug]
+    if slug=='openrsi-physics':
+        papers=[p for p in papers if not p['slug'].startswith('problem-')]
+        for key,item in CATALOG['research_series']['standalone'].items():
+            papers.append(dict(field=slug,slug=key,title=item['title'],summary={'en':item['summary']}))
+        papers.sort(key=lambda p:re.match(r'pc([0-9]+)',p['slug'])[1])
+    return papers
+
+def series_index(page,lang,slug=None):
+    items=CATALOG['research_series']['collections']
+    summary='Research by Yohtaro Soga. Choose a series to find papers, reading guides and reproducible calculations.'
+    title='Physics research'
+    if slug:
+        item=next(i for i in items if i['slug']==slug)
+        title,summary=item['title'],item['summary']
+    body=f'<section class="hero archive-hero"><div class="hero-inner"><p class="eyebrow">Physics / Research archive</p><h1>{ea(title)}</h1><p class="lead">{ea(summary)}</p></div></section>'
+    if slug:
+        other='openphysics-bench' if slug=='openrsi-physics' else 'openrsi-physics'
+        label=next(i['title'] for i in items if i['slug']==other)
+        body+=f'<main id="main" class="catalog"><nav class="collection-links"><a href="{url(page,lang+"/index.html")}">All series</a> · <a href="{url(page,lang+"/"+other+"/index.html")}">{ea(label)}</a></nav>'
+        body+='<section class="catalog-intro"><h2>Papers</h2>'+paper_index_list(series_papers(slug),page,lang)+'</section>'
+    else:
+        body='<div class="series-home">'+body+'</div><main id="main" class="series-grid">'
+        groups=items+[dict(slug=f['slug'],title=f['name'][lang],summary=f['summary'][lang])
+                      for f in CATALOG['fields'] if f['slug'] not in {i['slug'] for i in items}]
+        for item in groups:
+            group=item['slug']
+            count=len(series_papers(group))
+            action='View the paper' if count==1 else f'Browse {count} papers'
+            body+=f'<a class="series-entry" href="{url(page,lang+"/"+group+"/index.html")}"><h2>{ea(item["title"])}</h2><p>{ea(item["summary"])}</p><span>{action} <b aria-hidden="true">→</b></span></a>'
+    html=shell(page,lang,title,summary,body+'</main>')
+    style=f'<link rel="stylesheet" href="{url(page,"assets/series.css")}">'
+    write(page,html.replace('</head>',style+'</head>'))
+
 def collection_index(page,lang,field=None):
+    if CATALOG.get('research_series'):
+        if not field:
+            return series_index(page,lang)
+        if field['slug']=='openrsi-physics':
+            series_index(f'{lang}/openphysics-bench/index.html',lang,'openphysics-bench')
+            return series_index(page,lang,field['slug'])
     title=field['name'][lang] if field else 'Physics research'
     subtitle=field['summary'][lang] if field else 'Research papers and reading guides, organized by field. Explore each paper and its available materials.'
     body=f'''<section class="hero"><div class="hero-inner"><p class="eyebrow">Physics / Research archive</p><h1>{ea(title)}</h1><p class="lead">{ea(subtitle)}</p></div></section><main id="main" class="catalog">'''
@@ -439,6 +482,12 @@ def build(root=DEFAULT_ROOT):
                 catalog_page(lang)
                 for field in CATALOG['fields']:catalog_page(lang,field=field)
             root_index()
+            # These existing guides are linked and indexed, never overwritten.
+            if CATALOG.get('research_series'):
+                for relative in standalone_guide_paths(CATALOG):
+                    if not contained_path(existing_docs,relative).is_file():
+                        raise CatalogError(f'Missing standalone guide: {relative}')
+                    GENERATED_PAGES.add(relative)
             expected=generated_page_paths(CATALOG)
             if GENERATED_PAGES!=expected:
                 raise CatalogError(f'Generated HTML pages differ from the selected catalog: {sorted(GENERATED_PAGES ^ expected)}')

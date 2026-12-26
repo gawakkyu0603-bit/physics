@@ -124,6 +124,9 @@ def paper_page_path(paper, lang, name='index'):
 
 def generated_page_paths(catalog):
     paths = {'index.html'}
+    if 'research_series' in catalog:
+        paths.add('en/openphysics-bench/index.html')
+        paths.update(standalone_guide_paths(catalog))
     for lang in catalog['languages']:
         paths.add(f'{lang}/index.html')
         for field in catalog['fields']:
@@ -306,10 +309,28 @@ def normalize_catalog(data):
     return catalog
 
 
+def standalone_guide_paths(catalog):
+    """Separately maintained PC guides stay at their published addresses."""
+    return {f'en/openrsi-physics/{slug}/{guide}.html'
+            for slug in catalog.get('research_series', {}).get('standalone', {})
+            for guide in ('index', 'general', 'student', 'expert')}
+
+
 def load_catalog(root):
     path = Path(root) / 'site-src' / 'catalog.json'
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, json.JSONDecodeError) as exc:
         raise CatalogError(f'Cannot read catalog {path}: {exc}') from exc
+    layout = path.with_name('research-series.json')
+    if layout.is_file():
+        try:
+            series = json.loads(layout.read_text(encoding='utf-8'))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise CatalogError(f'Cannot read research series {layout}: {exc}') from exc
+        existing = {p['slug'] for p in data['papers'] if p['field'] == 'openrsi-physics'}
+        for slug in series['standalone']:
+            if not re.fullmatch(r'pc[0-9]+(?:-[a-z0-9-]+)?', slug) or slug in existing:
+                raise CatalogError(f'Invalid or duplicate standalone PC entry: {slug}')
+        data['research_series'] = series
     return normalize_catalog(data)

@@ -1,0 +1,42 @@
+{
+  "collections": [
+    {
+      "slug": "quantum-gravity",
+      "title": "OSTQD research series",
+      "summary": "How does a limited view of a quantum system change its dynamics? These papers trace that question from small systems to models of gravity."
+    },
+    {
+      "slug": "independent-letters",
+      "title": "Independent short letters",
+      "summary": "Self-contained studies in physics. The first letter examines when a closed timelike curve can have a unique observable output."
+    },
+    {
+      "slug": "openrsi-physics",
+      "title": "OpenRSI-Physics series",
+      "summary": "Proofs and partial results for Physics Commons problems, ordered by PC number. Each paper links to the official discussion and reproduction files."
+    },
+    {
+      "slug": "openphysics-bench",
+      "title": "OpenPhysics-Bench",
+      "summary": "Exact bounds, constructions and counterexamples for benchmark and Frontier problems. The guides distinguish analytical results from benchmark scores."
+    }
+  ],
+  "standalone": {
+    "pc90964": {
+      "title": "PC-90964 · Two-flavor neutrino tomography for BV profiles at all but countably many slopes",
+      "summary": "For any fixed matter profile of bounded variation, adding a linear trend gives uniqueness up to reversal for all but at most countably many admissible slopes."
+    },
+    "pc90967": {
+      "title": "PC-90967 · No return of pair entanglement in ideal Dicke superradiance",
+      "summary": "For every finite ensemble in the ideal model, an entangled pair stays entangled at every later finite time. The proof establishes the missing time ordering above 32 emitters."
+    },
+    "pc90983": {
+      "title": "PC-90983 · The fastest matched photon is optimal under opposite frequency drift",
+      "summary": "The matched photon with minimum arrival-time variance also minimizes the leading transfer error when two qubits drift in opposite directions."
+    },
+    "pc90984": {
+      "title": "PC-90984 · A fixed dimension prefactor for five-level catalytic work extraction",
+      "summary": "The dimension needed to extract nearly all available work has a fixed asymptotic prefactor in the five-level model. The proof characterizes it by two limiting profiles."
+    }
+  }
+}
