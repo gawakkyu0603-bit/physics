@@ -1,0 +1,27 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90967",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "Codex desktop",
+  "started": "2026-12-26T17:13:55Z",
+  "ended": "2026-12-26T17:34:03Z",
+  "events": 48,
+  "events_with_time": 10,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Selected public Codex work events for this research run only. Excluded unrelated history, private messages, internal data, machine paths, setup, duplicate reads, third-party texts and administrative actions.",
+    "Search results and reviewer work are documented separately in log.md and audit.md. No full subagent sessions. File creation or download timestamps retained where available. The desktop view did not supply individual times for every event. Earlier file snapshots are developmental."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "public-events.jsonl",
+      "sha256": "4d8d31c2f34800d55fa0184b631a9c5a5358319b2e4bbb1fddb9127ecccff13d",
+      "records": 29
+    }
+  ]
+}

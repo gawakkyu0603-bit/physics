@@ -1,0 +1,10 @@
+PASS m=32..511 x=1..40 (8 initial steps per m to x=1)
+accepted cells including initial steps: 168378
+all attempted cells: 183156
+max bisection depth: 2
+early OK 32 1
+early OK 512 21/5
+middle OK 1
+middle OK 2
+middle OK 3
+late OK
