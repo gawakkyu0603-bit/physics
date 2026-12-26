@@ -2,7 +2,7 @@ name: Verify current paper links in the research series
 on:
   push:
     branches: [ostqd-series-links-20261226]
-    paths: ['.github/workflows/verify-series-links.yml', 'site-src/**', '*.zip']
+    paths: ['.github/workflows/verify-series-links.yml', 'site-src/**', 'tools/check_public_presentation.py']
 permissions:
   contents: write
 jobs:

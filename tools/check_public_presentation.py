@@ -32,6 +32,7 @@ for rel in sorted(generated_page_paths(catalog)):
         if len(members)>1:
             assert [x.get_text(" ",strip=True) for x in soup.select(".series-list li")]==[f"Paper {p['series_order']} — {p['title']}" for p in members], rel
             links=soup.select(".series-list li > a[href]")
+            lang=rel.split("/",1)[0]
             targets=[paper_page_path(p,lang,"index") for p in members]
             assert [posixpath.normpath(posixpath.join(posixpath.dirname(rel),a["href"])) for a in links]==targets, rel
             current=paper_page_path(paper,lang,"index")
