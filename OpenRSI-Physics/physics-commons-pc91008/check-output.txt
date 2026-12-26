@@ -1,0 +1,14 @@
+Degree, maximizing x for one unit, upper ratio (ceiling in millionths)
+1 1 685854
+2 1 821306
+3 0 962042
+4 0 997386
+5 0 977827
+6 0 994764
+First interruption at each step 2201 through 2225, period 2
+First interruption at each step 2226 through 2248, period 2
+First interruption at each step 2249 through 2260, period 2
+First interruption at each step 2261 through 2350, period 2
+First interruption at each step 2351 through 2374, period 2
+First interruption at each step 2375 through 2499, period 2
+Full-grid replays: 299
