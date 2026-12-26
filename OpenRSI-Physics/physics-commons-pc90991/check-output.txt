@@ -1,0 +1,11 @@
+Python 3.14.11  NumPy 2.4.2  SciPy 1.17.1
+angular coefficients (3456) and squared means, max absolute error 1.776e-14
+rim Bessel cancellation, max absolute error 7.105e-15
+finite profile, max absolute error of rescaled q-block on tested modes
+n=  64   block 2.888889e-01   vanishing perturbation row 1.426e-15
+n= 125   block 1.268939e-01   vanishing perturbation row 1.348e-15
+n= 256   block 5.988341e-02   vanishing perturbation row 3.290e-15
+n= 511   block 2.892743e-02   vanishing perturbation row 3.077e-15
+n=1024   block 1.454421e-02   vanishing perturbation row 3.056e-15
+direct projection vs full and reduced Jacobi bases, max error 2.301e-14
+Checks passed. Finite floating-point tests only.
