@@ -8,7 +8,7 @@ Yohtaro Soga · December 5, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript (PDF)](paper/main.pdf) | 53 pages, 144 references. |
+| [Manuscript (PDF)](paper/main.pdf) | 54 pages, 144 references. |
 | [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript source and four vector PDF figures. |
 | [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 66 audited declarations in five substantive modules; supplied Lean 4.36.0 clean-build record. |
 | [Numerical runner](python/run_all_paper8.py) · [Dependencies](scripts/requirements-lock.txt) · [Results](python/paper8_results.json) · [Verification JSON](docs/numerical_verification.json) | Four numerical modules; 27/27 programmatic verdicts and 5,245 scientific numeric leaves (plus two metadata leaves) in the supplied audit. |
@@ -35,3 +35,11 @@ lake env lean OSTQD_BFSS_HOLONOMY_QRF/AxiomCheck.lean
 ```
 
 From the materials directory, run `bash scripts/build_pdf.sh` with a suitable TeX installation. Cite the [stable public PDF](https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-holonomy-qrf-selection.pdf). Supplied verification records are distinct from independent reproduction by the site builder. The manuscript's scientific content and author contribution disclosure are retained.
+
+## Supplementary calculation
+
+The 42-case sensitivity scan imports the holonomy solver from the python directory. Each row gives the number of grid intervals, phase, first moment, relative width, low-frequency weight, full-band response, final iteration residual and iteration count. The [script](additional_check.py) and [output](additional_output.txt) are separate from the original audit totals. Run the following command from this directory. The recorded calculation used Python 3.12, NumPy 2.3.5 and SciPy 1.17.0.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=python python3 additional_check.py
+```

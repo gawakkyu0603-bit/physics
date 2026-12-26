@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 50 pages and SHA-256 `e07241ce6395a3a0234cac8f7301b70435dc07246bc7517c91c8dbda75017a46`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Verification Report, Primary-Source Citation Audit, and Formal-to-Claim Boundary
 
 This document records the exact boundary between machine-checked Lean 4.36.0 theorems (and the explicit physical hypotheses they accept as inputs), unformalized infinite-dimensional operator-algebraic and continuum analytical bridges (including the five libraries currently absent from Mathlib4 v4.36.0), deterministic single-threaded Python regression and verification checks, bundled official Cobaya DESI datasets, deterministic vector figure generation, the warning-free four-pass deterministic LaTeX/PDF build, and the primary-source citation audit for *Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models*.

@@ -8,7 +8,7 @@ Yohtaro Soga · December 14, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript](paper/main.pdf) | 49 pages, 143 references. |
+| [Manuscript](paper/main.pdf) | 50 pages, 143 references. |
 | [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) · [Build script](scripts/build_pdf.sh) | Original manuscript and four vector figures. |
 | [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 52 audited public declarations (41 theorems and 11 definitions), in five substantive modules. |
 | [Numerical runner](python/run_all_paper9.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Results](python/paper9_results.json) · [Verification JSON](docs/numerical_verification.json) | Five modules, 27 computed verdicts and 7,326 scientific numeric leaves, as recorded in the supplied audit. |

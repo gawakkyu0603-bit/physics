@@ -132,6 +132,20 @@ To separate established theorems and standard literature from our new results an
 \end{table}
 
 % =============================================================================
+\subsection*{What survives a change of assumptions?}
+The master-field (MF) inner product uses a limit of $\langle\mathrm{Tr}(A^\dagger B)/N\rangle$ on words. The generalized free field (GFF) construction uses connected covariance of centred invariant traces, with smearing where needed. We assume no intertwiner between the two GNS spaces. The continuum modular statements in Theorems 1 and 5 use the GFF order of limits, first large $N$, then removal of the ultraviolet regulator, then temporal refinement. Theorem 1(c) separates norm loss from a fixed-point defect on a finite grid. Even a vanishing defect on one vector cannot certify equality of algebras.
+
+\begin{itemize}
+\item Theorem 2 concerns MF. Quartic word differentiation alone yields length at most $2m+1$ and coefficient weight at most $c_0^m(2m-1)!!$. With implemented dynamics and uniform bound $B$ this gives a Taylor radius at least $1/(2c_0B^2)$. Without the bounded master-field assumption or another estimate, this argument decides neither half-line equality nor proper inclusion.
+\item Theorem 3 uses moment geometry. In Theorem 4 the finite-moment CAR inequality $|\Delta|\le(1-1/N)\sqrt{y_2p_2}$ and the BMN relaxation ray do not use the planar Marinari--Parisi interval. At $\mu=6,\beta=1$ substitution tests $x_2=s^4$ with $y_2=s$ or $1/s$ for $s\ge10$. This checks feasibility in the relaxation.
+\item For Proposition 2(2), the lift on $[a,b]$ obeys $y_2^2\le z\le(a+b)y_2-ab$. Subtraction gives slack at most $(b-a)^2/4$. Widening that interval requires a new optimization. Dropping factorization changes the blocks themselves.
+\end{itemize}
+
+\paragraph{Accuracy of the two numerical routes.}
+The Level-1 interval is padded by $10^{-5}$, followed by six updates with padding $10^{-6}$. For the sign-free CAR choice, QICS at gap and feasibility tolerances $10^{-8}$ gives $[0.47039359,0.80463522]$ for $H/N^2$ with absolute primal--dual gaps $2.97$ and $4.17$ in units of $10^{-9}$. Freeing $\Delta$ moves the upper estimate to $0.89249366$. These stopping diagnostics provide no rigorous error enclosure.
+
+At $\tau=8$ the inputs are $R_1(0.5),R_1(2)$, distinct from the horizon data at argument 1. The unscaled witness matrix with rows $1,u,u^2,(u+1/4)^{-1},(u+4)^{-1}$, $u=\omega^2$, has condition number about $1.67\times10^7$. HiGHS at feasibility tolerance $10^{-9}$ proposes coefficients. Rational verification encloses the Simpson sums and tails, bounds interpolation and dual tails and checks the five weights at all four corners. Outward rounding gives $[0.74368732,0.74368781]$, width $4.90\times10^{-7}$, slightly larger than the underlying $4.8453\times10^{-7}$.
+
 \section{Definitions, Representations, Smearing, and Limit-Order Conventions}
 \label{sec:definitions}
 % =============================================================================

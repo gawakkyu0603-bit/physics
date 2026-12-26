@@ -4,7 +4,7 @@
 
 ## Manuscript and provenance
 
-- [Original PDF](paper/main.pdf), 75 pages; [TeX source](paper/main.tex); [bibliography](paper/references.bib), 210 entries.
+- [Manuscript PDF](paper/main.pdf), 75 pages; [TeX source](paper/main.tex); [bibliography](paper/references.bib), 210 entries.
 - [Prior-art analysis](PRIOR_ART.md), [verification report](VERIFICATION.md), [formal-to-claim map](lean4/FORMAL_TO_CLAIM_MAP.md), [checksums](SHA256SUMS).
 - Four original vector PDFs in [paper/figures](paper/figures/), with accessible figures in the reading guides.
 - [Lean 4 project](lean4/), [Python scripts](scripts/) and [numerical results and audit manifests](data/).
