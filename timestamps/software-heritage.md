@@ -58,3 +58,25 @@ The [full visit](https://archive.softwareheritage.org/api/1/origin/save/2810817/
 | Paper 13 | [`swh:1:dir:3a59d6edb415207c54f8499a111bd1d67b439555`](https://archive.softwareheritage.org/swh:1:dir:3a59d6edb415207c54f8499a111bd1d67b439555/) | [`swh:1:cnt:da7809ffd7f5d776d436ec1c4f628231397aff8b`](https://archive.softwareheritage.org/swh:1:cnt:da7809ffd7f5d776d436ec1c4f628231397aff8b/) |
 | Paper 14 | [`swh:1:dir:3f567589b37f66f9fd1a45238a8ad28134d7e6db`](https://archive.softwareheritage.org/swh:1:dir:3f567589b37f66f9fd1a45238a8ad28134d7e6db/) | [`swh:1:cnt:2df193a54332e7af59648be2f723e4586d38e253`](https://archive.softwareheritage.org/swh:1:cnt:2df193a54332e7af59648be2f723e4586d38e253/) |
 | D-CTC | [`swh:1:dir:cd7e9af4e42fb04e62775775c13e9414e4e5fd4f`](https://archive.softwareheritage.org/swh:1:dir:cd7e9af4e42fb04e62775775c13e9414e4e5fd4f/) | [`swh:1:cnt:23e37aef1a2ab14e46e4c1e95922d634b556a459`](https://archive.softwareheritage.org/swh:1:cnt:23e37aef1a2ab14e46e4c1e95922d634b556a459/) |
+
+### Signed distributions
+
+The [archive visit](https://archive.softwareheritage.org/api/1/origin/save/2810977/) includes the signed distribution revision [`swh:1:rev:def8fd5e26c57b52e63279721831d53beff2bb96`](https://archive.softwareheritage.org/swh:1:rev:def8fd5e26c57b52e63279721831d53beff2bb96/) and the following tag objects.
+
+| GitHub distribution | Archived tag |
+|---|---|
+| [ostqd-01-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-01-v2) | [`swh:1:rel:bca406e830134b50890ae7c48f2d4c1832a9ed8c`](https://archive.softwareheritage.org/swh:1:rel:bca406e830134b50890ae7c48f2d4c1832a9ed8c/) |
+| [ostqd-02-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-02-v2) | [`swh:1:rel:cd23275af5a2f08390fee6f4a102d02f1c22c820`](https://archive.softwareheritage.org/swh:1:rel:cd23275af5a2f08390fee6f4a102d02f1c22c820/) |
+| [ostqd-03-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-03-v2) | [`swh:1:rel:8240c72befbd7860ee213a47c136cc922811b1c9`](https://archive.softwareheritage.org/swh:1:rel:8240c72befbd7860ee213a47c136cc922811b1c9/) |
+| [ostqd-04-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-04-v2) | [`swh:1:rel:5cb998105a1bbcb342b053f6bf7e1048d8f54b7a`](https://archive.softwareheritage.org/swh:1:rel:5cb998105a1bbcb342b053f6bf7e1048d8f54b7a/) |
+| [ostqd-05-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-05-v2) | [`swh:1:rel:c7a0074649d534d5c51e2e883993ab34924a70b6`](https://archive.softwareheritage.org/swh:1:rel:c7a0074649d534d5c51e2e883993ab34924a70b6/) |
+| [ostqd-06-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-06-v2) | [`swh:1:rel:3ac7fced938bac67b53a5f0672b01d483fd0bf38`](https://archive.softwareheritage.org/swh:1:rel:3ac7fced938bac67b53a5f0672b01d483fd0bf38/) |
+| [ostqd-07-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-07-v2) | [`swh:1:rel:d28acf69cea644d8113be1f104a07f3effb73c3a`](https://archive.softwareheritage.org/swh:1:rel:d28acf69cea644d8113be1f104a07f3effb73c3a/) |
+| [ostqd-08-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-08-v2) | [`swh:1:rel:238d3b58fdc09b985e69b0630949fd20c7df6b61`](https://archive.softwareheritage.org/swh:1:rel:238d3b58fdc09b985e69b0630949fd20c7df6b61/) |
+| [ostqd-09-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-09-v2) | [`swh:1:rel:6a8122577315f2b9d36d4d7dc40494499560274b`](https://archive.softwareheritage.org/swh:1:rel:6a8122577315f2b9d36d4d7dc40494499560274b/) |
+| [ostqd-10-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-10-v2) | [`swh:1:rel:4fe9359b0b7f3cc78295811be21768c1a6605754`](https://archive.softwareheritage.org/swh:1:rel:4fe9359b0b7f3cc78295811be21768c1a6605754/) |
+| [ostqd-11-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-11-v2) | [`swh:1:rel:8c8b682179d82628fc5f080d6b8aa407af94106c`](https://archive.softwareheritage.org/swh:1:rel:8c8b682179d82628fc5f080d6b8aa407af94106c/) |
+| [ostqd-12-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-12-v2) | [`swh:1:rel:2869c3f9af15825831c8cee7b9969915f3f9723f`](https://archive.softwareheritage.org/swh:1:rel:2869c3f9af15825831c8cee7b9969915f3f9723f/) |
+| [ostqd-13-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-13-v2) | [`swh:1:rel:20d7d075d224c70a679eed3fc7742b5eaedcb9df`](https://archive.softwareheritage.org/swh:1:rel:20d7d075d224c70a679eed3fc7742b5eaedcb9df/) |
+| [ostqd-14-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/ostqd-14-v2) | [`swh:1:rel:fbb5242edf110d4267145c39fbf05858d5de2c6c`](https://archive.softwareheritage.org/swh:1:rel:fbb5242edf110d4267145c39fbf05858d5de2c6c/) |
+| [dctc-v2](https://github.com/gawakkyu0603-bit/physics/releases/tag/dctc-v2) | [`swh:1:rel:ce32c3c23c37b695ba80844886eab4f61bd6e928`](https://archive.softwareheritage.org/swh:1:rel:ce32c3c23c37b695ba80844886eab4f61bd6e928/) |
