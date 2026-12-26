@@ -75,7 +75,7 @@ Controlled Gauged Matrix-QRF Benchmarks}}
 
 \textbf{Matrix benchmarks.} In gauged matrix models we separate kinetic squeezing from potential effects, test dressing against oscillator cutoffs and distinguish a fresh bath from a retained bath. With a specified informative readout and fresh thermal bath, the worst joint disagreement rises from 0.0107 to 0.1639 over the sampled radial range.
 
-\textbf{Physical implication.} A model of records shared by black-hole observers must specify both the readout and bath protocol. These finite benchmarks establish no causal horizon.
+\textbf{Operational implication.} In these finite models the predicted disagreement depends on the readout and on how the bath is prepared between trials. Applying the comparison to a physical record requires specifying both.
 \end{abstract}
 
 \section{Introduction}
@@ -134,6 +134,16 @@ Commutant \& 15D $SU(3)$ bath benchmark (Sec.~\ref{sec:horizon-collapse}) & Open
 \end{tabular}
 \end{table}
 
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Comparison & Observable, quantifier and loss\\ \hline
+{[22]} & Exact simultaneous accurate readings of the same sharp observable give agreement with probability one.\\
+{[23]}, Def. 7(ii) & Conditional return to a broadened set exceeds $c$ for each state with positive first-event probability.\\
+{[24]}, Thm. 1.2 & For one normal state $\varphi$, a POVM with $\varphi(\sum_i a_i^2)>1-\xi$ admits a PVM with $\varphi(\sum_i|a_i-p_i|^2)<9\xi$.\\
+Theorem 1(b) & Every ordered joint disagreement is at most $\varepsilon$. For $\tau=1/2$ the branch trace norm is bounded by $2\sqrt{2\delta}+2\delta$ uniformly over inputs, $\delta=(M-1)\varepsilon$.\\\hline
+\end{tabular}\end{center}
+The last test controls the subnormalized output of a specified instrument, so the loss and quantifier must be fixed before comparing constants.
+
 \section{Universal Quantitative \texorpdfstring{$\varepsilon$}{epsilon}-RS Rigidity, Repeatability, and No-Go Boundaries}
 \label{sec:rs-rigidity}
 
@@ -175,6 +185,8 @@ Let $\Phi:\cB(\cH)\to\cB(\cH)$ be a finite-dimensional CPTP channel, $\{\cI_x\}_
     \normTr{\cI_x(\rho) - P_x^{(\tau)}\,\Phi(\rho)\,P_x^{(\tau)}} \;\le\; 2\sqrt{\frac{\delta}{1-\tau}} \;+\; \frac{\delta}{\tau}.
     \label{eq:universal-eps-rs-tau}
   \end{equation}
+Indeed $I-P\le(I-E_x)/(1-\tau)$ and $P\le E_x/\tau$ by the scalar inequalities on each spectral interval, for $P=P_x^{(\tau)}$. For $0<\delta<1$ the choice $\tau=1-\sqrt\delta$ gives $2\delta^{1/4}+\delta/(1-\sqrt\delta)$ for each branch and every input density matrix in trace norm.
+
   At $\tau=\frac{1}{2}$ ($P_x := \1_{(\frac{1}{2},1]}(E_x)$), this specializes to
   \begin{equation}
     \normTr{\cI_x(\rho) - P_x\,\Phi(\rho)\,P_x} \;\le\; 2\sqrt{2(M-1)\varepsilon} \;+\; 2(M-1)\varepsilon.
@@ -196,7 +208,7 @@ Let $\Phi:\cB(\cH)\to\cB(\cH)$ be a finite-dimensional CPTP channel, $\{\cI_x\}_
       \label{eq:rank1-bipartition-floor}
     \end{equation}
     which extends to arbitrary $M\ge 2$ by grouping into any nontrivial bipartition $(\cI_S,\cI_{S^c})$ with $\cI_S=\sum_{x\in S}\cI_x$. The $M=2$ / bipartition hypothesis is strictly necessary: for $M=3$ on $\bbC^3$, $K_j=|0\rangle\langle j|$ ($j=0,1,2$) defines a valid unraveling of $(\Tr\rho)|0\rangle\langle 0|$ with $w_1=w_2=1$ yet $K_2 K_1=K_1 K_2=0$ (pairwise cross-norm $0<\frac{1}{2}$), while global exact CPL remains impossible ($\max_{x\neq y}\normDia{\cI_y\circ\cI_x}=1$).
-    \item \emph{Partial dephasing ($M=2$ sharp floor vs.\ general-$M$ coarse-grained floor and $M=3$ witness):} For $\Phi_{\delta_c}=\delta_c\,\id+(1-\delta_c)\Phi_{\mathrm{deph}}$ ($\delta_c\in[0,1]$), every \emph{two-branch} ($M=2$) CP split satisfying sector separation $a:=\langle 0|E_1|0\rangle\ge\frac{1}{2}\ge\langle 1|E_1|1\rangle=:b$ obeys the sharp lower bound $\varepsilon\ge\delta_c^2/4$ (saturated by the canonical splitting). For general $M\ge 2$ with pairwise defect $\varepsilon$ and branch-1 sector separation $a\ge\frac{1}{2}\ge b$, coarse-graining the complementary branches into $\cI_{\mathrm{rest}}:=\sum_{y\neq 1}\cI_y$ (with cross-norm $\le (M-1)\varepsilon$) gives the safe lower bound $\varepsilon\ge\delta_c^2/[4(M-1)]$ (not claimed sharp for $M\ge 3$). The $M=2$ restriction for $\delta_c^2/4$ is strictly necessary: splitting the second canonical branch into two equal copies $K_1=\mathrm{diag}(\sqrt{a},\sqrt{b})$, $K_2=K_3=\frac{1}{\sqrt{2}}\mathrm{diag}(\sqrt{b},\sqrt{a})$ ($a=(1+\sqrt{1-\delta_c^2})/2>1/2>b=1-a$) unravels $\Phi_{\delta_c}$ identically with $M=3$, yet yields pairwise maximum $\varepsilon = 0.12886 < 0.2025 = \delta_c^2/4$ at $\delta_c=0.9$ (and rational witness $\varepsilon = \frac{72}{625}=0.1152 < \frac{144}{625}=0.2304$ at $\delta_c=\frac{24}{25}$, $a=\frac{16}{25}, b=\frac{9}{25}$, matching $\delta_c^2/8$ exactly).
+    \item \emph{Partial dephasing ($M=2$ sharp floor vs.\ general-$M$ coarse-grained floor and $M=3$ witness):} For $\Phi_{\delta_c}=\delta_c\,\id+(1-\delta_c)\Phi_{\mathrm{deph}}$ ($\delta_c\in[0,1]$), every \emph{two-branch} ($M=2$) CP split satisfying sector separation $a:=\langle 0|E_1|0\rangle\ge\frac{1}{2}\ge\langle 1|E_1|1\rangle=:b$ obeys the sharp lower bound $\varepsilon\ge\delta_c^2/4$ (saturated by the canonical splitting). For general $M\ge 2$ with pairwise defect $\varepsilon$ and branch-1 sector separation $a\ge\frac{1}{2}\ge b$, coarse-graining the complementary branches into $\cI_{\mathrm{rest}}:=\sum_{y\neq 1}\cI_y$ (with cross-norm $\le (M-1)\varepsilon$) gives the safe lower bound $\varepsilon\ge\delta_c^2/[4(M-1)]$ (not claimed sharp for $M\ge 3$). The $M=2$ restriction for $\delta_c^2/4$ is strictly necessary: splitting the second canonical branch into two equal copies $K_1=\mathrm{diag}(\sqrt{a},\sqrt{b})$, $K_2=K_3=\frac{1}{\sqrt{2}}\mathrm{diag}(\sqrt{b},\sqrt{a})$ ($a=(1+\sqrt{1-\delta_c^2})/2>1/2>b=1-a$) unravels $\Phi_{\delta_c}$ identically with $M=3$, yet yields pairwise maximum $\varepsilon = 0.12886 < 0.2025 = \delta_c^2/4$ at $\delta_c=0.9$ (and rational witness $\varepsilon = \frac{72}{625}=0.1152 < \frac{144}{625}=0.2304$ at $\delta_c=\frac{24}{25}$, $a=\frac{16}{25}, b=\frac{9}{25}$, matching $\delta_c^2/8$ exactly). Here $\max(ab/2,a^2/4)=72/625$ saturates the safe three-label bound at that point. Optimality for general $M\ge3$ and arbitrary coherence remains open.
     \item \emph{Ensemble-dependent Gisin signaling witness:} While Eq.~\eqref{eq:rs-exact-form} is strictly linear and no-signaling, augmenting $\Phi_0(\rho)=\frac{4}{5}\rho+\frac{1}{5}(\Tr\rho)P_0$ with a state-dependent projective tilt $\tan(2\theta)=\alpha\langle\sigma_x\rangle_\rho^2$ immediately distinguishes EPR-steered $Z$- and $X$-ensembles with exact diagonal shift $\frac{1}{10}\sin^2(2\theta)$ and trace distance $\frac{1}{10}|\alpha|/\sqrt{1+\alpha^2}$ whenever $\alpha\neq 0$.
   \end{itemize}
 \end{enumerate}
@@ -246,6 +258,9 @@ Let $\sigma = e^{-\beta H}/Z > 0$ be a faithful KMS state on $\cB(\cH)$ with str
   \item[\textup{(c)}] \emph{Irreducible $\omega=0$ and finite-dimensional tracial ($\beta=0$) immunity:} For a \emph{non-degenerate energy spectrum}, $\dim(\cE_0)=d$; in general, $\dim(\cE_0)=\sum_E m_E^2$, where $m_E$ denotes the energy-level multiplicity (note that non-degenerate \emph{nonzero} Bohr gaps alone are satisfied vacuously by the flat spectrum $H=c\1$, where $\cE_0=M_d(\bbC)$ and $\dim(\cE_0)=d^2$). Consequently, even for minimal Bohr-adapted representations of channels with $r_0(\Phi)\ge 2$ when $H$ has a non-degenerate spectrum and non-degenerate Bohr gaps (by contrast, $\Phi=\id$ has $r_0(\id)=1$), continuous $U(2)$ rotations such as $K_1(\theta)=\cos\theta P_0+\sin\theta P_1$, $K_2(\theta)=-\sin\theta P_0+\cos\theta P_1$ for energy dephasing remain strictly branch-wise modular-covariant and Layer-1 invariant while continuously shifting branch weights ($\cos^2\theta$). Furthermore, at $\beta=0$ (a tracial state $\sigma=\1/d$, where the equivalence $\sigma K\sigma^{-1}=e^{-\beta\omega}K\Leftrightarrow [H,K]=\omega K$ breaks down because $\sigma K\sigma^{-1}=K$ trivially for all $K$), modular covariance imposes zero constraint on the entire $U(r)$ Kraus-list orbit (or $r^2-r$ fixed-label CP-branch orbit).
 \end{enumerate}
 \end{theorem}
+
+\paragraph{Phase and the tracial endpoint.}
+Equal nonzero rank-one Choi matrices have the same range, hence their vectorized Kraus operators differ by a scalar. Equality of traces makes its modulus one. For independent minimal Kraus operators with fixed labels this removes one phase per row. At $\beta=0$ the state $I/d$ implements the identity modular flow. Thus all $U(r)$ list rotations remain possible before quotienting by phases and $r^2-r$ real dimensions remain afterwards. A separate physical time covariance requirement can still restrict this freedom.
 
 The algebraic core of Theorem~\ref{thm:modular-kraus}---including the non-minimal amplitude-damping probability-splitting counterexample (\code{nonminimal\_bohr\_kraus\_prob\_split\_freedom}), per-branch phase invariance of rank-1 CP branches (\code{branch\_phase\_leaves\_cp\_branch\_invariant}), and the exact $\omega=0$ non-degenerate vs.\ degenerate commutant characterization (\code{zero\_freq\_commutant\_nondeg\_iff\_diagonal})---is formalized in \code{ModularKraus.lean} (9 declarations) and verified in Modules~Q1 and~Q5 (Table~\ref{tab:modular}, with non-minimal channel and Bohr residuals $\le 5.56\times 10^{-17}$ and $r_{-1}=1$). For a generic $d=4$ modular-covariant channel (minimal Bohr-adapted representations), Table~\ref{tab:modular} explicitly distinguishes all three real orbit dimensions across occupied sectors: (i)~full ordered minimal Kraus lists ($\dim U(r_0)=r_0^2$ and $\sum_{\omega\neq 0,\,r_\omega>0}\dim U(r_\omega)=\sum_{\omega\neq 0,\,r_\omega>0} r_\omega^2$), (ii)~sector-projective minimal lists modulo a single common phase per occupied nonzero sector ($\sum_{\omega\neq 0,\,r_\omega>0}\dim PU(r_\omega)=\sum_{\omega\neq 0,\,r_\omega>0}(r_\omega^2-1)$), and (iii)~operationally distinguishable fixed-label CP-branch tuples modulo independent per-branch $U(1)^{r_\omega}$ phases ($r_0^2-r_0$ on $\omega=0$ and $\sum_{\omega\neq 0,\,r_\omega>0}(r_\omega^2-r_\omega)$ on $\omega\neq 0$). Across the four spectra in Table~\ref{tab:modular}, non-degenerate gaps yield $0$ distinguishable $\omega\neq 0$ CP-branch dimensions ($12$ full-list, $0$ $PU$) while leaving $12$ ($16$ list) on $\omega=0$; 2-fold degeneracy leaves $8$ ($18$ full-list, $12$ $PU$) on $\omega\neq 0$ and $30$ ($36$ list) on $\omega=0$; harmonic spacing leaves $16$ ($28$ full-list from positive-gap ranks $3,2,1$ and their negatives, $2(9+4+1)=28$; $22$ $PU$; $2[(9-3)+(4-2)+(1-1)]=16$ CP) on $\omega\neq 0$ and $12$ ($16$ list) on $\omega=0$; and the finite-dimensional tracial analogue ($\beta=0$, a Type~I algebra $M_4(\bbC)$ modeling the flat-modular-spectrum feature of tracial states rather than an infinite-dimensional Type~$\mathrm{II}_1$ factor) leaves all $240$ fixed-label CP-branch dimensions ($256$ Kraus-list dimensions) untouched on $\omega=0$ ($0$ on $\omega\neq 0$). Hence modular covariance alone cannot replace Theorem~\ref{thm:rs-rigidity} on the $\omega=0$, non-minimal, or tracial sectors.
 
@@ -491,6 +506,17 @@ Evaluating $\Phi_O(r)(\rho_O)=\Tr_{\mathrm{BH}}[e^{-iH_{\mathrm{tot}}(r)t}(\rho_
 \caption{\textbf{Controlled 15D $SU(3)$ singlet-bath benchmark (Module~Q6).} (a)~Top four superoperator eigenvalue moduli $|\lambda_k(\Phi_O(r))|$ for anisotropic $H_O=\mathrm{diag}(0,1,2.37)$ coupled via Eq.~\eqref{eq:H-su3-bath} to the exact $1/m_Y$-scaled 15D $SU(3)$ $\Lambda=4$ YM singlet bath ($t=3.0$): near-peripheral modes ($|\lambda|>0.95$; numerical unit-modulus count $3$ at tolerance $10^{-12}$ when $r=\infty$, decaying by $\sim 10^{-8}$ at $r=100$) drop to $(0.665,0.391)$ as $R_{\mathrm{BH}}/r\to 1$. (b)~Two-step fresh-bath-reset $\varepsilon$-RS audit: CPL defect $\varepsilon_{\mathrm{RS}}(r)$ of the informative computational-basis square-root unraveling (contrasted with the constant $\varepsilon=1/9$ uninformative $\Phi_O/3$ baseline), multistart sampled lower bound on $\max_{x,\rho}\normTr{\cI_x(\rho)-P_x\Phi_O(\rho)P_x}$, and Theorem~\ref{thm:rs-rigidity}'s universal bound $2\sqrt{4\varepsilon_{\mathrm{RS}}}+4\varepsilon_{\mathrm{RS}}$.}
 \label{fig:horizon-collapse}
 \end{figure}
+
+\subsection*{Reproducing the matrix comparisons}
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Experiment & Inputs and output\\ \hline
+Section 4, Q2 & Frozen Hessian, no repeated bath. For the commuting $D=3$ test take $A^2=\mathrm{diag}(1,-1)$, $A^3=0,m=1,r=2$. Compare the full quadratic form with its finite-difference Hessian and the reference vacuum overlap.\\
+Section 5, Q3 & Static trap $g=20,R_{\rm BH}=1,m_{\rm bh}=2$. Compare oscillator cutoffs $8,12,16$ and string cutoffs $5,7$ using the suppression ratio. For radial propagation take $g=12,m_X=0,\mu=1,\sigma_r=0.55$ on $[0.25,10.75]$. Compare endpoint probabilities at 651 and 901 points without bath resets.\\
+Section 5, quench & $m=g=1,r=2,R_0=0.5,R_1=1,t=1.5$. Test $|\eta_t|/\eta_0$ against one in \eqref{eq:pechukas-iff}.\\
+Section 6, Q1/Q6 & Use \eqref{eq:H-su3-bath} with $H_O=\mathrm{diag}(0,1,2.37)$, dispersion $2.4$, mixing $1.5(R_{\rm BH}/r)^2$ and an independent 15-state thermal bath at $\beta=0.25$ on each use.\\\hline
+\end{tabular}\end{center}
+At $r/R_{\rm BH}=100$ minimize the fourth eigenvalue modulus over $t=1,2,2.5,3,3.2,4,5,8$ and retain $t=3$. Use computational projections $P_x$ and Choi matrices $\sqrt{J_\Phi}(P_x\otimes I_3)\sqrt{J_\Phi}$. Feed the first probe output into the next use. The largest eigenvalue of $(\cI_y\circ\cI_x)^*(I)$ maximized over six ordered unequal pairs optimizes over all input states. For $r/R_{\rm BH}=100,10,5,3,2,1.5,1.2,1$ the results are $0.010716,0.010957,0.011914,0.015947,0.032859,0.071246,0.124387,0.163914$. The ratio of endpoint values before rounding is $15.29654$. The random candidates in the separate branch norm test do not enter this optimization.
 
 \section{Honest Trust Boundary, Lean-to-Claim Scope Table, and Open Physical Frontiers}
 \label{sec:trust-boundary}
