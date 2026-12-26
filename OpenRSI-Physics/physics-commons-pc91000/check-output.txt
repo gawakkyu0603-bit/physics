@@ -1,0 +1,16 @@
+R <=   1   cells 6  depth 3  local 0  endpoints 582
+R <=   2   cells 4  depth 2  local 0  endpoints 220
+R <=   4   cells 6  depth 3  local 0  endpoints 222
+R <=   8   cells 8  depth 4  local 0  endpoints 268
+R <=  16   cells 18  depth 8  local 0  endpoints 743
+candidate ratio endpoints (rounded) 2.0942137164432744 2.0942137164503758
+local Hessian row 0  upper -0.001239710695
+local Hessian row 1  upper -0.02203774628
+local Hessian row 2  upper -0.02776504046
+R <=  32   cells 241  depth 27  local 9  endpoints 19301
+R <=  64   cells 23  depth 9  local 0  endpoints 956
+R <= 128   cells 7  depth 5  local 0  endpoints 193
+infinite 256.00000000 247.50231861 slopes 1.013219102 1.013184805
+infinite 0.00000000 247.49353876 slopes 1.013219102 1.013184805
+R <= 256   cells 6  depth 4  local 0  endpoints 126
+PASS all amplitude ranges and local comparison
