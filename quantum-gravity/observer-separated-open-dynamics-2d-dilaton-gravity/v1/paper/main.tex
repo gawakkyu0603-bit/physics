@@ -63,7 +63,7 @@ and Chiral-Horizon Obstructions}}
 \maketitle
 \vspace{-1.2em}
 \begin{abstract}\small
-Can an exterior observer see the usual field statistics while a detector crossing the horizon sees a different state? We examine this question in a free chiral current model and study energy fluctuations separately in two-dimensional Jackiw--Teitelboim (JT) gravity coupled to conformal matter. We use Observer-Separated Two-Time Quantum Dynamics (OSTQD) to distinguish reversible clock evolution from dissipation along an auxiliary parameter.
+Can an exterior observer see the usual field statistics while a detector crossing the horizon sees a different state? We examine this question in a free chiral current model with an externally specified dephasing kernel and study energy fluctuations separately in two-dimensional Jackiw--Teitelboim (JT) gravity coupled to conformal matter. We use Observer-Separated Two-Time Quantum Dynamics (OSTQD) to distinguish reversible clock evolution from dissipation along an auxiliary parameter.
 
 For the free current, nonzero smooth exterior number dephasing supported in a compact frequency band away from zero preserves the vacuum restriction on each open half-line. Across the horizon it produces a non-Hadamard defect scaling as $\epsilon^{-2}$. A radial cutoff gives a finite detector response that becomes negative at large energy gaps. We construct a positive two-point function in Mellin space and determine the sharp minimum weight $c_*$ of a contact term at the crossing. Every positive extension in the finite-order point-contact class has a high-gap response bounded below asymptotically by $c_*|\chi(0)|^2$ for Gaussian switching $\chi$ centred at the crossing $\tau=0$, where $\chi(0)=1$ denotes the switching amplitude. Exterior agreement therefore leaves a distinct response for an idealized crossing detector within this model.
 
@@ -162,6 +162,15 @@ Thermal port and channels, \S\ref{sec:throat} & Theorem~\ref{thm:throat} uses th
 The sum $8+9+11+6+6=40$ counts declarations. The six numerical suites probe selected examples. Neither count measures the number of proved physical hypotheses.
 
 %==============================================================================
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Quantity & Scope\\ \hline
+$t,s$ & Reversible time and channel parameter in the finite system.\\
+$u,k$ & Retarded time and decay rate in the JT moment equations.\\
+$\kappa,\Gamma(\omega)$ & Surface gravity scale and independently specified band profile for the free current.\\
+$\sigma_\tau,\epsilon$ & Switching width and radial excision scale. Only the latter is sent to zero in defining the raw distribution.\\\hline
+\end{tabular}\end{center}
+
 \section{Schwinger--Keldysh Normalization and OSTQD Mapping}\label{sec:sk-ostqd}
 %==============================================================================
 
@@ -340,6 +349,9 @@ Consequently, applying Theorem~\ref{thm:covariant-kms} to an evaporating black h
 \end{figure}
 
 %==============================================================================
+\paragraph{Inputs for the gravitational application.}
+The square-root intertwining condition of Theorem~\ref{thm:covariant-kms}(d), strict rate assumptions where used, and uniform contraction in Proposition~\ref{prop:nonstationary}(b) must be checked independently. For example multiplying a detailed-balance generator by a positive scalar tending to zero preserves its stationary state while removing a uniform lower bound on its instantaneous gap. The saddle alone does not provide these hypotheses.
+
 \section{2D JT Gravity + CFT Open SK Model, Two-Tiered Ward Identity, and Beyond-Gaussian Schwarzian FDT}\label{sec:jt-sk}
 %==============================================================================
 
@@ -680,6 +692,12 @@ Work in affine Kruskal coordinate $x = X^-\in\bbR$ with Schwartz test spaces $\m
 \begin{proof}
 (a)~\emph{Radial cancellation.} In polar coordinates $(r,z)$ combining quadrants $x<0<y$ and $y<0<x$ ($u_z=(1+e^z)^{-1}=\frac{1}{2}(1-\tanh(z/2))$), $\langle\Delta W_J^{\mathrm{raw}},\Phi\rangle = \frac{1}{4\pi\kappa^2}\int_0^\infty\frac{dr}{r}\int_{-\infty}^\infty dz\,K(z/\kappa)[\Phi(-ru_z,r(1-u_z))+\Phi(r(1-u_z),-ru_z)]$. Expanding around $r=0$: the $r^0$ term $2\Phi(0,0)$ integrates to $0$ since $\int_{-\infty}^\infty K(z/\kappa)\,dz = \pi\kappa f(0) = 0$; the $r^1$ term equals $r\tanh(z/2)(\partial_x\Phi+\partial_y\Phi)(0,0)$, which integrates to $0$ by parity because $K(z/\kappa)$ is even in $z$ while $\tanh(z/2)$ is odd; the remainder is $\mathcal{O}(r^2)$ so $\frac{1}{r}\cdot\mathcal{O}(r^2)=\mathcal{O}(r)$ is integrable at $r=0$. Rapid decay of $K\in\mathcal{S}(\bbR)$ and $\max(|x|,y)\ge r/2$ establish $\Delta W_J^{\mathrm{raw}}\in\mathcal{S}'(\bbR^2)$.
 
+For a fixed Schwartz test $\Phi$, put $L=\max_i\|\partial_i\Phi\|_\infty$. Each subtracted term in the two quadrants is bounded by $rL$. Thus the absolute error from excising $r<\epsilon$ is at most
+\[
+ \frac{\epsilon L}{2\pi\kappa^2}\int_{\mathbb R}|K(z/\kappa)|\,dz .
+\]
+This estimate depends on the test function. In particular $L$ can grow with the detector gap.
+
 (b)~\emph{Sign of the tail.} Subtracting $e^{-r^2/(2\sigma_\tau^2)}$ via $\int K(z/\kappa)\,dz=0$ leaves $\chi(-ru_z)\chi(r(1-u_z))-e^{-r^2/(2\sigma_\tau^2)} = e^{-r^2/(2\sigma_\tau^2)}[\exp(\frac{r^2}{4\sigma_\tau^2\cosh^2(z/2)})-1] = \mathcal{O}(r^2/\cosh^2(z/2))$, giving a finite radial integrand $h(r)=Ar+\mathcal{O}(r^3)$ near $r=0$; integrating the cosine transform twice by parts gives $-h'(0)/\Omega^2$ as its leading term. Two more integrations bound the remainder by $\mathcal O(\Omega^{-4})$ because Gaussian switching and the smooth band make $h^{(4)}$ integrable. This proves \eqref{eq:smooth-band-tail} with $A=h'(0)>0$.
 
 (c)~\emph{Positivity at each frequency.} By Plancherel on $\ln p$, $\langle W_{\mathrm{Unruh}},Q\otimes\overline{Q}\rangle = \frac{1}{4\pi}\int_0^\infty p|\widehat{Q}(p)|^2\,dp = \frac{1}{8\pi^2}\int_{\bbR}|F_k(Q)|^2\,dk$ with $F_k(Q)=\int_0^\infty p^{-ik}\widehat{Q}(p)\,dp$. Taking $\eta\downarrow 0$ in $\int_0^\infty p^{-ik}e^{-(\eta+ix)p}\,dp = \Gamma_{\mathrm{Euler}}(1-ik)(\eta+ix)^{-1+ik}$ on both half-lines yields \eqref{eq:mellin-unruh}.
@@ -792,6 +810,9 @@ Figure~\ref{fig:hadamard-udw} summarizes Test~F4: the exact bosonic all-$s$ law 
 \end{figure}
 
 %==============================================================================
+\paragraph{Which floor is attained?}
+The zero-order member $T_M$ in \eqref{eq:mellin-cstar} realizes the minimum $c_{00}=c_*$ relative to the radial reference in \eqref{eq:point-contact-ext}. Changing the reference by $a\delta\otimes\delta$ shifts that coefficient by $-a$. For switching held fixed, the zero-order contribution is $c_*|\chi(0)|^2$. Indeed after subtracting $|\chi(0)|^2$ times a smooth radial cutoff equal to one near zero, the radial integrand is bounded at zero and integrable at infinity for Schwartz switching. The Riemann--Lebesgue lemma removes its oscillatory part. The vacuum response tends to zero by rapid Fourier decay. Consequently changing a fixed temporal width at fixed crossing amplitude preserves the limit. A zero at the crossing removes it. Finite spatial smearing changes the observable and no uniform exchange of limits follows.
+
 \section{KMS Port-Locking No-Go, Static 4D Greybody Asymptotics, Exact \texorpdfstring{$d_f=1$}{df=1} Erasure, and Separated Benchmark Models}\label{sec:throat}
 %==============================================================================
 
@@ -1001,6 +1022,9 @@ Theorem~\ref{thm:throat} \& Prop.~\ref{prop:closed-infall-nogo} & \code{Theorem4
 \end{table}
 
 %==============================================================================
+\paragraph{Reading the formal checks by proposition.}
+In Theorem~1, \code{eigenoperator\_two\_time\_commutation} and \code{kms\_symmetric\_intertwining} test the algebraic implications, without deriving a bath. For Proposition~1, \code{uniform\_contraction\_gibbs\_tracking\_bound} takes the contraction estimates as input. For Proposition~2, \code{jt\_evaporating\_nongaussian\_cumulants\_ode} tests orders three and four. The all-order cumulant argument is analytic. For Proposition~3, \code{mellin\_contact\_kernel\_psd\_and\_extension\_positivity} checks the square and scalar threshold implications. The regulator comparison, construction of the null sequence, highest-jet argument and representation theory lie outside this check.
+
 \section{Discussion and Open Nonperturbative Problems}\label{sec:discussion}
 %==============================================================================
 

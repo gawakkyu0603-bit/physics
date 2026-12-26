@@ -113,6 +113,20 @@ Building explicitly on these foundations, the central question of this Letter is
 \end{enumerate}
 
 % =============================================================================
+\subsection*{Fixed points, selection and output}
+{\footnotesize\par\hrule\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright Symbol}\hfill\parbox[t]{.61\linewidth}{\raggedright What is tested}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $\mathfrak L(d_S,d_A)$, $\Delta_{\rm NL}$}\hfill\parbox[t]{.61\linewidth}{\raggedright The unitaries with zero output affinity defect under maximum entropy (ME), and the trace-distance defect in \eqref{eq:delta_nl}.}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $\Delta_{\rm FP}^{\rm branch}$, $\Delta_{\rm FP}^{\rm ME}$}\hfill\parbox[t]{.61\linewidth}{\raggedright The affinity defect of a specified ancilla selection and its value for the entropy maximizer.}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $\cC_A(U)$, $n(\rho)$}\hfill\parbox[t]{.61\linewidth}{\raggedright The common block commutant and the complex dimension of the fixed operator space for a particular input.}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $R$, $Q$}\hfill\parbox[t]{.61\linewidth}{\raggedright $\det(zI-M)$ tests resonance. $3h-2z-a$ tests the partial-trace splitting in the resonant two-copy calculation.}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $\cL_1,\cL_2^{\rm ext},\cL_3$}\hfill\parbox[t]{.61\linewidth}{\raggedright Partial-transpose unitarity, dressed partial swap, and reducible Kraus blocks. Reducibility alone does not ensure affinity.}\par\smallskip
+\noindent\parbox[t]{.36\linewidth}{\raggedright $\cL_4,\cL_5,\cL_6^{(k)}$}\hfill\parbox[t]{.61\linewidth}{\raggedright Nested swap with a unital extension, tensor hybrid, and the dressed permutation-algebra family on $k+1$ slots.}\par\smallskip
+\hrule\par}
+Equation~\eqref{eq:five_class_hyp} tests coverage by our five benchmark mechanisms. The counterexamples exclude this particular coverage claim. They impose no restriction on what a physical implementation might realize. In the permutation core, conservation of the sum of copies of any one-body observable cancels the ancilla contributions at \emph{every} fixed point. The system output therefore does not depend on selection. A statement about the selected ancilla requires a separate branch specification unless uniqueness holds.
+
+For Table~\ref{tab:strata}, Appendix~\ref{app:proofs}, Step~1 gives the leakage and determinant calculation. In the resonant $b\ne0$ case the second step identifies $Q=0$ with a spectator qubit by conjugating the multiplicity vector. Appendix~\ref{app:lean} locates the mechanized matrix identities. The support argument, analytic continuation and Haar-null conclusion require separate proofs.
+
 \section{Linear D-CTC Hierarchy and Obstructions to Five-Class Covering}
 \label{sec:hierarchy}
 % =============================================================================

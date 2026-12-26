@@ -1,4 +1,4 @@
-> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 43 pages and SHA-256 `e75a3cf03dd8934a205ded59880569cddc1086cdfdb496ac6fdd7b2976203e17`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 43 pages and SHA-256 `b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
 
 # Verification and Trust Boundary (OSTQD-SK)
 
