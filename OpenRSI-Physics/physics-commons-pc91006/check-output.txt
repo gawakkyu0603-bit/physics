@@ -1,0 +1,20 @@
+python-flint 0.9.0 bits 112
+near [1.28288142001218450067278 +/- 2.53e-24] middle [4.3125862787473815211328 +/- 5.71e-23] retained tail [3.2000704059115e-5 +/- 5.37e-19]
+tail remainder bound [3.60998730803963882765653591189213e-15 +/- 4.99e-48]
+K [8.39765103464597 +/- 6.21e-15]
+PASS (central slope enclosure)
+versions 3.14.11 2.4.2 1.17.1
+basis identity OK
+reflection and half-product identity OK
+B test zero in lambda 9.336212589+4.381029717j
+a test zero in lambda 9.336212589-4.381029717j
+b test zero in lambda 38.251631316-5.630004622j
+Abel identity 1.857152497170 1.857152497170
+y 1000.0 E/log(y) 0.901523506 E-log(y) -0.680251523
+y 100000.0 E/log(y) 0.939812119 E-log(y) -0.692938582
+y 10000000.0 E/log(y) 0.956995895 E-log(y) -0.693144271
+y 1000000000.0 E/log(y) 0.966552225 E-log(y) -0.693147129
+central slope at cutoff 64 pi 8.3976440367
+central slope at cutoff 256 pi 8.3976505972
+central slope at cutoff 1024 pi 8.3976510073
+PASS (diagnostics only)
