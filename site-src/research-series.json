@@ -54,6 +54,10 @@
       "title": "PC-90986 · Finite stopping of a dry-friction string under one-sided bounds on finitely many arcs",
       "summary": "A string with dry friction stops in finite time when its reflected data obey one-sided derivative bounds on finitely many arcs with compatible jumps."
     },
+    "pc90987": {
+      "title": "PC-90987 · Symmetry, winding and two improved finite bounds for tree-packed cubes",
+      "summary": "Explicit periodic forests reduce the known particle deficits from 42 to 20 on a cube of side 40 and from 82 to 80 at side 80."
+    },
     "pc90988": {
       "title": "PC-90988 · A speed limit on the period of a reciprocal hysteron ring",
       "summary": "A periodically driven ring of N inhibitory switches repeats its configuration within N drive cycles."
