@@ -1,0 +1,3 @@
+PC-91007 exact scalar Lyapunov certificate passed
+Closed boxes by depth: [(2, 1), (3, 18), (4, 64), (5, 262), (6, 512), (7, 311), (8, 339), (9, 324)]
+Total: 1831

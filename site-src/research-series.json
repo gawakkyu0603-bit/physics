@@ -121,6 +121,22 @@
     "pc91005": {
       "title": "PC-91005 · Impulse overlaps exclude perfect cradles with up to eleven particles",
       "summary": "With unit masses at both ends and each interior mass at least one third and strictly below one, perfect velocity transfer is impossible for chains of three through eleven particles under binary elastic collisions."
+    },
+    "pc91006": {
+      "title": "PC-91006 · Rigidity at the half-unit Ising threshold",
+      "summary": "Any sequence of monotone Ising sweeps approaching the proposed half-unit threshold must have the same scaled interior profile."
+    },
+    "pc91007": {
+      "title": "PC-91007 · Rigidity of diffusing rotors with cubic memory",
+      "summary": "For the specified cubic memory coupling, every positive trajectory bounded for all real times has uniform density and zero memory."
+    },
+    "pc91009": {
+      "title": "PC-91009 · The limiting surface ambiguity from consecutive Love numbers",
+      "summary": "When L successive tidal Love numbers agree, the largest possible difference in surface density, multiplied by 4 to the power L, converges to a constant between 0.2985891 and 0.2986529."
+    },
+    "pc91011": {
+      "title": "PC-91011 · Sharp recovery of incompressible plane deformations by graphical mean curvature flow",
+      "summary": "Every admissible planar deformation in the stated half-plane model admits smooth, exactly area-preserving approximations whose peak stretch converges to the original peak."
     }
   }
 }
