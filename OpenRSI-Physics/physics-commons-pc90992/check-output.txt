@@ -1,0 +1,6 @@
+Early dilation: 150 exact area and transport checks
+Capped budget identity (5): 238 splits
+Two Gaussian conjugations: 735 jet tests
+Transfer (14)-(15): 36 exact exponent checks
+Terminal Gaussian comparison: 114 exact checks
+PASS (algebra and normalizations only)

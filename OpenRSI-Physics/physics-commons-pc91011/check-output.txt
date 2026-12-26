@@ -1,0 +1,5 @@
+Signed slope pairs 35
+Polarization samples 735
+Gaussian barrier coefficient 1/16
+Vertical restoration cases 744
+PASS auxiliary identities
