@@ -1,0 +1,19 @@
+# Earlier PDF receipts
+
+The following proofs cover the bytes of the second distributions. Each link to a PDF is pinned to its distribution tag.
+
+| Paper | PDF | Digest | Receipt |
+|---|---|---|---|
+| ostqd-01-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-01-v2/quantum-gravity/observer-separated-two-time-quantum-dynamics/v1/paper/main.pdf) | cef12223a68ebba149ef1f4ee8539307b0bb0385df6ddc9b0accc570f13f574e | [Proof](ostqd.pdf.ots) |
+| ostqd-02-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-02-v2/quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1/paper/main.pdf) | e75a3cf03dd8934a205ded59880569cddc1086cdfdb496ac6fdd7b2976203e17 | [Proof](ostqd-sk-jt.pdf.ots) |
+| ostqd-03-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-03-v2/quantum-gravity/observer-separated-selective-instruments-type-ii/materials/paper/main.pdf) | ef3b2ff7ace4a0f83f3bd7f91a055fe6517cadead2da2208f9319d42f291573e | [Proof](ostqd-layer2-type2.pdf.ots) |
+| ostqd-04-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-04-v2/quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf) | 5f9ed3e80b82975208e19a5adca0f0af5fed055310b74b5a2e734920dad704dc | [Proof](ostqd-matrix-gauss.pdf.ots) |
+| ostqd-05-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-05-v2/quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf) | 5f81859fbb87edd489d3c652d7ff000c992c7a0dd2ddf0b1311642e00eaea441 | [Proof](ostqd-matrix-qrf-rs.pdf.ots) |
+| ostqd-06-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-06-v2/quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf) | 7a5161935911b05f43bbed70daeae1499e210addb96457bbc085c3fda6d88439 | [Proof](ostqd-susy-matrix-rcpl.pdf.ots) |
+| ostqd-07-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-07-v2/quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf) | 5e8593b255ea7f5c2957534639d110b63386f7f8d26d36486e9eabea17df3d3c | [Proof](ostqd-typeiii-comb-sym-bath.pdf.ots) |
+| ostqd-08-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-08-v2/quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf) | 48191be82079c3c9aa579154f2e7c91966195c62b360a8c6a59fe9185d3f701a | [Proof](ostqd-bfss-holonomy-qrf-selection.pdf.ots) |
+| ostqd-09-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-09-v2/quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf) | e07241ce6395a3a0234cac8f7301b70435dc07246bc7517c91c8dbda75017a46 | [Proof](ostqd-background-independent-ikkt.pdf.ots) |
+| ostqd-10-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-10-v2/quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf) | 4d6b4d9f345782af3df4a18b9f9f4a109c521dc31dba1024644db74dc9a7ee69 | [Proof](ostqd-matrix-kms-hsmi.pdf.ots) |
+| ostqd-11-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-11-v2/quantum-gravity/bfss-kms-hsmi-foundation/materials/paper/main.pdf) | 116aa4bb044981d06032eb3d99e1e497de664c1c3fce4c6e84b64032dfb9c11c | [Proof](ostqd-bfss-kms-hsmi-foundation.pdf.ots) |
+| ostqd-13-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/ostqd-13-v2/quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf) | d019014e3b3e149e9a19d4879f374c8e5cccb6db3a319d373a50832241cd2e8f | [Proof](ostqd-bfss-equivalence-map.pdf.ots) |
+| dctc-v2 | [PDF](https://github.com/gawakkyu0603-bit/physics/raw/refs/tags/dctc-v2/independent-letters/dctc-schur-weyl/materials/paper/main.pdf) | 57375801ce781f30580e6682a1597c55d6564a9c1a1a20c4c597c98186c1af71 | [Proof](dctc-schur-weyl.pdf.ots) |

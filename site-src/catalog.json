@@ -84,7 +84,7 @@
           "label": "Paper",
           "path": "downloads/ostqd.pdf",
           "source_path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/v1/paper/main.pdf",
-          "sha256": "cef12223a68ebba149ef1f4ee8539307b0bb0385df6ddc9b0accc570f13f574e",
+          "sha256": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
           "page_count": 40
         }
       ]
@@ -138,7 +138,7 @@
           "label": "Paper",
           "path": "downloads/ostqd-sk-jt.pdf",
           "source_path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1/paper/main.pdf",
-          "sha256": "e75a3cf03dd8934a205ded59880569cddc1086cdfdb496ac6fdd7b2976203e17",
+          "sha256": "b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df",
           "page_count": 43
         }
       ],
@@ -192,7 +192,7 @@
           "label": "Paper",
           "path": "downloads/ostqd-layer2-type2.pdf",
           "source_path": "quantum-gravity/observer-separated-selective-instruments-type-ii/materials/paper/main.pdf",
-          "sha256": "ef3b2ff7ace4a0f83f3bd7f91a055fe6517cadead2da2208f9319d42f291573e",
+          "sha256": "5519e2ea4feffe3596f715f5930f66826a26550f002efe127315b98e474302c5",
           "page_count": 36
         }
       ],
@@ -246,7 +246,7 @@
           "label": "Paper",
           "path": "downloads/ostqd-matrix-gauss.pdf",
           "source_path": "quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf",
-          "sha256": "5f9ed3e80b82975208e19a5adca0f0af5fed055310b74b5a2e734920dad704dc",
+          "sha256": "b1f195433b94725bafa4e861771ac91786f17d8d0d8afb78a0dd417ef44c6f1c",
           "page_count": 32
         }
       ],
@@ -300,8 +300,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-matrix-qrf-rs.pdf",
           "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf",
-          "sha256": "5f81859fbb87edd489d3c652d7ff000c992c7a0dd2ddf0b1311642e00eaea441",
-          "page_count": 28
+          "sha256": "ce05255937e049afa86e15930f7753ac8c4bf17e626f04061aead0a0113a9199",
+          "page_count": 29
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -354,8 +354,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-susy-matrix-rcpl.pdf",
           "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf",
-          "sha256": "7a5161935911b05f43bbed70daeae1499e210addb96457bbc085c3fda6d88439",
-          "page_count": 32
+          "sha256": "ae623196d20ce016c9d345247e6b7dc3cdc5141083ce50dc8d7fca14831dc045",
+          "page_count": 33
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -408,7 +408,7 @@
           "label": "Paper",
           "path": "downloads/ostqd-typeiii-comb-sym-bath.pdf",
           "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf",
-          "sha256": "5e8593b255ea7f5c2957534639d110b63386f7f8d26d36486e9eabea17df3d3c",
+          "sha256": "cb10de49c5960bd8cdc4ad8bfaa34bf09c1728b91a8c6a5efa37ff2540c281f9",
           "page_count": 40
         }
       ],
@@ -462,8 +462,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
           "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf",
-          "sha256": "48191be82079c3c9aa579154f2e7c91966195c62b360a8c6a59fe9185d3f701a",
-          "page_count": 54
+          "sha256": "65bef4267a6ec00c30c1519e7c1acf899f90961e952bc00c8cb8c16e0afd42ec",
+          "page_count": 55
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -517,8 +517,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-background-independent-ikkt.pdf",
           "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf",
-          "sha256": "e07241ce6395a3a0234cac8f7301b70435dc07246bc7517c91c8dbda75017a46",
-          "page_count": 50
+          "sha256": "79bdafce50c8eb8ea3e89cec292944cbcb2bf16a2af6529bb4a903b4252d8c21",
+          "page_count": 51
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -572,8 +572,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
           "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
-          "sha256": "4d6b4d9f345782af3df4a18b9f9f4a109c521dc31dba1024644db74dc9a7ee69",
-          "page_count": 40
+          "sha256": "06a38bcb1ed62bd7f10eabd11f32e05c30237eb59182a5d718bbb26c0583df1e",
+          "page_count": 41
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -627,8 +627,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-bfss-kms-hsmi-foundation.pdf",
           "source_path": "quantum-gravity/bfss-kms-hsmi-foundation/materials/paper/main.pdf",
-          "sha256": "116aa4bb044981d06032eb3d99e1e497de664c1c3fce4c6e84b64032dfb9c11c",
-          "page_count": 75
+          "sha256": "7ade1c574692d9fb9850423f2814975a8a923b8f70f7b4961366ddece32022d7",
+          "page_count": 76
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -737,8 +737,8 @@
           "label": "Paper",
           "path": "downloads/ostqd-bfss-equivalence-map.pdf",
           "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
-          "sha256": "d019014e3b3e149e9a19d4879f374c8e5cccb6db3a319d373a50832241cd2e8f",
-          "page_count": 136
+          "sha256": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
+          "page_count": 139
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -2236,7 +2236,7 @@
           "label": "Paper PDF",
           "path": "downloads/dctc-schur-weyl.pdf",
           "source_path": "independent-letters/dctc-schur-weyl/materials/paper/main.pdf",
-          "sha256": "57375801ce781f30580e6682a1597c55d6564a9c1a1a20c4c597c98186c1af71",
+          "sha256": "ca0ee339c0283b68bac509110740e929acfd1b035b22bf7396437d3f6fabf3af",
           "page_count": 27
         }
       ],
