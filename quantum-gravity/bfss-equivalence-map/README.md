@@ -1,6 +1,6 @@
 # Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
-Yohtaro Soga · 22 December 2026 · 136 pages
+Yohtaro Soga · 22 December 2026 · 139 pages
 
 [Manuscript](materials/paper/main.pdf) · [PDF timestamp (.ots)](../../timestamps/ostqd-bfss-equivalence-map.pdf.ots) · [aiXiv](https://aixiv.science/abs/aixiv.261224.000009) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)
 

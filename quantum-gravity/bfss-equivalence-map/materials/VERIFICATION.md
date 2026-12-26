@@ -1,4 +1,4 @@
-> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 136 pages and SHA-256 `d019014e3b3e149e9a19d4879f374c8e5cccb6db3a319d373a50832241cd2e8f`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 139 pages and SHA-256 `be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
 
 # Reproducibility, Formal Verification, and Cryptographic Audit Ledger
 
