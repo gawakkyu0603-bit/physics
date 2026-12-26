@@ -274,10 +274,11 @@ def series_navigation(p,page,lang):
     items=[]
     for item in members:
         label=f"Paper {item['series_order']} — {item['title']}"
+        target=papath(item,lang)
+        current=''
         if (item['field'],item['slug'])==(p['field'],p['slug']):
-            items.append(f'<li><span aria-current="page">{ea(label)}</span></li>')
-        else:
-            items.append(f'<li><a href="{url(page,papath(item,lang))}">{ea(label)}</a></li>')
+            current=' aria-current="page"' if page==target else ' aria-current="true"'
+        items.append(f'<li><a href="{url(page,target)}"{current}>{ea(label)}</a></li>')
     return '<section class="series-nav"><h2>Research series</h2><ol class="series-list">'+''.join(items)+'</ol></section>'
 
 def paper_index_list(papers,page,lang):
