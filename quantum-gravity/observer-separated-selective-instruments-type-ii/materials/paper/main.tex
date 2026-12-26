@@ -134,6 +134,18 @@ Theorem 1(a,b) starts with Schmidt assemblages and steering. Its application her
 
 In Table 1, Model I asks for a common nonnegative distribution. Each deterministic CHSH value has magnitude 2. A signed law of negative mass $\mathcal N$ has total variation $1+2\mathcal N$, so $14/5\le 2+4\mathcal N$ excludes a positive coupling. In the two-setting local-friendliness test the conjunction of absoluteness of observed events, locality and no superdeterminism fails. The test cannot isolate which premise fails. Model II retains ensemble linearity, allows the conditional state to change and tests consistency on records actually preserved by the readout.
 
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Claim & Contribution and evidence\\ \hline
+Theorem 1(a,b) & Schmidt assemblage applied to one-setting conditional invariance. The restriction to centered directions below sharpens the comparison.\\
+Theorem 2(a) & Re-derivation of the signed CHSH optimum in [3], related to [52]. The construction explicitly retains biased marginals.\\
+Theorem 2(b,c) & Instrument tests of record agreement. A joint law for one adaptive protocol need not extend to counterfactual choices.\\
+Theorem 3(b) & Analytic entropy decomposition on a semifinite algebra. The gravitational identification requires Corollary 1.\\
+Theorem 4 & Pullback normalization and polar estimates for a specified encoding.\\
+Proposition 1 & Applications of signaling and frame constraints. Transition rates require a dynamical model.\\\hline
+\end{tabular}\end{center}
+Layer 1 sums over outcomes and Layer 2 keeps their labels. ZSC tests a conditional state, CPL a preserved record and AOE the definiteness of actual events. Model I adds a common positive law over specified contexts. Model II composes the chosen instruments. See Table 1 and Section~\ref{sec:chains}.
+
 \section{Unified Algebraic Framework: Observer Posets, Selective Instruments, and Horizon Maps}\label{sec:framework}
 %==============================================================================
 
@@ -235,6 +247,11 @@ Let $\cH_R\otimes\cH_L\cong\bbC^d\otimes\bbC^d$ ($d\ge 2$) carry a pure bipartit
 (b)~Entrywise, $|\sigma_{L,x,ij}-p_x\rho_{L,ij}|^2 = \lambda_i\lambda_j|E_{x,ji}-p_x\delta_{ji}|^2 \ge \lambda_{\min}^2|E_{x,ji}-p_x\delta_{ji}|^2$; summing over $i,j$ gives the Frobenius bound, and $\sum_m s_m \ge (\sum_m s_m^2)^{1/2}$ for singular values $s_m\ge 0$ gives $\normTr{\cdot}\ge\normF{\cdot}$. Direct partial trace verifies the product, classically correlated, and two-qubit isotropic-state identities: for $\rho_v=v|\Phi^+\rangle\langle\Phi^+|+\frac{1-v}{4}\1_4$, $\sigma_L(E)=\frac{v}{2}E^T+\frac{1-v}{4}(\Tr E)\1_2$, and subtracting $p\rho_L=\frac{1}{4}(\Tr E)\1_2$ yields \eqref{eq:werner-steering}. For general finite-dimensional $\rho_{RL}$, $E_x-p_x\1_R\in\mathsf{H}_0$ and $\sigma_{L,x}-p_x\rho_L=T_\rho(E_x-p_x\1_R)$, giving $\normF{T_\rho(H)}\ge s_{\min}(T_\rho|_{\mathsf{H}_0})\normF{H}$; conversely, if $0\neq H\in\ker T_\rho|_{\mathsf{H}_0}$, then $E_\pm=\frac{1}{2}\1_R\pm t H$ ($0<t\le\frac{1}{2\normOp{H}}$) satisfy $0\le E_\pm\le\1_R$, $E_++E_-=\1_R$, $p_\pm=\frac{1}{2}$, and $\sigma_{L,\pm}=\frac{1}{2}\rho_L\pm t T_\rho(H)=p_\pm\rho_L$ while $E_\pm\neq p_\pm\1_R$.
 (c)~Since $(4/5)^2+(3/5)^2=1$ and $\{Z,X\}=0$, $B_0^2=B_1^2=\1_2$. Using $\langle\Phi^+|A\otimes B|\Phi^+\rangle=\frac{1}{2}\Tr(AB^T)$ gives $(E_{00},E_{01},E_{10},E_{11})=(\frac{4}{5},\frac{4}{5},\frac{3}{5},-\frac{3}{5})$ and $S=\frac{14}{5}$. For every $u=(a_0,a_1,b_0,b_1)\in\{\pm 1\}^4$, the CHSH polynomial $c(u):=a_0(b_0+b_1)+a_1(b_0-b_1)$ takes values in $\{-2,+2\}$, so any $Q\ge 0$ with $\sum Q=1$ obeys $\sum c\,Q\le 2 < \frac{14}{5}$. The FR amplitudes follow by direct inner product. All finite-dimensional matrix, isotropic-state, CHSH/Farkas, and FR components are machine-checked in \code{OSTQD\_Layer2/\allowbreak Theorem1\_\allowbreak SteeringNoGo.lean} (10 audited declarations).
 \end{proof}
+
+\paragraph{When is the Schmidt coefficient optimal?}
+For a pure Schmidt state put $D_{ii}=\sqrt{\lambda_i}$. The restriction of $H\mapsto D H^T D$ to centered Hermitian directions in Theorem 1(b) has smallest singular value at least $\lambda_{\min}$. At full rank equality in \eqref{eq:steering-floor} for the Frobenius step requires every nonzero entry of $H$ to lie inside the minimum eigenspace. A repeated minimum admits a traceless difference of two projections there. A simple minimum admits no nonzero centered direction there. Compactness of the centered unit sphere makes the inequality strict in the latter case for dimension at least two.
+
+For probabilities $a=0.8,b=0.2$, both real off-diagonal directions have ratio $\sqrt{ab}=0.4$. The centered diagonal line spanned by $\mathrm{diag}(b,-a)$ has ratio $\sqrt{2}\,ab/\sqrt{a^2+b^2}=0.27439774\ldots$. These orthogonal directions have orthogonal images in the real Frobenius inner product. Thus the smaller ratio is the optimum, strictly above $0.2$. Each direction is realizable by adding a sufficiently small multiple to $I/2$. In contrast a product state gives $T_\rho(H)=\rho_L\Tr(\rho_R H)=0$ throughout the centered space.
 
 \begin{remark}[Operational Axiom Classification and AOE vs.\ Global Sections]\label{rem:axiom-table}
 Table~\ref{tab:axioms} separates five operational postulates that are frequently conflated:
@@ -725,7 +742,7 @@ Explicitly isolating both finite-dimensional bridges and continuum library gaps 
 
 %==============================================================================
 \subsection*{Clock correction and a specified readout}
-Fix the algebra, trace, clock and subtraction prescription in Corollary 1. Require the same semiclassical domain and Theorem 3(b) integrability on all positive-weight branches $A_x$ and on $B=\sum_x p_x A_x$. In (14) the affine part of $\delta$ cancels in $C_\delta=\sum_xp_x\delta(A_x)-\delta(B)$. A remainder bounded in magnitude by $\eta$ everywhere on this set contributes at most $2\eta$. If an independent calculation gives $\delta=a+H(q)+r$ for affine $a$, one fixed finite clock measurement $q$ and $|r|\le\eta$, linearity gives $q(B)=\sum_xp_x q(A_x)$ and
+Fix the algebra, trace, clock and subtraction prescription in Corollary 1. Require the same semiclassical domain and Theorem 3(b) integrability on all positive-weight branches $A_x$ and on $B=\sum_x p_x A_x$. In (14) the affine part of $\delta$ cancels in $C_\delta=\sum_xp_x\delta(A_x)-\delta(B)=-R_\delta$. A remainder bounded in magnitude by $\eta$ everywhere on this set contributes at most $2\eta$. If an independent calculation gives $\delta=a+H(q)+r$ for affine $a$, one fixed finite clock measurement $q$ and $|r|\le\eta$, linearity gives $q(B)=\sum_xp_x q(A_x)$ and
 \[
  |C_\delta+I(X;Y)|\le 2\eta ,
 \]
@@ -753,6 +770,8 @@ Continuing \cite{Soga2026OSTQD,Soga2026OSTQDSK}, this study has established a co
 
 %==============================================================================
 \appendix
+The accompanying \texttt{lean4} directory contains the sources and the verification log. With the pinned Lean and Mathlib versions build \texttt{OSTQD\_Layer2} using Lake and run \texttt{lake env lean OSTQD\_Layer2/AxiomCheck.lean}. The 61 declarations use at most \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The log records dependencies for individual declarations. The analytic column of the scope table remains essential.
+
 \section{Index of the 61 Audited Lean Declarations}\label{app:lean-inventory}
 %==============================================================================
 

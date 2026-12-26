@@ -153,6 +153,16 @@ On a fixed matrix algebra define $\mathcal V_\nu=\mathrm{span}\{|j\rangle\langle
 \paragraph{Scope of the comparison.}
 Theorem 1 applies generator identities. The local cost in Theorem 2 depends on the available algebra, whereas Theorem 3 concerns a common channel extension. Theorems 4 and 5 supply distinct spectral and dimension tests. For one fermionic pair with $x=\omega/T_H$, the dimensionless cost $\gamma_{\rm loc}/\omega^2=2/\cosh^2(x/2)$ tends to 2 at small $x$ and decays as $8e^{-x}$ at large $x$. This is a single-mode comparison. Passing to a field algebra would require a specified accessible subalgebra, normalized dissipation and estimates uniform in the mode cutoff. A small infimum along a sequence of modes need not be attained by a nontrivial commuting jump.
 
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Result & Origin and use in this model\\ \hline
+Theorem 1 & GKSL identities and their eigenbasis average. The average converts the variance test into a commutator cost.\\
+Theorem 2 & Finite pair construction. The obstruction depends on the accessible algebra and the normalization of dissipation.\\
+Theorem 3 & Application of the asymmetric cloning boundary to the common-output test.\\
+Theorem 4 & Purity and spectral pinching identities used to test a protected window.\\
+Theorem 5 & Maximally mixed specialization of the unassisted compression bound, with a direct Kraus proof.\\\hline
+\end{tabular}\end{center}
+
 \section{Observer-Separated Two-Time Quantum Dynamics (OSTQD)}\label{sec:framework}
 %==============================================================================
 
@@ -162,6 +172,8 @@ Throughout this paper we work in natural units $\hbar = k_B = 1$ unless explicit
 We formulate OSTQD in finite-dimensional Hilbert spaces $\cH \cong \bbC^d$ (with a truncated bosonic Fock-space extension in Section~\ref{sec:horizon}) so that every operator identity is unconditionally rigorous and free of unbounded-operator domain ambiguities.
 
 \begin{definition}[Observer Perspective, Algebra-Evolution Relation, Integrable Two-Time Dynamics, and State Levels]\label{def:ostqd}
+Throughout Definition~\ref{def:ostqd}, $\mathrm{ad}_{H_O}$ acts on the entire complex matrix space by $X\mapsto[H_O,X]$. Its domain includes off-diagonal matrix units even when the jumps are restricted. Theorem~\ref{thm:double}(a) uses Hermitian jumps for purity decay. A non-Hermitian jump can satisfy energy immunity by commuting with $H_O$ inside a degenerate block and still purify states. For example $|0\rangle\langle1|$ inside such a block takes the equal mixture towards $|0\rangle$.
+
 Let $\cH \cong \bbC^d$ ($d \ge 2$) be a finite-dimensional Hilbert space equipped with the Hilbert--Schmidt inner product $\langle X, Y\rangle_{\mathrm{HS}} := \Tr(X^\dagger Y)$ and Frobenius norm $\normF{X}^2 := \Tr(X^\dagger X) = \sum_{i,j}|X_{ij}|^2$. An \emph{observer perspective} $O \in \mathcal{O}$ is specified by:
 \begin{enumerate}
   \item an accessible observable $C^*$-subalgebra $\cA_O \subseteq M_d(\bbC)$ containing $\1$;
@@ -308,6 +320,9 @@ Consequently, horizon-forced incompatibility in a Hawking pair does \emph{not} a
   \gamma_{\mathrm{loc}}(H_A, H_B; \cA) := \min\Bigl\{\frac{\normF{[X, H_A]}^2}{\normF{X}^2} \;:\; X \in \mathcal{V}(\cA,H_B),\; X \neq 0\Bigr\} \ge 0
 \end{equation}
 (when $\cA = M_d(\bbC)$ we write $\gamma(H_A, H_B)$). Choosing any Hilbert--Schmidt orthonormal basis $\{F_i\}$ of $\mathcal{V}(\cA,H_B)$ defines the Hermitian Gram matrix $G_{ij} := \Tr([F_i,H_A]^\dagger[F_j,H_A])$, whose smallest eigenvalue gives $\gamma_{\mathrm{loc}}(H_A,H_B;\cA) = \lambda_{\min}(G)$ (nonincreasing under subalgebra inclusion $\cA_1 \subseteq \cA_2$), attained by compactness of the unit sphere and strictly positive iff $\cA\cap\{H_A,H_B\}' = \bbC\1$. Conversely, since $\1\in\cA$, if $\dim\mathcal{V}(\cA,H_B)=0$ then every $H_B$-commuting operator $L\in\cA$ is scalar ($\cL_B=0$), the optimization set in \eqref{eq:gamma-loc-def} is empty, and $\gamma_{\mathrm{loc}}$ is left \emph{undefined} rather than recorded as $0$ (avoiding confusion with a nontrivial conserved direction). (Without $\1\in\cA$, a non-unital span such as $\cA=\mathrm{span}\{|0\rangle\langle 0|\}$ for $H_B=\mathrm{diag}(0,1)$ has $\mathcal{V}(\cA,H_B)=\{0\}$ yet admits the non-scalar jump $|0\rangle\langle 0|$.)
+
+\paragraph{Two steps behind the bound.}
+For $m_j=\Tr(H^j\rho(s))$ differentiate $m_2-m_1^2$. Duality gives $m'_j=\Tr(\rho(s)\cL^\dagger(H^j))$. Substitution of \eqref{eq:cdc-id} gives \eqref{eq:var-decomp-thm}, including the drift term. In \eqref{eq:gamma-loc-def} first remove the scalar part. The remaining allowed space is linear and closed, so its nonempty Frobenius unit sphere is compact. A zero minimum would exhibit a traceless unit vector commuting with both Hamiltonians. For a zero-dimensional space there is no unit vector and no quotient to minimize. See Appendices~\ref{app:variance} and~\ref{app:compactness}.
 
 \begin{theorem}[Local Observer-Separation No-Go, Dissipation-Form Lower Bound, and Exact 4D Fermionic Hawking Pair]\label{thm:horizon}
 Let $d \ge 2$, let $H_A = H_A^\dagger$ and $H_B = H_B^\dagger$ in $M_d(\bbC)$, and let $\cA \subseteq M_d(\bbC)$ be a linear subspace closed under subtracting scalar multiples of $\1$ (in particular, any unital $*$-subalgebra $\cA_B$).
@@ -739,9 +754,14 @@ To separate mathematical tautologies from testable hypotheses, we state explicit
   \item \emph{Common-channel criterion vs.\ separate conditions:} Whenever a physical protocol claims simultaneous readout of both observers' decoded records from one shared input, quantum mechanics enforces a single joint CPTP channel and hence the cloning bounds \eqref{eq:joint-bound}--\eqref{eq:kay-curved}. Conversely, separate experimental conditions or causal difficulty in comparing records do not by themselves establish a physical waiver of joint extensions without an additional operational rule (Remark~\ref{rem:cpl-wigner}(2)).
 \end{enumerate}
 
+\paragraph{An independent control.}
+Measure the adjoint action on $I_R\otimes X_L,I_R\otimes Y_L,I_R\otimes Z_L$ with a tomographically complete set of inputs, removing the calibrated reversible evolution. An exterior-only trace-preserving channel fixes these operators. At matched $\mathcal V_R=1/2$, \eqref{eq:alpha-visibility} predicts pair contrasts $0.5$, $0.840896$ and $1$ for $\alpha=0,1/2,1$. Fit $\Gamma s(\tau)=-2\log\mathcal V_R(\tau)$ only under the first hypothesis. With unknown $\alpha$ the right probe fixes $\Gamma s/(1+\alpha^2)$ instead. Compare pair data at withheld durations and include the uncertainty of the calibration. This tests a simulator coupling, without identifying a gravitational clock.
+
 \subsection{Bounded Tracial Bridge and Obstructions Toward Type~II Observer Algebras}\label{sec:type2-bridge}
 
 Recent crossed-product constructions promote semiclassical Type~$\mathrm{III}_1$ gravitational subalgebras to semifinite Type~$\mathrm{II}_1$ (de~Sitter static patch \cite{CLPW2023}) or Type~$\mathrm{II}_\infty$ (large-$N$ black-hole and QRF-dressed regions \cite{CPW2023,DeVuyst2024,DeVuyst2025}) factors carrying a faithful normal semifinite trace $\tau_{\mathcal{M}}$. Those constructions do \emph{not} by themselves specify or derive an OSTQD auxiliary generator $\cL_O$; nevertheless, a bounded, tracially symmetric test case illustrates both which finite-dimensional identities lift naturally and precisely where nontrivial infinite-dimensional obstructions enter.
+
+A finite trace permits an $L^2$ commutator estimate, but it does not make the unit sphere compact. On an infinite-trace algebra even the identity leaves $L^2$. A continuum version needs a specified trace ideal, a common invariant core for unbounded generators and control of their closures. Commutation on a formal core by itself does not establish commutation of the evolutions.
 
 Let $(\mathcal{M},\tau_{\mathcal{M}})$ be a semifinite von Neumann algebra with faithful normal semifinite trace $\tau_{\mathcal{M}}$, and let $\{J_k\}_{k=1}^m \subset \mathcal{M}$ be finitely many \emph{bounded self-adjoint} jump operators ($J_k^\dagger = J_k$). The Heisenberg double-commutator generator
 \begin{equation}\label{eq:type2-gen}
