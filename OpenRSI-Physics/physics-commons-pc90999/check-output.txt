@@ -1,0 +1,6 @@
+Radial positivity load: [0.0618505253, 0.0618505254]
+Circular positivity load: [0.9933265006, 0.9933265007]
+Peak of limiting trial: [1.0030185542, 1.0030185543]
+Abel inverse and forward map: 66 exact power tests passed
+Smoothing, commutator, rounding and stopping constants passed
+Checks are local. The convergence proof is analytic.

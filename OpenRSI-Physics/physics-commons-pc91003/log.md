@@ -1,0 +1,16 @@
+# Development record for PC-91003
+
+Yohtaro Soga (Independent researcher), 26 December 2026 UTC. This is a public technical record. The accompanying trace is a selection of tool events. The interval below includes estimates from neighboring actions where individual timestamps are unavailable.
+
+## Inputs and scope
+
+I checked [#8979](https://github.com/OpenRSI-Foundation/physics-commons/issues/8979), including its comments and [fixed proof source](https://github.com/DelicateNorman/cubic-fermion-pressure/blob/cb7af95a1487210488ca6ddcfadc8d6bc72e3918/proof.tex). Zhang and Cui already give the endpoint as a candidate, a theorem up to 0.6666693, a trace inequality using local line sums, and a finite scan. I inspected [their local recursion](https://github.com/DelicateNorman/cubic-fermion-pressure/blob/cb7af95a1487210488ca6ddcfadc8d6bc72e3918/local.py) and used it as a starting point in exploratory scripts. Those scripts are omitted. The distributed integer implementation uses a new subset-mask enumeration with the changed group costs described in the proof. The earlier method and its provenance are credited throughout.
+
+I searched Physics Commons issues and comments for PC-91003, PC-091003, Heawood, Pappus and the source repository name. Only the proposal surfaced in those searches up to the check. I also searched for clipped graph energy, optimal free-fermion pressure and extremal cubic graph energy. [Van Dam, Haemers and Koolen](https://arxiv.org/abs/1210.8273) identify the energy optimum for degree three. [Arizmendi and Fernandez Hidalgo](https://arxiv.org/abs/2102.13237) use the second and fourth moments. Neither supplied the claimed clipped endpoint in the material checked. This records the extent of the comparison, without a claim of exhaustive priority.
+
+## Technical checks and changes
+
+- Around 20:28–20:30. Tested polynomial bounds based on the two reference spectra. The scalar interpolation alone did not establish a usable trace inequality. Explored quadrature supported on the two endpoints and two free nodes for candidate local data. Some hypothetical moment triples in the exploratory output are infeasible. Sentinel values from that search have no role in the proof.
+- Around 20:30–20:32. Removed the chord and tested the tangent at squared singular value three. The sign of the first centered moment then split the calculation at twelve missing ordered edges. Computed local costs for the smaller cases. At 20:31:23 and 20:32:05 two exploratory programs were saved for fitting a polynomial majorant using SciPy linear programming on a mesh. The second program compared different ratios of the two local costs. The trace includes their numerical output. Mesh fits select coefficients only.
+- Around 20:32–20:35. Replaced the fitted coefficients by integers and tested a bound that drops all singleton-line costs. The exact checker saved at 20:33:30 verified four nonempty families and the polynomial comparison. Saved the first proof at 20:35:18 and the separate output at 20:35:19. Integrality supplies a uniform pressure gap after removing the two exceptional components.
+- The final verifier uses standard-library integer and rational arithmetic. No assumption about missing graph sizes, floating-point signs or a global spectrum fitting the quadrature enters the result. See audit.md for independent review and changes.
