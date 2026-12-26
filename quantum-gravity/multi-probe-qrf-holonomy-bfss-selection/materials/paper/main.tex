@@ -168,6 +168,24 @@ Sec.~\ref{sec:synthesis} (Tab.~\ref{tab:twelve-questions}) & Scoped physical syn
 Because this work bridges quantum information, operator algebras, thermal matrix mechanics, and random-matrix theory, we eliminate overlapping notation explicitly (see also Table~\ref{tab:model-inputs} in Appendix~\ref{app:definitions}): $\lambda:=g^2 N_{\mathrm{BH}}$ denotes the 't~Hooft coupling in Sections~\ref{sec:holonomy-spin9-bmn}--\ref{sec:ikkt-uniqueness-predictions} (whereas $\lambda_{\min}$ denotes a smallest matrix/Hessian eigenvalue and $\lambda_{\mathrm{Ces}}\in(0,1]$ denotes the mixing parameter in the finite-horizon Ces\`aro Pareto check of Section~\ref{sec:relational-clock}); $U_j\in U(d)$ denotes probe basis rotations in Section~\ref{sec:k3-rigidity}, whereas $U$ ($U_{\mathrm{BH}}$) denotes the radial probe--black-hole separation / Dirac mass scale in Sections~\ref{sec:holonomy-spin9-bmn}--\ref{sec:ikkt-uniqueness-predictions}; $P_1:=\int_{-\pi}^\pi\rho(\theta)\cos\theta\,d\theta$ denotes the first Polyakov-loop moment in Section~\ref{sec:holonomy-spin9-bmn}, distinct from Riesz band projectors $P_+(A_0)$ in Section~\ref{sec:ikkt-nogo}; $\{\Gamma^I\}_{I=1}^9$ denotes the $16\times 16$ $\mathrm{Spin}(9)$ gamma matrices ($\gamma^I:=\Gamma^I$ for $I\le 8$, $\Gamma^9=\Gamma^1\cdots\Gamma^8$, $\Gamma_4:=\Gamma^{1234}$, $\Gamma_3:=i\Gamma^{123}$), while $\gamma$ denotes the $d=2$ off-diagonal Gram overlap in Section~\ref{sec:k3-rigidity}, $\gamma_B$ denotes the phenomenological fixed bosonic damping width and $\gamma_{\mathrm{qp}},\gamma_{\mathrm{BS}}^{\mathrm{scalar}},\gamma_{\mathrm{eff}}^{\mathrm{peak}},\Gamma_{\mathrm{BS}}^{\mathrm{HWHM}},\gamma_{1..8},\gamma_9$ denote quasiparticle/Bethe--Salpeter widths in Sections~\ref{sec:holonomy-2pi}--\ref{sec:spin9-bs}, and $\gamma_0$ denotes Milburn's parameter in Section~\ref{sec:collapse-exclusion}; \textbf{$M_{\mathrm{dec}}\in\{0,\dots,N\}$} denotes the deconfined submatrix block rank (plotted directly as $M_{\mathrm{dec}}$ on the axes of Figures~\ref{fig:fig2}(a) and~\ref{fig:fig3}(c)), \textbf{$M_{\mathrm{BH}}$} denotes black-hole mass, and \textbf{$N_{\mathrm{BS}}$} denotes the frequency-quadrature grid size in the $3N_{\mathrm{BS}}\times 3N_{\mathrm{BS}}$ real-frequency Keldysh Bethe--Salpeter linear system; \textbf{$\Omega_{\mathrm{HL}}$} denotes the Hartnoll--Liu polarization parameter (plotted directly as $\Omega_{\mathrm{HL}}$ on Figure~\ref{fig:fig4}(a)), \textbf{$\Omega_{\mathrm{mic}}(L_{\mathrm{box}},E_{\mathrm{tot}})$} denotes microcanonical state counts, and \textbf{$\Omega_{\mathrm{exc}}$} denotes the bound inter-band exciton pole energy; ``BPS'' is reserved strictly for Bogomol'nyi--Prasad--Sommerfield states while Banks--Peskin--Susskind~\cite{BPS1984} is written out in full; and trace distance is standardized throughout as $D_{\mathrm{tr}}(\rho,\sigma):=\frac{1}{2}\normTr{\rho-\sigma}$ (distinct from the $L^1$ trace norm $\normTr{\rho-\sigma}$).
 
 % =============================================================================
+\subsection*{Which observable tests each assumption?}
+\begin{center}\small
+\begin{tabular}{@{}cp{.36\linewidth}p{.48\linewidth}@{}}
+\hline
+Theorem & Diagnostic & Required interpretation\\ \hline
+1 & Curvature of agreement under rotations & Depends on the specified multiple readouts.\\
+2 & Three Bloch components & Three adjoints with a collective colour action.\\
+3 & Trace of the positive clock corner & Depends on which multiplicity operators are observable.\\
+4 & First loop moment $P_1$, low-band weight and full-band threshold & Effective bath and two-particle-irreducible closure. A lattice observable still needs matching.\\
+5 & Four-form half-width and three-form binding & Clifford non-cancellation is algebraic. Peak estimates use the planar ladder.\\
+6 & Asymptotic energy slope in a commuting valley & One-loop fundamental Dirac sea. No bound on the complete BFSS Hamiltonian follows.\\ \hline
+\end{tabular}
+\end{center}
+The two singlets of Theorem 2 exploit the usual protection against a collective rotation. Invariant operators can still act on their multiplicity. Indeed $O_{DD}=\mathrm{diag}(5/6,-1/2)$ and $O_{TD}=-\sqrt5\,\sigma_y/2$ yield $i[O_{DD},O_{TD}]=-2\sqrt5\,\sigma_x/3$. Their commutator resolves the relative real coherence left invisible by the pair Casimir $-3I/2$.
+
+\paragraph{Why two clock traces occur in Theorem 3.}
+For the noninteracting clock with uniform spectral multiplicity, compression of $\pi_\alpha(b)\lambda(s)$ by the positive-energy projection gives the compressed observable times the compressed multiplier, since the multiplier commutes with that projection. Normal compression and ultraweak density of the generator span give the corner. A single radial sector has trace $\int_0^\infty e^{-\beta E}\,dE=1/\beta$. Tensoring with all multiplicity operators multiplies this by $m$, giving type $\mathrm{II}_1$ for finite $m$ and $\mathrm{II}_\infty$ for infinite $m$ under the stated factor hypotheses. The smaller relativized algebra acts identically on the multiplicity space and carries its own finite trace. For $m=\infty$ the ambient trace gives infinity on its unit and cannot serve as this normalized trace. The scalar integral and geometric sums admit formal checks. The spectral representation, compression and dual-trace identification are analytic steps.
+
 \section{Multi-Probe \texorpdfstring{$SU(N)$}{SU(N)} Intersubjective Rigidity, Gauge Intertwiners, and Relational Clocks}
 \label{sec:multiprobe-qrf}
 % =============================================================================
@@ -583,6 +601,21 @@ $T{=}0$ Exc. & \multicolumn{5}{l@{\hspace{0.7em}}}{$74.9\times$ ($79.7$--$96.8\t
 \end{figure}
 
 % =============================================================================
+\subsection*{Separate sensitivity check for the effective bath}
+At $P_1=0$ the step occupation cancels the difference for two internal energies of the same sign. Opposite signs require separate spectral support control. To test the finite window we fix $D=8$, $\lambda=1$, $T=1.5$, $U=2U_{\rm BH}$, $\Delta t=0.6$, $g_c=1$ and $|\omega|\le40$ with particle--hole symmetry. Integrate $S_{\rm intra}\,d\omega/(2\pi)$ over $|\omega|<U_{\rm BH}/2$ to obtain $W_{\rm low}$. The following values are $10^4p_-$ for the full band, with columns labelled by $\gamma_B/m_{\rm BH}$.
+\begin{center}\small
+\begin{tabular}{rccc}\hline
+Grid intervals & 0.10 & 0.15 & 0.30\\ \hline
+4096 &1.00916&1.10265&1.31371\\
+8192 &1.00938&1.10268&1.31371\\
+16384 &0.99271&1.10269&1.31371\\
+32768 &1.00106&1.11114&1.31371\\ \hline
+\end{tabular}
+\end{center}
+In these twelve cases $|W_{\rm low}|<10^{-16}$. The full-band values vary non-monotonically with the grid. In the wider 42-case supplement, the 8192 grid at $P_1=0.05$ gives $W_{\rm low}$ between $0.00449$ and $0.00464$ over six widths including zero. The iteration residual below $10^{-9}$ controls only the stopping test. The zero-width control is particularly grid sensitive. This exercise neither relocates the threshold root nor bounds errors of the effective closure.
+
+The additional runs are separate from the 27 computed verdicts in Section 6 (groups of 7, 6, 7 and 7). The driver rejects literal Boolean verdicts and checks their runtime values. This detects a class of bookkeeping errors. Neither this test nor a small solver residual establishes the microscopic identification of the bath.
+
 \section{Obstructions to Naive Zero-Dimensional Reconstructions, 11D BFSS Selection Synthesis, Collapse Subclasses, and Benchmarks}
 \label{sec:ikkt-uniqueness-predictions}
 % =============================================================================
