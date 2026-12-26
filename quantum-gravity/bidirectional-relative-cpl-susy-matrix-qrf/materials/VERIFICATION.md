@@ -1,4 +1,4 @@
-> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 32 pages and SHA-256 `7a5161935911b05f43bbed70daeae1499e210addb96457bbc085c3fda6d88439`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 33 pages and SHA-256 `ae623196d20ce016c9d345247e6b7dc3cdc5141083ce50dc8d7fca14831dc045`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
 
 # Verification Report and Formal-to-Claim Boundary
 

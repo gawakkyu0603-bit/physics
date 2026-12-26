@@ -8,7 +8,7 @@ Yohtaro Soga · November 29, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript (PDF)](paper/main.pdf) | 28 pages, 77 cited references. |
+| [Manuscript (PDF)](paper/main.pdf) | 29 pages, 77 cited references. |
 | [LaTeX source](paper/main.tex) · [Bibliography](paper/references.bib) | Original source, compiled bibliography and four vector figures. |
 | [Lean project](lean4/README.md) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 77 audited declarations across six modules in the supplied build. |
 | [Numerical code](scripts/verify_matrix_qrf_rs.py) · [Recorded results](docs/numerical_verification.json) | Q1–Q6, 1,022 scientific numeric fields, seed 20261129. |

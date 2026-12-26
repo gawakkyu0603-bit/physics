@@ -142,6 +142,15 @@ Both tests divide by the first marginal for $x$. The posterior error $\eta_B$ in
 \section{Forward Relative Approximate Repeatability and Cross-Branch Flooding}
 \label{sec:forward-rcpl}
 
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Symbol & Operational meaning\\ \hline
+$P_x,\cI_x,E_x$ & Probe projector, selective CP map, and first-use effect.\\
+$A_{xy}$ & Joint effect of first label $x$, then $y$, for the specified bath protocol.\\
+$F_x,B_x$ & $\sum_{y\ne x}A_{xy}$ and $\sum_{y\ne x}A_{yx}$. Both are compared to $E_x$.\\
+$\delta_F,\delta_B,\eta_B$ & The first two use the first-use denominator. The posterior error uses the second marginal.\\\hline
+\end{tabular}\end{center}
+
 Consider a finite-dimensional selective quantum instrument $\cI = \{\cI_x\}_{x=1}^M$ on $M_d(\bbC)$ unraveling a completely positive trace-preserving (CPTP) channel $\Phi = \sum_{x=1}^M \cI_x$, with completely positive branches $\cI_x(\rho) = \sum_{\gamma=1}^{r} K_{x,\gamma}\rho K_{x,\gamma}^\dagger$, Heisenberg duals $\cI_x^\dagger(A) = \sum_\gamma K_{x,\gamma}^\dagger A K_{x,\gamma}$, and POVM effects $E_x = \cI_x^\dagger(\1) \ge 0$ obeying $\sum_{x=1}^M E_x = \1$ \cite{DaviesLewis1970,Ozawa1984,Watrous2018}. For any input state $\rho \ge 0$ with branch probability $p_x(\rho) := \Tr[\cI_x(\rho)] = \Tr(E_x\rho) > 0$, let $\hat\sigma_x(\rho) := \cI_x(\rho)/p_x(\rho)$ denote the normalized post-measurement state.
 
 In \cite{Soga2026OSTQDMatrixQRF}, additive immediate-reapplication consistency ($\normDia{\cI_y\circ\cI_x}\le\varepsilon$ for $x\neq y$) yielded an unnormalized trace-norm bound scaling as $\sqrt{\varepsilon}$, which becomes vacuous for normalized post-measurement states whenever $p_x(\rho)\ll\varepsilon$. To govern rare branches uniformly as $p_x(\rho)\to 0$, we use a discrete, single-outcome, closed-inequality version of the all-input relative approximate-repeatability condition formulated by Carmeli, Heinonen, and Toigo \cite{CarmeliHeinonenToigo2007} (Definition~7(ii), Eq.~(9), which treats enlarged outcome sets $X_\varepsilon$ and strict inequalities, citing earlier ideas therein; see also \cite{BuschLahtiPellonpaaYlinen2016,HeinosaariWolf2010,HaapasaloHeinosaariKuramochi2016}), which in the present operator-ordered notation we call \emph{forward relative $\delta_F$-CPL}:
@@ -269,6 +278,9 @@ Kuang \emph{et al.}\ \cite{Kuang2026} quantified measurement non-objectivity of 
 \end{remark}
 
 Module~S4 checks Theorem~\ref{thm:bidir-rcpl} numerically (Figure~\ref{fig:bidir-comb}a--c): (i)~the $\bbC^3$ witness saturates $2\sqrt{2\delta_F}$ identically (ratio $1.0000$) across $\theta\in[0.02, 0.7]$ and stays flat ($0.1997 \le 0.2196$) across $p_0\in[10^{-6}, 0.5]$ ($\tau_{\mathrm{opt}}=0.075$ lowers the bound to $0.0684$ at $\delta_F=10^{-3}, \delta_B=10^{-4}$); (ii)~the exact $d=M$ saturation family achieves $|\delta_F-\lambda|, |\delta_B-(1-\lambda)| < 10^{-13}$ across $M\in\{2,\dots,6\}$ and $\lambda\in[10^{-6}, 10^{-1}]$; and (iii)~a supplementary 4,000-trial random check across $M\in\{2,3,4,5\}$ shows 0 violations of $\delta_F+\delta_B\ge 1$ ($\min(\delta_F+\delta_B)\in[1.001, 1.007]$), contrasted with the continuous $d=M+1$ curves approaching $(0,0)$.
+
+\paragraph{A saturation check for the normalized term.}
+Take the binary instance of Theorem~\ref{thm:bidir-rcpl}(d), input $|2\rangle$ and strict cut $\tau=1/2$. The effect $E_0=\mathrm{diag}(1,0,1/2)$ retains only $|0\rangle$. In the span of $|0\rangle,|2\rangle$ the normalized branch vector is $(\cos\theta,\sin\theta)$ and its normalized compression is $(1,0)$. The difference of their projectors has trace zero and determinant $-\sin^2\theta$. Since $F_0=B_0=(\sin^2\theta/4)|2\rangle\langle2|$ with a symmetric second outcome, $\delta_F=\delta_B=\sin^2\theta/2$. The trace norm $2|\sin\theta|=2\sqrt{2\delta_F}$ saturates the leading term for $\cos\theta\ne0$.
 
 \section{Process-Tensor Comb Separation and Memory-Conditioned Bounds}
 \label{sec:process-comb}
@@ -490,8 +502,14 @@ $N_{\mathrm{BH}}$ & $r_{1/2}^{(F)}/R_{\mathrm{BH}}$ & $r_{1/2}^{(B)}/R_{\mathrm{
 \label{fig:fermion-tilt}
 \end{figure}
 
+\paragraph{Which statements depend on the axis?}
+The background gauge issue, the BMN deformation and the inertia principle used in Sections 5--6 are established inputs. The calculation here isolates the residual $K_cV_{\rm tot}-V_{\rm BFG}=A^\dagger E_{\rm op}/r^2$ under the stated axis hypotheses. For $E_{\rm op}=cA$, a nonzero $cA^\dagger A$ survives even for commuting backgrounds. For a Hermitian $gr\Gamma+B$ with $\Gamma^2=I$, anticommutation gives the squared lower bound $g^2r^2 I$ by expansion. The commuting mass in the $SO(3)$ point cluster allows a zero at $r=\mu/(4g)$. Neither conclusion transfers to arbitrary orientations.
+
 \section{Cross-Bilinears, Perturbative Bridge, and SYM Benchmarks}
 \label{sec:clifford-gauss}
+
+\paragraph{From matrix evolution to a joint measurement.}
+Models 1--4 have probe dimensions $4,2,4,2$. Use even and odd probe projections $P_x$, with the residual singlet bath for the neutral comparison in Model 4. For the initial bath $\sum_j w_j|j\rangle\langle j|$ and $U=e^{-itH}$ take $K_{x,aj}=\sqrt{w_j}P_x\langle a|U|j\rangle$. Summing $K_{x,aj}\rho K_{x,aj}^\dagger$ over $a,j$ gives $\cI_x$. For a fresh bath, $A_{xy}=\cI_x^\dagger(E_y)$. With memory put $W=(P_y\otimes I)U(P_x\otimes I)U$ and use $A_{xy}=\sum_j w_j\langle j|W^\dagger W|j\rangle$. Apply the congruence test of Section 1 to each protocol separately. In Model 1 at $r=3,t=1.7$ the least effect eigenvalue $0.00134284$ exceeds $0.001$. Forward defects are $0.00134284$ with reset and $0.05520954$ with memory. The reset backward defect is at least $0.99865716$. A small forward defect alone is insufficient.
 
 \subsection{Graded Composite Clifford Algebra and Perturbative Gap-to-Rigidity Bridge}
 \label{sec:clifford-theorem}

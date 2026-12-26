@@ -8,7 +8,7 @@ Yohtaro Soga · December 2, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript](paper/main.pdf) | 32 pages; 71 cited references. |
+| [Manuscript](paper/main.pdf) | 33 pages; 71 cited references. |
 | [LaTeX](paper/main.tex) · [Bibliography](paper/references.bib) | Manuscript source and four vector PDF figures. |
 | [Lean project](lean4/README.md) · [Archived verification log](lean4/VERIFICATION_LOG.txt) | 148 audited public declarations, including 17 ring helpers, in the supplied Lean 4.36.0 verification. |
 | [Numerical audit](scripts/verify_susy_matrix_rcpl.py) · [Pinned dependencies](scripts/requirements-lock.txt) · [Recorded results](docs/numerical_verification.json) | Modules S1–S6; 8,167 serialized numeric fields, seed 20261130. |
