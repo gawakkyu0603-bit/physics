@@ -125,6 +125,9 @@ We emphasize explicitly that neither $s_{\mathrm{rec}}$ nor $\xi_{\mathrm{evap}}
 
 Regarding spacetime dimensionality, we maintain the methodological distinction between microscopic matrix-theory constraints and four-dimensional vacuum selection, recognizing the essential role of the string/M-theory/F-theory compactification landscape rather than expecting four dimensions to emerge uniquely from the uncompactified $(0+1)$D action. Section~\ref{sec:synthesis} synthesizes twelve structural questions in quantum gravity within these scope boundaries, clarifies the relation to twelve-dimensional F-theory~\cite{Vafa1996,Nahm1978}, and separates established facts from new insights and open frontiers across superstring dualities, alternative quantum-gravity programs, and the measurement problem.
 
+\paragraph{What would implement the information-theoretic tests?}
+An application of Theorem 1 to BFSS would need a physical subspace, an orthonormal pointer family, an initialized environment, an isometric evolution on the encoded inputs and identifiable probe algebras implementing the stated product records. It would also have to bound deviations from this channel on the chosen inputs. No such microscopic map is assumed to follow from the ladder equations. Theorem 2 uses a separately specified collective colour action. Theorem 3 uses a separately specified clock and spectral multiplicity. Neither supplies the missing map.
+
 \subsection{Reader's Roadmap and Epistemic Three-Way Classification}
 \label{sec:epistemic}
 
@@ -168,6 +171,16 @@ Sec.~\ref{sec:synthesis} (Tab.~\ref{tab:twelve-questions}) & Scoped physical syn
 Because this work bridges quantum information, operator algebras, thermal matrix mechanics, and random-matrix theory, we eliminate overlapping notation explicitly (see also Table~\ref{tab:model-inputs} in Appendix~\ref{app:definitions}): $\lambda:=g^2 N_{\mathrm{BH}}$ denotes the 't~Hooft coupling in Sections~\ref{sec:holonomy-spin9-bmn}--\ref{sec:ikkt-uniqueness-predictions} (whereas $\lambda_{\min}$ denotes a smallest matrix/Hessian eigenvalue and $\lambda_{\mathrm{Ces}}\in(0,1]$ denotes the mixing parameter in the finite-horizon Ces\`aro Pareto check of Section~\ref{sec:relational-clock}); $U_j\in U(d)$ denotes probe basis rotations in Section~\ref{sec:k3-rigidity}, whereas $U$ ($U_{\mathrm{BH}}$) denotes the radial probe--black-hole separation / Dirac mass scale in Sections~\ref{sec:holonomy-spin9-bmn}--\ref{sec:ikkt-uniqueness-predictions}; $P_1:=\int_{-\pi}^\pi\rho(\theta)\cos\theta\,d\theta$ denotes the first Polyakov-loop moment in Section~\ref{sec:holonomy-spin9-bmn}, distinct from Riesz band projectors $P_+(A_0)$ in Section~\ref{sec:ikkt-nogo}; $\{\Gamma^I\}_{I=1}^9$ denotes the $16\times 16$ $\mathrm{Spin}(9)$ gamma matrices ($\gamma^I:=\Gamma^I$ for $I\le 8$, $\Gamma^9=\Gamma^1\cdots\Gamma^8$, $\Gamma_4:=\Gamma^{1234}$, $\Gamma_3:=i\Gamma^{123}$), while $\gamma$ denotes the $d=2$ off-diagonal Gram overlap in Section~\ref{sec:k3-rigidity}, $\gamma_B$ denotes the phenomenological fixed bosonic damping width and $\gamma_{\mathrm{qp}},\gamma_{\mathrm{BS}}^{\mathrm{scalar}},\gamma_{\mathrm{eff}}^{\mathrm{peak}},\Gamma_{\mathrm{BS}}^{\mathrm{HWHM}},\gamma_{1..8},\gamma_9$ denote quasiparticle/Bethe--Salpeter widths in Sections~\ref{sec:holonomy-2pi}--\ref{sec:spin9-bs}, and $\gamma_0$ denotes Milburn's parameter in Section~\ref{sec:collapse-exclusion}; \textbf{$M_{\mathrm{dec}}\in\{0,\dots,N\}$} denotes the deconfined submatrix block rank (plotted directly as $M_{\mathrm{dec}}$ on the axes of Figures~\ref{fig:fig2}(a) and~\ref{fig:fig3}(c)), \textbf{$M_{\mathrm{BH}}$} denotes black-hole mass, and \textbf{$N_{\mathrm{BS}}$} denotes the frequency-quadrature grid size in the $3N_{\mathrm{BS}}\times 3N_{\mathrm{BS}}$ real-frequency Keldysh Bethe--Salpeter linear system; \textbf{$\Omega_{\mathrm{HL}}$} denotes the Hartnoll--Liu polarization parameter (plotted directly as $\Omega_{\mathrm{HL}}$ on Figure~\ref{fig:fig4}(a)), \textbf{$\Omega_{\mathrm{mic}}(L_{\mathrm{box}},E_{\mathrm{tot}})$} denotes microcanonical state counts, and \textbf{$\Omega_{\mathrm{exc}}$} denotes the bound inter-band exciton pole energy; ``BPS'' is reserved strictly for Bogomol'nyi--Prasad--Sommerfield states while Banks--Peskin--Susskind~\cite{BPS1984} is written out in full; and trace distance is standardized throughout as $D_{\mathrm{tr}}(\rho,\sigma):=\frac{1}{2}\normTr{\rho-\sigma}$ (distinct from the $L^1$ trace norm $\normTr{\rho-\sigma}$).
 
 % =============================================================================
+\begin{center}\small
+\begin{tabular}{@{}p{.28\linewidth}p{.65\linewidth}@{}}\hline
+Symbol & Local meaning\\ \hline
+$\lambda,U_j,U,P_1$ & Coupling $g^2N_{\rm BH}$, probe rotations, radial mass scale and first loop moment, respectively.\\
+$\gamma,\gamma_B,\gamma_0$ & Gram overlap, input bosonic damping and Milburn parameter.\\
+$\Gamma^I,\Gamma_{\rm BS}^{\rm HWHM}$ & Clifford generators and half-width of a response peak.\\
+$M_{\rm dec},M_{\rm BH},N_{\rm BS}$ & Deconfined rank, physical mass and frequency grid size.\\
+$\Omega_{\rm HL},\Omega_{\rm mic}$ & Polarization parameter and microcanonical count.\\\hline
+\end{tabular}\end{center}
+
 \subsection*{Which observable tests each assumption?}
 \begin{center}\small
 \begin{tabular}{@{}cp{.36\linewidth}p{.48\linewidth}@{}}
@@ -334,6 +347,9 @@ Moreover, even inside a Type~$\mathrm{II}_1$ factor where $\widehat{\tau}(\Pi_+)
 \label{rem:clock-num}
 On a $96$-point periodic FFT ADM/quadratic-recoil clock coupled to an $8$-level chaotic black-hole Hamiltonian ($\dim=768$), centered interior clock wavepackets with negligible boundary support conserve total ADM energy to $\|[H_{\mathrm{tot}},P_{\mathrm{dress}}]\psi\|=6.38\times 10^{-15}$, whereas the full $768$D operator norm reaches $\normOp{[H_{\mathrm{tot}},P_{\mathrm{dress}}]}=23.98$ due to finite-grid periodic FFT boundary wrap-around (illustrating the distinction between interior wavepacket conservation and bounded-grid operator norm). Under quadratic-recoil unitary interaction ($m_P=1$, wavepacket centered at $p_P=4.5$), the positive-energy survival probability is $1-3.6\times 10^{-9}$, with energy transfer $\Delta E_{\mathrm{BH}}=+0.3928$ balanced by probe kinetic recoil $\Delta E_{\mathrm{kin}}=-0.3928$ ($\Delta p_P=-0.0985$, residual $2.4\times 10^{-8}$). Across mixing parameters $\lambda_{\mathrm{Ces}}\in\{1.0,0.85,0.70,0.50,0.30,0.15,0.05\}$ at $T_{\mathrm{hor}}=12$ (with $\delta_F,\delta_B,\eta_T,\lambda_{\mathrm{Ces}}$ defined self-containedly in Appendix~\ref{app:definitions}), the finite-horizon Ces\`aro Pareto frontier from~\cite{Soga2026OSTQDTypeIIIComb} holds with zero violations ($\max\eta_T=0.0723$, minimum margin $0.0286>0$, $\delta_F+\delta_B=1$ to $\le 3.4\times 10^{-14}$ for $\lambda_{\mathrm{Ces}}<1$). Gisin's nonlinear signaling bound satisfies standardized trace distance $D_{\mathrm{tr}}(\rho_B^{(Z)},\rho_B^{(X)})=\frac{\varepsilon}{4+2\varepsilon}$ (derived in Appendix~\ref{app:definitions}), verified to $\le 3.2\times 10^{-17}$ across $\varepsilon\in[10^{-6},10^{-1}]$. Discrete Type~$\mathrm{II}_1$ trace convergence holds across $\beta\in\{0.5,1.0,2.0\}$ and $\Delta E\in[0.002,0.5]$ (relative error $2.0\times 10^{-3}$ at $\Delta E=0.002,\beta=2.0$ vs.\ Type~$\mathrm{II}_\infty$ divergence to $1.2\times 10^{17}$ at $\beta=2, E_{\mathrm{cut}}=20$), while microcanonical box-confined counts $\Omega_{\mathrm{mic}}(L_{\mathrm{box}},E_{\mathrm{tot}})$ stay finite ($1\to 75$ across $L_{\mathrm{box}}\in\{2,4,8\}, E_{\mathrm{tot}}\in[2,10]$).
 \end{remark}
+
+\paragraph{Analytic steps in the corner identification.}
+Let $P$ project onto positive energy in the clock spectral representation. For each crossed-product generator, commuting $P$ past $\lambda(s)$ gives $P\pi_\alpha(b)\lambda(s)P=(P\pi_\alpha(b)P)(P\lambda(s)P)$. The compressed factors lie in the corner. Conversely their generated von Neumann algebra contains the compressed generator span and hence its ultraweak closure by normality of compression. In the stated energy convention the dual trace has density proportional to $e^{-\beta E}$: a translation by $h$ scales the measure by $e^{-\beta h}$, so multiplying it by $e^{\beta E}$ gives a translation-invariant measure before compression. Fixing the overall constant to one yields $1/\beta$ on the positive sector. This argument requires the dual-action scaling hypothesis. The scalar integral alone does not identify the algebra or the trace.
 
 \subsection{Effective \texorpdfstring{$SU(2)/SU(3)$}{SU(2)/SU(3)} Infaller-\texorpdfstring{$A$}{A} Sweep and Illustrative Partial-SWAP Toy Benchmark}
 \label{sec:infall-merger}
@@ -615,6 +631,25 @@ Grid intervals & 0.10 & 0.15 & 0.30\\ \hline
 In these twelve cases $|W_{\rm low}|<10^{-16}$. The full-band values vary non-monotonically with the grid. In the wider 42-case supplement, the 8192 grid at $P_1=0.05$ gives $W_{\rm low}$ between $0.00449$ and $0.00464$ over six widths including zero. The iteration residual below $10^{-9}$ controls only the stopping test. The zero-width control is particularly grid sensitive. This exercise neither relocates the threshold root nor bounds errors of the effective closure.
 
 The additional runs are separate from the 27 computed verdicts in Section 6 (groups of 7, 6, 7 and 7). The driver rejects literal Boolean verdicts and checks their runtime values. This detects a class of bookkeeping errors. Neither this test nor a small solver residual establishes the microscopic identification of the bath.
+
+\paragraph{Separating width dependence from missing interactions.}
+For the same confined calculation the unwindowed ratio $b[S]=(\int S)^2/\int S^2$ on the sampled band varies as follows.
+\begin{center}\small
+\begin{tabular}{rccc}\hline
+Intervals & $0.10$ & $0.15$ & $0.30$\\\hline
+8192 & 1.22250 & 1.72119 & 2.86471\\
+32768 & 1.22208 & 1.72103 & 2.86469\\\hline
+\end{tabular}
+\end{center}
+Changing the input width thus matters even when the low window is empty to numerical precision. For the separate displaced oscillator test with frequencies $(3,1)$ and $M_{\rm dec}=3$, $S_1=(\sqrt3/2)^{1/2}e^{-3q^2/8}$ gives $S_1^6=0.025438,0.002047,0.00008016$ at $q=1.2,1.6,2.0$. This tests an overlap only. In Proposition 4, a persistent upward lower bound with multiplier $1/4,1/2,1$ gives time upper bounds $4,2,1$ in units of $1/(f E_\lambda)$. An initial rate alone gives no such time bound.
+
+For a fixed discretization write the ladder equation as $(I-K)x=b$. If $R=(I-K)^{-1}$ exists and $\|R\|\|\Delta K\|<1$, subtraction and the geometric series give
+\[
+ \|\Delta x\|\le
+ \frac{\|R\|(\|\Delta b\|+\|\Delta K\|\,\|x\|)}
+ {1-\|R\|\|\Delta K\|}.
+\]
+This conditional estimate distinguishes omitted vertices and changes in the frozen background from grid error. The exciton grid change below $10^{-6}$ from 12 to 16 points does not bound $\|\Delta K\|$. In particular, near a pole the resolvent can amplify small changes. The Clifford shifts are algebraic. The peak-height and half-width ratios $6.202$ and $5.71$ at $U/U_{\rm BH}=5$ remain closure-dependent. No controlled error for restoring full $X^9$ dynamics follows.
 
 \section{Obstructions to Naive Zero-Dimensional Reconstructions, 11D BFSS Selection Synthesis, Collapse Subclasses, and Benchmarks}
 \label{sec:ikkt-uniqueness-predictions}
