@@ -76,7 +76,7 @@ A `release` tag is optional. Source links use an explicit `source_ref` when prov
 
 ## 3. Replace current manuscripts without changing URLs
 
-For the OpenRSI-Physics series, keep both its catalogue entries and the root README table in ascending numerical PC order. Place distinct filings with the same PC number in filing order. Link the exact official issue and the corresponding paper, archive and extracted reproducibility files for each entry.
+Keep the [research index](README.md) concise, with the OSTQD series, independent letters, OpenRSI-Physics series and OpenPhysics-Bench in that order. Add paper links to the corresponding collection. Place numbered benchmark and Frontier entries in the [OpenPhysics-Bench index](OpenRSI-Physics/OpenPhysics-Bench.md). Sort the [OpenRSI-Physics table](OpenRSI-Physics/README.md) and its catalogue entries lexicographically by the digit string following PC-. Place distinct filings with the same PC number in filing order. Link the exact official issue and the corresponding paper, archive and extracted reproducibility files for each entry.
 
 Keep one active catalogue entry per paper, identified by `field` and `slug`. Preserve its `source_path`, content prefix, PDF download path and HTML routes when replacing the original files. Update its document SHA-256, page count, scientific summary, guides and current reproduction instructions; remove superseded source files. The required internal `version` field can remain `1` for a current-only manuscript.
 
