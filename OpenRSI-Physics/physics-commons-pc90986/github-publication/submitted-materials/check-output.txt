@@ -1,0 +1,54 @@
+{
+  "python": "3.14.11",
+  "tents": {
+    "area": "0",
+    "abs_integral_over_ell": "1/2",
+    "moment_over_ell_squared": "1/8",
+    "max_slope_times_ell": "4",
+    "slope_sign_cases": 4
+  },
+  "approximations": [
+    {
+      "depth": 1,
+      "mean": 0,
+      "positive_mass": 1,
+      "negative_mass": 1,
+      "max_abs_slope": "3/2"
+    },
+    {
+      "depth": 3,
+      "mean": 0,
+      "positive_mass": 1,
+      "negative_mass": 1,
+      "max_abs_slope": "27/8"
+    },
+    {
+      "depth": 6,
+      "mean": 0,
+      "positive_mass": 1,
+      "negative_mass": 1,
+      "max_abs_slope": "729/64"
+    },
+    {
+      "depth": 9,
+      "mean": 0,
+      "positive_mass": 1,
+      "negative_mass": 1,
+      "max_abs_slope": "19683/512"
+    }
+  ],
+  "transfers": [
+    {
+      "n": 2,
+      "cases": 8
+    },
+    {
+      "n": 4,
+      "cases": 128
+    },
+    {
+      "n": 6,
+      "cases": 2048
+    }
+  ]
+}

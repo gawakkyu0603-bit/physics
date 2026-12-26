@@ -30,6 +30,14 @@
       "title": "PC-90967 · No return of pair entanglement in ideal Dicke superradiance",
       "summary": "For every finite ensemble in the ideal model, an entangled pair stays entangled at every later finite time. The proof establishes the missing time ordering above 32 emitters."
     },
+    "pc90969": {
+      "title": "PC-90969 · A finite-side obstruction for concave collapse mechanisms on a clamped rhombus",
+      "summary": "Every fixed bound on the number of sides of a moving polygon leaves a positive gap above the best single-cap collapse load, even with unlimited interior folds."
+    },
+    "pc90979": {
+      "title": "PC-90979 · A power law for random magnetic flux on graphs with many cyclic blocks",
+      "summary": "A power bound on small singular values holds at all disorder widths for graphs built from blocks of bounded cycle rank. A second estimate covers general graphs at sufficiently strong disorder."
+    },
     "pc90983": {
       "title": "PC-90983 · The fastest matched photon is optimal under opposite frequency drift",
       "summary": "The matched photon with minimum arrival-time variance also minimizes the leading transfer error when two qubits drift in opposite directions."
@@ -37,6 +45,14 @@
     "pc90984": {
       "title": "PC-90984 · A fixed dimension prefactor for five-level catalytic work extraction",
       "summary": "The dimension needed to extract nearly all available work has a fixed asymptotic prefactor in the five-level model. The proof characterizes it by two limiting profiles."
+    },
+    "pc90985": {
+      "title": "PC-90985 · The four-spot bound for every source radius at least twice the stellar radius",
+      "summary": "At every source radius at least twice the stellar radius, the alternating square uniquely maximizes the open magnetic flux up to rotation and polarity."
+    },
+    "pc90986": {
+      "title": "PC-90986 · Finite stopping of a dry-friction string under one-sided bounds on finitely many arcs",
+      "summary": "A string with dry friction stops in finite time when its reflected data obey one-sided derivative bounds on finitely many arcs with compatible jumps."
     }
   }
 }
