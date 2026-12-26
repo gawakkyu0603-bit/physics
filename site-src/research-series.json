@@ -22,6 +22,10 @@
     }
   ],
   "standalone": {
+    "pc90961": {
+      "title": "PC-90961 · Vacuum quasisymmetry at a pole and on exterior domains of polynomial growth",
+      "summary": "A strongly quasisymmetric vacuum magnetic field must have a rotation or translation symmetry if it continues to an isolated finite-order pole or to a whole exterior region with at most polynomial growth."
+    },
     "pc90964": {
       "title": "PC-90964 · Two-flavor neutrino tomography for BV profiles at all but countably many slopes",
       "summary": "For any fixed matter profile of bounded variation, adding a linear trend gives uniqueness up to reversal for all but at most countably many admissible slopes."
