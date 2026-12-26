@@ -1,0 +1,6 @@
+trial cost [0.88383576060330042389 +/- 4.58e-21]
+reference nodes 441
+verified 440 interpolation intervals
+verified upper edge
+verified reciprocal spacings 4 through 7
+PASS
