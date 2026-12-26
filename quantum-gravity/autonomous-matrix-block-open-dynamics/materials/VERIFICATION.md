@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 32 pages and SHA-256 `5f9ed3e80b82975208e19a5adca0f0af5fed055310b74b5a2e734920dad704dc`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Verification Report and Honest Trust Boundary
 
 This document records the exact boundary between machine-checked Lean 4.36.0 theorems, unformalized finite-dimensional model-correspondence bridges, deterministic Python numerical audits across four provenance layers, error taxonomy, and unresolved open frontiers for *Autonomous $U(N)$ Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-$N$ Non-Isometric Trace Codes*.

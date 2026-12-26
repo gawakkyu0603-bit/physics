@@ -34,68 +34,6 @@ Yohtaro Soga.
   \url{https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-matrix-gauss.pdf}),
   2026.
 
-\bibitem{Mohammady2021}
-M.~Hamed Mohammady.
-\newblock Classicality of the heat produced by quantum measurements.
-\newblock {\em Physical Review A}, 104(6):062202, 2021.
-
-\bibitem{Ozawa2025}
-Masanao Ozawa.
-\newblock Intersubjectivity and value reproducibility of outcomes of quantum
-  measurements.
-\newblock {\em Scientific Reports}, 15:36112, 2025.
-
-\bibitem{Gisin1990}
-Nicolas Gisin.
-\newblock {W}einberg's non-linear quantum mechanics and supraluminal
-  communications.
-\newblock {\em Physics Letters A}, 143(1--2):1--2, 1990.
-
-\bibitem{SimonBuzekGisin2001}
-Christoph Simon, Vladim{\'\i}r Bu{\v{z}}ek, and Nicolas Gisin.
-\newblock The no-signaling condition and quantum dynamics.
-\newblock {\em Physical Review Letters}, 87(17):170405, 2001.
-
-\bibitem{MarvianSpekkens2016}
-Iman Marvian and Robert~W. Spekkens.
-\newblock How to quantify coherence: distinguishing speakable and unspeakable
-  notions.
-\newblock {\em Physical Review A}, 94(5):052324, 2016.
-
-\bibitem{Watrous2018}
-John Watrous.
-\newblock {\em The Theory of Quantum Information}.
-\newblock Cambridge University Press, 2018.
-
-\bibitem{Girard2022}
-Mark~W. Girard, Debbie Leung, Jeremy Levick, Chi-Kwong Li, Vern Paulsen,
-  Yiu~Tung Poon, and John Watrous.
-\newblock On the mixed-unitary rank of quantum channels.
-\newblock {\em Communications in Mathematical Physics}, 394:919--951, 2022.
-
-\bibitem{KabatLifschytz1998}
-Daniel Kabat and Gilad Lifschytz.
-\newblock Tachyons and black hole horizons in gauge theory.
-\newblock {\em Journal of High Energy Physics}, 1998(12):002, 1998.
-
-\bibitem{CorleyJevickiRamgoolam2002}
-Steve Corley, Antal Jevicki, and Sanjaye Ramgoolam.
-\newblock Exact correlators of giant gravitons from dual {$\mathcal{N}=4$}
-  {SYM}.
-\newblock {\em Advances in Theoretical and Mathematical Physics},
-  5(4):809--839, 2002.
-
-\bibitem{EngelhardtGesteauHarlow2025}
-Netta Engelhardt, Elliott Gesteau, and Daniel Harlow.
-\newblock Observer complementarity for black holes and holography.
-\newblock arXiv:2507.06046 [hep-th], 2025.
-
-\bibitem{Pollock2018}
-Felix~A. Pollock, C{\'e}sar Rodr{\'\i}guez-Rosario, Thomas Frauenheim, Mauro
-  Paternostro, and Kavan Modi.
-\newblock Operational {M}arkov condition for quantum processes.
-\newblock {\em Physical Review Letters}, 120(4):040405, 2018.
-
 \bibitem{Page1993}
 Don~N. Page.
 \newblock Information in black hole radiation.
@@ -141,6 +79,11 @@ Daniel Harlow, Mykhaylo Usatyuk, and Ying Zhao.
 \newblock Quantum mechanics and observers for gravity in a closed universe.
 \newblock {\em Journal of High Energy Physics}, 2026(02):108, 2026.
 
+\bibitem{EngelhardtGesteauHarlow2025}
+Netta Engelhardt, Elliott Gesteau, and Daniel Harlow.
+\newblock Observer complementarity for black holes and holography.
+\newblock arXiv:2507.06046 [hep-th], 2025.
+
 \bibitem{Harlow2026}
 Daniel Harlow.
 \newblock Observers, {$\alpha$}-parameters, and the {H}artle--{H}awking state.
@@ -172,6 +115,17 @@ Masanao Ozawa.
 \newblock Quantum measuring processes of continuous observables.
 \newblock {\em Journal of Mathematical Physics}, 25(1):79--87, 1984.
 
+\bibitem{Mohammady2021}
+M.~Hamed Mohammady.
+\newblock Classicality of the heat produced by quantum measurements.
+\newblock {\em Physical Review A}, 104(6):062202, 2021.
+
+\bibitem{Ozawa2025}
+Masanao Ozawa.
+\newblock Intersubjectivity and value reproducibility of outcomes of quantum
+  measurements.
+\newblock {\em Scientific Reports}, 15:36112, 2025.
+
 \bibitem{CarmeliHeinonenToigo2007}
 Claudio Carmeli, Teiko Heinonen, and Alessandro Toigo.
 \newblock Intrinsic unsharpness and approximate repeatability of quantum
@@ -184,11 +138,23 @@ Mikael de~la Salle.
 \newblock Orthogonalization of positive operator valued measures.
 \newblock {\em Comptes Rendus. Math{\'e}matique}, 360:549--560, 2022.
 
+\bibitem{MarvianSpekkens2016}
+Iman Marvian and Robert~W. Spekkens.
+\newblock How to quantify coherence: distinguishing speakable and unspeakable
+  notions.
+\newblock {\em Physical Review A}, 94(5):052324, 2016.
+
 \bibitem{AdlamRovelli2022}
 Emily Adlam and Carlo Rovelli.
 \newblock Information is physical: cross-perspective links in relational
   quantum mechanics.
 \newblock {\em Philosophy of Physics}, 1(1):4, 2023.
+
+\bibitem{Pollock2018}
+Felix~A. Pollock, C{\'e}sar Rodr{\'\i}guez-Rosario, Thomas Frauenheim, Mauro
+  Paternostro, and Kavan Modi.
+\newblock Operational {M}arkov condition for quantum processes.
+\newblock {\em Physical Review Letters}, 120(4):040405, 2018.
 
 \bibitem{FewsterVerch2020}
 Christopher~J. Fewster and Rainer Verch.
@@ -205,6 +171,17 @@ Nicolas Gisin and Flavio Del~Santo.
 Jan Mandrysch and Miguel Navascu{\'e}s.
 \newblock Quantum field measurements in the {F}ewster--{V}erch framework.
 \newblock {\em Letters in Mathematical Physics}, 115:115, 2025.
+
+\bibitem{Gisin1990}
+Nicolas Gisin.
+\newblock {W}einberg's non-linear quantum mechanics and supraluminal
+  communications.
+\newblock {\em Physics Letters A}, 143(1--2):1--2, 1990.
+
+\bibitem{SimonBuzekGisin2001}
+Christoph Simon, Vladim{\'\i}r Bu{\v{z}}ek, and Nicolas Gisin.
+\newblock The no-signaling condition and quantum dynamics.
+\newblock {\em Physical Review Letters}, 87(17):170405, 2001.
 
 \bibitem{Witten2022Crossed}
 Edward Witten.
@@ -250,6 +227,13 @@ Tristan Benoist, No{\'e} Cuneo, Vojkan Jak{\v{s}}i{\'c}, and Claude-Alain
   {Q}uantum detailed balance.
 \newblock arXiv:2511.00910 [math-ph], 2025.
 
+\bibitem{CorleyJevickiRamgoolam2002}
+Steve Corley, Antal Jevicki, and Sanjaye Ramgoolam.
+\newblock Exact correlators of giant gravitons from dual {$\mathcal{N}=4$}
+  {SYM}.
+\newblock {\em Advances in Theoretical and Mathematical Physics},
+  5(4):809--839, 2002.
+
 \bibitem{Procesi1976}
 Claudio Procesi.
 \newblock The invariant theory of {$n\times n$} matrices.
@@ -293,6 +277,11 @@ Oliver DeWolfe and Kenneth Higginbotham.
 \newblock Bulk reconstruction and non-isometry in the backwards-forwards
   holographic black hole map.
 \newblock {\em Journal of High Energy Physics}, 2024(06):126, 2024.
+
+\bibitem{KabatLifschytz1998}
+Daniel Kabat and Gilad Lifschytz.
+\newblock Tachyons and black hole horizons in gauge theory.
+\newblock {\em Journal of High Energy Physics}, 1998(12):002, 1998.
 
 \bibitem{BerensteinDzienkowski2013}
 David Berenstein and Eric Dzienkowski.
@@ -372,6 +361,17 @@ Andreas Winter.
 \newblock Coding theorem and strong converse for quantum channels.
 \newblock {\em IEEE Transactions on Information Theory}, 45(7):2481--2485,
   1999.
+
+\bibitem{Watrous2018}
+John Watrous.
+\newblock {\em The Theory of Quantum Information}.
+\newblock Cambridge University Press, 2018.
+
+\bibitem{Girard2022}
+Mark~W. Girard, Debbie Leung, Jeremy Levick, Chi-Kwong Li, Vern Paulsen,
+  Yiu~Tung Poon, and John Watrous.
+\newblock On the mixed-unitary rank of quantum channels.
+\newblock {\em Communications in Mathematical Physics}, 394:919--951, 2022.
 
 \bibitem{Anderson1967}
 P.~W. Anderson.

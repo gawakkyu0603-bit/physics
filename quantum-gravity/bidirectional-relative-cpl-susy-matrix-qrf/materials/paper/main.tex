@@ -130,6 +130,15 @@ Table~\ref{tab:abc} delineates adapted prior-art baselines (denoted \emph{Class~
 \end{tabular}
 \end{table}
 
+\subsection*{Reading the tests as two different conditional questions}
+Sections 2--4 concern a general instrument. Sections 5--7 specify backgrounds and readouts on which these tests can be evaluated. For a fresh bath in a fixed state $\rho_E$, write $\Psi(\rho)=\mathrm{Tr}_E[U(\rho\otimes\rho_E)U^\dagger]$ and $\mathcal I_x(\rho)=P_x\Psi(\rho)P_x$. The first effect is $E_x=\Psi^\dagger(P_x)$ and the ordered pair effect is $A_{xy}=\mathcal I_x^\dagger(E_y)$. Outgoing error $F_x=\sum_{y\ne x}A_{xy}$ measures failure to repeat. Incoming error $B_x=\sum_{y\ne x}A_{yx}$ detects contamination of a possibly rare record. For positive definite effects the least constants in (1) and (4) are
+\[
+ \delta_D=\max_x\lambda_{\max}(E_x^{-1/2}D_xE_x^{-1/2}),\qquad D=F,B .
+\]
+This follows by congruence of $D_x\le\delta_D E_x$. For a retained bath measure the actual joint effects, since the second use need no longer see $\rho_E$.
+
+Both tests divide by the first marginal for $x$. The posterior error $\eta_B$ in (5) divides by the second marginal instead. In the two-outcome example of Theorem 2(c), let $\lambda=0.01$ and use $|1\rangle$. The ordered probabilities $(p_{00},p_{01},p_{10},p_{11})=(0.01,0,0.0099,0.9801)$ give three readings of $p_{10}$. Its ratios to first-1, first-0 and second-0 are respectively $0.01$, $0.99$ and $0.0099/0.0199\simeq0.49749$. The last two constrain different suprema.
+
 \section{Forward Relative Approximate Repeatability and Cross-Branch Flooding}
 \label{sec:forward-rcpl}
 
@@ -630,6 +639,12 @@ Five main conclusions emerge from Module~S6:
 \caption{\textbf{Fixed-background SYM benchmarks, selection-rule control, and floor-protected rigidity bridge (Propositions~\ref{prop:clifford-gauss}--\ref{prop:perturbative-bridge}, Module~S6).} (a)~Models~1 and~3 pre-specified dense-window ($t\in[0.5,2.5]$) medians plus Yukawa-off $r=10$ (3-pt). (b)~20-seed selection-rule-matched ($\langle g|B|g\rangle=0$, 3-pt tail slope $+1.82$, ratio $491\times$ at $\Delta=32$) vs.\ generic ($\langle g|B|g\rangle\neq 0$, flat $1.63\times$) random control with 10\%--90\% bands. (c)~Floor-protected rigidity bridge across Models~1--3 on the symmetric EPE readout using parity-superselection-consistent inputs $\rho_{\mathrm{SS}}$ ($p_{\min}=0.25, t=1.7$; dotted line marks trivial trace-distance maximum~$2$; bounds are valid everywhere but conservative by $10^3$--$2.4\times 10^4\times$ at weak coupling due to square-root scaling). (d)~Model~1 time profile ($r=5$): coherent $t^{1.94}$ comb growth vs.\ off-resonant fresh oscillations.}
 \label{fig:sym-backflow}
 \end{figure}
+
+\subsection*{What is constrained in a finite bath experiment?}
+Take $\lambda=\lambda_{\min}(E_x)>0$ and another nonzero outcome $y$. Resetting the bath gives $F_y\ge\mathcal I_y^\dagger(E_x)\ge\lambda E_y$ and $B_x\ge\lambda(1-E_x)$. Testing the latter on a minimum eigenvector gives $\delta_F\ge\lambda$ and $\delta_B\ge1-\lambda$. This route to the sum bound uses no comparison between $d$ and $M$. With memory, Proposition 1(c) uses the two relative errors $\mu_F,\mu_B$. For $c=1-\lambda-\mu_B>0$ the posterior lower bound is $c/(1+c)$. In Model 1 at $r=3,t=1.7$, the minimum across effects is about $0.00134284$, above the probability floor $0.001$. The values $\mu_B\simeq0.393418$ and $c\simeq0.605239$ give a lower bound near $0.37704$, consistent with the observed $0.59570$.
+
+\paragraph{Paired control and uncertainty.}
+For each seed 20261830 through 20261849 we keep the same bath and compare the generic coupling with the one having $B_{gg}=0$. The generic convention replaces $B_{gg}$ by $0.5$ if its magnitude is below $0.25$, before separate operator-norm normalization. Let $R$ be the median of the 41 pointwise retained-to-fresh forward-error ratios on $[0.5,2.5]$ and let $Z=R_{\rm matched}/R_{\rm generic}$ within each pair. At gap 32 all 20 pairs give $Z>1$. The sample median is $275.91$ and order statistics 6 and 15 give $[163.61,472.18]$. Under independent continuous draws across seeds their coverage for the population median is $1-2\sum_{j=0}^5\binom{20}{j}2^{-20}=0.95861$ (rounded). Removing the one adjusted pair gives 19 positive comparisons and median $287.40$. This interval concerns the specified random ensemble at a single gap. The time grid within a draw and the deterministic matrix histories are not independent replicates. The supplementary calculation records every seed at six gaps. Changing the background, accessible effects, bath preparation or time window changes the experiment. A selection rule alone does not fix the full matrix dynamics.
 
 \section{Verification Scope, Formal-to-Claim Boundary, and Open Frontiers}
 \label{sec:trust-boundary}

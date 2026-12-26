@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 32 pages and SHA-256 `7a5161935911b05f43bbed70daeae1499e210addb96457bbc085c3fda6d88439`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Verification Report and Formal-to-Claim Boundary
 
 This document records the exact boundary between machine-checked Lean 4.36.0 theorems, unformalized finite-dimensional and continuous-time model-correspondence bridges, deterministic single-threaded Python numerical audits (no random-matrix physical baths; S6 includes a 20-seed selection-rule-matched vs. generic random control), four-class error taxonomy, and unresolved open physical frontiers for *Bidirectional Relative-CPL Rigidity, Additive $d \le M$ Obstructions, and Fixed-Background Supersymmetric Matrix-QRF Realizations* (`paper6_susy_matrix_rcpl/`).
