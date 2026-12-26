@@ -70,6 +70,14 @@
       "title": "PC-90991 · A limit for the optimal gain of a high-order nulling array",
       "summary": "The optimal gain over a rim array has a finite first correction of order one over the nulling order."
     },
+    "pc90992": {
+      "title": "PC-90992 · The constant-order crossover for two planar heat observations",
+      "summary": "One finite shift describes the crossover between a shared high peak and two separate peaks in the planar heat control problem."
+    },
+    "pc90993": {
+      "title": "PC-90993 · A uniform width bound for optimal tracer stripes",
+      "summary": "A stripe is globally optimal for widths up to at least 5/√29 of the first transverse instability width for every elliptic parameter."
+    },
     "pc90994": {
       "title": "PC-90994 · A one-sided exclusion for half-turn symmetric capillary cascades",
       "summary": "Any nonuniform half-turn symmetric stationary profile with mean one must dip below 0.891."
