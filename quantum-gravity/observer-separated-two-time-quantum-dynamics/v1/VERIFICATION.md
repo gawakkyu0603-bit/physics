@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 40 pages and SHA-256 `cef12223a68ebba149ef1f4ee8539307b0bb0385df6ddc9b0accc570f13f574e`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Verification and Trust Boundary (OSTQD)
 
 **Date:** December 13, 2026  

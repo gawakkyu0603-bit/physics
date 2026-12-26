@@ -8,7 +8,7 @@ Yohtaro Soga · December 13, 2026
 
 | Resource | Contents |
 | --- | --- |
-| [Manuscript (PDF)](paper/main.pdf) | 35 pages and 72 references. |
+| [Manuscript (PDF)](paper/main.pdf) | 36 pages and 72 references. |
 | [LaTeX source](paper/main.tex) · [Bibliography](paper/references.bib) | Manuscript source and 4 vector PDF figures. |
 | [Lean sources](lean4/) · [Kernel and axiom log](lean4/VERIFICATION_LOG.txt) | 61 audited public declarations in the supplied build. |
 | [Numerical code](scripts/verify_paper3_layer2_type2.py) · [Recorded data](docs/numerical_verification.json) | 329 scientific numeric fields, seed 20261128. |

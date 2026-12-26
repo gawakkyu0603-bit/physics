@@ -58,6 +58,7 @@ and Joint Channels in Finite Dimensions}}
 \date{December 13, 2026}
 
 \begin{document}
+\setlength{\emergencystretch}{1.75em}
 \maketitle
 \vspace{-1.0em}
 \begin{abstract}\small
@@ -143,6 +144,15 @@ Coherence, DFS, single-shot compression, non-isometric codes \& BH area \cite{Ba
 \end{table}
 
 %==============================================================================
+\subsection*{Which hypotheses can be tested separately?}
+We use the finite model to distinguish global conservation, operational access and compatibility. The reversible parameter $t$ translates a clock. The nonnegative parameter $s$ labels composition of the specified open channel, for example successive identical weak contacts with a reset environment in a Markov regime. This interpretation supplies no identification of $s$ with a second spacetime direction.
+
+\paragraph{A block test for path independence.}
+On a fixed matrix algebra define $\mathcal V_\nu=\mathrm{span}\{|j\rangle\langle k|: E_j-E_k=\nu\}$ in an energy eigenbasis. For a time-independent GKLS generator on that algebra, path independence for all inputs is equivalent to preservation of every $\mathcal V_\nu$ by the generator. Indeed equality of the two compositions implies equality of mixed derivatives at zero, using a right derivative in $s$. Density matrices span the algebra, so the generator commutes with the Hamiltonian commutator everywhere. Its eigenspaces are exactly these gap blocks, including all degeneracies. Conversely, on each preserved block the reversible action is a scalar phase and hence commutes with the open exponential. This supplies a finite linear test for the integrability condition of Section 2. Preservation of both energy moments is a separate test.
+
+\paragraph{Scope of the comparison.}
+Theorem 1 applies generator identities. The local cost in Theorem 2 depends on the available algebra, whereas Theorem 3 concerns a common channel extension. Theorems 4 and 5 supply distinct spectral and dimension tests. For one fermionic pair with $x=\omega/T_H$, the dimensionless cost $\gamma_{\rm loc}/\omega^2=2/\cosh^2(x/2)$ tends to 2 at small $x$ and decays as $8e^{-x}$ at large $x$. This is a single-mode comparison. Passing to a field algebra would require a specified accessible subalgebra, normalized dissipation and estimates uniform in the mode cutoff. A small infimum along a sequence of modes need not be attained by a nontrivial commuting jump.
+
 \section{Observer-Separated Two-Time Quantum Dynamics (OSTQD)}\label{sec:framework}
 %==============================================================================
 
@@ -394,7 +404,7 @@ How sensitive are $\gamma_{\mathrm{loc}}$ and the saturation curve \eqref{eq:fer
 \centering\footnotesize
 \caption{Sensitivity of $\gamma_{\mathrm{loc}}(H_A,H_B;\cA)$ to the admissible subalgebra $\cA$ in the 4D fermionic Hawking pair ($\omega>0$, $0<T_H<\infty$, $\gamma_0 = 8\omega^2 n_{\mathrm{FD}}(1-n_{\mathrm{FD}})$). Admitting only the interior number algebra $D_2^L$ suffices to collapse $\gamma_{\mathrm{loc}}$ to $0$.}
 \label{tab:algebra-sensitivity}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
 \toprule
 Admissible algebra $\cA$ & Traceless $H_B$-commutant $\mathcal{V}(\cA,H_B)$ & $\gamma_{\mathrm{loc}}$ & Mechanism \\
 \midrule

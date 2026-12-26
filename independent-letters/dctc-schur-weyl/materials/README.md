@@ -15,7 +15,7 @@ letter_dctc_class_l6/
 ├── paper/
 │   ├── main.tex                              # Standalone Quantum LaTeX manuscript (quantumarticle v6.1, 2-col + 1-col app.)
 │   ├── main.bbl                              # Compiled Quantum bibliography (38 primary-source entries, 0 warnings)
-│   ├── main.pdf                              # Compiled publication PDF (26 pages)
+│   ├── main.pdf                              # Compiled publication PDF (27 pages)
 │   ├── references.bib                        # 38 BibTeX entries (38/38 cited)
 │   └── figures/
 │       ├── fig1_dimension_landscape.{pdf,png}
@@ -107,6 +107,6 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The PDF has 26 pages. The main text, Open Problem 1, contributions and materials statement occupy pages 1–20. The 38 references appear on pages 21–22 and Appendices A–C on pages 23–26. Different TeX and font releases can change pagination and the PDF digest.
+The PDF has 27 pages and includes 38 references and Appendices A–C. Different TeX and font releases can change pagination and the PDF digest.
 
 The manuscript is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This statement concerns the manuscript only. No separate software license is specified here.

@@ -65,7 +65,7 @@ and Chiral-Horizon Obstructions}}
 \begin{abstract}\small
 Can an exterior observer see the usual field statistics while a detector crossing the horizon sees a different state? We examine this question in a free chiral current model and study energy fluctuations separately in two-dimensional Jackiw--Teitelboim (JT) gravity coupled to conformal matter. We use Observer-Separated Two-Time Quantum Dynamics (OSTQD) to distinguish reversible clock evolution from dissipation along an auxiliary parameter.
 
-For the free current, nonzero smooth exterior number dephasing supported in a compact frequency band away from zero preserves the vacuum restriction on each open half-line. Across the horizon it produces a non-Hadamard defect scaling as $\epsilon^{-2}$. A radial cutoff gives a finite detector response that becomes negative at large energy gaps. We construct a positive two-point function in Mellin space and determine the sharp minimum weight $c_*$ of a contact term at the crossing. Every positive extension in the finite-order point-contact class has a high-gap response bounded below asymptotically by $c_*|\chi(0)|^2$ for Gaussian switching $\chi$. Exterior agreement therefore leaves a distinct response for an idealized crossing detector within this model.
+For the free current, nonzero smooth exterior number dephasing supported in a compact frequency band away from zero preserves the vacuum restriction on each open half-line. Across the horizon it produces a non-Hadamard defect scaling as $\epsilon^{-2}$. A radial cutoff gives a finite detector response that becomes negative at large energy gaps. We construct a positive two-point function in Mellin space and determine the sharp minimum weight $c_*$ of a contact term at the crossing. Every positive extension in the finite-order point-contact class has a high-gap response bounded below asymptotically by $c_*|\chi(0)|^2$ for Gaussian switching $\chi$ centred at the crossing $\tau=0$, where $\chi(0)=1$ denotes the switching amplitude. Exterior agreement therefore leaves a distinct response for an idealized crossing detector within this model.
 
 For the evaporating JT saddle, we derive every cumulant of order $n\ge2$ under linear drift and additive noise with coefficients frozen along the saddle. Restoring state dependence can reverse the third cumulant's sign. We compare three equilibrium closures and construct a non-explosive energy jump process on $E\ge0$ with exact detailed balance.
 
@@ -135,6 +135,13 @@ Closed infall, 4D greybody \& throat & Boulware \cite{Boulware1975,Candelas1980}
 \end{table}
 
 \subsection{Guide to the results and their dependencies}\label{sec:guide}
+
+Our main result, Proposition~\ref{prop:smooth-band-contact}, shows
+how positivity constrains the crossing response for a fixed
+cross-horizon kernel even when the two candidate states agree
+on each open half-line.
+
+The JT moment comparison examines a separate closure assumption. It is independent of the positivity argument. Here $u$ is retarded time, $k$ the decay rate of the reference temperature, $\Omega$ the detector gap and $\sigma_\tau$ the switching width.
 
 The Schwinger--Keldysh (SK) conventions in Section~\ref{sec:sk-ostqd} fix the shared normalization $D_K=2N$. From there, the JT fluctuation and chiral horizon calculations use different models. Either can be read independently. The last column identifies numerical checks in Section~\ref{sec:numerics} and the number of Lean declarations in each module (Table~\ref{tab:lean}).
 
@@ -454,6 +461,34 @@ Retaining all cumulant orders $n\ge 2$ of the coarse-grained long-time Bernard--
   Because $\mathcal{K}_{\mathrm{BD}}(z;T)=\frac{\pi c T}{12}(\frac{\beta}{\beta-z}-1)$, $dQ_{\mathrm{out}}$ in \eqref{eq:jt-centered-sde} is represented identically by an independent-increment non-homogeneous compound-Poisson process with rate $\lambda(u)=\frac{\pi c}{12}T_H(u)$ and exponential jumps $J\sim\mathrm{Exp}(\text{mean }T_H(u))$ (an exact representation of the frozen-coefficient Markov CGF driver, not literal microscopic memoryless jumps; the linearly filtered fluctuation $\delta E$ does not have independent increments).
 
   The negative skewness in \eqref{eq:jt-k3-k4} is specific to this frozen-coefficient closure rather than a universal leading prediction of state-dependent evaporating JT gravity: restoring state-dependent temperature $T(E)=\sqrt{E/A_C}$ ($A_C := 2\pi^2 C$) in the outgoing jump generator ($D_n(E)=(-1)^n\alpha n!\,T(E)^{n+1}$) yields the leading semiclassical moment ODEs $\dot{K}_2 = -2\gamma_E K_2 + 2\alpha T^3$ and $\dot{K}_3 = -3\gamma_E K_3 + 3D_2'(\bar{E})K_2 + D_3(\bar{E})$. At fixed $c, T_0, u/C$, both source terms contribute at the same leading $\mathcal{O}(C)$ order over $u=\mathcal{O}(C)$, shifting the leading state-dependent third cumulant from \eqref{eq:jt-k3-k4} to $K_3^{\mathrm{state,lead}} = 6 A_C T^4(1-r)(5-7r)$, which turns positive for $r < 5/7$ (for F3 parameters at $u=30$, frozen $K_3(30) = -158.80$ vs.\ state-dependent $K_3^{\mathrm{state,lead}}(30) = +28.29$, verified against independent ODE integration to $3.52\times 10^{-15}$).
+To quantify the omitted feedback, put $T=T_H(u)$ and $r=T/T_0=e^{-ku}$.
+At leading semiclassical order both closures have
+$K_2=4A_C T^3(1-r)$. Since $D'_2(\bar E)=3\alpha T/A_C$,
+the difference $\Delta_3=K_3^{\mathrm{state,lead}}-K_3^{\mathrm{frozen}}$
+satisfies
+\[
+  \dot\Delta_3+6k\Delta_3=36\alpha T^4(1-r),
+  \qquad \Delta_3(0)=0.
+\]
+Using $\alpha=2kA_C$ and the integrating factor $e^{6ku}$ gives
+\[
+  \Delta_3=36A_C T^4(1-r)^2,\qquad
+  \frac{\Delta_3}{|K_3^{\mathrm{frozen}}|}
+  =6\tanh(ku/2) \quad (u>0).
+\]
+This ratio is $3ku+O((ku)^3)$ at early times and exceeds unity for
+$ku>\ln(7/5)$. At $u=30$ in F3 it is $1.1782$.
+The estimate compares two moment closures at fixed $c,T_0,u/C$.
+It supplies no uniform bound on omitted microscopic corrections.
+
+For example, with $C=1200$, $c=24$, $T_0=1$ and $r=1/2$,
+one obtains $CT=600$, $k/T\simeq2.65\times10^{-4}$ and
+$\sqrt{K_2}/\bar E\simeq0.013$. The interval $\Delta u=80$ lies
+between $1/T=2$ and $1/(2k)\simeq3770$.
+The predicted skewness changes from $-0.0146$ to $+0.0146$.
+Resolving its sign requires control of both statistical and
+model errors on this scale.
+
   \item[(b)] \emph{(Primary equilibrium result: local Kramers--Moyal Hamiltonian and three-tier comparison up to $n=4$)} Compare the leading large-$CT_0$ canonical Gibbs cumulants $\kappa_n^{\mathrm{can}} = n!\,2\pi^2 C T_0^{n+1}$, obtained from $(-1)^n\partial_\beta^n(2\pi^2 C/\beta)$ ($\kappa_2^{\mathrm{can}}=4\pi^2 C T_0^3$, $\kappa_3^{\mathrm{can}}=+12\pi^2 C T_0^4$, $\kappa_4^{\mathrm{can}}=+48\pi^2 C T_0^5$), against three specific open-system closures sharing the fixed Bernard--Doyon drift and noise coefficients when coupled to a bath at $T_0=\beta_0^{-1}$:
   \begin{enumerate}
     \item[(i)] \emph{Tier~1 (linearized additive two-channel Bernard--Doyon noise):} Matches $\kappa_2^{\mathrm{can}}$, but strictly fails at $n=3$ and $n=4$: $K_3^{\mathrm{lin,eq}} = 0 \neq \kappa_3^{\mathrm{can}}$ and $K_4^{\mathrm{lin,eq}} = 24\pi^2 C T_0^5 = \frac{1}{2}\kappa_4^{\mathrm{can}} \neq \kappa_4^{\mathrm{can}}$.
@@ -699,6 +734,27 @@ Let infalling observer $A$ instead couple linearly to the current on $x=\tau$ wi
 \]
 It gives $c_*=0.07443467$ and $F_M(16)=0.07440817$. The negative raw value $F_0(16)\simeq-0.00002650$ rules out the uncorrected radial prescription as a state. These numbers are response functions, prior to any detector coupling prefactor.
 
+For a linear detector of coupling $\lambda$ and calibrated transition
+element $m_{eg}\ne0$, define at each fixed gap
+\[
+  F(a)=\lim_{\lambda\to0}
+       \frac{P_{g\to e}(\Omega,\lambda)}{\lambda^2|m_{eg}|^2},
+       \qquad a=\Omega\sigma_\tau .
+\]
+For the Gaussian above, $\chi(0)=1$. If only a zeroth-order
+contact is present, \eqref{eq:smooth-band-tail} at fixed $\sigma_\tau$
+gives $F(a)=c_{00}-A\sigma_\tau^2/a^2+O(a^{-4})$. Hence
+\[
+  \widehat c_{00}(a)=\frac{9F(3a)-F(a)}{8}
+      =c_{00}+O(a^{-4}).
+\]
+For the minimal extension $T_M$, the F4 values at $a=16,48$
+give $0.0744347000$, within $2.83\times10^{-8}$ of the spectral
+integral. This is a numerical check of the extrapolation.
+In general the intercept estimates $c_{00}\ge c_*$.
+Identifying it with $c_*$ requires minimality.
+Higher derivative contacts can preclude a finite intercept.
+
 \emph{Implication for complementarity.} Agreement on $B$'s exterior observations leaves the crossing response undetermined. Requiring a single positive extension of the specified dephased cross-horizon kernel fixes a minimum high-gap response for $A$. No contact term at the origin can remove the $\epsilon^{-2}$ defect between distinct points. Thus a smooth infalling vacuum and this particular global continuation cannot both describe the crossing. This conditional obstruction neither implies a universal firewall nor determines a stress tensor or a selective measurement outcome.
 
 \emph{Limits of the example.} A phase-averaged single-mode state \eqref{eq:sperling-vogel} and a matching quasifree state differ at fourth order by $\langle N_R N_L\rangle_{\mathrm{SV}}-\langle N_R N_L\rangle_{\mathrm{QF}}=(1-b^2)n(n+1)$, positive when $n>0$ and $\Gamma(\omega)s>0$. A non-Gaussian continuum construction would require wavepackets and correlations of the phase noise across frequencies and directions. Finite cutoffs, dressed algebras, axis-supported extensions away from the origin and evaporating spacetimes also lie outside this result. Nonlinear detectors or local stress tensors require additional distributional products \cite{Zambianco2026}.
@@ -902,6 +958,12 @@ F6: 3 separate benchmarks & Algebraic & JT $e^{S_0}$; null $\Tr$; $d_C=2,4$ Petz
 %==============================================================================
 
 Table~\ref{tab:lean} lists all 40 public declarations across five modules in the Lean~4.36.0 and Mathlib4 library. The archived build and axiom log in \code{lean4/VERIFICATION\_LOG.txt} reports a successful build, no tactic-linter warnings and no placeholders or custom axioms. All 40 declarations use only \code{propext}, \code{Classical.choice} and \code{Quot.sound}. The module-system notices are independent of this audit.
+
+The analytic steps outside Lean include semigroup exponentiation
+and differentiation of $\chi^2_{\beta_H}$ in
+Theorem~\ref{thm:covariant-kms}, the all-order cumulant formula in
+Proposition~\ref{prop:jt-nongaussian}, and the spectral integral
+and detector limit in Proposition~\ref{prop:smooth-band-contact}.
 
 \paragraph{Reading the two main analytic claims.}
 The following index gives the exact declarations in the namespace \code{OSTQD\_SK}. In particular, the symbol $c_*$ in the formal implication is a real parameter. Its value as a spectral integral must be established separately.

@@ -1,6 +1,6 @@
 # Manuscript Compilation Instructions
 
-This directory contains the complete LaTeX source (`main.tex`), verified BibTeX bibliography (`references.bib`), pre-built BibTeX output (`main.bbl`), publication-grade vector PDF figures (`figures/`), and compiled manuscript (`main.pdf`, 42 pages, 94 cited references) for:
+This directory contains the complete LaTeX source (`main.tex`), verified BibTeX bibliography (`references.bib`), pre-built BibTeX output (`main.bbl`), publication-grade vector PDF figures (`figures/`), and compiled manuscript (`main.pdf`, 43 pages, 94 cited references) for:
 
 *Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions*
 

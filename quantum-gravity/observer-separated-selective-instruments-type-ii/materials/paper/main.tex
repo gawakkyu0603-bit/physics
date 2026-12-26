@@ -129,6 +129,11 @@ To maintain strict scientific attribution and avoid overclaiming established the
 \end{enumerate}
 
 %==============================================================================
+\subsection*{From assumptions to examples}
+Theorem 1(a,b) starts with Schmidt assemblages and steering. Its application here is the single-setting criterion for invariance of the conditional state, with a quantitative floor from the smallest singular value on centred effects. Part (c) illustrates established no-go mechanisms. Theorem 2(a) uses the joint-distribution and signed-measure framework, retaining biased marginals in the construction. Parts (b,c) use instruments to separate equal marginal laws from agreement of actual records. Tables 3 and 4 locate the 61 formal declarations. The general signed construction, passage to adaptive histories and integrability of unbounded entropy pairings require analytic arguments.
+
+In Table 1, Model I asks for a common nonnegative distribution. Each deterministic CHSH value has magnitude 2. A signed law of negative mass $\mathcal N$ has total variation $1+2\mathcal N$, so $14/5\le 2+4\mathcal N$ excludes a positive coupling. In the two-setting local-friendliness test the conjunction of absoluteness of observed events, locality and no superdeterminism fails. The test cannot isolate which premise fails. Model II retains ensemble linearity, allows the conditional state to change and tests consistency on records actually preserved by the readout.
+
 \section{Unified Algebraic Framework: Observer Posets, Selective Instruments, and Horizon Maps}\label{sec:framework}
 %==============================================================================
 
@@ -248,13 +253,13 @@ Theorem~\ref{thm:steering}(a)--(b) shows that \textbf{(Comp/Lin)+(ZSC)} already 
 \scriptsize
 \begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}p{2.0cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{3.2cm} @{}}
 \toprule
-Framework / Theorem & (Comp/Lin) & (ZSC) / local $\mu_A$ & (CPL) & Global section / (AOE) \\
+Framework / Theorem & (Comp/Lin) & (ZSC) / local $\mu_A$ & (CPL) & Global test or consequence \\
 \midrule
 Layer~1 CPTP / SK \cite{Soga2026OSTQDSK} & Yes & N/A (ensemble) & Fixed-$s$ only & N/A \\
 Single-space + (ZSC) (Thm.~\ref{thm:steering}) & Yes & Forced (ZSC) & --- & Trivializes POVM ($E_x=p_x\1$) \\
 LF (2-setting) \cite{Bong2020} & Yes & Dropped & 2-setting readout/rev. & LF polytope violated ($S=\frac{14}{5}$) \\
 FR \cite{FrauchigerRenner2018} & Yes & Dropped & Multi-agent inference & Contradiction ($P(\mathrm{ok}_R,\mathrm{ok}_S)=\frac{1}{12}$) \\
-Model~I: global coupling (Thm.~\ref{thm:branching}(a)) & Yes & Separate local $O$ & Commuting only & Fails ($\cN_{\min}=\frac{1}{5}>0$) \\
+Model~I: global coupling (Thm.~\ref{thm:branching}(a)) & Yes & Separate local $O$ & Commuting only & No positive joint law ($\cN_{\min}=1/5$) \\
 Model~II: context measures (Thm.~\ref{thm:branching}(b)) & Yes & Dropped (local $\mu_{O,c}$) & Kraus orthog.\ / dilation & No global section required \\
 \bottomrule
 \end{tabular}
@@ -719,6 +724,15 @@ Second, the formalization using Mathlib4 (\code{v4.36.0}) leaves the following s
 Explicitly isolating both finite-dimensional bridges and continuum library gaps avoids axiomatic shortcuts while keeping the machine-checked kernel auditable on standard axioms alone.
 
 %==============================================================================
+\subsection*{Clock correction and a specified readout}
+Fix the algebra, trace, clock and subtraction prescription in Corollary 1. Require the same semiclassical domain and Theorem 3(b) integrability on all positive-weight branches $A_x$ and on $B=\sum_x p_x A_x$. In (14) the affine part of $\delta$ cancels in $C_\delta=\sum_xp_x\delta(A_x)-\delta(B)$. A remainder bounded in magnitude by $\eta$ everywhere on this set contributes at most $2\eta$. If an independent calculation gives $\delta=a+H(q)+r$ for affine $a$, one fixed finite clock measurement $q$ and $|r|\le\eta$, linearity gives $q(B)=\sum_xp_x q(A_x)$ and
+\[
+ |C_\delta+I(X;Y)|\le 2\eta ,
+\]
+where $Y$ is the clock readout and $X$ the branch. Equiprobable branches with distributions $(0.55,0.45)$ and $(0.45,0.55)$ give $I=0.55\ln(1.1)+0.45\ln(0.9)\simeq0.00500837$ nats. This illustrates the sign under the assumed form. A JT or Schwarzschild estimate still requires control of clock--field correlations and of $r$.
+
+For a detector example, couple a qubit to a zero-initialized pointer by CNOT. Reading the pointer in the computational basis gives $K_a=|a\rangle\langle a|$ and perfect immediate rereading in that basis. Reading the same pointer in the conjugate basis gives $I/\sqrt2,Z/\sqrt2$. Both instruments dephase when the record is discarded, since both erase off-diagonal matrix units and fix the diagonal ones. On $|+\rangle$ the second instrument prepares $|+\rangle$ or $|-\rangle$, so a computational rereading is uniform. Specifying a gravitational encoding alone leaves this choice of coupling and pointer undetermined.
+
 \section{Discussion and Open Frontiers}\label{sec:conclusion}
 %==============================================================================
 
