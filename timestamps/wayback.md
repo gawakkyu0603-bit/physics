@@ -54,3 +54,23 @@ The links below are new captures whose replay returned the title of the paper. T
 | [Paper 13](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) | [12:35:21](https://web.archive.org/web/20261226123521/https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) | — | [v1.1 · 12:24:48](https://web.archive.org/web/20261226122448/https://aixiv.science/abs/aixiv.261224.000009v1.1) |
 | [Paper 14](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html) | [12:29:08](https://web.archive.org/web/20261226122908/https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html) | — | [v1.1 · 12:28:08](https://web.archive.org/web/20261226122808/https://aixiv.science/abs/aixiv.261226.000003v1.1) |
 | [D-CTC](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) | — | — | [v1.1 · 12:28:10](https://web.archive.org/web/20261226122810/https://aixiv.science/abs/aixiv.261215.000002v1.1) |
+
+## Additional editions, 26 December 2026 (UTC)
+
+The links below are new captures whose replay returned the title of the paper. The edition column links to version-specific aiXiv records checked on replay. A dash indicates that a fresh capture has not been verified. Older captures are listed above.
+
+| Paper | GitHub Pages | aiXiv record | aiXiv edition |
+|---|---|---|---|
+| [Paper 1](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/index.html) | — | — | [v1.4 · 15:09:34](https://web.archive.org/web/20261226150934/https://aixiv.science/abs/aixiv.261213.000001v1.4) |
+| [Paper 2](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/index.html) | — | — | [v1.3 · 15:10:07](https://web.archive.org/web/20261226151007/https://aixiv.science/abs/aixiv.261213.000002v1.3) |
+| [Paper 3](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/index.html) | — | — | [v1.3 · 15:10:42](https://web.archive.org/web/20261226151042/https://aixiv.science/abs/aixiv.261213.000003v1.3) |
+| [Paper 4](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html) | — | — | [v1.2 · 15:11:15](https://web.archive.org/web/20261226151115/https://aixiv.science/abs/aixiv.261213.000008v1.2) |
+| [Paper 5](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html) | — | — | [v1.2 · 15:11:48](https://web.archive.org/web/20261226151148/https://aixiv.science/abs/aixiv.261213.000009v1.2) |
+| [Paper 6](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-susy-matrix-rcpl/index.html) | — | — | [v1.2 · 15:12:21](https://web.archive.org/web/20261226151221/https://aixiv.science/abs/aixiv.261213.000010v1.2) |
+| [Paper 7](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html) | — | — | [v1.2 · 15:13:23](https://web.archive.org/web/20261226151323/https://aixiv.science/abs/aixiv.261213.000011v1.2) |
+| [Paper 8](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-holonomy-qrf-selection/index.html) | — | — | [v1.2 · 15:13:51](https://web.archive.org/web/20261226151351/https://aixiv.science/abs/aixiv.261213.000012v1.2) |
+| [Paper 9](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html) | — | — | [v1.3 · 15:14:49](https://web.archive.org/web/20261226151449/https://aixiv.science/abs/aixiv.261213.000013v1.3) |
+| [Paper 10](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html) | — | — | [v1.3 · 15:15:28](https://web.archive.org/web/20261226151528/https://aixiv.science/abs/aixiv.261213.000014v1.3) |
+| [Paper 11](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-kms-hsmi-foundation/index.html) | — | — | [v1.3 · 15:16:07](https://web.archive.org/web/20261226151607/https://aixiv.science/abs/aixiv.261214.000001v1.3) |
+| [Paper 13](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html) | — | — | [v1.2 · 15:16:52](https://web.archive.org/web/20261226151652/https://aixiv.science/abs/aixiv.261224.000009v1.2) |
+| [D-CTC](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) | — | — | [v1.2 · 15:18:21](https://web.archive.org/web/20261226151821/https://aixiv.science/abs/aixiv.261215.000002v1.2) |
