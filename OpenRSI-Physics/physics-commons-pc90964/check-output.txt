@@ -1,0 +1,6 @@
+Irrational site: D=1/20, TV=11/20, crossing at 1/6.
+Midpoint: TV < 37/40, crossing at 1/2, opposite residue signs.
+Both residues have sqrt(2) coefficient 1/40.
+Slope derivative in [-23/20, -17/20].
+Infinite sites: TV < 561/1000, asymmetry at 1/4 <= -33/8000.
+Arithmetic checks passed. The uniqueness proof is analytic.
