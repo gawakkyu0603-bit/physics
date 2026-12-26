@@ -1,0 +1,5 @@
+N, M, R0, epsilon 20 8 2 1/500
+b interval -1 0 tested 714420 negative 0
+b interval 0 1 tested 714420 negative 0
+tail upper bound 212837829596994207375/178003502402391750213632 < 1/500
+PASS

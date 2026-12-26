@@ -1,0 +1,20 @@
+p=1.55 d_p=10.7513664336 sufficient width W>16.2437003841 (rounded)
+At W=16.25 the ratio 7*b_p is 0.9993991776.
+PASS  24  branch Schur addition
+PASS  96  complementary minor
+PASS  96  endpoint correction
+PASS 112  forward cofactor
+PASS 100  inversion Jacobian
+PASS 100  inversion involution
+PASS  96  magnetic ratio decomposition
+PASS  24  phase Jensen inequality
+PASS  24  phase cancellation
+PASS 112  pivot determinant
+PASS  24  retained inverse
+PASS 112  reverse cofactor
+PASS  24  row-norm trace inequality
+PASS   1  square negative moment
+PASS 112  transposition
+PASS 100  weighted pushforward
+PASS   1  width
+PASS 1158 finite controls. These checks do not prove the uniform estimates.

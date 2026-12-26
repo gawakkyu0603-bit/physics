@@ -1,0 +1,3 @@
+Uniform constants PASS
+512 rational corner-cut tests PASS (including simultaneous losses)
+Analytic proof needed for optimality and all polygons.
