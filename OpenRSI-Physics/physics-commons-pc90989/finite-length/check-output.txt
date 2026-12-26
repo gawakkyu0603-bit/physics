@@ -1,0 +1,32 @@
+Python 3.14.11
+Rational endpoint inequalities, pi > 3.14
+a(1)/2 - sqrt(5): margin >= 196165/1000000
+a(2) - b(2) - R(3) - .55: margin >= 8167/1000000
+a(3) - b(3) - R(4) - .40: margin >= 4983/1000000
+a(4) - b(4) - R(4.9) - .10: margin >= 785/1000000
+a(4.9) - b(4.9) - R(5.3) - .17: margin >= 4351/1000000
+a(5.3) - b(5.3) - R(5.5) - .16: margin >= 5817/1000000
+a(5.5) - b(5.5) - R(5.7) - .05: margin >= 3529/1000000
+g(5.7) - 1: margin >= 13610/1000000
+3a(5.7)/2 - b(5.7) - R(8): margin >= 1262063/1000000
+g(8) - 4/3: margin >= 114736/1000000
+Finite-size estimates, 3.14 < pi < 22/7
+3a(8)/2 - b(8) - R(10): margin >= 639618/1000000
+g(10) - 5/3: margin >= 96011/1000000
+Jensen correction - 0.029: margin >= 475/1000000
+chord gap on [57/10, 117/20]: margin >= 119453/1000000
+chord gap on [117/20, 6]: margin >= 33074/1000000
+chord gap on [6, 61/10]: margin >= 4342/1000000
+chord gap on [61/10, 123/20]: margin >= 3977/1000000
+chord gap on [123/20, 617/100]: margin >= 9408/1000000
+chord gap on [617/100, 309/50]: margin >= 9207/1000000
+g(6.5) - 7/6: margin >= 9460/1000000
+reversal lower estimate - 22/3: margin >= 13932/1000000
+Numerical phase and Cartesian checks only
+h=4, eps=0, mu=0: y=6.315739597, P=7.657576827, delta=3.208259679, max error=1.36e-12
+h=6, eps=0, mu=0: y=13.768580880, P=21.743715782, delta=0.890761072, max error=2.40e-11
+h=6, eps=0, mu=120: y=0.168740732, P=10.443047942, delta=0.026390231, max error=1.54e-11
+h=4, eps=0.0001, mu=0: y=6.316371858, P=7.657897275, delta=3.202601376, max error=1.33e-12
+h=6, eps=0.0001, mu=0: y=13.769908200, P=21.744091668, delta=0.890786964, max error=2.40e-11
+h=6, eps=0.0001, mu=120: y=0.168741645, P=10.443204482, delta=0.026390630, max error=1.56e-11
+Checks passed.
