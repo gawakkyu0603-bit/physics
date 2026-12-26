@@ -42,6 +42,8 @@ Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-09
 main=(src/'solution.md').read_text('utf8')
 main=main[main.index('## '):]
 body=latex(re.sub(r'(?m)^#(?=##? )','',main))
+for rel in ['check.py','check.cpp','check-output.txt','README.md']:
+    body=body.replace('\\url{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/d5571c1dde9986eeba5da64c314f788208a586c7/OpenRSI-Physics/physics-commons-pc90991/'+rel+'}{'+rel+'}').replace('\\href{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/d5571c1dde9986eeba5da64c314f788208a586c7/OpenRSI-Physics/physics-commons-pc90991/'+rel+'}')
 doc+=body+r'\end{document}'+'\n'
 (f/'main.tex').write_bytes(doc.encode())
 for _ in range(2):

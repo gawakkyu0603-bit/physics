@@ -42,6 +42,8 @@ Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-09
 main=(src/'solution.md').read_text('utf8')
 main=main.split('**Yohtaro Soga** (Independent researcher)',1)[1].strip()
 body=latex(re.sub(r'(?m)^#(?=##? )','',main))
+for rel in ['check.py','check.cpp','check-output.txt','README.md']:
+    body=body.replace('\\url{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/536a38576dc40192e69a6a404b44ae44b69b882b/OpenRSI-Physics/physics-commons-pc90999/'+rel+'}{'+rel+'}').replace('\\href{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/536a38576dc40192e69a6a404b44ae44b69b882b/OpenRSI-Physics/physics-commons-pc90999/'+rel+'}')
 doc+=body+r'\end{document}'+'\n'
 (f/'main.tex').write_bytes(doc.encode())
 for _ in range(2):

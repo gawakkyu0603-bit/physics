@@ -432,7 +432,7 @@ The lemma holds for every \(n\) with this same limiting trial, hence \(C_*\) is 
 \hypertarget{rational-certificate}{%
 \subsection{Rational certificate}\label{rational-certificate}}
 
-The accompanying \href{check.py}{checker} bounds these quantities as follows. For the middle label expand \((1+d\cos\theta)^{2+i\omega}\) through degree 31 in \(d\cos\theta\). The coefficient including \(d^k\) has successive absolute ratio \(d\sqrt{(2-k)^2+\omega^2}/(k+1)\le1/7\) for \(k\ge32\). Bound the remainder by \(7/6\) times the sum of the absolute real and imaginary parts of the first omitted coefficient. The angular means of \(\cos^k\theta\) are zero for odd \(k\) and \(\binom{k}{k/2}/2^k\) otherwise. For the radial output subtract the mean at \(k+2\) to account for \(\sin^2\theta\). The common phase \(2^{-i\omega}\) drops out of the absolute values. The multipliers of these angular means are \(\pi d^2/16\) and \(\pi u/32\) respectively.
+The accompanying \href{https://github.com/gawakkyu0603-bit/physics/blob/536a38576dc40192e69a6a404b44ae44b69b882b/OpenRSI-Physics/physics-commons-pc90999/check.py}{checker} bounds these quantities as follows. For the middle label expand \((1+d\cos\theta)^{2+i\omega}\) through degree 31 in \(d\cos\theta\). The coefficient including \(d^k\) has successive absolute ratio \(d\sqrt{(2-k)^2+\omega^2}/(k+1)\le1/7\) for \(k\ge32\). Bound the remainder by \(7/6\) times the sum of the absolute real and imaginary parts of the first omitted coefficient. The angular means of \(\cos^k\theta\) are zero for odd \(k\) and \(\binom{k}{k/2}/2^k\) otherwise. For the radial output subtract the mean at \(k+2\) to account for \(\sin^2\theta\). The common phase \(2^{-i\omega}\) drops out of the absolute values. The multipliers of these angular means are \(\pi d^2/16\) and \(\pi u/32\) respectively.
 
 By the \href{https://dlmf.nist.gov/5.4\#E3}{gamma modulus identities} and \href{https://dlmf.nist.gov/5.5\#E1}{recurrence},
 
@@ -443,5 +443,5 @@ By the \href{https://dlmf.nist.gov/5.4\#E3}{gamma modulus identities} and \href{
       {\prod_{j=1}^4(\omega^2+j^2)} .
 \]
 
-Here \(1-2/2^{60}<\tanh(10\pi)<1\). The checker uses Machin's formula for \(\pi\) with adjacent alternating sums and integer square roots with outward rounding. The \href{check-output.txt}{saved output} also reports checks of the inverse on powers and of constants in the approximation estimates. No numerical optimization is needed to verify this example.
+Here \(1-2/2^{60}<\tanh(10\pi)<1\). The checker uses Machin's formula for \(\pi\) with adjacent alternating sums and integer square roots with outward rounding. The \href{https://github.com/gawakkyu0603-bit/physics/blob/536a38576dc40192e69a6a404b44ae44b69b882b/OpenRSI-Physics/physics-commons-pc90999/check-output.txt}{saved output} also reports checks of the inverse on powers and of constants in the approximation estimates. No numerical optimization is needed to verify this example.
 \end{document}

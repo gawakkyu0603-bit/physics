@@ -43,6 +43,8 @@ main=(src/'solution.md').read_text('utf8')
 main=main[main.index('## '):]
 body=latex(re.sub(r'(?m)^#(?=##? )','',main))
 body=body.replace(r'c=t^2g=\cos C,\qquad',r'c=t^2g=\cos C,'+'\n'+r'\]'+'\n'+r'\[')
+for rel in ['check.py','check.cpp','check-output.txt','README.md']:
+    body=body.replace('\\url{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/f2a921b62117ccf454b3f7144fc04767d46c1958/OpenRSI-Physics/physics-commons-pc90994/'+rel+'}{'+rel+'}').replace('\\href{'+rel+'}',r'\href{https://github.com/gawakkyu0603-bit/physics/blob/f2a921b62117ccf454b3f7144fc04767d46c1958/OpenRSI-Physics/physics-commons-pc90994/'+rel+'}')
 doc+=body+r'\end{document}'+'\n'
 (f/'main.tex').write_bytes(doc.encode())
 for _ in range(2):
