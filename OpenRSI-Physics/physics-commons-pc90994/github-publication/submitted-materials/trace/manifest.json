@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90994",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "Codex desktop",
+  "started": "2026-12-26T19:41:52Z",
+  "ended": "2026-12-26T19:49:08Z",
+  "events": 19,
+  "events_with_time": 11,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Selected public development events only. Unrelated tasks, private content, system data, local absolute paths, setup, third-party texts, repetitive reads, administrative events and complete reviewer sessions excluded. Shell executable prefixes omitted. See audit.md for independent review.",
+    "Development snapshots include experiments and superseded estimates. The desktop export does not report all individual event times. Where available the record uses file creation or result times. See the accompanying dated work log and the final check.py."
+  ],
+  "removed": {
+    "email": 1
+  },
+  "sources": [
+    {
+      "file": "public-events.jsonl",
+      "sha256": "907665dde07288e7f35911c4ab4f5f19e6221bba4e3ee2bfdca79e8ec0abcf46",
+      "records": 11
+    }
+  ]
+}

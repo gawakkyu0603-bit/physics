@@ -1,0 +1,8 @@
+N=  5  p=count_period= 2  turns/cycle=1/2  passages=10  h=0,1,2 frequencies=(6, 4, 0)
+N=  9  p=count_period= 4  turns/cycle=1/4  passages=18  h=0,1,2 frequencies=(10, 8, 0)
+N= 13  p=count_period= 6  turns/cycle=1/6  passages=26  h=0,1,2 frequencies=(14, 12, 0)
+N= 17  p=count_period= 8  turns/cycle=1/8  passages=34  h=0,1,2 frequencies=(18, 16, 0)
+N= 29  p=count_period=14  turns/cycle=1/14  passages=58  h=0,1,2 frequencies=(30, 28, 0)
+N= 33  p=count_period=16  turns/cycle=1/16  passages=66  h=0,1,2 frequencies=(34, 32, 0)
+N= 61  p=count_period=30  turns/cycle=1/30  passages=122  h=0,1,2 frequencies=(62, 60, 0)
+N= 97  p=count_period=48  turns/cycle=1/48  passages=194  h=0,1,2 frequencies=(98, 96, 0)

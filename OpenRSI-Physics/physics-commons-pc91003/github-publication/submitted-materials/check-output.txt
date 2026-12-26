@@ -1,0 +1,6 @@
+scalar certificate: least of 300 coefficients 2255730468750
+r 2 records 0 min None
+r 4 records 24 min 66
+r 6 records 40 min 84
+r 8 records 168 min 104
+r 10 records 264 min 112

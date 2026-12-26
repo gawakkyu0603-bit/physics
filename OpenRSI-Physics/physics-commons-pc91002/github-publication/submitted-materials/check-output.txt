@@ -1,0 +1,5 @@
+Index coefficients for 1 through 4096 passed
+Five frequencies, all ordered nonzero pairs over {0,1,2}: 58564
+Larger integer tests with rational shifts and costs: 400
+Pure-mode equalities at four Bloch shifts: 8
+All auxiliary checks passed.

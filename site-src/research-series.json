@@ -53,6 +53,42 @@
     "pc90986": {
       "title": "PC-90986 · Finite stopping of a dry-friction string under one-sided bounds on finitely many arcs",
       "summary": "A string with dry friction stops in finite time when its reflected data obey one-sided derivative bounds on finitely many arcs with compatible jumps."
+    },
+    "pc90988": {
+      "title": "PC-90988 · A speed limit on the period of a reciprocal hysteron ring",
+      "summary": "A periodically driven ring of N inhibitory switches repeats its configuration within N drive cycles."
+    },
+    "pc90989": {
+      "title": "PC-90989 · Exact finite-length comparisons for a closed elastic wire in a disk",
+      "summary": "An exact finite-length comparison determines when a confined elastic wire must form a multiply traversed circle."
+    },
+    "pc90991": {
+      "title": "PC-90991 · A limit for the optimal gain of a high-order nulling array",
+      "summary": "The optimal gain over a rim array has a finite first correction of order one over the nulling order."
+    },
+    "pc90994": {
+      "title": "PC-90994 · A one-sided exclusion for half-turn symmetric capillary cascades",
+      "summary": "Any nonuniform half-turn symmetric stationary profile with mean one must dip below 0.891."
+    },
+    "pc90995": {
+      "title": "PC-90995 · Counting fitted waiting times in a Maxwell spectrum",
+      "summary": "For sufficiently separated relaxation rates, an n-mode Maxwell material has at most n strict minima in the waiting-time fit."
+    },
+    "pc90996": {
+      "title": "PC-90996 · Two injection energies identify a reversible three-state cooling environment",
+      "summary": "Two distinct positive injection energies uniquely identify a reversible three-state cooling environment from ideal spectra."
+    },
+    "pc90999": {
+      "title": "PC-90999 · A convergent two-sided computation of the Plummer escape-flux constant",
+      "summary": "Finite linear programs bound the sharp Plummer escape-flux constant to any prescribed accuracy. A separate example proves that the constant exceeds 1.0030185."
+    },
+    "pc91002": {
+      "title": "PC-91002 · Uniform rotation is the unique optimal waveform for a repulsive quadratic trap",
+      "summary": "Uniform rotation minimizes the mean-square drive required for one bounded orbit throughout the specified range of repulsion."
+    },
+    "pc91003": {
+      "title": "PC-91003 · The exact Heawood–Pappus pressure crossing in cubic networks",
+      "summary": "Among finite simple cubic bipartite graphs without four-cycles, the maximum zero-temperature pressure shifts from Heawood to Pappus at a chemical potential of about 0.687243."
     }
   }
 }

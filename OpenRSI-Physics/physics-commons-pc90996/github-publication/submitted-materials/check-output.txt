@@ -1,0 +1,16 @@
+Python 3.14.11 standard library
+Moment difference and discriminant polynomials: PASS
+Normal row (3), adjoint difference and root identity (4): PASS
+Cleared polynomial identity from (4) to (5): PASS
+Exact jets 0..20: scale=1, K12,K13,K23=(2, 3, 5), s=1: PASS
+  det coefficients: 31, 67/6, 1
+Exact jets 0..20: scale=1, K12,K13,K23=(2, 3, 5), s=2: PASS
+  det coefficients: 31, 67/6, 1
+Exact jets 0..20: scale=1, K12,K13,K23=(2, 3, 5), s=5/3: PASS
+  det coefficients: 31, 67/6, 1
+Exact jets 0..20: scale=2, K12,K13,K23=(7, 4, 2), s=1: PASS
+  det coefficients: 200, 280, 64
+Exact jets 0..20: scale=2, K12,K13,K23=(7, 4, 2), s=2: PASS
+  det coefficients: 200, 280, 64
+Exact jets 0..20: scale=2, K12,K13,K23=(7, 4, 2), s=5/3: PASS
+  det coefficients: 200, 280, 64
