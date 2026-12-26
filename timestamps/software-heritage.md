@@ -28,3 +28,11 @@ The [Save Code Now request](https://archive.softwareheritage.org/api/1/origin/sa
 | [D-CTC](https://github.com/gawakkyu0603-bit/physics/tree/ec1f6f149fa81d4bfc78f7ceaa44b494f532078c/independent-letters/dctc-schur-weyl) | [swh:1:dir:da0e8e46386d6898237d2088fcb02a737c665a72](https://archive.softwareheritage.org/swh:1:dir:da0e8e46386d6898237d2088fcb02a737c665a72/) | [PDF record](https://archive.softwareheritage.org/swh:1:cnt:e43f27a5b3324ed767c7574c641420dd60b9dcc0/) |
 
 The identifiers refer to Git objects at the recorded revision. GitHub release assets and the interactive features of other websites are outside the scope of this Git snapshot.
+
+## Paper 14 on 26 December 2026 (UTC)
+
+[Save Code Now](https://archive.softwareheritage.org/api/1/origin/save/2810164/) completed a full visit of the public repository. The [snapshot](https://archive.softwareheritage.org/swh:1:snp:700fe31e0e10f5b17525dee5c1ee1bfb6074a0a9/) includes the [publication commit](https://archive.softwareheritage.org/swh:1:rev:eb4c1b81671cba08b4c5f33e1c5a97b231930756/). The archive confirmed the paper directory and the contents of all 67 files in it.
+
+| Paper | Archived research directory | Manuscript |
+| --- | --- | --- |
+| [Paper 14](https://github.com/gawakkyu0603-bit/physics/tree/eb4c1b81671cba08b4c5f33e1c5a97b231930756/quantum-gravity/bfss-diamond-gluing) | [swh:1:dir:de518d9798b63b58aba589776183dd10e3da5edf](https://archive.softwareheritage.org/swh:1:dir:de518d9798b63b58aba589776183dd10e3da5edf/) | [PDF record](https://archive.softwareheritage.org/swh:1:cnt:ab3de359f2c7a61f57fabe8d8c32468be15c9969/) |

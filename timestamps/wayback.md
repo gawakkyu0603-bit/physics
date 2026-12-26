@@ -24,3 +24,11 @@ Each time opens a dated Wayback Machine snapshot. The first column links to the 
 | [D-CTC](https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) | [15:41:58](https://web.archive.org/web/20261225154158/https://gawakkyu0603-bit.github.io/physics/en/independent-letters/dctc-schur-weyl/index.html) | [15:42:35](https://web.archive.org/web/20261225154235/https://aixiv.science/abs/aixiv.261215.000002) | [v1.0 · 15:52:06](https://web.archive.org/web/20261225155206/https://aixiv.science/abs/aixiv.261215.000002v1.0) |
 
 These snapshots preserve the public landing pages. Links to PDFs and interactive features may depend on additional resources. Use the [PDF checksums](SHA256SUMS) and [OpenTimestamps files](README.md) to check individual manuscript files.
+
+## 26 December 2026 (UTC)
+
+All three captures returned the manuscript title on replay. Times are UTC.
+
+| Paper | GitHub Pages | aiXiv record | aiXiv edition |
+| --- | --- | --- | --- |
+| [Paper 14](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html) | [10:19:46](https://web.archive.org/web/20261226101946/https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html) | [10:10:03](https://web.archive.org/web/20261226101003/https://aixiv.science/abs/aixiv.261226.000003) | [v1.0 · 10:10:54](https://web.archive.org/web/20261226101054/https://aixiv.science/abs/aixiv.261226.000003v1.0) |
