@@ -1,0 +1,112 @@
+{
+  "algebraic_checks_passed": 3,
+  "algebraic_checks_total": 3,
+  "algebraic_consistency_checks": {
+    "real_graph_4tier_dag_noncontamination_and_ncs": 1,
+    "tier2_pruned_2pillar_microscopic_atg_verifications": 1,
+    "tier4_branching_conjectures_16branches_mutex_and_grayzone": 1
+  },
+  "checks": {
+    "anisotropic_weight_x2_y4_z4_non_a2_counterexample": 1,
+    "real_graph_4tier_dag_noncontamination_and_ncs": 1,
+    "sugra_window_50digit_parikh_wilczek_runaway_heating": 1,
+    "tier2_pruned_2pillar_microscopic_atg_verifications": 1,
+    "tier4_branching_conjectures_16branches_mutex_and_grayzone": 1
+  },
+  "checks_passed": 5,
+  "checks_total": 5,
+  "independent_numerical_tests": {
+    "anisotropic_weight_x2_y4_z4_non_a2_counterexample": 1,
+    "sugra_window_50digit_parikh_wilczek_runaway_heating": 1
+  },
+  "independent_tests_passed": 2,
+  "independent_tests_total": 2,
+  "metrics": {
+    "ce_aniso_a2_ann_prods_s1e1_1e2_1e3": [
+      15.0053,
+      153.6538,
+      1541.5967
+    ],
+    "ce_aniso_a2_ann_s_slope": -1.0059,
+    "ce_aniso_a2_iso_control": 1.8,
+    "ce_aniso_a2_l1_log_div_slope": 23.2982,
+    "ce_aniso_a2_offball_prods_s1e1_1e2_1e3": [
+      5.5869,
+      57.3863,
+      578.8385
+    ],
+    "ce_aniso_a2_offball_s_slope": -1.0077,
+    "ce_r4_nonnec_glob_large_s1_10_100": [
+      1.504053,
+      1.357185,
+      1.334105
+    ],
+    "ce_r4_nonnec_loc_centered_s1e1_1e2_1e3": [
+      1.882269,
+      1.98684,
+      1.998668
+    ],
+    "ce_r4_nonnec_loc_large_s_slope": 1.4955,
+    "ce_r4_nonnec_loc_s100_blowup": 234.2818,
+    "ce_r4_nonnec_loc_small_max_ub": 1.998669,
+    "ce_r4_nonnec_peak_a_invsqrt2_s1e3_loc_glob": [
+      2.665724,
+      2.665724
+    ],
+    "ce_r4_nonnec_sampled_axis_glob_max_ub": 1.998669,
+    "ce_r4_nonnec_sampled_grid_glob_max_ub": 2.665725,
+    "ce_r4_nonnec_xshift_glob_max_ub": 2.474572,
+    "ce_r4_nonnec_xshift_loc_s10_blowup": 30.2778,
+    "ce_r4_nonnec_xshift_loc_small_max_ub": 2.474571,
+    "dag_edge_count": 113,
+    "dag_node_count": 56,
+    "dag_synthesis_hub_nodes": 6,
+    "dag_tier1_cond_model_nodes": 5,
+    "dag_tier1_uncond_nodes": 22,
+    "dag_tier2_atg_nodes": 2,
+    "dag_tier3_boundary_nodes": 9,
+    "dag_tier4_conjecture_nodes": 9,
+    "dag_tier4_meta_nodes": 3,
+    "parikh_wilczek_table": [
+      {
+        "Delta_S_PW": -24.8658,
+        "Delta_T_over_T_pct": 0.9916,
+        "N": 50,
+        "t_window_floor": 0.15523
+      },
+      {
+        "Delta_S_PW": -48.626,
+        "Delta_T_over_T_pct": 0.4979,
+        "N": 100,
+        "t_window_floor": 0.11159
+      },
+      {
+        "Delta_S_PW": -96.1398,
+        "Delta_T_over_T_pct": 0.2495,
+        "N": 200,
+        "t_window_floor": 0.08022
+      },
+      {
+        "Delta_S_PW": -238.6759,
+        "Delta_T_over_T_pct": 0.0999,
+        "N": 500,
+        "t_window_floor": 0.05185
+      }
+    ],
+    "tier2_atg_pillar_count": 2,
+    "tier2_rw_opt_err_ub": 1e-14,
+    "tier4_consistent_branches": 16,
+    "tier4_consistent_branches_under_strong_p1a": 8,
+    "tier4_core_nc_flips": 4,
+    "tier4_gray_zones_verified": 4,
+    "tier4_mutex_pairs": 4,
+    "tier4_p1b_gap_at_n0_lb": 0.697057,
+    "tier4_p1b_n0_mutex": 4,
+    "tier4_strong_p1a_d11_n500_vs_n10000_diag": [
+      1,
+      0
+    ],
+    "tier4_zero_new_conjecture_numbers": 1
+  },
+  "script": "verify_10_epistemic_4tier_branching_dag.py"
+}

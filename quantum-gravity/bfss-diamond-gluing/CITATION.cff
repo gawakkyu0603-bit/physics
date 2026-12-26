@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using these research materials."
+title: "Nonperturbative Spectral, Convex-Bootstrap, Pfaffian, and Multi-Overlap Gluing Architecture in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics"
+authors:
+  - family-names: Soga
+    given-names: Yohtaro
+date-released: 2026-12-26
+url: "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Soga
+      given-names: Yohtaro
+  title: "Nonperturbative Spectral, Convex-Bootstrap, Pfaffian, and Multi-Overlap Gluing Architecture in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics"
+  year: 2026
+  url: "https://gawakkyu0603-bit.github.io/physics/downloads/ostqd-bfss-diamond-gluing.pdf"

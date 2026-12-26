@@ -1,0 +1,55 @@
+{
+  "figure_count": 7,
+  "figures": [
+    {
+      "pdf_bytes": 36824,
+      "pdf_sha256": "9f406579fda8279c3634dfef9cc9c9b2ae748cc1d7335ecefc34edb8399d6aca",
+      "png_bytes": 453232,
+      "png_sha256": "9ce48165b5f9adece14cd72e800a6fadfb3cc80ca8b5d41e940c99aececed02f",
+      "stem": "fig1_k_ge_3_diamond_gluing_petz_firewall"
+    },
+    {
+      "pdf_bytes": 37087,
+      "pdf_sha256": "f4aa4aa4ef318b7295b2bd2ffedbe322148646c16c50e759cbd05ddc2db9e1ea",
+      "png_bytes": 346151,
+      "png_sha256": "a6aa496a35e54e0db43b876653d5d8aacad15e794916bfb39ab2897291e7c432",
+      "stem": "fig2_kms_sdp_corridor_imsy_farkas"
+    },
+    {
+      "pdf_bytes": 38899,
+      "pdf_sha256": "ac1f1e84a8e31cb224a0a2dc14513bf138f64172d8a17a1b944630bceb28a424",
+      "png_bytes": 314351,
+      "png_sha256": "d34721a3ce1eb0bc27d41eb680c1a9f4fec2af723ea999991dcd3c4ff8d8d927",
+      "stem": "fig3_galois_mourre_pieri76_lanczos"
+    },
+    {
+      "pdf_bytes": 44149,
+      "pdf_sha256": "049612f773e719c6e0573ec4723fe5aeb744576ae932d752077d14a2e6ffb58a",
+      "png_bytes": 370536,
+      "png_sha256": "77ddbf8e4bed97cd83f1e0aa1b11fbe8d1557bdef3ed2fbdd4939de6a61201cc",
+      "stem": "fig4_pfaffian_dual_opencaps_hmc"
+    },
+    {
+      "pdf_bytes": 42146,
+      "pdf_sha256": "9bc4ac0cff609e99283e439f041f9288a155839272dfdd4095e1b57e0c273314",
+      "png_bytes": 380489,
+      "png_sha256": "45b7515523cb3bcc6723ea231c628a10c7bb2aa338865ac620565c7110f2a6d4",
+      "stem": "fig5_rotating_fuzzys3_and_muckenhoupt_a2"
+    },
+    {
+      "pdf_bytes": 57857,
+      "pdf_sha256": "f4e36c73a3380c7446f95c413f6e08082f481ad24f0ae4d35e64099d4e5ac7e0",
+      "png_bytes": 521133,
+      "png_sha256": "401f42b9b493b02887b0cb0d1c8f530e2da890054d12bbf5090acbe381360aa0",
+      "stem": "fig6_4tier_epistemic_dag_branching_map"
+    },
+    {
+      "pdf_bytes": 60513,
+      "pdf_sha256": "f6bf7b882c03bc639de4a3d409a09d1b6aba0bd248ac6c5394734fdecef37736",
+      "png_bytes": 733018,
+      "png_sha256": "ac58479502d6988d16b167f9b754dd7afeb8823c18018e9245dd454792e9d89e",
+      "stem": "fig7_bandshell_onset_collar_evap"
+    }
+  ],
+  "schema_version": 1
+}

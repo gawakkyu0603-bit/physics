@@ -21,6 +21,7 @@ The aiXiv links identify the papers and their public editions. Each [OpenTimesta
 | [Paper 11](../quantum-gravity/bfss-kms-hsmi-foundation/README.md) | [aixiv.261214.000001](https://aixiv.science/abs/aixiv.261214.000001) | [v1.0](https://aixiv.science/abs/aixiv.261214.000001v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261214.000001v1.1) | [PDF](../docs/downloads/ostqd-bfss-kms-hsmi-foundation.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-kms-hsmi-foundation.pdf.ots) |
 | [Paper 12](../quantum-gravity/bfss-evaporation/README.md) | [aixiv.261217.000004](https://aixiv.science/abs/aixiv.261217.000004) | [v1.0](https://aixiv.science/abs/aixiv.261217.000004v1.0) · [v1.1](https://aixiv.science/abs/aixiv.261217.000004v1.1) | [PDF](../docs/downloads/ostqd-bfss-evaporation.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-evaporation.pdf.ots) |
 | [Paper 13](../quantum-gravity/bfss-equivalence-map/README.md) | [aixiv.261224.000009](https://aixiv.science/abs/aixiv.261224.000009) | [v1.0](https://aixiv.science/abs/aixiv.261224.000009v1.0) | [PDF](../docs/downloads/ostqd-bfss-equivalence-map.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-equivalence-map.pdf.ots) |
+| [Paper 14](../quantum-gravity/bfss-diamond-gluing/README.md) | [aixiv.261226.000003](https://aixiv.science/abs/aixiv.261226.000003) | [v1.0](https://aixiv.science/abs/aixiv.261226.000003v1.0) | [PDF](../docs/downloads/ostqd-bfss-diamond-gluing.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-diamond-gluing.pdf.ots) |
 | [D-CTC](../independent-letters/dctc-schur-weyl/README.md) | [aixiv.261215.000002](https://aixiv.science/abs/aixiv.261215.000002) | [v1.0](https://aixiv.science/abs/aixiv.261215.000002v1.0) | [PDF](../docs/downloads/dctc-schur-weyl.pdf) | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/dctc-schur-weyl.pdf.ots) |
 
 [SHA-256 checksums](SHA256SUMS) cover the 14 repository PDFs. The [independent D-CTC letter](../independent-letters/dctc-schur-weyl/README.md) is listed separately from the OSTQD series.
@@ -33,6 +34,15 @@ The repository PDF and the aiXiv submission have different bylines and contribut
 | --- | --- | --- |
 | [Repository](../docs/downloads/ostqd-bfss-equivalence-map.pdf) | `80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-equivalence-map.pdf.ots) |
 | [aiXiv submission](https://aixiv.science/pdf/aixiv.261224.000009v1.0.pdf) | `6e8a6b11367feaab79b923aef70a3965f9c0dda9089ec2444aa7825f3a841a6e` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/aixiv.261224.000009v1.0.pdf.ots) |
+
+## Paper 14
+
+The repository PDF and the aiXiv submission have different bylines and contribution statements. Choose the receipt for the file you have. The submission digest was computed from the file supplied to aiXiv. If a download has a different digest, this receipt cannot verify that copy.
+
+| PDF | SHA-256 | Timestamp |
+| --- | --- | --- |
+| [Repository](../docs/downloads/ostqd-bfss-diamond-gluing.pdf) | `3aab5148d773e4345cf8fb3a045b3016393b573b086d213938b8fbfcbef8d481` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/ostqd-bfss-diamond-gluing.pdf.ots) |
+| [aiXiv submission](https://aixiv.science/pdf/aixiv.261226.000003v1.0.pdf) | `ed5026c1dd092a2d0ef0eb6b6a62170df2133a1162ff6c4db90e33386860e8d1` | [Download .ots](https://raw.githubusercontent.com/gawakkyu0603-bit/physics/main/timestamps/aixiv.261226.000003v1.0.pdf.ots) |
 
 ## Verification
 

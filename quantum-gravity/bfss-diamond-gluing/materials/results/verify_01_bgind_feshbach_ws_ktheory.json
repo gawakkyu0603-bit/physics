@@ -1,0 +1,90 @@
+{
+  "algebraic_checks_passed": 2,
+  "algebraic_checks_total": 2,
+  "algebraic_consistency_checks": {
+    "ktheory_index0_rank1_gluing_vs_chiral_defect": 1,
+    "unlabeled_radial_shell_su4_gauge_invariance_vs_labeled_nc": 1
+  },
+  "checks": {
+    "axb_typeI_center_obstruction_and_scalar_dual_weight_scaling": 1,
+    "feshbach_livsic_schur_invariance_and_ward_nc": 1,
+    "feshbach_pointwise_delay_decrease_and_finite_window_bk_truncation": 1,
+    "ktheory_index0_rank1_gluing_vs_chiral_defect": 1,
+    "nondissipative_pd_metric_unitary_smatrix_counterexample": 1,
+    "static_livsic_cayley_noncommuting_unitary_and_gram": 1,
+    "unlabeled_radial_shell_su4_gauge_invariance_vs_labeled_nc": 1,
+    "wigner_smith_psd_loewner_and_chebyshev_birman_krein": 1
+  },
+  "checks_passed": 8,
+  "checks_total": 8,
+  "independent_numerical_tests": {
+    "axb_typeI_center_obstruction_and_scalar_dual_weight_scaling": 1,
+    "feshbach_livsic_schur_invariance_and_ward_nc": 1,
+    "feshbach_pointwise_delay_decrease_and_finite_window_bk_truncation": 1,
+    "nondissipative_pd_metric_unitary_smatrix_counterexample": 1,
+    "static_livsic_cayley_noncommuting_unitary_and_gram": 1,
+    "wigner_smith_psd_loewner_and_chebyshev_birman_krein": 1
+  },
+  "independent_tests_passed": 6,
+  "independent_tests_total": 6,
+  "metrics": {
+    "axb_fourier_center_comm_err_ub": 0.0,
+    "axb_fourier_commutant_dims_full_pos_neg": [
+      2,
+      1,
+      1
+    ],
+    "axb_full_commutant_span_pi_err_ub": 1e-15,
+    "axb_hardy_cross_sector_inner_err_ub": 1e-12,
+    "axb_hardy_diag_sector_inner_min_lb": 1.194017,
+    "axb_trans_commutant_dim": 20,
+    "axb_trans_commutant_offdiag_err_ub": 0.0,
+    "birman_krein_finite_window_truncation_err_ub": 1e-14,
+    "birman_krein_finite_window_truncation_vals": {
+      "L1": 0.5,
+      "L20": 0.9681955,
+      "L5": 0.87433408
+    },
+    "chebyshev_birman_krein_jump": 0.971883,
+    "chebyshev_r_matrix_unitarity_err_ub": 5e-16,
+    "chebyshev_resonance_q_peak_lb": 224.6439,
+    "comm_A_Gamma_norm": 15.322028,
+    "feshbach_dwell_open_vs_closed_q0": [
+      0.1176470588,
+      0.4705882353
+    ],
+    "feshbach_integrated_winding_unc_vs_cpl": [
+      1.0,
+      2.0
+    ],
+    "feshbach_pointwise_delay_coupled_q0_exact": "10/17",
+    "feshbach_pointwise_delay_coupled_q0_val": 0.5882352941,
+    "feshbach_pointwise_delay_uncoupled_q0": 2.0,
+    "feshbach_schur_inv_err_ub": 3.1e-15,
+    "livsic_cayley_gram_err_ub": 7.8e-15,
+    "livsic_cayley_unitary_err_ub": 9.1e-15,
+    "nc_band_edge_advance_ub": -4.259177,
+    "nc_broken_ward_norm_lb": 0.922899,
+    "nc_dark_bic_smin_ub": 1.22e-14,
+    "nc_decoupled_q_max_ub": 8.99e-12,
+    "nc_halfline_clock_rel_err_lb": 1.061859,
+    "nc_labeled_x11_shift_lb": 0.555408,
+    "nd_indef_pole_max_im": 1.561553,
+    "nd_pd_im_h_eigs": [
+      -1.40138782,
+      0.40138782
+    ],
+    "nd_pd_metric_id_err_ub": 0.0,
+    "nd_pd_metric_min_eig": 0.25,
+    "nd_pd_pole_max_im": -0.5,
+    "nd_pd_smatrix_formula_err_ub": 3e-16,
+    "nd_pd_smatrix_unit_err_ub": 2e-16,
+    "scalar_dual_weight_scale_rel_err_ub": 1e-14,
+    "unlabeled_su4_gauge_err_ub": 1e-16,
+    "wigner_smith_cocycle_err_ub": 1.9e-11,
+    "wigner_smith_fd_err_ub": 1.3e-11,
+    "wigner_smith_lamb_gain_lb": 0.07312,
+    "wigner_smith_min_eig_lb": 1.101449
+  },
+  "script": "verify_01_bgind_feshbach_ws_ktheory.py"
+}

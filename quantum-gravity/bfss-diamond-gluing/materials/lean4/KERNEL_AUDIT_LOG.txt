@@ -1,0 +1,10 @@
+MODULE OSTQD_P14.DiamondGluingAndQRF: all_consts=105 public_decls=16 (theorems=14, defs_types=2)
+MODULE OSTQD_P14.KMSSDPAndThermodynamics: all_consts=80 public_decls=20 (theorems=20, defs_types=0)
+MODULE OSTQD_P14.GaloisMourreAndCascade: all_consts=64 public_decls=21 (theorems=19, defs_types=2)
+MODULE OSTQD_P14.PfaffianOpenCapsAndPhase: all_consts=52 public_decls=18 (theorems=16, defs_types=2)
+MODULE OSTQD_P14.WeakPoincareA2AndFuzzyS3: all_consts=66 public_decls=17 (theorems=16, defs_types=1)
+MODULE OSTQD_P14.MicroscopicATGAndNoGo: all_consts=50 public_decls=9 (theorems=7, defs_types=2)
+MODULE OSTQD_P14.EpistemicConjecturesAndIntegrity: all_consts=441 public_decls=51 (theorems=17, defs_types=34)
+AXIOMS_UNION [propext, Classical.choice, Quot.sound]
+SUMMARY total_all_consts=858 total_public_decls=152 (theorems=109, defs_types=43) nonstandard_axiom_hits=0
+BIJECTION kernel_pub=152 axioms_check=152 missing_in_AC=0 extra_in_AC=0 dup_in_AC=false dup_short_names=0

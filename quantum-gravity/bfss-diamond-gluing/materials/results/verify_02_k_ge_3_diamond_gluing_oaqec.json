@@ -1,0 +1,210 @@
+{
+  "algebraic_checks_passed": 2,
+  "algebraic_checks_total": 2,
+  "algebraic_consistency_checks": {
+    "general_k_hodge_betti_and_orthogonal_exterior_nogo": 1,
+    "k3_zero_commutator_nonzero_projection_defect_regressions": 1
+  },
+  "checks": {
+    "general_k_hodge_betti_and_orthogonal_exterior_nogo": 1,
+    "general_k_rational_window_3layer_contrast_and_ks": 1,
+    "k3_zero_commutator_nonzero_projection_defect_regressions": 1,
+    "kms_cumulant_free_eth_and_direct_integral_bundle": 1,
+    "real_4susy_infalling_qubit_petz_oaqec_and_singleton_firewall": 1,
+    "real_4susy_k_ge_3_qrf_cocycle_telescoping_and_grav_holonomy": 1,
+    "unified_k3_eq1_benchmark_and_operational_caveats": 1
+  },
+  "checks_passed": 7,
+  "checks_total": 7,
+  "independent_numerical_tests": {
+    "general_k_rational_window_3layer_contrast_and_ks": 1,
+    "kms_cumulant_free_eth_and_direct_integral_bundle": 1,
+    "real_4susy_infalling_qubit_petz_oaqec_and_singleton_firewall": 1,
+    "real_4susy_k_ge_3_qrf_cocycle_telescoping_and_grav_holonomy": 1,
+    "unified_k3_eq1_benchmark_and_operational_caveats": 1
+  },
+  "independent_tests_passed": 5,
+  "independent_tests_total": 5,
+  "metrics": {
+    "caveat_global_phase_amp_sq_and_tr_dist": [
+      1.0,
+      1e-16
+    ],
+    "caveat_thermal_nonuniformity_records": {
+      "N10": {
+        "eps": 0.01,
+        "ket1_trace_dist": 0.99,
+        "one_minus_Fe": 0.0297
+      },
+      "N100": {
+        "eps": 0.0001,
+        "ket1_trace_dist": 0.9999,
+        "one_minus_Fe": 0.00029997
+      },
+      "N50": {
+        "eps": 0.0004,
+        "ket1_trace_dist": 0.9996,
+        "one_minus_Fe": 0.00119952
+      }
+    },
+    "direct_integral_kms_err_ub": 1.54e-14,
+    "exact_quad_boundary_formula_err_ub": 2e-15,
+    "exact_quad_boundary_norms_qplus_qcross": [
+      2.5,
+      2.5
+    ],
+    "free_eth_ho_revival_err_ub": 2e-14,
+    "free_eth_interacting_revival_break_lb": 2.3655,
+    "free_eth_k4_ho_control": -0.15724,
+    "free_eth_k4_interacting": 0.046333,
+    "grav_backreaction_curv_ratio": 3.9957,
+    "halmos_comm_curve": [
+      0.305674,
+      0.454156,
+      0.473516,
+      0.493577
+    ],
+    "halmos_n64_comm_lb": 0.493576,
+    "halperin_n16_proj_err_ub": 2.2e-14,
+    "hodge_oriented_tri_div_err_ub": 0.0,
+    "hs_norm_submult_fail_ratios_e11": {
+      "N16": 4.0,
+      "N4": 2.0,
+      "N64": 8.0
+    },
+    "k3_zero_commutator_defects": {
+      "rank_half_proj": 1.0,
+      "rational_half_window": 0.5,
+      "zero_proj": 1.0
+    },
+    "k3_zero_commutator_defects_hs2": {
+      "rank_half_proj": 0.70710678,
+      "rational_half_window": 0.5,
+      "zero_proj": 1.0
+    },
+    "k3_zero_commutator_max_comm_ub": 0.0,
+    "k4_h0_diag1m1_exact_and_f4_err_ub": [
+      -2.0,
+      1e-14
+    ],
+    "k4_kms_frechet_rel_err_ub": 2.2e-13,
+    "k4_quantum_suppression_frac": 0.1062,
+    "k_ge_3_qrf_cocycle_err_ub": 1.03e-13,
+    "k_ge_3_telescoping_defect_id_err_ub": 5e-15,
+    "ks_gamma_rational_ub": 0.5096,
+    "nc_hodge_naive_all1_min_div_lb": 2.828427,
+    "nc_ks_gamma_gaussian_lb": 0.9426,
+    "nc_petz_f_free_ho_2pi": 0.25,
+    "nc_wrong_fft_sign_err_lb": 0.6124,
+    "petz_all_d_sharpness_d8_eps1e3_ratio": 3.99999925,
+    "petz_all_d_sharpness_max_rel_gap_ub": 2.2e-07,
+    "petz_f_4susy_2pi_lb": 0.9665,
+    "petz_f_prod_vs_exact_d2_2pi": [
+      0.966537,
+      0.975292
+    ],
+    "petz_f_uncoupled": 0.25,
+    "petz_f_uncoupled_multitime_max_err_ub": 1e-14,
+    "petz_singleton_h_deficit_exact_2pi": [
+      -2.142457,
+      -0.759934,
+      -0.066526,
+      0.159318,
+      0.496994
+    ],
+    "petz_singleton_h_deficit_exact_t45": [
+      -2.156906,
+      -0.755831,
+      -0.060842,
+      0.161981,
+      0.498918
+    ],
+    "petz_singleton_h_deficit_prod_t45": [
+      -2.166799,
+      -0.756368,
+      -0.062407,
+      0.161317,
+      0.498478
+    ],
+    "petz_singleton_sweep_fids": [
+      0.97707,
+      0.885234,
+      0.776139,
+      0.690563,
+      0.540262
+    ],
+    "petz_singleton_sweep_fids_exact_2pi": [
+      0.975292,
+      0.906708,
+      0.790369,
+      0.69578,
+      0.545102
+    ],
+    "petz_singleton_sweep_fids_exact_t45": [
+      0.978076,
+      0.890967,
+      0.779617,
+      0.689756,
+      0.544551
+    ],
+    "petz_singleton_sweep_fids_prod_2pi": [
+      0.966537,
+      0.896813,
+      0.766381,
+      0.68802,
+      0.540963
+    ],
+    "petz_state_dep_gap_exact_lb": 0.728,
+    "petz_state_dep_gap_lb": 0.727,
+    "rational_window_l2_curves": {
+      "K3": [
+        6.35311e-05,
+        1.61583e-05,
+        4.0597e-06,
+        1.0162e-06
+      ],
+      "K4": [
+        2.20663e-05,
+        5.5053e-06,
+        1.3767e-06,
+        3.442e-07
+      ],
+      "K5": [
+        7.3036e-06,
+        1.7596e-06,
+        4.365e-07,
+        1.089e-07
+      ],
+      "K6": [
+        2.3807e-06,
+        5.418e-07,
+        1.328e-07,
+        3.3e-08
+      ]
+    },
+    "rational_window_l2_slopes": {
+      "K3": -1.9887,
+      "K4": -2.0008,
+      "K5": -2.0224,
+      "K6": -2.0569
+    },
+    "rational_window_twonorm_ub_ok": 1,
+    "real_4susy_gauss_err_ub": 1e-14,
+    "real_4susy_singlet_dim": 34,
+    "unified_k3_delta_obs": 0.04637425,
+    "unified_k3_delta_spat": 0.02166612,
+    "unified_k3_delta_spat_cov_err_ub": 1e-15,
+    "unified_k3_diamond_emp_lb": 0.02470812,
+    "unified_k3_diamond_ub_tr_fe_obs": [
+      0.049417,
+      0.314377,
+      0.430694
+    ],
+    "unified_k3_one_minus_Fe": 0.02470813,
+    "unified_k3_petz_comm_rep_err_ub": 5e-15,
+    "unified_k3_petz_d2_exact_eq_err_ub": 6e-15,
+    "unified_k3_trace_dist": 0.02470813,
+    "unified_k3_zero_hol_window_loss_delta_spat": 0.015625
+  },
+  "script": "verify_02_k_ge_3_diamond_gluing_oaqec.py"
+}

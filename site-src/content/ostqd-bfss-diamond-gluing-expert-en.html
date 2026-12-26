@@ -1,0 +1,63 @@
+<article lang="en"><header class="article-header"><h1>What multi-overlap consistency requires of BFSS matrix dynamics</h1></header>
+<aside class="tldr" id="tldr"><h2>TL;DR</h2><p>For a finite code the protocol combines a weighted norm of transport defects with entanglement infidelity. The same-input unrotated Petz composition at the maximally mixed state admits a sharp linear comparison with the diamond distance. The proposed BFSS application requires additional spatial and state-dependent hypotheses. The spectral, thermal and sign analyses constrain distinct parts of that application.</p></aside>
+<section id="question"><h2>The model and the order of inference</h2>
+<p>The massless SU(N) matrix Hamiltonian has nine bosonic matrices, a commutator potential and a sixteen-component Yukawa coupling. The singlet constraint restricts the observables. The physical parameters are \(N\) and \(\beta\lambda^{1/3}\). Regulator frequencies, window widths, wall radii and collar scales enter the estimates separately.</p>
+<p>The target is consistency over overlapping descriptions of one evaporation history. Even a successful recovery calculation presupposes an encoding, a channel and an identification of overlaps. None follows solely from a favorable spectral estimate.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript, p. 2</a></p></section>
+<section id="clock"><h2>Three kinds of composition</h2>
+<p>A finite Livšic–Cayley realization provides a unitary scattering block. Schur reduction preserves the open-channel answer under the specified decoupling of the eliminated block from the external coupling. For exact unitary series composition the Wigner–Smith form acquires the positive term \(S_1^\dagger Q_2S_1\) if \(Q_2\) is positive. Coupling an internal closed level gives \(x(E)=E-4/(E-1)\) and reduces the pointwise delay at zero to \(10/17\).</p>
+<p>The bilateral gluing argument instead concerns cancellation of Fredholm indices for opposite chiralities. The affine representation also exhibits a type I obstruction. A type II crossed product requires extra hypotheses beyond the affine commutation law.</p>
+<p><a href="{{PAPER_PDF}}#page=7">Manuscript, p. 7</a></p></section>
+<section id="loop"><h2>Operator transport and channel recovery</h2>
+<p>With \(m=K-1\), expand the commutator through the product one factor at a time. Bound the other factors by \(M\) in operator norm and each commutator by \(\varepsilon\) in normalized tracial two-norm.</p>
+<div class="equation">\[\bigl\|[A_0,A_1\cdots A_m]\bigr\|_2\le m M^{m-1}\varepsilon .\]</div>
+<p>A rank-one projector already disproves submultiplicativity with constant one for the normalized two-norm. Independently, telescoping the frame cocycle inserts a complementary window at each intermediate step. The complete graph has cycle rank \((K-1)(K-2)/2\) before attaching faces. An exact cochain adjustment cannot remove a nontrivial harmonic class.</p>
+<p>For the isometric encoding the positive gap \(S(\rho_A)+\log d-\log d_B\) obstructs perfect correction of loss of A. At input \(I_d/d\), the adjoint-paired Kraus family of the unrotated Petz composition can be symmetrized. The resulting double commutator and trace-variance bound give</p>
+<div class="equation">\[1-F_e\le D_{\rm Choi}\le \tfrac12\|\mathcal T-\mathrm{id}\|_\diamond\le\tfrac d2(1-F_e).\]</div>
+<p>For the two-branch angular perturbation on two distinguished basis vectors the half diamond norm is \(\sin^2\epsilon\), while \(1-F_e=1-[(d-2+2\cos\epsilon)/d]^2\). Their ratio tends to \(d/2\). The dimension factor therefore matters in any joint limit. The equality at \(d=2\) concerns only the channel term. The independent spatial term survives as \(1/64\) for half-identity windows and identity transports.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig1"></div>
+<p><a href="{{PAPER_PDF}}#page=10">Manuscript, p. 10</a></p></section>
+<section id="bridge"><h2>Continuum and state hypotheses</h2>
+<p>Theorem 3 uses modular mixing of a nontrivial algebra with a faithful normal state. A dense single-state modular spectrum is insufficient, as illustrated by incommensurate oscillator frequencies in type I. A half-sided inclusion in one dimension still leaves open the construction of angular seams with nonzero cycle rank.</p>
+<p>For a pure reference and isometric encoding, \(I(R:A\mid B)=I(R:A)\). The classical XOR state violates that identity for mixed inputs. A general approximate Markov recovery guarantee cannot silently supply the fixed decoder used in the diamond estimate. The finite singlet probe also uses an external two-dimensional factor. A derivation of the internal factorization in the full theory remains outstanding.</p>
+<p><a href="{{PAPER_PDF}}#page=14">Manuscript, p. 14</a></p></section>
+<section id="thermal"><h2>Flat valleys and ordered limits</h2>
+<p>The bare finite-size Hamiltonian lacks the required normalized Gibbs trace along its flat valleys. The regulated trace, the classical bosonic integral and candidate limiting KMS states require different normalization arguments. In particular, convergence at fixed confinement cannot justify exchanging regulator removal with the planar limit.</p>
+<p>The Stieltjes and Carleman discussion isolates the hypotheses needed to reconstruct a measure from its moments. In the multi-temperature formulation a direct integral retains a center. It does not provide the missing identification of local subalgebras across temperatures.</p>
+<p><a href="{{PAPER_PDF}}#page=16">Manuscript, p. 16</a></p></section>
+<section id="bounds"><h2>Scope of the convex relaxation</h2>
+<p>The six-variable ungauged relaxation incorporates the Kostant ceiling and supersymmetric Cauchy–Schwarz restrictions. Section 3 compares the analytic projections with outward-rounded dual bounds at unit coupling. At the three low-temperature probes the added constraints are especially effective.</p>
+<table><thead><tr><th scope="col">Probe \((T,\Omega)\)</th><th scope="col">Base</th><th scope="col">Strengthened</th><th scope="col">Certified gain</th></tr></thead><tbody><tr><td>(0.10, 0.08)</td><td>0.007485</td><td>0.008236</td><td>10.030%</td></tr><tr><td>(0.10, 0.25)</td><td>0.072855</td><td>0.080289</td><td>10.204%</td></tr><tr><td>(0.20, 0.25)</td><td>0.072869</td><td>0.080290</td><td>10.184%</td></tr><tr><td>(0.50, 0.50)</td><td>0.310626</td><td>0.322454</td><td>3.807%</td></tr><tr><td>(1.00, 1.00)</td><td>1.920818</td><td>1.985475</td><td>3.366%</td></tr></tbody></table>
+<p>The percentages use interval endpoints before decimal display. The full nine-matrix SU(2) singlet example demonstrates non-closure at five moments. In a different limit, the classical mass inside \(R_N=o(N)\) collapses. The symmetric Duhamel estimate bounds effects of a smooth outer wall under its stated hypotheses. The labeled partition count controls a separate barrier sum.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig2"></div>
+<p><a href="{{PAPER_PDF}}#page=19">Manuscript, p. 19</a></p></section>
+<section id="spectrum"><h2>Algebraic versus dynamical spectra</h2>
+<p>The paired Yukawa roots and square determinant constrain the signed permutations. The finite-field bases, lifting and Schur induction yield the generic group \(W(D_{m_N})\) over both rational and complex function fields for \(N\ge3\). Maximal algebraic monodromy for frozen matrices does not determine the spectral type of the coupled Hamiltonian. The singular-orbit domain analysis and dilation commutator estimate address separate questions.</p>
+<p>Of 648 neutral states in the 65,536-dimensional Spin(8) product, the one-row Pieri exclusion removes 76 or 16 depending on the target sector. The planar word program gives the combinatorial ceiling \(\delta\le4/3\). Explicit quantum commutations through order eight probe coefficient cancellation. Extrapolating to asymptotic Lanczos growth requires control beyond these orders.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig3"></div>
+<p><a href="{{PAPER_PDF}}#page=26">Manuscript, p. 26</a></p></section>
+<section id="sign"><h2>A winding test and two ultraviolet regimes</h2>
+<p>The static SU(4) example with \(X_9=0\) gives a negative Pfaffian. The associated winding-one loop precludes a global real logarithm on a domain containing the loop. The dual open caps give sufficient conditions for phase control and delimit the applicability of a hemisphere estimate.</p>
+<p>The Fredholm telescoping estimate of order \(m^{-8}\) is sharpened in Appendix C.8 to order \(m^{-9}\) for fixed \(N,\beta\) and nonsingular \(H^4\) backgrounds. The rough-path result is a circle-phase estimate of order \(O_V(m^{-2})\). A dynamical SU(2) construction, the traceless Gaussian ensemble and quenched HMC test different mechanisms. Controlling the full magnitude-reweighted measure remains a separate requirement.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig4"></div>
+<p><a href="{{PAPER_PDF}}#page=34">Manuscript, p. 34</a></p></section>
+<section id="motion"><h2>Extremal weights and classical rotating modes</h2>
+<p>For a unit ball with center displaced by \(a\) in four dimensions the product of the two averages for \(w=|x|^2\) is \((a^2+2/3)(2-a^2)\) inside \(a\le1\) and \(1+2/(3a^2)\) outside. The maximum occurs at \(a^2=2/3\). The local \(O(R^M)\) estimate and the tail bound produce \((14N-23-\epsilon)/M\) for \(M=9(N^2-1)\).</p>
+<p>The rotating fuzzy three-sphere calculation classifies linear modes for all representation labels. It separates exponential growth from flutter and identifies the switch of the fastest mode from five to six in the resolution parameter. The regulated radial bound and gyroscopic obstruction concern specific perturbations. The two-channel Gamow and Berezin estimates have their own coupling and Lipschitz assumptions.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig5"></div>
+<p><a href="{{PAPER_PDF}}#page=42">Manuscript, p. 42</a></p></section>
+<section id="tiers"><h2>Reading the dependency graph</h2>
+<p>The graph places 22 unconditional mathematical clusters above the dependence on model measures, conditional arithmetic inputs, analytic limits and physical conjectures. The two algebraic no-go arguments limit what can follow from abstract consistency alone. The retained arithmetic deductions still require their explicit microscopic premises.</p>
+<p>Four mutually exclusive pairs of alternatives produce sixteen formal branches in conjunction with the common hypotheses. Establishing a physical branch requires a discriminating observable and the limits in which it is defined.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig6"></div>
+<p><a href="{{PAPER_PDF}}#page=50">Manuscript, p. 50</a></p></section>
+<section id="evaporation"><h2>Band selection and rank reduction</h2>
+<p>The shifted band-shell estimate supplies a conditional localization criterion. The reduced Born–Oppenheimer collar model gives \(\delta_{\rm BO}=\alpha/2\) for \(\alpha>1\). In particular the rescaled input 9 and the model input 3 lead to different rates. A transfer to exact singlet dynamics must specify the radial measure and off-diagonal control.</p>
+<p>The rank step uses the thermal response and the Bogoliubov–Kubo–Mori form. A fixed-size gapped trace faces a low-temperature obstruction. Convergence of the Bregman iteration alone cannot guarantee a Gibbs or Laplace representation. These restrictions matter before iterating an emission law.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig7"></div>
+<p><a href="{{PAPER_PDF}}#page=58">Manuscript, p. 58</a></p></section>
+<section id="evidence"><h2>Proof and computation boundaries</h2>
+<p>The auxiliary Lean library lists 109 theorem declarations and 43 other public declarations. The kernel log and formalization map identify the exact statements. The numerical suite distinguishes 59 independent checks from 17 algebraic checks. Neither count establishes continuum gluing.</p>
+<p>For a direct audit compare <a href="{{SOURCE_ROOT}}/scripts/verify_02_k_ge_3_diamond_gluing_oaqec.py">the finite channel script</a> with Appendix C.3, <a href="{{SOURCE_ROOT}}/results/verify_04_full9mat_kms_sdp_imsy.json">the dual data</a> with Section 3, and <a href="{{SOURCE_ROOT}}/scripts/verify_07_pfaffian_uv_monodromy_opencaps.py">the phase calculation</a> with Appendix C.8.</p>
+<p><a href="{{PAPER_PDF}}#page=62">Formal scope and tests</a> · <a href="{{PAPER_PDF}}#page=64">Detailed proofs</a> · <a href="{{SOURCE_ROOT}}/lean4/FORMAL_TO_CLAIM_MAP.md">Lean claim map</a> · <a href="{{SOURCE_ROOT}}/VERIFICATION.md">Reproduction record</a> · <a href="{{SOURCE_ROOT}}/PRIOR_ART.md">Prior work</a></p><p><a href="{{PAPER_PDF}}#page=62">Manuscript, p. 62</a></p></section>
+</article>

@@ -1,0 +1,247 @@
+{
+  "algebraic_checks_passed": 1,
+  "algebraic_checks_total": 1,
+  "algebraic_consistency_checks": {
+    "singular_orbit_esa_codim_ge16_vs_d3n2_nc": 1
+  },
+  "checks": {
+    "allN_ge6_galois_induction_su2_and_f17_n6_cert": 1,
+    "complex_scaling_vs_chebyshev_rmatrix_resonance_match": 1,
+    "f17_n5_base_witness_s5_and_dual_number_transversality": 1,
+    "singular_orbit_esa_codim_ge16_vs_d3n2_nc": 1,
+    "sl6_universal_5vec_schur_complement_8_and_16_squares": 1,
+    "sl_n_mod1009_even_trace_jacobian_rank_8d_minus_36": 1,
+    "sl_n_mod1013_pauli_coeff_jacobian_rank_8d_minus_36": 1,
+    "standalone_n3_n4_f7_base_and_n7_f17_frobenius_cert": 1,
+    "twoscale_mourre_rigidity_euler_and_longitudinal_nc": 1
+  },
+  "checks_passed": 9,
+  "checks_total": 9,
+  "independent_numerical_tests": {
+    "allN_ge6_galois_induction_su2_and_f17_n6_cert": 1,
+    "complex_scaling_vs_chebyshev_rmatrix_resonance_match": 1,
+    "f17_n5_base_witness_s5_and_dual_number_transversality": 1,
+    "sl6_universal_5vec_schur_complement_8_and_16_squares": 1,
+    "sl_n_mod1009_even_trace_jacobian_rank_8d_minus_36": 1,
+    "sl_n_mod1013_pauli_coeff_jacobian_rank_8d_minus_36": 1,
+    "standalone_n3_n4_f7_base_and_n7_f17_frobenius_cert": 1,
+    "twoscale_mourre_rigidity_euler_and_longitudinal_nc": 1
+  },
+  "independent_tests_passed": 8,
+  "independent_tests_total": 8,
+  "metrics": {
+    "bc_highres_l34_n160_energy": 2.3429812364,
+    "bc_highres_l34_n160_gamma": 0.0177874032,
+    "bc_highres_theta_drift_ub": 3e-12,
+    "bc_resonance_energy": 2.342972,
+    "bc_resonance_gamma": 0.017784,
+    "bc_theta_drift_ub": 8.4e-06,
+    "ce_outside_tube_gauss_err_and_vym_ub": [
+      1e-14,
+      1.0000000000000001e-24
+    ],
+    "ce_outside_tube_r_min_and_y_frob": [
+      4.714045,
+      13.333333
+    ],
+    "ce_outside_tube_v_r2y2_quad": 1975.3086,
+    "esa_min_codim_d9": 16,
+    "euler_k4_circuit_len": 13,
+    "galois_f17_n6_frob_degs_even": [
+      2,
+      5,
+      15,
+      19,
+      24,
+      215
+    ],
+    "galois_f17_n6_frob_degs_odd": [
+      1,
+      22,
+      44,
+      105,
+      108
+    ],
+    "galois_f17_n7_frob_degs_even": [
+      1,
+      1,
+      2,
+      4,
+      6,
+      18,
+      33,
+      46,
+      75,
+      198
+    ],
+    "galois_f17_n7_frob_degs_odd": [
+      5,
+      23,
+      35,
+      39,
+      282
+    ],
+    "galois_f17_n7_krylov_indep_vec_max_nz": 0,
+    "galois_f7_n3_base_degs_s0_s2_s7": [
+      [
+        1,
+        2,
+        8,
+        10,
+        43
+      ],
+      [
+        1,
+        2,
+        27,
+        34
+      ],
+      [
+        6,
+        9,
+        49
+      ]
+    ],
+    "galois_f7_n3_common_subset_sums_count": 0,
+    "galois_f7_n3_signed_s2_and_flip_wt": [
+      [
+        2,
+        4,
+        54,
+        68
+      ],
+      36
+    ],
+    "galois_f7_n4_base_degs_even_odd": [
+      [
+        2,
+        10,
+        22,
+        86
+      ],
+      [
+        7,
+        21,
+        92
+      ]
+    ],
+    "galois_mod1009_orbit_and_jacobian_ranks_n3_to_n6": {
+      "N3": [
+        44,
+        426,
+        28,
+        536,
+        28
+      ],
+      "N4": [
+        51,
+        208,
+        84,
+        941,
+        84
+      ],
+      "N5": [
+        60,
+        206,
+        156,
+        842,
+        156
+      ],
+      "N6": [
+        71,
+        506,
+        244,
+        916,
+        244
+      ]
+    },
+    "galois_mod1013_pauli_coeff_jacobian_n3_to_n6": {
+      "N3": [
+        44,
+        28,
+        28,
+        644,
+        28
+      ],
+      "N4": [
+        51,
+        84,
+        84,
+        384,
+        84
+      ],
+      "N5": [
+        60,
+        156,
+        156,
+        305,
+        156
+      ],
+      "N6": [
+        71,
+        244,
+        244,
+        538,
+        244
+      ]
+    },
+    "galois_real_loop_min_gap_lb": 0.007076,
+    "galois_su2_n6_min_u": 1.0,
+    "galois_super_half_ratios": {
+      "N3": 0.375,
+      "N4": 0.533333,
+      "N5": 0.625,
+      "N6": 0.685714,
+      "N7": 0.729167
+    },
+    "mourre_comm_expectation_lb": 10.9957,
+    "mourre_comm_rel_err_ub": 0.0034,
+    "nc_decoupled_im_ub": 1e-12,
+    "nc_esa_codim_d3n2": 3,
+    "nc_galois_mod1009_n3_sat30_rk_and_symbreak_nz": [
+      28,
+      44
+    ],
+    "nc_longitudinal_mode_ub": 0.0,
+    "nc_s5_f17_zero_pert_dz_mod17": 0,
+    "nc_sl6_missing_R_res_block_norm": 45.0,
+    "nc_sl6_wrong_NR_scale_ratio": 1.2,
+    "rmatrix_vs_bc_e_err_ub": 9e-06,
+    "rmatrix_vs_bc_gamma_rel_ub": 0.0005,
+    "s5_f17_c0_dot_mod17": 5,
+    "s5_f17_dual_dz_at_4_mod17": 10,
+    "s5_f17_dual_perm_match": 1,
+    "s5_f17_odd_coeff_nz": 0,
+    "s5_f17_p5_qfund6_gcd_deg": 0,
+    "s5_f17_qfund6_deg_q0_q4": [
+      80,
+      9,
+      14
+    ],
+    "s5_f17_r_at_0_and_4": [
+      15,
+      13
+    ],
+    "s5_f17_rank_2I_minus_H0": 383,
+    "s5_f17_u_star": 4,
+    "sl6_cnew_dot_and_qfund7_coprime_gap_lb": [
+      8.0475,
+      153.0437
+    ],
+    "sl6_cnew_qfund7_min_sep_lb": 3.8e-08,
+    "sl6_ift_retune_gap_z0_vs_zstar": [
+      0.003021,
+      9e-08
+    ],
+    "sl6_ift_zstar_eps2_ratio": 4.0054,
+    "sl6_nz_x0_largeR_8sq_rel_err_ub": 0.00021,
+    "sl6_schur_16sq_max_err_ub": 1e-07,
+    "sl6_schur_16sq_min_gap": 15560,
+    "sl6_schur_8sq_max_err_ub": 1e-08,
+    "sl6_schur_R_scale": 10.0,
+    "twoscale_penalty_slope": -0.5,
+    "twoscale_rigidity_err_ub": 1e-15,
+    "wronskian_vs_bc_highres_err_ub": 3e-12
+  },
+  "script": "verify_05_galois_allN_esa_mourre.py"
+}

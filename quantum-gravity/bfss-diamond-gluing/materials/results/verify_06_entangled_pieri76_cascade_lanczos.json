@@ -1,0 +1,624 @@
+{
+  "algebraic_checks_passed": 1,
+  "algebraic_checks_total": 1,
+  "algebraic_consistency_checks": {
+    "strassen_cvz_chevalley_atg_double_nogo": 1
+  },
+  "checks": {
+    "a3_dynamical_spectrum_and_berg_szwarc_nevanlinna_counterexamples": 1,
+    "classical_1leg_poisson_2mat_ym_benchmark_and_strong_p1a_exclusion": 1,
+    "entangled_65536_d4_pieri76_and_twostep_cascade": 1,
+    "halfline_fourier_gaussian_band_and_linear_edge_sec_checks": 1,
+    "krein_szego_lanczos_duality_and_planar_lp_vs_1mat_nogo": 1,
+    "quantum_planar_2mat_ym_noncomm_and_multitrace_audit": 1,
+    "radial_grid_vs_moved_pair_and_zero_remainder_split": 1,
+    "shifted_band_resolvent_shell_and_1d_x4_rational_spectrum": 1,
+    "shifted_band_shell_counterexamples_and_local_log_integrability": 1,
+    "strassen_cvz_chevalley_atg_double_nogo": 1
+  },
+  "checks_passed": 10,
+  "checks_total": 10,
+  "independent_numerical_tests": {
+    "a3_dynamical_spectrum_and_berg_szwarc_nevanlinna_counterexamples": 1,
+    "classical_1leg_poisson_2mat_ym_benchmark_and_strong_p1a_exclusion": 1,
+    "entangled_65536_d4_pieri76_and_twostep_cascade": 1,
+    "halfline_fourier_gaussian_band_and_linear_edge_sec_checks": 1,
+    "krein_szego_lanczos_duality_and_planar_lp_vs_1mat_nogo": 1,
+    "quantum_planar_2mat_ym_noncomm_and_multitrace_audit": 1,
+    "radial_grid_vs_moved_pair_and_zero_remainder_split": 1,
+    "shifted_band_resolvent_shell_and_1d_x4_rational_spectrum": 1,
+    "shifted_band_shell_counterexamples_and_local_log_integrability": 1
+  },
+  "independent_tests_passed": 9,
+  "independent_tests_total": 9,
+  "metrics": {
+    "atg_adelic_n1024_ub": 9.54e-06,
+    "atg_chevalley_delta3_n2_vs_n3": [
+      4,
+      1
+    ],
+    "atg_gl_blind_sv_shift_lb": 21.1994,
+    "band_shell_decay_slope_n10_n160": [
+      0.707103,
+      0.707103
+    ],
+    "band_shell_matrix_trace_n10_n160": [
+      13.0927,
+      13.4714
+    ],
+    "band_shell_n_drift_ub": 5e-06,
+    "ce_a31_halfline_contour_vs_real_err_ub": 2.4e-05,
+    "ce_a31_halfline_dirichlet_asym_ratio_q160": 0.999966,
+    "ce_a31_halfline_dirichlet_spec_slope": -3.4969,
+    "ce_a31_squarewell_e0_gap_and_res_limit": [
+      -3.33702287,
+      0.95177752
+    ],
+    "ce_a31_squarewell_res_vs_offres_m8_32_64": {
+      "m32": [
+        0.9494754,
+        0.0007561
+      ],
+      "m64": [
+        0.9512031,
+        0.000192
+      ],
+      "m8": [
+        0.9129895,
+        0.0109288
+      ]
+    },
+    "ce_a31_squarewell_resonant_asym_ratio_m26": 0.997914,
+    "ce_a31_squarewell_resonant_spec_slope": -4.4842,
+    "ce_a31_static_clustering_vs_uniform_trace_slopes": [
+      -0.374,
+      -0.4958
+    ],
+    "ce_a31_static_max_abs_trace_ub": 5.9e-11,
+    "ce_a31_static_radial_2pt_regression_radial_vs_signed": [
+      16.0,
+      8.01995012
+    ],
+    "ce_a31_traceless_dyadic_necessity_ce_n16384_radial_trace": 0.06431927,
+    "ce_a31_traceless_dyadic_necessity_ce_shell_j3_counts": [
+      80,
+      184,
+      426,
+      988
+    ],
+    "ce_a31_traceless_dyadic_necessity_ce_slope_and_ratios": [
+      -0.4956,
+      0.625,
+      0.964844
+    ],
+    "ce_a32_berg_szwarc_delta10_tail_2k_8k": [
+      0.7644,
+      0.7649
+    ],
+    "ce_a32_berg_szwarc_delta54_carleman_zeta": 4.595112,
+    "ce_a32_berg_szwarc_delta54_orthopoly_norm_sum_2k_8k": [
+      5.1885,
+      5.3598
+    ],
+    "ce_a32_berg_szwarc_hamburger_order_rho_1_over_delta_slopes": [
+      0.804801,
+      0.800757
+    ],
+    "ce_a32_berg_szwarc_mu_phi1_ks_l10_l100_exact_pj": [
+      -7.6391,
+      -12.4807,
+      -20.8853
+    ],
+    "ce_a32_berg_szwarc_mu_phi1_mass_50": 1.0,
+    "ce_a32_berg_szwarc_mu_phi1_real_decay_slope_100_1k": 0.80601,
+    "ce_a32_gamma1_finite_j_example": -2.554935,
+    "ce_a32_j_wi_rational_12digit_lo_hi": [
+      -20885292300963,
+      -20885291793926
+    ],
+    "ce_a32_j_wi_transfer_matrix_enclosure_lo_hi": [
+      -20.885292301,
+      -20.885291793
+    ],
+    "ce_a32_log_asym_coeff_exact_and_x2000": [
+      2.1130846,
+      2.111767
+    ],
+    "ce_a32_monotone_determinate_ce_sum_2k_8k_ratio": [
+      122.6373,
+      344.6073,
+      2.81
+    ],
+    "ce_a32_pick_numerator_only_phi1_vs_phi2_l100": [
+      0.0,
+      -193.305
+    ],
+    "ce_a32_pick_sokhotski_rel_err_ub": 0.00065,
+    "ce_a32_thermal_gns_noneven_b2_a0_b1": [
+      0.76159416,
+      0.64805427
+    ],
+    "ce_a32_theta_frozen_r20000_diag_12digit_lo_hi": [
+      274969011957,
+      274969012070
+    ],
+    "ce_a32_theta_iy_limit_exact_and_y1k": [
+      0.274976,
+      0.274976
+    ],
+    "ce_a32_theta_limit_rational_12digit_lo_hi": [
+      274976233630,
+      274976233631
+    ],
+    "ce_a32_theta_y1k_rational_enclosure_12digit_lo_hi": [
+      274976230741,
+      274976280405
+    ],
+    "ce_ho_shifted_band_f2_n_slope": -2.0473,
+    "ce_local_log_int_div_slope": 1.0,
+    "ce_local_log_int_eps1e8_ub": -18.5616,
+    "ce_local_log_int_tail_finite": -1.733946,
+    "ce_static_2m_width_vs_trace_slopes": [
+      0.4945,
+      -0.9827
+    ],
+    "classical_1leg_poisson_2mat_ym_l1_n1_to_n6": [
+      2,
+      10,
+      48,
+      336,
+      2592,
+      24480
+    ],
+    "classical_1leg_poisson_2mat_ym_l1_n1_to_n8": [
+      2,
+      10,
+      48,
+      336,
+      2592,
+      24480,
+      258048,
+      3096576
+    ],
+    "classical_1leg_poisson_2mat_ym_l1_n8": 3096576,
+    "classical_1leg_poisson_2mat_ym_l2_ratio_r2_lb": 0.984,
+    "classical_1leg_poisson_2mat_ym_l2_ratio_slope": 0.8452,
+    "classical_1leg_poisson_2mat_ym_leibniz_max_ratio_ub": 0.625,
+    "classical_1leg_poisson_2mat_ym_m2n_direct_over_2nfact_ub": 0.065105,
+    "classical_1leg_poisson_2mat_ym_word_counts_n0_to_n8": [
+      1,
+      1,
+      3,
+      6,
+      16,
+      36,
+      98,
+      226,
+      580
+    ],
+    "d4_28v_witness_count": 1,
+    "d4_28v_x_2110_tensor_mult_2220": 1,
+    "d4_dim_65536": 65536,
+    "d4_n1_irreps_count": 22,
+    "d4_n1_max_row2_row3": [
+      1.5,
+      1.5
+    ],
+    "d4_n1_mult_2110": 3,
+    "d4_pieri_forb_irrep_types_total_and_w0": [
+      10,
+      3
+    ],
+    "d4_pieri_forb_total": 14788,
+    "d4_pieri_forb_w0": 76,
+    "d4_pieri_n1_forb_total": 840,
+    "d4_pieri_n1_forb_w0": 16,
+    "d4_u1_blocks": 1537,
+    "d4_w0_dim": 648,
+    "freud_lanczos_delta_g10": 1.0,
+    "freud_lanczos_delta_g34": 1.3335,
+    "freud_lanczos_delta_g45": 1.2501,
+    "gaussian_band_ft_and_conv_err_ub": [
+      1e-13,
+      1e-13
+    ],
+    "gaussian_band_slit_ratio_x4096": 1.0002698,
+    "halfline_fourier_2term_asymp_errs": {
+      "r1_q30": 1.864e-05,
+      "r1_q4": 0.008770146,
+      "r4_q30": 7.08e-07
+    },
+    "halfline_fourier_contour_err_ub": 1e-13,
+    "halfline_fourier_r1_q30_rat_im_trunc_lb": 1.8639e-05,
+    "ks_integral_rel_err_ub": 1.364e-11,
+    "lanczos_1d_x4_conv_err_ub": 6.5e-06,
+    "lanczos_1d_x4_delta_lb": 1.0729,
+    "linear_edge_sec_eta1_eta2_n64_adj": [
+      0.716947,
+      0.919977
+    ],
+    "mqm_1mat_jacobi_exp_rel_err_ub": 1e-06,
+    "mqm_1mat_jacobi_gamma": 1.0,
+    "nc_halfline_fourier_omit_ep_min_err_lb": 0.00196,
+    "nc_lanczos_ho_len": 1,
+    "nc_p3a_alpha_superlinear_log_excess_n80_lb": 20.1934,
+    "nc_planar_lp_drop_a_end_lb": 2.0,
+    "nc_unshifted_shell_matrix_trace_n10_n160": [
+      0.066761,
+      0.00416
+    ],
+    "nc_unshifted_shell_slope_ratio_n160_over_n10": 3.999749,
+    "nc_unsym_kms_log_growth_ratio_lb": 2.9935,
+    "planar_lp_16f_compact_and_gauss": [
+      1.33333333,
+      1.33333333
+    ],
+    "planar_lp_max_err_ub": 1e-14,
+    "planar_lp_p2_compact_and_gauss": [
+      1.33333333,
+      1.33333333
+    ],
+    "planar_lp_pure_yukawa_compact_and_gauss": [
+      1.33333333,
+      1.33333333
+    ],
+    "quantum_2mat_ym_unrotated_single_trace_n1_to_n8": {
+      "hermitian_exact": 1,
+      "l1_norms": [
+        2,
+        10,
+        48,
+        336,
+        2592,
+        24480,
+        258048,
+        3096576
+      ],
+      "multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "word_counts": [
+        2,
+        6,
+        20,
+        57,
+        182,
+        529,
+        1492,
+        4232
+      ]
+    },
+    "quantum_planar_2mat_ym_finite_n_wick_err_ub": [
+      1e-14,
+      1e-12
+    ],
+    "quantum_planar_2mat_ym_hermitian_dihedral_sun_n1_to_n6": {
+      "const_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "l1_norms": [
+        2,
+        10,
+        48,
+        348,
+        2592,
+        25484
+      ],
+      "multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n4_const_term": -12,
+      "single_counts": [
+        1,
+        3,
+        4,
+        13,
+        22,
+        70
+      ],
+      "total_counts": [
+        1,
+        3,
+        4,
+        14,
+        22,
+        70
+      ]
+    },
+    "quantum_planar_2mat_ym_hermitian_dihedral_sun_n1_to_n8": {
+      "const_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "l1_norms": [
+        2,
+        10,
+        48,
+        348,
+        2592,
+        25484,
+        268704,
+        3509160
+      ],
+      "multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13
+      ],
+      "n4_const_term": -12,
+      "n8_h_plus_xy_sq_coeff": 67760,
+      "single_counts": [
+        1,
+        3,
+        4,
+        13,
+        22,
+        70,
+        131,
+        362
+      ],
+      "total_counts": [
+        1,
+        3,
+        4,
+        14,
+        22,
+        70,
+        131,
+        375
+      ]
+    },
+    "quantum_planar_2mat_ym_hermitian_dihedral_un_n1_to_n6": {
+      "const_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "l1_norms": [
+        2,
+        10,
+        48,
+        348,
+        2592,
+        27080
+      ],
+      "multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "n4_const_term": -12,
+      "n6_multi_terms": {
+        "H_+(x)*H_+(x)": -256,
+        "H_+(x)*H_-(qxy)": 640,
+        "H_+(y)*H_+(y)": -300,
+        "H_+(y)*H_-(pxy)": 400
+      },
+      "single_counts": [
+        1,
+        3,
+        4,
+        13,
+        22,
+        70
+      ],
+      "total_counts": [
+        1,
+        3,
+        4,
+        14,
+        22,
+        74
+      ]
+    },
+    "quantum_planar_2mat_ym_hermitian_dihedral_un_n1_to_n8": {
+      "const_counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "l1_norms": [
+        2,
+        10,
+        48,
+        348,
+        2592,
+        27080,
+        276720,
+        3792368
+      ],
+      "multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        37
+      ],
+      "n4_const_term": -12,
+      "n6_multi_terms": {
+        "H_+(x)*H_+(x)": -256,
+        "H_+(x)*H_-(qxy)": 640,
+        "H_+(y)*H_+(y)": -300,
+        "H_+(y)*H_-(pxy)": 400
+      },
+      "single_counts": [
+        1,
+        3,
+        4,
+        13,
+        22,
+        70,
+        131,
+        362
+      ],
+      "total_counts": [
+        1,
+        3,
+        4,
+        14,
+        22,
+        74,
+        136,
+        399
+      ]
+    },
+    "quantum_planar_2mat_ym_nonhermitian_lex_artifact_n1_to_n6": {
+      "n3_un_n5_n6_sun_multi_100pct_purely_imag": [
+        1,
+        1,
+        1
+      ],
+      "sun_l1_norms": [
+        3,
+        10,
+        60,
+        372,
+        3776,
+        33096
+      ],
+      "sun_multi_counts": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        5
+      ],
+      "sun_total_counts": [
+        2,
+        3,
+        8,
+        18,
+        45,
+        112
+      ],
+      "un_l1_norms": [
+        3,
+        10,
+        72,
+        396,
+        4232,
+        37888
+      ],
+      "un_multi_counts": [
+        0,
+        0,
+        2,
+        1,
+        10,
+        17
+      ],
+      "un_total_counts": [
+        2,
+        3,
+        10,
+        19,
+        51,
+        124
+      ]
+    },
+    "radial_grid_share_n16384_and_pi_limit": [
+      0.761801,
+      0.758547
+    ],
+    "radial_grid_vs_moved_split_n256_to_n65536": {
+      "N1024": [
+        3,
+        32,
+        152,
+        0.1945906909,
+        0.0608122556,
+        0.2554029465
+      ],
+      "N16384": [
+        3,
+        128,
+        860,
+        0.0489985089,
+        0.0153207595,
+        0.0643192684
+      ],
+      "N256": [
+        3,
+        16,
+        64,
+        0.3838839156,
+        0.1212121212,
+        0.5050960368
+      ],
+      "N4096": [
+        3,
+        64,
+        362,
+        0.0977908777,
+        0.0305711291,
+        0.1283620068
+      ],
+      "N65536": [
+        4,
+        512,
+        2048,
+        0.0245223791,
+        0.0076923077,
+        0.0322146868
+      ]
+    },
+    "radial_zero_rem_n_scaled_and_grid_total_sqrtn_n65536": [
+      3.874985,
+      8.24696
+    ],
+    "strassen_w_tensor_border_err_ub": 1e-07,
+    "x4_nf220_beta05_opt_n_stars": [
+      2,
+      3,
+      3,
+      1
+    ],
+    "x4_nf220_gamma_gau_t0": 0.9994,
+    "x4_nf220_gamma_rat_beta05": 0.5325,
+    "x4_nf220_gamma_rat_t0": 0.5036
+  },
+  "script": "verify_06_entangled_pieri76_cascade_lanczos.py"
+}
