@@ -1,0 +1,3 @@
+S(3) > 0 and S(4) < 0 by rational enclosures (64 terms plus tail)
+Bridge moments, cubic polarization, diagonal subtraction and multiplier coefficients OK
+Branch identities, nonnegative paired remainders and square coefficients OK

@@ -134,9 +134,17 @@
       "title": "PC-91007 · Rigidity of diffusing rotors with cubic memory",
       "summary": "For the specified cubic memory coupling, every positive trajectory bounded for all real times has uniform density and zero memory."
     },
+    "pc91008": {
+      "title": "PC-91008 · Counting activated spin clusters in an ordered field sweep",
+      "summary": "The survival probability in a magnet with two spins per site follows the exponential law through step 1565. On the return legs, each step from 2201 through 2499 can be the first interruption with a probability bounded away from zero in the large-system limit."
+    },
     "pc91009": {
       "title": "PC-91009 · The limiting surface ambiguity from consecutive Love numbers",
       "summary": "When L successive tidal Love numbers agree, the largest possible difference in surface density, multiplied by 4 to the power L, converges to a constant between 0.2985891 and 0.2986529."
+    },
+    "pc91010": {
+      "title": "PC-91010 · A uniform finite-shear threshold on expanding windows",
+      "summary": "The proposed first correction to the fugacity threshold holds uniformly for finite shears supported on a growing window whose radius is bounded by any fixed power of inverse temperature below one half."
     },
     "pc91011": {
       "title": "PC-91011 · Sharp recovery of incompressible plane deformations by graphical mean curvature flow",

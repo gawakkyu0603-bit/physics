@@ -504,7 +504,7 @@
     {
       "path": "en/index.html",
       "role": "page",
-      "sha256": "16df3e1476f4969eaa66ffb7eb982f6bb5938e01685ee5032b821374b2fc8c0c"
+      "sha256": "003dc8d49e5e69b83be06a50f212b2d9b4af2f5921f699e8599d3e8ccdf2d6d7"
     },
     {
       "path": "en/openphysics-bench/index.html",
@@ -514,7 +514,7 @@
     {
       "path": "en/openrsi-physics/index.html",
       "role": "page",
-      "sha256": "937ded9d1ca88f0739b425feb2d86dc0f26703dce000abc3f82f9705047d915a"
+      "sha256": "789e0c7874a8b7ac4a9f6ec3d3617003e217b5147fdc2d41c8a3d0a6ce74f222"
     },
     {
       "path": "en/openrsi-physics/pc268-upper/expert.html",
@@ -1304,12 +1304,12 @@
     {
       "path": "index.html",
       "role": "page",
-      "sha256": "0ecb395d98a4aa1f6a38e71e1a8b1f053f1777f90f2e53c76303d079d28104ac"
+      "sha256": "e173bc3acdc8c92988d123be867c18724ca104f2a21a08c5eb5b70d7867c892f"
     },
     {
       "path": "sitemap.xml",
       "role": "sitemap",
-      "sha256": "1e5c80e0e6d0ffa60340c4d5738b48b7e6fa6b1a7fcf5876b20edce3cb9a6232"
+      "sha256": "dc70b99afedf13aea052e2440f7c91c77aa0c6ad9dec97381fbb2c64dba50d66"
     }
   ]
 }
