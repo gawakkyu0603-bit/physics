@@ -1,0 +1,62 @@
+<article lang="en"><header class="article-header"><h1>From a triangle of observers to a qubit recovery bound</h1></header>
+<aside class="tldr" id="tldr"><h2>TL;DR</h2><p>A direct path and a two-step path can disagree even when the changes of coordinates are consistent. A separate channel test asks whether a reference system stays entangled with the recovered input. For one specific qubit decoder, its entanglement loss also gives its worst-case error.</p></aside>
+<section id="question"><h2>Which parameters belong to the system?</h2>
+<p>BFSS quantum mechanics contains nine bosonic matrices and sixteen supercharges. Physical states obey a gauge constraint. The matrix size \(N\) and the dimensionless inverse temperature \(\beta\lambda^{1/3}\) specify the physical scales used here. Raising the confinement frequency or moving a numerical wall changes the regulated problem.</p>
+<p>An overlap is a set of measurements available to two observers. Comparing these measurements across different regions must preserve their meaning without duplicating an arbitrary state.</p>
+<p><a href="{{PAPER_PDF}}#page=2">Manuscript, p. 2</a></p></section>
+<section id="clock"><h2>Differentiate the scattering phase</h2>
+<p>For a unitary scattering matrix the Wigner–Smith delay in units with \(\hbar=1\) is \(Q=-iS^\dagger \partial_E S\). Differentiate a product and use unitarity to obtain</p>
+<div class="equation">\[Q_{S_2 S_1}=Q_{S_1}+S_1^\dagger Q_{S_2} S_1 .\]</div>
+<p>A positive second delay therefore increases the first in the matrix order. Now couple the open level to a closed one. The reduced denominator becomes \(x(E)=E-4/(E-1)\). At zero energy the delay is \(2x'(0)/(1+x(0)^2)=10/17\), below the uncoupled value 2. Changing the denominator differs from appending a second scatterer.</p>
+<p><a href="{{PAPER_PDF}}#page=7">Manuscript, p. 7</a></p></section>
+<section id="loop"><h2>Compute the loss on a triangle</h2>
+<p>A connected graph with three vertices and three edges has \(3-3+1=1\) independent cycle. If all frame changes are the identity and each window is half the identity, an intermediate omission leaves amplitude \((1/2)^3=1/8\). Squaring gives \(1/64\) even with perfect recovery.</p>
+<p>Now entangle a qubit with a reference, send it through the channel and apply the unrotated Petz map built from the same maximally mixed input. For this composition \(\mathcal T\), entanglement fidelity \(F_e\) fixes the worst-case distance including a reference.</p>
+<div class="equation">\[\tfrac12\|\mathcal T-\mathrm{id}\|_\diamond=1-F_e.\]</div>
+<p>In the two-matrix example the probe couples to a 34-dimensional singlet space. The recovery error is 0.02470813. Add the route loss of 0.02166612 to obtain 0.04637425. Only the recovery term enters the diamond identity.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig1"></div>
+<p><a href="{{PAPER_PDF}}#page=10">Manuscript, p. 10</a></p></section>
+<section id="bridge"><h2>A missing correlation can hide a whole bit</h2>
+<p>Choose independent fair bits \(R,B\) and let \(A=R\oplus B\). Knowing \(A\) alone leaves \(R\) unpredictable. Knowing \(B\) as well determines \(R\). Thus \(I(R:A)=0\) while \(I(R:A\mid B)=\ln 2\) in natural units. Pairwise checks can miss the relevant correlation.</p>
+<p>For a continuum interpretation one needs actual overlap algebras with cycles, a way to identify the two internal factors and control over the limiting states. Increasing a radial cutoff cannot by itself produce angular overlap data.</p>
+<p><a href="{{PAPER_PDF}}#page=14">Manuscript, p. 14</a></p></section>
+<section id="thermal"><h2>Check the normalization first</h2>
+<p>A formal Gibbs weight becomes a density operator only when \(Z=\operatorname{Tr}e^{-\beta H}\) is finite. The Kubo–Martin–Schwinger condition instead expresses equilibrium through the analytic relation between two orders of a correlation function. A limit of local correlations has to be justified even if every confined system has a well-defined trace.</p>
+<p>The paper also studies reconstruction from moments. An infinite sequence can admit multiple positive measures unless additional growth or uniqueness conditions hold. A finite truncation provides still less information.</p>
+<p><a href="{{PAPER_PDF}}#page=16">Manuscript, p. 16</a></p></section>
+<section id="bounds"><h2>Improve a bound without identifying the state</h2>
+<p>Fix \(\lambda=1\). Restricting a minimization to a smaller feasible set can only raise its minimum. The six-variable relaxation adds positivity constraints and bounds the fermionic contribution. Here are three regulated probes from the table in Section 3.</p>
+<table><thead><tr><th scope="col">Temperature</th><th scope="col">Confinement</th><th scope="col">Initial bound</th><th scope="col">Improved bound</th></tr></thead><tbody><tr><td>0.10</td><td>0.25</td><td>0.072855</td><td>0.080289</td></tr><tr><td>0.50</td><td>0.50</td><td>0.310626</td><td>0.322454</td></tr><tr><td>1.00</td><td>1.00</td><td>1.920818</td><td>1.985475</td></tr></tbody></table>
+<p>The first relative change is about 10.2 percent. The full five-probe certificates use outward rounding. This is an ungauged optimization. The paper separately constructs two gauge singlets with identical five moments, so a unique continuation from those moments would need more information. For the classical matrix integral a ball whose radius grows slower than \(N\) loses mass in the stated scaling.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig2"></div>
+<p><a href="{{PAPER_PDF}}#page=19">Manuscript, p. 19</a></p></section>
+<section id="spectrum"><h2>From symmetry to growth</h2>
+<p>For a generic matrix background the Yukawa spectrum comes in related pairs. The type-D Weyl group permits permutations and an even number of sign changes. The paper proves the full group for \(N\geq3\) using finite specializations and induction.</p>
+<p>Repeated commutation with the Hamiltonian produces words in matrix variables. A linear program bounds the growth of possible words. The actual coefficients include cancellations, so the paper also computes quantum terms through order eight. The Spin(8) decomposition shows why an entangled counting problem can produce 76 where a simpler count gives 16.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig3"></div>
+<p><a href="{{PAPER_PDF}}#page=26">Manuscript, p. 26</a></p></section>
+<section id="sign"><h2>Separate a sign from an average</h2>
+<p>Write a nonzero Pfaffian as a magnitude times \(e^{i\theta}\). The magnitude can define a sampling weight. The phase then controls cancellation. A negative real value has phase \(\pi\) modulo \(2\pi\). A loop on which the phase winds once rules out one continuous real angle returning to its starting value.</p>
+<p>At fixed size and temperature the paper bounds the high-frequency phase tail by order \(m^{-9}\) on nonsingular backgrounds with four derivatives in the Sobolev sense. For rough paths the stated pathwise estimate on the circle is of order \(m^{-2}\). Comparisons of quenched samples cannot replace the missing distribution of phases in the full system.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig4"></div>
+<p><a href="{{PAPER_PDF}}#page=34">Manuscript, p. 34</a></p></section>
+<section id="motion"><h2>Two independent scaling exercises</h2>
+<p>Take the weight \(w(x)=|x|^2\) on a centered four-dimensional ball of radius \(R\). The averages of the weight and its inverse are \(2R^2/3\) and \(2/R^2\). Their product is \(4/3\). Allowing off-center balls raises the supremum to \(16/9\). The distinction matters for uniform weighted estimates.</p>
+<p>For classical matrix configurations, \(M=9(N^2-1)\). At \(N=3\), the limiting exponent is \((14\cdot3-23)/72=19/72\). In a separate rotating matrix calculation, comparing linearized modes reveals a crossover between \(n=5\) and \(n=6\). A growing linear mode alone cannot determine the final state.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig5"></div>
+<p><a href="{{PAPER_PDF}}#page=42">Manuscript, p. 42</a></p></section>
+<section id="tiers"><h2>Track the assumptions of a prediction</h2>
+<p>A graph with 56 nodes and 113 directed edges records dependencies. Follow a conclusion backward to identify whether it needs an estimate for a chosen measure, an analytic limit or a conjecture about physics. A proof of a conditional implication leaves its premises to be established.</p>
+<p>The arithmetic construction keeps two conditional deductions. Four binary choices yield \(2^4=16\) abstract combinations. The enumeration is useful for locating discriminating observations.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig6"></div>
+<p><a href="{{PAPER_PDF}}#page=50">Manuscript, p. 50</a></p></section>
+<section id="evaporation"><h2>Test the collar model before using it</h2>
+<p>In the reduced collar estimate the power is \(\alpha/2\). Substitution of 3 gives \(3/2\), while 9 gives \(9/2\). The two values correspond to different input assumptions. Transferring one rate to a microscopic emission model would require an argument selecting that measure.</p>
+<p>The paper also compares thermodynamic changes under a step in rank with constraints on a fixed-size gapped trace. To turn that comparison into a history of evaporation one needs the populated energy band and a transition law.</p>
+<div data-figure="ostqd-bfss-diamond-gluing-fig7"></div>
+<p><a href="{{PAPER_PDF}}#page=58">Manuscript, p. 58</a></p></section>
+<section id="evidence"><h2>Reproduce a calculation</h2>
+<p>Read the input settings in the second verification script and compare its three losses with Figure 1. Then inspect the fourth script for the rounded dual certificates. The Lean files isolate algebraic implications such as the collapse of the two-sided qubit bound. The analytic derivation of its channel hypotheses is in Appendix C.</p>
+<p>The numerical record contains 59 independent and 17 algebraic checks. These counts describe the supplied test suite. They do not measure the probability that the physical conjectures hold.</p>
+<p><a href="{{PAPER_PDF}}#page=62">Formal scope and tests</a> · <a href="{{PAPER_PDF}}#page=64">Detailed proofs</a> · <a href="{{SOURCE_ROOT}}/lean4/FORMAL_TO_CLAIM_MAP.md">Lean claim map</a> · <a href="{{SOURCE_ROOT}}/VERIFICATION.md">Reproduction record</a> · <a href="{{SOURCE_ROOT}}/PRIOR_ART.md">Prior work</a></p><p><a href="{{PAPER_PDF}}#page=62">Manuscript, p. 62</a></p></section>
+</article>

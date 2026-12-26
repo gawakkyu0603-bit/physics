@@ -1,0 +1,59 @@
+name: Validate and build Paper 14 on the publication branch
+on:
+  push:
+    branches: [paper14-build-20261226]
+    paths: ['.github/workflows/prepare-paper14.yml', 'site-src/**', '*.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'gawakkyu0603-bit/physics' && github.ref == 'refs/heads/paper14-build-20261226'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+      - name: Install site build dependencies
+        run: |
+          python3 -m pip install -r site-src/requirements.txt
+          npm ci
+          if ! command -v pdftocairo >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils
+          fi
+      - name: Import approved research files if present
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/import_approved_uploads.py
+      - name: Test publication behavior and generate site
+        run: |
+          python3 -m unittest discover -s tests -p 'test_site_publication.py'
+          python3 tools/build_site.py
+          python3 tools/verify_site.py
+          python3 tools/check_public_presentation.py
+          if [[ -f /tmp/ostqd-current-series-imported ]]; then
+            python3 tools/check_current_series.py
+          fi
+      - name: Commit checked site and imported originals
+        id: commit
+        run: |
+          set -euo pipefail
+          sha256sum -c timestamps/SHA256SUMS
+          (cd quantum-gravity/bfss-diamond-gluing/materials && sha256sum -c SHA256SUMS)
+          test ! -f paper14_bfss_nonpert_diamond_gluing.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- docs site-src quantum-gravity README.md
+          if [[ -n "$(git ls-files --deleted -- '*.zip')" ]]; then
+            git add -u -- '*.zip'
+          fi
+          if git diff --cached --quiet; then
+            echo 'No changes to publish'
+            echo 'pushed=false' >> "$GITHUB_OUTPUT"
+          else
+            git commit -m 'Publish checked research materials and reading pages'
+            git push origin HEAD:paper14-build-20261226
+            echo 'pushed=true' >> "$GITHUB_OUTPUT"
+          fi

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="p14-caption p14-desc">
+<title id="p14-caption">Two contributions to observer disagreement</title><desc id="p14-desc">A schematic triangle compares the direct and intermediate paths. The bars show the transport loss and entanglement infidelity measured in one finite two-matrix example with a qubit probe.</desc>
+<rect width="960" height="480" rx="18" fill="#f0f5f6"/>
+<g fill="#12344b" font-family="DejaVu Sans, sans-serif">
+<text x="40" y="51" font-size="25" font-weight="bold">Three observers, two tests</text>
+<text x="40" y="85" font-size="17">Two-matrix SU(2) model   /   One qubit coupled to a 34-dimensional singlet space</text>
+<rect x="30" y="111" width="380" height="339" rx="15" fill="white"/>
+<g text-anchor="middle" font-size="18">
+<text x="220" y="150" font-weight="bold">Compare the two routes</text>
+<path d="M94 348L220 213L346 348" stroke="#04756e" fill="none" stroke-width="6"/>
+<path d="M94 348H346" fill="none" stroke="#234369" stroke-width="5" stroke-dasharray="10 7"/>
+<path d="M152 270l21 -7 -6 21Z M275 278l21 7 -6 -21Z" fill="#04756e"/>
+<path d="M226 337l20 11 -20 11Z" fill="#234369"/>
+<text x="220" y="301" fill="#04756e">via B</text><text x="220" y="398">direct</text>
+<circle cx="94" cy="348" r="26"/><circle cx="220" cy="213" r="26"/><circle cx="346" cy="348" r="26"/>
+<g fill="white" font-weight="bold" font-size="22"><text x="94" y="356">A</text><text x="220" y="221">B</text><text x="346" y="356">C</text></g></g>
+<rect x="428" y="111" width="502" height="339" rx="15" fill="white"/>
+<text x="459" y="150" font-size="18" font-weight="bold">Contributions to the total score</text>
+<rect x="459" y="182" width="206" height="48" fill="#04756e"/><rect x="665" y="182" width="235" height="48" fill="#ac4a25"/>
+<g font-size="18"><circle cx="471" cy="271" r="8" fill="#04756e"/><text x="494" y="277">Route discrepancy</text>
+<circle cx="471" cy="320" r="8" fill="#ac4a25"/><text x="494" y="326">Entanglement loss</text>
+<path d="M459 352H900" stroke="#b6c8ce"/><text x="459" y="398" font-weight="bold">Total</text></g>
+<g font-size="21" text-anchor="end" font-family="DejaVu Sans Mono, monospace"><text x="900" y="277">0.02166612</text><text x="900" y="326">0.02470813</text><text x="900" y="399" font-weight="bold">0.04637425</text></g>
+</g></svg>
