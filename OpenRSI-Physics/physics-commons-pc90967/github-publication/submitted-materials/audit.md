@@ -1,0 +1,13 @@
+# Pre-submission adversarial checks
+
+Three separate Codex reviewer agents were asked to find failures. These are internal checks. They do not represent an endorsement or review decision by Physics Commons. The scripts distributed here reproduce the actual finite certificate and the analytic constants. The following additional reviewer checks are reported separately from the proof.
+
+| Review | Attack surface | Finding and action |
+|---|---|---|
+| Witness reduction | Normalizations in the two preceding manuscripts, possible zero denominator at the top state, whether a fixed-time sign result implies temporal order | The identities used in section 2 agree with the Dicke chains. The reviewer reports an additional exact comparison of all polynomial coefficients at derivative orders 0 through 36 for N from 2 through 48. In using [3] one must handle the zero top coherence separately in the telescoping path formula. Our proof uses the continuous identities in (9) instead. Only the semidefinite decomposition (18) is needed for the complementary block. |
+| Integer verifier | Rounding, Poisson tail, right-cell propagation, unknown probability at an interior time, overflow, signed summation, equivalence of code and paper | The first build used a 52-bit scale. The final build uses 46 bits to leave margin. The mean guard was tightened to 17, including an explicit weight and deficit check. A misleading comment about the terminal integral was fixed. The final code and manuscript were cross-checked again. The reviewer independently bounded the sums and integer sizes over all 480 cases. We included a bound on the largest final multiplication in certificate.md. |
+| Analytic estimates | Comparison at the singular start, absorption, late stationary contact, table extrema, gaps between the time ranges | The reviewer checked the constants independently with rational series of order 180. We added the decreasing quadratic times exponential in the last row and the finite lower cutoff in the probability bound, and matched the rational test to the strict 0.706 bound. |
+
+The main run separately executed the full finite range in an optimized build and a build with undefined-behavior checks. Both gave the same counts. The leaf count includes the eight preliminary steps for each size. The binary tree identity gives 2 × 168378 − 320 × 480 = 183156 trials. No unresolved time cell was accepted.
+
+Remaining dependencies include the cited witness characterization and the earlier small-size proof. The verifier depends on the mathematical interval argument and the compiler. No independent machine-checked formalization is claimed.
