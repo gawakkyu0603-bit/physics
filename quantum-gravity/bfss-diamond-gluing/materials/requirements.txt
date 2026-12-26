@@ -1,0 +1,10 @@
+# Exact pinned Python 3.12.3 reference environment for this monograph
+# (BFSS nonperturbative obstruction & diamond-gluing verification suite). Pure Python stack; zero networkx or external standalone CAS binaries.
+numpy==2.2.6
+scipy==1.17.1
+mpmath==1.3.0
+sympy==1.13.1
+matplotlib==3.10.1
+cvxpy==1.9.4
+clarabel==0.11.1
+qics==1.1.3

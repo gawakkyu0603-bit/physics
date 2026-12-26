@@ -744,6 +744,61 @@
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
     },
     {
+      "slug": "ostqd-bfss-diamond-gluing",
+      "field": "quantum-gravity",
+      "archive_slug": "bfss-diamond-gluing",
+      "title": "Nonperturbative Spectral, Convex-Bootstrap, Pfaffian, and Multi-Overlap Gluing Architecture in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+      "author": "Yohtaro Soga",
+      "date": "2026-12-26",
+      "version": "1",
+      "series": "ostqd",
+      "series_order": 14,
+      "source_path": "quantum-gravity/bfss-diamond-gluing/materials",
+      "content_prefix": "ostqd-bfss-diamond-gluing-",
+      "audiences": [
+        "general",
+        "student",
+        "expert"
+      ],
+      "languages": [
+        "en"
+      ],
+      "short_title": "BFSS Matrix Dynamics and Multi-Overlap Gluing",
+      "summary": {
+        "en": "Three observers compare overlapping regions of one quantum system. A finite matrix model measures how much is lost in a round trip and how much a decoder fails to recover. Separate tests constrain thermal moments, fermion signs and rotating geometries."
+      },
+      "audience_descriptions": {
+        "general": {
+          "en": "Follow a message around three observers and see why agreement in pairs leaves a question open."
+        },
+        "student": {
+          "en": "Work through a qubit recovery test, a hidden bit and a numerical bound on thermal energy."
+        },
+        "expert": {
+          "en": "Audit the assumptions behind cycle transport, the Petz identity, the thermal relaxation and the Pfaffian estimates."
+        }
+      },
+      "scope": {
+        "en": [
+          "The three-observer example uses a finite two-matrix singlet truncation. A construction of angular overlaps inside the full nine-matrix singlet theory remains open.",
+          "The thermal bound uses an ungauged relaxation. The sign witness concerns a specific SU(4) background. Instability rates refer to linearized classical motion.",
+          "The appendices distinguish analytic proofs, auxiliary Lean statements, numerical checks and physical conjectures."
+        ]
+      },
+      "hero_figure": "ostqd-bfss-diamond-gluing-overview",
+      "documents": [
+        {
+          "id": "main",
+          "label": "Paper",
+          "path": "downloads/ostqd-bfss-diamond-gluing.pdf",
+          "source_path": "quantum-gravity/bfss-diamond-gluing/materials/paper/main.pdf",
+          "sha256": "3aab5148d773e4345cf8fb3a045b3016393b573b086d213938b8fbfcbef8d481",
+          "page_count": 110
+        }
+      ],
+      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+    },
+    {
       "field": "openrsi-physics",
       "slug": "pc268",
       "title": "PC-268 · Minimum two-qubit entanglement at fixed negativity",

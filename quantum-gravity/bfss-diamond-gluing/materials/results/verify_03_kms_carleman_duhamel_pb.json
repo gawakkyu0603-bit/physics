@@ -1,0 +1,74 @@
+{
+  "algebraic_checks_passed": 3,
+  "algebraic_checks_total": 3,
+  "algebraic_consistency_checks": {
+    "double_scaling_kms_window_vs_wrong_order_nc": 1,
+    "m2_plus_m2_nonfaithful_falk_bruch_counterexample": 1,
+    "majorana_fierz_15to5_comm4f_nogo_catalan_and_xipb": 1
+  },
+  "checks": {
+    "bogoliubov_duhamel_twosided_sandwich_and_lowT_gap": 1,
+    "carleman_aw_nogo_largeN_recovery_and_stieltjes_nc": 1,
+    "double_scaling_kms_window_vs_wrong_order_nc": 1,
+    "m2_plus_m2_nonfaithful_falk_bruch_counterexample": 1,
+    "majorana_fierz_15to5_comm4f_nogo_catalan_and_xipb": 1,
+    "su3_su4_exact_bigint_singlets_and_delta_f_concave": 1
+  },
+  "checks_passed": 6,
+  "checks_total": 6,
+  "independent_numerical_tests": {
+    "bogoliubov_duhamel_twosided_sandwich_and_lowT_gap": 1,
+    "carleman_aw_nogo_largeN_recovery_and_stieltjes_nc": 1,
+    "su3_su4_exact_bigint_singlets_and_delta_f_concave": 1
+  },
+  "independent_tests_passed": 3,
+  "independent_tests_total": 3,
+  "metrics": {
+    "aw_n2_r4_conv_ratio": 1.000991,
+    "aw_n2_r6_div_ratio_lb": 111.0,
+    "car_16f_anticomm_err_ub": 1e-15,
+    "car_16f_sum_psi2_psi2_id_err_ub": 2e-14,
+    "car_16f_sum_psi2_psi2_val": 64.0,
+    "catalan_sk_max_ub": 1.976031287365,
+    "delta_f_sing_per_d_om1": [
+      1.459627,
+      1.546009,
+      1.587357
+    ],
+    "delta_f_sing_per_d_om4": [
+      1.301071,
+      1.387609,
+      1.429
+    ],
+    "double_scaling_n80_pcore_lb": 0.999954,
+    "duhamel_dcomm_err_ub": 1.564e-11,
+    "duhamel_ratio_highT": 0.976439,
+    "duhamel_ratio_lowT_ub": 0.20757,
+    "m22_faithful_fb_gap_lb": 0.144658,
+    "m22_nonfaithful_comm_norm": 2.0,
+    "m22_nonfaithful_var_and_chi_ub": [
+      0.0,
+      0.0
+    ],
+    "majorana_allN_err_ub": 1e-15,
+    "nc_wrong_order_pcore_ub": 1e-20,
+    "spin9_4f_fierz_distinct_signfree_rows": 15,
+    "spin9_4f_fierz_gram_diag": [
+      256,
+      2304,
+      9216,
+      21504,
+      32256
+    ],
+    "spin9_4f_fierz_proj_res_int_max": 0,
+    "spin9_4f_fierz_rank": 5,
+    "spin9_commuting_4f_norm_ub": 0.0,
+    "stieltjes1894_l1_sep_lb": 0.6411,
+    "stieltjes1894_mom_err_ub": 1e-13,
+    "su3_16f_singlet_dim": "342992521134080",
+    "su4_16f_singlet_dim": "963478464865372183046651904",
+    "su4_weyl_rel_err_ub": 1e-15,
+    "xi_pb_t1_peak": 1.166931
+  },
+  "script": "verify_03_kms_carleman_duhamel_pb.py"
+}

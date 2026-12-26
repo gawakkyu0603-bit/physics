@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 161,
-    "article_pages": 117,
-    "local_links": 5999,
-    "paper_source_links": 272,
+    "html_pages": 165,
+    "article_pages": 120,
+    "local_links": 6262,
+    "paper_source_links": 288,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -22,6 +22,7 @@
       "downloads/ostqd-bfss-kms-hsmi-foundation.pdf": "c81f6abfde67cfaa3ff1f26a5edc9fa65e87298543720f85a0529ca3a9cc7db2",
       "downloads/ostqd-bfss-evaporation.pdf": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922",
       "downloads/ostqd-bfss-equivalence-map.pdf": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a",
+      "downloads/ostqd-bfss-diamond-gluing.pdf": "3aab5148d773e4345cf8fb3a045b3016393b573b086d213938b8fbfcbef8d481",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
@@ -203,6 +204,14 @@
       },
       "quantum-gravity/ostqd-bfss-equivalence-map/v1/main": {
         "path": "downloads/ostqd-bfss-equivalence-map.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256",
+          "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-diamond-gluing/v1/main": {
+        "path": "downloads/ostqd-bfss-diamond-gluing.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
@@ -875,6 +884,7 @@
       "quantum-gravity/ostqd-bfss-kms-hsmi-foundation": "1",
       "quantum-gravity/ostqd-bfss-evaporation": "1",
       "quantum-gravity/ostqd-bfss-equivalence-map": "1",
+      "quantum-gravity/ostqd-bfss-diamond-gluing": "1",
       "openrsi-physics/pc268": "1",
       "openrsi-physics/pc268-upper": "1",
       "openrsi-physics/pc273": "1",
@@ -903,8 +913,8 @@
       "independent-letters/dctc-schur-weyl": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 163,
-    "sitemap_urls": 161
+    "hreflang_links": 167,
+    "sitemap_urls": 165
   },
   "error_count": 0,
   "errors": []

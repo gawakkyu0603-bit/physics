@@ -1,0 +1,219 @@
+{
+  "algebraic_checks_passed": 1,
+  "algebraic_checks_total": 1,
+  "algebraic_consistency_checks": {
+    "bare_rot_nogo_gamow_fgr_and_berezin_lip_criticality": 1
+  },
+  "checks": {
+    "all_n_rotating_fuzzys3_spectrum_and_gyroscopic_nogo": 1,
+    "bare_rot_nogo_gamow_fgr_and_berezin_lip_criticality": 1,
+    "euclidean_r27_tubular_collar_hardy_and_delta_su2_9over2": 1,
+    "full9d_ym_weak_poincare_and_mlsi_nogo": 1,
+    "muckenhoupt_a2_r3_exact_r4_16over9_and_neumann_probe": 1,
+    "universal_theta_cancellation_mourre_obstruction_lemma": 1
+  },
+  "checks_passed": 6,
+  "checks_total": 6,
+  "independent_numerical_tests": {
+    "all_n_rotating_fuzzys3_spectrum_and_gyroscopic_nogo": 1,
+    "euclidean_r27_tubular_collar_hardy_and_delta_su2_9over2": 1,
+    "full9d_ym_weak_poincare_and_mlsi_nogo": 1,
+    "muckenhoupt_a2_r3_exact_r4_16over9_and_neumann_probe": 1,
+    "universal_theta_cancellation_mourre_obstruction_lemma": 1
+  },
+  "independent_tests_passed": 5,
+  "independent_tests_total": 5,
+  "metrics": {
+    "a2_r3_a_star": 0.8493215116,
+    "a2_r3_peak": 2.7972836525,
+    "a2_r4_dblquad_max_err_ub": 1e-08,
+    "a2_r4_exact_16over9_err_ub": 1.59e-11,
+    "a2_superharmonic_min_improvement_lb": 4.5882,
+    "berezin_lip_safe_ub": 0.497177,
+    "collar27d_alpha3_model_delta_bo": 1.492594,
+    "collar27d_alpha3_model_hardy_lim": 0.02171534,
+    "collar27d_alpha3_model_hardy_ub": 0.021716,
+    "collar27d_alpha3_model_muck4_ub": 0.086862,
+    "collar27d_alpha9_fghhy_delta_su2": 4.499836,
+    "collar27d_fiber_coupling_8r3_err_ub": 1e-15,
+    "collar27d_finite_r10_vol_factor_and_c1": [
+      0.992032,
+      7.9682
+    ],
+    "collar27d_finite_r4_27d_hs_ratio_ub": 1.346802,
+    "collar27d_finite_r4_i_lb": 0.871018,
+    "collar27d_finite_r4_marginal_ratio_ub": 1.148082,
+    "collar27d_finite_r4_p8_trunc_lb": 0.99,
+    "collar27d_finite_r_star_i34": 3.582642,
+    "collar27d_finite_r_vol_err_ub": 0.0003,
+    "collar27d_finite_r_vol_i2_vs_i4": [
+      0.000869,
+      0.871019
+    ],
+    "collar27d_hardy_exact_lim": 0.00565835,
+    "collar27d_hardy_loglog_slope_fit": 2.000073,
+    "collar27d_hardy_quad_err_ub": 1e-14,
+    "collar27d_hardy_ratios_by_R": {
+      "R10": 0.00565644,
+      "R100": 0.00565835,
+      "R1000": 0.00565835
+    },
+    "collar27d_hardy_ub": 0.005659,
+    "collar27d_metric_eig_range": [
+      0.281291,
+      2.159814
+    ],
+    "collar27d_muckenhoupt_factor4_poincare_ub": 0.022634,
+    "collar27d_power_improvement_over_R27": 24.999927,
+    "fuzzys3_g5_radial_id_err_ub": 1e-14,
+    "fuzzys3_n2_rad_sq_spectrum": [
+      8.0,
+      12.0
+    ],
+    "fuzzys3_nontrivial_blocks_l0_lt12": [
+      [
+        1,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        8
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        8
+      ]
+    ],
+    "fuzzys3_sym_n_radial_mean_var": {
+      "n10": [
+        0.8,
+        0.04408163
+      ],
+      "n100": [
+        0.8,
+        0.04569231
+      ],
+      "n1000": [
+        0.8,
+        0.04571406
+      ],
+      "n2": [
+        0.8,
+        0.02666667
+      ]
+    },
+    "gamow_2ch_vs_fgr_rel_err_ub": 0.004827,
+    "mlsi_rothaus_r128_ub": 0.000672,
+    "mlsi_rothaus_slope_ub": -1.9981,
+    "mourre_2mode_dn2_at_th_m05_ub": 2e-15,
+    "mourre_2mode_virial_all_theta_val": -9.0,
+    "mourre_2mode_virial_theta_drift_ub": 8e-15,
+    "mourre_2mode_weight_max_err_ub": 1e-15,
+    "mourre_quartic_formula_err_ub": 2e-14,
+    "mourre_quartic_r10_n3_th_m15_asym_diag": -28.92,
+    "mourre_quartic_r3_n3_th_m05_diag_and_off2": [
+      -5.0,
+      4.47213595
+    ],
+    "mourre_quartic_r3_n3_th_m15_diag_sign_flip": 3.0,
+    "nc_a2_3d_codim1_wall_lb": 2150.1,
+    "nc_berezin_lip_fold_lb": 2.253748,
+    "nc_collar27d_folding_min_eig_ub": 0.0,
+    "nc_fano_bic_width_ub": 0.0,
+    "nc_mourre_2mode_naive_wrong_weights_err_lb": 607.08,
+    "nc_neumann_3d_gap_codim1_wall_ub": 0.0004,
+    "neumann_3d_a2_codim3_point": 649.78,
+    "neumann_3d_gap_codim3_point_lb": 1.621,
+    "prop7_ce_nonanalytic_dos_at_05": 1.018316,
+    "prop7_ce_nonanalytic_dos_flat_ratio_ub": 1e-150,
+    "prop7_ce_two_bath_sum_cancel_err_ub": 0.0,
+    "rot_s3_all_n_s_max_table": {
+      "n1": 0.918918,
+      "n10": 5.291503,
+      "n11": 5.656854,
+      "n12": 6.0,
+      "n2": 1.07982,
+      "n3": 1.725761,
+      "n4": 2.301787,
+      "n5": 2.886356,
+      "n6": 3.464102,
+      "n7": 4.0,
+      "n8": 4.472136,
+      "n9": 4.898979
+    },
+    "rot_s3_coupled_20_10_kz_eff_exact": 12.32989691,
+    "rot_s3_coupled_20_10_matrix_err_ub": 1e-13,
+    "rot_s3_coupled_20_10_uncompressed_l0_offdiag": 15.33303756,
+    "rot_s3_coupled_20_10_uncompressed_l0_offdiag_err_ub": 1e-13,
+    "rot_s3_max_complex_flutter_ub": 2.63184e-07,
+    "rot_s3_n1_s_max_m0": 0.91891795,
+    "rot_s3_n1_s_max_m100": 0.32440541,
+    "rot_s3_n2_comm_hy_l0_ub": 1e-12,
+    "rot_s3_n2_compressed_comm_hy_l0_ub": 1e-12,
+    "rot_s3_n2_s_max_m0": 1.07981966,
+    "rot_s3_n4_witness_p_4nm12_vs_4np12": [
+      -64.0,
+      1664.0
+    ],
+    "rw_ode_rel_err_ub": 1e-12,
+    "static_fuzzys3_hartree_iso_and_aniso_coeffs": [
+      4.0,
+      3.375
+    ],
+    "static_fuzzys3_omega_regulated_trial_r2_table": {
+      "Om0": {
+        "r2": 2.62559519,
+        "r2_omega_lb": 2.25,
+        "w": 2.16049179
+      },
+      "Om1": {
+        "r2": 2.40020279,
+        "r2_omega_lb": 1.98625999,
+        "w": 2.29500048
+      },
+      "Om10": {
+        "r2": 0.44825673,
+        "r2_omega_lb": 0.08985645,
+        "w": 10.03976598
+      },
+      "Om4": {
+        "r2": 1.09349752,
+        "r2_omega_lb": 0.53115294,
+        "w": 4.23603536
+      }
+    },
+    "static_fuzzys3_t_stab_dimless_n1_n3": [
+      1.404664,
+      12.641975
+    ],
+    "static_fuzzys3_t_stab_fixed_lam_n1_n3_n6": [
+      0.087791,
+      0.031605,
+      0.007167
+    ],
+    "ym_cloc_m27_slope_fit": 27.0,
+    "ym_weak_poincare_deltas": {
+      "N2": 0.178571,
+      "N3": 0.260274,
+      "N4": 0.242647,
+      "N5": 0.21659
+    },
+    "ym_weak_poincare_deltas_improved_om": {
+      "N2": 0.185185,
+      "N3": 0.263889,
+      "N4": 0.244444,
+      "N5": 0.217593
+    },
+    "ym_weighted_cs_max_err_ub": 1e-14
+  },
+  "script": "verify_09_weak_poincare_a2_fuzzys3.py"
+}

@@ -350,6 +350,33 @@
     "tables": 1,
     "h2_sections": 13
   },
+  "en/quantum-gravity/ostqd-bfss-diamond-gluing/general.html": {
+    "source_text_characters_including_tex": 7798,
+    "source_words_including_tex": 1252,
+    "math_expressions": 0,
+    "display_equations": 0,
+    "figures": 7,
+    "tables": 1,
+    "h2_sections": 13
+  },
+  "en/quantum-gravity/ostqd-bfss-diamond-gluing/student.html": {
+    "source_text_characters_including_tex": 8171,
+    "source_words_including_tex": 1205,
+    "math_expressions": 45,
+    "display_equations": 2,
+    "figures": 7,
+    "tables": 1,
+    "h2_sections": 13
+  },
+  "en/quantum-gravity/ostqd-bfss-diamond-gluing/expert.html": {
+    "source_text_characters_including_tex": 10106,
+    "source_words_including_tex": 1379,
+    "math_expressions": 42,
+    "display_equations": 2,
+    "figures": 7,
+    "tables": 1,
+    "h2_sections": 13
+  },
   "en/openrsi-physics/pc268/general.html": {
     "source_text_characters_including_tex": 11753,
     "source_words_including_tex": 1841,
