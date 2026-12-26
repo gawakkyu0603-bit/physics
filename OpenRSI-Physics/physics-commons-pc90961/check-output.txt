@@ -1,0 +1,26 @@
+simple pole: parity-step multiplier and intervening determinants OK
+signed-degree variation: 8866 triples OK
+Cartesian axial and translational controls OK at (1, 2, 2)
+uniform plus transverse dipole nonzero Y and XD: -404861160128/16677181699666569 -214887110942720/109418989131512359209
+simple pole plus quadrupole nonzero Y and XD: -5182509891584/387420489 174873012207616/3486784401
+higher pole nonzero Y and XD: 1631580160/717897987691852588770249 146855444480/127173474825648610542883299603
+uniform limit: cubic coefficient of Y = -9920/387420489
+simple pole: cubic coefficient of Y = -450560/387420489
+planar plus monopole: linear coefficient of XD = -92274688/243
+Main-text checks passed.
+leading M2 6*r*(r - 1)*(r - 2*t)*(t - 1)*(r - 2*t + 1)/((2*t - 3)*(2*t - 1)**2)
+t=2, symbolic T and U
+n 2 D 32 G 2*T/15 + 7*x**2/3 - 4*y/3 L 0
+n 3 D 560*x G 7*T*x/6 + 4*U/3 + 77*x**3/12 - 7*x*y L 0
+n 4 D 208*T + 5096*x**2 - 1568*y G 13*T**2/378 + 233*T*x**2/42 - 26*T*y/21 + 224*U*x/33 + 455*x**4/24 - 91*x**2*y/3 + 14*y**2/3 L -104*T*x**2/7
+3 model OK
+n 2 D 28 G 77*x**2/30 - 7*y/30 + 1/45 L 0
+n 3 D 2624*x/5 G 697*x**3/90 - 41*x*y/30 + 41*x/195 L 0
+n 4 D 129514*x**2/25 - 18502*y/75 + 21832/975 G 135401*x**4/5400 - 5887*x**2*y/900 + 65309*x**2/96525 + 841*y**2/5400 - 2729*y/96525 + 2729/3764475 L -64288*x**2/1287
+4 model OK
+n 2 D 60 G 75*x**2/28 + 45*x/182 - 5*y/28 + 5/28 L 0
+n 3 D 8118*x/7 + 12678/91 G 943*x**3/112 + 85263*x**2/16016 - 123*x*y/112 + 4410*x/2431 - 2113*y/16016 + 18065/104104 L 150255*x**2/572
+6 model OK
+n 2 D 160 G 92*x**2/33 + 640*x/627 - 4*y/33 + 320/429 L 0
+n 3 D 35020*x/11 + 311560/209 G 3605*x**3/396 + 351955*x**2/10659 - 103*x*y/132 + 92308*x/10659 - 7789*y/21318 + 1155424/607563 L 1409100*x**2/323
+All flux checks passed.
