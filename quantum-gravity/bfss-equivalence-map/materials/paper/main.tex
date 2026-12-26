@@ -378,6 +378,22 @@ Thm.~\ref{thm:valley-bic} \& Obs.~\ref{obs:valley-bic-tracking} (2D Valley, App.
 Unless noted otherwise in Table~\ref{tab:symbol-disambig}, $\omega_n:=2\pi n T$ ($n\in\bbZ$, bosonic) and $\nu_n:=(2n+1)\pi T$ (fermionic) denote Matsubara frequencies at $T=\beta^{-1}$; $x_2:=\frac{1}{9d}\langle T_2\rangle$ denotes the per-degree-of-freedom mean-square coordinate; $Q_{23}^\perp(\tau_m):=\Tr(Y_2^\perp(\tau_m)Y_3^\perp(\tau_m))/(\sqrt{d_\perp}\,\bbE_{\mathrm{free}}[|W_{ij}|^2])$ denotes the variance-normalized transverse $\fg_1$ quadrupole (with exact free fourth cumulant $6/d_\perp$); and $\Delta_\omega$, $J_\omega$, $\sigma_s^\omega(a)=\Delta_\omega^{is}a\Delta_\omega^{-is}$, and $(D\psi:D\varphi)_s$ denote Tomita--Takesaki modular operators, conjugations, modular automorphisms, and Connes Radon--Nikodym cocycles.
 
 %==============================================================================
+\subsection*{Reading the equivalence map by hypothesis}
+We use I for the bare theory or exact matrix identities, II for a regulator or compression, III for a diagnostic model and IV for an abstract implication. A label I does not discharge a separate state, domain or equation-of-state hypothesis. In particular the clock in Remark 1 is supplied as input. Deriving the unrestricted local factors and this clock from the bare action remains open.
+
+\begin{itemize}
+\item Section 2, Theorems 1--4. Inner transition maps and finite recovery yield telescoping and an existential decoder (IV, C.5). The singlet example is compressed (II). The strong cocycle needs the domains, integrability and transitions of C.6. Local generator estimates in C.1 (I) use grading and spectral separation. They leave global unbounded evolution open. The turning point at $p=4$ uses a planar equation of state at fixed gauge coupling.
+\item Section 3, Theorems 5--7. Separate the zero-energy and trapped estimates below. The static scalar relaxation is II. The $3K_3$ reduction uses the affine-plane partition and convergence for $N\ge4$. The moment bounds in C.7 require their specified kernel and moment data.
+\item Section 4, Theorems 8--10. The abstract inclusion test needs spectral input. The graph-norm estimates use Graf geometry and the bosonic potential. The Yukawa identities of C.8 use Clifford and representation algebra. The $W(D_m)$ equalities here cover $N=3,4,5$ with $N=2$ separate.
+\item Section 5, Theorems 11--12. The Clifford identities are exact. The sign witness and worst-case positivity radius use a fixed frequency cutoff. Section 6, Theorems 13--16, separates squeezing and dissolution from conditional transport. Rotating balance uses $[H,J]=0$, stability and spectral positivity. Finite tests (III) cannot establish those inputs for the bare system. The growth threshold of C.10 concerns a single invariant mode.
+\end{itemize}
+
+\paragraph{Two inequivalent bounds in Theorem 5(b).}
+For a normalizable bare zero-energy state with the stated finite moments, $K+tY+t^2V\ge0$ for all real $t$ gives $Y^2\le4KV$. Equality of the energy to zero forces $K=V=-Y/2$. With $d=N^2-1$, $x_2=\langle T_2\rangle/(9d)$ and $p=2K/9$, the two bounds in the maximum are $1/(4p)+3p^2/(80\lambda)$ and $9p^2/(32\lambda)$. They cross at $p^3=40\lambda/39$. The first decreases up to this crossing and the second increases, giving the radius floor $(2025/86528)^{1/3}\lambda^{-1/3}$. This neither constructs a state nor proves saturation. The distinct trapped estimate for $K/E_\Omega$ uses $\Omega_{\rm reg}>0$, the virial relation and the sign of $Y$.
+
+\paragraph{What can be reproduced.}
+With six axes, zero holonomy, $\pi T=g=1$ and cutoff one, (52) gives $(-3)^8(-7)^6(-15)=-11578426335$ at $t=1$. This establishes a finite sign change. A continuum witness needs control along the cutoff sequence and a strictly negative limit. Tables 17--19 give the declaration index. Entries 180, 184 and 288 check scalar or polynomial implications. The operator estimates and reduction to that polynomial in C.9 are separate analytic steps, as are the domain arguments. The 144 Python checks form a separate numerical record.
+
 \section{Master Equivalence Map, Modular-Time Formulation, Bare Local Lumer--Phillips Bounds, and Isolated Evaporation}
 \label{sec:equiv-map}
 %==============================================================================

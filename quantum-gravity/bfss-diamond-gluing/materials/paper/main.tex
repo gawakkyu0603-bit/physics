@@ -265,6 +265,41 @@ Sec. & Core Subject & Main Statements & Lean~4 Module (Decls) & Python / Tiers \
 
 \FloatBarrier
 %==============================================================================
+\subsection*{Dependency and proof guide}
+Here T and P denote theorems and propositions. Tier 1A uses the displayed mathematical hypotheses. The five Tier 1B steps in Section 1.5 add specific models. T14 needs two algebraic inputs (Tier 2). Constructing physical singlet overlaps remains Tier 3 and the physical alternatives in P-4 are Tier 4.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.19\linewidth}p{.74\linewidth}@{}}
+\hline
+Location & Parameters and status\\ \hline
+T4(b), T5, P1 & T4(b) fixes $\Omega_{\rm reg}>0$. Conjecture 1 takes large $N$ first. T5(a) and P1 admit $\Omega\ge0$ under the stated state and relaxation hypotheses. T5(b) uses the bare ungauged thermal comparison (1B).\\
+T6 & The quartic wall uses $\kappa>0,R_N>0$. The classical inside-ball conclusion uses $R_N=o(N)$. The partition estimate assumes $c_{\rm val}>0$ with $\beta c_{\rm val}$ fixed. Derivation of this margin in bare 16F remains open.\\
+P3(a), T12(b) & The full-line proxy uses $r_0=\widetilde r_0\sqrt N$ and fixed width $a$. In the canonical asymptotics (1B), $a$ is the limit of $\bar\omega/\epsilon_{*,N}$.\\
+P5(a)(ii), P6, T11(c) & The remaining 1B inputs are static-mode Gaussian scaling, a Born--Oppenheimer tubular measure and an ungauged bosonic Hartree trial ensemble respectively.\\ \hline
+\end{tabular}
+\end{center}
+
+\paragraph{What would control (1)?}
+The fuzzy-sphere sweep fits a squared normalized tracial commutator norm. Even commuting windows can lose weight. Identity frame changes with $W_j=I/2$ give $\Delta_{\rm spat}=1/64$ at perfect recovery. The separate truncated two-matrix $SU(2)$ protocol gives $0.02166612+0.02470813=0.04637425$. The half-diamond equality concerns the second summand for a maximally mixed qubit and same-input unrotated Petz recovery. For an isometric encoding, bounds $\Delta_{\rm spat}\le C_1/N^2$ and $I(R:A)\le C_2/N^2$ for that same encoding would give $\Delta_{\rm obs}\le(C_1+C_2)/N^2$ by C.9. This requires a nine-matrix 16F singlet construction with a nontrivial cycle and an internal split, and uniform estimates at fixed $K$ and code dimension. Neither premise is established by a finite sweep.
+
+\paragraph{Where to check the arguments.}
+L refers to selected entries in the formal declaration map, V to the numbered verification scripts. Analytic proofs extend beyond these checks. For example L15 uses scalar inequalities after the operator reduction in C.3.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\hline
+Claim & Proof & L & V\\ \hline
+Scattering, T1 & 2.1 & 12,14 & 01\\
+Gluing, T2--3 & C.3, C.9 & 15--16,140 & 02,11\\
+KMS and walls, T4--6 & C.4, C.10 & 19--22,28--29,33 & 03,04,11\\
+Yukawa, T7 & C.6 & 37--39,46--49 & 05\\
+Pieri and growth, T8, P3 & C.7, C.11 & 45,51,54 & 06\\
+Pfaffian, T9, P4--5 & C.8, C.13 & 58,62,67--69,75 & 07,08\\
+Collar and rotation, T10--11, P6 & C.5, C.12, C.1 & 79,81--85,90--91 & 09\\
+BKM, T12 & C.13 & 32,88 & 11\\
+Constraints and graph, T13--15 & C.2, 7.4 & 93,95,98,142 & 10\\ \hline
+\end{tabular}
+\end{center}
+
 \section{Timeless Scattering Toolkit, Finite-Dimensional \texorpdfstring{$K\ge 3$}{K>=3} Multi-Overlap Proxy Gluing, and Conditional Continuum Bridge}
 \label{sec:diamond-gluing}
 %==============================================================================

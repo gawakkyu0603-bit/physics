@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 64 pages and SHA-256 `cc770e805c8cb83eab39eab590e54253c4924ebbbd6fbd07ff54c54a90512ef7`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Reproducible Verification Record
 
 **Monograph**: *Rigorous Estimates, Operator-Algebraic Obstructions, and Numerical Diagnostics Motivated by Black-Hole Evaporation in Sixteen-Supercharge $SU(N)$ BFSS Matrix Quantum Mechanics*  

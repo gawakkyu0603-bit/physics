@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 111 pages and SHA-256 `31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Reproducibility, Formal Verification, and Cryptographic Audit Ledger
 
 This document records the complete deterministic verification, machine-checked Lean 4.36.0 auxiliary library build, four-pass publication PDF build, and cryptographic SHA-256 audit ledger for:

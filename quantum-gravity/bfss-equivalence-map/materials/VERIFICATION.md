@@ -1,3 +1,5 @@
+> **Manuscript build.** The accompanying [PDF](paper/main.pdf) has 136 pages and SHA-256 `d019014e3b3e149e9a19d4879f374c8e5cccb6db3a319d373a50832241cd2e8f`. Its bibliography and internal cross-references were checked after typesetting. The verification record below accompanies the earlier source build. Its pagination, build digests and run counts apply to that build. Use [SHA256SUMS](SHA256SUMS) for the present files.
+
 # Reproducibility, Formal Verification, and Cryptographic Audit Ledger
 
 This document records the complete deterministic verification, machine-checked auxiliary-lemma build, publication-build, and cryptographic audit ledger for:
