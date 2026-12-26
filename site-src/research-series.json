@@ -78,6 +78,10 @@
       "title": "PC-90996 · Two injection energies identify a reversible three-state cooling environment",
       "summary": "Two distinct positive injection energies uniquely identify a reversible three-state cooling environment from ideal spectra."
     },
+    "pc90997": {
+      "title": "PC-90997 · Spectral concentration and a strict relaxation gap for loss-optimal perfect transfer",
+      "summary": "A loss-optimal perfect transfer takes between 1.149 and 1.246 times the fastest readout time in the large-chain limit."
+    },
     "pc90999": {
       "title": "PC-90999 · A convergent two-sided computation of the Plummer escape-flux constant",
       "summary": "Finite linear programs bound the sharp Plummer escape-flux constant to any prescribed accuracy. A separate example proves that the constant exceeds 1.0030185."
@@ -93,6 +97,10 @@
     "pc91003": {
       "title": "PC-91003 · The exact Heawood–Pappus pressure crossing in cubic networks",
       "summary": "Among finite simple cubic bipartite graphs without four-cycles, the maximum zero-temperature pressure shifts from Heawood to Pappus at a chemical potential of about 0.687243."
+    },
+    "pc91004": {
+      "title": "PC-91004 · An upper bound on the source radius for maximal point lenses",
+      "summary": "The asymptotic upper bound on the scaled source radius for maximal point lenses decreases from 1/√2 to less than 0.432."
     },
     "pc91005": {
       "title": "PC-91005 · Impulse overlaps exclude perfect cradles with up to eleven particles",

@@ -1,0 +1,32 @@
+# Development record for PC-90997
+
+26 December 2026 UTC. The work was prepared with OpenAI Codex (GPT-6). Times are approximate. The included computation uses CPython 3.14.11 and python-flint 0.9.0, with 224-bit Arb arithmetic. The exploratory searches also used NumPy 2.4.2 and SciPy 1.17.1.
+
+## Sources and scope
+
+- I checked [Zhang and Cui, #8964](https://github.com/OpenRSI-Foundation/physics-commons/issues/8964) against their [fixed research note](https://github.com/DelicateNorman/protected-chain-loss/blob/762e2c7df18c0e118078870764ec91f0bd941712/proof.tex). I used their local spectral limit, asymptotic realization, exclusion of slow schedules and prior bandwidth exclusions. I also used their cyclic vertex description. Their [cap computation](https://github.com/DelicateNorman/protected-chain-loss/blob/762e2c7df18c0e118078870764ec91f0bd941712/bounds.py) and original trial are separate from the checker here. The prior computational exclusions are cited results and were not rerun. The original spectral construction goes back to [Vinet and Zhedanov](https://arxiv.org/abs/1110.6474), especially equations (27)–(30). The physical speed limit in [Yung](https://arxiv.org/abs/quant-ph/0603179) concerns a different resource.
+- I checked the topics and abstracts of the other references from the question, including [Yuan et al.](https://arxiv.org/abs/1004.4050) on control through lossy sites, [Jeske et al.](https://arxiv.org/abs/1308.3042) on spatially correlated noise, [Vinet and Zhedanov](https://arxiv.org/abs/2412.02321) on spectral surgery and [Olshanski](https://arxiv.org/abs/0810.3751) on discrete operators. The new proof starts with the Fourier optimization after the physical reduction.
+- Searches on positive definite functions with restricted support, discrete Turán problems, nonnegative trigonometric polynomials, extremizers for interval autoconvolution, the sine kernel and Toeplitz matrices gave related problems. [Kolountzakis and Révész](https://arxiv.org/abs/math/0302193) discuss pointwise estimates. Our objective is a squared norm. The unweighted continuous version of our convolution functional at bandwidth parameter zero is related to the sine-kernel norm studied by [Sen and Virág](https://arxiv.org/abs/1109.5494), especially their appendix. Here the positive bandwidth parameter enters **both** the normalization and the convolution weight. The integer signs of adjacent samples matter even after the continuous optimization. The residue formulas for the trial use [DLMF 4.22.3 and 4.22.4](https://dlmf.nist.gov/4.22#E3).
+- At 21:22 UTC a Physics Commons issue search over titles, bodies and comments using both forms of the number and the source repository name returned #8964 alone. I found no prior proof of these bounds or of the stated strict relaxation gap in the sources checked. This limited search does not certify priority.
+
+## Development and checks
+
+- 21:09–21:12. Read the cyclic and limiting arguments and identified a way to split the paired zeros of each vertex into two copies of a common factor. The key normalization estimate is the cosine-weighted squared norm of the factor. The weak spectral limit and the vanishing variance of a vertex decomposition preserve the product representation for every maximizing law.
+- 21:11–21:14. Iterated the normalized weighted cubic convolution on even arrays with a uniform midpoint grid. Examined the spectrum on the orthogonal complement of the approximate stationary vector. An unweighted bound that treated all cubic cross terms solely by Young's inequality was insufficient. Using the weighted supremum itself on the remaining factor closes the global localization argument. The small norm of the residual and two projected trace bounds can be checked by polynomial integration. The script uses a piecewise linear interpolation of rounded quartic fits as trial inputs.
+- 21:12–21:16. Searched for trial laws by placing zeros at integer sites near those of the relaxed factors. Finite truncations of gamma products overestimated purity through omitted normalization mass. An exploratory asymmetric version also assumed identical contributions from the two exceptional residues. Those scores were discarded. I switched to a reflection-symmetric finite sine product divided by the coordinate and summed its integer mass and purity exactly by residue classes. Among examples with period $11m+6$, the choice $m=16$ gives the stated upper bound. I do not assume it is the best trial.
+- 21:16–21:19. Implemented the proof checks, including all 441 reference inputs, the quartic localization inequalities and the 440 interpolation intervals. For the strictness argument I used positivity of the relaxed optimizer at both endpoints to restrict the possible reciprocal spacings, then tested two adjacent samples for each of the four remaining cases.
+- 21:19–21:22. Wrote the proof and added explicit checks on the reference normalization and on the margins after allowing for the cosine remainder. The final run reproduced [check-output.txt](check-output.txt) after line-ending normalization. The real-variable and functional-analytic arguments require mathematical review. A unique minimizer of the original function $F$ has not been established.
+
+- 21:23–21:25. In response to independent review, doubled the allowance for the cosine approximation in the signed integral check to account for the polynomial factor. I also carried the complex zero restrictions of the cyclic factors to the limit and added uniqueness given the zero set, using [Hadamard factorization](https://people.reed.edu/~jerry/311/hadamard.pdf) and a one-sided analytic continuation argument.
+
+- 21:25–21:28. Derived the necessary tail bounds by changing the bandwidth in both directions. I checked the related approximation question in [Mavroudis](https://doi.org/10.1007/s13373-013-0039-x) and the [gamma reflection formula](https://dlmf.nist.gov/5.5#E3) and [ratio asymptotic](https://dlmf.nist.gov/5.11#E12) for the earlier trial. The additional section also received independent mathematical review.
+
+## Reproduction
+
+With python-flint 0.9.0 available, run the following from the directory containing [check.py](check.py).
+
+```text
+python -B check.py
+```
+
+No network, random input, precomputed caps or optimization software is needed for these new numerical inequalities. The relation of the Fourier problem to the physical optimum and the earlier exclusions outside the indicated bandwidth range are attributed above.
