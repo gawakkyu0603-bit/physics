@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check current public presentation and approved single-paper inventories."""
 import hashlib
+import posixpath
 import json
 from pathlib import Path
 import re
@@ -30,6 +31,12 @@ for rel in sorted(generated_page_paths(catalog)):
         members=[p for p in papers if p.get("series")==paper["series"]]
         if len(members)>1:
             assert [x.get_text(" ",strip=True) for x in soup.select(".series-list li")]==[f"Paper {p['series_order']} — {p['title']}" for p in members], rel
+            links=soup.select(".series-list li > a[href]")
+            lang=rel.split("/",1)[0]
+            targets=[paper_page_path(p,lang,"index") for p in members]
+            assert [posixpath.normpath(posixpath.join(posixpath.dirname(rel),a["href"])) for a in links]==targets, rel
+            current=paper_page_path(paper,lang,"index")
+            assert [(t,a["aria-current"]) for t,a in zip(targets,links) if a.has_attr("aria-current")]==[(current,"page" if rel==current else "true")], rel
 for manifest in sorted((ROOT/"site-src/imports").glob("*.json")):
     spec=json.loads(manifest.read_text())
     if "archive" not in spec:
