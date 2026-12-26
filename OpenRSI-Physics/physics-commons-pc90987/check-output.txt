@@ -1,0 +1,4 @@
+quotient: 32 centers, 128 single and 32 double contacts, 8 leaves
+two disjoint 12-cycles, displacements +(10,-4,10) and -(10,-4,10)
+L=40: occupied=38380, deficit=20, components=100, peeled=38380, remainder=0
+L=80: occupied=307120, deficit=80, components=400, peeled=307120, remainder=0

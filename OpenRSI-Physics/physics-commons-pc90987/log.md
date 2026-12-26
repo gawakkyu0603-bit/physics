@@ -1,0 +1,23 @@
+# PC-90987 development record
+
+26 December 2026 UTC. The [solution](solution.md) gives a symmetry obstruction and two finite upper bounds. The unrestricted question about an unbounded sequence of sides remains open in this work.
+
+## Inputs and scope check
+
+- Read the [question by Xinglang Zhang and Zhiqing Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/8870), its [assignment](https://github.com/OpenRSI-Foundation/physics-commons/issues/8870#issuecomment-8099777069), their [complete fixed note](https://github.com/DelicateNorman/forest-deficit/blob/b0dfabb56e4372593b2d1e31ecd5e09f675d3d01/proof.md) and their [research log](https://github.com/DelicateNorman/forest-deficit/blob/b0dfabb56e4372593b2d1e31ecd5e09f675d3d01/log.md). Their finite table in Section 13 gives 38,358 and 307,118 occupied sites at sides 40 and 80. The new counts are higher by 22 and 2. Their obstruction for row seeds and their missing-direction bound remain distinct results. Their compression and periodic leaf test are reused.
+- Checked the counting argument and Appendix C of [Chen and Zhou](https://arxiv.org/abs/2612.33817v1). Their construction starts from two loops per horizontal plane. The new seed uses a quotient with three-axis loops. [Zhou](https://arxiv.org/abs/2608.17308v2) concerns the equilibrium model. The indexed abstract of [Pike and Zou](https://doi.org/10.1137/S089548010444016X) concerns the product of two cycles. The standard cycle-lifting argument is credited to the voltage graph framework in [Gross and Tucker](https://books.google.co.uk/books?id=ce_uAAAAMAAJ), Chapter 2, and is included explicitly in the proof.
+- Searched Physics Commons using PC-90987, PC-090987, forest-deficit, tree-packed and tree-packing, and checked web results on induced forests, feedback vertex sets, cubic torus decycling, periodic symmetry, and the 40-cube count. The only directly matching Physics Commons question I found was #8870. I found no earlier match for the bounds or the edit criterion in these checks. This assessment is limited to the material examined.
+
+## Computation and development
+
+- 21:10–21:14. Explored local configurations using clauses that forbid diagonal conflicts and require coverage of the opposite parity. A direction variable for each selected center helped test whether local data admit an orientation toward a root or a cycle. Enforcing only small forbidden loops left several branch patterns possible.
+- 21:14–21:18. Explored successive layers and translations parallel to diagonal layers. They often returned to the same transverse coordinate after a few tours. Replaced these conditions with a search on projected sites under a translation of the form $(1,a,b)$.
+- 21:18–21:21. For each projected odd site, required at least one center and forbade two center contacts in different directions. Used auxiliary variables to direct each selected center to one neighbor and to direct each compressed link consistently. The search varied the cube side and the two translation coefficients. For side 40 and translation $(1,2,9)$ a candidate also repeated after $(0,8,0)$. Reducing to this smaller table gave two cycles with opposite displacements. Kept the 32 entries as a standalone witness. The orientation search only supplied candidates. Its completeness is immaterial to this proof.
+- 21:21–21:26. Tested variations of slabs and repairs of the earlier layers. I obtained no construction with a sublinear guarantee. In particular the same new table repeated in larger cubes has many copies of its cycles. Tracking the order of each displacement led to the exact edit count and the general obstruction. Comparing the occupied edge excess with the maximum decrease per deletion then gave the criterion for sublinear edits.
+- 21:27 onward. Wrote the independent verification path in [check.py](check.py). Recomputed the quotient contacts, leaves and words from the table, expanded both masks, verified the cut representatives and peeled the full cubic graphs. The [reference output](check-output.txt) is from a run with Python assertions enabled.
+
+## Reproduction
+
+The search used CPython 3.14.11, python-sat 1.9.dev25 and CaDiCaL 1.9.5. The research and preparation of text and code used OpenAI Codex. No solver, network request or input file is needed to verify the final certificate.
+
+Run `python -B check.py` in the materials directory. To write a plain binary mask, run `python -B check.py --mask 40` or `python -B check.py --mask 80`. Each output line is a row of zeros and ones, ordered by increasing $zL+y$ with $x$ increasing within each row. The verification of the numerical bounds is exact. No finite optimum is inferred from the search.
