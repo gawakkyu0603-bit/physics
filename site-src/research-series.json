@@ -30,6 +30,10 @@
       "title": "PC-90967 · No return of pair entanglement in ideal Dicke superradiance",
       "summary": "For every finite ensemble in the ideal model, an entangled pair stays entangled at every later finite time. The proof establishes the missing time ordering above 32 emitters."
     },
+    "pc90968": {
+      "title": "PC-90968 · A surface replacement in a spherical FCC packing",
+      "summary": "Replacing single surface grains by pairs gives a connected packing with mean shadow radius at least a billionth of a grain radius below the spherical FCC benchmark for every sufficiently large particle count."
+    },
     "pc90969": {
       "title": "PC-90969 · A finite-side obstruction for concave collapse mechanisms on a clamped rhombus",
       "summary": "Every fixed bound on the number of sides of a moving polygon leaves a positive gap above the best single-cap collapse load, even with unlimited interior folds."

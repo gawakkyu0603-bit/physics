@@ -1,0 +1,8 @@
+Cap margins, lower-layer clearance, upper-layer exclusion: PASS
+Retained contact neighborhood: 6-cycle + 3 lower sites, connected
+Offset sign -1, exact ring contacts in integer coordinates: [(-1, 0, 1), (0, -1, 1)]
+Offset sign +1, exact ring contacts in integer coordinates: [(0, 1, -1), (1, 0, -1)]
+All 54 nonzero FCC vectors through distance 4 classified by height
+Inner paths: 176 possible nonzero differences through length 6 checked
+Expected normalized coefficient >= 1/288000000, required <= 3/1000000000
+PASS. The tiling average and spanning-tree argument are analytical.
