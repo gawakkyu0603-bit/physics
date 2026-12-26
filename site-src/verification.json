@@ -9,20 +9,20 @@
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
     },
     "document_sha256": {
-      "downloads/ostqd.pdf": "ea2ae113cba54738bb251abb4ef6cc3f775b0aa5be88b0202a8db3a77ab3ba9a",
-      "downloads/ostqd-sk-jt.pdf": "b12b94e4893223ff96a0419c1001a112d6917088cae9cbdadf1003dbf9ef752b",
-      "downloads/ostqd-layer2-type2.pdf": "642b0d238872082cd4b47aae45cc1f86b83dfe5171a5b721ddde61063d3d7305",
-      "downloads/ostqd-matrix-gauss.pdf": "496160284061556837862b28db02773ab58ebc755bd58dd432ef438a932268f5",
-      "downloads/ostqd-matrix-qrf-rs.pdf": "5ca3290e4bfe07470b19e7af35cc35620d5c507505cc9bbb5921d9a76e414ed9",
-      "downloads/ostqd-susy-matrix-rcpl.pdf": "fe90812a08025020efed4ff9a799fcbe9806c9d4fd6c65ad57b317173240c13e",
-      "downloads/ostqd-typeiii-comb-sym-bath.pdf": "a1db25fc73dc19e0fbb6b90a14daa789c7ff9fd1b6318e4dbbad497476201405",
-      "downloads/ostqd-bfss-holonomy-qrf-selection.pdf": "33bc1f81aef7468845153cfa75ddcaf185a5bebf21cd10f6976e2fab4f3c77b3",
-      "downloads/ostqd-background-independent-ikkt.pdf": "6cde76b0f691bf3b9b202102a87eaefb2c9f519a034760540ed7871db786c1de",
-      "downloads/ostqd-matrix-kms-hsmi.pdf": "41d98a8cadc7e13d01128099e7b25e8289bfedf0ec5d65bc066dbaa158c900c2",
-      "downloads/ostqd-bfss-kms-hsmi-foundation.pdf": "c81f6abfde67cfaa3ff1f26a5edc9fa65e87298543720f85a0529ca3a9cc7db2",
-      "downloads/ostqd-bfss-evaporation.pdf": "1e109b38e0e445a9b0b03688c625f919f9f10c4caf5757f2ffdcb801dcdaa922",
-      "downloads/ostqd-bfss-equivalence-map.pdf": "80ca56ead234bdb934ed59864d1633640bd7a531d5985ad603981202e972589a",
-      "downloads/ostqd-bfss-diamond-gluing.pdf": "3aab5148d773e4345cf8fb3a045b3016393b573b086d213938b8fbfcbef8d481",
+      "downloads/ostqd.pdf": "cef12223a68ebba149ef1f4ee8539307b0bb0385df6ddc9b0accc570f13f574e",
+      "downloads/ostqd-sk-jt.pdf": "e75a3cf03dd8934a205ded59880569cddc1086cdfdb496ac6fdd7b2976203e17",
+      "downloads/ostqd-layer2-type2.pdf": "ef3b2ff7ace4a0f83f3bd7f91a055fe6517cadead2da2208f9319d42f291573e",
+      "downloads/ostqd-matrix-gauss.pdf": "5f9ed3e80b82975208e19a5adca0f0af5fed055310b74b5a2e734920dad704dc",
+      "downloads/ostqd-matrix-qrf-rs.pdf": "5f81859fbb87edd489d3c652d7ff000c992c7a0dd2ddf0b1311642e00eaea441",
+      "downloads/ostqd-susy-matrix-rcpl.pdf": "7a5161935911b05f43bbed70daeae1499e210addb96457bbc085c3fda6d88439",
+      "downloads/ostqd-typeiii-comb-sym-bath.pdf": "5e8593b255ea7f5c2957534639d110b63386f7f8d26d36486e9eabea17df3d3c",
+      "downloads/ostqd-bfss-holonomy-qrf-selection.pdf": "48191be82079c3c9aa579154f2e7c91966195c62b360a8c6a59fe9185d3f701a",
+      "downloads/ostqd-background-independent-ikkt.pdf": "e07241ce6395a3a0234cac8f7301b70435dc07246bc7517c91c8dbda75017a46",
+      "downloads/ostqd-matrix-kms-hsmi.pdf": "4d6b4d9f345782af3df4a18b9f9f4a109c521dc31dba1024644db74dc9a7ee69",
+      "downloads/ostqd-bfss-kms-hsmi-foundation.pdf": "116aa4bb044981d06032eb3d99e1e497de664c1c3fce4c6e84b64032dfb9c11c",
+      "downloads/ostqd-bfss-evaporation.pdf": "cc770e805c8cb83eab39eab590e54253c4924ebbbd6fbd07ff54c54a90512ef7",
+      "downloads/ostqd-bfss-equivalence-map.pdf": "d019014e3b3e149e9a19d4879f374c8e5cccb6db3a319d373a50832241cd2e8f",
+      "downloads/ostqd-bfss-diamond-gluing.pdf": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
@@ -103,7 +103,7 @@
       "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82",
       "downloads/problem-99-ppt-sharing-horodecki.pdf": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439",
       "downloads/problem-99-ppt-sharing-horodecki.zip": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0",
-      "downloads/dctc-schur-weyl.pdf": "2b71fd8775de8784c01de72834e9cf98deb1ba3c5d37a6b59e91c863be9feb0e"
+      "downloads/dctc-schur-weyl.pdf": "57375801ce781f30580e6682a1597c55d6564a9c1a1a20c4c597c98186c1af71"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
