@@ -1,0 +1,12 @@
+{
+  "problem": "PC-91125",
+  "date": "2026-12-27",
+  "format": "Markdown",
+  "record": "derivation.md",
+  "complete": false,
+  "tools": [
+    "Codex GPT-6",
+    "Python"
+  ],
+  "scope": "Selected research milestones, methods, commands and results. No conversation, session export, environment details or raw tool history."
+}

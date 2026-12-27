@@ -1,0 +1,8 @@
+Stretch, Gaussian volume and mesh error coefficients agree.
+n=10 r=0.73 s=0.29  formula=-0.005852  quadrature=-0.005849
+n=10 r=0.37 s=0.81  formula=0.006137  quadrature=0.006132
+n=10 r=0.72 s=0.45  formula=0.005360  quadrature=0.005360
+n=14 r=0.73 s=0.29  formula=-0.005855  quadrature=-0.005855
+n=14 r=0.37 s=0.81  formula=0.006150  quadrature=0.006148
+n=14 r=0.72 s=0.45  formula=0.005365  quadrature=0.005364
+Finite local tests only. No search over fault shapes or evaluation of the limiting penalty.
