@@ -1,0 +1,8 @@
+Python 3.12.3 NumPy 2.2.6 SciPy 1.17.1 SymPy 1.13.1
+symbolic compatibility, endpoint cancellation, Green identity OK
+cells=  64  max scaled error=2.210934e-03  final mass=2.887739452
+cells= 128  max scaled error=5.522981e-04  final mass=2.885909249
+cells= 256  max scaled error=1.380473e-04  final mass=2.885451628
+cells= 512  max scaled error=3.451013e-05  final mass=2.885337219
+cells=1024  max scaled error=8.627426e-06  final mass=2.885308616
+finite diagnostics passed

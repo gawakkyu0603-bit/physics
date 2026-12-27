@@ -149,6 +149,14 @@
     "pc91011": {
       "title": "PC-91011 · Sharp recovery of incompressible plane deformations by graphical mean curvature flow",
       "summary": "Every admissible planar deformation in the stated half-plane model admits smooth, exactly area-preserving approximations whose peak stretch converges to the original peak."
+    },
+    "pc91023": {
+      "title": "PC-91023 · A positive spectral deformation for monotone impedance tapers",
+      "summary": "A monotone impedance taper reaches the sharp asymptotic additive constant for integrated reflection at large contrast."
+    },
+    "pc91036": {
+      "title": "PC-91036 · Uniqueness of the optimal thin scattering screens by spectral interpolation",
+      "summary": "For every finite positive width and every allowed number of scattering layers from two upwards, the optimum is unique."
     }
   }
 }
