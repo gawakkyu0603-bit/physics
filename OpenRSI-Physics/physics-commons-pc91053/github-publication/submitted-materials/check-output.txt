@@ -1,0 +1,6 @@
+PASS 199 exact rational transport tests
+Diagnostics A1=-0.241441358 B1=0.916652630 R=0.387029447 C=2.130590333
+Midpoint n= 1024 M0=0.7457882989 correction=-0.0390781939
+Midpoint n= 4096 M0=0.7457879674 correction=-0.0390781765
+Midpoint n=16384 M0=0.7457879467 correction=-0.0390781754
+Midpoint n=65536 M0=0.7457879454 correction=-0.0390781754

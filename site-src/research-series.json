@@ -170,9 +170,21 @@
       "title": "PC-91038 · A threshold comparison for integrated noise in a binary Glauber ring",
       "summary": "Even spacing of the stronger bonds uniquely minimizes the integrated magnetization correlation time up to rotation when those bonds occupy at most half the ring."
     },
+    "pc91039": {
+      "title": "PC-91039 · Two outlier clusters in thin rotating vortex arrays",
+      "summary": "For sufficiently many vortices the number of thin rotating configurations is four when the cutoff is between 4/3 and 2, and nine between 2 and 8/3."
+    },
+    "pc91041": {
+      "title": "PC-91041 · A finite diagram for isolated active-nematic bands",
+      "summary": "The number of isolated shear bands is uniformly bounded. At all but finitely many activities the count is even, and the two weak branches connect."
+    },
     "pc91050": {
       "title": "PC-91050 · The logarithmic correction to the maximum number of four-particle impacts",
       "summary": "How many consecutive collisions can four particles sustain before one becomes too slow to detect? The maximum has a logarithmic correction to its leading growth."
+    },
+    "pc91053": {
+      "title": "PC-91053 · A negative second term for LTB reconstruction at the distance maximum",
+      "summary": "A small error in distance and redshift drift can hide a much larger error in radial expansion. The first correction reduces the leading estimate."
     },
     "pc91057": {
       "title": "PC-91057 · Eventual uniqueness of a saturated stellar core at fixed inertia",

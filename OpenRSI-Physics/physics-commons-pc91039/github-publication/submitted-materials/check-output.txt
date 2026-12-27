@@ -1,0 +1,4 @@
+Triangle residual zero, determinant -90
+Reflection counts checked at levels 1 through 40
+First five increments [1, 3, 4, 8, 10]
+With triangle, cumulative through M=3: [0, 1, 4, 9]
