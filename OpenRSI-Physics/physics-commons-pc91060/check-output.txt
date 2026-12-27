@@ -1,0 +1,5 @@
+Spectral moments passed for orders 2 through 80.
+Both Poisson tests passed for 1645 rational pairs.
+N=40: comparison ratio 4285545372929547/4290687500000000 < 1
+Consequently the excess is strictly greater than 229/50000
+Refined ratio between 0.9991 and 0.9992. Excess greater than 0.00474.
