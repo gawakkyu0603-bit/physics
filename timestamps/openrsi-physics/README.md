@@ -14,3 +14,5 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 [Archived public pages](wayback.md)
 
 [Release verification and reading notes](releases.md)
+
+[Software Heritage and distribution records](software-heritage.md)

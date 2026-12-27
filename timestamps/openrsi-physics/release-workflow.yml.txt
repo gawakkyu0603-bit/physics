@@ -1,0 +1,176 @@
+name: Verify and publish the three signed OpenRSI distributions
+on:
+  push:
+    branches: [pc-records-20261227]
+    paths: ['.github/workflows/pc-record.yml']
+permissions: {}
+jobs:
+  record:
+    if: github.repository == 'gawakkyu0603-bit/physics'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      id-token: write
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Install pinned Gitsign
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 2 -o "$RUNNER_TEMP/gitsign" https://github.com/sigstore/gitsign/releases/download/v0.18.0/gitsign_0.18.0_linux_amd64
+          echo "2bc625472a08fea3bb6a57982c7d8b4978d1032251d305ceef3bf2ded0ca4483  $RUNNER_TEMP/gitsign" | sha256sum -c -
+          chmod 755 "$RUNNER_TEMP/gitsign"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Set up the signing identity
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config gpg.format x509
+          git config gpg.x509.program gitsign
+      - name: Build, verify signatures, check every draft and validate attestations
+        shell: python
+        env:
+          GITSIGN_CONNECTOR_ID: github-actions
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          #!/usr/bin/env python3
+          """Sign and stage a release, or publish a previously checked draft on GitHub."""
+
+          import argparse
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import subprocess
+          import time
+          import zipfile
+
+
+          def require(test, detail):
+              if not test:
+                  raise RuntimeError(detail)
+
+
+          def cmd(*args, capture=False):
+              result = subprocess.run(list(map(str, args)), check=True, text=True,
+                                      stdout=subprocess.PIPE if capture else None)
+              return result.stdout.strip() if capture else ""
+
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          ref = 'd6fda3f4efed04270fa0974ada1f25bbc5638e65'
+          identity = f"https://github.com/{repo}/.github/workflows/pc-record.yml@refs/heads/pc-records-20261227"
+          out = Path(os.environ["RUNNER_TEMP"]) / "release-build"
+
+
+          def api(route):
+              return json.loads(cmd("gh", "api", f"repos/{repo}/{route}", capture=True))
+
+
+          def inventory():
+              result = cmd("gh", "api", "--paginate", f"repos/{repo}/releases?per_page=100",
+                           "--slurp", capture=True)
+              entries = [item for page in json.loads(result) for item in page]
+              require(len(entries) == len({r["tag_name"] for r in entries}), "Duplicate releases")
+              return {r["tag_name"]: r for r in entries}
+
+
+          def check_assets(tag, release):
+              info = api(f"releases/{release['id']}")
+              require(info["tag_name"] == tag, "Tag mismatch")
+              expected = {file.name: "sha256:" + hashlib.sha256(file.read_bytes()).hexdigest()
+                          for file in (out / tag).iterdir()}
+              actual = {a["name"]: a["digest"] for a in info["assets"] if a["state"] == "uploaded"}
+              require(len(info["assets"]) == len(expected) == 6 and expected == actual,
+                      f"Check the existing assets for {tag}. Nothing will be overwritten.")
+              return info
+
+
+          def verify_tag(tag):
+              require(cmd("git", "cat-file", "-t", "refs/tags/" + tag, capture=True) == "tag", tag)
+              require(cmd("git", "rev-parse", "refs/tags/" + tag + "^{}", capture=True) == ref, tag)
+              cmd("gitsign", "verify-tag", "--certificate-identity=" + identity,
+                  "--certificate-oidc-issuer=https://token.actions.githubusercontent.com", tag)
+
+
+          def stage(tag):
+              directory = out / tag
+              with zipfile.ZipFile(directory / (tag + ".zip")) as z:
+                  record = json.loads(z.read("PUBLICATION.json"))
+              links = record["public_pages"]
+              title = record["title"]
+              message = (
+                  f"{title}\n\n"
+                  f"[Reading guide]({links[0]['url']}) · [aiXiv]({links[1]['url']}) · "
+                  f"[Verification instructions](https://github.com/{repo}/blob/{ref}/timestamps/openrsi-physics/releases.md)\n\n"
+                  f"The attached PDF is the repository manuscript. Its SHA-256 digest is `{record['sha256']}`. "
+                  "The ZIP contains the paper, research materials, archive links and per-file checksums. "
+                  "The version in the tag applies to this distribution. aiXiv has its own edition numbers. "
+                  "The automatically generated source archives cover the full repository. "
+                  "The workflow signature identifies the release process. It is not an author signature."
+              )
+              cmd("gh", "release", "create", tag, "--draft", "--verify-tag", "--target", ref,
+                  "--title", tag + " · " + title[:100], "--notes", message, *sorted(directory.iterdir()))
+              return inventory()[tag]
+
+
+          def publish(tag, info):
+              if info["draft"]:
+                  cmd("gh", "release", "edit", tag, "--draft=false")
+              info = check_assets(tag, info)
+              require(not info["draft"] and info.get("immutable") is True, "Release immutability missing")
+              for n in range(5):
+                  try:
+                      cmd("gh", "release", "verify", tag)
+                      break
+                  except subprocess.CalledProcessError:
+                      if n == 4:
+                          raise
+                      time.sleep(12)
+              for file in sorted((out / tag).iterdir()):
+                  cmd("gh", "release", "verify-asset", tag, file)
+              print("VERIFIED", tag, info["html_url"], flush=True)
+
+
+
+          assert repo=='gawakkyu0603-bit/physics'
+          assert os.environ['GITHUB_REF']=='refs/heads/pc-records-20261227'
+          cmd('git','checkout','--detach',ref)
+          cmd('git','merge-base','--is-ancestor',ref,'origin/main')
+          assert cmd('git','rev-parse','HEAD',capture=True)==ref
+          assert api('commits/'+ref)['commit']['verification']['verified']
+          tags=['pc-90967-v1','pc-90983-v1','pc-90984-v1']
+          cmd('python3','timestamps/openrsi-physics/build.py',out)
+          assert {x.name for x in out.iterdir()}==set(tags)
+          current=inventory()
+          fresh=[]
+          for tag in tags:
+              remote='refs/tags/'+tag
+              if cmd('git','ls-remote','--refs','origin',remote,capture=True):
+                  cmd('git','fetch','--no-tags','origin',remote+':'+remote)
+                  verify_tag(tag)
+              else:
+                  assert tag not in current
+                  fresh.append(tag)
+              if tag in current:check_assets(tag,current[tag])
+          # No remote change before every candidate has been built and checked.
+          for tag in fresh:
+              digest = hashlib.sha256((out / tag / (tag + "-assets.sha256")).read_bytes()).hexdigest()
+              cmd("git", "tag", "-s", "-m", f"{tag}\n\nAsset manifest SHA-256 {digest}", tag, ref)
+              verify_tag(tag)
+          if fresh:
+              cmd("git", "push", "--atomic", "origin", *("refs/tags/" + t for t in fresh))
+
+          ready={}
+          for tag in tags:
+              ready[tag]=check_assets(tag,current.get(tag) or stage(tag))
+              print('CHECKED',tag,[(a['name'],a['digest']) for a in ready[tag]['assets']],flush=True)
+          for tag in tags:
+              verify_tag(tag)
+              publish(tag,ready[tag])
+              print('OBJECT',tag,cmd('git','rev-parse','refs/tags/'+tag,capture=True),flush=True)

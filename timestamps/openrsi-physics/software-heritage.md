@@ -1,0 +1,19 @@
+# Software Heritage and fixed publications
+
+On 27 December 2026 the [repository visit](https://archive.softwareheritage.org/api/1/origin/save/2815249/) completed with full status. The snapshot is [`swh:1:snp:8a93db5b5cad3179e2d892ad0cf60a04695766f6`](https://archive.softwareheritage.org/swh:1:snp:8a93db5b5cad3179e2d892ad0cf60a04695766f6/). All fifteen identifiers below returned a positive [archive check](https://github.com/gawakkyu0603-bit/physics/actions/runs/52085172678).
+
+| Contents | Revision |
+|---|---|
+| First aiXiv submission records | [`swh:1:rev:20d5a95b73a71500bc7a511733a38de0c6223ce5`](https://archive.softwareheritage.org/swh:1:rev:20d5a95b73a71500bc7a511733a38de0c6223ce5/) |
+| Revised papers | [`swh:1:rev:9f9621fda36043ed0e3fb3aff9658a189265a6c6`](https://archive.softwareheritage.org/swh:1:rev:9f9621fda36043ed0e3fb3aff9658a189265a6c6/) |
+| Signed distribution commit | [`swh:1:rev:d6fda3f4efed04270fa0974ada1f25bbc5638e65`](https://archive.softwareheritage.org/swh:1:rev:d6fda3f4efed04270fa0974ada1f25bbc5638e65/) |
+
+| GitHub release | Annotated tag | Paper directory | Revised PDF | Manifest directory |
+|---|---|---|---|---|
+| [pc-90967-v1](https://github.com/gawakkyu0603-bit/physics/releases/tag/pc-90967-v1) | [`swh:1:rel:4abbfb9e1ec8f2d384320fad1729e871b27b3828`](https://archive.softwareheritage.org/swh:1:rel:4abbfb9e1ec8f2d384320fad1729e871b27b3828/) | [`swh:1:dir:bd32ca16f82bc5e59e65c06ea4887b7c75925988`](https://archive.softwareheritage.org/swh:1:dir:bd32ca16f82bc5e59e65c06ea4887b7c75925988/) | [`swh:1:cnt:84585710adba5f84e5f0837831ccfbcce794244f`](https://archive.softwareheritage.org/swh:1:cnt:84585710adba5f84e5f0837831ccfbcce794244f/) | [`swh:1:dir:d123986c1c84c59a8393308517721ff52120e247`](https://archive.softwareheritage.org/swh:1:dir:d123986c1c84c59a8393308517721ff52120e247/) |
+| [pc-90983-v1](https://github.com/gawakkyu0603-bit/physics/releases/tag/pc-90983-v1) | [`swh:1:rel:51e2f0d5c1dfa226e220186d2f23c29c8e205392`](https://archive.softwareheritage.org/swh:1:rel:51e2f0d5c1dfa226e220186d2f23c29c8e205392/) | [`swh:1:dir:3b73068d38def6a906359823a5b1986bea1c7672`](https://archive.softwareheritage.org/swh:1:dir:3b73068d38def6a906359823a5b1986bea1c7672/) | [`swh:1:cnt:d407a8cd5272cba3d1ba9f7955a9fda293de3b6f`](https://archive.softwareheritage.org/swh:1:cnt:d407a8cd5272cba3d1ba9f7955a9fda293de3b6f/) | [`swh:1:dir:530615fe6fcd4a20bd142964e6dd2e2a861ab7da`](https://archive.softwareheritage.org/swh:1:dir:530615fe6fcd4a20bd142964e6dd2e2a861ab7da/) |
+| [pc-90984-v1](https://github.com/gawakkyu0603-bit/physics/releases/tag/pc-90984-v1) | [`swh:1:rel:cdeedb49961c12558e63ea368a6b057c2a8bb34e`](https://archive.softwareheritage.org/swh:1:rel:cdeedb49961c12558e63ea368a6b057c2a8bb34e/) | [`swh:1:dir:883c90562b7f55260c16ec249fe7a773a88f5090`](https://archive.softwareheritage.org/swh:1:dir:883c90562b7f55260c16ec249fe7a773a88f5090/) | [`swh:1:cnt:1f9f11eea3a55bb3f6dbddd71ed422a2bd546dbf`](https://archive.softwareheritage.org/swh:1:cnt:1f9f11eea3a55bb3f6dbddd71ed422a2bd546dbf/) | [`swh:1:dir:c7ca18752aba95ab9fae6847f5e98acff71cefbe`](https://archive.softwareheritage.org/swh:1:dir:c7ca18752aba95ab9fae6847f5e98acff71cefbe/) |
+
+The [publication run](https://github.com/gawakkyu0603-bit/physics/actions/runs/52085021463) verified the three Gitsign tags, each immutable release and all 18 assets. The [exact workflow](release-workflow.yml.txt) is preserved as inert text from commit `68eaa4a89cba666ed50c95e96c2302d391dac6f6` on the temporary publication branch. [Reproduction and verification](releases.md) · [Wayback Machine](wayback.md).
+
+The Software Heritage identifiers describe Git objects. The six GitHub assets per paper are verified through release attestations and manifests. The git tree includes the inputs for reconstructing them. GitHub Actions signatures identify the publisher workflow. The calendar receipts are separate from Bitcoin confirmation.
