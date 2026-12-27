@@ -202,6 +202,14 @@
       "title": "PC-91060 · A contrast-dependent obstruction to sharp neutral coatings",
       "summary": "A coating that cancels the first N multipoles must pay a strictly positive excess over the earlier integrated-cost bound for each N of at least two."
     },
+    "pc91061": {
+      "title": "PC-91061 · Universal contacts for dimension-optimal thermometers",
+      "summary": "All limiting designs of optimal quantum thermometers share a sequence of points where the heat capacity constraint is tight. The ratios of successive points approach one."
+    },
+    "pc91064": {
+      "title": "PC-91064 · One locally regular profile suffices for logarithmic plasma recovery",
+      "summary": "If one plasma profile is sufficiently smooth near the photon sphere, the sharp worst-case recovery error is of inverse logarithmic order."
+    },
     "pc91070": {
       "title": "PC-91070 · A single preservation threshold for band-limited static dephasing",
       "summary": "A qubit with static frequency disorder has a unique best spectrum at every positive bandwidth. A single threshold determines when the original in-band spectrum can be retained."

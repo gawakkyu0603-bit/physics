@@ -1,0 +1,5 @@
+PASS 100 signed value/slope matches and 800 selector perturbations
+PASS alpha 1 k 10 p 1144
+PASS alpha 1/2 k 20 p 2264
+PASS alpha 1/10 k 100 p 11224
+PASS alpha 1/100 k 1000 p 112024

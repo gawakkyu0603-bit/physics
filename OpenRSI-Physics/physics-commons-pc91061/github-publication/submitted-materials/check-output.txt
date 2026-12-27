@@ -1,0 +1,2 @@
+PASS both tail polynomials and normalization constants +1, -1
+PASS 625 rational Laplace and contact identity tests
