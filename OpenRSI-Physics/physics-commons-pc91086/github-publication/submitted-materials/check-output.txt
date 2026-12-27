@@ -1,0 +1,15 @@
+python-flint 0.9.0 precision 2048 bits
+beta [1.4915470637066847214818051 +/- 3.12e-26] mean energy [0.28136064009483085898788627 +/- 4.50e-27]
+mode (1, 0) [0.211990745059011 +/- 3.90e-16]
+mode (0, 1) [0.166421991624453 +/- 1.20e-16]
+mode (1, 1) [0.0837029558102220 +/- 9.39e-18]
+mode (-1, 1) [0.0841763826662394 +/- 4.01e-18]
+quadratic minimum [0.352817774986261 +/- 5.00e-16]
+2 <= j <= 64: 18 nonzero defects, largest successive spacing 7
+2 <= j <= 128: 34 nonzero defects, largest successive spacing 10
+2 <= j <= 256: 67 nonzero defects, largest successive spacing 10
+2 <= j <= 512: 132 nonzero defects, largest successive spacing 12
+2 <= j <= 1024: 275 nonzero defects, largest successive spacing 12
+2 <= j <= 1152: 306 nonzero defects, largest successive spacing 12
+six algebraic comparison brackets passed
+All interval and integer checks passed.

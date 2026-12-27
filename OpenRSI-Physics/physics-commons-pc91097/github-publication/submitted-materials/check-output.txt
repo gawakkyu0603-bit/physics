@@ -1,0 +1,9 @@
+PASS exact contact triangles (16 configurations with repeated plateau cases)
+PASS exact two-line displacements at a zero valley (49 configurations)
+PASS numerical moving-window checks (96 cases, min variation 2.211e-05)
+PASS numerical descending-ramp scaling checks (81 cases)
+These tests do not decide the remaining initial descent case.
+PASS nearly equal temperatures, 24 window value/derivative triples
+PASS cold transition slopes [1.320791, 1.468839, 1.495517]
+PASS origin scaled-ramp one-sided derivatives at 15 points
+Fixed quadratures are diagnostics and provide no numerical slope threshold.

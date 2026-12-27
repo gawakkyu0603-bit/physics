@@ -230,6 +230,10 @@
       "title": "PC-91078 · No loss of energy at a reservoir in optimal exclusion networks",
       "summary": "Zooming in on a reservoir preserves the energy of the limiting design. Neither the original distribution nor any limiting distribution has point masses."
     },
+    "pc91086": {
+      "title": "PC-91086 · A recurrence test and a growth bound for excess work from qutrit batteries",
+      "summary": "Excess work grows at least as fast as an iterated logarithm. Its size is comparable to the number of errors in a rounded Fibonacci recurrence."
+    },
     "pc91095": {
       "title": "PC-91095 · The logarithmic correction for two-stage Brownian resetting equals two",
       "summary": "With at most M two-stage reset clocks, the excess mean search time is within constant factors of M squared times the leading exponential."
@@ -237,6 +241,10 @@
     "pc91096": {
       "title": "PC-91096 · The Kerr photon rocket has the circular-orbit infimum",
       "summary": "A photon rocket near a rotating black hole cannot beat the proposed fuel cost along unstable circular orbits, even by reversing its radial motion."
+    },
+    "pc91097": {
+      "title": "PC-91097 · Single rejection bands for thermal radiation with a uniform slope threshold",
+      "summary": "One finite rejection band is optimal for every temperature ratio and energy budget once the permitted slope is sufficiently large."
     }
   }
 }
