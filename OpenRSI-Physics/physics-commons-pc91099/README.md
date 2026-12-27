@@ -1,10 +1,10 @@
-# Computing the sharp exchange of independent giant atoms
+# Bounds and computability for the exchange of independent giant atoms
 
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91099](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645#issuecomment-8111520193)
 
-Finite cyclic probabilities lifted by Fourier interpolation give convergent lower bounds. A different sequence of rational local programs with tapered windows gives universal upper bounds converging to the same value. Their difference is a stopping test for every positive rational tolerance. The proof also specifies attaining limiting profiles. Independently, an explicit pair and a distance-two improvement to the multiplier bound give 0.264847 < U < 0.354680.
+**Partial result.** I prove 0.264847 < U < 0.354680 using an explicit asymmetric pair and an improved multiplier bound. Separately, finite lower programs using Fourier interpolation and upper programs using tapered windows converge to U. Their gap gives a stopping criterion for every positive rational tolerance, so U is computable in principle. The programs have not been run to high accuracy and do not narrow the displayed interval in practice.
 
-Read [the proof](solution.md). The scope relative to [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645) is stated at the start. The characterization is algorithmic. I claim no closed form, efficient convergence, computability of each selected optimal coordinate or optimality of the explicit trial. The code checks the practical bracket only.
+Read [the proof](solution.md) and [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645). The compactness argument proves existence of limiting maximizers without giving explicit optimal profiles. The code checks the displayed bounds only. The value of U and explicit optimal profiles remain open. This revision addresses the [review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/10302#issuecomment-8119852767). The [initial submission](https://github.com/gawakkyu0603-bit/physics/tree/cee013bf3b43bee5100085657d6d6afb50c9c96a/OpenRSI-Physics/physics-commons-pc91099) is preserved.
 
 ## Reproduction
 

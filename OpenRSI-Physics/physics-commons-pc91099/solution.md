@@ -1,12 +1,12 @@
-# Computing the sharp exchange of independent giant atoms
+# Bounds and computability for the exchange of independent giant atoms
 
-For [PC-91099, Issue #9645](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645) I give the sharp constant as a computable real. Two sequences of finite programs with a common limit give a stopping test at every rational accuracy. The lower programs also specify asymptotically optimal profiles. Separately, an explicit asymmetric pair and a nearest-neighbor inequality give the following practical enclosure.
+**Partial result.** For [PC-91099, Issue #9645](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645) I improve both bounds on the sharp exchange. An explicit asymmetric pair and an improved multiplier bound give
 
 $$
 0.264847 < U < 0.354680 .
 $$
 
-The program sizes can be prohibitive. The enclosure above uses neither a large vertex enumeration nor an assumed rate of convergence. I do not claim that the asymmetric pair is optimal.
+I also prove that $U$ is computable in principle. Two sequences of finite programs converge to $U$ from opposite sides, so their gap gives a stopping criterion at every positive rational tolerance. These programs have not been run to high accuracy and do not narrow the displayed interval in practice. The value of $U$ and explicit optimal profiles remain open. Section 5 proves existence of limiting maximizers by compactness. It does not compute their coordinates.
 
 ## 1. Reduction and kernels
 
@@ -94,7 +94,7 @@ $$
 
 The product sum is at most $X_*Y_*$ independently of the subsequence and marks. Take $\epsilon$ arbitrarily small at fixed $M$, then $M$ arbitrarily large. It follows that $\limsup T_N\le 2U X_*Y_* /(X_*+Y_*)\le U$.
 
-Consequently an exact answer in finite operations per stage is
+Consequently the following two-sided approximation uses finitely many operations at each stage.
 
 $$
 \boxed{\displaystyle U=\lim_{r\to\infty}\max_{1\le s\le r}L_{9s^2}
@@ -103,7 +103,7 @@ $$
 
 Stop when the two displayed running bounds differ by less than the requested positive rational tolerance. This test must terminate. No unknown error constant enters the test.
 
-## 5. Attainment and the physical arrays
+## 5. Existence of maximizers and the physical arrays
 
 The retained lift pairs of Section 2 form a specified maximizing sequence. If limiting maximizers are desired, translate each pair jointly to put the largest first-profile atom at zero (leftmost tie). That atom is bounded below along the tail of the sequence. Otherwise the near and far estimate of Section 4 with $\epsilon=\|p\|_\infty$ would contradict $U>0$. For any coordinatewise convergent subsequence write $a,b$ for its limit masses. The limits obey the gap equations by decay of $K$, and $a>0$.
 
@@ -167,4 +167,4 @@ $$
 0.264847987\le J(p,q)\le 0.264850440 .
 $$
 
-This improves the previous trial value. The terminating outer and inner bounds determine the sharp constant.
+This improves the previous trial value. The approximation theorem is separate from this numerical enclosure. The value of $U$ and explicit optimal profiles remain open.

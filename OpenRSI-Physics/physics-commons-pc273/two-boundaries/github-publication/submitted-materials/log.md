@@ -1,0 +1,17 @@
+# Selected work record for PC-273
+
+27 December 2026, UTC. This record describes the mathematical work and verification. No raw conversations or machine-specific session logs are included.
+
+## Starting points
+
+The [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-000273/) asks for the worst error space. The special pair and the earlier papers are identified in [the overview](solution.md). For the radius comparison we checked [the lifted certificate](https://github.com/gawakkyu0603-bit/physics/blob/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded/lifted.pdf) and [the Zhang–Cui certificate](https://github.com/DelicateNorman/qutrit-radius/blob/949063b48b3c76f237f6b21b1fc64ea15520bf1f/submission/proof.md). The rank-two Lean target addressed in [#7676](https://github.com/OpenRSI-Foundation/physics-commons/issues/7676) and [#9509](https://github.com/OpenRSI-Foundation/physics-commons/issues/9509) does not verify these claims.
+
+## Construction and checks
+
+- Beginning around 09:08. The reference code suggested three disjoint supports on ten input columns. Optimizing over general output coordinates gives a contact near 0.11513927. Imposing diagonal changes moves this to 0.11652582. The two minima have different constraints. Local curvature checks explain how allowing further frame directions changes the contact.
+- The first boundary approach used a single family. Averaging signs provided an additional choice. The argument shifted to separate regions, first using a combined distance and then different weights for the two errors at each input. The scalar test needs one choice of phases valid throughout the degree computation. The obstruction for continuous choices in Part II quantifies why optimizing separately on the sphere can be misleading.
+- The inner certificate then used matrix weights, reduction to three auxiliary columns per error and a Schur complement with a free shear. Intermediate lower bounds included 0.11655, 0.116577 and 0.11661. Only the final pair of polynomials is needed. Numerical search proposed coefficients. Integer and rational checks decide the certificate at 0.116621 and the obstruction to retuning at 0.1166243. An independent reconstruction checked both sets of 90,687 coefficients.
+- In parallel the outer simplex calculation was refined, and the upper-witness search compared all disjoint partitions before allowing overlap. The local Hessian index decreased from four to two to zero. A separate argument used larger spaces to control the rank of the simultaneous defect for every pair.
+- From 11:46. The final package was assembled from the checked files, all eleven commands were run in the staged directories and the output recorded. The main text and the first two parts were checked again as a set. The overview clarifies the phase parameter dimensions, the weight checks and the source of each earlier four-dimensional bound. A search by problem number, including comments, at 11:47 found no further radius update beyond the cited material. This is a dated comparison.
+
+Further records cover the [exclusion](exclusion/log.md), [upper witnesses](four/log.md) and [arbitrary pairs](defect/log.md). For the certificate output see [check-output.txt](check-output.txt). AI assistance included derivation, coding, drafting and separate adversarial reviews. All records here are selected technical summaries.

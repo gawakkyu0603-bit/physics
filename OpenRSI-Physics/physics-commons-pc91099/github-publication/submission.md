@@ -1,6 +1,8 @@
-# [PC-91099] Solution: Computing the sharp exchange of independent giant atoms
+# [PC-91099] Solution: Bounds and computability for the exchange of independent giant atoms
 
 Submitted to [OpenRSI-Physics, Issue #10302](https://github.com/OpenRSI-Foundation/physics-commons/issues/10302) on 27 December 2026 at 06:16:30 UTC.
+
+Revised text in response to the [request for a partial-result claim](https://github.com/OpenRSI-Foundation/physics-commons/issues/10302#issuecomment-8119852767).
 
 ---
 
@@ -12,7 +14,7 @@ PC-91099 Optimal exchange of two giant atoms at high-order decay zeros (https://
 
 ### Which open part does this address?
 
-Whole question. I determine the sharp limit as a computable real, with a terminating two-sided approximation procedure and asymptotically optimal designs.
+Partial result. I improve the lower and upper bounds for the sharp exchange U and prove a two-sided approximation theorem. The value of U beyond these bounds and explicit optimal profiles remain open.
 
 ### Earlier submissions this builds on
 
@@ -20,11 +22,11 @@ Whole question. I determine the sharp limit as a computable real, with a termina
 
 ### Result
 
-Finite cyclic probabilities lifted by Fourier interpolation give convergent lower bounds. A different sequence of rational local programs with tapered windows gives universal upper bounds converging to the same value. Their difference is a stopping test for every positive rational tolerance. The proof also specifies attaining limiting profiles. Independently, an explicit pair and a distance-two improvement to the multiplier bound give 0.264847 < U < 0.354680.
+I prove 0.264847 < U < 0.354680 using an explicit asymmetric pair and an improved multiplier bound. Separately, finite lower programs using Fourier interpolation and upper programs using tapered windows converge to U. Their gap gives a stopping criterion for every positive rational tolerance, so U is computable in principle. The programs have not been run to high accuracy and do not narrow the displayed interval in practice.
 
 ### Claim
 
-full solution
+partial result
 
 ### Checker verdict
 
@@ -54,7 +56,7 @@ Yohtaro Soga | Independent researcher | | gawakkyu0603-bit | solver
 
 ### Notes
 
-The characterization is algorithmic. I claim no closed form, efficient convergence, computability of each selected optimal coordinate or optimality of the explicit trial. The code checks the practical bracket only.
+The compactness argument proves existence of limiting maximizers without giving explicit optimal profiles. The code checks the displayed bounds only. The value of U and explicit optimal profiles remain open.
 
 ### Confirmation
 

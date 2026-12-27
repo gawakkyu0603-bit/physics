@@ -1,0 +1,966 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Two boundaries for exact qutrit correction in dimension eleven},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{8em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries QUANTUM INFORMATION\quad / \quad EXACT CORRECTION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Two boundaries for exact qutrit correction in dimension eleven\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 12:55:43 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-000273/}{PC-273} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10690}{Issue \#10690} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+\subsection{The question and the result}\label{the-question-and-the-result}
+
+Can two errors keep exactly three correctable dimensions as their entries vary? There are two ways for this to fail. A perturbation could destroy all three-dimensional codes, or it could make a fourth dimension correctable. The two questions involve opposite quantifiers. We give separate estimates and show why a natural contact in one construction does not settle either question.
+
+Use the unscaled diagonal pair \(A,B\) of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{\#943}, repeated at the start of \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/three/proof.md}{Part I}. Vary \(C,D\) over arbitrary complex \(11\times11\) matrices and put \[
+ r(C,D)=\max(\|C-A\|_{\rm op},\|D-B\|_{\rm op}).
+\] Let \(\kappa(C,D)\) be the largest \(k\) for which an isometry \(X:\mathbb C^k\to\mathbb C^{11}\) makes all four \(X^*E^*FX\) scalar for \(E,F\in\{C,D\}\). We impose neither a third identity error nor any channel normalization. The code may depend on the perturbation. Define \[
+ \begin{aligned}
+ R_3&=\inf\{r(C,D):\kappa(C,D)<3\},\\
+ d_4&=\min\{r(C,D):\kappa(C,D)\ge4\},\\
+ R_{=3}&=\sup\{s\ge0:\ \kappa(C,D)=3\ \text{whenever }r(C,D)\le s\}.
+ \end{aligned}
+\] Take the infimum of the empty set to be infinity. The four-dimensional condition is closed by compactness of the isometries and feasible at the zero pair, so its minimum exists. The same closedness applies to \(\kappa\ge3\). Thus \[
+ \boxed{\begin{gathered}
+ \kappa(C,D)=3\quad\text{for all }r(C,D)\le0.116621,\\
+ 0.2740396030 < d_4 < 0.342201610970707662612856074849,\\
+ 0.116621\le R_{=3}=\min(R_3,d_4)<0.342201610970707662612856074849 .
+ \end{gathered}}
+\] Indeed every smaller radius than both thresholds is safe and every larger radius fails at least one condition. The radius \(d_4\) itself cannot guarantee exactly three. The lower bound on \(d_4\) alone says nothing about survival of a three-plane. A four-plane contains a correcting three-plane, so our upper witness gives \textbf{no finite upper bound on \(R_3\)}. We have neither proved nor assumed a counterexample to \(c(2,11)\ge3\).
+
+\subsection{How the guarantee passes two apparent barriers}\label{how-the-guarantee-passes-two-apparent-barriers}
+
+Start with the three groups \(\{1,6,8\}\), \(\{3,7,10,11\}\), \(\{2,5,9\}\). For some perturbation, when can a correcting frame have one column on each of these prescribed supports? \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/structure/structure.md}{Part II} locates the two minimum distances, to within \(10^{-50}\):
+
+\begin{itemize}
+\tightlist
+\item
+  arbitrary perturbations, about \(0.1151392720450294\),
+\item
+  diagonal perturbations, about \(0.1165258207781016\).
+\end{itemize}
+
+The former leads to a local obstruction for a specified family of boundary tests. The latter has two directions of opposite curvature once off-block coordinates are allowed. A restriction on the shape of a frame can therefore introduce an apparent endpoint well before the guarantee ends.
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/three/proof.md}{Part I} instead switches between two trial families. A scalar test on the perturbations either gives a boundary certificate directly or confines the errors near a second center in a weighted norm on ten input columns. In the latter case a sheared positive matrix redistributes the available weights while the full eleven-dimensional output is retained. The phase choice is made \textbf{once per test}, before applying the degree argument. In the general phase-selection problem of Part II, in the parameter dimensions specified there, the sharp worst costs for continuous choices are \(m\) for affine frames and \(m/k\) for weighted orthonormal frames, giving \(10\) and \(10/3\) for ten sites and three columns. This explains why independent pointwise optimization is insufficient for continuity.
+
+The polynomial checks cover the two closed regions. The radius exceeds the \(0.09445\) of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{Zhang and Cui, \#8491} by about 23.47 percent. Keeping the two tests fixed and retuning only the switch and scalar cutoff cannot reach \(0.1166243\). This last figure limits that calculation, not the actual codes.
+
+\subsection{Why a four-plane bound needs a different construction}\label{why-a-four-plane-bound-needs-a-different-construction}
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/exclusion/proof.md}{Part III} encloses the four scalar compression values in a simplex. Subdivision and row-space separation exclude every four-plane at the stated lower endpoint. The 47 leaves require 2,585 restricted-block tests and 94 weight checks.
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/proof.md}{Part IV} first solves a restricted minimization globally. If the four code vectors are required to have pairwise disjoint coordinate supports, the least distance is between \(0.350690877498236033793422152833\) and \(0.350690877498236033793422152834\). The unique winning partition up to reordering is \[
+ \{8,9\},\quad\{1,4,11\},\quad\{2,3,10\},\quad\{5,6,7\}.
+\] Allowing overlap yields a closer four-plane. The three stationary examples have negative Hessian indices 4, 2 and 0 after removing symmetry directions. See the \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/analytic.md}{analyticity supplement}. The last example has one single-column block and one three-column block. It gives the unrestricted upper witness. Local minimality does not establish its global optimality.
+
+\subsection{A result for arbitrary errors}\label{a-result-for-arbitrary-errors}
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/proof.md}{Part V} addresses the difference between local stability and the original worst-case question. For any two errors on eleven dimensions, there is a three-frame for which the simultaneous compressed Gram matrix has the form \[
+ [CX\ DX]^*[CX\ DX]=H\otimes I_3\ \pm\ \zeta\zeta^*,\qquad H\succeq0 .
+\] Either sign can be prescribed, with possibly different frames. In the plus case projecting away one common output direction suffices for exact correction. In dimension twelve the exceptional direction in the two-dimensional error-label factor can be prescribed. This uses the scalar-compression theorem of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/945}{Abylkairov, \#945} on an enlarged space. A rank-one residual still allows a nonzero defect. The assertion for arbitrary pairs is weaker than the exact one on the ball.
+
+\subsection{Priority and scope}\label{priority-and-scope}
+
+This is an update to \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-000273/}{PC-273}. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29}{\#29} treated the qubit threshold and its \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29\#issuecomment-7346563396}{early qutrit supplement} preceded \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{\#943}. The \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-7867586196}{lifted supplement} reached \(0.09441\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/2632}{Review \#2632}, the \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-7867757509}{reviewers' extension} and \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{\#8491} precede this work. Zhang and Cui raised the lower bound on \(d_4\) to \(0.27126\). The lifted supplement supplied the upper bound \(0.343939591\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/1045}{\#1045} concerns right normalization. Here the center, input metric and error scale are unchanged.
+
+All five parts and the verification files accompany this paper. They use local equation numbers. The proofs are mathematical and computer-assisted. The registered Lean target concerns a different dimension and rank. We request review as a partial result on the written problem.
+
+\clearpage
+\section{I. A closed qutrit radius of 0.116621 for PC-273}\label{i.-a-closed-qutrit-radius-of-0.116621-for-pc-273}
+
+\textbf{Theorem.} For the unscaled diagonal pair \(A_1,A_2\) of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Soga, issue 943}, every pair \(C_i=A_i+E_i\) of arbitrary complex \(11\times11\) matrices satisfying \[
+ \boxed{\max_i\|E_i\|_{\rm op}\le r=.116621}
+\] admits an exact three-dimensional Knill--Laflamme code for the two errors. The maximum dimension is three by the \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{rank-four exclusion of Zhang and Cui}, whose earlier existence radius was \(.09445\). The optimal radius remains open. In order, the real and imaginary parts of the two diagonal labels are
+
+\begin{verbatim}
+-1 -1  0 -2
+ 3  1 -1  0
+-2  3  3  3
+-3 -2  1 -2
+-3  1  0  2
+ 3  3 -2 -3
+ 1 -1  0  1
+-2  3  1  1
+ 0 -1  2  1
+-3  1 -3 -3
+ 0 -3 -1  2
+\end{verbatim}
+
+The proof uses two families of trial frames. An auxiliary linear functional of the errors makes the first test effective except near a particular diagonal perturbation on ten input columns. The same functional sets a weighted distance budget for the second test. A phase is chosen once in each argument, before testing the entire sphere. The code may depend on the errors.
+
+\subsection{1. Boundary principle}\label{boundary-principle}
+
+Use real Frobenius inner products, added over tuples, and Frobenius norms unless marked otherwise. Define \[
+ \mathcal H(X,Z)=(X^*X,Z^*Z,\Re(X^*Z),\Im(X^*Z)),\quad
+ R_Y=Y_3+iY_4,\quad
+ \Xi(Y)=\begin{pmatrix}Y_1&R_Y/2\\ R_Y^*/2&Y_2\end{pmatrix}
+\] with Hermitian real and imaginary parts. Then \(\langle Y,\mathcal H(X,Z)\rangle=\operatorname{tr}(\Xi(Y)[X,Z]^*[X,Z])\).
+
+Use affine maps \(W,L,Y\) on the closed unit ball in \(\mathbb R^{36}\), with \(W\) a full-rank three-column frame, \(L\in\mathbb R^4\) and \(Y\) an invertible affine map onto its image in \(\operatorname{Herm}(3)^4\) with zero in the interior. For the actual error pair \(C\) and a continuous real scalar tuple \(\lambda\) put \[
+ Q=W^*W,\qquad f=\mathcal H(C_1W,C_2W)-\lambda Q .
+\] If \(\langle Y,f\rangle>0\) on the sphere then \(f\) vanishes in the ball. Otherwise projecting \(-f\) radially to the boundary of the ellipsoid \(Y(\mathrm{ball})\) and applying \(Y^{-1}\) gives a continuous self-map. Its Brouwer fixed point contradicts positivity. At a zero, \(WQ^{-1/2}\) compresses all four \(C_i^*C_j\) to scalars. Keeping the four scalar values independent gives the 36 real coordinates.
+
+For reference matrices \(A_i'\) write \(K=\mathcal H(A_1'W,A_2'W)\), \(P=[A_1'W,A_2'W]\Xi(Y)\) and \(N=[(C_i-A_i')W]_{i=1,2}\) in block-row notation. The exact radial expression is \[
+ \langle Y,K-\lambda Q\rangle+2\langle P,N\rangle+\langle N\Xi(Y),N\rangle .
+\]
+
+\subsection{2. The switch and outer test}\label{the-switch-and-outer-test}
+
+Use \(I=(1,6,8,3,7,10,11,2,5,9)\) in that order. Let \(b_{ji}\) be the reference label in field \texttt{C} of \texttt{shear-b.json} minus \((A_i)_{jj}\) for \(j\in I\). Take \(w_{ji}\) from \texttt{rates} in \texttt{shear.py} in this order, two columns divided by \(10^{10}\). Put \[
+ \Delta_i e_j=E_ie_j-b_{ji}e_j,\qquad
+ d_w^2=10\sum_{j\in I,i}w_{ji}\|\Delta_i e_j\|^2,\qquad s=.093 .
+\] Here \(\Delta_i\) has ten input columns and retains all eleven output rows.
+
+For \(d_w\ge s\) use \texttt{weighted-a.json} and the first three columns of each auxiliary \(F_i,G_i,Z_i\). Let \(S\) be diagonal unitary, one on site four, with the ten entries on \(I\) taken from a row of the unnormalized order-ten Fourier matrix. Averaging over the rows kills every off-diagonal entry of \(SF_iG_i^*S^*\), since the fourth row and column of \(F_iG_i^*\) vanish. Its surviving diagonal differs from \(w_{ji}b_{ji}\) by errors of total absolute sum at most \(\xi\), computed using absolute real and imaginary parts. Thus for some \(S\) \[
+ \beta_S=2\sum_i\langle F_i,S^*E_i S G_i\rangle
+ \le \sum_{ji}w_{ji}(r^2+|b_{ji}|^2)-s^2/10+2r\xi\le\tau .
+\] Indeed the average follows by expanding the weighted distance and using \(\|E_ie_j\|\le r\). The checker verifies the last inequality with slack above \(9.9\cdot10^{-10}\) for \[
+ \tau=.074963742492+\sum_i(\|F_{i,\rm tail}\|^2+r^2\|G_{i,\rm tail}\|^2),
+\] where the tails are the last three stored columns. We may use the conjugated pair throughout because the center commutes with \(S\) and codes transfer back by \(S\).
+
+Use \(A_i'=A_i\), \(\lambda=L+r^2(1,1,0,0)\), affine \(U,\sigma\) with \(\sigma\) real, and \[
+ G=\begin{pmatrix}D_1&R_Y/2\\R_Y^*/2&D_2\end{pmatrix},\quad
+ T=\operatorname{diag}(T_1,T_2),\quad
+ P'=P-\sigma^2[F_1Z_1^*,F_2Z_2^*],\qquad J=P'-UG .
+\] For \(D_i\succeq Y_i\), \(G\succ0\), \(T\succeq G^{-1}\) the radial expression is bounded below by \[
+ \begin{aligned}
+ B_{\rm out}={}&\langle Y,K-LQ\rangle-r^2\operatorname{tr}(Q(D_1+D_2))
+ -\langle P'+J,U\rangle-\langle JT,J\rangle\\
+ &-\sigma^2\left(\tau+\sum_i(\|F_i\|^2+r^2\|G_i+WZ_i\|^2)\right).
+ \end{aligned}
+\] Indeed add \(\sigma^2(\beta_S-\tau)\le0\) and split \(G_i=(G_i+WZ_i)-WZ_i\) in the scalar. The first term costs at most \(\|F_i\|^2+r^2\|G_i+WZ_i\|^2\) by Young's inequality, and the second shifts \(P\). Subtract \(\sum_i\langle D_i-Y_i,r^2Q-N_i^*N_i\rangle\ge0\). Minimizing \(2\langle P',N\rangle+\langle NG,N\rangle\) gives \(-\langle P'G^{-1},P'\rangle=-\langle P'+J,U\rangle-\langle JG^{-1},J\rangle\). The stored tails of \(Z_i\) vanish. Thus the identical polynomial uses all six stored columns with the net cutoff \(.074963742492\). Only the three-column scalar is used for phase selection.
+
+\subsection{3. Inner test and shear}\label{inner-test-and-shear}
+
+For \(d_w\le s\), restrict to the ten inputs, with rectangular diagonal reference \(A_i'\) given by the labels in \texttt{C}. Let \(R\succ0\) be the stored inverse metric, \(M=R^{-1}\), \(M_{jj}\le10\min_i w_{ji}\). Averaging over the same Fourier rows on \(I\) gives a phase \(S\) with \[
+ \sum_i\|\widetilde S^*\Delta_i S M^{1/2}\|^2\le s^2,
+\] where \(\widetilde S\) extends \(S\) by one on the unused site. This follows by averaging \(SMS^*\) to its diagonal. The references intertwine the phases. For the conjugated pair \(\|N\|^2\le s^2\|W^*RW\|_{\rm op}\) by inserting \(M^{1/2}M^{-1/2}\). The code transfers back by phase multiplication and zero extension.
+
+Write \(V=W-B_0\) with \(B_0\) the field \texttt{B}. The tests below ensure \(\|W^*RW\|_{\rm op}\le c+\operatorname{tr}(V^*RV)\) and \(\|\Xi(Y)\|_{\rm op}\le1\). With \(\lambda=L\), Young's inequality gives the radial lower bound \[
+ B_{\rm in}=\langle Y,K-LQ\rangle-\|P\|^2/d
+ -(d+1)s^2(c+\operatorname{tr}(V^*RV)),\qquad
+ d=33,\quad c=.359034293160 .
+\]
+
+The shift has a general design principle. In orthonormal coordinates \([X,U_0]\), suppose \(W=X+U_0F\). Every positive definite \(M\) has a unique block factorization \[
+ M=B_0 A_0 B_0^*+U_0\Lambda U_0^*,\qquad B_0=X+U_0Z,
+\] by taking \(A_0=X^*MX\), \(Z=U_0^*MXA_0^{-1}\) and the Schur complement \(\Lambda\). Thus \(W^*M^{-1}W=A_0^{-1}+(F-Z)^*\Lambda^{-1}(F-Z)\). Bound the first term by its operator norm \(c\) and the second by its trace. Replacing \(A_0\) by \(I/c\) preserves this bound and only decreases the diagonal budgets used. The resulting row costs \(\|B_0(j,:)\|^2/c+(U_0\Lambda U_0^*)_{jj}\) and the envelope \(c+\operatorname{tr}((F-Z)^*\Lambda^{-1}(F-Z))\) are jointly convex in \(c,Z,\Lambda\) for fixed \(F\), by completing squares in the inverse terms. The shear \(Z\) reallocates budget between rows while keeping the envelope quadratic on the sphere. The actual rounded matrices are checked directly.
+
+\subsection{4. Exact verification}\label{exact-verification}
+
+Run \texttt{python\ -B\ shear.py} with Python and NumPy. Place these ten files together.
+
+\begin{verbatim}
+shear.py        weighted.py   push.py       gain.py       verify.py
+contact.py      shear-a.csv   shear-b.csv   shear-b.json  weighted-a.json
+\end{verbatim}
+
+No other data or search are needed. All decimals are exact. Divide stored matrix and affine coefficients by \(a=10^{12}\). Complex arrays start with real and imaginary parts. The 37 affine slices multiply \((1,u_1,\ldots,u_{36})\). The radius and net cutoff above supersede older values in the outer JSON.
+
+\begin{itemize}
+\tightlist
+\item
+  In both charts the real Gram matrix \(H\) of the linear columns of \(Y\) is positive definite. If \(v\) consists of their products with the constant term, \(H^2-vv^T\succ0\) gives \(\|H^{-1}v\|<1\) and hence the interior zero. Positive definiteness uses realification and fraction-free elimination.
+\item
+  For outer \(W=W_0+\sum u_jW_j\), \(Q_0=W_0^*W_0\succ0\). The Gram matrix of \(Q_0^{-1/2}(W_0^*W_j+W_j^*W_0)Q_0^{-1/2}\) is below \(4I\), checked using the adjugate. Thus the Hermitian part of \(W_0^*W\) is positive. Also \(\|Y\|\le .2+.9\), \(D_i\succ1.1I\) and \(D_i\succeq T_i^{-1}/.77\) by block tests. The constant and linear bounds on \(T_1^{1/2}R_Y T_2^{1/2}\) are \(.08,.512\). Since \(.296<1/.77-1\), conjugation by \(T^{1/2}\) gives \(G\succeq T^{-1}\succ0\).
+\item
+  For inner \(W\), the field \texttt{X} gives \(\|X^*X-I\|<10^{-4}\) and the sum of squared coefficient norms of \(X^*(W-X)\) is below \(10^{-8}\). Thus \(X^*W\) is invertible by Cauchy--Schwarz. The constant and linear bounds for \(\Xi(Y)\) are \(.02,.98\). Ten Schur tests with diagonal blocks \(R,10\min_i w_{ji}\) and coupling \(e_j\) verify the metric budget. We have \(B_0^*R B_0\prec(c-10^{-4})I\) and the coefficient squared norms of \(B_0^*RV\) sum to less than \(1/(8\cdot10^8)\). Hence \(2\|B_0^*RV\|\le10^{-4}\) using \(\|(1,u)\|\le\sqrt2\), proving the envelope.
+\item
+  Each polynomial has degree at most four. Use the 702 entries \(w=(u_i u_j)_{0\le i\le j\le36,\ j>0}\) in lexicographic order, \(u_0=1\). Replace constants by \(\sum u_j^2\) over positive indices and expand products by integer arithmetic. The checks subtract \(10^{-6}+\|\mathcal F^Tw\|^2\), where \(\mathcal F\) is the lower triangle in the corresponding CSV divided by \(10^9\). The outer routines \texttt{verify.polynomial}, \texttt{gain.correction} and \texttt{push.outer} successively form the unshifted expression, shift \(P\) and replace the temporary margin by \(10^{-6}\), then subtract the net cutoff term. The inner expansion is in \texttt{shear.inner}. Integer Gram denominators before the CSV subtraction are \(4a^9\,10^6\) and \(4da^6\), respectively. The signed 64-bit CSV products are safe by the verified row squared norms below \(2^{63}\) and Cauchy--Schwarz applied also to absolute sums. Other coefficient operations use arbitrary precision.
+\item
+  Collect like terms, replacing quadratic terms by their product with \(\sum u_j^2\) on the sphere. The squared coefficient norm of the 90,687 cubic and quartic residuals is below \(4226661\cdot10^{-20}\) outside and \(392000\cdot10^{-20}\) inside. The monomial vector has squared norm at most \((\sum u_j^2)^3+(\sum u_j^2)^4=2\). Thus each residual is smaller than the margin, proving strict positivity in both regions. The boundary principle completes the proof.
+\end{itemize}
+
+\textbf{Scope of the numerical limit.} Optionally run \texttt{python\ -B\ shear\_upper.py} with \texttt{push\_upper.py} added to the files above. For the fixed tests, changing just the switch and uniform cutoff cannot reach \(.1166243\). At \(s_+=.09347\) the inner polynomial is negative at the supplied rational sphere point, so the switch must be smaller. At \(r_+=.1166243\) diagonal shifts of modulus \(r_+\) at a common angle relative to \(b_{ji}\) attain \(d_w=s_+\) by continuity, since all target moduli lie in \((.11652,.11653)\) and angles zero and \(\pi\) straddle this distance. Every phase then gives the same scalar, bounded below by the outer cutoff estimate with \(s_+,r_+\) and the rounding allowance subtracted. Even at that lower cutoff the outer polynomial is negative at \(u=e_1\). Both signs are checked rationally. The obstructions persist at larger radii by monotonicity. This concerns these fixed sufficient conditions and leaves the unrestricted radius open.
+
+\clearpage
+\section{II. Structural appendix to PC-273}\label{ii.-structural-appendix-to-pc-273}
+
+\textbf{Prescribed supports, local compression geometry and continuous phase choices}
+
+The center \((A,B)\) is the unscaled diagonal pair of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Yohtaro Soga, issue \#943}. The boundary method builds on \href{https://github.com/gawakkyu0603-bit/physics/blob/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded/lifted.pdf}{Soga's lifted proof}. See also \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{Xinglang Zhang and Zhiqing Cui, issue \#8491} for the earlier refinement for the same pair. We use the Knill--Laflamme condition on the span of the two errors. Write \(r=\max(\|C-A\|_{\rm op},\|D-B\|_{\rm op})\). An isometry \(J\) corrects the pair if \(J^*M^*NJ\) is scalar for every \(M,N\in\{C,D\}\). The error list has no extra identity.
+
+\textbf{Two distances.} For three orthonormal correcting vectors prescribe respective supports contained in \[
+ I_1=\{1,6,8\},\qquad I_2=\{3,7,10,11\},\qquad I_3=\{2,5,9\}.
+\] Site 4 is unused. Minimize the radius among pairs admitting these supports. Denote the minimum for general complex perturbations by \(d\), and the minimum for diagonal perturbations by \(d_{\rm diag}\). We prove \[
+ \begin{aligned}
+ a&<d<a+10^{-50},&
+ a&=0.11513927204502936380840571338642697017543087766395,\\
+ b&<d_{\rm diag}<b+10^{-50},&
+ b&=0.11652582077810156396818940007856514886319205613658 .
+ \end{aligned}
+\] Allowing general perturbations reaches the specified support pattern strictly sooner. Both distances ask when \textbf{some} physical pair acquires this pattern. The separate guaranteed-radius result at \(0.116621\) asks whether \textbf{every} pair has a code when the code can adapt. Neither distance gives an upper bound for that guarantee. The arguments here are independent of the numerical certificate for the guaranteed radius.
+
+Sections 1--5 derive the two distances. Section 6 constructs codes for all pairs near the diagonal contact by allowing the frame to move off its prescribed supports. Section 7 computes the local signature of the worst physical boundary pairing at the general contact. Section 8 determines sharp losses for continuous phase choices in a separate frame estimate.
+
+\textbf{Reproduction.} Keep the four Python scripts together. Each includes the inputs it needs or imports them from another script in the list. The following commands were checked with Python 3.14.11, NumPy 2.4.2 and python-flint 0.9.0.
+
+\begin{verbatim}
+python -B contact.py
+python -B diagonal.py
+python -B saddle.py
+python -B inertia.py
+\end{verbatim}
+
+The first script uses the standard library. The second uses NumPy and imports the first. The third imports the second. The fourth imports the first and uses NumPy and python-flint. Section 8 is analytic.
+
+The columns \((\Re A,\Im A,\Re B,\Im B)\) of diagonal entries are \textsubscript{}\textasciitilde text -1 -1 0 -2 3 1 -1 0 -2 3 3 3 -3 -2 1 -2 -3 1 0 2 3 3 -2 -3 1 -1 0 1 -2 3 1 1 0 -1 2 1 -3 1 -3 -3 0 -3 -1 2 \textsubscript{}\textasciitilde{}
+
+\subsection{1. The general test}\label{the-general-test}
+
+Use real inner products \(\langle M,N\rangle=\Re\operatorname{tr}(M^*N)\), added over tuples. Unsubscripted matrix norms are Frobenius. Put \[
+ \mathcal H(X,Z)=(X^*X,Z^*Z,\operatorname{Re}(X^*Z),\operatorname{Im}(X^*Z)),
+ \quad
+ \Xi(Y)=\begin{pmatrix}Y_1&R/2\\R^*/2&Y_2\end{pmatrix},
+ \quad R=Y_3+iY_4,
+\] where the real and imaginary parts of a matrix are Hermitian. For a block row \(N=[X,Z]\) one has \(\langle Y,\mathcal H(X,Z)\rangle=\operatorname{tr}(\Xi(Y)N^*N)\).
+
+Take any pair on \(\mathbb C^n\), any target dimension \(k\), and a closed ball with variable \(u\in\mathbb R^{4k^2}\) of norm at most one. Use continuous functions \[
+ W\in\mathbb C^{n\times k},\qquad L\in\mathbb R^4,
+ \qquad Y\in\operatorname{Herm}(k)^4,\qquad U\in\mathbb C^{n\times 2k}.
+\] Assume \(W\) has full rank throughout the ball and \(Y=Y_0+\mathcal Y u\) is affine with \(\mathcal Y\) invertible and \(\|\mathcal Y^{-1}Y_0\|<1\). We keep the four scalar compression values as variables. They are \(L+r^2 e\) for \(e=(1,1,0,0)\) and a fixed radius bound \(r\).
+
+Write \(Q=W^*W\), \(K=\mathcal H(AW,BW)\), \(P=[AW,BW]\Xi(Y)\). On the boundary use Hermitian \(D_1,D_2\) and \(T\) satisfying \[
+ D_i\succeq Y_i\quad(i=1,2),\qquad
+ G=\begin{pmatrix}D_1&R/2\\R^*/2&D_2\end{pmatrix}\succ0,\qquad T\succeq G^{-1}.
+\] Define the response residual \(J_0=P-UG\) and \[
+ \mathcal P_r=\langle Y,K-LQ\rangle
+ -r^2\operatorname{tr}(Q(D_1+D_2))
+ -\langle P+J_0,U\rangle-\langle J_0 T,J_0\rangle. \tag{1}
+\] Here \(LQ\) denotes the tuple with entries \(L_aQ\).
+
+\textbf{Boundary lemma.} Strict positivity of (1) on the sphere guarantees a dimension-\(k\) code for every allowed pair. For affine \(W,L,Y,U,D_1,D_2\) and constant \(T\), (1) has degree at most four.
+
+Indeed set \(E_1=C-A\), \(E_2=D-B\), \(S_i=E_iW\) and \(S=[S_1,S_2]\). Write the actual residual as \[
+ f=\mathcal H(CW,DW)-(L+r^2e)Q.
+\] Subtract the two nonnegative terms \(\operatorname{tr}((D_i-Y_i)(r^2Q-S_i^*S_i))\) from \(\langle Y,f\rangle\). The result is \[
+ \langle Y,K-LQ\rangle-r^2\operatorname{tr}(Q(D_1+D_2))
+       +2\langle P,S\rangle+\langle SG,S\rangle .
+\] Minimizing the last two terms over unrestricted \(S\) gives \(-\langle PG^{-1},P\rangle\). For any \(U\) one has \[
+ \langle PG^{-1},P\rangle=\langle P+J_0,U\rangle
+                              +\langle J_0G^{-1},J_0\rangle.
+\] This proves (1) is a lower bound. The response \(U\) approximates the negative of the minimizing output. When \(J_0=0\) the inverse estimate has zero cost and zero first derivative. Both quadratic diagonal terms in the errors are absorbed exactly and the full mixed term enters the off-diagonal block of \(G\).
+
+If \(f\) never vanished, the continuous self-map \(-\mathcal Y^*f/\|\mathcal Y^*f\|\) of the ball would have a fixed point by Brouwer. At that boundary point \(\langle Y,f\rangle\le(\|\mathcal Y^{-1}Y_0\|-1)\|\mathcal Y^*f\|<0\), a contradiction. At a zero, \(WQ^{-1/2}\) is a correcting isometry. This reasoning also works if strict positivity is established directly on the actual residual.
+
+\subsection{2. A general certificate for reaching prescribed disjoint supports}\label{a-general-certificate-for-reaching-prescribed-disjoint-supports}
+
+For a diagonal pair use labels \(a_j=(A_{jj},B_{jj})^T\). For \(z\in\mathbb C^2\) define \[h(z)=(|z_1|^2,|z_2|^2,\Re(\bar z_1z_2),\Im(\bar z_1z_2))\] and \[
+ H(m)=\begin{pmatrix}m_1&(m_3-i m_4)/2\\(m_3+i m_4)/2&m_2\end{pmatrix},
+ \qquad z^*H(m)z=m\cdot h(z).
+\] The sign in this two-component column convention is the transpose of the block-row convention of §1.
+
+For each group of a prescribed list of disjoint supports \(I_g\), choose real normals \(m_g\in\mathbb R^4\), positive diagonal \(T_g=\operatorname{diag}(s_g,t_g)\), and real \(b_g\) such that \[
+ \sum_g m_g=0,\qquad \sum_g\operatorname{tr} T_g=1,\qquad
+ T_g-H(m_g)\succ0.
+\] For \(j\in I_g\) put \[
+ c_j=(T_g-H(m_g))^{-1}T_g a_j,\qquad
+ a_j^*T_g(c_j-a_j)\le b_g. \tag{2}
+\] The left side is real. Completing the square in the two output entries on each physical row gives, for any unit vector \(x\) supported on \(I_g\), \[
+ m_g\cdot\mathcal H(Cx,Dx)\le b_g+r^2\operatorname{tr}T_g.
+\] In fact the penalty subtracted before maximizing is \(s_g\|E_1x\|^2+t_g\|E_2x\|^2\). Outside the support the optimal output entries are zero, so arbitrary off-support leakage is covered. If all these vectors form one code, their compressed scalars coincide. Summation yields \(r^2\ge-\sum_g b_g\).
+
+\textbf{Attainment criterion.} Suppose all inequalities (2) are equalities and there exist positive weights \(p_j\) with \(\sum_{j\in I_g}p_j=1\) in each group, a common \(\lambda\) and a positive \(\delta\) with \[
+ \sum_{j\in I_g}p_j h(c_j)=\lambda,\qquad
+ \sum_{j\in I_g}p_j |(c_j-a_j)_i|^2=\delta
+                   \quad(i=1,2). \tag{3}
+\] Then the distance to this support pattern is exactly \(\sqrt\delta\). Choose any phases and write \(X=[x_g]\), where \(x_g(j)=\zeta_j\sqrt{p_j}\) on its support and zero elsewhere. Set \(E_i x_g\) equal to the vector with entries \((c_j-a_j)_i x_g(j)\) on this support and zero elsewhere. Extend by zero on the orthogonal complement of the columns of \(X\). Each perturbation has norm \(\sqrt\delta\), as the images are mutually orthogonal with equal lengths. All code equations follow by (3) and disjointness. Equality holds in the completed squares, so \(m_g\cdot\lambda=b_g+\delta\operatorname{tr}T_g\) and \(\delta=-\sum_g b_g\).
+
+There is also a stationarity identity. Let \(\widehat H_a\) denote the four Hermitian products for this attaining pair. Then \[
+ \sum_a m_{ga}(\widehat H_a-\lambda_a I)x_g=0 . \tag{4}
+\] Indeed \(H(m_g)c_j=T_g(c_j-a_j)\). On expanding the adjoint output map, its unperturbed part contributes \(a_j^*T_g(c_j-a_j)x_g(j)=b_g x_g(j)\) and the remaining part contributes \(\delta\operatorname{tr} T_g\,x_g\) because \(E_i^*E_i x_g=\delta x_g\).
+
+\subsection{3. Turning attainment into stationary boundary contact}\label{turning-attainment-into-stationary-boundary-contact}
+
+This applies to any disjoint pattern satisfying (2)--(3). Write \(\mathcal M_a=\operatorname{diag}_g(m_{ga})\), \(\mathcal T_i=\operatorname{diag}_g((T_g)_{ii})\). Take \(\alpha>0\) and an invertible complex \(k\times k\) matrix \(J\). At a distinguished sphere point impose the values \[
+\begin{aligned}
+ W_*&=XJ, & L_*&=\lambda-\delta e,\\
+ Y_{*a}&=-\alpha J^{-1}\mathcal M_a J^{-*},&
+ D_{*i}&=\alpha J^{-1}(\mathcal T_i-\mathcal M_i)J^{-*},\\
+ U_*&=-[E_1 W_*,E_2 W_*].
+\end{aligned} \tag{5}
+\] Then \(D_{*i}-Y_{*i}\succ0\), and \(G_*\succ0\) by congruence to the blocks \(\alpha(T_g-H(m_g))^T\). Furthermore \(P_*=U_*G_*\), directly from \(H(m_g)c_j=T_g(c_j-a_j)\) in the row convention. All steps of §1 are equalities at this point and radius \(\sqrt\delta\).
+
+\textbf{Stationarity lemma.} The value in (1) and all its first derivatives with respect to the entries of the trial matrices vanish at (5) for \(r^2=\delta\).
+
+For the actual attaining pair, \(\langle Y,f\rangle\) vanishes by (3). Its \(Y\) derivative vanishes for the same reason and its \(L\) derivative vanishes by \(\sum_g m_g=0\). Its \(W\) derivative vanishes by (4), since the gradient is \(2\sum_a(\widehat H_a-\lambda_a I)W_*Y_{*a}\). The subtracted diagonal terms have zero first derivative since \((\delta I-E_i^*E_i)W_*=0\). Completing the square discards a squared norm with zero argument. The inverse estimate also discards a quadratic expression in \(J_0\) with zero argument. This proves the lemma, including variations of the multipliers.
+
+The first-order cancellations in this lemma will be used in §7.
+
+\subsection{4. Certified ten-site solution}\label{certified-ten-site-solution}
+
+Run the Python standard-library program \texttt{contact.py}. In the ordering of the displayed groups the unknowns are the first two normals, six diagonal penalties, \(\delta\), ten probabilities, three scores and the real and imaginary parts of the two components of the ten \(c_j\). The last normal is minus the sum of the first two. The 68 equations are the penalty and probability normalizations, \((T_g-H(m_g))c_j=T_ga_j\) with real coordinates multiplied by two, the score equalities, and (3) with the first group's moments used as \(\lambda\).
+
+For reproducibility, the verifier constructs the cubic polynomial system \(F\) over the integers. It uses decimal inversion only to generate a candidate integer matrix \(B_0\) with implicit denominator \(10^{28}\). For \(B\) the resulting rational matrix, the rational center \(z\) and \(h=10^{-55}\), the integer tests prove \[
+ \|z\|_\infty<5,\quad\|B\|_\infty<10^8,\quad
+ \|I-BF'(z)\|_\infty<1/4,\quad\|BF(z)\|_\infty<h/4 .
+\] These are induced row-sum norms for matrices. On the box of radius ten about zero the Jacobian has Lipschitz constant at most \(60000\) in these norms. Indeed the absolute coefficient sum in each component is at most \(1000\) and every degree-three monomial contributes at most \(6\cdot10\) to the sum of its second partials. Hence \(x\mapsto x-BF(x)\) contracts the closed \(h\)-box about \(z\) into itself. The derivative test also implies invertibility of \(B\). The fixed point is an exact zero. Positivity of the penalties, weights and \(\delta\) follows with margins above \(0.009\). For \(T_g-H(m_g)\) the diagonal entries at the center exceed \(1/40\) while the off-diagonal moduli are below \(1/50\). These inequalities have ample margin for the box error. The two endpoint squares used to enclose \(d=\sqrt\delta\) are compared by integer arithmetic.
+
+\subsection{5. The diagonal distance}\label{the-diagonal-distance}
+
+Here the perturbations must be diagonal. We use the same support groups as in §2 and fresh contact data for this restriction. In this section \(\delta=d_{\rm diag}^2\) at the certificate.
+
+\subsubsection{A site-dependent dual}\label{a-site-dependent-dual}
+
+Write \(T_j=\operatorname{diag}(s_j,t_j)\), using a separate penalty for each included site. Let \(m_g\) be three normals whose sum is zero. Assume \(T_j\succ0\) and \(T_j-H(m_g)\succ0\) for \(j\in I_g\). As in the earlier support calculation, define \[
+ (T_j-H(m_g))c_j=T_j a_j .
+\] Suppose both squared component displacements \(|(c_j-a_j)_i|^2\) equal the same positive \(\delta\) for every included site, and \(m_g\cdot h(c_j)\) is constant within each group. Suppose also that positive weights \(p_j\) sum to one in each group and yield a common moment vector \(\lambda=\sum_{j\in I_g}p_j h(c_j)\). Then \(d_{\rm diag}=\sqrt{\delta}\).
+
+Indeed take diagonal entries \(c_j\) at those sites and leave the omitted site unchanged. The vectors with entries \(\sqrt{p_j}\) on their respective groups give a code. Conversely, each permitted diagonal label \(z_j\) at radius \(r\) satisfies \[
+ m_g\cdot h(z_j)\le m_g\cdot\lambda+
+ (r^2-\delta)\operatorname{tr}T_j .
+\] The completed square has its maximum at \(c_j\), and the assumed within-group equality identifies its score with \(m_g\cdot\lambda\). If \(r<\sqrt\delta\) the bound is strict below \(m_g\cdot\lambda\) at every included site. Averaging with the actual squared entries of the putative correcting vectors and summing over groups contradicts \(\sum_gm_g=0\). This argument permits zero components in the putative code.
+
+\subsubsection{Certificate}\label{certificate}
+
+Run \texttt{python\ -B\ diagonal.py} with NumPy and \texttt{contact.py}. The 79 coordinates are the two independent normals, \(\delta\), ten weights, twenty diagonal penalty entries and the forty real coordinates of the ten complex labels. The verifier imposes the three probability normalizations and \(\sum_jp_j\operatorname{tr}T_j=1\), the forty real linear-in-label equations, the twenty squared-displacement equations, seven score equalities within groups and eight common moment equalities. All these equations have degree at most three.
+
+The same contraction argument as in §4 works with a box radius \(10^{-55}\). A numerical inverse is used only to propose a rational preconditioner. Over integers the checker verifies the coefficient sum bound \(1000\), center norm below five, preconditioner norm below \(10^8\), Jacobian defect below \(1/4\) and preconditioned residual below one quarter of the box radius. All norms are infinity norms and their induced matrix norms. Positivity and strict diagonal dominance of the site matrices are checked at the center with margins exceeding \(.004\) before the small box error. Integer comparisons of squares yield the stated interval.
+
+\subsection{6. Local passage through the diagonal contact}\label{local-passage-through-the-diagonal-contact}
+
+Take the exact ten participating labels from §5 and let the entries at site 4 vary in the two closed disks of radius \(d_{\rm diag}\) about their original entries. For every pair in a neighborhood of this compact family there exists a three-dimensional code. This includes general complex perturbations of the reference pairs.
+
+Order the sites as in the three displayed groups, namely \(1,6,8,3,7,10,11,2,5,9\), followed by the omitted site when needed. On a participating site let row \(j\) of \(X\) be \(\sqrt{p_j}e_{g(j)}^T\), with groups numbered 1 to 3. Its omitted row is zero. Let \(B_a\) be the four Hermitian products of §1 for the reference pair minus \(\lambda_a I\). Let \(\rho_j\in\mathbb R^4\) collect their four diagonal entries at site \(j\), and let \(m\) be the tuple of diagonal three-by-three matrices whose diagonals at \(g\) give the normals \(m_g\) of §5. Thus \(\sum_g m_g=0\), \(\sum_{j\in I_g}p_j\rho_j=0\) and \(m_{g(j)}\cdot\rho_j=0\) on the participating sites.
+
+\subsubsection{Differential}\label{differential}
+
+For \(W=X+Y\) the residual is \(F_a=W^*(B_a-s_a I)W\), with free real shifts \(s\). At zero the differential \(L\) has range \(m^\perp\). Indeed write \(Y_j=\sqrt{p_j}v_j\) on participating rows. The omitted row makes no linear contribution. The diagonal output at group \(g\) is \[
+ 2\sum_{j\in I_g}p_j \rho_j\,\Re v_{jg}-s .
+\] Write \(J\) for this real matrix on ten real variables and \(s\). Its columns are orthogonal to \(m\). On each pair \(g<k\) the complex output above the diagonal has the four-row matrix \(V_{gk}\) of columns \(p_j \rho_j\) from both groups acting on \(v_{jk}\) in group \(g\) and \(\overline{v_{jg}}\) in group \(k\). These blocks have disjoint inputs. The rational tests below give \[
+ JJ^T+1000mm^T\succ .49^2 I,\qquad V_{gk}V_{gk}^T\succ .129^2 I
+\] with diagonal tuples vectorized. This proves the range assertion.
+
+\subsubsection{Two directions in the kernel}\label{two-directions-in-the-kernel}
+
+There are real \(U_\pm\) with \(L(U_\pm,0)=0\) and \[
+ \left\langle m,(U_+^* B_a U_+)_a\right\rangle>.0063,\qquad
+ \left\langle m,(U_-^* B_a U_-)_a\right\rangle<-.1.
+\] For \(U_+\) project the vector \$ 10\textsuperscript{\{-8\}(7481294,-29567807,-12248802,-8880696,-15640047,1002347,92710622)}T \$ orthogonally onto \(\ker V_{12}\). Use these real values as the off-diagonal variables for groups one and two. The curvature coefficient is \(\sum p_j v_j^2 m_{3-g(j)}\cdot \rho_j\) over those seven sites. For \(U_-\) put one unit entry at site 4 in column one. The coefficient is \(m_1\cdot \rho_4\).
+
+Run \texttt{saddle.py} with Python and NumPy. The integer diagonal checker supplies a center whose coordinates are then rounded down to multiples of \(10^{-14}\), with error from the exact point below \(2\cdot10^{-14}\). The script checks the matrix tests with \(.50,.130\) at this approximation by exact Schur complements. The label coordinates have modulus below five and the weights are probabilities. Each moment error is below \(10^{-12}\), each mean error below \(10^{-11}\) by the three terms from group one, and each \(p_j \rho_j\) error below \(10^{-10}\). Thus the errors in \(J,V\) are below \(10^{-8}\) in Frobenius norm and that in \(m\) below \(10^{-12}\). Apply the triangle inequality to the transposes, adjoining the row \(\sqrt{1000}m^T\) for the diagonal test.
+
+The uncorrected seven-vector has squared norm below 1.001, residual below \(10^{-7}\) at rounded data and curvature above .0064 there. Its orthogonal correction has norm below \(10^{-6}\) by the singular value estimate. The coefficient errors are below \(10^{-8}\) and each coefficient has absolute value below 2 since \(\|m\|<.032\) and \(\|\rho_j\|<40\). For the latter estimate each label component has modulus less than \(4.36\) by its displacement. The certificate also gives \(0<\lambda_1,\lambda_2<6\) and \(|\lambda_3|,|\lambda_4|<.51\) allowing rounding, so every entry of \(\rho_j\) has modulus below 20. Thus the curvature changes by less than \(10^{-5}\). At site 4 the test at the original entries gives less than \(-.19\) and \(\|m_1\|<.026\). Changing both entries by at most \(.117\) changes each moment by less than 1.1 by expanding the product difference and bounding entry moduli by 4.36. This gives the uniform negative bound.
+
+\subsubsection{Passage through the saddle}\label{passage-through-the-saddle}
+
+Let the physical pair also vary as a parameter, using its four products in \(F\) with the same fixed reference scalars. Project \(F\) onto \(m^\perp\). On any fixed complement of \(\ker L\) the derivative of this projected system is invertible. By the real implicit function theorem it can be solved for the complement variables as smooth functions of the kernel variables and the physical pair. At the reference pair these functions vanish to second order in the kernel variables. Pairing with \(m\) kills their linear contribution to the remaining equation. Along \((tU_\pm,0)\) this scalar equation therefore has values \[
+ t^2\left\langle m,(U_\pm^* B_a U_\pm)_a\right\rangle+O(t^3).
+\] Fix a sufficiently small positive \(t\). The opposite signs persist for all nearby complex pairs, so the segment joining the two kernel coordinates contains a zero of the remaining equation. The resulting \(W\) has full column rank and can be right normalized to an isometry. The opposite signs also show that the local level set at the contact carries an indefinite quadratic part after removing the regular equations.
+
+Compactness gives a neighborhood of positive uniform thickness around this family. This is a local existence statement. It does not require a reduction of all possible failures to the family.
+
+\subsection{7. Local signature at the general contact}\label{local-signature-at-the-general-contact}
+
+Return to the contact in §§2--4, with \(\delta=d^2\). At \(r=d\) and \(b=L+\delta e\in\mathbb R^4\), consider the physical boundary test \[
+ \langle Y(u),\mathcal H(CW(u),DW(u))-b(u)W(u)^*W(u)\rangle>0
+ \tag{6}
+\] for every physical pair in the closed \(d\)-ball at a given test parameter \(u\). Here \(b\) is a four-vector of real variables. The obstruction concerns the actual errors before any inequality is applied. A family chosen after seeing the errors has different quantifiers.
+
+\subsubsection{The physical minimum near contact}\label{the-physical-minimum-near-contact}
+
+At fixed \((W,b,Y)\) write \(Q=W^*W\), \(K=\mathcal H(AW,BW)\), \(P=[AW,BW]\Xi(Y)\) and let \(m(W,b,Y)\) be the minimum of the left side of (6) over the physical ball. Near contact \(W\) has full rank. The possible outputs \(S_i=E_iW\) are exactly those with \(S_i^*S_i\preceq\delta Q\). Extend the map \(Wv\mapsto S_i v\) by zero on the orthogonal complement.
+
+For a pair of positive definite Hermitian multipliers \(N_1,N_2\) define \[
+ G=\Xi(Y)+\operatorname{diag}(N_1,N_2),\qquad
+ \Psi=\langle Y,K-bQ\rangle-\delta\operatorname{tr}(Q(N_1+N_2))
+       -\langle PG^{-1},P\rangle .
+\] Require \(G\succ0\). Subtracting the two constraint slacks and completing the square as in §1 gives \(\Psi\le m\). The derivative in \(N_i\) is \(S_i^*S_i-\delta Q\) for \(S=-PG^{-1}\). At an interior stationary multiplier, these outputs are feasible and attain equality. At contact such a multiplier is the pair \(D_{*i}-Y_{*i}\) of §3.
+
+We use the following symmetries to calculate the Hessian. A common right change \(W\mapsto WJ\) with \(J\) invertible, accompanied by \(Y_a\mapsto J^{-1}Y_a J^{-*}\) and the same congruence on the multipliers, preserves \(\Psi\) and \(m\). A diagonal unitary on the rows of \(W\) preserves both functions because it commutes with \(A,B\) and merely conjugates the set of perturbations. Positive scaling of \(Y\) and both multipliers scales both functions by the same factor. Use these operations to work at the real nonnegative frame \(X\) with \(\alpha=1\) and \(J=I\). Thus \(Y_a=-\mathcal M_a\), \(N_i=\mathcal T_i\), \(b=\lambda\).
+
+\subsubsection{Removing the symmetries}\label{removing-the-symmetries}
+
+For an included site \(j\) in group \(g\), write the corresponding row of \(W\) as \(\sqrt{p_j} w_j\) with \(w_j=e_g^T\) at contact. The omitted site has no scale factor and has row zero at contact. The 98 real coordinates in \texttt{inertia.py} describe the following local slice.
+
+\begin{itemize}
+\tightlist
+\item
+  Fix the three rows \(w_1,w_3,w_2\) to the three standard basis rows, respectively. The corresponding three-by-three matrix is near identity so right multiplication can impose this condition.
+\item
+  On the seven other included rows make the entry of \(w_j\) in column \(g\) positive real by a row phase. The omitted row stays free. There are \(66-18-7=41\) real frame coordinates.
+\item
+  Keep \((Y_1)_{11}=-m_{11}>0\) at its contact value by positive scaling. There are 35 free real test coordinates, four coordinates of \(b\) and 18 of \(N_1,N_2\).
+\end{itemize}
+
+These normalizations are smooth on an open neighborhood. Any extra row symmetries fixing the contact require no further normalization.
+
+\subsubsection{Inertia calculation}\label{inertia-calculation}
+
+Here is the quadratic Taylor term of \(\Psi\) in these coordinates. For increments \(v_j,y,\beta,n\) of \(w_j,Y,b,N\) set \[
+ U=\Xi(Y),\quad \dot U=\Xi(y),\quad
+ M=\sum_a b_aY_a+\delta(N_1+N_2),\quad
+ \dot M=\sum_a (b_a y_a+\beta_aY_a)+\delta(n_1+n_2).
+\] For an included row put \(z=w_j\), \(\ell=[(a_j)_1v_j,(a_j)_2v_j]\), \(c=[(c_j)_1z,(c_j)_2z]\), \(s=[(c_j-a_j)_1 z,(c_j-a_j)_2 z]\). For the omitted row use \(z,c,s=0\) and the same rule for \(\ell\). Define \[
+ L_j=\ell U+c\dot U+s\operatorname{diag}(n_1,n_2).
+\] The quadratic term is \[
+ -\sum_a\beta_a\operatorname{tr}(y_a)+
+ \sum_j p_j\operatorname{Re}\left(
+  \ell U\ell^*-v_j M v_j^*
+  +2\ell\dot U c^*-2 v_j\dot M z^*
+  -L_jG^{-1}L_j^*\right), \tag{7}
+\] where the omitted row has weight one. To obtain this formula hold the minimizing physical output fixed at contact in the completed-square expression. Varying the minimizer then subtracts the last term, since \(L_j\) is the first variation of the stationary equation at the old output. The first term outside the sum uses \(X^*X=I\). All first derivatives vanish by the contact identities of §§2--3, including the multiplier equation.
+
+Run \texttt{python\ -B\ inertia.py} with NumPy and python-flint (tested with 0.9.0). The script encloses the coefficients of (7) at 210-bit ball precision using the full contact box of radius \(10^{-55}\). Each Hermitian coordinate uses either an elementary diagonal or a pair of symmetric real or conjugate imaginary entries. The script constructs the real symmetric matrix of (7) and its restriction to the final 18 coordinates. Approximate eigenvectors merely propose a real change of basis. After rounding to a grid of \(10^{-13}\), the interval congruence is tested for strict row diagonal dominance with signed diagonal entries. Each transformed matrix is nonsingular, so the proposed changes of basis are invertible. Scaling all off-diagonal entries continuously to zero preserves nonsingularity by the same inequalities. The signs therefore give the exact inertia.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Variables & Positive & Negative \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+All 98 coordinates & 35 & 63 \\
+18 multiplier coordinates & 0 & 18 \\
+\end{longtable}
+}
+
+The implicit function theorem applied to stationarity in \(N\) gives smooth multipliers on a neighborhood, still satisfying both strict positivity requirements. By the multiplier argument above the stationary value is the actual physical minimum. Its quadratic term is the Schur complement of the 18-coordinate restriction. By inertia additivity it has 35 positive and 45 negative directions, with no kernel on the 80-coordinate slice.
+
+\subsubsection{A local obstruction with explicit hypotheses}\label{a-local-obstruction-with-explicit-hypotheses}
+
+Take the contact in the normalized coordinates above. Let \(\pi\) project the 80-dimensional slice onto the 35-dimensional positive eigenspace of the quadratic term of the physical minimum \(m\). On the complementary space this term is negative definite. Taylor's theorem implies \(m\le0\) at all nearby slice points with \(\pi=0\). The positive scaling used to normalize \(Y\) preserves signs.
+
+For example, take a small closed 35-dimensional disk in that positive eigenspace, centered at the origin. It defines test triples \((W,b,Y)\) through the slice. On the disk \(m\ge c\|u\|^2\) for some \(c>0\) by the same Taylor expansion. Its projection is the identity, so every sufficiently small continuous perturbation of this disk of triples still has a point with \(\pi=0\) after normalization. Indeed the straight-line homotopy of the projections on the boundary avoids zero, preserving degree one. At that point the compact physical ball supplies a pair violating strict positivity in (6).
+
+More generally take a \(C^1\) family of triples through the contact on a 35-dimensional parameter manifold with local coordinates \(u=0\) at the contact. Suppose its physical minimum is at least \(c\|u\|^2\) near zero for some \(c>0\). The bound persists up to a positive factor after normalization. The projection of the normalized family has an invertible derivative there. Otherwise a nonzero tangent vector in its kernel would give a nonpositive quadratic coefficient along that vector. A sufficiently small disk therefore has degree \(1\) or \(-1\), and the same obstruction persists for all sufficiently small uniform perturbations on the disk. This conclusion concerns one test family required to work for every physical pair. It leaves open selection among families according to the pair.
+
+\subsection{8. Sharp costs of continuous phase choices}\label{sharp-costs-of-continuous-phase-choices}
+
+A pointwise phase choice in a quadratic error bound might depend discontinuously on the testing parameter. We measure the worst possible increase incurred by requiring continuity. In this section the symbols \(Q\), \(m\) and \(s\) have independent definitions.
+
+\subsubsection{Two sharp factors}\label{two-sharp-factors}
+
+Let \(m>k\ge1\) be the number of used sites and the frame size. Take positive budgets \(q_j\), set \(Q=\operatorname{diag}(q_j)\), and fix one or more displacements \(\Delta_i\) on the used columns with \[
+ s^2=\sum_i\|\Delta_i Q^{1/2}\|_F^2>0.
+\] For a full-rank \(m\) by \(k\) matrix \(W\) set \[
+ h(W)=\max_j\|W(j,:)\|^2/q_j,\qquad
+ D(W,S)=\frac{\sum_i\|\Delta_i S W\|_F^2}{s^2 h(W)}
+\] for diagonal unitary \(S\). Left unitary factors on the displacements do not affect this functional. At every single \(W\) one can achieve \(D\le1\) by averaging the squared norms over the \(m\) Fourier phases. Indeed set \(S_{\ell,jj}=\exp(2\pi i\ell j/m)\) for \(0\le\ell<m\). Orthogonality cancels the off-diagonal terms and gives mean numerator \(\sum_{i,j}\|\Delta_i(:,j)\|^2\|W(j,:)\|^2\le s^2 h(W)\). A displacement supported in one maximizing column shows sharpness.
+
+Let the parameter space be the unit sphere of \(\mathbb R^p\) with \(p\ge\max(3,2(m-1))\). For each frame family and displacement tuple take the infimum over continuous choices \(S(z)\) of the supremum on the sphere of \(D(W(z),S(z))\). Then take the supremum over these data.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  For \textbf{affine} families of full rank on the entire closed ball this value is \(m\).
+\item
+  For \textbf{continuously normalized} families, \(W^*Q^{-1}W=I_k\) on the entire closed ball, this value is \(m/k\). The extremal example is the weighted normalization of an affine family.
+\end{enumerate}
+
+Both lower bounds use just one nonzero rank-one displacement. Even a choice continuous only on the testing sphere incurs the stated loss. For ten sites and three columns in 36 real variables the factors are 10 and \(10/3\). These are worst-case factors over the indicated frame classes. A particular family may have a smaller loss.
+
+\subsubsection{Proof}\label{proof-2}
+
+Write \(H=Q^{-1/2}W\). For every \(S\) the numerator is at most \(s^2\|H\|_{\rm op}^2\). The squared operator norm is at most \(\|H\|_F^2\le m h(W)\), and in the normalized case it is one while \(h(W)\ge k/m\). These upper bounds already hold for constant phases.
+
+Here is the constraint on phases used in both examples. Use \(d\) disjoint pairs of real coordinates on the ball to form complex variables \(z_1,\ldots,z_d\), scaled by \(\sqrt d\). On the sphere, setting the remaining coordinates to zero, we have a torus on which these variables run independently through the unit circle. For any continuous diagonal phases on the sphere, their ratios to a fixed anchor phase have continuous real arguments, since the sphere is simply connected. On this torus there is a point where all \(d\) products of the variables with their respective phase ratios equal one. Indeed, for angles \(\theta\in\mathbb R^d\) let \(g(\theta)\) be the vector of those arguments evaluated on the torus. It is bounded and periodic. The map \(-g\) takes a large closed cube to itself, so at a Brouwer fixed point \(\theta+g(\theta)=0\).
+
+For the affine example let \(H\) have first column \((1,z_1,\ldots,z_{m-1})^T\), and remaining columns \(\epsilon e_2,\ldots,\epsilon e_k\), where \(\epsilon>0\). This has full rank throughout the ball by its first \(k\) rows. Take \(\Delta Q^{1/2}=s v{\bf 1}^*/\sqrt m\) for a unit output vector \(v\), all other displacements zero. Use the first site as anchor. At the point just found the first column contributes \(m s^2\) to the numerator, and \(h(W)\le1+\epsilon^2\). Let \(\epsilon\) decrease to zero.
+
+For the normalized example start with the first \(k\) columns \(F\) of the unitary Fourier matrix of order \(m\). The first \(k\) rows are independent by the Vandermonde determinant. Choose a unit \(a\in\mathbb C^k\) orthogonal to the conjugate transposes of the first \(k-1\) rows. Then \(u=Fa\) has unit norm and vanishes on those rows. Put \[
+ T=\operatorname{diag}(1,\ldots,1,z_1,\ldots,z_{m-k}),\quad
+ H=TF(F^*T^*TF)^{-1/2},\quad W=Q^{1/2}H.
+\] The first \(k\) diagonal entries are fixed at one, so the inverse square root exists continuously on the ball. On the torus \(H=TF\), and \(h(W)=k/m\). Take \(\Delta Q^{1/2}=s v u^*\). Use site \(k\) as anchor. At the simultaneous alignment point \(STu\) is a phase times \(u\). Hence \(|u^*SHa|=1\). This gives the lower bound \(m/k\) exactly.
+
+The counterexamples survive an operator-norm restriction when the reference shifts are diagonal. Let \(B\) be the diagonal matrix of nonzero reference shifts for one error, as a map into the matching output rows. In either example let \(u\) be the unit vector on the right of the rank-one displacement, and take \(b=Q^{-1/2}u/\|Q^{-1/2}u\|\). Set \[
+ \Delta=-tBbb^*,\qquad 0<t\le2 .
+\] Then \(\Delta Q^{1/2}\) has the required form with \(v=-Bb/\|Bb\|\), and \(s=t\|Bb\|/\|Q^{-1/2}u\|\). Also \(\|B+\Delta\|_{\rm op}\le\|B\|_{\rm op}\) by the contraction \(I-tbb^*\). Other shifts may be left unchanged. The nonzero displacement can therefore be arbitrarily small. The sharp factors apply to this intermediate norm estimate alone. They impose no general obstruction to code existence.
+
+\clearpage
+\section{III. Excluding a fourth dimension by an adaptive cover}\label{iii.-excluding-a-fourth-dimension-by-an-adaptive-cover}
+
+For the pair \(A,B\) and distance \(d_4\) of \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/proof.md}{the companion upper bound}, we prove \[
+                d_4>0.2740396030.
+\] This is a strict bound on the first appearance of a four-dimensional code. It makes no claim that a three-dimensional code persists all the way to this radius.
+
+We use the outer simplex and row argument of \href{https://github.com/gawakkyu0603-bit/physics/blob/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded/lifted.pdf}{Soga, §6}, which gave \(0.27125\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{Zhang and Cui, \#8491} verified \(0.27126\) with the same data. We change the subdivision, use an adaptive second level of splits and recompute the row spaces and separating matrices. The new cover uses 47 leaves. We also bracket the loss of positivity for this particular finite certificate within \(10^{-10}\).
+
+\subsection{Four real parameters}\label{four-real-parameters}
+
+Suppose \(C,D\) differ from \(A,B\) by at most \(r\) in each operator norm and have a common correcting four-plane. On it write \(\lambda\) for the four scalar compressions of \(C^*C,D^*D,\Re(C^*D),\Im(C^*D)\), with Hermitian real and imaginary parts. The entries of the diagonal pair are encoded as real and imaginary parts in SITES in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/exclusion/check.py}{check.py}.
+
+Each of the five rows \((a,b,c,d,s,t)\) in PLANES gives one constraint. Put \[
+ H=\begin{pmatrix}a&(c-id)/2\\(c+id)/2&b\end{pmatrix},\quad
+ T_0=\operatorname{diag}(s,t),\]\[
+ a_j=(A_{jj},B_{jj})^T,\quad
+ g_j=a_j^*\big[T_0(T_0-H)^{-1}T_0-T_0\big]a_j.
+\] We check \(T_0\succ0\) and \(T_0-H\succ0\). Then \[
+ (a,b,c,d)\lambda\le g_{(8)}+(s+t)r^2,
+\] where the scores are ordered increasingly. Indeed, choose a unit code vector \(x\) supported on the eight smallest sites by \(4+8>11\). On each output coordinate apply the square completion \[
+ z^* H z - (z-a_j x_j)^*T_0(z-a_j x_j)\le g_j|x_j|^2
+\] to \(z=((Cx)_j,(Dx)_j)^T\), and sum. The cost of the perturbations is bounded by the norm hypotheses.
+
+The normals sum to zero, every four are independent, and the right sides have positive sum. The nonnegative slacks therefore parametrize a simplex. Solving each four-row equality system gives its five vertices.
+
+\subsection{Row restrictions}\label{row-restrictions}
+
+At a leaf choose subspaces \(L_j\subset\mathbb C^4\) with dimension sum greater than 28. Four columns in the code span a matrix space of dimension 16. Requiring the transpose of row \(j\) to belong to \(L_j\) costs at most \(44-\sum_j\dim L_j<16\) constraints. This leaves a nonzero matrix \(X\) even if it lacks full column rank. Denote the transposed rows of \(X,CX,DX\) by \(p_j,u_j,v_j\) without conjugation.
+
+For Hermitian four-by-four matrices \(S,T,K_1,\ldots,K_4\), \(S,T\succ0\), set \[
+ M=\begin{pmatrix}K_1&(K_3-iK_4)/2\\(K_3+iK_4)/2&K_2\end{pmatrix},
+ \qquad K(\lambda)=\sum_a\lambda_aK_a.
+\] For \(\alpha=A_{jj},\beta=B_{jj}\) use the form \[
+ \begin{aligned}
+ F_j(p,u,v)={}&(u-\alpha p)^*S(u-\alpha p)+(v-\beta p)^*T(v-\beta p)\\
+ &+p^*[K(\lambda)-r^2(S+T)]p
+ -\binom{u}{v}^*M\binom{u}{v}.
+ \end{aligned}
+\] The sum on the chosen rows is nonpositive. Indeed the first two terms cost at most \(r^2\sum_j p_j^*(S+T)p_j\), by factoring the weights and applying the operator bounds to linear combinations of columns. The remaining terms cancel by the four code products. In particular \((CX)^*DX=(\lambda_3+i\lambda_4)X^*X\), giving the positive \(\lambda_4K_4\) in the cancellation. This explains why the transpose convention and the sign of \(iK_4\) matter.
+
+Strict positivity on \(L_j\oplus\mathbb C^4\oplus\mathbb C^4\) for every \(j\) contradicts that sum since \(X\ne0\). For a fixed leaf these inequalities need only be checked at its vertices by affinity. The row spaces and matrices can vary between leaves. Compactness of the frame space and boundedness of the perturbations in finite dimensions imply attainment of \(d_4\), hence the strict distance bound.
+
+\subsection{Subdivision and arithmetic}\label{subdivision-and-arithmetic}
+
+Run the adjacent check.py with Python 3.10 or later and assertions enabled. Its input \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/exclusion/branches.json}{branches.json} has eleven outer entries. For a nonterminal entry \([i,j,a,b]\) specifies the point a fraction \(a/b\) along the edge from vertex \(i\) to vertex \(j\), numbered from zero. The retained cell replaces \(i\) by that point. The continuing simplex replaces \(j\) instead. The last entry takes all of the remainder. Each retained cell has its own binary tree, with a pair of indices denoting a midpoint split under the same convention. Both children include the common face. The first four-by-four array for each leaf encodes \(S\), followed by \(T\) and the four \(K\) matrices. Upper entries store the real parts and strict lower entries store imaginary parts for the lower triangle. The common positive scale cancels. Each row basis is a pair of real and imaginary integer arrays. Positivity of the restriction itself implies column independence.
+
+For each of the 47 leaves, check both weights and the \(5\cdot11\) restricted blocks. A positive multiple of each Hermitian form is tested by fraction-free elimination over Gaussian integers. All 2,585 restricted matrices pass at \(r=0.2740396030\).
+
+The same data have a negative determinant at \(r=0.2740396031\) for outer index 9, following the right, left, left, right, right branches, at vertex zero and site eleven. The verifier checks positive leading pivots except for the last, which is negative. The unscaled matrices are affine in \(r^2\) because the vertex solves and all affine splits have fixed coefficients. Hence a fixed direction changing from positive to negative there stays negative beyond that point. The certificate cannot extend to that larger radius. This last obstruction does not apply to a different certificate or supply a physical four-plane.
+
+\clearpage
+\section{IV. The first four-dimensional code near the eleven-site pair}\label{iv.-the-first-four-dimensional-code-near-the-eleven-site-pair}
+
+This is a partial result for \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-273}{PC-273}. We study the fixed center of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{issue 943}, with the same scale as \href{https://github.com/gawakkyu0603-bit/physics/blob/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded/lifted.pdf}{Soga, Table 1 and §§6--7}. The earlier \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943\#issuecomment-7867586196}{19 December supplement} gave \(d_4<0.343939591\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{Zhang and Cui} proved \(d_4>0.27126\) and exact maximum dimension three throughout the closed \(0.09445\) ball. Here we improve the upper bound and determine a restricted distance globally.
+
+\subsection{1. Results}\label{results}
+
+Let \(A,B\) be diagonal on \(\mathbb C^{11}\). Their entries in order are \[
+\begin{aligned}
+a&=(-1-i,3+i,-2+3i,-3-2i,-3+i,3+3i,1-i,-2+3i,-i,-3+i,-3i),\\
+b&=(-2i,-1,3+3i,1-2i,2i,-2-3i,i,1+i,2+i,-3-3i,-1+2i).
+\end{aligned}
+\] For a four-plane \(P\) let \(d(P)\) be the minimum of \(\max(\|C-A\|_{\rm op},\|D-B\|_{\rm op})\) over complex matrices whose four products \(M^*N\) for \(M,N\in\{C,D\}\) compress to scalars on \(P\). The two errors may vary independently. The identity is absent from the list of errors. Set \(d_4=\min_P d(P)\). Compactness on bounded sets gives attainment.
+
+A \textbf{disjoint code} here means a four-plane admitting an orthonormal basis with pairwise disjoint coordinate supports. Equivalently, the eleven coordinate projections compressed to the code commute. Indeed, in a joint eigenbasis each compressed projection has at most one nonzero diagonal entry by its rank. Let \(d_{\rm dis}\) be the minimum of \(d(P)\) over these codes. The perturbations remain arbitrary complex matrices in this minimization.
+
+\textbf{Theorem.} The unrestricted distance satisfies \[
+ d_4<0.342201610970707662612856074849.
+\] In particular the supremal radius guaranteeing maximum dimension exactly three is at most \(d_4\). For disjoint codes, \[
+ 0.350690877498236033793422152833
+ <d_{\rm dis}<
+ 0.350690877498236033793422152834.
+\] There is a unique optimal partition, up to ordering. It consists of \[
+ J=\{8,9\},\qquad I=\{1,4,11\},\qquad
+ K=\{2,3,10\},\qquad L=\{5,6,7\}.
+\] Every other partition requires distance \textbf{strictly larger than \(0.352\)}. Unused coordinates may be assigned to any support to make a partition. Consequently a minimizer uses all sites.
+
+\textbf{Structure of the improvement.} For a set of sites write a block of dimension \(m\) for an \(m\)-plane supported there. Take orthogonal sums on the indicated disjoint groups. The three rows give exact stationary codes, with distance in the open interval from each printed decimal to that decimal plus \(10^{-30}\). The case numbers index the data files.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Case & Blocks with dimensions & Lower endpoint for \(d(P)\) & Index \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+2 & \(J:1,\ I:1,\ K:1,\ L:1\) & \(0.350690877498236033793422152833\) & 4 \\
+0 & \(J:1,\ I:1,\ K\cup L:2\) & \(0.342229264141114291185678805868\) & 2 \\
+1 & \(J:1,\ I\cup K\cup L:3\) & \(0.342201610970707662612856074848\) & 0 \\
+\end{longtable}
+}
+
+Case 2 realizes \(d_{\rm dis}\) and the minimizing code is unique up to diagonal unitary transformations. Case 0 is a strict local minimum of \(d(P)\) within its block class, modulo the same symmetry. Case 1 is a strict local minimum among \textbf{all} four-planes modulo that symmetry. Global optimality for the last two classes remains open.
+
+The index counts negative real directions on the smooth locus of the equations in §4 where both residuals have all four singular values equal to the common distance. The first row has two such directions mixing \(K,L\) and two mixing \(I,L\). The second row has two mixing \(I\) with \(K\cup L\). These give actual decreases of \(d(P)\) upon allowing the mergers. The index statement concerns constrained second variation. It does not presume differentiability of the maximum of two operator norms.
+
+The unrestricted upper bound, the interval for \(d_{\rm dis}\) and the separation of all other partitions follow already from §§2--3 and \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/elementary.py}{elementary.py}, using only Python integer arithmetic. The stationary codes, uniqueness and indices use \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/check.py}{check.py} in addition.
+
+\subsection{2. Frame formulation and three direct upper bounds}\label{frame-formulation-and-three-direct-upper-bounds}
+
+Take an isometry \(X\) onto the code. Write \[
+ Z=(AX,BX),\quad Y=(Y_1,Y_2),\quad E_j=Y_j-Z_j,\quad
+ G=\begin{pmatrix}u&a'+ib'\\ a'-ib'&v\end{pmatrix}.
+\] The exact problem for \(d(P)^2\) is \[
+ \min R,\qquad Y^*Y=G\otimes I_4,\quad E_j^*E_j\preceq R I_4\quad(j=1,2).
+ \tag{1}
+\] Necessity follows by taking \(Y=(CX,DX)\). Conversely take \(C=A+E_1 X^*\) and \(D=B+E_2 X^*\). This also explains why an upper bound on \(d_4\) gives an upper bound on the radius for maximum dimension exactly three. No failure of three-dimensional existence follows.
+
+Each case in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/centers.json}{centers.json} supplies an integer vector \(x\) with common denominator \(D_0=2^{160}\) and a vector of multipliers. The first 264 entries of \(x\) encode the rows of \((X,Y_1,Y_2)\), in that order within each row, real then imaginary for each complex entry. The last five encode \((u,v,a',b',R)\). For these rational data let \(\epsilon=10^{-42}\). The script verifies the stated block supports of \(X\), \(G\succ (3/2)I\), \(R>0\), and \[
+ \|X^*X-I\|,\quad\|Y^*Y-G\otimes I_4\|,\quad
+ \|E_j^*E_j-RI\| < \epsilon
+\] by absolute row sums. It also verifies \(R<h^2-10^{-40}\) for the respective upper endpoint \(h\) in §1.
+
+Replace \(X\) by its polar isometry and \(Y\) by its polar isometry times \((G\otimes I_4)^{1/2}\). Each replacement changes the operator by less than \(\epsilon\). For \(Y\) one uses \(\|S^{1/2}-T^{1/2}\|\le\|S-T\|/(\sqrt{\lambda_{\min}(S)}+\sqrt{\lambda_{\min}(T)})\) on the two Grams. This follows by solving the Sylvester equation for the difference with the integral of \(e^{-t S^{1/2}}(S-T)e^{-t T^{1/2}}\) over \(t\ge0\). The polar correction of \(X\) preserves the block supports since \(X^*X\) is block diagonal. As \(\|A\|,\|B\|<5\), both corrected residuals are bounded by \(\sqrt{R+\epsilon}+6\epsilon<h\). Equation (1) gives all three direct upper bounds.
+
+\subsection{3. A global certificate over every disjoint partition}\label{a-global-certificate-over-every-disjoint-partition}
+
+We use the scalar completion of a square from \href{https://github.com/gawakkyu0603-bit/physics/blob/23bf92ab38243bfcd3414e054794942464011c52/OpenRSI-Physics/physics-commons-pc273/lifted-radius/expanded/lifted.pdf}{the lifted proof, §6}. For each support \(S_l\) choose \[
+ H_l=\begin{pmatrix}a&c+id\\c-id&b\end{pmatrix},\qquad
+ W_l=\operatorname{diag}(s,t),\quad s,t>0,\quad W_l-H_l\succ0,\qquad
+ \sum_{l=1}^4 H_l=0.
+\] The six scalar parameters may depend on \(l\). Let \(z_j=(a_j,b_j)^T\) and \[
+ q_{lj}=z_j^*\big[W_l-W_l(W_l-H_l)^{-1}W_l\big]z_j.
+\] For the \(l\)th unit basis vector \(v\) and each site \(j\), put \(y_j=((Cv)_j,(Dv)_j)^T\). Then \[
+ (y_j-z_j v_j)^* W_l(y_j-z_jv_j)-y_j^* H_l y_j
+ \ \ge\ q_{lj}|v_j|^2.
+\] Sum over the sites and the four vectors. The \(H_l\) terms cancel by scalar compression. The weighted residuals are bounded above by \(R\sum_l\operatorname{tr} W_l\). Hence \[
+ R\sum_l\operatorname{tr}W_l\ \ge\ \sum_l\min_{j\in S_l} q_{lj}.
+ \tag{2}
+\] The bound even allows the four output pairs of vectors to overlap arbitrarily.
+
+For the winning partition in order \(J,I,K,L\), the routine \texttt{lower} uses rational multipliers from the third case, correcting the last \(H_l\) to make the sum zero exactly. Their provenance is immaterial to (2). Each \(q_{lj}\) is rounded down by integer division in the common integer scale. The result exceeds the square of the claimed lower endpoint times the total weight.
+
+Here is the exhaustive check of all other partitions. A singleton at \(j\) implies that the combination \(b_jC-a_jD\) has norm on the code at most \(r(|a_j|+|b_j|)\) when \(R=r^2\). Indeed it has that bound on the coordinate vector at \(j\), and has constant norm on the unit sphere of the code. Thus \(b_jA-a_jB\) has norm at most twice that much on the code. Its fourth smallest diagonal modulus is a lower bound by intersecting the code with the span of the eight largest coordinates. For every \(j\) the square of this fourth smallest modulus exceeds \(8(44/125)^2(|a_j|^2+|b_j|^2)\), excluding singletons through \(0.352=44/125\).
+
+The remaining unordered partitions have sizes \((2,2,2,5)\), \((2,2,3,4)\) or \((2,3,3,3)\). The routine \texttt{partitions} chooses each subset by combinations, requiring increasing lexicographic order within equal sizes. It enumerates 56,980 possibilities. Each of the 86 lines in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/planes.txt}{planes.txt} consists of four sextuples \((a,b,c,d,s,t)\) as in (2). The script verifies all sign and balance conditions. It evaluates the minimum of the rounded scores on every subset by adjoining one site at a time. For each surviving partition, all permutations of the four modes are available. A single strict violation of (2) at \(r=44/125\) excludes that partition. Only \(J,I,K,L\) survives. Together with §2 this proves the global interval and separation.
+
+\subsection{4. Exact stationary frames}\label{exact-stationary-frames}
+
+For the remaining statements we isolate real zeros of quadratic systems. In this section \(x\) denotes the real vector of 269 \textbf{unscaled} variables of §2. Define \(F(x)\) by concatenating the Hermitian entries of \[
+ X^*X-I,\qquad Y^*Y-G\otimes I_4,\qquad
+ E_1^*E_1-RI,\qquad E_2^*E_2-RI.
+ \tag{3}
+\] Take the upper triangle in row order, with real part followed by imaginary part for off-diagonal entries. Thus \(F\) has \(16+64+16+16=112\) components. Its zero set is the locus mentioned in §1. Let \[
+ J(x)=F'(x),\qquad
+ \mathcal L(x,w)=R+w^TF(x),\qquad H(w)=\sum_j w_j F_j'' .
+\] Here \(w\in\mathbb R^{112}\). The code builds integer symmetric matrices \(F_j''\) by multiplying out (3). For example the imaginary part of \(\bar u v\) uses real-imaginary product minus imaginary-real product. The routine \texttt{evaluate} gives \(D_0^2 F\), \(D_0 J\), \(D_0 H\) and \(D_0^2\nabla_x\mathcal L\) on the rational data.
+
+\subsubsection{Fixing the symmetries}\label{fixing-the-symmetries}
+
+Let \((x_0,w_0)\) be a rational center. Simultaneously multiplying the rows of \(X,Y_1,Y_2\) by site phases or multiplying the three frames on the right by a common unitary preserves the problem. Let \(L_0\) have rows given by infinitesimal actions at \(x_0\), as real vectors. Include the eleven site phases and the usual skew-Hermitian generators of \(U(4)\), omitting one diagonal phase per block since the phase of a whole block is already represented by its row phases. For each off-diagonal pair take the real antisymmetric and imaginary symmetric generators with entries of modulus one. The gauge equations are \(L_0(x-x_0)=0\). Cases 2, 0 and 1 have respectively 23, 24 and 25 rows in \(L_0\).
+
+In the checker, blocks are labeled starting from zero. In case 2 the groups in order are \(J,I,K,L\). In case 0 they are \(I,K\cup L,J\), with code columns assigned labels \((0,2,1,1)\). In case 1 they are \(I\cup K\cup L,J\), with labels \((0,1,0,0)\). Entries in (3) acquire their block labels from their column indices, repeated for \(Y\).
+
+We solve for \(x,w,\nu\) by setting \[
+ \mathcal T=
+ \begin{pmatrix}
+ e_R+J(x)^T w+L_0^T\nu\\
+ F(x)\\ L_0(x-x_0)
+ \end{pmatrix}
+ =0,\qquad
+ \mathcal T'=
+ \begin{pmatrix}
+ H(w)&J(x)^T&L_0^T\\
+ J(x)&0&0\\
+ L_0&0&0
+ \end{pmatrix},
+ \tag{4}
+\] where \(e_R\) picks the last variable. The system has at most 406 variables. Here and below \(J(x)\) denotes a derivative and the site set \(J\) occurs without an argument.
+
+\subsubsection{Integer checks and existence}\label{integer-checks-and-existence}
+
+All numerical proposals in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/check.py}{check.py} are rounded to integer matrices with known scales. The arithmetic deciding the tests uses exact integers. For a symmetric matrix \(T\) the routine \texttt{pd} checks that a proposed congruence \(B T B^T\) has positive diagonal dominating the sum of magnitudes of all off-diagonal entries in each row. This proves positive definiteness and in particular forces \(B\) to be invertible. The routine uses a floating-point Cholesky factor only to propose \(B\).
+
+At \((x_0,w_0,0)\) let \(K_0=\mathcal T'\). Using the maximum norm and its induced matrix norm, the checker certifies \[
+ \|\mathcal T\|_\infty<10^{-45},\qquad
+ \|B\|_\infty<10^4,\qquad \|BK_0-I\|_\infty<1/4
+\] for a numerical inverse proposal \(B\) rounded to multiples of \(2^{-44}\). Thus \(\|K_0^{-1}\|_\infty<2\cdot10^4\). Each second partial of \(\mathcal T\) is bounded by 40 by the coefficient test. In the closed maximum-norm ball of radius \(10^{-40}\) about the center, \(K_0^{-1}(\mathcal T'-K_0)\) has norm at most \(2\cdot10^4\cdot40\cdot406^2\cdot10^{-40}<1/2\). Subtracting \(K_0^{-1}\mathcal T\) from the identity is a contraction there, since its displacement at the center is less than \(2\cdot10^{-41}\). This defines a unique zero \((x_*,w_*,\nu_*)\) in the ball. The last test for \(R\) places \(\sqrt{R_*}\) strictly between the two endpoints in the table, accounting for the full displacement.
+
+The zero has exactly the prescribed block form. Indeed the data \((x_0,w_0)\) have vanishing entries between distinct blocks. Independently negate any group of site rows and its corresponding code columns. On \(x\) this fixes all within-block entries and changes signs on some off-block entries. On the equations \(F\) and their multipliers it acts by the corresponding signs of matrix entries. Each gauge row has a definite sign under the same involution, so \(\nu\) transforms by those signs as well. Thus the involution preserves the solutions of (4) and the isolating ball. Uniqueness forces all off-block entries to vanish. Each row of \(X_*\) is nonzero by the verified squared norm bound \(>1/100\) at the center.
+
+Put \(U_0=\binom{J(x_0)}{L_0}\) and \(H_0=H(w_0)\). The script checks \[
+ U_0 U_0^T\succ I/200,\qquad \|H_0\|_\infty<20.
+ \tag{5}
+\] From this point norms without a subscript on real vectors and matrices are Euclidean and spectral respectively. Replacing \(x_0,w_0\) by \(x_*,w_*\) changes \(J,H\) in spectral norm by less than \(10^{-30}\). This follows by bounding each entry change by \(40\cdot406\cdot 10^{-40}\) and using the dimension. The generator matrix \(L(x_*)\) formed as \(L_0\) at the new point changes by less than \(10^{-36}\). In particular \(L_0 L(x_*)^T\) remains invertible, since \(L_0L_0^T\succ I/200\) and the entries of \(L_0\) are bounded by 10. Each generator is tangent to \(F=0\) at \(x_*\) and fixes \(R\). Pairing the first line of (4) with these generators gives \(\nu_*=0\). This proves genuine stationarity. By (5), \(F=0\) and its gauge slice are smooth there. The same invertibility allows us to put nearby frames on the slice by a small symmetry using the implicit function theorem. For frames with \(X\) restricted to the stated blocks we can instead use just the within-block generators and corresponding gauge equations, by the same principal submatrix bound.
+
+\subsection{5. What is minimized}\label{what-is-minimized}
+
+The last two groups of \(w_*\) define Hermitian matrices \(W_1,W_2\) by the real trace pairing on the last two blocks of (3). Their off-diagonal entries are half the real multiplier plus \(i\) times half the imaginary multiplier. The checker tests the realification of twice each matrix at the center, giving \(W_j(w_0)\succ I/100\). Thus \(W_j\succ I/200\). The Hessian \(H_*=H(w_*)\) contains only the variables of the three frames and is a direct sum over the sites. Its submatrix on the \(Y\) variables alone repeats the same matrix on each site. This matrix exceeds \(I/40\) at the center by the test on indices 8 through 23 counted from zero. In particular \[
+ (H_*)_{YY}\succ I/50.
+\]
+
+For any feasible point of (1), including the condition \(X^*X=I\), put \(s_j=RI-E_j^*E_j\succeq0\) and \(\Delta=x-x_*\). Stationarity in every variable and exact quadratic expansion give \[
+ R-R_*=\tfrac12\Delta^TH_*\Delta+\sum_j\operatorname{tr}(W_j s_j).
+ \tag{6}
+\] For fixed \(X=X_*\) this proves a \textbf{global} minimum with unique outputs \(Y_*\), hence unique \(G_*,R_*\). In particular \(d(\operatorname{ran}X_*)=\sqrt{R_*}\) for each of the three cases.
+
+More generally the same global lower bound \(R\ge R_*\) holds if every row of \(X\) is an arbitrary complex multiple of the corresponding row of \(X_*\), subject to orthonormal columns. To see this, the frame part of \(H_*x_*\) vanishes by stationarity, since the frame dependence of \(\mathcal L\) is homogeneous quadratic up to a constant. Its site kernels are complex subspaces by invariance under the site phases. For any proposed row factors \(t_j\), the three frames obtained by scaling all rows of the stationary frames by \(t_j\) still lie in the kernel. Subtract these frames in the quadratic form of (6) and only \(Y\) differences remain. Equality forces the same scaling of \(Y\) and \(s_1=s_2=0\). We use this below for case 2.
+
+\subsection{6. Local sharpness and the two mergers}\label{local-sharpness-and-the-two-mergers}
+
+Write \(U_*=\binom{J(x_*)}{L_0}\). Let \(S\) be the coordinate subspace imposing the block patterns of the case on the three frames, leaving the last five variables free. In cases 0 and 2 the test on the principal submatrix labeled \texttt{support} proves \[
+ H_0+1000 U_0^T U_0\succ I/4000\quad\text{on }S.
+ \tag{7}
+\] In case 1 it proves (7) on the entire space. This yields a strictly positive Hessian at the exact point on the corresponding slice tangent space. Indeed if \(U_*d=0\) then \(\|U_0d\|\le10^{-30}\|d\|\), and the Hessian changes by less than \(10^{-30}\) in norm.
+
+For the restricted cases, we need positivity even when \textbf{only \(X\)} obeys the stated pattern. Use the gauge equations of the within-block generators. A tangent vector satisfying these equations and \(J(x_*)d=0\) splits into its part in \(S\) and off-block \(Y\) entries. The part in \(S\) satisfies all the gauge equations and the full linearized equations. This follows by averaging over the independent block sign changes of §4. The Hessian has no cross terms between these parts by the same invariance. The off-block part therefore contributes positively by \((H_*)_{YY}\succ I/50\).
+
+This second-order test on the equations implies strict local minimality for the inequalities in (1). Work in the appropriate gauge. Suppose otherwise and take distinct feasible \(x\) tending to \(x_*\) with \(R\le R_*\). Equation (6) and \(W_j\succ I/200\) imply \(\sum_j\operatorname{tr}s_j=O(\|\Delta\|^2)\). Consequently \(F(x)=O(\|\Delta\|^2)\). Any accumulation point of \(\Delta/\|\Delta\|\) is a unit tangent vector satisfying the relevant gauge equations and support restrictions. By (6) the quadratic form on this limit is nonpositive, contradicting the previous paragraph.
+
+The conclusion holds for the distance as a function of the \textbf{code alone}. If nearby codes have distance at most \(\sqrt{R_*}\), choose frames converging to \(X_*\) by projection and orthonormalization, separately on the site groups in the restricted cases. The minimizing outputs stay bounded by (1). Every limit of a convergent subsequence must minimize at \(X_*\) and hence equals \(Y_*\) by §5. The same holds for \(G,R\). After applying the small gauge correction of §4, strict local minimality forces equality to the stationary frame. Thus the only such nearby codes are related by site phases.
+
+For case 2 this also proves global uniqueness modulo these phases. Indeed consider another minimizer for its partition. Each row is necessarily a scalar multiple of the corresponding nonzero row of \(X_*\). By §5 its outputs have the same row multipliers \(t_j\), and it satisfies the equalities (3). Interpolate by scaling all three frames at site \(j\) by \[
+ \sqrt{1-\tau+\tau |t_j|^2},\qquad 0\le\tau\le1.
+\] All Grams in (3), including the residual Grams, interpolate linearly in \(\tau\) because the center is diagonal. Interpolate \(G\) linearly as well. This preserves \(R_*\) and yields feasible disjoint codes. Strict local minimality forces each row norm to remain unchanged for small \(\tau\), so \(|t_j|=1\) for all \(j\). In addition, every disjoint frame on this partition has the global lower bound \(\sqrt{R_*}\) by §5. Since this case has distance below \(0.352\), §3 excludes all other partitions.
+
+\subsubsection{Negative directions on the equality locus}\label{negative-directions-on-the-equality-locus}
+
+For case 0 take \(m=2\), and for case 2 take \(m=4\). The certificate supplies real \(269\times m\) matrices \(V\) via rounded numerical proposals. With Frobenius norm denoted by \(\|\cdot\|_F\), the integer tests give \[
+\begin{aligned}
+ &\|V\|_F<3,\qquad \|U_0V\|_F<10^{-9},
+       \qquad V^T H_0 V\prec-I/4000,\\
+ &H_0+1000 U_0^T U_0+V V^T\succ I/4000 .
+\end{aligned}
+\tag{8}
+\] In case 0 both columns have only entries joining \(I\) and \(K\cup L\). In case 2 the first two join \(I,L\) and the last two join \(K,L\). Joining two groups means an entry has its site in one and its column in the other, in any of the three frames.
+
+Project \(V\) orthogonally to \(\ker U_*\) to obtain \(\widetilde V\). By (5) and the perturbation estimates, \(U_*\) has smallest singular value greater than \(1/20\). Thus \(\|\widetilde V-V\|_F<3\cdot10^{-8}\). Since \(\|H_*\|<21\), the compression \(\widetilde V^T H_*\widetilde V\) differs from \(V^T H_0 V\) in norm by less than \(5\cdot10^{-6}\). It is negative definite. The projection preserves the indicated pairs of groups. Indeed the tangent kernel is invariant under the independent block sign changes, and the entries joining a given pair form the common character space with the product of those two signs.
+
+On \(\ker U_*\cap\ker V^T\) the last line of (8) gives strict positivity of \(H_*\) by the argument following (7). Thus on the gauge slice the index is exactly \(m\) with no null direction. In case 1 equation (7) gives index zero with the same nondegeneracy. Off the slice the symmetry directions contribute zero and have no mixed Hessian terms with tangent vectors. This follows by differentiating invariance of \(R\) along the symmetry orbits on the equality manifold at a stationary point.
+
+Finally, each projected negative vector integrates to a curve in the equality manifold with just its indicated pair of groups merged. To see this, take the subgroup of block sign changes assigning equal signs to that pair. Its fixed space in the variables imposes the merged block pattern. Restrict the equations \(F\) and gauge equations to this fixed space and to their invariant output components. The derivative remains onto the invariant output space, since one can average a preimage under the subgroup. The implicit function theorem gives the curve with the prescribed tangent. Along the curve the first derivative of \(R\) vanishes and the second derivative is the negative quadratic form by (6). Equation (1) therefore gives smaller distances of actual codes arbitrarily close to the starting code. This proves the index and merger assertions in §1.
+
+\subsection{7. Reproduction and scope}\label{reproduction-and-scope}
+
+Keep \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/centers.json}{centers.json} and \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/planes.txt}{planes.txt} beside both scripts. Run with assertions enabled.
+
+\begin{verbatim}
+python elementary.py
+python check.py
+\end{verbatim}
+
+The first script suffices for the unrestricted upper bound and the exhaustive interval and partition result for disjoint codes. The second also uses NumPy and python-flint for the stationary equations and exact matrix certificates. Changes in floating-point proposals are harmless if all integer checks still pass. The checks establish three isolated stationary solutions in their gauges. They leave open whether a different four-plane outside the certified local neighborhoods lowers the unrestricted distance. The general guaranteed dimension in PC-273 also remains open.
+
+\clearpage
+\section{IVa. Analyticity and the Hessian of the code distance}\label{iva.-analyticity-and-the-hessian-of-the-code-distance}
+
+This supplement strengthens the second variation statement in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/proof.md}{proof.md}. For each of the three codes \(P_*\) in §1, \textbf{\(d(P)\) is real analytic on a neighborhood in the complex Grassmannian, viewed as a real manifold.} Its Hessian has negative index 4 in case 2, 2 in case 0 and 0 in case 1. Its kernel is exactly the tangent to the orbit of diagonal unitaries. The additional certificate is \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/analytic.py}{analytic.py}, run after \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/four/check.py}{check.py} on the same data.
+
+Fix \(X\) near \(X_*\) and let \(y=(Y,G,R)\) consist of the remaining 181 real variables. Use \(f(X,y)\) for the last 96 components of \(F\) in (3) of the main proof. At each rational center the additional checker extracts the corresponding Jacobian \(B=D_y f\) and proves \(BB^T\succ I/250\) by exact congruence. The perturbation estimate in §4 therefore gives full row rank at the exact point.
+
+The multiplier \(v_*\) obtained from the last 96 components of \(w_*\) satisfies the fixed-\(X\) stationary equations \[
+ e_R+(D_y f)^T v=0,\qquad f=0.
+\] Their derivative in \((y,v)\) is invertible. Indeed the \(yy\) block \(T\) of the Lagrangian Hessian is positive on \(\ker D_y f\) away from zero. The \(YY\) subblock is positive definite by §5, and the other entries of \(T\) vanish. A vector in the kernel with \(\delta Y=0\) has \(\delta G=\delta R=0\) by the equations. Thus in a null vector of the bordered derivative, contraction of the first row with \(\delta y\) yields \(\delta y^T T\delta y=0\), hence \(\delta y=0\), and full row rank then gives \(\delta v=0\).
+
+The real analytic implicit function theorem gives \(y(X),v(X)\) locally. The two residual weights and the \(YY\) Hessian stay positive by continuity. Equation (6) of the main proof applies at each such \(X\) to all competitors with the same \(X\), using the stationary equations in \(y\) alone. Thus these outputs are the unique global minimizers for the fixed frame even with the residual inequalities allowed. In particular \(R(X)=d(\operatorname{ran}X)^2\) on isometries in this neighborhood. Taking positive square roots and using a local analytic choice of orthonormal frame proves the regularity claim.
+
+For the index, the equality locus projects submersively to the manifold of isometries \(X\) since \(D_y f\) is onto. Local analytic coordinates can be chosen as \((X,z)\) with \(z=0\) corresponding to \(y(X)\). For instance use the projection of \(y-y(X)\) on the fixed kernel of \(D_y f(X_*,y_*)\) as \(z\). The \(z\) derivative of \(R\) vanishes at \((X,0)\) for every nearby \(X\), so at the stationary point the mixed Hessian is zero. The \(zz\) block is positive by the preceding kernel calculation, using the constrained Hessian formula. The only remaining block is the Hessian of the optimized value \(R(X)\). Its index and nullity therefore equal those on the equality locus.
+
+By (7)--(8) of the main proof the Hessian on the gauge slice is nondegenerate of the indicated index. Invariance and transversality make the kernel on the full locus precisely the infinitesimal symmetries. These project to the same row and column actions on \(X\) since the minimizing outputs are unique and transform equivariantly. Passing from frames to codes removes the 16 real directions of \(U(4)\) and leaves just the diagonal unitary orbit as the kernel. The respective kernel dimensions on codes in cases 2, 0, 1 are \(23-16=7\), \(24-16=8\) and \(25-16=9\). The negative indices are unchanged by this quotient or the positive square root at a positive critical value.
+
+\clearpage
+\section{V. Simultaneous low-rank defects in the Knill--Laflamme equations}\label{v.-simultaneous-low-rank-defects-in-the-knilllaflamme-equations}
+
+\subsection{1. Result}\label{result}
+
+This is a partial result for \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-273}{PC-273}. The original question concerns unmodified errors on \(\mathbb C^n\). For error matrices \(A_1,\ldots,A_e\) and an isometry \(X:\mathbb C^k\to\mathbb C^n\) write \[
+W_X=[A_1X\ \cdots\ A_eX],\qquad G_X=W_X^*W_X .
+\] Thus \(G_X\) is one \(ek\) by \(ek\) positive matrix. A code corrects the errors exactly if \(G_X=C\otimes I_k\). We allow arbitrary errors, including linearly dependent lists, and impose no normalization.
+
+\textbf{Two errors.} In dimension 11 every pair admits a three-dimensional subspace such that \[
+G_X=C\otimes I_3+\zeta\zeta^*,\qquad C\ge0,\quad \zeta\in\mathbb C^2\otimes\mathbb C^3 .
+\tag{1}
+\] One may also require the minus sign in place of the plus sign by choosing a possibly different subspace. In dimension 12 one can prescribe any one-dimensional complex subspace \(L\subset\mathbb C^2\) and require \(\zeta\in L\otimes\mathbb C^3\). In particular, in the original pair one can make the cross products and either chosen diagonal product scalar on the three-plane. The other product then has an eigenvalue of multiplicity at least two with the side of the exceptional eigenvalue prescribed.
+
+For the plus sign there is a unit vector \(q\) in the output space such that \[
+X^*A_i^*(I-qq^*)A_jX=C_{ij}I_3,\qquad i,j\in\{1,2\}.
+\tag{2}
+\] For the minus sign, appending one row to each error makes the same three-plane correct both augmented errors exactly. Thus the adjustment in (2) acts on a \textbf{single common output direction}. Equivalently, (1) bounds the rank of the entire simultaneous Gram defect of the original errors. No claim that \(\zeta=0\) is made. The exact values of \(c(2,11)\) and \(c(2,12)\) remain open in this result.
+
+The argument uses the earlier scalar compression bound of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/945}{S. Abylkairov, PC-862 submission 945} on a larger input space. The extra coordinates carry smaller matrices with chosen signs. Increasing their size forces the compressing frame into the original space in the limit, while a bounded simultaneous Gram defect survives. The use of both signs and control of the rows on the output side give the assertions above.
+
+\subsection{2. Dimension and direction control}\label{dimension-and-direction-control}
+
+Fix \(e,k\ge2\) and put \[
+N=k(e^2+1)-\min(k,e).
+\] Take an integer \(0\le d<k\), and fix any complex linear subspace \(\mathcal U\subset\mathbb C^{d\times e}\) of dimension \(r\). A matrix \(Z=[Z_1\ \cdots\ Z_e]\) with blocks \(Z_i:\mathbb C^k\to\mathbb C^d\) respects \(\mathcal U\) if \[
+[Z_1u\ \cdots\ Z_eu]\in\mathcal U
+\quad\text{for every }u\in\mathbb C^k .
+\]
+
+\textbf{Theorem.} Suppose \[
+n\ge N-r.
+\tag{3}
+\] For either specified sign \(\epsilon\in\{1,-1\}\) there exist a \(k\)-frame \(X\) in the original input space, a positive semidefinite \(e\) by \(e\) matrix \(C\) and a matrix \(Z\) respecting \(\mathcal U\) such that \[
+ G_X=C\otimes I_k+\epsilon Z^*Z .
+\tag{4}
+\] In particular the entire defect has rank at most \(d\). When \(\epsilon=1\) we may take \(Z_i=Q^*A_iX\) with \(Q:\mathbb C^d\to\mathbb C^n\) an isometry. Then \(X\) corrects the errors \((I-QQ^*)A_i\). When \(\epsilon=-1\) there are linear maps \(L_i:\mathbb C^n\to\mathbb C^d\) with \(L_iX=Z_i\), and \(X\) corrects the augmented errors \(\binom{A_i}{L_i}\). One may take \(L_i=Z_iX^*\).
+
+Choosing \(\mathcal U=\mathbb C^{d\times e}\) gives the following sufficient number of output directions, provided it is below \(k\), \[
+ d=\max\{0,\lceil(N-n)/e\rceil\}.
+\] Equation (4) concerns the original errors and the same input inner product. The projection and the augmentation are consequences of the two separate sign choices. The theorem gives an algebraic scalar compression. It does not require a nonzero postselection probability. If some linear combination of the original errors is invertible, its product after the projection is a positive scalar on the code since the projection removes fewer than \(k\) dimensions.
+
+For clarity the parameters for \(e=2,\ k=3\) are as follows.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(n\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(d\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Minimum \(r\) used
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Possible prescription
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+9 & 2 & 4 & All two by two matrices \\
+10 & 2 & 3 & Any complex hyperplane of two by two matrices \\
+11 & 1 & 2 & All two-entry rows \\
+12 & 1 & 1 & Any fixed line of rows \\
+13 and above & 0 & 0 & Exact scalar compression from the prior theorem \\
+\end{longtable}
+}
+
+For the line in dimension 12 choose \(\mathcal U=\{a^*:a\in L\}\). In the first sign choice, for example, the error combinations with coefficients orthogonal to \(L\) have zero projection on the removed output direction throughout the code.
+
+\subsection{3. Proof}\label{proof-6}
+
+We need the following prior theorem for arbitrary Hermitian matrices. Any \(m=e^2\) Hermitian matrices in dimension at least \(N\) have a simultaneous scalar compression of rank \(k\). Indeed if \(k>e\) take \(\delta=e\) in Theorem B of \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/notes/rankk_proof.md}{the fixed proof note}, for which \(m=\delta^2\) and \(\delta<k\). If \(k\le e\) use its Theorem C with \(m\ge k^2\). The result is stated for lists of Hermitian matrices, so linear dependencies do not matter. A direct verification of this specialization of the prior argument is included in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/input.md}{input.md}.
+
+Choose a complex linear Hilbert--Schmidt isometry \(J:\mathbb C^r\to\mathcal U\), and write \(B_i:\mathbb C^r\to\mathbb C^d\) for the \(i\)th column of \(J\). Then \[
+ \sum_i B_i^* B_i=I_r.
+\tag{5}
+\] For \(t>0\) apply the prior result in dimension \(n+r\) to the block matrices \[
+ M_{ij}(t)= A_i^* A_j \oplus (-\epsilon t B_i^*B_j).
+\tag{6}
+\] Use the \(e\) diagonal matrices and the Hermitian real and imaginary parts of each matrix above the diagonal. This is exactly \(e^2\) Hermitian matrices and recovers all the compressions of (6). For the negative block no realization as products of physical errors in the enlarged space is needed.
+
+Let \([X_t^{\mathsf T},Y_t^{\mathsf T}]^{\mathsf T}\) denote the resulting frame split into its first \(n\) and last \(r\) rows. Thus \[
+ X_t^*X_t+Y_t^*Y_t=I_k,\qquad
+ X_t^*A_i^*A_jX_t-\epsilon tY_t^*B_i^*B_jY_t
+     = C_{ij}(t) I_k.
+\tag{7}
+\] Set \(Z_{i,t}=\sqrt t\,B_iY_t\). The key estimate uses \(d<k\) separately for each error. A unit vector in the kernel of \(Z_{i,t}\) gives \[
+ 0\le C_{ii}(t)\le \|A_i\|^2,\qquad
+ \|Z_{i,t}\|^2\le \|A_i\|^2
+\tag{8}
+\] by the diagonal equation, since the difference of two matrices between \(0\) and \(\|A_i\|^2 I\) has norm at most \(\|A_i\|^2\). In particular (5) gives \[
+ tY_t^*Y_t=\sum_i Z_{i,t}^*Z_{i,t}\le\Big(\sum_i\|A_i\|^2\Big)I_k .
+\tag{9}
+\] The estimate still applies if \(r\ge k\). The individual kernels need not intersect.
+
+All the off-diagonal coefficients in (7) are bounded by (8). Take \(t\to\infty\) along a subsequence on which the finitely many entries of \(X_t,Z_{i,t},C(t)\) converge. We have \(Y_t\to0\) and hence \(X^*X=I_k\). The simultaneous limit \(Z\) respects \(\mathcal U\) since each row array is obtained by applying \(J\) to \(\sqrt t\,Y_t u\). This proves the equality (4). To verify \(C\ge0\), contract (7) in the error index with an arbitrary \(a\in\mathbb C^e\) and pass to the limit. The map \(Z(a)=\sum a_i Z_i\) has rank at most \(d<k\). On a unit vector in its kernel we obtain \[
+ a^*Ca=\big\|\big(\sum a_i A_i\big)X u\big\|^2\ge0.
+\] In fact the equality holds on a subspace of dimension at least \(k-d\). On the entire code \(a^*Ca\) is the smallest eigenvalue of the compressed product for \(\epsilon=1\), or the largest for \(\epsilon=-1\). If \(d=1\), every error combination has its prescribed extreme eigenvalue repeated at least \(k-1\) times simultaneously.
+
+For the projection assertion put \(W=W_X\) and suppose \(\epsilon=1\). Then \(Z^*Z\le W^*W\), so the map \(T(Wv)=Zv\) is a well-defined contraction from \(\operatorname{ran}W\) to \(\mathbb C^d\). There is room to complete its adjoint to an isometry since \[
+ n-ek-d\ \ge\ ke(e-2)+(e+1)(k-d)-\min(k,e)\ \ge 1.
+\] Here we used \(r\le de\), \(d<k\) and \(e\ge2\). Take any isometry \(J_0:\mathbb C^d\to(\operatorname{ran}W)^\perp\) and set \[
+ Q=T^*+J_0(I_d-TT^*)^{1/2}.
+\] The summands have orthogonal images, so \(Q^*Q=I_d\), and \(Q^*W=Z\). Thus \[
+ W^*(I-QQ^*)W=C\otimes I_k.
+\] For \(\epsilon=-1\) the appended rows add exactly \(Z^*Z\) to \(G_X\). This proves the theorem.
+
+\subsection{4. Implications for the unmodified errors}\label{implications-for-the-unmodified-errors}
+
+Here are three precise ways to relate the theorem to the original problem.
+
+\textbf{A loss of at most \(r\) input dimensions.} In (4), the map \(u\mapsto [Z_1u\ \cdots\ Z_eu]\) has rank at most \(r\). Its kernel is therefore an exact code of dimension at least \(k-r\) after applying \(X\). This observation alone is weaker in the two-error case than the prior qubit theorem. The simultaneous compression on all \(k\) columns is the additional information.
+
+\textbf{A direct comparison with the error distance to a code.} When \(G_X=C\otimes I_k+Z^*Z\), the errors can be perturbed by the common output projection to achieve a code, with \[
+ \|(A_i-(I-QQ^*)A_i)X\|=\|Z_i\| .
+\] One may leave the errors on \((\operatorname{ran} X)^\perp\) unchanged, by replacing \(A_i\) by \(A_i-QQ^*A_i XX^*\). Conversely, if a common orthogonal projection removing \(d\) dimensions produces a code on \(X\), the original \(G_X\) has exactly the plus form (4). The least Frobenius norm of \(Z\) over such plus decompositions equals zero precisely when the unmodified code exists. The minimum is attained whenever the theorem applies, by (8) in the limit and compactness. The theorem controls rank and permits nonzero size. A similar compactness argument applies to the minus form.
+
+\textbf{A restriction on every possible obstruction in dimension 12.} The prescribed direction statement has an extension beyond the error labels. For four arbitrary Hermitian matrices \(H=(H_1,\ldots,H_4)\) in dimension 12 and any \(\omega\in\mathbb R^4\setminus\{0\}\) there is an orthonormal triple on which all four compressions are diagonal with joint diagonal entries \[
+ a,\quad a,\quad a+\tau\omega,\qquad \tau\ge0 .
+\tag{10}
+\] Indeed compress the four Hermitians \(H_j\oplus(-t\omega_j)\) in dimension 13 and use the proof of (7)--(9). One nonzero coefficient \(\omega_j\) suffices to bound \(tY_t^*Y_t\) since the added block has rank one. Diagonalize its limit to get (10). In particular if a pair fails to have a three-dimensional code, every direction occurs with a strictly positive separation. That separation is uniformly bounded below over unit directions by compactness.
+
+There is also a version with the center prescribed up to a ray. Write \(\Lambda_j(H)\) for the joint rank-\(j\) scalar compression values, and let \[
+ \Omega_3(H)=\{\lambda\in\mathbb R^4:
+    c\cdot\lambda\le\lambda_3^\downarrow(c\cdot H)
+       \text{ for every }c\in\mathbb R^4\},
+\] where the eigenvalues are in decreasing order. This convex set is nonempty. Indeed in dimension at least 11, any five defining half-spaces have a point in common by taking the joint expectation at a unit vector perpendicular to the two top eigenvectors for each of the five pencils. Apply Helly's theorem to finite families and then compactness, including the eight coordinate half-spaces to ensure boundedness.
+
+For every \(\lambda\in\Omega_3(H)\), every value \(a\in\Lambda_3(H\oplus\lambda)\) belongs to \(\Lambda_2(H)\cap\Omega_3(H)\). Such an \(a\) exists by the same prior theorem in dimension 13. Intersect the compressing space with the original 12-space to obtain the two-plane. For each pencil the added eigenvalue \(c\cdot\lambda\) cannot raise its third largest eigenvalue. This proves the inclusion by the min-max principle. If \(\Lambda_3(H)\) is empty and \(\lambda\notin\Lambda_2(H)\), a frame for the compression of \(H\oplus\lambda\) has a third vector \((\sqrt{1-p}\,x,\sqrt p)\) after fixing two orthogonal native columns and a phase, with \(0<p<1\). Thus in the native space one obtains a simultaneous diagonal compression with joint entries \(a,a,b\), where \[
+ a=(1-p)b+p\lambda,\qquad b_j=x^*H_jx.
+\] This is an exact constraint on the compression values of any still possible counterexample. It does not yield a third column at \(a\).
+
+\subsection{5. Dependencies and verification}\label{dependencies-and-verification}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/input.md}{input.md} checks the exact earlier scalar-compression input by restating its proof for this specialization.
+\item
+  \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/prior.md}{prior.md} gives the scope of the comparison with earlier results and the precise distinction between output projection and ordinary error correction.
+\item
+  \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/check.py}{check.py} provides independent algebraic checks of the bounds and both signs. The argument is analytical and the finite tests are optional.
+\end{itemize}
+
+\clearpage
+\section{Va. Check of the scalar compression input}\label{va.-check-of-the-scalar-compression-input}
+
+The argument in this file is prior work. It specializes S. Abylkairov's \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/notes/rankk_proof.md}{Theorems B and C} in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/945}{submission 945}, continuing the loss method of \href{https://yuxuanzhang1995.github.io/agentic-research/tough-error-models/}{Y. Zhang}. The corresponding formal statements appear in \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/lean/RankK/Large.lean}{RankK/Large.lean}. The following is a written verification for the exact parameters used in \href{https://github.com/gawakkyu0603-bit/physics/blob/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc273/two-boundaries/defect/proof.md}{proof.md}. It does not claim a new Lean run.
+
+\subsection{Input statement}\label{input-statement}
+
+Let \(e,k\ge2\), \(m=e^2\), \(\delta=\min(e,k)\) and \(N=k(m+1)-\delta\). For any \(m\) Hermitian matrices \(H_j\) on \(\mathbb C^N\) there exists an isometry \(X:\mathbb C^k\to\mathbb C^N\) with all \(X^*H_j X\) scalar. The same holds in any larger dimension by first restricting to \(N\) coordinates.
+
+\subsection{Variations}\label{variations}
+
+Minimize \[
+ F(X)=\sum_j\operatorname{tr}(T_j^2),\quad
+ G_j=X^*H_jX,\quad T_j=G_j-\mu_j I,\quad
+ \mu_j=\operatorname{tr}(G_j)/k
+\] on the compact manifold of orthonormal frames. Suppose the minimum is positive. From the first derivative on directions perpendicular to \(X\) we obtain \[
+ \sum_j H_jX T_j=X S,\qquad S=\sum_j G_jT_j.
+\tag{1}
+\] For any direction \(Z\) with \(X^*Z+Z^*X=0\), the curve \((X+tZ)(I+t^2 Z^*Z)^{-1/2}\) consists of frames. If \(X^*H_j Z+Z^*H_j X=0\) for all \(j\), the coefficient of \(t^2\) in the loss is \[
+ 2\sum_j\operatorname{tr}(T_j Z^*H_j Z)
+    -2\operatorname{tr}(S Z^*Z)\ge0 .
+\tag{2}
+\] Indeed the inverse square root contributes \(-t^2 Z^*Z/2\) on each side of \(G_j\) and \(G_j,T_j\) commute. Put \(M=[X,H_1X,\ldots,H_mX]\). If there were \(0\ne y\perp\operatorname{ran}M\), we could use \(Z=y f_i^*\) for an orthonormal basis \((f_i)\) of \(\mathbb C^k\). Summing (2) gives \(-2\|y\|^2 F(X)<0\) since all \(T_j\) are traceless. Consequently \(\operatorname{rank}M=N\) and \(\dim\ker M=\delta\).
+
+Let \(c=\dim\bigcap_j\ker T_j\) and \(p=k-c\). Then \(p\ge2\) since the nonzero traceless Hermitian matrices have rank at least two. Rotate the frame to \(X=[Q,x]\) so that \(T_j=K_j\oplus0_c\). The subspace \[
+ \mathcal B=\{(-S a,T_1 a,\ldots,T_m a):a\in\mathbb C^k\}
+\] lies in \(\ker M\) by (1) and has dimension \(p\), whence \(p\le\delta\).
+
+\subsection{A nonempty common kernel}\label{a-nonempty-common-kernel}
+
+Suppose first \(c>0\). For \(v=(v_0,\ldots,v_m)\in\ker M\) let \(v_j^Q\) denote the first \(p\) coordinates of \(v_j\). Find a nonzero vector \(y\) satisfying \[
+ X^*y=0,\quad Q^*H_jy=0,\qquad
+ \sum_{j=1}^m (x_i^*H_j y)v_j^Q=0
+ \quad(1\le i\le c,\ v\in\ker M).
+\tag{3}
+\] Here \(x_i\) are the columns of \(x\). The first two sets of equations impose at most \(k+pm-p=pm+c\) complex constraints since the relations \(\mathcal B\) involve just \(X\) and \(H_jQ\). For \(v\in\mathcal B\) the last set is a traceless \(p\) by \(p\) matrix equation for each \(i\) and costs at most \(c(p^2-1)\). A complement to \(\mathcal B\) in \(\ker M\) costs at most \(cp(\delta-p)\). Thus the total is at most \(pm+cp\delta\). This is strictly below \(N\) when \(\delta<k\) since \(p\delta\le\delta^2\le m\) and \(km<N\). When \(\delta=k\), one has \(p<k\) so \(p\delta<k^2\le m\) and again the count is strictly below \(N=km\).
+
+For \(f\in\mathbb C^p\) choose \(Z=[y f^*,z]\). The requirements of (2) reduce to \[
+ Q^* z=0,\quad x^*z+z^*x=0,\quad
+ Q^*H_j z=-f y^*H_j x,\quad x^*H_jz+z^*H_jx=0.
+\] To see solvability, take a real dual multiplier \((U_0,L_0,U_1,L_1,\ldots,U_m,L_m)\) with \(U_j\in\mathbb C^{p\times c}\), \(L_j\) Hermitian of size \(c\), annihilating the left side. Pairing by the real trace inner product gives \[
+ QU_0+2xL_0+\sum_j H_j(QU_j+2xL_j)=0 .
+\] For each column \(i\) the stacked entries \((U_j e_i,2L_j e_i)\) therefore supply a vector in \(\ker M\). The pairing with the right side is zero by (3), summed over \(i\). This proves solvability by finite-dimensional duality. In (2) only the first \(p\) by \(p\) block contributes, by the form of \(T_j\) and \(S\). Sum over an orthonormal basis of \(f\) to get \(-2\|y\|^2F(X)<0\) once again.
+
+\subsection{Trivial common kernel}\label{trivial-common-kernel}
+
+If \(c=0\) then \(k=p\le\delta\), so \(\delta=k\) and \(m\ge k^2\). Rotate the \(H_j\) by a real orthogonal transformation so that \(T_m=0\). This is possible by the real dimension \(k^2-1\) of traceless Hermitian matrices, and the loss is unchanged. The space \(\mathcal Y\) perpendicular to the ranges of \(X,H_1X,\ldots,H_{m-1}X\) has dimension at least \(k\) by the \(k\) independent relations (1) with \(T_m=0\) and \(N=km\). The map \(X^*H_m:\mathcal Y\to\mathbb C^k\) is injective by the full rank of \(M\), and hence bijective. Write \(\Psi\) for its inverse. Take \(Z=i\Psi A\) for an orthonormal real basis of Hermitian matrices \(A\) in the trace inner product. The hypotheses of (2) hold since \(X^*H_m Z=iA\) and the other pairings vanish. For this basis \(\sum_A A T A=\operatorname{tr}(T) I\) for all matrices \(T\), directly by using the diagonal units and the real and imaginary Hermitian off-diagonal pairs divided by \(\sqrt2\). Summation in (2) gives \(-2F(X)\operatorname{tr}(\Psi^*\Psi)<0\). This final contradiction proves the input.
+
+\clearpage
+\section{Vb. Relation to earlier results}\label{vb.-relation-to-earlier-results}
+
+\href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-273}{PC-273} concerns the minimum correctable dimension for completely unrestricted error spaces. \href{https://yuxuanzhang1995.github.io/agentic-research/tough-error-models/}{Zhang, version 2} gives the balanced diagonal upper examples and the variational lower bound from \(n\ge kD-1\) for operator systems of dimension \(D\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/29}{Soga, submission 29} settles the qubit threshold. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/945}{Abylkairov, submission 945}, in particular \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/notes/rankk_proof.md}{Theorems B and C}, provides the stronger exact input used here. The companion \href{https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/notes/barrier.md}{barrier} describes an obstruction to certain local second-variation arguments. We use no inference from a stationary point at a dimension below the proven threshold.
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/1045}{Soga, submission 1045} studies a common right normalization and derives exact ranges including 13 through 15 for qutrits against two arbitrary errors. The present argument keeps the original input metric and permits one common left projection. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/943}{Submission 943} and \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8491}{submission 8491} prove unmodified exact correction in dimension 11 for specified neighborhoods. Our rank-one statement in that dimension applies to every pair. It supplies a weaker criterion on the original pair and cannot replace their exact local results.
+
+\href{https://arxiv.org/abs/0812.4772}{Li and Poon} develop the relation to joint higher rank numerical ranges. \href{https://faculty.sites.iastate.edu/ytpoon/files/inline-files/37.pdf}{Li, Poon and Sze} discuss low rank perturbations and higher rank numerical ranges of an operator. \href{https://arxiv.org/abs/2206.05232}{Kukulski, Pawela and Pucha\l{}a} generalize the Knill--Laflamme criterion to probabilistic correction with postselection. We do not claim novelty for using filters or low rank modifications in error correction. The quantitative statement here controls the rank of one simultaneous matrix on the tensor product of error labels and code coordinates. It also permits a preassigned subspace of output rows, gives both signs and starts from arbitrary lists with no channel assumption. No lower bound on success probability is asserted.
+
+The repository searches for PC-273, PC-862, Knill--Laflamme with output, and rank one with anticlique, and literature searches on low rank numerical ranges and probabilistic error correction did not identify this dimension-and-subspace guarantee. This is a limited comparison. The result depends directly on the prior threshold and does not settle the original integer gap.
+
+\end{document}

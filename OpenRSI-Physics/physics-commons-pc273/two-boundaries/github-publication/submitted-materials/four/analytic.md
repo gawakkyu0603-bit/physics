@@ -1,0 +1,17 @@
+# Analyticity and the Hessian of the code distance
+
+This supplement strengthens the second variation statement in [proof.md](proof.md). For each of the three codes $P_*$ in §1, **$d(P)$ is real analytic on a neighborhood in the complex Grassmannian, viewed as a real manifold.** Its Hessian has negative index 4 in case 2, 2 in case 0 and 0 in case 1. Its kernel is exactly the tangent to the orbit of diagonal unitaries. The additional certificate is [analytic.py](analytic.py), run after [check.py](check.py) on the same data.
+
+Fix $X$ near $X_*$ and let $y=(Y,G,R)$ consist of the remaining 181 real variables. Use $f(X,y)$ for the last 96 components of $F$ in (3) of the main proof. At each rational center the additional checker extracts the corresponding Jacobian $B=D_y f$ and proves $BB^T\succ I/250$ by exact congruence. The perturbation estimate in §4 therefore gives full row rank at the exact point.
+
+The multiplier $v_*$ obtained from the last 96 components of $w_*$ satisfies the fixed-$X$ stationary equations
+$$
+ e_R+(D_y f)^T v=0,\qquad f=0.
+$$
+Their derivative in $(y,v)$ is invertible. Indeed the $yy$ block $T$ of the Lagrangian Hessian is positive on $\ker D_y f$ away from zero. The $YY$ subblock is positive definite by §5, and the other entries of $T$ vanish. A vector in the kernel with $\delta Y=0$ has $\delta G=\delta R=0$ by the equations. Thus in a null vector of the bordered derivative, contraction of the first row with $\delta y$ yields $\delta y^T T\delta y=0$, hence $\delta y=0$, and full row rank then gives $\delta v=0$.
+
+The real analytic implicit function theorem gives $y(X),v(X)$ locally. The two residual weights and the $YY$ Hessian stay positive by continuity. Equation (6) of the main proof applies at each such $X$ to all competitors with the same $X$, using the stationary equations in $y$ alone. Thus these outputs are the unique global minimizers for the fixed frame even with the residual inequalities allowed. In particular $R(X)=d(\operatorname{ran}X)^2$ on isometries in this neighborhood. Taking positive square roots and using a local analytic choice of orthonormal frame proves the regularity claim.
+
+For the index, the equality locus projects submersively to the manifold of isometries $X$ since $D_y f$ is onto. Local analytic coordinates can be chosen as $(X,z)$ with $z=0$ corresponding to $y(X)$. For instance use the projection of $y-y(X)$ on the fixed kernel of $D_y f(X_*,y_*)$ as $z$. The $z$ derivative of $R$ vanishes at $(X,0)$ for every nearby $X$, so at the stationary point the mixed Hessian is zero. The $zz$ block is positive by the preceding kernel calculation, using the constrained Hessian formula. The only remaining block is the Hessian of the optimized value $R(X)$. Its index and nullity therefore equal those on the equality locus.
+
+By (7)–(8) of the main proof the Hessian on the gauge slice is nondegenerate of the indicated index. Invariance and transversality make the kernel on the full locus precisely the infinitesimal symmetries. These project to the same row and column actions on $X$ since the minimizing outputs are unique and transform equivariantly. Passing from frames to codes removes the 16 real directions of $U(4)$ and leaves just the diagonal unitary orbit as the kernel. The respective kernel dimensions on codes in cases 2, 0, 1 are $23-16=7$, $24-16=8$ and $25-16=9$. The negative indices are unchanged by this quotient or the positive square root at a positive critical value.

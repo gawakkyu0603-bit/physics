@@ -283,8 +283,8 @@
       "summary": "The exponential rate of the least wave resistance on a disk lies strictly between 3.24805 and 3.249981."
     },
     "pc91099": {
-      "title": "PC-91099 · Computing the sharp exchange of independent giant atoms",
-      "summary": "Two finite optimization procedures bound the strongest exchange between giant atoms from opposite sides. The gap between them eventually falls below any chosen tolerance."
+      "title": "PC-91099 · Bounds and computability for the exchange of independent giant atoms",
+      "summary": "Partial result. The sharp exchange U lies between 0.264847 and 0.354680 and is computable in principle. Its high-precision value and explicit optimal profiles remain open."
     },
     "pc91100": {
       "title": "PC-91100 · Sparse expansion of a quadratic-residue Fermi sea",
@@ -413,6 +413,14 @@
     "pc91145": {
       "title": "PC-91145 · Beyond the leading ice-line resolution law",
       "summary": "The ice edge model has a smooth correction at every inverse logarithmic order and a smaller, fluctuating loss from rounding to integers."
+    },
+    "pc91146": {
+      "title": "PC-91146 · Two-sided bounds on single-photon counting error under unknown static detuning",
+      "summary": "For a single photon with unknown detuning, the normalized counting error has lower limit above 0.1182441220 and upper limit below 0.299."
+    },
+    "pc91153": {
+      "title": "PC-91153 · A spectral gap at the reactor trough",
+      "summary": "The reactor neutrino calibration limit equals one sixth of an extremal frequency gap and lies between 0.086973699 and 0.087058923."
     }
   }
 }

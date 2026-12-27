@@ -4,10 +4,9 @@
 \usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
 \usepackage{titlesec}
 \usepackage{mathtools}
-\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
 \definecolor{navy}{HTML}{10355C}
 \definecolor{teal}{HTML}{006E73}
-\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Computing the sharp exchange of independent giant atoms},pdfauthor={Yohtaro Soga}]{hyperref}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Bounds and computability for the exchange of independent giant atoms},pdfauthor={Yohtaro Soga}]{hyperref}
 \titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
 \setlength{\parindent}{0pt}
@@ -23,24 +22,23 @@
 \begin{document}
 {\color{teal}\sffamily\bfseries QUANTUM OPTICS\quad / \quad WAVEGUIDE QED\par}
 \vspace{3mm}
-{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Computing the sharp exchange\\of independent giant atoms\par}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Bounds and computability for the exchange of independent giant atoms\par}
 \vspace{2mm}
 {\large Yohtaro Soga}\quad Independent researcher\par
-{\small Submitted to OpenRSI-Physics on 27 December 2026 at 06:16:30 UTC.\\
+{\small Submitted to OpenRSI-Physics on 27 December 2026. Revised as a partial result.\\
 Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091099/}{PC-91099} \quad
 \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10302}{Issue \#10302} \quad
-\href{https://github.com/gawakkyu0603-bit/physics/tree/cee013bf3b43bee5100085657d6d6afb50c9c96a/OpenRSI-Physics/physics-commons-pc91099}{Submitted materials} \quad CC BY 4.0\par}
+\href{https://github.com/gawakkyu0603-bit/physics/tree/cee013bf3b43bee5100085657d6d6afb50c9c96a/OpenRSI-Physics/physics-commons-pc91099}{Original submission} \quad CC BY 4.0\par}
 \medskip\hrule
-For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9645}{PC-91099, Issue \#9645} I give the sharp constant as a computable real. Two sequences of finite programs with a common limit give a stopping test at every rational accuracy. The lower programs also specify asymptotically optimal profiles. Separately, an explicit asymmetric pair and a nearest-neighbor inequality give the following practical enclosure.
+\textbf{Partial result.} For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9645}{PC-91099, Issue \#9645} I improve both bounds on the sharp exchange. An explicit asymmetric pair and an improved multiplier bound give
 
 \[
 0.264847 < U < 0.354680 .
 \]
 
-The program sizes can be prohibitive. The enclosure above uses neither a large vertex enumeration nor an assumed rate of convergence. I do not claim that the asymmetric pair is optimal.
+I also prove that \(U\) is computable in principle. Two sequences of finite programs converge to \(U\) from opposite sides, so their gap gives a stopping criterion at every positive rational tolerance. These programs have not been run to high accuracy and do not narrow the displayed interval in practice. The value of \(U\) and explicit optimal profiles remain open. Section 5 proves existence of limiting maximizers by compactness. It does not compute their coordinates.
 
-\hypertarget{reduction-and-kernels}{%
-\section{1. Reduction and kernels}\label{reduction-and-kernels}}
+\section{1. Reduction and kernels}\label{reduction-and-kernels}
 
 I use the reduction and diagonal estimate of \href{https://github.com/DelicateNorman/giant-atom-exchange/blob/49a59c8a16fa0bab612f58e53adee6ebb941c151/proof.tex}{Xinglang Zhang and Zhiqing Cui, pp.~2--10, hereafter ZC}. Their independent bounds are approximately 0.264151 and 0.434447. Set \(\beta=2\pi/3\), \(d\mu=d\theta/(2\pi)\) and let \(B\) consist of probabilities on the integers for which \(P(\theta)=\sum p_j e^{ij\theta}\) vanishes on the closed gap \(I=[\beta,2\pi-\beta]\). Then
 
@@ -68,8 +66,7 @@ We have \(|K|\le1\), \(|c|\le2\), and for \(d\ne0\),
 
 The first follows from \(K(d)=(-1)^d\sin(\pi d/3)/(\pi d/3)\), the second by parts since the multiplier and its derivative have modulus at most two. The entries are effectively computable, for instance \(c_{-d-1}=c_d\), \(c_0=2/3\) and \(c_d+c_{d-1}=2\sin(d\beta)/(\pi d)\) for \(d>0\).
 
-\hypertarget{finite-lower-programs-and-designs}{%
-\section{2. Finite lower programs and designs}\label{finite-lower-programs-and-designs}}
+\section{2. Finite lower programs and designs}\label{finite-lower-programs-and-designs}
 
 Use \(N=9m'^2\) for integers \(m'\ge1\), independently of the physical order \(m\). On the cyclic group of size \(N\) form the polytope of probabilities \(a\) whose discrete Fourier transform vanishes at all grid frequencies in \(I\). Its coefficients are real algebraic after separating real and imaginary parts. List all vertices. For each vertex take the \textbf{lift}
 
@@ -83,8 +80,7 @@ Let \(L_N\) be a nonnegative rational lower approximation to the largest absolut
 
 Periodize any fixed \(p\in B\) modulo \(N\). Its discrete transform samples \(P\), so this vector is feasible. Lifting the periodization converges coordinatewise to \(p\) and hence in \(\ell^1\) by unit mass. Apply this to both inputs of any fixed pair. Thus \(L_N\to U\) with \(L_N\le U\) for every \(N\). This is an inner approximation by genuinely band-limited probabilities.
 
-\hypertarget{finite-upper-programs}{%
-\section{3. Finite upper programs}\label{finite-upper-programs}}
+\section{3. Finite upper programs}\label{finite-upper-programs}
 
 Write \(h=\sqrt N\). Let \(w_j=1\) for \(|j|\le N\), decrease it linearly to zero at \(N+h\) in absolute index, and keep it zero thereafter. Put \(D=\sum w_j\). Replace \(K,c\) on \([-8N,8N]\) by rationals \(\widetilde K,\widetilde c\) within \(1/(4N)\) entrywise, for example by dyadic interval refinement. Let \(R_N\) be the rational polytope on \([-4N,4N]\) defined by
 
@@ -111,8 +107,7 @@ b_d=\frac{\sum_i w_i w_{i+d}}D\in[0,1].
 
 All sums converge absolutely. If \(|d|\le h\), the overlap of the plateaus gives \(b_d\ge(2N+1-h)/(2N+1+2h)\). Otherwise \(|c_d|\le4/h\). Hence \(|c_d|(1-b_d)\le10/h\) for every \(d\). This proves \(U\le H_N\).
 
-\hypertarget{why-the-outer-bound-is-sharp}{%
-\section{4. Why the outer bound is sharp}\label{why-the-outer-bound-is-sharp}}
+\section{4. Why the outer bound is sharp}\label{why-the-outer-bound-is-sharp}
 
 Consider maximizing pairs for \(T_N\) extended by zero, along a subsequence realizing the upper limit, and take further subsequences so the masses tend to \(X_*,Y_*\). We may use the true \(c\) up to a vanishing error. If either mass tends to zero, the ratio tends to zero by \(|c|\le2\). Assume both limits are positive.
 
@@ -129,7 +124,7 @@ For clarity, restrict only the \(x\) index in the numerator sum to windows of a 
 
 The product sum is at most \(X_*Y_*\) independently of the subsequence and marks. Take \(\epsilon\) arbitrarily small at fixed \(M\), then \(M\) arbitrarily large. It follows that \(\limsup T_N\le 2U X_*Y_* /(X_*+Y_*)\le U\).
 
-Consequently an exact answer in finite operations per stage is
+Consequently the following two-sided approximation uses finitely many operations at each stage.
 
 \[
 \boxed{\displaystyle U=\lim_{r\to\infty}\max_{1\le s\le r}L_{9s^2}
@@ -138,8 +133,7 @@ Consequently an exact answer in finite operations per stage is
 
 Stop when the two displayed running bounds differ by less than the requested positive rational tolerance. This test must terminate. No unknown error constant enters the test.
 
-\hypertarget{attainment-and-the-physical-arrays}{%
-\section{5. Attainment and the physical arrays}\label{attainment-and-the-physical-arrays}}
+\section{5. Existence of maximizers and the physical arrays}\label{existence-of-maximizers-and-the-physical-arrays}
 
 The retained lift pairs of Section 2 form a specified maximizing sequence. If limiting maximizers are desired, translate each pair jointly to put the largest first-profile atom at zero (leftmost tie). That atom is bounded below along the tail of the sequence. Otherwise the near and far estimate of Section 4 with \(\epsilon=\|p\|_\infty\) would contradict \(U>0\). For any coordinatewise convergent subsequence write \(a,b\) for its limit masses. The limits obey the gap equations by decay of \(K\), and \(a>0\).
 
@@ -147,8 +141,7 @@ Repeat the marked argument without weights, always including the center zero. It
 
 Alternatively, to realize any target error \(\delta>0\) with the original exact moment constraints, first compute a certified upper bound within \(\delta/2\) of \(U\). At increasing physical orders enumerate the rational vertices of the original moment polytope and take the first vertex pair with absolute exchange above that upper bound minus \(\delta\). This terminates by the ZC reduction. The same search succeeds at every sufficiently large order. It requires no approximate moment cancellation.
 
-\hypertarget{a-numerical-enclosure-independent-of-the-program-sizes}{%
-\section{6. A numerical enclosure independent of the program sizes}\label{a-numerical-enclosure-independent-of-the-program-sizes}}
+\section{6. A numerical enclosure independent of the program sizes}\label{a-numerical-enclosure-independent-of-the-program-sizes}
 
 Write \(A=3\sqrt3/(2\pi)\), \(s=\sum p_j^2\), \(v=\sum p_jp_{j+1}\) and \(z=\sum p_jp_{j+2}\). ZC give \(s\le C_0=(4-2A)/9\). Each residue class modulo three has mass \(1/3\) by \(P(\beta)=0\). Unordered pairs in distinct classes therefore have mass \(1/3\). Between different indices in the same class \(K=0\). We have \(K(1)=-A\), \(K(2)=A/2\), and \(K(d)\ge-A/4\) for \(d>2\) since \(K(d)\) equals \(-A/d\) or \(A/d\) at positive residues one or two. Hence \(\sum p_i p_j K(i-j)=0\) implies
 
@@ -204,5 +197,5 @@ The accompanying integer check rounds both sequences down entry by entry and cha
 0.264847987\le J(p,q)\le 0.264850440 .
 \]
 
-This improves the previous trial value. The terminating outer and inner bounds determine the sharp constant.
+This improves the previous trial value. The approximation theorem is separate from this numerical enclosure. The value of \(U\) and explicit optimal profiles remain open.
 \end{document}
