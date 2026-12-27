@@ -381,6 +381,22 @@
     "pc91129": {
       "title": "PC-91129 · A stronger population bound for strictly stable frictionless hopper arches",
       "summary": "A frictionless arch with m lower-chain edges requires at least 136m/101 minus a constant disks off that chain."
+    },
+    "pc91130": {
+      "title": "PC-91130 · The half-cell oscillation and the next logarithmic term for all edge widths",
+      "summary": "The half-cell oscillation persists at every resolved edge width. A positive squared-logarithm correction remains when the oscillation vanishes."
+    },
+    "pc91131": {
+      "title": "PC-91131 · Signed point probes have the same leading count as positive probes",
+      "summary": "Signed combinations of ion probes require the same leading number of sites as positive combinations to detect a reversal of shielding."
+    },
+    "pc91132": {
+      "title": "PC-91132 · A smooth periodic potential with a nonconvergent continuum Davis–Yin orbit",
+      "summary": "One smooth periodic potential produces nonconvergent occupied planes for every sufficiently small fixed positive step."
+    },
+    "pc91136": {
+      "title": "PC-91136 · A Liouville tank with a power bound for every local source",
+      "summary": "For any fixed driving frequency in the specified range, a smooth tank can have velocity growth exponent at most 4/5 for every local source."
     }
   }
 }

@@ -1,0 +1,4 @@
+Full annulus 22/27
+First passage 110823491/112320000
+First passage 32944377688783469/33102000000000000
+Blaschke pole oscillation 3201/3250

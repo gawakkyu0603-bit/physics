@@ -1,0 +1,6 @@
+Exact boundary identities and exponents passed. 834 tests
+Exact cutoff recurrence and odd symmetrization passed. 100 tests
+Numerical smooth step 1/3 to 16/47 passed. 21 active samples of 235
+Numerical smooth step 1/3 to 50/149 passed. 21 active samples of 745
+Numerical smooth step 2/5 to 79/197 passed. 38 active samples of 985
+Numerical smooth step 3/8 to 122/325 passed. 38 active samples of 1625
