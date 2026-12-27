@@ -186,6 +186,10 @@
       "title": "PC-91041 · A finite diagram for isolated active-nematic bands",
       "summary": "The number of isolated shear bands is uniformly bounded. At all but finitely many activities the count is even, and the two weak branches connect."
     },
+    "pc91043": {
+      "title": "PC-91043 · Compact saturation and a conditional uniqueness theorem for the friction pad",
+      "summary": "The limiting loads admit a common compact description. A finite positive contact set implies uniqueness."
+    },
     "pc91050": {
       "title": "PC-91050 · The logarithmic correction to the maximum number of four-particle impacts",
       "summary": "How many consecutive collisions can four particles sustain before one becomes too slow to detect? The maximum has a logarithmic correction to its leading growth."

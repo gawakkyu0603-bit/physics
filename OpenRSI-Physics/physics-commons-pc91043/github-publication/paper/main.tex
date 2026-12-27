@@ -1,0 +1,310 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Compact saturation and a conditional uniqueness theorem for the friction pad},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries CONTACT MECHANICS\quad / \quad FRICTION LIMIT SURFACES\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Compact saturation and a conditional uniqueness theorem for the friction pad\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 09:54:24 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091043/}{PC-91043} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10606}{Issue \#10606} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/adff2c97b0e10ed1e1bca2c4f39a5f0e85f2f0d5/OpenRSI-Physics/physics-commons-pc91043}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+\section{1. Result and inputs}\label{result-and-inputs}
+
+This is a partial solution to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9335}{PC-91043, issue 9335}. Use the notation of X. Zhang and Z. Cui, \href{https://github.com/DelicateNorman/friction-pad-edge/blob/7b9860ca0962acc204b3d27f7a70f296323f3eb9/proof.pdf}{The edge of a friction pad, fixed version}. We use their §§1--8, including their limit \(R^3 E_R\to K>0\), the supporting potential and the common rim atom. All measures in the plane below are rotationally invariant. A radial measure denotes the image by radius, with the same total mass. Write \(\rho(dr)=3r\,dr\) and \(L=(-\Delta)^{3/2}\) on the plane.
+
+\textbf{Theorem.} There is a finite \(T\) independent of the family with the following properties.
+
+\begin{itemize}
+\tightlist
+\item
+  Every subsequential limit \(\mu\) of the inverted loads of an asymptotically optimal family has a compactly supported companion \(w\), with \[
+  0\le w\le 2K,\quad w(0)=K,\quad w=0\ \text{on } |X|>T,
+  \qquad Lw=2\pi(\mu-\rho).
+  \tag{1}
+  \] Here \(w-K\) is the locally uniform limit of the signed scaled errors. The fixed dual potential \(\phi\) of the note also vanishes on \(|X|>T\).
+\item
+  Conversely, (1) with continuous \(w\) of any compact support, \(\mu\ge0\) supported on \([1,\infty)\), is sufficient for realization by an asymptotically optimal family. In fact \[
+  E_R=K R^{-3}+O(R^{-5}).
+  \tag{2}
+  \]
+\item
+  The differences \(\nu=\mu-\rho\) have finite absolute moments through order two, with \[
+  \int 1\,d\nu=0,\qquad \int r\,d\nu=-K,\qquad \int r^2\,d\nu=0.
+  \tag{3}
+  \] On \(r>T\) each \(\nu\) has strictly positive real analytic radial density. Its convergent expansion in \(1/r\) determines the entire limiting load.
+\end{itemize}
+
+In particular two distinct limits, if they exist, can be distinguished on \textbf{every} open interval of sufficiently small positive radius fractions. The question of uniqueness of (1) is left open.
+
+\section{2. The complementary pair}\label{the-complementary-pair}
+
+Set \(\ell=1/R\), \(x=R/s\), \(y=R/r\), \(\omega_\ell(t)=\sqrt{1+\ell^2 t^2}\), \(d\rho_\ell=\omega_\ell^{-5}d\rho\). Let \(Q_\ell\) be the image of \(R^3(r/R)dP_R(r)\) on \(r>0\) under inversion. With \(A\) as in the question, \[
+D_\ell(x)=\omega_\ell(x)^{-1}\int [A(x,y)-y]\,d(\rho_\ell-Q_\ell)(y).
+\] We have \(\|D_\ell\|_\infty\to K\). Take a subsequence with \(Q_\ell\to\mu\) vaguely, as in §8 of the note. The potential \(V_\ell=\omega_\ell D_\ell\) has \(LV_\ell=2\pi(Q_\ell-\rho_\ell)\) by (5) of the note. It grows at most as \(C(1+|X|)\) uniformly. The right side is a locally bounded family of measures in the sense of total variation on compact sets. We can therefore take a further subsequence with \(V_\ell\to D\) locally uniformly, with \(|D|\le K\), \(D(0)=0\), and \(LD=2\pi(\mu-\rho)\).
+
+Here are details of this regularity argument, also useful below. For a smooth compact cutoff \(\eta\) equal to one near frequency zero, the kernel with multiplier \((1-\eta(\xi))|\xi|^{-3}\) is Lipschitz and rapidly decreasing with its first derivatives at infinity. Indeed near zero in physical space it is \(-|X|/(2\pi)\) plus a smooth function by the fundamental solution identity of the note. At infinity one integrates sufficiently many times by parts. Thus a function \(V\) is the sum of its smoothing with multiplier \(\eta\) and the convolution of this kernel with \(LV\). The identity follows by testing the multipliers away from zero and using the factor \(1-\eta\), which vanishes near zero. For \(V_\ell\) the variations of \(LV_\ell\) on unit balls at \(Z\) are \(O(1+|Z|)\) by testing against a fixed translated nonnegative smooth bump dominating the ball and using the growth bound and the \(O(|X|^{-5})\) decay of the image of the bump under \(L\). This gives uniform local Lipschitz bounds. Passing to the equation uses the same integrable majorant for testing at infinity. For bounded \(D\) the unit ball variations are uniformly bounded and the Lipschitz bound is global. All these bounds can be taken independent of the particular limit.
+
+Fix the dual \(\phi,\beta\) from §§3--7 of the note, obtained along one sequence of exact minimizers. Write \[
+w=D+K,\qquad u=-\phi.
+\] We know \(u\in L^1\), \(\int_{\mathbb R^2}u=-2\pi K/3<0\), \(Lu=2\pi\beta\), and \(u\) is Lipschitz. On \(|X|>1\) we have \[
+u,w\ge0,\qquad uLw=-3u\,dX,\qquad wLu\ge0 .
+\tag{4}
+\] The first measure identity follows from \(\mu\) being supported on the zero set of \(\phi\). For the inequality, the limiting dual signed measure off zero is supported with positive part on \(D=K\) and negative part on \(D=-K\). To see this for every subsequence, take the approximating tests \(h_j\) in §7 of the note. Set \(\beta_j=-Lh_j/(2\pi)\). The test identity gives \[
+\int D\,d\beta_j=\int h_j\,d(\rho-\mu)\ge \int h_j\,d\rho\longrightarrow K.
+\] For each fixed test this follows by first using \(V_\ell\) and its growth bound, since \(\beta_j\) has finite first absolute moment. By \(D(0)=0\) and \(|\beta_j|((0,\infty))\le1\) the nonnegative deficits \((K\mp D)d\beta_j^\pm\) off zero have total mass tending to zero. Distributional convergence to \(\beta\) follows from \(h_j\to\phi\) in \(L^1\), and on compact sets away from zero the variations are bounded. This proves the support assertion and (4).
+
+\section{3. A local estimate for the commutator}\label{a-local-estimate-for-the-commutator}
+
+Put \(\Lambda=(-\Delta)^{1/2}\). If \(\chi\) is a smooth cutoff, then with \(c=9/(2\pi)\), \[
+\begin{aligned}
+[L,\chi]w(X)
+={}&-3\nabla\chi(X)\cdot\nabla\Lambda w(X)+w(X)L\chi(X)\\
+&+c\int_{\mathbb R^2}
+\frac{(\chi(X+Z)-\chi(X)-\nabla\chi(X)\cdot Z)(w(X+Z)-w(X))}
+{|Z|^5}\,dZ .
+\end{aligned}
+\tag{5}
+\] The integral at zero uses symmetric truncation. The numerical constant is from \(\Delta |Z|^{-3}=9|Z|^{-5}\). For smooth functions one can derive this by subtracting the constant and linear parts of the cutoff, using \([L,X_j]=-3\partial_j\Lambda\) by the Fourier multiplier. In the last integral one may subtract the odd cubic Taylor term near zero. More usefully, we can bound it without a uniform second derivative of \(w\).
+
+In fact we have a uniform \(C^{1,\alpha}\) bound for \(w\) on \(|X|\ge2\) for each \(0<\alpha<1\). By radial symmetry and the unit ball bounds in §2, \[
+\mu(B_t(X))\le C t\qquad (|X|\ge 2,\ 0<t\le 1/2).
+\] One can pack at least \(c'/t\) disjoint rotates of the small ball into a fixed larger ball. In the kernel representation in §2 the second derivatives of the high frequency kernel are \(O(1/|X|)\) near zero and rapidly decreasing at infinity. Splitting the difference of two gradients a distance \(h\) apart at radius \(2h\) and in successive dyadic annuli up to radius one gives \(O(h(1+|\log h|))\). The interior ball is handled by the bounded first derivative and absence of atoms there in planar coordinates.
+
+The same unit ball bound gives \(|\nabla\Lambda w|\le C\) almost everywhere on \(|X|\ge2\). The regularity argument above and the estimate below work as well on \(|X|\ge r_0>0\) by taking the small-ball and averaging radii less than \(\min(1/4,r_0/4)\) and allowing constants to depend on \(r_0\). We record a localized version. Suppose \(W\) is bounded and radial, \(\|W\|_\infty\le\delta\), and \[
+L W\ge -C_0\,dX
+\] on an annulus containing the radii \((r-2t,r+2t)\) with \(r\ge2\), \(0<t<1/4\). Then at almost every such radius, \[
+|(\Lambda W)'(r)|\le C(C_0t+\delta/t^2).
+\tag{6}
+\] Indeed for \(v=\Lambda W\), the distribution \(s v'(s)\) has derivative at most \(C_0s\), since \(-\Delta v=LW\). It has a locally bounded variation representative. Bound \(r v'(r)\) from above by averaging on the left and from below by averaging on the right. Use nonnegative smooth radial bumps \(\zeta\) supported on the respective half annuli of width \(t\) with \(\int\zeta(s)\,ds=1\), obtained by translation and dilation of a fixed bump. The averages are \(-(2\pi)^{-1}\int W\Lambda\operatorname{div}(\zeta e_r)\,dX\), of absolute value \(O(r\delta/t^2)\). For the last bound use \(\|\Lambda g\|_1\le C(t^{-1}\|g\|_1+t\|\nabla^2g\|_1)\) by splitting its symmetric second difference formula at \(t\), with \(g=\operatorname{div}(\zeta e_r)\). This proves (6), including the claimed uniform estimate by taking \(W=w\) and fixed \(t\).
+
+Formula (5) now holds for our \(w\) away from the origin as a locally bounded function where the cutoff varies. In particular for any smooth compactly supported \(\chi\ge0\) supported outside the unit disk, \[
+3\int\chi u\,dX\le\int u[L,\chi]w\,dX .
+\tag{7}
+\] Indeed \(\int u[L,\chi]w=\int\chi w\,d(Lu)-\int\chi u\,d(Lw)\) by smoothing \(w\) with a radial mollifier first. The first derivatives of \(\Lambda w\) in (5) converge locally in \(L^1\) under this smoothing, and one can subtract the odd cubic on a small ball and apply dominated convergence to the remainder by the local \(C^{1,\alpha}\) bound. Where \(\chi\) vanishes on a neighborhood one just has the off-diagonal kernel. Inequality (7) then follows from (4). We also use (7) for cutoffs equal to one at infinity. Multiply by a cutoff tending to one on expanding disks. The additional commutator is uniformly bounded and tends to zero pointwise by (5) and the estimates just proved, so \(u\in L^1\) suffices.
+
+\section{4. Decay faster than every power}\label{decay-faster-than-every-power}
+
+Let \(\chi\) rise smoothly from zero to one between radii \(R\) and \(2R\), with \(R\) large and derivatives of order \(j\) bounded by \(C_j R^{-j}\). In this section and §5 the letter \(R\) denotes a cutoff radius in the inverted plane. The commutator is \(O(1/R)\) throughout the transition. Indeed the first term in (5) is of this size by (6), the second is \(O(R^{-3})\) and the integral is \(O(R^{-2})\) by the odd subtraction at scale one and boundedness of \(w\) outside. Where \(\chi=1\) one has \([L,\chi]w\le0\) by the off-diagonal formula, since \(w\ge0\). The same \(O(1/R)\) upper bound holds for \(R/2<|X|<R\) by (5).
+
+For the remaining inner disk the signed central mass matters. Uniformly for \(|Y|\ge R\), \[
+\int_{|X|\le R/2} u(X)|X-Y|^{-5}\,dX\le -c_1 |Y|^{-5}
+\] for a fixed \(c_1>0\) and all sufficiently large \(R\). Divide by \(|Y|^{-5}\) and use integrability, the negative integral of \(u\), boundedness of the ratio and its uniform convergence to one on fixed compact sets. By Fubini in (7) we get \[
+\int_{|X|>2R}(u+w |X|^{-5})\,dX
+\le \frac C R \int_{|X|>R/2}u\,dX .
+\tag{8}
+\] Iteration gives a bound \(O_N(R^{-N})\) on the left for every fixed \(N\), uniformly in the limiting pair for our fixed dual.
+
+\section{5. Finite propagation of the zero set}\label{finite-propagation-of-the-zero-set}
+
+We give the shrinking cutoff argument in detail, since fast decay alone would not imply exact saturation. Fix a sufficiently large \(R\). Write \[
+r_n=R+1-2^{-n},\quad d_n=2^{-n-1},\qquad
+T_n=\int_{|X|>r_n}(u+w|X|^{-5})\,dX .
+\] We prove by induction \[
+T_n\le R^{-100}2^{-100n}.
+\tag{9}
+\] The case \(n=0\) follows from (8). Suppose this holds through \(n\), put \(d=d_n\) and let \(\chi\) rise smoothly from zero to one between \(r_n+d/3\) and \(r_n+2d/3\), with derivative bounds \(C_jd^{-j}\).
+
+First, for \(|Y|\ge r_n+d/3\), \[
+\int_{|X|\le r_n}u(X)|X-Y|^{-5}dX\le -c_2 |Y|^{-5}
+\tag{10}
+\] with \(c_2>0\) uniform. Keep the estimate of §4 on \(|X|\le R/2\). For \(R/2<|X|\le R\) the absolute integral of \(u\) is \(O_N(R^{-N})\) by (8), and the distance is at least \(1/2\) for \(n\ge1\) and \(1/6\) for \(n=0\). Each earlier shell \(r_j<|X|\le r_{j+1}\) with \(j<n\) is at distance at least \(d_j/6\) from \(Y\). Thus for \(|Y|\le 2R\) the added term is bounded by \(O_N(R^{-N})+C\sum_{j<n} d_j^{-5}T_j=o(R^{-5})\) uniformly in \(n\). For \(|Y|>2R\) one simply uses the tail mass times \(C|Y|^{-5}\).
+
+Second, for \(|X|>r_n\) we claim \[
+[L,\chi]w(X)\le \epsilon_R,\qquad \epsilon_R\longrightarrow0
+\tag{11}
+\] uniformly in \(n\), almost everywhere. Where \(\chi=1\) the sign already suffices. Where \(r_n<|X|<r_n+d/4\) only radii beyond \(r_n+d/3\) contribute and the bound is \(C(R^{-3}+d^{-5}R^5 T_n)\) by splitting at \(2R\). On the remaining transition collar use a smooth radial cutoff \(\zeta\) equal to one for \(r_n+d/5\le |X|\le r_n+3d/4\), supported in \(r_n+d/8<|X|<r_n+7d/8\), with \(0\le\zeta\le1\) and the same type of derivative bounds. Put \(W=\zeta w\). The contribution of \(w-W\) has the same upper bound as just given. Indeed it is separated by at least a fixed multiple of \(d\), and in the kernel formula only \(\chi(Y)>\chi(X)\) can give a positive contribution.
+
+Here are bounds for \(W\). The global Lipschitz estimate, nonnegativity and integration over small balls imply \[
+\|W\|_\infty\le \delta=C (R^5T_n)^{1/3}.
+\] To see this, if the value at a point of the support of \(\zeta\) exceeds a fixed multiple of \(d\), its integral in a ball of radius \(d/16\) is at least a fixed multiple of \(d^3\), excluded by (9). Otherwise integrate on a ball of radius proportional to the value there, within \(|X|>r_n\). Also, on a neighborhood of thickness \(d/40\) of the transition \(r_n+d/4\le |X|\le r_n+2d/3\) we have \(LW\ge-C\,dX\). Indeed \(Lw\ge-3\,dX\) and \(L(w-W)\) there is the off-diagonal integral against a nonnegative function. The radii outside \([R/2,2R]\) contribute \(O(R^{-3})\). The segment \([R/2,R]\) contributes \(O_N(R^{-N})\) using (8) and its fixed separation. Earlier shells contribute at most \(C R^5\sum_{j<n}d_j^{-5}T_j\), and the rest at most \(C R^5 d^{-5} T_n\). This proves the stated bound.
+
+If \(\delta=0\) the term for \(W\) vanishes. Otherwise apply (6) with \(t=\delta^{1/3}\), which is less than \(d/100\) by (9), to get \(|\nabla\Lambda W|\le C\delta^{1/3}\) on the transition. Moreover \[
+\|W\|_{C^{1,1/4}}\le C d^{-2}\delta^{1/6}.
+\] Indeed \(\|W\|_{C^{1,1/2}}\le C d^{-2}\) by §3 and the cutoff. A first difference at distance \((\delta d^2)^{2/3}\) bounds \(\|\nabla W\|_\infty\) by \(C\delta^{1/3}d^{-4/3}\), then interpolate the pointwise and \(1/2\)-H\"{o}lder bounds on gradient differences by their geometric mean. In (5) we can now bound the contribution of \(W\) by \[
+C\left(d^{-1}\delta^{1/3}+d^{-3}\delta+d^{-5}\delta^{1/6}\right).
+\] For \(L\chi\) one uses the symmetric integral for \(\Lambda(-\Delta\chi)\) split at \(d\). In the last integral in (5) subtract the odd cubic for \(|Z|\le1\), leaving terms bounded by \(C d^{-3}\|W\|_{C^{1,1/4}} |Z|^{3+1/4}\) in the numerator. For \(|Z|>1\) use boundedness directly. Since \(\delta^{1/6}\le C R^{-95/18}2^{-100n/18}\), even the last term tends uniformly to zero. This proves (11).
+
+Using (10) in the inner part of (7) and (11) in the rest gives \(T_{n+1}\le C\epsilon_R T_n\). Taking \(R\) large once for all gives (9). Consequently \(u=w=0\) outside radius \(T=R+1\), by continuity and nonnegativity.
+
+\section{6. Moments, recovery and the rate of the optimal error}\label{moments-recovery-and-the-rate-of-the-optimal-error}
+
+For \(r=|X|>T\) the radial density of \(\nu=\mu-\rho\) is \[
+\frac{d\nu}{dr}(r)=\frac{9r}{2\pi}\int_{\mathbb R^2}
+\frac{w(Y)}{|X-Y|^5}\,dY .
+\tag{12}
+\] This is positive since \(w(0)=K\). It is \(O(r^{-4})\). Similarly \(\beta=-L\phi/(2\pi)\) has finite absolute second moment. The Fourier identity \(2\pi\widehat\nu(\xi)=|\xi|^3\widehat w(\xi)\) gives the zeroth and second moments of (3) by evaluation and differentiation at zero. Convolution with the fundamental solution gives \[
+\int A(x,y)\,d\nu(y)=-w(x).
+\tag{13}
+\] For example, smooth \(w\) by a compact radial mollifier and apply (5) of the fixed note. The resulting mollifications of \(\nu\) converge against continuous functions of at most linear growth by the finite first moment. At \(x=0\) this gives the remaining moment in (3). In particular \(w\) is determined by \(\mu\).
+
+Conversely take any pair satisfying (1) with continuous compactly supported \(w\) and nonnegative \(\mu\) supported on \([1,\infty)\). The preceding moment argument applies without change. Set \[
+Q_\ell=\omega_\ell^{-5}\mu.
+\] It has moment \(\int y\,dQ_\ell=\ell^{-3}-K+o(1)\) by dominated convergence against \(y\,d\nu\). It is therefore allowed for small \(\ell\), placing the unused probability at the center as in §2 of the note. We have \[
+D_\ell(x)=\omega_\ell(x)^{-1}
+\left[w(x)-K+\int(A(x,y)-y)(1-\omega_\ell(y)^{-5})\,d\nu(y)\right].
+\] Since \(0\le A(x,y)-y\le x\) and \(0\le 1-\omega_\ell(y)^{-5}\le 5\ell^2y^2/2\), the finite absolute second moment gives \[
+|D_\ell(x)|\le\frac{K+C\ell^2 x}{\sqrt{1+\ell^2x^2}}
+\le\sqrt{K^2+C^2\ell^2}.
+\] This proves recovery, since \(Q_\ell\to\mu\) vaguely and \(R^3 E_R\to K\). For the matching lower bound, the compact \(\phi\) has the ordinary distance representation against \(\beta\) by the same smoothing as (13). Since \(\beta\) has mass zero it also has this representation with kernel \(A(x,y)-y\) in the integration variable \(x\). Hence for any admissible law, \[
+K-O(\ell^2)\le\int\phi\,d\rho_\ell
+\le\int\phi\,d(\rho_\ell-Q_\ell)
+=\int\omega_\ell D_\ell\,d\beta
+\le(1+O(\ell^2))\|D_\ell\|_\infty.
+\] This uses the variation bound off zero, \(D_\ell(0)=0\), and the finite absolute second moment of \(\beta\). Together these estimates prove (2).
+
+Finally, the expansion of (12) for \(r>T\) is \[
+\frac{9}{2\pi r^4}\sum_{n=0}^\infty
+\left(\frac{(5/2)_n}{n!}\right)^2 r^{-2n}
+\int_{\mathbb R^2}|Y|^{2n}w(Y)\,dY.
+\] Expand the two conjugate factors as in §10 of the note. Convergence is locally uniform and the series determines all the radial moments displayed. Polynomials in \(|Y|^2\) separate radii on \([0,T]\), so equality of the analytic tails on any open subinterval determines \(w\) and then \(\mu\). Under inversion the observable in the issue is \(\int y\psi(1/y)\,d\mu(y)\). Thus a difference of limits anywhere can be detected by tests supported in an arbitrarily small open interval inside \((0,1/T)\).
+\clearpage
+\section{The terminal set of negative contacts}\label{the-terminal-set-of-negative-contacts}
+
+This supplement uses the notation and compact saturation theorem of the main paper. In particular \(D=w-K\), \(u=-\phi\), \(L=(-\Delta)^{3/2}\), \(Lu=2\pi\beta\) and \(Lw=2\pi\mu-3\,dX\). The fixed source is Zhang and Cui, \href{https://github.com/DelicateNorman/friction-pad-edge/blob/7b9860ca0962acc204b3d27f7a70f296323f3eb9/proof.pdf}{The edge of a friction pad}. We use its stated lower bound \(K>0.1122\) as an input. The only additional numerical certificate here is check.py.
+
+\textbf{Claim.} There is a common radius \(b>1\) such that on \((b,\infty)\) we have \(\phi=w=0\) and \(\beta\) has strictly negative analytic density. In \((1,b)\) the negative part of \(\beta\) is purely atomic, with no possible accumulation except \(b\). The statement concerns the support of the fixed dual and applies to every primal limit. In particular the terminal flat portion cannot be preceded by a separate cluster of negative contacts.
+
+\subsection{1. The inside of the disk}\label{the-inside-of-the-disk}
+
+We first certify \(\phi(y)>0\) for \(0\le y<1\). Let \[
+\begin{aligned}
+k&=0.1122,\quad a=1.935,\quad q=0.345718,\quad h=1.192733,\\ &\quad
+Y=1/q,\quad p=(Y-3/2)/(Y-h),\\
+F(z)&=A(z,1),\qquad B(z)=\int_0^1 t A(z,t)\,dt,\\
+D_0(x)&=Y^3[3B(x/Y)-pF(hx/Y)-(1-p)F(x)],\\
+S(x)&=A(x,1)-A(x,2)+1,\qquad H(x)=9D_0(x)+aS(x).
+\end{aligned}
+\] These are the two trial rings from §9 of the note. The first term of \(D_0\) integrates \(A(x,t)\) against \(\rho\) on \([0,Y]\). The other two terms subtract masses \(Y^2ph,Y^3(1-p)\) at \(Y/h,1\) respectively. Thus \(\int D_0\,d\beta\ge K\) because \(\phi\) is the distance potential of \(\beta\), \(\int\phi\,d\rho=K\) and the exterior sign holds. Also \(\int S\,d\beta=-\phi(2)\ge0\). We will use \[
+H(x)-9k<t(x)=1-\partial_2 A(x,1),\qquad
+H(x)+9k>f(x)=1+x-A(x,1)
+\quad(x\ge0).
+\tag{A}
+\] Indeed by convexity in \(y\), \[
+t(x)\le \frac{A(x,y)-y-A(x,1)+1}{1-y}\le f(x)\qquad(0\le y<1).
+\] The middle expression and \(H\) both vanish at \(x=0\). Integration against \(\beta\) and the variation bound off zero give \(\phi(y)/(1-y)\ge9(K-k)>0\).
+
+Here are the certificate details. For \(x\ge8\), the positive distance series \(F(v)=\sum c_n v^{2n}\) for \(v\le1\), with \(c_n=\binom{1/2}{n}^2\), gives \[
+0\le A(x,z)-x-z^2/(4x)\le z^4/(54x^3)\qquad(0\le z\le3)
+\] by a geometric majorant from the term \(c_2=1/64\). Thus, writing \(m=Y^3(3Y/4-pY/h-(1-p))>0\), \[
+-\frac{Y^3[p(Y/h)^3+1-p]}{54x^3}
+\le D_0(x)\le \frac{m}{4x}+\frac{Y^6}{108x^3}.
+\] We have \(1/2\le S(x)\le1-3/(4x)\) by the same bounds, \(f(x)\le1\), and \(t(x)\ge1-1/x\) by the differentiated series, since \(\sum 2n c_n=F'(1)=2/\pi<1\). For the first inequality of (A) the resulting upper bound on \(H-9k-t\) is convex in \(1/x\) so it suffices to test \(0\) and \(1/8\). The second follows by the bounds at \(x=8\).
+
+On \([0,8]\) the script uses a grid of step \(1/256\). Both \(f,t\) increase, by the distance series for \(t\) on either side of one and the Lipschitz bound for \(f\). Write \(H=P-Q\) for the two convex functions in the script's function \texttt{parts}, in the order shown. For any convex function \(V\) the secant on \([x_i,x_{i+1}]\) majorizes \(V\) with error at most \(V_{i+1}-2V_i+V_{i-1}\), by extending the previous secant. This also applies at zero by even extension of \(P,Q\). These endpoint and curvature tests give lower bounds exceeding \(1/50\) for both margins on the entire grid.
+
+For clarity, the fixed point arithmetic uses \(U=2^{80}\) and indices \(0\le n\le M=1024\). The series for \(B\) from §10 of the note have coefficients \(c_n/(3-2n)\) on the inside and \(c_n/(2n+2)\) on the outside after extracting the prefactor \(z\). For \(t\) the inside series is \(1+\sum (2n-1)c_n x^{2n}\) and the outside one is \(1-x\sum 2n c_n x^{-2n}\). For \(n\ge1\), \(c_n\le1/[(2n+1)(2n-1)^2]\) by the adjacent ratio bound for the squared central binomial coefficient divided by \(16^n\). For \(n>M\) this gives tails at most \(1/(4M^2)\) for \(F,B\) before prefactors and at most \(1/(4M-2)\) for the derivative series by summing \((2n-1)^{-2}\) using an integral. The inside lower estimate for \(t\) only drops positive terms. Rounding down the squared argument and each coefficient and each Horner product costs at most \(10(M+1)^2/U\) before prefactors, by summing the per-step errors and using the coefficient bound 2 and squared argument in \([0,1]\). All comparisons are rational.
+
+\subsection{2. Flatness and a signed integral at a cluster}\label{flatness-and-a-signed-integral-at-a-cluster}
+
+Let \(b>1\) be any accumulation radius of the negative support of \(\beta\). By continuity \(w(b)=w'(b)=0\) and \(\beta\le0\) near \(b\). We claim that \(b\) is also an accumulation radius of \(\operatorname{supp}\mu\). On any gap of \(\mu\) we have \[
+\Delta^2 w(X)=-\int |X-Y|^{-3}\,d\mu(Y)<0 .
+\tag{B}
+\] One way to see this is to apply \(\Lambda=(-\Delta)^{1/2}\) to \(Lw=2\pi\mu-3\,dX\) and use its off-diagonal kernel. The constant drops out and the integral converges by the local mass bounds in §2 of the main proof. More explicitly one can apply the identity first to \(Lw=2\pi\nu\) for the finite measure \(\nu\) and then separate the constant under testing. Thus \(\Delta w\) is strictly concave in \(\log r\) on a gap. There cannot be two interior zeros of \(w\) there. At both \(\Delta w\ge0\) by nonnegativity, so strict concavity would give \(\Delta w>0\) between them, contradicting the zero endpoint derivatives after integrating \((r w')'=r\Delta w\). This proves the claim, even if a hypothetical isolated atom occurred at \(b\).
+
+By complementarity \(u\) has zeros accumulating at \(b\), and \(u=u'=0\) at each of them and at \(b\). We will show that \[
+\int_{\mathbb R^2} \frac{u(Y)}{|X-Y|^5}\,dY\le0
+\qquad (|X|=b)
+\tag{C}
+\] as an absolutely convergent integral. In fact \(\Delta u=-|\cdot|^{-1}*\beta\) by the distance representation. Near \(b\) this is a continuous term plus a nonnegative circular logarithmic potential, since \(\beta\le0\) there. Its radial mean on intervals with endpoint \(b\) and other endpoint a nearby zero of \(u\), with weight \(r\,dr\), is zero. The identity follows by integrating \((ru')'=r\Delta u\) and using local integrability of the logarithmic potential. Lower semicontinuity first gives finiteness at \(b\). These means then converge to the value at \(b\), so \(\Delta u(b)=0\).
+
+Here is the elementary detail for the last passage. Near the positive radius \(b\) the angular mean of \(|X-Y|^{-1}\) at radii \(r,s\) is bounded above and below by positive constants times \(1+\log^+(1/|r-s|)\), by integrating \((|r-s|^2+\theta^2)^{-1/2}\) up to constant factors. Its average over a segment of length \(d\) ending at \(b\) is bounded above by \(C(1+\log^+(1/|b-s|))\). For \(|b-s|\ge2d\) this is immediate and otherwise it follows from integrating the logarithm explicitly. This majorant is integrable against the local positive measure by finiteness at \(b\), so dominated convergence applies.
+
+Let \(P_z=e^{-z\Lambda}\) be the ordinary Poisson extension and put \(J(z)=(1-z\partial_z)P_z u(X)\). Then \[
+J(z)=\frac{3z^3}{2\pi}\int \frac{u(Y)}{(|X-Y|^2+z^2)^{5/2}}\,dY,\qquad
+J'(z)/z=P_z\Delta u(X),\qquad
+(J'(z)/z)'=P_z Lu(X).
+\] We have \(J(0)=0\) and \(P_z\Delta u(X)\to0\) since \(P_z(|\cdot|^{-1})(X)=(|X|^2+z^2)^{-1/2}\) and the Coulomb integral converges absolutely at \(X\). The identity follows also by integrating the Poisson kernel in its height variable from \(z\) to infinity. The rightmost expression is at most \(Cz\) since \(\beta\le0\) near the circle. Integration twice gives \(J(z)\le C z^4\). The negative part of \(u\) is separated from \(X\) and integrable. Fatou's lemma on the positive part proves (C).
+
+\subsection{3. A sharp cut}\label{a-sharp-cut}
+
+Write \(u=u_i+u_e\) and \(w=w_i+w_e\) for the restrictions to radii below and above \(b\), extended by zero. For \(r>b\), put \[
+I(r)=\int u_i(Y)|X-Y|^{-5}\,dY,\qquad |X|=r .
+\] Then \(I(r)<0\). Indeed (C) and \(u_e\ge0\) give the weak inequality at \(b\). For \(0\le s<b\) write \(B_5(r,s)\) for the angular average of \(|X-Y|^{-5}\). The ratio \(B_5(r,s)/B_5(b,s)\) is strictly decreasing in \(s\) because the series are \(r^{-5}\) and \(b^{-5}\) times the same positive series evaluated at \((s/r)^2\) and \((s/b)^2\). This follows by pairing unequal indices in the derivative of the quotient. Comparing the ratio to its value at \(s=1\) and using §1 gives strict negativity for \(r>b\).
+
+The restrictions belong to \(H^{3/2}(\mathbb R^2)\). For the original functions this follows from compact support and \(L\) being a finite measure on each function. Indeed the transforms are \(O(|\xi|^{-3})\) at infinity. Near the cut both functions are \(C^{1,\alpha}\) for every \(\alpha<1\), by the radial kernel estimate in §3 of the main proof, also valid for the finite right side \(Lu\). The values and gradients vanish on the cut, so the restrictions retain this regularity. Taking \(\alpha>1/2\) suffices for locally square integrable half derivatives of the gradient by the difference quotient formula. Thus all pairings below are legitimate by symmetry of the \(H^{3/2}\) form. Pairing against a finite measure agrees with ordinary integration by smooth approximation and Sobolev embedding.
+
+With \(c=9/(2\pi)\) we get \[
+\begin{aligned}
+3\int u_e\,dX
+&\le \langle w_e, Lu\rangle-\langle u_e,Lw\rangle \\
+&=c\iint_{\substack{|X|>b\\ |Y|<b}}
+\frac{w(X)u(Y)-u(X)w(Y)}{|X-Y|^5}\,dX\,dY \\
+&\le c\int w_e(X) I(|X|)\,dX\le0 .
+\end{aligned}
+\] The second line follows by cancellation of the exterior pairings. One can separate the supports by dilating the exterior functions first and then taking the dilation factor down to one, using continuity of dilation in \(H^{3/2}\). The integrals converge absolutely by the \(O(|r-b|^{1+\alpha})\) vanishing of each restricted function and the angular bound \(B_5(r,s)\le C|r-s|^{-4}\) locally near \(b\). It follows that \(u_e=w_e=0\) by nonnegativity and the strict sign of \(I\). On \(r>b\) the measure \(2\pi\beta=Lu\) therefore has planar density \(cI(r)<0\), analytic by the kernel expansion.
+
+Finally \(\beta\) is negative near infinity by compact support of \(u\) and \(\int u<0\). The negative support stays away from the closed unit disk. Indeed \(D\) is strictly concave as a function of \(x^2\) on \(0<x<1\). This follows either from the series for the distance, or directly by integrating (B) twice from the regular origin to see that \(\Delta w\) decreases and hence \(w'(r)/r\) decreases. Thus a minimum there is impossible. The rim cannot be a minimum either, since the positive atom of \(\mu\) there gives a negative divergent logarithm in \(\Delta w\) with all other local measure contributions nonpositive. Explicitly \(\Delta w=-|\cdot|^{-1}*\nu\), bounded above near the rim by a constant minus its atom times the angular Coulomb kernel. Integrating \((rw')'=r\Delta w\) excludes a minimum at the rim. By continuity and \(D(0)=0\) the asserted separation follows. Taking the first accumulation point of the negative support finishes the claim.
+\clearpage
+\section{A conditional uniqueness theorem}\label{a-conditional-uniqueness-theorem}
+
+Use the main paper and the contact theorem, including the radius \(b\) in the latter. The supporting potential and the common rim mass come from \href{https://github.com/DelicateNorman/friction-pad-edge/blob/7b9860ca0962acc204b3d27f7a70f296323f3eb9/proof.pdf}{Zhang and Cui, §§3--8}.
+
+\textbf{Theorem.} If the positive part of one such supporting measure \(\beta\) has finite support at positive radii, then the answer to PC-91043 is yes. Thus a failure of uniqueness requires infinitely many positive dual contacts accumulating strictly inside \(1<r<b\). No such finiteness hypothesis is in the question.
+
+Indeed there is at most one positive contact on \(0<r\le1\) by the strict concavity in \(r^2\) proved in the supplement, and no accumulation at \(b\) since \(w(b)=0\). The rim logarithm in §3 of the supplement gives \(\Delta w<0\) on a two-sided neighborhood in the distributional sense, so \(r w'(r)\) is strictly decreasing there and positive contacts cannot accumulate from the right of 1.
+
+\subsection{1. Two harmonic functions}\label{two-harmonic-functions}
+
+Assume the finiteness hypothesis and suppose \(\sigma=\mu_1-\mu_2\ne0\) for two possible limits. Put \(F=w_1-w_2\) and \(\bar\mu=(\mu_1+\mu_2)/2\). Use \(A\) for the set of radii of \(\operatorname{supp}\beta\) strictly between \(0\) and \(b\), and \(B\) for the radii of \(\operatorname{supp}\bar\mu\) in \([1,b)\). We use these letters for sets only in this supplement. The set \(A\) is locally finite up to every radius below \(b\) by the negative contact theorem. Each of its points is an atom. The set \(B\) contains the rim, with \(\sigma\) zero there.
+
+The set \(B\) is also finite up to every radius below \(b\). In a gap of \(A\) the function \(\phi\) is analytic and cannot vanish identically. Indeed split its distance potential inside and outside the gap. The two convergent Laurent expansions from §10 of the note have disjoint powers \(r^{1-2n}\) and \(r^{2n}\). Identical vanishing would annihilate all moments in \(s^2\) of the inside measure and in \(s^{-2}\) of \(s\,d\beta\) outside, forcing \(\beta=0\) by polynomial density. At a point of \(A\), the isolated atom gives a divergent logarithm of definite sign in \(\Delta\phi\), with the remaining contribution smooth. Since \(\phi'\) is continuous there, the zeros of \(\phi\) cannot accumulate there either. At 1 use the common gap. The same Laurent argument applies to \(F\) inside any gap of \(B\) since \(F\) is the negative distance potential of \(\sigma\), with finite first absolute moment. In particular neither function can vanish on any open subinterval of \((0,b)\).
+
+In three dimensions use the Newton potentials of the signed planar measures \(-\sigma\) and \(\beta\) in the plane of height zero. Write \[
+H_F(X,z)=-\int\frac{d\sigma(Y)}{\sqrt{|X-Y|^2+z^2}},\qquad
+H_G(X,z)=\int\frac{d\beta(Y)}{\sqrt{|X-Y|^2+z^2}} .
+\] They are axisymmetric and even in \(z\). On the plane their traces are \(\Delta F,\Delta\phi\) respectively. They vanish on the plane at \(r=|X|>b\) by the flat exterior. The traces there are continuous since the two measures have smooth densities locally on \(r>b\). At an isolated nonzero atom they have a logarithmic singularity of definite sign, and at a central atom a simple Coulomb singularity. Both potentials tend to zero at infinity. For example both planar densities at large radii are \(O(r^{-5})\), so integrals local to a large observation radius tend to zero, and the rest is controlled by distance and finite total variation.
+
+A sign domain is a connected component of a strict sign of a potential, including the isolated singularities with their own signs. Work first in the meridian half strip \(r\ge0,z\ge0\), omitting the point \((b,0)\). \textbf{Each sign domain meeting the baseline has a source of its own sign on the baseline strictly before \(b\)}, with the origin allowed. Here sources mean actual atoms of the respective signed measures.
+
+To justify this claim, the absolute Coulomb integrals of both measures are finite on the circle of radius \(b\). For \(\beta\) this was proved in §2 of the contact theorem. For \(\bar\mu\) locally there, use \(\Delta\bar w=-|\cdot|^{-1}*(\bar\mu-\rho)\), where \(\bar w=(w_1+w_2)/2\). The left side is zero for radii just above \(b\). In the integral split off a compact neighborhood of radius \(b\). The local reference contributes a bounded continuous function and the separated remainder is bounded, so Fatou gives the desired finiteness for the local positive measure, which dominates \(|\sigma|/2\) there.
+
+If a domain has no such source, lift it by rotations and reflection in the baseline. The positive magnitude of the signed potential on this lifted domain, extended by zero elsewhere, is nonnegative and subharmonic off the terminal circle. This is the elementary gluing of a positive harmonic function with zero across its zero boundary, by the comparison principle. Off the sources before \(b\) the even Newton potential is harmonic across the plane. At radii above \(b\) the trace is zero. An isolated source cannot lie on a domain boundary since its sign is fixed on a punctured neighborhood. The extended function is bounded above by the Newton potential of the absolute measure. It is bounded near the terminal circle as well. At distance \(d\) from this circle take its ball mean of radius \(d/2\) and bound that integral by the corresponding integral of the majorant over the ball of radius \(2d\) centered on the nearest circle point. By the superharmonic mean inequality this gives at most \(4^3\) times the finite value of the majorant at that point, independent of the angle. The domain function therefore vanishes by comparison with an arbitrarily small positive multiple of the Newton potential of unit uniform mass on the terminal circle, which diverges there. Explicitly, add a small constant for the outer boundary, apply comparison outside a thin tube and inside a large ball, then let the constant and the multiple decrease to zero. This contradiction proves the claim.
+
+\subsection{2. Counting and trapping}\label{counting-and-trapping}
+
+We recall two elementary planar facts. Mark finitely many points of nonzero sign on the baseline in increasing order, alternating signs, with singularities allowed. Their partition into sign domains is noncrossing. Indeed points in one domain can be connected there by a simple arc with interior strictly above the baseline, since the sign is locally strict also at each marked pole. Interlaced connections from different domains would intersect by the Jordan curve theorem. With \(N\) alternating marks at least \(\lfloor N/2\rfloor+1\) distinct domains occur. For odd \(N>1\) and distinct first and last domains, at least \((N+3)/2\) occur.
+
+Here is a proof of the counts. For a noncrossing partition of \(N\) ordered points into \(k\) classes, the number of transitions between distinct classes around the cycle is at most \(2k-2\). One may remove a class consisting of consecutive points, costing at most two transitions, and induct. Such a class exists by taking a class of minimum span in the linear order, since every intervening point would belong to a class entirely within that span. Alternation gives at least \(N-1\) transitions for odd \(N\), or \(N\) for even \(N\) or distinct end classes. These give the stated bounds.
+
+We also use a prefix version. If up to a radius \(t<b\) any marked domain needs a source farther to the right, there exists a source \(p>t\) such that \textbf{all domains represented by baseline points up through \(p\) have a source up through \(p\)}. To see this, join a point lacking an earlier source to a source of its domain by an arc. All baseline points strictly between the ends have a source between them or in that same domain, since their domains cannot cross the arc. To handle the earlier points, take the leftmost sign interval up to \(t\) whose domain lacks a source up to \(t\), then choose the starting point within it. Earlier intervals have their sources by definition. There are only finitely many sign intervals on any such prefix. This follows from analyticity away from the isolated poles, fixed sign near a pole, and regular power series at the origin after a possible central pole. No trace can vanish identically in an intervening gap. For a direct check, the corresponding angular Coulomb expansions use disjoint powers \(r^{-1-2n}\) and \(r^{2n}\), with all coefficients nonzero, so the same moment argument as in §1 applies.
+
+Write \(A(t),B(t)\) for the counts of the two sets up through \(t\). For \(H_F\), the function \(F\) and its radial derivative vanish at zero and at every point of \(A\), by the common signed contact values and stationarity. On each interval between these successive nodes the trace \(\Delta F\) changes sign at least twice. Indeed integrating \((rF')'=r\Delta F\) and integrating again gives orthogonality to \(1,\log r\) for the measure \(r\Delta F(r)\,dr\) on that interval. At zero the logarithmic boundary term vanishes by regularity. A nontrivial integrable density with those two moments zero has at least two changes of sign. Thus there are at least \(2A(t)+1\) alternating marks through \(t\) once \(A(t)>0\), by concatenating sequences and dropping a repeated sign at each join. When \(A(t)=0\), one nonzero mark suffices. Since the available sources through \(t\) are at most \(B(t)-1\) by the common rim mass, a prefix in which every represented domain has a source requires \[
+B(t)-A(t)\ge2.
+\tag{D}
+\]
+
+For \(H_G\) we have the same two moments on consecutive \(B\) intervals after the first one, since \(\phi=\phi'=0\) on \(B\setminus\{1\}\). There are at least \(2B(t)-1\) alternating marks beginning and ending negative. Indeed \(\phi'(1)<0\) gives a negative mark before the rim by integrating \((r\phi')'\). On every interval between successive \(B\) points the derivative must take a positive value to recover from the strictly negative values inside, and return to zero at the right endpoint. As the starting derivative is zero or negative this gives consecutive positive and negative marks of \(\Delta\phi\). For the first negative mark use the origin if it is a negative atom. If the origin is a positive atom we can prepend it to obtain one more mark. There are at most \(A(t)\) available sources plus a possible origin. Thus a prefix containing all its needed sources requires \(B(t)-A(t)\le1\).
+
+There is a sharper bound at a right endpoint \(p\) produced by the prefix argument for \(H_G\) when \(p\) is a negative source. In that case \[
+B(p)-A(p)\le0.
+\tag{E}
+\] Only a negative central atom needs further discussion. The first mark belongs to its domain, while \(p\) comes from a domain lacking an earlier source. These are distinct. Use \(p\) as the final negative mark in place of the last negative mark, keeping all preceding marks. If \(B(p)=1\) the bound follows from \(p\in A\) directly. Otherwise the odd list now has distinct end domains, so the stronger planar count gives \(B(p)+1\) domains, proving (E).
+
+\subsection{3. Contradiction}\label{contradiction}
+
+If either count is finite, so is the other by the unbounded mark counts and the source requirement. Then apply the two counts to all points before \(b\), using every available source. The incompatible bounds \(B-A\ge2\) and \(B-A\le1\) give a contradiction.
+
+Otherwise both counts tend to infinity as \(t\uparrow b\). There are arbitrarily late prefixes satisfying (D), since otherwise every sufficiently late prefix would give a later one satisfying (D) by the arc argument for \(H_F\). Choose such a prefix after the last positive source of \(\beta\). For \(H_G\) it has too few sources, so a later negative source \(p\) satisfies (E). But between any two successive negative sources there must be a point of \(B\), by (B) of the negative contact supplement applied to \(\bar w\). A negative contact is a minimum of \(\bar w\) and cannot itself carry an atom of \(\bar\mu\), by the same divergent logarithm argument as at the rim. Hence from the chosen prefix to \(p\), the difference \(B-A\) can decrease by at most one. This contradicts (D) and (E), proving the conditional theorem.
+\end{document}
