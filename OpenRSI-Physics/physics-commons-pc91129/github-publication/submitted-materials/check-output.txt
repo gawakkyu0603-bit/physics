@@ -1,0 +1,6 @@
+All rational separation checks passed.
+Rank inequality coefficients (-11, 9, 9, 9, 0, 0)
+Maximum asymptotic chain edge fraction 9/20
+Refined rank coefficients (-10, 8, 8, -1)
+Refined asymptotic chain edge fraction 4/9
+Triangle test (272, 84, 94, Fraction(202, 1), 108, 108, 108, Fraction(0, 1)) 136/101 101/237

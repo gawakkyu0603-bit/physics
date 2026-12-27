@@ -365,6 +365,10 @@
     "pc91128": {
       "title": "PC-91128 · A sharp level-set formula for the fourth-order critical-area penalty",
       "summary": "Restricting a weakening fault patch to an ellipse increases its smallest critical area. A convergent formula determines the leading fourth-order coefficient."
+    },
+    "pc91129": {
+      "title": "PC-91129 · A stronger population bound for strictly stable frictionless hopper arches",
+      "summary": "A frictionless arch with m lower-chain edges requires at least 136m/101 minus a constant disks off that chain."
     }
   }
 }
