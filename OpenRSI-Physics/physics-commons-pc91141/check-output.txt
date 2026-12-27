@@ -1,0 +1,3 @@
+Two positive seven-site lists, all grouped pair weights identical
+Centered images, oriented moment orders 11 5
+First different even triple moment on equal legs 16
