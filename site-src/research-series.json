@@ -226,6 +226,10 @@
       "title": "PC-91073 · Uniform exchange uniquely maximizes the finite Ising susceptibility",
       "summary": "Spreading the exchange budget equally across all pairs uniquely maximizes the zero-field susceptibility of the finite Ising model at mean weighted degree two."
     },
+    "pc91078": {
+      "title": "PC-91078 · No loss of energy at a reservoir in optimal exclusion networks",
+      "summary": "Zooming in on a reservoir preserves the energy of the limiting design. Neither the original distribution nor any limiting distribution has point masses."
+    },
     "pc91095": {
       "title": "PC-91095 · The logarithmic correction for two-stage Brownian resetting equals two",
       "summary": "With at most M two-stage reset clocks, the excess mean search time is within constant factors of M squared times the leading exponential."

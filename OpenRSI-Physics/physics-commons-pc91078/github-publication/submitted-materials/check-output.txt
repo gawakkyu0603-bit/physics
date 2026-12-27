@@ -1,0 +1,16 @@
+Python 3.14.11 NumPy 2.4.2 SciPy 1.17.1
+IVP versus hypergeometric maximum error 2.69e-12, E 0.715402907121
+Homogeneous row tail, normalizing density constant c=1
+R/y   2, (R/y)^2 tail 0.0854772751
+R/y   4, (R/y)^2 tail 0.0908915823
+R/y  16, (R/y)^2 tail 0.0921417292
+R/y  64, (R/y)^2 tail 0.0921815707
+R/y 256, (R/y)^2 tail 0.0921828165
+Small-t predicted limiting coefficient 0.0921828567
+String trace error 6.71e-13, maximum derivative ratio 0.47971375
+lambda     1, B(1/2) 0.402929, slope-jump error 9.29e-14
+lambda    10, B(1/2) 0.125987, slope-jump error 9.86e-14
+lambda   100, B(1/2) 0.00340317, slope-jump error 9.09e-14
+lambda  1000, B(1/2) 7.68449e-08, slope-jump error 5.28e-14
+lambda 10000, B(1/2) 5.55347e-22, slope-jump error 3.91e-14
+Checks passed.
