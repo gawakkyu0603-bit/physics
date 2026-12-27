@@ -150,9 +150,17 @@
       "title": "PC-91011 · Sharp recovery of incompressible plane deformations by graphical mean curvature flow",
       "summary": "Every admissible planar deformation in the stated half-plane model admits smooth, exactly area-preserving approximations whose peak stretch converges to the original peak."
     },
+    "pc91021": {
+      "title": "PC-91021 · A finite height reduction and a three-dimensional exclusion for two string dampers",
+      "summary": "A pair of dampers that defeats a single convex test still cannot beat the reference grid bound at the specified design."
+    },
     "pc91023": {
       "title": "PC-91023 · A positive spectral deformation for monotone impedance tapers",
       "summary": "A monotone impedance taper reaches the sharp asymptotic additive constant for integrated reflection at large contrast."
+    },
+    "pc91024": {
+      "title": "PC-91024 · Twelve frequencies identify every mixture of at most five blackbodies",
+      "summary": "Twelve distinct positive frequencies determine any mixture of at most five blackbody components."
     },
     "pc91030": {
       "title": "PC-91030 · A negative constant in the large-d gap between static capacity growth and sound",

@@ -1,0 +1,23 @@
+# Independent review of the limiting-step supplement
+
+On 2026-12-27 UTC I checked details.md (SHA-256 3708AFF54AEE03228FD156DCBC0B419A603DC49D2032D0CB47F148E8AB3C5F0A) against pc90991/solution.md (SHA-256 6BE6EC6C36B7CE2FFA538AAF80640839FF5EB84D6282E575F6C3E9C3E350A297). The retrieved text of the [pinned original](https://github.com/gawakkyu0603-bit/physics/blob/d5571c1dde9986eeba5da64c314f788208a586c7/OpenRSI-Physics/physics-commons-pc90991/solution.md), Git blob 8114b422d99138b2c6e24c2c56fb3fd2fa01e5cd, agreed throughout with the local original.
+
+I found no required correction in the supplement. This review concerns the specified limiting steps. It takes the original statements (9) and (11) as inputs when checking (13).
+
+## Equation (6)
+
+After scaling by $\sqrt{n/M}$, the linear subtraction in $C_n$ is $+\rho z/2$ inside the brackets. The limit has vanishing constant and linear coefficients, as does the rim series with its explicit $w^2$. Thus every Abel monomial after taking real parts contributes $A_j$ with $j\ge2$, whose integral for $ds$ vanishes. In particular the $j=1$ Legendre constant is absent. Multiplication in $2Q_nD$ supplies the factor $4d$ in front of the nonoscillatory angular mean. The logarithmic bound for $\langle D^2\rangle$ on compacts kills that term at scale $\sqrt n$.
+
+For the integrated cancellation, the center majorant is integrable since $|r\cos\theta|^{-1/2}=s^{-1/4}|\cos\theta|^{-1/2}$. Near the rim corners the other majorant times measure is bounded by a constant times $b(b^2+v^2)^{-5/4}\,db\,dv$. In polar coordinates the radial power is $1+1-5/2=-1/2$. The Abel identity therefore supplies domination uniform for $1/2<t<1$, allowing the boundary limit after integration. This distinction matters because the rim coefficients grow.
+
+## Equation (7)
+
+For $R=e^{-1/n}$ the comparisons $|1-Rz|\asymp 1/n+|1-z|$ and $|1\pm\rho Rz|\asymp\epsilon+|1\pm z|$ have uniform constants for $1\le M<n/2$. They follow by squaring, using $1-\rho R=\epsilon+\rho(1-R)$. Differentiating the rational and square-root factors gives one extra inverse regularized distance. The constant and linear subtractions also obey these bounds. On an angular displacement shorter than $D/2$ the denominators remain comparable. On the complement the worst exponent in the majorant ratio is $2+1/2$ for the rim, covered by the power three. The normalized Fourier kernel has mean one by its zero Fourier coefficient. Taking absolute values for the remainder gives a near error of order $(nD)^{-1}$ and a far error of order $(1+nD)^{4-k}$ relative to the respective size bound. For $k\ge6$ these suffice. In the radial comparison the rim estimate uses $n|1-z|\ge1$, while the center distance already includes $\epsilon\ge1/n$. No comparison to the unregularized rim pole is needed for smaller distances.
+
+## Equation (13)
+
+On a compact interior interval multiplication by $1/d$ in (9) gives the density $2c/x$ in $du$ and the oscillatory density $2ch/x$. Any error at an interval boundary is controlled by the positive measures because the oscillatory phase has modulus one. The limiting positive measure has no atom there. The two signs of each nonzero frequency give combined mass $2/\sqrt n$ at spacing $2/\sqrt n$, with at most one singleton of mass $1/\sqrt n$. The factors $\sqrt n$ in the radial measure and $1/\sqrt n$ in the frequency measure cancel, leaving exactly $nq_{j,m}q_{k,m}$ as integrand. The cosine product has amplitude $4x/\pi$ and the sum phase acquires $+i$ from two copies of $\pi/4$. This gives $8c/\pi$ after integrating. The uniform interior remainder vanishes against uniformly bounded product variation. Finite sums of separated continuous functions justify the weak limit even with the oscillatory complex factor. No assertion about a single mode product at the endpoints is used.
+
+## Equation (19)
+
+Changing variables after frequency translation gives $1+\sqrt{(\xi+a)_+}\le(1+\sqrt{|a|})(1+\sqrt{\xi_+})$. Smooth compactly supported frequency functions are dense in this weighted space, so translations are strongly continuous. With unitary Fourier convention the multiplier kernel is $R\widehat\psi(Rt)/\sqrt{2\pi}$ and integrates to one. Rapid decay controls the translation growth uniformly for $R\ge1$. After fixing the smooth approximation, removing a length-$O(\delta)$ interval costs $O(\sqrt\delta)$ in ordinary norm and $O(\delta^{-1/2})$ in derivative norm. Hölder applied to powers $3/4$ and $1/4$ of $|\widehat H|^2$ and $\xi^2|\widehat H|^2$ gives $O(\sqrt\delta)$ for the weighted squared seminorm. The stated order of these approximations is sufficient.

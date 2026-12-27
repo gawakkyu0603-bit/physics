@@ -1,0 +1,33 @@
+PC-90991. Selected verified bounds. Decimal inequalities rounded outwards.
+See README.md for the commands. Proofs do not assume optimizer convergence.
+
+primal/lower.py
+  90 real poles, 901 samples, 144 bits
+  linear term between 1.37648960343237 and 1.37648960343238
+  total strip and tail allowance below 4.58e-13
+  G > 1.53543309
+
+dual/check.py
+  81 scales on each axis, 48 nodes per panel
+  cost between 0.09051363369265 and 0.09051363369266
+  degrees 0 through 7: 1 1 5 11 11 9 8 64
+  G < 1.535433104
+
+finite/support.py
+  46 small cases excluded by exact arithmetic
+
+finite/certify.py finite/trials.json finite/high.json
+  n      lower          upper for n(F_n - 2)
+  199    1.393743413    1.393743414
+  200    1.396435338    1.396435339
+  299    1.427251854    1.427251856
+  300    1.428853996    1.428853998
+  399    1.446593177    1.446593179
+  400    1.447700598    1.447700601
+  599    1.468671960    1.468671968
+  600    1.469329458    1.469329462
+  799    1.481254216    1.481254224
+  800    1.481708319    1.481708326
+  1024   1.490671792    1.490671803
+  1200   1.495720383    1.495720394
+  1600   1.503635182    1.503635215

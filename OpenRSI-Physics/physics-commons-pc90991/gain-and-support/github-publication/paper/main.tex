@@ -1,0 +1,421 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Certified gain and the unique radial law for high-order nulling arrays},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries ASTRONOMICAL OPTICS\quad / \quad NULLING ARRAYS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Certified gain and the unique radial law for high-order nulling arrays\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 09:19:26 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-090991/}{PC-90991} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9739\#issuecomment-8116779384}{Issue \#9739 supplement} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/c8b0690d6078d83276497e55fd53b8edbdb09858/OpenRSI-Physics/physics-commons-pc90991/gain-and-support}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+This supplement to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9739}{PC-90991, \#9739} answers the numerical question in the \href{https://github.com/OpenRSI-Foundation/openrsi-physics/blob/3afb14e3d5452ad89a10d2f7cdd0a3c3ccecd9e0/data/commons_contributions.json\#L229834-L229839}{verification report}. We keep the notation of the \href{https://github.com/gawakkyu0603-bit/physics/blob/d5571c1dde9986eeba5da64c314f788208a586c7/OpenRSI-Physics/physics-commons-pc90991/solution.md}{original result}. The limiting value is now determined within a short interval. We also prove a separate theorem about every finite order.
+
+For the scaled optimal gain \(G\) we obtain \[
+  1.53543309 < G = \lim_{n\to\infty}n(F_n-2) < 1.535433104 .
+\]
+
+Both bounds use the variational formula proved in \#9739. A rational profile gives the lower bound. A dual test with a positive polynomial majorization gives the upper bound. A separate density argument shows how to reach any prescribed accuracy in principle.
+
+At each \(n\ge1\), the optimal radial marginal is unique, with exactly \(\lfloor n/2\rfloor+1\) radii. It includes the rim and includes the origin precisely at even orders. This does not imply uniqueness of the full angular distribution.
+
+The scaled gain is between 1.396435338 and 1.396435339 at order 200 and between 1.503635182 and 1.503635215 at order 1600. These intervals are certified directly at finite order. They do not assume the variational limit or give a rate of convergence.
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8909}{Zhang and Cui's proposal \#8909} and \href{https://github.com/DelicateNorman/high-order-nulling/blob/7eb93db690cdccfc18567b6d0f8081e5b79f5346/proof.tex}{analysis} gave the radial reduction, a family of trial laws, finite certificates through order 200 and the initial asymptotic bounds. The original answer established existence and a variational formula. We build on these results. The five parts below use local equation numbers.
+
+\clearpage
+\subsection{A trial profile with an explicit error bound}\label{a-trial-profile-with-an-explicit-error-bound}
+
+Use the variational formula (2) in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9739}{\#9739}. Write \(g=ih\), \(q=e^{-2iu}\), \(T(q)=(1-q)/(1+q)\) and \(W=T^{-1/2}\) with \(W(0)=1\). By the coefficient identities in that paper, \[
+ J=[q^0](gW)-\frac{2}{\sqrt\pi}\int_0^\infty P(h,y)\,dy.
+\] Whenever \(J>0\), optimization in \(c\) gives the lower bound \(3J^2/\pi\). The idea is to use poles on many different scales near both ends of the real diameter. Each pole adds a single vector to the Hankel calculation.
+
+Index from \(0\) through \(89\). Set \(x_i=0.47(i-44.5)\) and use the exact decimal shifts \(d_i\) in d90.txt. Set \(r_i=\tanh x_i\), \(a_i=\tanh(x_i-d_i)\). Use \[
+ g(q)=\prod_i\frac{q-a_i}{q-r_i}\frac{1-r_i q}{1-a_i q}.
+\] This has modulus one on the circle and real coefficients. Put \(D_i=\operatorname{sech}x_i\), \(s_i=T(r_i)=e^{-2x_i}\). The residue at \(r_i\) is \(D_i^2\lambda_i\), where \[
+ \lambda_i=\tanh d_i\prod_{j\ne i}
+ \frac{\tanh(x_i-x_j+d_j)}{\tanh(x_i-x_j)}>0 .
+\] Indeed, the factor at \(i\) contributes \((1-r_i^2)(r_i-a_i)/(1-a_ir_i)\), and each other factor gives the displayed ratio. No \(r_i\) is zero. Consequently \[
+ [q^0](gW)=\prod_i a_i/r_i+\sum_i D_i^2\lambda_i e^{x_i}/r_i .
+\] This follows by taking residues of \(gW/q\) inside the circle, with radial passage at 1 by the integrable square-root bound.
+
+Let \(U_{ji}=D_i r_i^{j-1}\) for \(j\ge1\), \(C=U^TU\), so \(C_{ik}=\operatorname{sech}(x_i-x_k)\). For real \(y\) let \[
+ b_i=D_i\lambda_i e^{-s_i y^2},\qquad p_i=r_i\lambda_i e^{-s_i y^2}.
+\] Using the residues of \(q^{j-1}g(q)\exp(-y^2 T(q))\) for \(B_j\), \(j\ge1\), gives \(v=Ub\) and \(K=U\operatorname{diag}(p)U^T\). The exponential has modulus at most one inside the disk, which justifies the radial limit. The code checks the row sums of \(C\) are less than \(S=7\), and \[
+ -S r_i\lambda_i<0.45,\qquad S |r_i|\lambda_i <1.1 .
+\] Thus \(I+K\ge0.55I\) and \(P=v^T(I+K)^{-1}v\) by density. At each sampled \(y\) take any real vector \(z\), set \(e=b-z-\operatorname{diag}(p)Cz\), and evaluate \[
+ 0\le P-(Cz)^T(b+e)\le 4S\|e\|_2^2 .
+\] The subtracted expression is the quadratic trial at \(Uz\). Its deficit equals \((Ue)^T(I+K)^{-1}Ue\). This certifies the floating-point linear solves regardless of their conditioning.
+
+\subsubsection{Controlling the infinite quadrature}\label{controlling-the-infinite-quadrature}
+
+With \(y=e^t\), integrate \(f(t)=e^tP(h,e^t)\) on the line. For \(|\Im t|\le\delta=0.28\) continue by the same resolvent formula using transpose. For \(z_0=s_i e^{2\Re t}\) the change in the exponential from the real axis is at most \(2\delta z_0\exp(-z_0\cos(2\delta))\le2\delta/(\mathrm e\cos(2\delta))\) by integration along an arc. Thus the operator perturbation has norm at most \(1.1\) times the latter bound, less than \(0.55-1/4\). The continued inverse is analytic with norm below 4. Hence \[
+ |f(t)|\le4S e^{\Re t}\sum_i D_i^2\lambda_i^2
+ \exp(-2s_i e^{2\Re t}\cos(2\delta)).
+\] Its integral on any horizontal line in the strip is bounded by \[
+ R=\frac{4S\sqrt\pi}{2\sqrt{2\cos(2\delta)}}\sum_i D_i^2\lambda_i^2 e^{x_i}.
+\] The infinite trapezoid of step \(H=0.06\) therefore has error at most \(2R/(\exp(2\pi\delta/H)-1)\). Indeed periodize \(H f\) with period \(H\). The bound above gives normal convergence, and shifting each nonzero Fourier coefficient to the appropriate edge bounds it by \(R\exp(-2\pi|k|\delta/H)\). The mean is the target integral. Sum the absolutely convergent series at zero.
+
+Keep samples \(-480\le k\le420\) and let \(l=e^{-480H}\), \(u_*=e^{420H}\) and \(s_*=s_{89}\). The discarded sums are bounded together by \[
+ 4S\sum_i D_i^2\lambda_i^2
+ \left(l+\frac{\exp(-2s_*u_*^2)}{4s_*u_*}\right).
+\] Compare with the integrals of the increasing majorant \(e^t\) on the left and the decreasing \(e^t\exp(-2s_* e^{2t})\) on the right, including the constant factor. For the latter \(4s_*u_*^2>1\), and after changing variables the ordinary Gaussian tail estimate applies.
+
+The 144-bit ball calculation in lower.py uses all three allowances before squaring the positive lower bound for \(J\). The resulting limit is strictly greater than \(1.53543309\). The trial coordinates were selected by numerical optimization. Their optimality is not assumed.
+
+\clearpage
+\section{A dual formula and certified upper bound for PC-90991}\label{a-dual-formula-and-certified-upper-bound-for-pc-90991}
+
+Assume the variational formula (2) in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9739}{the solution of PC-90991}. For its limiting scaled gain \(G=\lim_{n\to\infty}n(F_n-2)\), the attached finite certificate gives \[
+ \boxed{G<1.535433104.}
+\] The exact dual formula below also gives a procedure for narrowing the bracket to any prescribed positive width when combined with the finite-profile approximation in §6 of the solution. The proof of the displayed upper bound uses only the upper direction of (2). It needs neither a computed maximizing profile nor the dual equality.
+
+\subsection{1. Upper tests}\label{upper-tests}
+
+Write \(q=e^{-2iu}\), \(x=\tan u\), \(T=(1-q)/(1+q)=ix\) and \(W=T^{-1/2}\) on \(0<u<\pi/2\). Use the square root with positive real part. Extend \(g=ih\) and the other circle data by conjugate reflection. Write \(E\) for normalized circle average so that \(E f=(2/\pi)\int_0^{\pi/2}\Re f\,du\) for reflected data. Let \[
+ d_*=\sup_g\left\{ E(gW)-\frac2{\sqrt\pi}\int_0^\infty P(h,y)\,dy\right\},
+ \qquad |g|\le 1 .
+\] Here \(E(gW)=L(h)/(2\sqrt\pi)\) and \(B_j(y)=E(g e^{-Ty^2}q^j)\). Optimizing the scalar \(c\) in the solution gives \(G=3d_*^2/\pi\). Taking \(g=1\) already gives \(d_*\ge1\).
+
+For \(A(y,q)=\sum_{j\ge1}a_j(y)q^j\) with real coefficients, the test expression in (1) of the solution is \[
+ E\big(g e^{-Ty^2}(2A-A^2)\big)-\sum_{j\ge1}a_j(y)^2 .
+\] Finite sums suffice initially. The inequality with \(P\) holds for square-summable tests at each \(y\) by Parseval and \(L^2\) approximation, since the squares converge in \(L^1\). For positive numbers \(s_l,t_k\) and a finite real matrix \(C=(C_{kl})\) take \[
+ \phi_t(q)=\frac{\sqrt t(1-T)}{t+T}
+ =\frac{2\sqrt t\,q}{1+t+(t-1)q},\qquad
+ b_l(q)=\sum_k C_{kl}\phi_{t_k}(q),\qquad
+ A(y,q)=\sum_l b_l(q)e^{-s_l y^2}.
+\] The series of \(\phi_t\) starts at \(q\) and has geometrically decreasing coefficients in absolute value. Thus all integrations and changes of order here follow by absolute convergence. Its circle Gram matrix is \[
+ M_{kj}=\frac{2\sqrt{t_k t_j}}{t_k+t_j}.
+\] Use \((2/\sqrt\pi)\int_0^\infty e^{-(s+T)y^2}dy=(s+T)^{-1/2}\) for \(s>0\). The resulting upper test for a fixed \(g\) is \(\mathcal C+E(gD)\), where \[
+ \mathcal C=\sum_{l,m}\frac{(C^T M C)_{lm}}{\sqrt{s_l+s_m}},
+ \qquad
+ D=W-2\sum_l\frac{b_l}{\sqrt{s_l+T}}
+       +\sum_{l,m}\frac{b_l b_m}{\sqrt{s_l+s_m+T}} .
+\] The supremum over reflected \(g\) is obtained by using \(\overline D/|D|\) where \(D\ne0\), giving \[
+ \boxed{\quad d_*\le \mathcal C+E|D| .\quad} \tag{U}
+\]
+
+\subsection{2. A finite certificate}\label{a-finite-certificate}
+
+Take \(s_j=t_j=2^{j+j^3/3200}\), \(-40\le j\le40\), in increasing order. Divide the integer matrix in coeffs.txt by \(2^{68}\) to obtain \(C\). The checker verifies \[
+ S=\sum_{k,l}|C_{kl}|\max(\sqrt{t_k},1/\sqrt{t_k})<512 .
+\] For \(r=\log x\) put \[
+ Z(r)=e^{r/2}D,\qquad w(r)=\frac{e^{r/2}}{1+e^{2r}},\qquad
+ E|D|=\frac2\pi\int_{\mathbb R} w(r)|Z(r)|\,dr.
+\] In \(Z\), the contribution of \(W\) is the constant \((1-i)/\sqrt2\). On the real line \(|\phi_t|\le\max(\sqrt t,1/\sqrt t)\), and \(|e^{r/2}/\sqrt{s+ie^r}|\le1\). Thus \(|Z|\le(1+S)^2\). Before multiplication by \(2/\pi\), the tails outside \([-80,30]\) cost at most \[
+ 513^2\left(2e^{-40}+\tfrac23e^{-45}\right).
+\]
+
+For a rigorous quadrature rule, first remove the possible cusp in the modulus by majorizing it on each unit panel. If \(h_0\) is any positive real polynomial there, write \(Z^\#(z)=\overline{Z(\bar z)}\). On the panel one has \[
+ w|Z|\le F,\qquad
+ F=\tfrac12 w(h_0+ZZ^\#/h_0).
+\] We choose \(h_0\) so that \(1/10<|h_0|<10^6\) holds on the \textbf{complex} closed disk of radius one about the panel midpoint \(m\). Here is the exact construction used in the checker. Let \(x_i,w_i\) be the nodes and weights of 48-point Gauss--Legendre on \([-1,1]\), and \(P_j\) the usual Legendre polynomials with \(P_j(1)=1\). Starting with \(j=0\), form \[
+ c_j=\frac{2j+1}{2}\sum_i w_i P_j(x_i)|Z(m+x_i/2)|,
+ \qquad h_0(z)=\sum_{j=0}^J c_j P_j(2(z-m)).
+\] Keep a prefix through degree at most seven satisfying \[
+ c_0-\sum_{j=1}^J 5^j|c_j|>1/10,\qquad
+ c_0+\sum_{j=1}^J 5^j|c_j|<10^6 .
+\] On the disk \(|P_j(2(z-m))|\le5^j\) by the three-term recurrence. This proves both magnitude bounds and real positivity. All coefficients are enclosed directly, and a degree is accepted only after the two inequalities pass. The approximation quality of this polynomial need not be certified separately because the majorization is pointwise.
+
+For \(|\operatorname{Im}z|\le1\) and \(X=e^{\operatorname{Re}z}\), \[
+ |s+ie^z|\ge \cos(\pi/4+1/2)(s+X)>(s+X)/4,\qquad
+ |1+e^{2z}|\ge\cos(1)(1+X^2)>(1+X^2)/2 .
+\] These follow by projecting the two summands onto their angular bisector. The square roots in \(Z\) have arguments in the open upper half-plane, so the indicated branches are holomorphic there. We have \(|w|\le2\), \(\sum_l |b_l|\le4S\), and each scaled inverse root has modulus at most two. Hence on the disk \[
+ |Z|,\ |Z^\#|\le 1+4(4S)+2(4S)^2<9\cdot10^6,\qquad
+ |F|<10^{15}.
+\] The Taylor series of \(F\) about \(m\) truncated through degree 95 has uniform error at most \(2\cdot10^{15}2^{-96}\) on the real panel. The 48-point Gauss rule integrates this polynomial exactly. By positivity of the weights and their sum one after rescaling, the error per panel is at most \(4\cdot10^{15}2^{-96}\). The choice of \(h_0\) from the very same nodes is valid because this bound holds for every polynomial satisfying the two tests.
+
+Run \texttt{python\ check.py} with Python 3 and python-flint 0.9.0, from any directory if the script path is supplied. The checker uses 112-bit ball arithmetic, including enclosures of all Gauss nodes and weights. The observed degree counts for degrees zero through seven were \((1,1,5,11,11,9,8,64)\). The following rounded quantities identify the computation.
+
+{\def\LTcaptype{none} % do not increment counter
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}\begin{longtable}[]{@{}lr@{}}
+\toprule\noalign{}
+Quantity & Value \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\mathcal C\) & 0.09051363369265288 \\
+Sum of majorant quadratures & 1.84963943929240592 \\
+Total quadrature error allowance & \(5.554\cdot10^{-12}\) \\
+Tail allowance & \(2.242\cdot10^{-12}\) \\
+Upper certificate for \(d_*\) & 1.26803067250204738 \\
+Upper certificate for \(G\) & 1.53543310387681746 \\
+\end{longtable}\endgroup
+}
+
+The final comparison with \(1535433104/10^9\) uses the ball result. Only the fixed matrix and the checker are needed to reproduce this bound.
+
+\subsection{3. Exactness of the dual formula}\label{exactness-of-the-dual-formula}
+
+We now justify that the infimum of the right side of (U) over all finite parameter sets and matrices is \(d_*\). This statement does not assert convergence at any fixed spacing of the geometric grids used for the numerical example.
+
+For a fixed \(g\), the supremum of the integrated test expressions is \(\int P(h,y)\,dy\), including when this diverges. To see this, enumerate the finite rational sequences starting with zero. On \([0,n]\) take at each point the best of the first \(n\) sequences with a measurable tie rule, and use zero beyond this interval. Monotone convergence gives the claim for these bounded simple tests. They can in turn be approximated in both \(L^1(dy;\ell^2)\) and \(L^2(dy;\ell^2)\) by the displayed trial family. Indeed for each of the finitely many coordinates first approximate by a continuous function \(f\) with compact support on \([0,\infty)\). Approximate \(e^{y^2} f(y)\) uniformly by polynomials in \(e^{-y^2}\) on its compactified interval. Multiplication by \(e^{-y^2}\) gives joint \(L^1,L^2\) approximation by Gaussians with positive integer exponents. For the angular variables the span of \(\phi_t\), \(t>0\), is dense in the real coefficient space of square-summable series with zero constant. Orthogonality to all these kernels would make the power series of the coefficients, with indices shifted down one, vanish at every \((1-t)/(1+t)\) in \((-1,1)\). This forces all coefficients to vanish. The linear and quadratic test terms converge in these norms by \(\|v\|\le1\) and \(\|K\|\le1\).
+
+Let \(\mathcal F(g,A)\) denote the affine upper expression \(\mathcal C+E(gD)\) before maximizing over \(g\). It is convex in \(A\) because \(I+K\ge0\). The class of trials is closed under finite convex combinations by taking unions of the two parameter lists. The reflected unit ball of \(g\) is compact in the weak-star topology, and \(\mathcal F(\cdot,A)\) is continuous since \(D\) is integrable. For any \(\rho>d_*\), the preceding approximation and compactness give finitely many \(A_i\) such that for every \(g\) some \(\mathcal F(g,A_i)<\rho\). The compact convex set of vectors \((\mathcal F(g,A_i))_i\) is disjoint from the closed orthant \([\rho,\infty)^k\). Strict separation gives nonnegative coefficients summing to one for which the convex combination of these values is uniformly below \(\rho\). Nonnegativity follows because the orthant is unbounded in each positive direction. By convexity the same holds for the single trial given by that convex combination of the \(A_i\). Taking the supremum over \(g\) and then letting \(\rho\) decrease proves equality.
+
+This also yields a two-sided procedure.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Upper tests.} Enumerate finite positive rational scales and rational matrices. These are dense by continuity in both test norms, uniformly for the unit ball of \(g\). For any such test, (U) can be enclosed to any positive error by integrating the continuous modulus on a compact interval with interval subdivision and using the same explicit tail bound with its own \(S\). No nonvanishing hypothesis on \(D\) is necessary.
+\item
+  \textbf{Lower tests.} By the finite-profile approximation in §6 of the solution it suffices to take real-coefficient Laurent polynomials \(g\) with \(\|g\|_\infty<1\). Indeed the final approximants there have \(g=2iH_1/\sin\phi\) with \(H_1\) a finite Fourier sum divisible by \(\sin^2\phi\). Rational approximation of the finitely many real Fourier coefficients is then harmless. The strict norm test with a rational margin can be verified by interval subdivision. If the lowest power in \(g\) is \(-m\), then \(B_j=0\) for \(j>m\), and for \(1\le j\le m\) each \(B_j\) is \(e^{-y^2}\) times a polynomial in \(y^2\) with computable coefficients. This follows by expanding \(e^{-Ty^2}\) at \(q=0\). The circle data are boundary values of a bounded analytic factor multiplying \(g\), so coefficient extraction is valid by radial limits. Thus \(P=v^T(I+K)^{-1}v\) uses only an \(m\)-dimensional matrix, with inverse norm bounded by \(1/(1-\|g\|_\infty)\). The integrand is continuous and has an explicit polynomial times Gaussian tail bound, also giving continuity under small coefficient changes. The linear functional is the constant coefficient of \(gW\) as in the solution. Taking the positive part before squaring gives a lower bound for \(G\).
+\end{itemize}
+
+Dovetail these finite tests, refining their enclosures, and stop on achieving the requested gap. The two density arguments prove termination under the variational result and the cited finite-profile approximation. This is an existence and computability statement without a practical complexity estimate.
+
+\subsection{4. Search diagnostics}\label{search-diagnostics}
+
+Run \texttt{python\ search.py} with NumPy and SciPy to reproduce the separate floating-point search. It uses the two Gram matrices to change coordinates so the cost is a Euclidean squared norm, then minimizes (U) by L-BFGS with analytic gradient. The transform \(r=\log x\) permits trapezoidal quadrature on the full line. Search used spacing \(0.2\) through \(|r|=85\) and the diagnostic used \(0.125\) through \(|r|=88\). For \(s_j=t_j=2^{1.5j}\) both meshes gave the following estimates to nine decimal places.
+
+{\def\LTcaptype{none} % do not increment counter
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}\begin{longtable}[]{@{}rr@{}}
+\toprule\noalign{}
+Matrix side & Numerical estimate of the upper test for \(G\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+9 & 1.560957957 \\
+17 & 1.538681097 \\
+25 & 1.535840198 \\
+33 & 1.535484154 \\
+41 & 1.535439633 \\
+49 & 1.535434068 \\
+57 & 1.535433372 \\
+\end{longtable}\endgroup
+}
+
+Using the cubic exponent \(j+j^3/3200\) concentrates the scales nearer the center while still reaching both tails. The corresponding estimates for sides 57, 65, 73 and 81 were 1.535434315854, 1.535433199842, 1.535433109091 and 1.535433103861. These last figures are numerical diagnostics. An optimizer's stopping test or the agreement of two meshes supplies no error bound for \(G\). The rigorous result above comes from an independent enclosure of the fixed 81-by-81 test.
+
+\clearpage
+\section{Optimal radial laws at every finite null order}\label{optimal-radial-laws-at-every-finite-null-order}
+
+This note concerns the fixed-degree maximization defining \(F_n\) in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8909}{PC-90991}. It uses \href{https://github.com/DelicateNorman/high-order-nulling/blob/7eb93db690cdccfc18567b6d0f8081e5b79f5346/proof.tex}{Zhang and Cui, §§2 and 6--7}. Their finite-order trials in §9 use precisely the endpoint pattern below. We prove that every maximizing radial law has that pattern and that the law is unique. The question of uniqueness for unrestricted angular distributions is separate.
+
+\textbf{Theorem.} For \(n\ge1\) the optimal law of squared radii among rotation-invariant designs is unique. It has exactly \(\lfloor n/2\rfloor+1\) atoms. The largest is \(1\), and \(0\) is an atom exactly for even \(n\). Consequently the radial marginal of any optimal design is this law, by rotation averaging.
+
+\subsection{1. Support upper bound and uniqueness}\label{support-upper-bound-and-uniqueness}
+
+Write \(d=\lfloor n/2\rfloor\) and \(b_k=(2-\mathbf1_{2k=n})\binom nk^2\). By the radial reduction, \[
+ F_n=\max_{\mu}\sum_{k=0}^d b_k \min_{p_k}
+ \int_0^1 s^{n-2k}p_k(s)^2\,d\mu(s), \tag{1}
+\] with monic real \(p_k\) of degree \(k\) and probability laws \(\mu\). The functional is concave and upper semicontinuous, and a maximum exists. We have \(F_n\le4\) by taking the Chebyshev trial \(2T_n(e_\theta\cdot X)\) as a residual of the required leading term. For \(n=1\) the claim is immediate. For \(n\ge2\) we have \(F_n>2\) from the small-mass family of §§6--7 of the proposal. Indeed its derivative at zero is \[
+ \frac1n\left(\frac{\binom{2n}{n}}{\binom{n-1}{\lfloor(n-1)/2\rfloor}^2}-2\right)>0.
+\] The numerator binomial is \(\sum_{k=0}^n\binom nk^2\). Each of two distinct adjacent central coefficients in row \(n\) is at least the maximum in row \(n-1\), and a further term is positive.
+
+Every optimum reaches \(s=1\) since dilation of all squared radii by \(r\) scales the objective by \(r^n\). If a law has at least \(K\) distinct positive support points, \(K\le d\), the Gram matrices for the lower-degree adjustments through mode \(K\) are positive definite. Put \[
+ R_K(s)=\sum_{k=0}^K b_k s^{n-2k}p_k(s)^2
+\] using the minimizing polynomials for this law. If the law maximizes the truncated objective through \(K\) at value \(F_n\), then \[
+ R_K(s)\le F_n\quad(0\le s\le1),\qquad
+ R_K=F_n\ \text{on the support}. \tag{2}
+\] Indeed the right derivative of the truncated objective toward a point mass at \(s\) is \(R_K(s)-F_n\), by differentiating the invertible normal equations and using orthogonality. Equality follows by integration.
+
+If an optimal law has more than \(d+1\) support points, (2) applies to \(K=d\). The nonzero polynomial \(F_n-R_d\) of degree \(n\) would have too many zeros since each interior support point counts at least twice. This proves the upper bound. At \(d+1\) points the same argument forces both endpoints for even \(n\). For odd \(n\) a mass at zero contributes nothing and would waste mass. For even \(n\) and at most \(d\) points including zero, the term \(k=d\) vanishes by placing roots at all the points. Again a mass at zero is wasted, since the other terms ignore it. So any smaller optimal support consists of positive points only.
+
+Uniqueness already follows. Average any two optimal laws, giving another optimal law. Let the union of their supports have \(k+1\le d+1\) points \(x_i\). Any minimizing polynomial for the mixture minimizes for both laws, since the minimum of an average is at least the average of the minima and equality holds. Apply this in mode \(k\). The vector of entries \(w_i x_i^{n-2k}p_k(x_i)\), with \(w_i\) the masses, lies in the nullspace of the Vandermonde matrix with rows of degrees \(0,\ldots,k-1\). The powers \(x_i^{n-2k}\) are positive, including the convention \(0^0=1\), by the preceding endpoint result. For the mixture the vector is nonzero since \(p_k\) has degree \(k\). This nullspace is one-dimensional and a nonzero member has no zero entry. Thus \(p_k\) does not vanish at any \(x_i\). The same equations and normalization determine both original weight vectors uniquely.
+
+\subsection{2. A necessary condition for too few positive nodes}\label{a-necessary-condition-for-too-few-positive-nodes}
+
+Suppose there are \(M\le d\) positive nodes \(0<x_1<\cdots<x_M=1\) and no other mass. The case \(M=1\) gives value 2, so take \(M\ge2\). Modes \(k\ge M\) have zero residual cost. Therefore this law also maximizes the truncated functional through \(K=M\) at the full value, since every truncated functional is bounded by the full one. Apply (2), with \(p_M(s)=\prod_i(s-x_i)\). Put \[
+ \ell=n-2M,\qquad C=\sum_{k=0}^{M-1}b_k,\qquad A=\frac{F_n}{\prod_i x_i^2},
+ \qquad D(s)=\frac1{(1-s)\prod_{i<M}(1-s/x_i)^2}=\sum_{j\ge0}d_js^j .
+\] The polynomial \[
+ Q(s)=\frac{F_n-R_M(s)}{(1-s)\prod_{i<M}(s-x_i)^2}
+\] is nonnegative on \([0,1]\) and has degree \(\ell+1\) with leading coefficient \(C+b_M\). Comparing Taylor coefficients through degree \(\ell+1\), using that \(R_{M-1}\) starts in degree \(\ell+2\), gives \[
+ Q(s)=A\sum_{j=0}^{\ell+1}d_js^j-b_M s^\ell(1-s),
+ \qquad A d_{\ell+1}=C. \tag{3}
+\] If \(\ell=0\), then \(Q(0)\ge0\) requires \(b_M/C\le1/d_1\le1/(2M-1)\). But \(C/b_M\le2M(M/(M+1))^2<2M-1\). This rules out \(\ell=0\).
+
+The sequence \(d_j\) is log-concave. Indeed each factor of \(D\) has a positive geometric series, and convolution with such a series preserves log-concavity. To see the latter, put \(B_j=\sum_{k=0}^j a_{j-k}v^k\) with \(v>0\) and \(a_j\) positive log-concave. Then \(B_j^2-B_{j-1}B_{j+1}=a_jB_j-a_{j+1}B_{j-1}\ge0\) by termwise comparison. Hence \[
+ 0<r=d_\ell/d_{\ell+1}\le u=d_{\ell+1}/d_{\ell+2}<1.
+\] In particular \(d_j/d_{\ell+1}\le r^{\ell+1-j}\) for \(j\le\ell+1\). Substitute \(s=2r/(1+r)\) into (3) and extend the geometric sum to infinity. This gives \[
+ \frac{b_M}{C}<\frac{s}{1-s}\frac1{1-r/s}=\frac{4r}{(1-r)^2}. \tag{4}
+\]
+
+In the next two coefficients of the divided expression only \(p_{M-1}\) enters besides \(D\). Write \[
+ p_{M-1}(s)=\sum_i \rho_i\prod_{j\ne i}(s-x_j),\qquad
+ \rho_i>0,\quad \sum_i\rho_i=1 .
+\] Indeed, the Vandermonde null vector in the orthogonality equations is proportional to \((1/p_M'(x_i))_i\) by interpolation. Thus \(\rho_i=p_{M-1}(x_i)/p_M'(x_i)\) all have the same sign and their sum is one by monicity. Set \(A_j=\sum_i\rho_i x_i^{-j}\). After division, \[
+ \frac{R_{M-1}(s)}{(1-s)\prod_{i<M}(s-x_i)^2}
+ = b_{M-1}s^{\ell+2}(1-s)\left(\sum_i\frac{\rho_i}{x_i-s}\right)^2+O(s^{\ell+4}).
+\] Comparing degrees \(\ell+2,\ell+3\) with \(A D\) therefore gives \[
+ \frac{C}{u}=A d_{\ell+2}=b_{M-1}A_1^2,\qquad
+ \frac1u\ge\frac{d_{\ell+3}}{d_{\ell+2}}
+ =2A_2/A_1-1\ge 2A_1-1.
+\] Thus \(b_{M-1}/C\ge4u/(1+u)^2\ge4r/(1+r)^2\). Combining with (4) and using \(\ell>0\) implies \[
+ \frac{n-M+1}{M}=\sqrt{b_M/b_{M-1}}<\frac{1+r}{1-r},
+ \quad r>\frac{\ell+1}{n+1}. \tag{5}
+\]
+
+Let \(y_i\) list the \(2M-1\) reciprocal parameters of \(D\), with multiplicities, and let \(\bar y\) be their average. For every \(j\), \[
+ (j+1)d_{j+1}
+ =\sum_{|\alpha|=j} y^\alpha \sum_i(\alpha_i+1)y_i
+ \ge (j+2M-1)\bar y\,d_j . \tag{6}
+\] For the inequality, under probabilities proportional to \(y^\alpha\), the means of \(\alpha_i\) are ordered in the same way as \(y_i\). This follows by pairing terms interchanging two indices. Apply the elementary sum inequality for two similarly ordered lists. Combining (5)--(6) at \(j=\ell\) gives \[
+ L=\sum_{i=1}^M(x_i^{-1}-1)<\frac{2M-1}{n-1}=L_0. \tag{7}
+\]
+
+\subsection{3. Five or more nodes}\label{five-or-more-nodes}
+
+For \(M\ge5\) evaluate mode \(M\) at \[
+ D_0=2M+3,\qquad \delta=\frac{D_0}{n+3},\qquad s=1-\delta=\frac{\ell}{n+3}.
+\] Since \(\prod x_i\ge e^{-L}\) and \(Ls/\delta<1\), each \(x_i\) exceeds \(s\). The elementary product bound gives \[
+ \begin{aligned}
+ |p_M(s)|
+ &\ge e^{-L}\delta^M(1-Ls/\delta)\\
+ &\ge e^{-L_0}\delta^M\frac{4+(2M-1)L_0}{D_0}
+ \ge \frac4{D_0}\delta^M .
+ \end{aligned}
+\] The last step uses \(0<L_0<1\) and \(e^{L_0}\le1+2L_0\).
+
+For \(t=1/(n+3)\), the inequality \[
+ \prod_{j=0}^{M-1}(1-(j+3)t)\,(1-D_0t)^{\ell/2}\ge e^{-D_0/2}
+\] follows by taking logarithms. Adding \(D_0/2\) to the logarithm on the left gives \[
+ \sum_{r=1}^{\infty}\frac{t^r}{r}
+ \left(\frac{D_0^{r+1}}{2(r+1)}-\sum_{j=0}^{M-1}(j+3)^r\right).
+\] The bracket for \(r=1\) is positive by expansion. For \(r\ge2\) use \((M+2)/D_0\le7/13\), \(2M<D_0\) and \((r+1)(7/13)^r<1\).
+
+Consequently \[
+ \binom nM s^{\ell/2}|p_M(s)|
+ \ge \frac{4D_0^{M-1}}{M!}e^{-D_0/2}>\sqrt2.
+\] The last expression before the strict inequality increases with \(M\ge5\), since its next-to-current ratio exceeds \(2(1+2(M-1)/D_0)/e>1\). At five the check uses \(e<2.72\), immediate from its series. As \(b_M=2\binom nM^2\) here, mode \(M\) alone gives \(R_M(s)>4\). This contradicts (2).
+
+\subsection{4. Two through four nodes}\label{two-through-four-nodes}
+
+The remaining elementary comparisons are in \texttt{support.py}, using integers and rational arithmetic only. For \(M=2,3,4\) use the respective cutoffs \(N=5,19,43\). Put \[
+ q_0=1,\qquad q_k(x)=\sum_{j=1}^k\binom{k-1}{j-1}\frac{(-x)^j}{j!}.
+\] The finite tests prove \[
+ \sum_{k=0}^{M-1}q_k(x)^2\le (1+x/N)^N,\qquad x\ge0.
+\] In detail let \(a_j\) be the coefficients of the difference (right minus left) divided by \(x\), of degree \(D=N-1\). Substitute \(x=z/(1-z)\) and multiply by \((1-z)^D\). The Bernstein coefficients are \(a_j/\binom Dj\). Bisect at midpoints until all coefficients on each subinterval are positive. The two subinterval coefficient lists are the left and reversed right edges of the triangular array obtained by repeated neighboring averages, by the binomial theorem. The maximal depths for the three tests are \(2,3,5\) with \(3,4,6\) leaves.
+
+For \(n\ge N\), take \(x=n(1-s)/s\) and in the modes \(k<M\) use the trial polynomials \[
+ p_k^{\rm trial}(s)=s^k q_k(x)/q_k(-n).
+\] These are monic by the leading coefficient at infinity and \(q_k(-n)\ge n^k/k!\ge\binom nk\). Hence the truncated trial sum is at most \(2s^n(1+x/n)^n=2\), using monotonicity in \(n\) of \((1+x/n)^n\) for fixed \(x\). Extend by continuity to \(s=0\). All modes \(k\ge M\) can vanish on the proposed support. This contradicts \(F_n>2\).
+
+Finally let \(2M<n<N\). Equation (6) with \(\bar y\ge1\) gives \[
+ \frac{d_j}{d_{\ell+1}}\le
+ \frac{\binom{j+2M-2}j}{\binom{n-1}{\ell+1}}\qquad(0\le j\le\ell+1).
+\] The necessary nonnegativity in (3) would imply for all \(s\in(0,1)\) \[
+ C\sum_{j=0}^{\ell+1}\binom{j+2M-2}{j}s^j
+ \ge b_M \binom{n-1}{\ell+1}s^\ell(1-s).
+\] For each of the 46 remaining pairs the checker finds a strict violation at some \(s=j/100\), \(1\le j<100\). This completes the exclusion of smaller supports.
+
+\subsection{Consequence for exact finite computation}\label{consequence-for-exact-finite-computation}
+
+The maximizing laws can in principle be computed by finite real algebra. With the proved support size, all modal Gram matrices for the lower adjustments are invertible. The normal equations, the equalities and inequality in (2) at \(K=d\), and ordered positive masses summing to one give a real semialgebraic specification with a unique solution for the nodes and masses. Sufficiency follows because the same minimizing polynomials upper bound every competing law by their common support value. Quantifier elimination therefore gives algebraic numbers for each order. For larger orders the companion numerical calculation uses certified bounds without solving that algebraic system exactly.
+
+\clearpage
+\section{Rigorous finite-order comparisons for PC-90991}\label{rigorous-finite-order-comparisons-for-pc-90991}
+
+The fixed-order coefficient is (1) of \href{https://github.com/gawakkyu0603-bit/physics/blob/c8b0690d6078d83276497e55fd53b8edbdb09858/OpenRSI-Physics/physics-commons-pc90991/gain-and-support/finite/support.md}{the support theorem}. The certified columns below enclose \(n(F_n-2)\) strictly. The final two columns are rounded descriptive statistics of the \textbf{trial} probability \(\mu\) used for the lower certificate. Here \(c_n=\sqrt n\int(1-s)\,d\mu(s)\) and \(w_{\rm rim}=\mu(\{1\})\). The variational limit in equation (2) of the earlier solution is a statement about \(n\to\infty\). No finite entry on its own bounds that limit.
+
+{\def\LTcaptype{none} % do not increment counter
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}\begin{longtable}[]{@{}rrrrr@{}}
+\toprule\noalign{}
+\(n\) & Lower & Upper & \(c_n\) & \(w_{\rm rim}\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+199 & 1.393743413 & 1.393743414 & 0.64356941 & 0.64365169 \\
+200 & 1.396435338 & 1.396435339 & 0.64420159 & 0.64379407 \\
+299 & 1.427251854 & 1.427251856 & 0.65278331 & 0.67358262 \\
+300 & 1.428853996 & 1.428853998 & 0.65315642 & 0.67370660 \\
+399 & 1.446593177 & 1.446593179 & 0.65808933 & 0.69501446 \\
+400 & 1.447700598 & 1.447700601 & 0.65834589 & 0.69511836 \\
+599 & 1.468671960 & 1.468671968 & 0.66413949 & 0.72487504 \\
+600 & 1.469329458 & 1.469329462 & 0.66429083 & 0.72495089 \\
+799 & 1.481254216 & 1.481254224 & 0.66758745 & 0.74549642 \\
+800 & 1.481708319 & 1.481708326 & 0.66769156 & 0.74555512 \\
+1024 & 1.490671792 & 1.490671803 & 0.67015564 & 0.76270106 \\
+1200 & 1.495720383 & 1.495720394 & 0.67154507 & 0.77341009 \\
+1600 & 1.503635182 & 1.503635215 & 0.67372751 & 0.79214807 \\
+\end{longtable}\endgroup
+}
+
+Use \texttt{python\ certify.py\ trials.json\ high.json} with Python and python-flint 0.9.0. The data are integer lists of squared radii and masses in units of \(2^{-80}\). The reported balls are for the candidate's attained scaled gain and a global upper bound, respectively. Read the first ball's lower end and the second ball's upper end. The order-1600 calculation took about 137 seconds in one local run. The independent code \texttt{python\ support.py} checks the small finite exclusions of the support theorem using the Python standard library only. That structural theorem is unnecessary for validating the numerical table.
+
+\subsection{One reversed moment sequence for all harmonics}\label{one-reversed-moment-sequence-for-all-harmonics}
+
+The radial variational reduction and the nonnegative flattening polynomial are from \href{https://github.com/DelicateNorman/high-order-nulling/blob/7eb93db690cdccfc18567b6d0f8081e5b79f5346/proof.tex}{Zhang and Cui, §§2 and 9}. The proposal reports finite orders through 200. We replace the separate linear solves by a single recurrence. In a separate comparison this verifier also reproduced all 34 prior brackets from their \href{https://github.com/DelicateNorman/high-order-nulling/blob/7eb93db690cdccfc18567b6d0f8081e5b79f5346/designs.json}{original data} using their original integer scale \(10^{17}\) and precision \(12n+240\).
+
+Set \(d=\lfloor n/2\rfloor\) and \(M_j=\int s^j\,d\mu\). On polynomials in \(x\) through degree \(n-1\) define the truncated linear functional \(\mathcal L(x^j)=M_{n-1-j}\). It is positive definite on squares through degree \(2d-2\), since there are at least \(d\) distinct positive nodes. Let \(\pi_k\) be the monic degree-\(k\) polynomial orthogonal for \(\mathcal L\) to all lower powers, for \(0\le k\le d\). In (1) the optimal monic polynomial for mode \(k\) is \[
+ p_k(s)=\frac{s^k\pi_k(1/s)}{\pi_k(0)}.
+\] Indeed the equation against \(s^j\), \(0\le j<k\), is proportional to \(\mathcal L(\pi_k x^{k-j-1})=0\). This is a polynomial identity in moments and includes a node at zero without evaluating a reciprocal there. The reverse has nonzero leading coefficient, also explicitly checked by the verifier. Otherwise this nonzero reverse would be an adjustment polynomial orthogonal to itself in a positive definite Gram matrix.
+
+Write \(I_{k,j}=\mathcal L(\pi_k x^j)\) for \(k\le j\le n-1-k\). The monic three-term recurrence is \[
+ \pi_{k+1}=(x-a_k)\pi_k-b'_k\pi_{k-1},
+ \quad
+ a_k=\frac{I_{k,k+1}}{I_{k,k}}-\frac{I_{k-1,k}}{I_{k-1,k-1}},
+ \qquad b'_k=\frac{I_{k,k}}{I_{k-1,k-1}},
+\] with absent terms zero. These coefficients enforce orthogonality at \(j=k-1,k\), with lower tests automatic. Consequently \[
+ I_{k+1,j}=I_{k,j+1}-a_k I_{k,j}-b'_k I_{k-1,j}.
+\] The checker updates whole rows with polynomial shifts. The activation of the origin in the even-order terminal step is already included through \(M_0\).
+
+As in §9 of the proposal let \[
+ R=\sum_{k=0}^d b_k s^{n-2k}p_k^2,\qquad
+ G=\binom{2n}{n}(1-s)\prod_{s_i<1}(s-s_i)^{e_i},
+\] with \(e_i=1\) at zero and \(2\) otherwise. Then \(\int R\,d\mu\le F_n\le\max R\le\max(R+G)\). The first quantity uses the attained minimum, and the same polynomials are trials for every other law. The nonnegative \(G\) cancels the leading coefficient and vanishes at the nodes. The code evaluates the Laurent polynomial \((R+G)((2+z+z^{-1})/4)\) by shifted Horner steps. On the unit circle a constant plus twice the sum of the absolute negative-index coefficients gives the stated upper bound, since coefficients at opposite indices agree.
+
+\subsection{How the trial laws were obtained}\label{how-the-trial-laws-were-obtained}
+
+The separate floating-point optimizer uses NumPy, SciPy and Numba. Its output is optional because the stored integers suffice. It starts from the Jacobi quadrature pattern of §6 of the proposal, or from interpolation of an order-799 or order-800 design for higher orders. Node angles \(\theta_i\) satisfy \(s_i=(1+\cos\theta_i)/2\). The weighted orthogonal basis at the lowest angular frequency \(\ell=n\bmod 2\) is initialized by QR of \(\sqrt{w_i}\cos((j+\ell/2)\theta_i)\). Increasing \(\ell\) by two multiplies the weighted columns by \(s_i\). The corresponding multiplication matrix is tridiagonal by orthogonality. Givens rotations update the basis while discarding the last column. This avoids monomial conditioning in the search. A Newton iteration varies the free masses and interior angles. The relaxed Hessian subtracts the Schur terms from minimizing over the modal adjustments. In physical nodal coordinates the differences of consecutive monic residuals of degree \(n\) span the nested lower-degree spaces and are mutually orthogonal, which lets the implementation accumulate the projection matrices one column at a time.
+
+To search for fresh witnesses, run \texttt{python\ search.py\ fresh.json\ 199\ 200\ 400\ 800} or specify higher orders with the archived trials.json present. Different hardware, stopping criteria or rounding may change the output. The displayed values use only the archived witnesses, with the certificate run after optimization.
+
+\clearpage
+\section{Three limiting steps in the original proof}\label{three-limiting-steps-in-the-original-proof}
+
+This section uses the notation and equation numbers of \href{https://github.com/gawakkyu0603-bit/physics/blob/d5571c1dde9986eeba5da64c314f788208a586c7/OpenRSI-Physics/physics-commons-pc90991/solution.md}{the original manuscript}. The argument here expands steps in that manuscript. The new bounds use its theorem.
+
+\subsection{Abel passage in Section 2}\label{abel-passage-in-section-2}
+
+The two limiting series after taking out \(\sqrt M\) have analytic forms \[
+ C(w)=-[(1+w)^{-1/2}-1+w/2],\qquad
+ E(w)=w^2(1-w)^{-5/2}.
+\] For \(w=t e^{-2iU}\), \(1/2<t<1\), both Taylor series converge absolutely and start at degree two. Every real monomial average therefore vanishes after integration in \(s\), by the Legendre identity (3). For the limit use \(|1\pm t e^{-2iU}|^2=(1-t)^2+t|1\pm e^{-2iU}|^2\). The resulting bounds are constants times \(1+|r\cos\theta|^{-1/2}\) and \(|\sin U|^{-5/2}\). In the latter bound the only singularities have \(b=\sqrt{1-s}\) and the angular distance \(v\) to \(0\) or \(\pi\) small. There \(\sin^2 U=b^2+s\sin^2\theta\) is comparable to \(b^2+v^2\) and \(|ds|=2b\,db\). The radial integral near each corner is bounded by a constant times \(\int_0^\epsilon t^{-1/2}\,dt\). This justifies integration before the Abel limit, without assuming absolute summability at the boundary.
+
+\subsection{Interior Riemann sums in (13)}\label{interior-riemann-sums-in-13}
+
+On a compact interior interval let \(\nu_n=\sqrt n\,\mu_n\) restricted to that interval. Its masses are bounded by (9). In the variable \(u\), the two measures \(\nu_n\) and \(e^{2inu}\nu_n\) have respective weak limits \(2c\,du/x\) and \(2ch\,du/x\) along the chosen subsequence. Restriction to the interval is valid because the limiting positive measure has no endpoint atom and dominates the limiting variation. Let \(\lambda_n\) put mass \(1/\sqrt n\) at \(|m|/\sqrt n\) for each integer \(m\) of the required parity with \(|m|\le A\sqrt n\). Then \(\lambda_n\) tends weakly to Lebesgue measure on \([0,A]\). The single zero mode for even \(n\) contributes at most \(1/\sqrt n\).
+
+Multiplying the two cosines in (11) gives \(n q_{j,m}q_{k,m}\) equal, up to a uniform \(o(1)\), to \[
+ \frac{4x}{\pi}\left(
+ \cos(2(j-k)u)+\Re\left\{e^{2inu}i e^{-iy^2x-2i(j+k)u}\right\}
+ \right).
+\] Integrate with \(\nu_n\otimes\lambda_n\) and include the factor \(p(y)\). After moving the fast phase into the second measure in \(u\), all test functions are continuous on a fixed rectangle. Weak convergence of the product integrals follows by uniform approximation by finite sums of separated continuous functions, using the bounded total variations. This gives \(8c/\pi\) and the integrand of (13). Only after this interior calculation does one use the separate endpoint estimates for the combinations involving \(V\).
+
+\subsection{Cutoffs at frequency and position}\label{cutoffs-at-frequency-and-position}
+
+For the angular series cutoff in (7), the multiplier kernel for a smooth extension of \(\alpha(t)=a(t)e^t\) has normalized mean one. Its bound by \(C_k n(1+n|\theta|)^{-k}\) follows from summing \(k\) finite differences, each bounded by \(O(n^{-k})\) and supported on \(O(n)\) indices. If the regularized distance to the singularity is \(D\ge1/n\), integrating the first derivative bound on \(|\theta|<D/2\) costs the size majorant times \(O(1/(nD))\). On the complement use the majorant ratio \(C(1+n|\theta|)^3\) and take \(k\ge6\). Its integral against the kernel bound is \(O((1+nD)^{4-k})\). For the change from radius \(e^{-1/n}\) to one away from the pole, integrating the same derivative over length at most \(1/n\) gives the stated error, with \(D=|1-z|+1/n\) on the rim when \(n|1-z|\ge1\) and \(D=\epsilon+|1+z|\) at the center.
+
+For (19), write \(\|F\|_X^2=\int(1+\sqrt{\xi_+})|\widehat F(\xi)|^2\,d\xi\). Translation by \(a\) in frequency has operator norm at most \((1+\sqrt{|a|})^{1/2}\) by subadditivity. Consequently the error of multiplication by \(\psi(x/R)\) is bounded in \(X\) by \[
+ (2\pi)^{-1/2}\int|\widehat\psi(t)|
+   \left\|\widehat F(\cdot-t/R)-\widehat F\right\|_{L^2(1+\sqrt{\xi_+})}\,dt.
+\] Here \(\psi(0)=1\). The integrand tends to zero by density and has a fixed integrable majorant for \(R\ge1\). After smoothing, the part \(H\) removed near zero satisfies \(\int\sqrt{\xi_+}|\widehat H|^2\le\|H\|_2^{3/2}\|H'\|_2^{1/2}=O(\sqrt\delta)\) by H\"{o}lder. The cutoff near zero is taken after fixing the smooth approximation. This order avoids asking for derivative bounds on the original profile.
+
+\end{document}

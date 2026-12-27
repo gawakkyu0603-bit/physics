@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={A finite height reduction and a three-dimensional exclusion for two string dampers},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries VIBRATION DAMPING\quad / \quad LATTICE EXCLUSION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright A finite height reduction and a three-dimensional exclusion for two string dampers\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 09:18:16 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091021/}{PC-91021} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10589}{Issue \#10589} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/c8b0690d6078d83276497e55fd53b8edbdb09858/OpenRSI-Physics/physics-commons-pc91021}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+For the obstruction in §§17--18 of \href{https://github.com/DelicateNorman/string-damping-band/blob/197e8313c6a1ef9a0762639709bc808eb4655e63/proof.tex}{Zhang and Cui, fixed note} I obtain the strict inequality \[
+ \Delta\left(\{g_{\ell,A}<3.79488\}\times(-1,1)\right)>1,
+ \qquad x=z=.3395,\quad y=.321,\quad A=.298.
+\] All decimals below are exact. The proposal excludes all planar lattices at this level and shows that every individual inscribed symmetric convex domain is insufficient even at 3.81. The result here excludes \textbf{all slab lattices} at the lower level and hence throughout that interval. The design cannot improve on the known grid lower bound. This is a fixed-design result. The global equality asked in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8965}{PC-91021} remains open here.
+
+The method uses a finite reduction for general bounded symmetric planar neighborhoods and two convex tests with different shapes. The proof uses the cylinder theorem for convex domains in \href{https://arxiv.org/abs/2107.10298v2}{Kleinbock and Rao, §3}, including the planar contact theorem as used in §15 of the fixed note. It works directly with the cubic in the lattice problem.
+
+\section{1. Heights of a critical lattice}\label{heights-of-a-critical-lattice}
+
+Let \(S\) be any bounded open symmetric neighborhood of zero in the plane, containing the open disk of radius \(r\) centered at zero and contained in the disk of radius \(R\) centered at zero. Let \(M\) bound the absolute doubled area of every triangle with vertices in \(S\). Suppose a lattice of covolume at most one avoids \(S\times(-1,1)\) off zero. Write \(\delta\) for the critical determinant of this cylinder and \(d_0>0\) for any lower bound on \(\delta\).
+
+\textbf{Lemma.} There is a critical lattice whose group of heights is \(k^{-1}\mathbb Z\) with a positive integer \[
+ k\le\max(1,2R/r,M/d_0).
+\]
+
+To prove this, a critical lattice exists by compactness since a neighborhood of zero is excluded and avoidance of an open set passes to limits. Write its points as \((Pu,h u)\) for \(u\in\mathbb Z^3\), with horizontal matrix \(P\) and height row \(h\), and orient the basis positively. Keep \(P\) fixed. Let \(I\) consist of the nonzero indices with \(Pu\in S\). Orient each such index so that \(h u\ge1\). Preserve these inequalities under changes of \(h\). The determinant is a linear functional of \(h\), whose coefficient vector spans \(\ker P\).
+
+At a minimum, the determinant coefficient vector belongs to the span of the currently tight indices \(hu=1\). Indeed active and near-active constraints are locally finite, since \(Pu\) and \(hu\) bounded for an invertible matrix imply bounded indices, uniformly under small perturbations. Otherwise a small perturbation preserving all tight values could decrease the determinant. If these indices do not span \(I\), move the height row along a line preserving their values, in a direction decreasing some other constraint. The determinant stays fixed. A new constraint becomes tight at finite positive distance by local finiteness and closedness, and raises the active rank. Repeat until the ranks agree.
+
+If the rank is three, take three independent tight points. Their absolute determinant is the doubled area of the triangle of their projections, at most \(M\). Thus the sublattice they span has index \(j\le M/\delta\). The heights lie in \(j^{-1}\mathbb Z\) and include one, as required.
+
+If the rank is two, its span contains \(\ker P\), so the corresponding physical plane is vertical. Intersect the lattice with this plane. The area of the intersection lattice is at least \(r\) by the planar rectangle theorem of Minkowski applied to horizontal distances less than \(r\) and absolute heights less than one. Two independent tight points span a sublattice of area at most \(2R\) by their common height. Thus all heights on this plane belong to \(j^{-1}\mathbb Z\) for some \(j\le2R/r\). The index plane is rational and the full intersection is primitive, so a basis extends to a lattice basis. Set the height on the complementary generator to zero. All constraints and the determinant are preserved since \(I\) and \(\ker P\) lie in the plane. In rank one the same argument on the vertical line gives a primitive generator at height one, and the other two heights may be set to zero. Rank zero is impossible by the determinant condition. This proves the lemma.
+
+\section{2. Two forced vectors}\label{two-forced-vectors}
+
+Use the area-preserving coordinates of the proposal \[
+ u=aX+Y/(2a),\qquad v=-aX+Y/(2a),\qquad a=.654.
+\] Use the smaller open set \[
+ S=\{(X,Y): g_{\ell,A}(u,v)<3.79488,\ |X|<3.8,\ |Y|<1.3\}.
+\] It is invariant under the two signs independently by conjugation and interchange of the equal end spans.
+
+Let \(K(h,v,b)\) have \(|X|<h\), \(|Y|<v(1+b/4-bX^2/h^2)\). For \(0<b<.2\) its planar and cylinder determinants are \(hv\), by §15 of the proposal and the convex cylinder theorem. To recall the planar step, scale \(h=v=1\). The lattice generated by \((1,0),(.5,1)\) is admissible. A critical contact triple \(P,Q,P-Q\) has at least one point on a vertical side, since the curved parts have absolute height between \(1-3b/4\) and \(1+b/4\). With two side contacts the determinant is \(1+b/4\). With one side contact the other two have heights of the same sign and horizontal coordinates \(X,X-1\) after sign choices. The determinant is \(1+b(X-1/2)^2\).
+
+The following inclusions are certified in §4. All boxes of exceptions include their endpoints and allow both signs independently. * \(S\) contains the closed box \(|X|\le .88,\ |Y|\le .55\) and \(K(.992,.992,.157)\). * \(K(1.008,.9921,.160)\) lies in \(S\) except possibly where \(.997\le |X|\le1.008,\ |Y|\le.043\). * \(K(.997,1.0031,.150)\) lies in \(S\) except possibly where \(.18\le |X|\le.75,\ .95\le|Y|\le1.04\).
+
+Consequently \(\delta\ge .992^2>.984\). Take \(r=.55,R=4.1\) and \(M=4(3.8)(1.3)\), since a triangle in a rectangle has at most half its area by moving vertices to corners. If \(\delta\le1\), §1 gives \(k\le20\). The other two convex cylinders have determinants strictly greater than one, so each forces a vector of this critical lattice at absolute height less than one in its exceptional box.
+
+By reflections and sign choices write these vectors as \[
+ A_1=(a_1,b_1,m/k),\quad A_2=(c_1,d_1,n/k),
+\] where \(a_1,c_1,d_1\) are positive, \(0\le m<k\), \(|n|<k\). In particular \[
+ D=a_1d_1-b_1c_1>.9.
+\] The pair extends to a lattice basis. Otherwise its half-open centered parallelogram would contain a nonzero lattice point with absolute height less than one and projection in the first box of §2, impossible.
+
+\section{3. Integer and interval tests}\label{integer-and-interval-tests}
+
+Choose the last basis vector \(E=(e,f,w/k)\) with positive orientation and reduce its horizontal projection by the first two so it equals \(s(a_1,b_1)+t(c_1,d_1)\) with \(|s|,|t|\le1/2\). Then \(|e|\le.88\), \(|f|\le.55\). Put \[
+ B=d_1e-c_1f=sD,\qquad C=a_1f-b_1e=tD .
+\] The height lies outside \((-1,1)\) and equals \(\delta/D+(ms+nt)/k>-1\). Thus \[
+ k\le w\le10k/9+(m+|n|)/2,\qquad
+ 2\max(|B|,|C|)\le D,\qquad .984k\le wD-mB-nC\le k.
+\] The case \(m=n=0,w>1\) cannot generate the stipulated height group.
+
+For each of the finitely many integer choices bisect the six horizontal coordinates, starting from the boxes above. Discard a box when interval bounds violate either of the last two necessary conditions. Also discard it if throughout the box some \(i A_1+j A_2+l E\) has projection in \(S\) and \(|im+jn+lw|<k\). For this purpose the checker uses only \(0\le l\le5\), \(|i|\le5+l\), \(|j|\le1+\lfloor l/2\rfloor\), with \(j=1\) if \(l=0\). Sufficiency of a discard requires one such witness. No assertion about completeness of this test list is needed.
+
+\section{4. Certified membership and computation}\label{certified-membership-and-computation}
+
+Run \texttt{python\ check.py} with assertions enabled, python-flint 0.9.0, NumPy and Numba. The program constructs the resultant from §16 of the proposal using rational polynomials. After subtracting the common imaginary shift and real threshold, the real and imaginary parts at an additional shift \(-iw\) are \[
+ (P^2+h-w^2)Q-2Pw(w+j)-2DP,\qquad
+ -(P^2+h-w^2)(w+j)-2PQw+2Dw,
+\] where in this formula only \(P=1/(Ax)-3.79488\), \(Q=2/(Ay)-3.79488\), \(D=1/(A^2xy)\), \(h=(\pi aX/x)^2\), \(j=\pi Y(1/(2x)+1/y)/a\). The resultant equals the product of real parts of the three shifted eigenvalues times \(\prod_{i<j}|\lambda_i+\bar\lambda_j|^2\) by evaluation at the roots of the complex cubic. Thus a negative sign suffices.
+
+The resultant is cubic in \(X^2\) and quadratic in \(Y^2\). On each bin \(i/1000\le |X|\le(i+1)/1000\) below 3.8, floating arithmetic proposes a vertical interval. Ball arithmetic verifies negativity throughout by enclosing all four cubic Bernstein coefficients in \(X^2\) as quadratics in \(Y^2\). Each has positive quadratic coefficient and negative values at the two interval ends in \(Y^2\), so convexity suffices. The Bernstein coefficient of a monomial of degree \(j\) at index \(k\) is the average of products of \(j\) entries from the two bin endpoints in \(X^2\) with multiplicities \(3-k,k\). A negative lower sentinel denotes that zero is included.
+
+The certified intervals are narrowed to have nondecreasing lower endpoints and upper endpoints decreasing then increasing. Thus a rectangle test needs the last lower endpoint and the upper endpoint nearest their trough. For each parabolic domain \texttt{cylinders} tests its upper bound at the left edge of each bin, using monotonicity. The subsequent subdivision uses integer coordinates scaled by \(10^6\). Products in the determinant bounds are scaled by \(10^{12}\). All coordinates are bounded by \(1.01\cdot10^6\), the three height numerators by 43, and the absolute determinant expressions by \(3\cdot10^{14}\), safely within signed 64-bit range. The stack has room for 160 boxes because each axis is bisected at most 21 times before width one. The vector list has at most 490 entries. A resource limit or unresolved box stops the computation with an error.
+
+All subdivisions terminate by exclusion. The final row for \(k=20\) checks 10037 integer triples and 16425673 boxes including internal nodes. Hence \(\delta>1\). Enlarging \(S\) to the full forbidden set preserves the result.
+\end{document}
