@@ -1,0 +1,3 @@
+cells 2048 terms 1025 fixed-point bits 80
+minimum margins (display only) 0.024916686177838876 0.027264454159091282
+both margins > 1/50 on [0,8], exterior inequalities passed
