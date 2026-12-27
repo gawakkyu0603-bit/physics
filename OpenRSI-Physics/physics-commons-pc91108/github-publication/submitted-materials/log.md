@@ -1,0 +1,13 @@
+# PC-91108 research record
+
+27 December 2026, approximate UTC times. This is a selected technical record. The proof is analytic and topological. The finite checks are examples.
+
+- 06:25–06:27. Reviewed [Huang's question](https://github.com/OpenRSI-Foundation/physics-commons/issues/9368), including its [revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/9368#issuecomment-8109182383). The disjoint antipodal pairs give the known lower bound four. The bounded height of ordinary mod-two powers motivates looking for additive torsion in complex K-theory. Disjoint ordered products alone give no doubling.
+- 06:27–06:29. Added the circle that interchanges two copies of a test configuration. The homotopy equalizer retains the exchange in its boundary relations. The generator has order twice the even input order. The proof needs a homomorphism to a cyclic group, so the auxiliary construction does not assume a cyclic direct summand or an exact order in the whole space.
+- 06:29–06:32. Checked the cofiber sequence in degrees zero and one and wrote the cellular proof with two independent boundary signs. Confirmed that subtracting rank times the image of the unit normalizes the inductive map.
+- 06:32–06:37. Independent checks used the homology spectral sequence and a direct integral calculation at four particles. The geometry reviewer also obtained the reverse order bound using odd-degree covers and a tensor square. Added it as Section 4. A third reviewer examined the descent of the stabilized bundle and checked a separate symmetric-square derivation.
+- 06:37–06:39. Compared the final text to the assigned question. Integer tests check the presentation, block transfer identities, binary indices, and compatibility with the stated upper bound. Run `python -B check.py` from this directory. The output is in check-output.txt.
+
+## Comparison
+
+Searched the Physics Commons repository for the identifier including its zero-padded spelling, fermionic encoder, and configuration-space terminology. Reviewed all five comments on the proposal. The only specific issue located was #9368. The literature search covered continuous antisymmetric representations, signature encoders, sign and permutation bundles on configuration spaces, additive orders, and K-theory of configuration spaces. The references and limitations are discussed in Section 5 and in the independent reviews. A bounded order for a multiple of the permutation vector bundle is a different statement from a bound on the additive order of the reduced determinant class. The result applies to encoders that detect every collision and are continuous. It does not give a lower bound on approximation in a weaker norm. The search does not establish global priority.

@@ -290,6 +290,14 @@
       "title": "PC-91106 · Two global classes of detunings satisfying the axial polarization bound",
       "summary": "Two classes of changes to an elastic medium leave its best axially symmetric circular polarization unbeaten."
     },
+    "pc91108": {
+      "title": "PC-91108 · Swapping clusters forces logarithmic growth of fermionic encoder dimension",
+      "summary": "The number of continuous antisymmetric components needed to detect every particle collision in three dimensions must grow with the particle count."
+    },
+    "pc91110": {
+      "title": "PC-91110 · No bounded ambiguity near maximal mixing in mass-to-flavor tomography",
+      "summary": "For neutrinos entering in a mass state, two profiles of uniformly bounded strength cannot remain indistinguishable as mixing approaches maximal mixing."
+    },
     "pc91111": {
       "title": "PC-91111 · The diagonal-pair coefficient is an unrestricted lower bound",
       "summary": "In a square lattice game with rare contrarians, diagonal pairs give a lower bound on stationary payoff gain even when their surroundings keep changing."

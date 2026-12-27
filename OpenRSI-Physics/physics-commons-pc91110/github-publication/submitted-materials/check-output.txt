@@ -1,0 +1,6 @@
+1-2  PASS   perturbations and small columns
+3    PASS   near-axis energy and strip
+4    PASS   row 0.862 0.32 0.66 2.48 0.15 0.36 0.57 1.75   span <= 2.7159805301334554
+4    PASS   row 0.381 0.25 0.51 2.63 0.024 0.261 0.68 1.47   span <= 5.117352242337
+4    PASS   large columns
+5    PASS   signed derivative before perturbation > 0.187895
