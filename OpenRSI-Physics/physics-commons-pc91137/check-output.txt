@@ -1,0 +1,14 @@
+Exact mask and transition tests 5 0 1600
+Exact mask and transition tests 7 1 12544
+Exact tail sums and numerical mode normalizations passed
+t=0.25, H(t)=0.01508356, predicted variance at kappa=1 is 0.14008356
+t=0.5, H(t)=0.06346727, predicted variance at kappa=1 is 0.56346727
+t=1, H(t)=0.28242619, predicted variance at kappa=1 is 2.28242619
+t=2, H(t)=1.43151640, predicted variance at kappa=1 is 9.43151640
+
+Equation (24) exact one-step identities 5 0 1600
+Equation (24) exact one-step identities 7 1 12544
+Equation (35) exact coefficients 48
+Midpoint J_1, J_8, J_64, J_infinity at 0.5 0.57695387 0.93369923 0.99481448 1.00361764
+Midpoint J_1, J_8, J_64, J_infinity at 1.0 1.42551824 2.24920595 2.38836093 2.40839663
+Midpoint J_1, J_8, J_64, J_infinity at 2.0 4.56850624 6.84189823 7.21458788 7.26820009

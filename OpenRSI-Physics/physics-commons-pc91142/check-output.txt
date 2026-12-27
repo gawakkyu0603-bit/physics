@@ -1,0 +1,16 @@
+m, n, k 4 5 2 eligible, saturated, mutual, good, far images 636 615 16 16 0
+m, n, k 5 7 2 eligible, saturated, mutual, good, far images 62571 57980 3359 3023 0
+m, n, k 20 17 2 eligible, saturated, mutual, good, far images 1 0 1 1 18
+m, n, k 35 32 2 eligible, saturated, mutual, good, far images 1 0 1 1 33
+m, n, k 52 49 2 eligible, saturated, mutual, good, far images 1 0 1 1 50
+Exact ratio checks 8 120
+Exact ratio checks 19 703
+Exact ratio checks 64 8128
+
+m n k, full, bad, pair sections, strict, images 4 6 2 3852 2564 3827 44 132
+m n k, full, bad, pair sections, strict, images 5 7 2 61970 33964 62571 3359 10404
+m n k, full, bad, pair sections, strict, images 7 5 2 2930 864 1600 1194 1798
+m n k, full, bad, pair sections, strict, images 6 6 3 21476 2116 15089 3287 13001
+long d k images 25 3 27
+long d k images 42 5 44
+long d k images 81 8 83
