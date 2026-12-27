@@ -1,0 +1,3 @@
+Laurent determinant samples: 867
+Degree triples: 133120 residual cases: 1024
+Null control samples: 120

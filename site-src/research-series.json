@@ -210,9 +210,17 @@
       "title": "PC-91064 · One locally regular profile suffices for logarithmic plasma recovery",
       "summary": "If one plasma profile is sufficiently smooth near the photon sphere, the sharp worst-case recovery error is of inverse logarithmic order."
     },
+    "pc91069": {
+      "title": "PC-91069 · No balanced mode on a nonplanar trigonometric loop",
+      "summary": "A nonplanar loop described by finitely many Fourier harmonics cannot carry a single oscillation mode that balances the mean stress while it slides."
+    },
     "pc91070": {
       "title": "PC-91070 · A single preservation threshold for band-limited static dephasing",
       "summary": "A qubit with static frequency disorder has a unique best spectrum at every positive bandwidth. A single threshold determines when the original in-band spectrum can be retained."
+    },
+    "pc91072": {
+      "title": "PC-91072 · Critical moments suffice for cone survival under weak inward drift",
+      "summary": "For an inward drift tending to zero, the probability that a walk never leaves the cone follows the proposed asymptotic even when the drift direction approaches the boundary arbitrarily fast."
     },
     "pc91073": {
       "title": "PC-91073 · Uniform exchange uniquely maximizes the finite Ising susceptibility",
