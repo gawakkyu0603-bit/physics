@@ -1,0 +1,6 @@
+positive polynomial degree, leaves, depth 31 1 0
+positive polynomial degree, leaves, depth 33 11 7
+a [3.248050469909323941499 +/- 1.60e-22]
+leaves and depth 50140 23
+integral, tail bound, upper bound [2.469964738625577 +/- 5.63e-16] [2.11885514989776106046003175743194023e-7 +/- 2.64e-43] [3.252471792319960 +/- 8.15e-16]
+Poisson upper certificate [3.24998088394 +/- 5.07e-12] + [+/- 7.16e-14]j

@@ -1,0 +1,10 @@
+BSE
+Z 1 distance .5 all eight bounds passed
+Z 2 distance .5 all eight bounds passed
+Z 2 distance 4 all eight bounds passed
+cyclic determinant at R=1: [-0.00011446194136869 +/- 1.99e-18]
+PySCF
+Z 1 distance .5 all eight bounds passed
+Z 2 distance .5 all eight bounds passed
+Z 2 distance 4 all eight bounds passed
+cyclic determinant at R=1: [-0.00011446197425642 +/- 9.17e-19]

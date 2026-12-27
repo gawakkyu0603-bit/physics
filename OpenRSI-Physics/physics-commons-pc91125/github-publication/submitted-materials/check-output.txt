@@ -1,0 +1,8 @@
+kappa_star in 1186415292329770217 1186415292329770218 times 1e-18
+Laplace / Bessel checks: 24 passed
+constant-potential checks: 5 passed
+L=  64  nodes= 32  sampled min rate=1.1055164  max point error=0.0346197
+L= 128  nodes= 65  sampled min rate=1.1227901  max point error=0.0163067
+L= 256  nodes=131  sampled min rate=1.1314270  max point error=0.0072132
+L= 512  nodes=263  sampled min rate=1.1357454  max point error=0.00268247
+L=1024  nodes=527  sampled min rate=1.1379046  max point error=0.000421148

@@ -1,0 +1,2 @@
+12 rational identities passed
+inner coefficient positive on the full radius interval

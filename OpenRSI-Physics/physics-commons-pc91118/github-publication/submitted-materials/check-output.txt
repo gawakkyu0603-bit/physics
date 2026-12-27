@@ -1,0 +1,7 @@
+integer Fourier tests 9408
+n=24 stress error 7.81e-18  direct 10.45981968864  corrected shear 10.45981968864  reversed cross term 11.20021878181
+oscillatory pair direct 0.1700490533034  flow 0.1700490533034
+n=48 stress error 6.07e-18  direct 10.45981968864  corrected shear 10.45981968864  reversed cross term 11.20021878181
+oscillatory pair direct 0.1700490533034  flow 0.1700490533034
+n=96 stress error 2.6e-18  direct 10.45981968864  corrected shear 10.45981968864  reversed cross term 11.20021878181
+oscillatory pair direct 0.1700490533034  flow 0.1700490533034

@@ -1,0 +1,6 @@
+Both endpoint jumps, symmetry and the two triangular orders agree.
+L      sampled floor   scaled angles   scaled log excess   forward error
+1024    0.5039254        1.497817          29.62483       6.12e-14
+2048    0.5012583        1.509420          29.81441       1.03e-13
+4096    0.5004388        1.521210          29.91555       2.36e-13
+8192    0.5001709        1.540267          29.96768       4.64e-13

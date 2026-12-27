@@ -1,0 +1,5 @@
+recursion: ratio 1/7776 error exponent -1/21 PASS
+integer resultant: degree 20 terms 109 top and symmetries PASS
+homogeneous rows 1770 height power 8000 intersection cap 380
+floating midpoint: lambda=0.35760510851  mark intensity=0.04010523083
+floating circular gaps: N=16 w=3 void=0.2870372114

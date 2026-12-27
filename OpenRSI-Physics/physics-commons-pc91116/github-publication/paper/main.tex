@@ -1,0 +1,421 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Rare clusters and the second-order void law for capillary detuning},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries FLUID DYNAMICS\quad / \quad CAPILLARY WAVES\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Rare clusters and the second-order void law for capillary detuning\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 08:15:13 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091116/}{PC-91116} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10528}{Issue \#10528} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/c2c42c66216dde833b7d6fc361658473367eab03/OpenRSI-Physics/physics-commons-pc91116}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Partial result for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9818}{PC-91116, Issue 9818}.} We use one common uniform twist in the square, with no other averaging. The fixed-width exponential law remains open. We give a uniform large-count bound and identify exactly what can make the limiting void depart from the proposed law at second order near width zero.
+
+Use the notation in the question. In particular \(J=[1/4,3/4]\), \(x=(j+U)/N\), \(y=(l+V)/N\), \((U,V)\) is uniform in \([0,1)^2\), and \[
+ F(x,y)=(x^2+y^2)^{3/4}+((1-x)^2+y^2)^{3/4}-1.
+\] Write \(h(x)>0\) for the zero, \(q(x)=1/F_y(x,h(x))\), \(\lambda=\int_J q\), and \(X_N(w)\) for the count with \(x\in J\), \(y>0\), \(|F|\le w/(2N^2)\). Put \(p_N(w)=\Pr(X_N(w)=0)\). All constants with a subscript \(W\) are uniform in \(0<w\le W\), for each fixed finite \(W\).
+
+\section{Results}\label{results}
+
+\textbf{Theorem 1.} For all sufficiently large \(N\) depending on \(W\), and every \(k\ge2\),
+
+\[
+ \mathbb E[X_N(w)^2\,\mathbf1_{\{X_N(w)\ge k\}}]\ \ll_W\ \frac{w^2}{k},
+ \qquad
+ \Pr(X_N(w)\ge k)\ \ll_W\ \frac{w^2}{k^3}. \tag{1}
+\]
+
+In particular every moment of order less than three is uniformly integrable on bounded width ranges. For each \(W\) there is \(c_W>0\) such that, uniformly in \(0<w\le W\) for all sufficiently large \(N\),
+
+\[
+ 1-\lambda w+c_W w^2 \ \le\ p_N(w)\
+ \le\ 1-\lambda w+\left(\tfrac12\lambda^2+O_W(\log(2N)/N)\right)w^2. \tag{2}
+\]
+
+\textbf{Theorem 2.} Every sequence of sizes tending to infinity has a subsequence on which \(p_N\) converges locally uniformly to a function \(p\). For every such limit there is a constant \(C\) with
+
+\[
+ \tfrac14\lambda^2\le C\le\tfrac12\lambda^2,\qquad
+ p(w)=1-\lambda w+Cw^2+o(w^2)\quad(w\downarrow0),
+ \qquad p(w)\le1-\lambda w+Cw^2\quad(w>0). \tag{3}
+\]
+
+Each limit is represented by a stationary random arrangement of straight lines in the two microscopic twist coordinates. The coefficient equals \(\lambda^2/2\) if and only if almost surely no three of those lines meet in a point. Thus even one subsequential arrangement with positive probability of concurrence would disprove the proposed law. Excluding concurrence alone would settle only its second-order term.
+
+The \href{https://github.com/DelicateNorman/capillary-gaps/blob/8a48c33bc42ca0ffeffb2b169abd19dbe7e02bc5/solution.md}{proposer's note, Sections 3--9} supplies the curvature argument and the first two factorial moments. We use their pair change of variables, including a version with growing vertical width on subintervals. The additional estimate (1) comes from moving a separated pair through a range of nearby twists and applying a localized variance bound at a larger width. A subdivision by horizontal position deals with groups whose slopes are very close. No independence assumption enters.
+
+\section{1. A strip count}\label{a-strip-count}
+
+On a fixed slightly enlarged interval \(J_*\), the height \(h\) is smooth, \(F_y(x,h(x))>0\), and \(0<c_0\le-h''\le C_0\). Indeed \(F(x,0)<0\) there and \(F\) is increasing at positive heights. Implicit differentiation twice gives \(-h''=(1,h')\nabla^2 F(1,h')^t/F_y\) on the graph, strictly positive by the positive Hessian of each summand away from its center. Write
+
+\[
+ z=N(l+V)-N^2 h(x),\qquad
+ Z_I(r)=\#\{(j,l): x\in I,\ |z|\le r\}
+\]
+
+for intervals \(I\subset J_*\) of length \(\ell>0\). Boundary conventions do not affect expectations. For \(2r<N\),
+
+\[
+ \mathbb E Z_I(r)=2r\ell,\qquad
+ \mathbb E[Z_I(r)(Z_I(r)-1)]=4r^2\ell^2+O(r^2\log(2N)/N). \tag{4}
+\]
+
+To see this, unfold the first point to Lebesgue measure \(dx\,dz\), since its two coordinate scales have reciprocal Jacobians. The second has horizontal offset \(d=a/N\), \(a\ne0\) since distinct vertical indices at fixed \(x\) differ by \(N\) in \(z\). Write \(S_d(x)=(h(x+d)-h(x))/d\) on \(I\cap(I-d)\). For residuals \(u,v\) of the two points the equation is
+
+\[
+ S_d(x)=b/a+(u-v)/(Na),
+\]
+
+where \(b\) is the vertical index difference. The function is strictly decreasing, \(|S_d'|\ge c_0\), with derivatives uniformly bounded. The change of variables from \(x,u\) to \(v,u\) costs \(1/(N|a|\,|S_d'|)\). For each \(a,u,v\) the sum over \(b\), divided by \(|a|\), is a shifted quadrature of the inverse derivative on the slope image, extended by zero outside. Its variation is uniformly bounded, so the error is \(O(1/|a|)\) by summing cell oscillations times mesh size. The integral is \((\ell-|a|/N)_+\). Summing in \(a\ne0\) with factor \(1/N\) and integrating the residuals proves (4). In particular
+
+\[
+ \operatorname{Var} Z_I(r)\ll r\ell+r^2\log(2N)/N. \tag{5}
+\]
+
+\section{2. A deterministic size restriction}\label{a-deterministic-size-restriction}
+
+For \(r\le W\) and all large \(N\),
+
+\[
+ Z_I(r)\ll_W 1+\ell N^{2/3}. \tag{6}
+\]
+
+In coordinates multiplied by \(N\) the points are on a translate of the integer lattice and within vertical distance \(W/N\) of the graph \(H(t)=Nh(t/N)\). On a horizontal segment of length \(L=\eta N^{1/3}\) they lie within height \(O(L^2/N+W/N)\) of a tangent. Any triangle formed there has area \(O(L^3/N+WL/N)<1/2\) for fixed sufficiently small \(\eta\) and large \(N\). Hence all are collinear by integrality of twice the area. A vertical line gives at most one point. For a nonvertical line, if the first, a middle and the last abscissas are \(t_1<t_2<t_3\), strict concavity gives
+
+\[
+ \frac{c_0}{2N}(t_2-t_1)(t_3-t_2)\le 2W/N
+\]
+
+by comparison with the chord of \(H\). Distinct abscissas are separated by at least one, so choosing a median gives \(O_W(1)\) points per segment. This proves (6).
+
+\section{3. Large counts with a separated pair}\label{large-counts-with-a-separated-pair}
+
+Fix the integer \(M=6^8\), and let \(B_I\) count ordered pairs of points in \(Z_I(w)\) with horizontal separation at least \(\ell/M\). Here \(I\subset J\) and \(w\le W\). There exists \(k_0=k_0(W)\ge12\) such that for \(k\ge k_0\),
+
+\[
+ \mathbb E[B_I\mathbf1_{\{Z_I(w)\ge k\}}]
+ \ll_W w^2\left(\frac{\ell^2}{k}+\frac{\log(2N)}N\right). \tag{7}
+\]
+
+Assume that such an event is possible. Then \(k\le C_W\ell N^{2/3}\) by (6), after increasing \(k_0\). Set \(R=\tau k/\ell\) with a small fixed \(\tau>0\), and let \(s\) be the slope at the midpoint of \(I\). Average over translations of the twist by
+
+\[
+ (t/N,(s t+r)/N),\qquad |t|\le R/\ell,\quad |r|\le R.
+\]
+
+We may choose a fixed \(\rho>0\) so that enlarging \(I\) at each end by \(\rho\ell\) keeps the enlarged interval \(I^+\) inside \(J_*\). We have \(|t|/N^2\le\rho\ell\) because \(k/(\ell^3N^2)\le C_W^3/k^2\) and \(k_0\) can be increased. Modulo-one wraparound simply relabels the indices. A point moves to
+
+\[
+ x'=x+t/N^2,\qquad z'=z+s t+r-N^2(h(x')-h(x)).
+\]
+
+Thus every counted point lands in \(Z_+=Z_{I^+}(A R)\) for a fixed \(A\), since \(|h'-s|\ll\ell\) there and we may take \(R\ge W\). Choose \(\tau\) small enough that \(\mathbb E Z_+=2AR|I^+|\le k/2\), then increase \(k_0\) as needed. Because \(R\ll_W N^{2/3}\), (5) applies for large \(N\).
+
+For each translation, change integration variable from the old twist to the new uniform twist. At a fixed new twist and for a fixed separated ordered pair counted by \(Z_+\), the fraction of the translation rectangle which moves both points back into \(Z_I(w)\) is \(O(M w^2/R^2)\). Indeed both reversed abscissas must stay in \(I\), an interval restriction on \(t\). The reversed residual difference has derivative of constant sign and magnitude at least \(c_0\ell/M\) there, by strict curvature. It must have absolute value at most \(2w\). This leaves at most \(4Mw/(c_0\ell)\) length in \(t\), and then at most \(2w\) in \(r\). Divide by the rectangle area \(4R^2/\ell\).
+
+The original large-count event implies \(Z_+\ge k\), so averaging gives a bound
+
+\[
+ \ll \frac{M w^2}{R^2}\mathbb E[Z_+^2\mathbf1_{\{Z_+\ge k\}}]
+ \le \frac{4M w^2}{R^2}\operatorname{Var} Z_+
+\]
+
+up to a fixed factor. Equation (5) proves (7).
+
+\section{4. Iteration over narrow intervals}\label{iteration-over-narrow-intervals}
+
+Write \(T(I,k)=\mathbb E[Z_I(w)^2\mathbf1_{\{Z_I(w)\ge k\}}]\) and partition \(I\) into \(M\) equal children \(I_i\). If \(B_I<Z_I(w)^2/2\), some counted abscissa has at least half of all abscissas within \(\ell/M\), including itself. They meet at most three children up to null boundaries. One child thus contains at least \(Z_I(w)/6\) points. Consequently for \(k\ge k_0\),
+
+\[
+ T(I,k)\le C_W w^2(\ell^2/k+\log(2N)/N)+36\sum_{i=1}^M T(I_i,k/6). \tag{8}
+\]
+
+At thresholds \(k_0/6\le k<k_0\) the same bound holds with the children omitted, by \(Z^2\mathbf1_{Z\ge2}\le2Z(Z-1)\) and (4), increasing \(C_W\). Fix \(k_0\) large enough that every nonzero node including these terminal ones satisfies \(k\le C_W\ell N^{2/3}\) by (6).
+
+Start at \(J\) with \(k\ge k_0\). At depth \(j\), the total first-term cost in (8) is at most \(C_W w^2(216/M)^j/k\). For the error term it is at most \(C_W w^2(36M)^j\log(2N)/N\). A nonzero node requires \((M/6)^j\le C_W N^{2/3}/k\). Since \(\log(36M)/\log(M/6)=10/7\), summing the errors costs at most
+
+\[
+ C_W w^2 (N^{2/3}/k)^{10/7}\frac{\log(2N)}{N}\ll_W w^2/k.
+\]
+
+Here \(N^{20/21-1}\log(2N)\) is bounded. This proves (1) for \(Z_J(w)\), using (4) directly when \(2\le k<k_0\).
+
+For large \(N\), \(X_N(w)\le Z_J(Cw)\) with \(C\) fixed by the inverse function theorem at the compact resonant arc. This proves (1). Uniform integrability for positive powers below three follows by summing dyadic tails. For the sharp first and second terms in (2), the vertical band at \(x\) in residual coordinates has endpoints \(\pm wq(x)/2+O_W(w^2/N^2)\). Unfolding as in Section 1, or the argument of the proposer's note, gives
+
+\[
+ \mathbb E X_N=\lambda w+O_W(w^3/N^4),\qquad
+ \mathbb E[X_N(X_N-1)]=\lambda^2w^2+O_W(w^2\log(2N)/N). \tag{9}
+\]
+
+The first error uses cancellation of the quadratic term of the inverse height. For the second, integrate instead over \(u=N^2F\), \(v=N^2F'\) where \(F'\) denotes the second point's level. The secant becomes \((h_{v/N^2}(x+d)-h_{u/N^2}(x))/d\), with \(h_t\) the height at level \(t\). Its change in \(C^2\) is \(O_W(1/(N|a|))\). The inverse derivative in the quadrature acquires the smooth bounded weights \(\partial_t h_{u/N^2}(x)\partial_t h_{v/N^2}(x+d)\), still with uniformly bounded variation. The continuum sum is the Riemann sum of translated correlations of those weights with the zero offset omitted, with \(O_W(1/N)\) error before integration over the two levels. This proves (9) uniformly down to arbitrarily small positive \(w\).
+
+Finally \(p_N=1-\mathbb E X_N+\mathbb E(X_N-1)_+\). The last expectation is bounded above by half the factorial second moment. Choose a fixed large \(k\) so (1) makes the factorial second moment on \(X_N\ge k\) at most \(\lambda^2w^2/4\). On the remainder \((X_N-1)_+\ge X_N(X_N-1)/k\). This proves (2).
+
+\section{5. The stationary line limit}\label{the-stationary-line-limit}
+
+Record all the points \((x,z)\) defining the strip process on \(J\times\mathbb R\), without a vertical cutoff, as a locally finite counting measure \(\Pi_N\). Every sequence admits a subsequence converging in distribution for the vague topology. Indeed the first intensity is exactly \(dx\,dz\), which bounds the probabilities of large compact counts by Markov's inequality on an exhaustion. Bounded counts on each compact of the exhaustion give relative compactness by diagonal extraction. Denote a limit by \(\Pi\).
+
+Its first and ordered factorial second intensities are respectively
+
+\[
+ dx\,dz,\qquad dx_1\,dz_1\,dx_2\,dz_2. \tag{10}
+\]
+
+For the latter, use the same quadrature as (4) on two possibly different rectangles in \((x,z)\). The domain in \(x\) becomes \(I_1\cap(I_2-d)\) and the two residual ranges are arbitrary bounded intervals. The zero offset contributes no distinct pair for large \(N\). The limiting integral is the product of the two rectangle areas. This calculation also gives convergence against continuous compactly supported tests by rectangular approximation. The estimate (1) for strip counts gives uniform integrability of the squares of compact counts, so both expectations pass to the limit, using the diagonal subtraction in factorial moments. In particular almost surely all abscissas are distinct.
+
+Put \(s(x)=h'(x)\). The law of \(\Pi\) is invariant under every transformation
+
+\[
+ (x,z)\longmapsto(x,z+r-s(x)t),\qquad (t,r)\in\mathbb R^2. \tag{11}
+\]
+
+Indeed a translation of the uniform twist by \((t/N,r/N)\) sends the residual to the stated value up to \(O_t(N^{-2})\) and the abscissa moves by \(t/N^2\). The expected boundary loss or gain on compact residual sets is \(O_{t,r}(N^{-2})\) by unfolding on \(J_*\). Testing against continuous compactly supported functions proves the asserted invariance.
+
+In the plane with coordinates \((t,r)\) each atom represents the line \(z+r-s(x)t=0\). The family is locally finite since slopes are bounded and the original counting measure is locally finite. Write \(X(w;t,r)\) for the number of lines satisfying \(|z+r-s(x)t|\le w q(x)/2\). Then
+
+\[
+ p(w)=\Pr(X(w;0,0)=0)
+\]
+
+is the subsequential limit of \(p_N(w)\). The limiting boundary has zero intensity and the inverse-height error changes the probability by \(O_W(w^2/N^2)\) by unfolding. Convergence is locally uniform by monotonicity and continuity, since (10) gives \(|p(w)-p(v)|\le\lambda|w-v|\). Thus any already convergent subsequence of void functions is represented after further extraction.
+
+\section{6. The coefficient at zero}\label{the-coefficient-at-zero}
+
+Index unordered pairs by \(x_i<x_j\) and denote their unique line intersection by \(P_{ij}\) in the \((t,r)\) plane. Mark it by the entire line configuration centered there, with the two distinguished lines. Write \(\nu\) for the expected measure of these marks over intersections in the unit square. More generally the joint intensity of intersection locations and marks is Lebesgue measure times \(\nu\). Indeed, for any fixed measurable mark condition the location intensity is translation invariant by (11) and locally finite by (10), hence a constant multiple of Lebesgue measure. This proves the product statement on rectangles and then for all nonnegative measurable tests. The marginal of \(\nu\) on \((x_i,x_j)\) is
+
+\[
+ |s(x_i)-s(x_j)|\,dx_i\,dx_j,\qquad x_i<x_j,
+\]
+
+by changing variables from the two intercepts to their intersection in (10).
+
+In a marked arrangement \(\zeta\), write \(Q_{ij}\) for the parallelogram
+
+\[
+ |r-s(x_i)t|\le q(x_i)/2,\qquad |r-s(x_j)t|\le q(x_j)/2.
+\]
+
+Its area is \(q(x_i)q(x_j)/|s(x_i)-s(x_j)|\), with \(\nu\)-integral \(\lambda^2/2\). For \(u=(t,r)\in Q_{ij}\) let \(K_\zeta(u)\) count those lines through the marked origin satisfying \(|r-s(x)t|\le q(x)/2\). This count is at least two and finite. Let \(X_\zeta(w;wu)\) count all lines in the marked arrangement at the indicated width and location. It is always at least \(K_\zeta(u)\) and tends to it as \(w\downarrow0\), by local finiteness.
+
+At a point covered by \(n\ge2\) strips, give each of the \(\binom n2\) pairs weight \(2/n\). Their total is \((n-1)_+\). Apply this identity at the origin and integrate using the location and mark intensity, changing variables from intersection location \(P_{ij}\) to \(u=-P_{ij}/w\). We get
+
+\[
+ \frac{p(w)-1+\lambda w}{w^2}
+ =\int \nu(d\zeta)\int_{Q_{ij}}\frac{2}{X_\zeta(w;wu)}\,du
+ \ \le\ C:=\int \nu(d\zeta)\int_{Q_{ij}}\frac{2}{K_\zeta(u)}\,du. \tag{12}
+\]
+
+Dominated convergence gives equality in the limit at zero. The upper bound on \(C\) is the integrated area, and the lower bound follows by inserting \(w=2/\lambda\) into \(0\le p(w)\le1-\lambda w+Cw^2\). If a third line goes through a marked origin then all three strips cover a neighborhood of \(u=0\), making the inner inequality against area strict. Conversely with no concurrence the integrand defining \(C\) is one. Positive probability of any concurrence is equivalent to positive \(\nu\)-measure of such marks, by stationarity and a countable unit-square covering. This proves Theorem 2.
+
+\section{Scope}\label{scope}
+
+The point-process representation does not identify a unique limiting law. The fixed-width question requires information about the other lines seen from an intersection in (12). The translated thin-annulus problem reviewed by \href{https://arxiv.org/html/2611.16769v1\#S4.SS2}{Schlie, Section 4.2} also distinguishes the first two moments from a full Poisson statement. The variance result of \href{https://arxiv.org/abs/1807.06889}{Colzani, Gariboldi and Gigante} concerns thin annuli. Our estimates use the curvature and a graph patch from \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9818}{Zhang and Cui's proposal}.
+\clearpage
+\section{Arithmetic supplement to PC-91116: the quadratic coefficient in very narrow windows}\label{arithmetic-supplement-to-pc-91116-the-quadratic-coefficient-in-very-narrow-windows}
+
+This supplement uses the capillary dispersion itself. The finite-size limit taken here differs from the fixed positive width in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9818}{Issue 9818}. In particular the limits in \(N\) and \(w\) are not interchanged.
+
+\textbf{Theorem 3.} Use \(p_N(w)\), \(X_N(w)\) and \(\lambda\) from \texttt{solution.md}. Set \(A=8000\). For all sufficiently large \(N\), uniformly for \(0<w\le N^{-A}\), we have
+
+\[
+ X_N(w)\le380,\qquad
+ \mathbb E\big[X_N(w)(X_N(w)-1)\mathbf1_{\{X_N(w)\ge3\}}\big]
+ \ll w^2 N^{-1/2}\log(2N). \tag{13}
+\]
+
+The first inequality holds for \textbf{every} twist. In particular
+
+\[
+ \left|p_N(w)-1+\lambda w-\tfrac12\lambda^2 w^2\right|
+ \ll w^2 N^{-1/2}\log(2N),\qquad
+ \lim_{N\to\infty}\limsup_{w\downarrow0}
+ \left|\frac{p_N(w)-1+\lambda w}{w^2}-\tfrac12\lambda^2\right|=0.
+\]
+
+The same bound in (13), with a constant depending on the order, controls every fixed factorial moment of order at least three. The very large exponent comes from an elementary height bound. This is an existence estimate for a range of widths and makes no prediction at experimental scales.
+
+The argument has two ingredients. First, three sufficiently accurate hits force an exact translated incidence on the complex algebraic curve containing the physical arc. Second, most rational difference vectors have a transitive Galois action on the set of possible first endpoints. A third rational translate would have to preserve all those incidences simultaneously, which is impossible generically.
+
+\subsection{1. The algebraic curve}\label{the-algebraic-curve}
+
+Write \(r=x^2+y^2\), \(s=(1-x)^2+y^2\) and
+
+\[
+ f(x,y)=\operatorname{Res}_T(T^4-r^3,(1-T)^4-s^3)\in\mathbb Z[x,y].
+\]
+
+The polynomial has degree \(d=20\) with top homogeneous part
+
+\[
+ f_d=6^4 x^4(x^2+y^2)^8.
+\]
+
+Indeed at \((tx,ty)\) with generic fixed \(x,y\) the four roots of the first equation are \(O(t^{3/2})\) as \(t\to+\infty\). In each factor of the resultant product the leading term of \(r^3-s^3\) is \(6x(x^2+y^2)^2 t^5\), and the remaining terms in \(T\) have size \(O(t^{9/2})\) or less.
+
+We show that \(f\) is absolutely irreducible. Over the smooth irreducible Fermat cubic \(R^3+S^3=1\), put
+
+\[
+ x=(1+R^4-S^4)/2,\qquad
+ 4y^2=4R^4-(1+R^4-S^4)^2
+ =\big((R^2+S^2)^2-1\big)\big(1-(R^2-S^2)^2\big).
+\]
+
+This quadratic extension of the function field remains a field over \(\mathbb C\). To see the nonsquare, at \(R^2+S^2=-1\) the equations give \(u=R+S\), \(u^3+3u+2=0\) and \(RS=(u^2+1)/2\). Conversely these equations give points by the quadratic formula. Neither \(u^2=-1\) nor \(u^2=-2\) is possible, so \(R,S\) are nonzero and unequal. The gradients of \(R^2+S^2\) and \(R^3+S^3\) are independent there. Also \((R^2-S^2)^2=1-4R^2S^2\ne1\). Thus the right side has a simple zero. The resulting affine double cover is irreducible, since its equation in \(y\) is monic after division by four and irreducible over the function field.
+
+Its image in \((x,y)\) is the entire zero set of \(f\). Indeed \(T=R^3\) gives a common root. Conversely a common root gives \(R=r/T\), \(S=s/(1-T)\) with value zero when a denominator vanishes. Then \(R^3=T,\ R^4=r\), and likewise for \(S\), establishing the claim. Thus \(f\) is a constant times a power of one irreducible polynomial. On the physical arc the positive numbers \(a=r^{3/4}, b=s^{3/4}\) sum to one. If \(\zeta a+\eta b=1\) for fourth roots of unity \(\zeta,\eta\), the equality case of the triangle inequality forces both roots to equal one. Consequently a single factor in the resultant product vanishes. That factor \((1-a)^4-b^4\) has vertical derivative \(-4b^3 F_y\ne0\) there. The power is one.
+
+Denote the curve by \(\mathcal C\). Since \(f_d\) is not a power of a single linear form, the map \(v\mapsto D_v f_d\) is injective on complex vectors. Otherwise a linear change of coordinates would make this binary form depend on only one coordinate. In particular there is no nonzero translation preserving \(\mathcal C\), by comparison in degree \(d-1\).
+
+The physical arc, including a fixed slight enlargement within \(0<x<1\), contains no rational point. Indeed for rational \(x,y\) on the arc, the Galois conjugates of \(a,b\) would be fourth-root multiples still adding to one. The preceding triangle equality forces \(a,b\) rational. Then \(R=r/a\) and \(S=s/b\) are nonzero rationals with \(R^3+S^3=1\), excluded by \href{https://www.afjarvis.org.uk/maths/jarvismeekin08-fermat-jnt3079.pdf\#page=3}{Fermat's theorem for exponent three}.
+
+\subsection{2. A generic chord has no common third translate}\label{a-generic-chord-has-no-common-third-translate}
+
+For \(u\ne0\) let \(\mathcal D_u\) be the set of points \(P\) with \(P,P+u\in\mathcal C\). There is a nonempty Zariski open \(U\subset\mathbb A^2\) over \(\mathbb Q\) such that, for \(u\in U(\mathbb C)\),
+
+\[
+ \big[P+v\in\mathcal C\ \text{for all }P\in\mathcal D_u\big]
+ \quad\Longrightarrow\quad v=0\ \text{or}\ v=u. \tag{14}
+\]
+
+The difference map \(\mathcal C\times\mathcal C\to\mathbb A^2\), \((P,Q)\mapsto Q-P\), is dominant. At two distinct physical points its differential has rank two by strict curvature. Its source is geometrically integral of dimension two. In characteristic zero the map becomes finite \'{e}tale over a nonempty open, by generic finiteness and separability. In more elementary terms, the affine coordinate algebra becomes finite over the base after clearing denominators in the monic equations of its generators, and then \'{e}tale after excluding the branch locus. Shrink the open to avoid the images of pairs involving a singular point. Thus \(\mathcal D_u\) is a finite transverse intersection there.
+
+Consider \(F_v(P)=f(P+v)\) as a rational function on the smooth projective normalization of \(\mathcal C\). At each of the finitely many places at infinity its order is bounded below by the minimum order of the coefficients in its polynomial expansion in \(v\). The minimum is attained for generic \(v\), by avoiding the zero locus of the nonzero leading coefficient in a local parameter. Shrink \(U\) so that \(F_u\) attains these minima simultaneously. The exclusions can be made over \(\mathbb Q\), taking conjugates if necessary. At all affine places \(F_u\) is regular and its zeros are simple precisely at the points of \(\mathcal D_u\). Under the premise of (14), \(F_v/F_u\) therefore has no poles anywhere, including infinity. It is constant, say \(b\). This also covers \(F_v\) identically zero.
+
+Thus \(f(P+v)-b f(P+u)\) as a polynomial in \(P\) is divisible by \(f(P)\), with quotient \(1-b\) by its top homogeneous part. Comparing degree \(d-1\) gives \(D_v f_d=b D_u f_d\), hence \(v=bu\). Comparing degree \(d-2\) now gives \((b^2-b)D_u^2 f_d=0\). Excluding the proper locus where the second directional derivative vanishes identically proves (14).
+
+For rational \(u\in U\), suppose the geometric fiber is transitive under \(\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q)\). If a \textbf{single} \(P\in\mathcal D_u\) admits a rational third displacement \(v\) with \(P+v\in\mathcal C\), its conjugates all admit the same displacement. By (14), \(v=0\) or \(u\).
+
+\subsection{3. Counting exceptional displacements with a common denominator}\label{counting-exceptional-displacements-with-a-common-denominator}
+
+Fix a constant \(B_0\ge2\). For each \(\sqrt N\le H\le N\) consider the grid \(u=(a,b)/N\) with \(|a|,|b|\le B_0 H\). The number of vectors outside \(U\) or having intransitive fiber is
+
+\[
+ O_{B_0}(H^{3/2}\log(2H)). \tag{15}
+\]
+
+Here is a proof including the dependence on the denominator. The proper algebraic exclusions give \(O_{B_0}(H)\) vectors by the elementary polynomial grid bound. The intransitive specializations lie in finitely many images of rational points of geometrically integral finite \'{e}tale covers of \(U\) of degree at least two. Indeed form the finite \'{e}tale space of nonempty proper subsets of the fiber, by taking distinct ordered tuples and dividing by the corresponding symmetric group for each size. An intransitive fiber has a Galois-stable proper orbit, giving a rational point on this space. The geometric components are disjoint, as the cover is \'{e}tale over a smooth open. Only components defined over \(\mathbb Q\) can contain rational points. No geometric component has degree one, since a geometric section would select a nonempty proper invariant subset in a geometrically connected cover. Equivalently, such a section would decompose the original geometric cover into two open and closed parts. This is the thin-set mechanism in \href{https://www.math.mcgill.ca/~darmon/pub/Articles/Serre/c.pdf\#page=38}{Serre, Topics in Galois Theory, Section 3.3}.
+
+Fix one of these covers. By \href{https://www.math.mcgill.ca/~darmon/pub/Articles/Serre/c.pdf\#page=46}{Serre, Theorem 3.6.2 and the preceding finite-model argument}, for all sufficiently large primes splitting completely in a fixed number field, its image modulo \(p\) misses a positive proportion of the \(p^2\) residue pairs. One may restrict \(U\) to a principal open and include the \(O(p)\) excluded residue pairs among the allowed ones. A rational point above a grid vector reducing into this open reduces to a point of the finite model when \(p\nmid N\), by properness of the finite map. Thus for these primes there is a set of forbidden residues of relative size at least a fixed \(\delta>0\) for the grid image. In numerator coordinates the set is just multiplied by \(N\) modulo \(p\).
+
+Take the indicated split primes in \([\sqrt H,2\sqrt H]\) omitting divisors of \(N\). Their number \(m\) is \(\gg \sqrt H/\log(2H)\) by the \href{https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_lec28.pdf}{Chebotarev density theorem, including Remark 28.12 on natural density} for a Galois closure. Only a bounded number are removed because each prime in the interval is at least \(N^{1/4}\).
+
+To handle products of two primes without a box-boundary loss, set \(D_0=\lceil(4+4 B_0)H\rceil\) and draw the two numerator coordinates independently on all of \(\mathbb Z\) with mass function
+
+\[
+ \Pr(n)=\frac1{D_0}
+ \left(\frac{\sin(\pi n/D_0)}{\pi n/D_0}\right)^2 ,
+\]
+
+taking the removable value at zero. The characteristic function \(\mathbb E e^{2\pi i n t}\) is the periodization of \((1-D_0|t|)_+\). Indeed its Fourier coefficients are the displayed nonnegative weights by integrating the triangle, and the series converges absolutely. Evaluation at zero gives total mass one. Thus reduction modulo any \(l\le D_0\) is exactly uniform by vanishing at \(j/l\), \(1\le j<l\). In particular tests at two distinct primes of our set are independent, since their product is at most \(4H\). Each integer in the box has marginal mass \(\gg_{B_0}1/H\).
+
+The number of forbidden tests hit has expectation at least \(\delta m\) and variance at most \(m\). The probability of missing every test is \(O(1/m)\) by Chebyshev, so at most \(O_{B_0}(H^2/m)\) grid vectors in the box can come from this cover. Taking the finite union proves (15) without any averaging over \(N\).
+
+\subsection{4. Lifting very close hits to algebraic incidences}\label{lifting-very-close-hits-to-algebraic-incidences}
+
+Take two distinct hits and their displacement \(u=(a,b)/N\). We have \(a\ne0\) for large \(N\) by the vertical band length. At the first abscissa \(x\),
+
+\[
+ |h(x+a/N)-h(x)-b/N|\le Cw/N^2.
+\]
+
+The derivative of the left-hand expression before absolute values has constant sign and magnitude \(\ge c|a|/N\) on the slightly enlarged patch where both endpoints are defined. For our shrinking widths there is therefore an exact root \(x_0\) there with \(|x_0-x|\le Cw/(N|a|)\), by taking a fixed enlargement on both sides of \(J\). Thus \(P=(x_0,h(x_0))\) lies in \(\mathcal D_u\) and is within \(O(w/N)\) of the first point. Any other hit with displacement \(v\) from the first then satisfies
+
+\[
+ |f(P+v)|\ll w/N \tag{16}
+\]
+
+by compactness and the vertical band estimate. This uses the polynomial equation only as a necessary condition for the other hit.
+
+We prove a separation bound by a homogeneous determinant, perturbing the equations to avoid any common base points at infinity. Write \(u_i=(a_i,b_i)/N\) for \(0,u,v\) respectively, with numerators \(O(N)\). Define three homogeneous forms in \(X,Y,Z\) of degree \(d\), with auxiliary variable \(T\),
+
+\[
+ G_i=N^d Z^d f\left(\frac{X+a_i Z}{NZ},\frac{Y+b_i Z}{NZ}\right)
+      -\mathbf1_{\{i=3\}}N^d T Z^d .
+\]
+
+For a monomial with \(Z\)-degree \(e\), each coefficient in \(T\) is an integer of size \(O(N^e)\), by expanding the shifts. Denote \(X_1=X,X_2=Y,X_3=Z\). Index a square matrix by all monomials of total degree \(3d-2\), in the same order on both sides. For a row monomial \(m\) take the least \(i=i(m)\) such that \(X_i^d\) divides \(m\). Such an index exists by the total degree. Fill its row with coefficients of
+
+\[
+ \frac{m}{X_i^d}(G_i+\delta X_i^d).
+\]
+
+Its determinant is monic in \(\delta\), since the perturbation adds \(\delta\) times the identity. In the entry of column \(m'\) each coefficient of \(T,\delta\) is bounded by a constant times
+
+\[
+ N^{e(m')-e(m)+d\mathbf1_{\{i(m)=3\}}}
+\]
+
+where \(e\) is the \(Z\)-degree. In a determinant product the differences telescope. Exactly \(d^2\) rows have \(i(m)=3\), one for each choice of \(X,Y\) exponents between \(0\) and \(d-1\). Therefore all coefficients of the determinant are \(O(N^{d^3})\), since its size is fixed. Write the lowest nonzero power in \(\delta\) as \(\delta^j H(T)\) with \(H\in\mathbb Z[T]\) nonzero.
+
+In the chart \(Z=1\) the first two unperturbed forms vanish at \((X,Y)=NP\). Their Jacobian is invertible because \(f_y\ne0\) along the physical patch and \(h'\) is strictly decreasing. The implicit function theorem continues that common zero for sufficiently small real \(\delta\) with \(N\) fixed. Choose \(T_\delta\) to make the perturbed third equation vanish as well. It tends to \(f(P+v)\). The vector of monomials evaluated at this common zero is a nonzero kernel vector, since the pure \(Z\) monomial is one. Dividing the determinant by \(\delta^j\) for \(\delta\ne0\) and taking the limit gives \(H(f(P+v))=0\). After removing any factor \(T^a\) from \(H\), its constant coefficient has absolute value at least one. The degree is bounded in terms of \(d\) alone. Hence every nonzero root has magnitude \(\gg N^{-d^3}\). Taking \(A=d^3=8000\) in (16) forces \(f(P+v)=0\) for every other hit, uniformly for all large \(N\).
+
+The coordinates of \(P\) are algebraic since \(f(P)=f(P+u)=0\) is a zero-dimensional system over \(\mathbb Q\), by irreducibility and absence of translation symmetries.
+
+There is an immediate deterministic consequence. Since \(P\) lies on the enlarged physical arc it is not rational. Choose a Galois conjugate \(P'\ne P\). All the points \(P+v\) just obtained, including \(v=0,u\), obey both \(f(P+v)=0\) and \(f(P'+v)=0\), since \(v\) is rational. They lie on \(\mathcal C\) and on the zero set of the nonzero polynomial \(f(T+P'-P)-f(T)\) of degree at most \(d-1\). These have no common component, so B\'{e}zout gives at most \(d(d-1)=380\) points. This proves the uniform cap in (13).
+
+\subsection{5. The void}\label{the-void}
+
+If at least three hits occur, the preceding argument applied to \textbf{each} ordered pair makes its displacement exceptional in (15). The pair-unfolding bound of Section 4 of \texttt{solution.md} gives an expected count \(O(w^2/(N|a|))\) for each fixed such displacement. Indeed both levels range over intervals of length \(w\) in the scaled variables, and the difference of height derivatives is bounded below by \(c|a|/N\). Since the slope is bounded, only \(O(|a|)\) integers \(b\) are possible for each \(a\ne0\). Summing over \(|a|<\sqrt N\) costs \(O(w^2/\sqrt N)\). On the shells \(H\le |a|<2H\) with \(H=2^j\sqrt N\le N\), all relevant numerators lie in the box of (15) for a fixed sufficiently large \(B_0\). Thus each shell costs at most \(O(w^2 H^{1/2}\log(2H)/N)\). The geometric sum gives (13).
+
+For every integer \(n\ge0\), the difference between \(\binom n2\) and \((n-1)_+\) is nonnegative, vanishes for \(n\le2\), and is bounded by \(\binom n2\) otherwise. Apply this to \(X_N(w)\) and use (9) of \texttt{solution.md}. This proves the stated void estimate. The deterministic cap bounds higher factorial moments by a fixed multiple of the same exceptional-pair contribution.
+
+The use of (16) is the limitation. The algebraic height estimate gives a separation much smaller than the error produced by a fixed positive width. This proof cannot exclude near-concurrences on the scale of the proposed fixed-width limit.
+\clearpage
+\section{What the limiting stationarity can and cannot establish}\label{what-the-limiting-stationarity-can-and-cannot-establish}
+
+This auxiliary example for PC-91116 concerns abstract processes satisfying (10) and (11) in \texttt{solution.md} with the \textbf{same} functions \(h',q\). No realization by a subsequence of the capillary grid is claimed. Its purpose is to distinguish the open part of the physical question from the properties already proved for every subsequential limit.
+
+\subsection{A stationary example with simultaneous crossings}\label{a-stationary-example-with-simultaneous-crossings}
+
+Write \(s=h'(x)\), \(I=h'(J)\) and \(g(s)=1/|h''(x(s))|\). Then \(dx\,dz\) transforms to \(g(s)\,ds\,dz\) in direction-intercept coordinates. Choose \(c\ge\max_I g\) and a Haar-distributed planar lattice \(\Lambda\) of covolume \(1/c\), translated independently and uniformly in its fundamental cell. Keep points with \(s\in I\) and independently retain each with probability \(g(s)/c\). Return to the coordinates \((x,z)\).
+
+The resulting process is invariant under \(z\mapsto z+r-st\), since this is an area-preserving affine map and the retention probabilities depend only on \(s\). Its first intensity is \(dx\,dz\) and its ordered pair intensity is the product. Indeed uniform translation unfolds the first point with density \(c\). The remaining differences are the nonzero vectors of the linear lattice, whose mean counting measure is \(c\) times area by Siegel's mean value theorem. Independent retention gives the two claims.
+
+For clarity, the planar mean value formula follows by writing a covolume-one oriented lattice basis as \((v,tv+Jv/|v|^2)\) where \(J\) is the counterclockwise quarter-turn. The invariant measure is \(dv\,dt\), since left multiplication by a determinant-one matrix preserves \(dv\) and shifts \(t\) by a function of \(v\). A reduced-basis domain has volume \(\pi^2/6\). Indeed put \(v=r(\cos\theta,\sin\theta)\), \(y=r^{-2}\), and take \(0\le\theta<\pi\), \(|t|\le1/2\), \(t^2+y^2\ge1\). The first vector is shortest, unique up to sign off a null set. Conversely choosing a shortest primitive vector with that sign and reducing the other vector modulo the first gives these inequalities. Integrating \(d\theta\,dt\,dy/(2y^2)\) gives the stated volume. Unfolding over all possible first primitive vectors simply gives \(v\) arbitrary nonzero and \(0\le t<1\). Thus the primitive mean density is \(6/\pi^2\), and summing over positive multiples gives one. Rescaling gives \(c/\zeta(2)\) and \(c\) respectively.
+
+The process has collinear triples in \((s,z)\) with positive probability, hence concurrent triples of lines in the twist plane. We verify more precisely that for some \(w_0>0\) its count \(X(w)\) in \(|z|\le w q(x)/2\) satisfies
+
+\[
+ \Pr(X(w)\ge k)\ \asymp\ w^2/k^3
+ \qquad(0<w\le w_0,\ k\ge2).
+\]
+
+For the upper bound, if \(w_0\) is small enough then the containing rectangle \(I\times[-Cw,Cw]\) cannot contain three noncollinear points of a lattice translate of covolume \(1/c\), by triangle area. Thus \(k\) points require a primitive vector with components \(O(1/k)\) and \(O(w/k)\). The probability of such a vector is \(O(w/k^2)\) by its mean count. Conditional on the linear lattice, the expected unthinned count in that rectangle under translation is \(O(w)\), giving a further factor \(O(w/k)\) by Markov's inequality.
+
+For the reverse inequality let \(p_0=\min_I g/c>0\), \(n=\lceil2k/p_0\rceil\), and fix \(s_0\) in the interior of \(I\). Choose a sufficiently small constant \(a>0\) depending only on the patch. Ask for a primitive vector \(v\) with
+
+\[
+ a/n\le v_s\le 2a/n,\qquad |v_z|\le aw/n.
+\]
+
+There is at most one such primitive vector, since determinants of two vectors in this rectangle have absolute value less than \(1/c\) for small \(w_0\), and opposite signs cannot both occur. Its probability is therefore the primitive mean count, comparable to \(w/n^2\). Given that vector, ask the translate to place a point in \([s_0,s_0+a/(2n)]\times[-aw,aw]\). Again at most one is possible. The determinant of a difference with \(v\) would have absolute value less than \(1/c\), forcing the difference to be an integer multiple of the primitive vector, incompatible with the horizontal width. The translation probability is therefore comparable to \(w/n\). Starting with that point, the first \(n\) consecutive points in direction \(v\) all fit in the required window when \(2a<\operatorname{dist}(s_0,\partial I)\) and \(2a<\min_J q/2\). After thinning their expected number is at least \(2k\), and the probability of keeping at least \(k\) is at least \(k/n\), by bounding the count by \(n\) on success and \(k\) otherwise. This proves the lower bound.
+
+Thus the power three in (1) cannot be improved using only the stated stationarity and pair intensities. This observation says nothing about sharpness for the actual capillary sequence.
+
+\subsection{Removing exact concurrence still leaves a void discrepancy}\label{removing-exact-concurrence-still-leaves-a-void-discrepancy}
+
+By (12) in \texttt{solution.md} the preceding process has quadratic coefficient strictly below \(\lambda^2/2\). Its void probability is therefore strictly below \(e^{-\lambda w_*}\) at some fixed \(w_*>0\). Now add to each retained intercept \(z\) an independent continuous jitter supported in \([-\delta,\delta]\). This operation commutes with the shear and the vertical translation. Both intensities stay unchanged by convolution in the respective intercept coordinates. Given the original countable configuration, each prescribed triple has zero probability of concurrence because its three intercept perturbations are independent with densities and the slopes are distinct. Thus almost surely no concurrence survives.
+
+The change in void at \(w_*\) is bounded by the expected count within distance \(\delta\) of either vertical band edge, at most \(4\delta |J|\) by the first intensity. Take \(\delta\) small enough to preserve the strict discrepancy. The modified process now has the full Poisson quadratic coefficient by (12), with a different void value at \(w_*\). In particular a proof of the exponential law must exploit further information about the capillary sequence, even if all exact concurrences in its limiting arrangements can be ruled out.
+\end{document}

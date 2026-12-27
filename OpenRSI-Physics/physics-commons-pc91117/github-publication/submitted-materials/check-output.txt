@@ -1,0 +1,4 @@
+h minimum in millionths 340000 j2 0 leaves 855 max depth 7 final b in millionths 871651
+h minimum in millionths 125000 j2 1 leaves 1086 max depth 9 final b in millionths 900689
+h minimum in millionths 0 j2 8 leaves 342 max depth 7 final b in millionths 678641
+PASS

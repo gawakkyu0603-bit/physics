@@ -1,0 +1,17 @@
+valid directed move checks 5040
+test w=0.004, r=0.001 gap error / r^2 = 24.885156
+  step=0 vacuum column residual 1.500e-02
+  step=1 vacuum column residual 4.211e-06
+  step=2 vacuum column residual 6.300e-14
+  step=3 vacuum column residual 2.470e-29
+  centered band change / r^2 = 35.340833
+test w=0.004, r=0.0005 gap error / r^2 = 24.854451
+  step=0 vacuum column residual 7.500e-03
+  step=1 vacuum column residual 8.307e-07
+  step=2 vacuum column residual 8.238e-16
+  centered band change / r^2 = 35.310361
+test w=0.004, r=0.00025 gap error / r^2 = 24.838676
+  step=0 vacuum column residual 3.750e-03
+  step=1 vacuum column residual 1.799e-07
+  step=2 vacuum column residual 1.162e-17
+  centered band change / r^2 = 35.29464

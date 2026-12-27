@@ -266,6 +266,10 @@
       "title": "PC-91097 · Single rejection bands for thermal radiation with a uniform slope threshold",
       "summary": "One finite rejection band is optimal for every temperature ratio and energy budget once the permitted slope is sufficiently large."
     },
+    "pc91098": {
+      "title": "PC-91098 · The sharp wave resistance exponent on a disk by subharmonic comparison",
+      "summary": "The exponential rate of the least wave resistance on a disk lies strictly between 3.24805 and 3.249981."
+    },
     "pc91099": {
       "title": "PC-91099 · Computing the sharp exchange of independent giant atoms",
       "summary": "Two finite optimization procedures bound the strongest exchange between giant atoms from opposite sides. The gap between them eventually falls below any chosen tolerance."
@@ -302,9 +306,65 @@
       "title": "PC-91111 · The diagonal-pair coefficient is an unrestricted lower bound",
       "summary": "In a square lattice game with rare contrarians, diagonal pairs give a lower bound on stationary payoff gain even when their surroundings keep changing."
     },
+    "pc91113": {
+      "title": "PC-91113 · The logarithmic correction to diffusion in a cosine potential",
+      "summary": "The next weak-friction correction to diffusion in a cosine potential has coefficient α²/64."
+    },
     "pc91114": {
       "title": "PC-91114 · Two obstructions to embedded strings of nearly uniform speed",
       "summary": "A cosmic string loop that avoids self-intersection cannot make its speed as uniform as the previous general lower bound allowed."
+    },
+    "pc91116": {
+      "title": "PC-91116 · Rare clusters and the second-order void law for capillary detuning",
+      "summary": "For a capillary wave at fixed scaled width, the probability of finding at least k nearly resonant pairs is bounded by a constant times 1/k³."
+    },
+    "pc91117": {
+      "title": "PC-91117 · A freely bending neck has a single onset of a cylindrical sleeve",
+      "summary": "A freely bending membrane neck forms a cylindrical sleeve only below a sharp stiffness threshold and above a single critical waist radius."
+    },
+    "pc91118": {
+      "title": "PC-91118 · A square-root lower count of soft modes without a lattice assumption",
+      "summary": "Every global energy minimizer of the square superconductor has at least a constant times √κ soft modes for sufficiently large κ."
+    },
+    "pc91119": {
+      "title": "PC-91119 · Triangular elimination of the alternating vacuum for the half-filled Coulomb chain",
+      "summary": "A single dipole predicts the excitation gap of the half-filled Coulomb system with an exponentially small error uniform in the number of orbitals."
+    },
+    "pc91120": {
+      "title": "PC-91120 · An exact two-hole separation for the specified STO-3G algorithms",
+      "summary": "For a family of neutral molecules, the specified determinant selection stops at an excited state even with the full budget."
+    },
+    "pc91121": {
+      "title": "PC-91121 · What one equilibrium sample fixes about local forces",
+      "summary": "One equilibrium configuration restricts the forces of every interpolating model on a growing set of local environments."
+    },
+    "pc91122": {
+      "title": "PC-91122 · Two transit curves determine the sharp radius error even with unknown contacts",
+      "summary": "Two transits of the same star give a sharp bound on the uncertainty in each planet radius, even when contact times are unknown."
+    },
+    "pc91123": {
+      "title": "PC-91123 · Strict decrease of the inclination instability density near evection",
+      "summary": "In the limiting model for a highly eccentric binary, faster relativistic precession strictly reduces the fraction of orbits that are unstable to a tilt."
+    },
+    "pc91124": {
+      "title": "PC-91124 · A weak real magnet with broadband conversion and order 1/L energy excess",
+      "summary": "A sufficiently long magnet can maintain conversion probability of at least one half across the entire prescribed band while keeping the peak field and energy excess small."
+    },
+    "pc91125": {
+      "title": "PC-91125 · Exponential rates and attainable pressure profiles at the logarithmic horizon",
+      "summary": "Measurements of a temperature ratio constrain the possible pressure profiles far beyond the observed interval. A restricted family admits an exact characterization."
+    },
+    "pc91126": {
+      "title": "PC-91126 · The cubic peak-speed delay as an effectively specified constant",
+      "summary": "With a fixed kinetic energy budget, the extra time needed for perfect mixing falls as the inverse cube of the peak speed limit."
+    },
+    "pc91127": {
+      "title": "PC-91127 · Sharp resolution of the primordial oscillation from noisy Wilson coefficients",
+      "summary": "With N Wilson coefficients at N-bit precision, the largest possible difference in the normalized primordial oscillation approaches about 0.084591466."
+    },
+    "pc91128": {
+      "title": "PC-91128 · A sharp level-set formula for the fourth-order critical-area penalty",
+      "summary": "Restricting a weakening fault patch to an ellipse increases its smallest critical area. A convergent formula determines the leading fourth-order coefficient."
     }
   }
 }

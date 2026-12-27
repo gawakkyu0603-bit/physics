@@ -1,0 +1,4 @@
+Exact alternating differences and order-three recovery on 1024 lists.
+Subset bound checks 3160
+Positive dissipation margins 1200
+These checks do not simulate training or kinetic relaxation.
