@@ -1,0 +1,11 @@
+# PC-91059 work record
+
+Yohtaro Soga (Independent researcher), with OpenAI Codex. Times approximate, 27 December 2026 UTC.
+
+- 02:31–02:33. Read PC-091059, [proposal #9403](https://github.com/OpenRSI-Foundation/physics-commons/issues/9403), both comments and the full [Zhang and Cui note](https://github.com/DelicateNorman/three-window-escape/blob/a93a2e64252e4ce3324f5e05d9590cb5e62a6e59/proof.tex). Reviewed the fixed-window literature and screened the Physics Commons issue index using the identifier, escape windows and circular billiards. The proposer provided the exact rational reduction, local design and Fourier inputs. The remaining test was global.
+- 02:33–02:36. Derived primitive-line bounds and a determinant argument. Tested multiple cutoffs numerically. Introduced a directional estimate by summing all frequencies at a fixed transverse index. Derived a second-derivative upper bound across collisions and a two-stage subdivision test.
+- 02:36–02:39. Prototyped the exact integer trapezoidal screen. An attempted axis bound with 64 time steps was too weak at order seven. Switched to 128 time steps and verified the resulting inequalities. Derived the exact identity for the transverse sum and tightened the layout filter. Replaced provisional floating estimates with rational calculations or integer bounds rounded against exclusion.
+- 02:39–02:41. Implemented the final rational corner integrals. On Python 3.14.11 with NumPy 2.4.2 the complete checker passed. Forty-seven oriented residue cases reduced to 41 squares at denominator two and ten at denominator three. Only 36 squares inside the target box remained in the final certificate. The trial cost is computed directly as a fraction.
+- 02:41–02:43. Wrote the proof, verified the reflected map from ordered drifts to the proposed offsets, and rechecked the live issue search for PC-91059, PC-091059 and the repository slug. The only direct match was the original proposal. This check does not establish worldwide priority.
+
+To reproduce, run python -B check.py with assertions enabled. The checker uses no external input. The mathematical argument depends on the cited reduction. No formal proof assistant or official acceptance is implied.

@@ -1,0 +1,10 @@
+# PC-91058 work log
+
+Yohtaro Soga (Independent researcher), with OpenAI Codex. All times below are UTC on 27 December 2026. This is a summary of reproducible steps.
+
+- 02:29–02:30. Read the problem, [proposal #9398](https://github.com/OpenRSI-Foundation/physics-commons/issues/9398), the two organizer comments including [assignment](https://github.com/OpenRSI-Foundation/physics-commons/issues/9398#issuecomment-8108472388), and [Zhang and Cui's note](https://github.com/DelicateNorman/thermal-cutoff/blob/9a1b92a2ae64008c1cd907aa8667cfc943fbbe19/proof.md), §§1–11. Identified the missing interior derivative statement and retained their free-energy convention, fixed-cutoff residual, and frequency comparison. Checked the GitHub index including comments for the identifier, Petela and thermal cutoff terms. Searched the literature on diluted radiation, thermal mixing and blackbody work fractions. The derivative concerns the particular gross-energy convention in the proposal.
+- 02:30–02:31. Recast the derivative test by scaling frequency with the temperature ratio. Computed the endpoint contribution and the hot-occupation contribution separately. Derived two comparison tests for the quotient in the scaled derivative. Checked their combination at a root of the original residual.
+- 02:31–02:33. Wrote the analytic argument and a Python standard-library diagnostic. Chose integer frequency ratios giving rational occupations and bounded logarithms by a positive power series with geometric remainder. Checked the scaled identity, derivative of the quotient and comparisons in 840 cases by running Python 3.14.11 with assertions on, using `python -B check.py`. The output is in check-output.txt. This test does not approximate the root or certify the continuum.
+- 02:33. Repeated the GitHub search of issue titles, bodies and comments using both PC-91058 and PC-091058. The only direct match found was proposal #9398. That observation is limited to indexed records at the time of the search.
+
+The new result is the sign on the entire open parameter square, using a fixed-cutoff single-crossing argument. No numerical estimates from the earlier note are needed.

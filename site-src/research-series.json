@@ -154,6 +154,10 @@
       "title": "PC-91023 · A positive spectral deformation for monotone impedance tapers",
       "summary": "A monotone impedance taper reaches the sharp asymptotic additive constant for integrated reflection at large contrast."
     },
+    "pc91030": {
+      "title": "PC-91030 · A negative constant in the large-d gap between static capacity growth and sound",
+      "summary": "In the large-dimension comparison with sound, the leading approximation to the absolute gap overshoots by a constant approaching 1.10054."
+    },
     "pc91033": {
       "title": "PC-91033 · The additive Brownian pursuit exponent as a Poisson boundary energy",
       "summary": "The extra survival exponent caused by fluctuations of a Brownian capture front converges to a constant determined by one Poisson process."
@@ -161,6 +165,18 @@
     "pc91036": {
       "title": "PC-91036 · Uniqueness of the optimal thin scattering screens by spectral interpolation",
       "summary": "For every finite positive width and every allowed number of scattering layers from two upwards, the optimum is unique."
+    },
+    "pc91058": {
+      "title": "PC-91058 · Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work",
+      "summary": "The cutoff for diluted blackbody work increases strictly as the environment warms, at every allowed transmission and temperature ratio."
+    },
+    "pc91059": {
+      "title": "PC-91059 · Global optimality of three shrinking escape windows in a circular billiard",
+      "summary": "For three shrinking escape windows in a circular billiard, the proposed region contains a global minimizer of the limiting escape cost."
+    },
+    "pc91073": {
+      "title": "PC-91073 · Uniform exchange uniquely maximizes the finite Ising susceptibility",
+      "summary": "Spreading the exchange budget equally across all pairs uniquely maximizes the zero-field susceptibility of the finite Ising model at mean weighted degree two."
     }
   }
 }

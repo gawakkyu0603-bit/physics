@@ -1,0 +1,10 @@
+One-axis tests passed
+Nonaxis loss for s >= 128 below 0.027
+All 10 drift sectors passed
+Oriented candidates 47 largest s 14
+Rational trial 637278220327461477706079643114787512692158689397137500000/2454299985951147291966093614764815820084628906305526251377
+Dyadic survivors 2 (1, 0) 41
+Fine 2 (1, 0) depth 17 inside box 36
+Dyadic survivors 3 (1, 2) 10
+Fine 3 (1, 2) depth 5 inside box 0
+PASS. Every layout outside the proposed family is excluded up to relabeling and symmetry.
