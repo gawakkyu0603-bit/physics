@@ -1,0 +1,4 @@
+Deletion and tagged-point identities OK
+Slope correction OK
+Two projections and upper perturbation OK
+Approximate bounds only: 0.257075054 0.318328319
