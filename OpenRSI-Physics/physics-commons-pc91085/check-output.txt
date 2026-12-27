@@ -1,0 +1,13 @@
+q in 1 1 B <= 320635167/1000000 A error <= 2581/1000000 residual <= 52/1000000 total <= 827513/1000000
+q in 2 2 B <= 277178854/1000000 A error <= 1392/1000000 residual <= 20/1000000 total <= 385703/1000000
+q in 3 31/10 B <= 311124401/1000000 A error <= 1168/1000000 residual <= 143/1000000 total <= 363347/1000000
+All contraction inequalities hold.
+PASS 20 minors, 36 positive transitions, 6 wrap terms
+PASS polynomial propagation on all minors, D012(1) = 1/8640
+PASS contact coefficients for the zero feedback case
+PASS 26588 finite-circle envelope comparisons
+Only finite checks. See the rigidity section of solution.md for the continuum proof.
+PASS full open square, nodes 129 depth 14
+Cells [('A<0', 24), ('A>0', 17), ('B<0', 19), ('C<0', 28), ('M<0', 1), ('local', 8), ('split', 32)]
+PASS local contraction, image < 2/3, row sums < 1/100
+PASS all 10 interior time Bernstein coefficients, variation < 1/100 of center
