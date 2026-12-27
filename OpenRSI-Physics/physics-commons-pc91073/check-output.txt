@@ -1,0 +1,4 @@
+scalar certificate, 1000 epsilon = 0 terminal boxes = 884
+scalar certificate, 1000 epsilon = 14 terminal boxes = 52
+Gaussian comparison constants passed
+Zhang-Cui layer criteria independently recalculated: 2 through 110

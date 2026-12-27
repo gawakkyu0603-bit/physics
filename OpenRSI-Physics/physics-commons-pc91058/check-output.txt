@@ -1,0 +1,4 @@
+Exact checks passed: 840
+x = log k, k = 2..8, t = 3..17, beta(m)/x = 2..t-1
+Scaling, contact-free pointwise bounds and logarithmic derivative verified.
+The continuum and the root crossing are proved in solution.md.
