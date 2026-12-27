@@ -166,6 +166,10 @@
       "title": "PC-91036 · Uniqueness of the optimal thin scattering screens by spectral interpolation",
       "summary": "For every finite positive width and every allowed number of scattering layers from two upwards, the optimum is unique."
     },
+    "pc91038": {
+      "title": "PC-91038 · A threshold comparison for integrated noise in a binary Glauber ring",
+      "summary": "Even spacing of the stronger bonds uniquely minimizes the integrated magnetization correlation time up to rotation when those bonds occupy at most half the ring."
+    },
     "pc91058": {
       "title": "PC-91058 · Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work",
       "summary": "The cutoff for diluted blackbody work increases strictly as the environment warms, at every allowed transmission and temperature ratio."
@@ -173,6 +177,10 @@
     "pc91059": {
       "title": "PC-91059 · Global optimality of three shrinking escape windows in a circular billiard",
       "summary": "For three shrinking escape windows in a circular billiard, the proposed region contains a global minimizer of the limiting escape cost."
+    },
+    "pc91060": {
+      "title": "PC-91060 · A contrast-dependent obstruction to sharp neutral coatings",
+      "summary": "A coating that cancels the first N multipoles must pay a strictly positive excess over the earlier integrated-cost bound for each N of at least two."
     },
     "pc91070": {
       "title": "PC-91070 · A single preservation threshold for band-limited static dephasing",
