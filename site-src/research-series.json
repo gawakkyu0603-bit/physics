@@ -265,6 +265,22 @@
     "pc91097": {
       "title": "PC-91097 · Single rejection bands for thermal radiation with a uniform slope threshold",
       "summary": "One finite rejection band is optimal for every temperature ratio and energy budget once the permitted slope is sufficiently large."
+    },
+    "pc91099": {
+      "title": "PC-91099 · Computing the sharp exchange of independent giant atoms",
+      "summary": "Two finite optimization procedures bound the strongest exchange between giant atoms from opposite sides. The gap between them eventually falls below any chosen tolerance."
+    },
+    "pc91100": {
+      "title": "PC-91100 · Sparse expansion of a quadratic-residue Fermi sea",
+      "summary": "The scaled minimum in the proposed density-correlation bound has lower limit zero. A construction at prime grid sizes makes the gap decay faster than the proposed scale."
+    },
+    "pc91105": {
+      "title": "PC-91105 · Alternating or paired baths maximize heat input on the harmonic ring",
+      "summary": "Only two temperature patterns need to be compared to maximize heat input into a harmonic ring, even when the fraction of hot sites can vary."
+    },
+    "pc91114": {
+      "title": "PC-91114 · Two obstructions to embedded strings of nearly uniform speed",
+      "summary": "A cosmic string loop that avoids self-intersection cannot make its speed as uniform as the previous general lower bound allowed."
     }
   }
 }
