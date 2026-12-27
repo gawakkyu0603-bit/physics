@@ -1,0 +1,6 @@
+Diagnostic lambda, kappa, C: 0.2940677930 8.6405446040 1.2050772908
+10 200
+15 1122
+20 2456
+Deletion rounds and core size: 37 4
+Core verified.

@@ -1,0 +1,3 @@
+PASS 100 rational radii, including the jump and surface, (5) and (12)
+PASS 300 tangent-gap values, including the only zero
+PASS delta=1/100 leaves at least Gamma/2 for mixed terms
