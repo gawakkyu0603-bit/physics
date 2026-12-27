@@ -1,0 +1,42 @@
+18 lower bounds x 10^6 147692 3819 20783
+19 lower bounds x 10^6 165371 4081 22359
+20 lower bounds x 10^6 184010 4126 22700
+21 lower bounds x 10^6 203591 3981 21987
+PASS (complement requires verify.cpp)
+
+C++ output
+region  0  tests   17622  max depth 27  closed
+region  1  tests    7762  max depth 23  closed
+region  2  tests    6712  max depth 22  closed
+region  3  tests    7312  max depth 23  closed
+region  4  tests    9746  max depth 23  closed
+region  5  tests   14084  max depth 22  closed
+region  6  tests   27524  max depth 22  closed
+region  7  tests   88224  max depth 25  closed
+region  8  tests  170004  max depth 25  closed
+region  9  tests   66182  max depth 20  closed
+region 10  tests   38862  max depth 18  closed
+region 11  tests   35290  max depth 18  closed
+region 12  tests   34832  max depth 18  closed
+region 13  tests   34656  max depth 18  closed
+region 14  tests   33016  max depth 18  closed
+region 15  tests   29904  max depth 18  closed
+region 16  tests    3640  max depth 25  closed
+region 17  tests    1574  max depth 19  closed
+region 18  tests    1156  max depth 17  closed
+region 19  tests    1062  max depth 17  closed
+region 20  tests    1116  max depth 15  closed
+region 21  tests    1570  max depth 15  closed
+region 22  tests    2894  max depth 15  closed
+region 23  tests    8850  max depth 17  closed
+region 24  tests   69748  max depth 21  closed
+region 25  tests  176695  max depth 31  closed
+region 26  tests   11453  max depth 26  closed
+region 27  tests    4156  max depth 15  closed
+region 28  tests    2530  max depth 14  closed
+region 29  tests    2204  max depth 14  closed
+region 30  tests    2304  max depth 14  closed
+region 31  tests    2654  max depth 15  closed
+tests 915338
+leaves by rule 248 235833 25810 96435 33265 42794 26096
+PASS (weak cylinder requires check.py)

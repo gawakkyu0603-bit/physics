@@ -1,0 +1,11 @@
+Pair subsets checked in exact expectation tests: 3247
+Small direct comparisons passed for all prefix sizes at p=7,11,19,23,31
+    p     k     energy    p^(10/3) gap     p^(13/4) gap    direct
+   79    18      22140     0.113001802      0.078514483    yes
+  127    25      50990     0.109132574      0.072884876    yes
+  251    39     154442     0.106978922      0.067503363    -
+  503    63     523618     0.106854064      0.063629774    -
+ 1019   101    1704998     0.106737655      0.059928923    -
+ 2039   160    5344416     0.103381313      0.054784446    -
+ 4091   255   17112474     0.103626990      0.051818769    -
+All checks passed.

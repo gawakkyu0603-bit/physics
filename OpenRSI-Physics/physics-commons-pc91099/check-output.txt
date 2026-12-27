@@ -1,0 +1,5 @@
+Universal upper bound < 354679110 / 10^9
+N = 7 trial in 253774560 275457294 in units 1/10^9
+N = 1000 trial in 264787279 264911008 in units 1/10^9
+N = 50000 trial in 264847987 264850440 in units 1/10^9
+PASS. These checks concern the explicit bounds, not a run to arbitrary accuracy.
