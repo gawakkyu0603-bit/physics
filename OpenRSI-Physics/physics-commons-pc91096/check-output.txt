@@ -1,0 +1,23 @@
+PASS radial cubic
+PASS turning angular momentum
+PASS simple root in L
+PASS circular energy derivative
+PASS derivative numerator monotonicity
+PASS critical factorization
+PASS endpoint energy at x=6/5
+PASS endpoint angular momentum at x=6/5
+PASS endpoint energy at x=5/4
+PASS endpoint angular momentum at x=5/4
+PASS norm from metric
+PASS norm from alpha
+PASS radial derivative of norm
+PASS unit velocity gradient after normalization
+PASS radial derivative numerator
+PASS turning value of Y
+PASS positive turning denominator squared
+PASS B_r vanishes at turning
+PASS H_E times b is one
+PASS mixed radial-angular derivative numerator
+PASS initial discriminant at criticality
+PASS initial discriminant slope positive
+Exact identities only. Branch signs and global inequalities are proved in the text.
