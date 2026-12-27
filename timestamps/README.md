@@ -8,6 +8,8 @@ The aiXiv links identify the papers and their public editions. Each [OpenTimesta
 
 [Earlier PDF receipts](previous/v2/README.md) for the second distributions cover the manuscripts superseded in this update.
 
+[OpenRSI-Physics submissions and receipts](openrsi-physics/README.md) are listed separately.
+
 ## Repository PDFs
 
 | Paper | aiXiv record | Editions on aiXiv | Repository PDF | Timestamp |
