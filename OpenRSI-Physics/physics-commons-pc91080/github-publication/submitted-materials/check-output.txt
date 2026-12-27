@@ -1,0 +1,11 @@
+PASS rational margins (3) < 1/5 and (12) < 97/100
+PASS 45 exact moment cancellations by weighted correction
+PASS 36 numerical comparisons of (2), max error 1.82e-17
+t=1/8, 18 oscillating pairs, max difference 0.000871
+t=1/32, 18 oscillating pairs, max difference 0.000208
+t=1/128, 18 oscillating pairs, max difference 5.14e-05
+t=1/512, 18 oscillating pairs, max difference 1.28e-05
+t=1/2048, 18 oscillating pairs, max difference 3.2e-06
+t=1/8192, 18 oscillating pairs, max difference 8.11e-07
+PASS moving-root numerical diagnostics
+No discretization or numerical value of K is needed by the proof.

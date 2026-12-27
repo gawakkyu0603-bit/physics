@@ -230,6 +230,10 @@
       "title": "PC-91078 · No loss of energy at a reservoir in optimal exclusion networks",
       "summary": "Zooming in on a reservoir preserves the energy of the limiting design. Neither the original distribution nor any limiting distribution has point masses."
     },
+    "pc91080": {
+      "title": "PC-91080 · A sharp asymptotic constant for inclination from one broadened line",
+      "summary": "The worst ambiguity in the squared sine of stellar inclination has a single positive, finite asymptotic coefficient as the line-profile error tends to zero."
+    },
     "pc91086": {
       "title": "PC-91086 · A recurrence test and a growth bound for excess work from qutrit batteries",
       "summary": "Excess work grows at least as fast as an iterated logarithm. Its size is comparable to the number of errors in a rounded Fibonacci recurrence."
