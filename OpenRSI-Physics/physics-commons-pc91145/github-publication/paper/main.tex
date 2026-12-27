@@ -1,0 +1,449 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Beyond the leading ice-line resolution law},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries CLIMATE PHYSICS\quad / \quad ICE MARGINS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Beyond the leading ice-line resolution law\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 12:06:37 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091145/}{PC-91145} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10667}{Issue \#10667} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/2716f7fdc7d4e63f2dbe8a89c8fd29e782f1935a/OpenRSI-Physics/physics-commons-pc91145}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+\section{1. Result and relation to earlier work}\label{result-and-relation-to-earlier-work}
+
+Consider \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10150}{PC-91145, issue 10150} with all modes through \(2N\). Here \(M(d)\) is the last index permitting two admissible equilibria at a common threshold. \href{https://github.com/DelicateNorman/ice-line-resolution/blob/03ec2a445d3d047b6beb6c45f1358c667563a808/proof.md}{Zhang and Cui}, abbreviated ZC, derived the leading law on compact latitude intervals and the global lower bound. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10638}{Abylkairov's earlier submission 10638}, abbreviated A, supplies the global polar estimates and states the full leading law. Its \href{https://github.com/sultan11th/physics-commons-research/blob/157dc01b187366a603adfce52c0e15c927683fc8/pc-91145/README.md}{README} leaves the next term open.
+
+We determine the correction at every inverse-logarithmic order and the sharp size of the remaining error. Write \(L=\log(1/d)\). Define \(y>1/2\) and \(\mathcal B\) by \[
+ e^{-2y}=\tfrac32d^2(y-\tfrac12),\qquad
+ \mathcal B=\frac1{3\pi d^3y^2}.                                      \tag{1}
+\] The root exists and is unique by monotonicity.
+
+\textbf{Theorem.} The set of all subsequential limits as \(d\downarrow0\) of \[
+ \boxed{\ \frac{1-M(d)/\mathcal B}{(dL)^{2/3}}\ }
+\] is the closed interval \([0,(3/\sqrt2)^{2/3}]\), and the displayed quantity stays bounded. In particular \[
+ \begin{aligned}
+ M(d)&=\mathcal B\big(1+O((dL)^{2/3})\big),\\
+ 3\pi d^3L^2 M(d)&=1+\frac{\log L+\log(3/2)}L
+                          +O\big((\log L)^2/L^2\big).
+ \end{aligned}                                                        \tag{2}
+\] Indeed \(y=L-\tfrac12\log((3/2)(y-1/2))\), so the second line follows from the first. Iteration starting at \(L\) decreases the error in \(y\) by a factor \(O(1/L)\) at each step. The implicit expression in (1) thus gives any prescribed inverse-logarithmic accuracy.
+
+A §10 already points out the relative order \(\log L/L\) of the curvature correction and the importance of integer phases. The small-\(d\) illustration in \href{https://github.com/sultan11th/physics-commons-research/blob/157dc01b187366a603adfce52c0e15c927683fc8/pc-91145/verify.py}{A's verification script} uses \(e^{-2z}=(3/2)d^2z\) with balance \(1/(3\pi d^3 z(z+1/2))\). That model would give an extra \(-1/(2L)\) on the second line of (2), since \(z-y=O(1/L)\). A makes no claim at this precision. Section 3 identifies the constant curvature cancellation needed to resolve that order.
+
+The mechanism behind the last scale is a quartic profile with a tilt. Close to the last possible index the two maxima merge on a much smaller scale than one oscillation. The excess curvature needed to resolve the two peaks depends on how nearly an integer index can place a particular phase at the continuum maximum. The proof needs a first-derivative error smaller than one phase step.
+
+\section{2. Global input and location of the critical points}\label{global-input-and-location-of-the-critical-points}
+
+Use angular latitude \(u\) with equal margins \(a=b=\sin u\), and denote the stationary edge temperatures by \(F_N(u)\) and \(F(u)\) for the truncated and continuum problems. Thus \(F_N\) is ZC's notation and corresponds to \(F_n\) with \(n=2N\) in \href{https://github.com/sultan11th/physics-commons-research/blob/157dc01b187366a603adfce52c0e15c927683fc8/pc-91145/proof.md}{A's proof}. Put \(H=d^{-3}L^{-2}\), and in all estimates take \(N\ge\kappa H\) with any fixed \(\kappa>0\). We will use \(\kappa<1/(3\pi)\).
+
+We record precisely the prior results needed for the reduction.
+
+\begin{itemize}
+\tightlist
+\item
+  By A, Propositions 10 and 11, every linearly stable interior equilibrium has equal margins with colatitude \(\alpha=\pi/2-u>\alpha_0=.9(d/12)^{1/3}\). By the stability test of ZC §6 it requires \(F_N'(u)<0\). The part \(\alpha_0\le\alpha\le\pi/8\) has \(F_N''(u)>0\) by A, Lemmas 4(b), 5 and 8, as used in the first part of Proposition 12. These steps use only \(\kappa>0\). The restriction on \(\kappa\) in the statement of Proposition 12 enters later, at the equatorial maximum.
+\item
+  For uniformity in arbitrarily large \(N\), in Case A of A's Proposition 11 one should bound both the exponential interaction and the first derivative tails by \(C\eta_0\) with \(\eta_0=(d^2(2\kappa H)^2\alpha_0)^{-1}\). The comparison \(e^{-1/(2d)}\le (d^2 n^2\alpha_0)^{-1}\) there can fail as \(n\) grows without bound. Replacing the latter majorant by \(\eta_0\) gives \(\Delta=O(\eta_0)\) for the colatitude difference, with the same \(\eta_0=O(d^{11/3}L^4)\) used in that proof. In particular \(\Delta^2d^{-7/3}=O(d^5L^8)\), so (9) and the contradiction there are unchanged.
+\item
+  On \(0<u\le3\pi/8\), ZC §§10--11,14,17 give a unique continuum maximum \(u_*=u_*(d)\sim dL\), with \(F'(u_*)=0\). All zeros of \(F_N'\) in this region have \(|u-u_*|\le C d^3L^4=o(d)\). The derivative is positive on the left of that window and negative on the right. These particular conclusions precede the curvature test in ZC §17. In the window \(F''\sim-3L/2\) and \(|F_N'-F'|\le C/(d^2N^2u)\), by ZC (14),(18). Hence at every such zero \[
+   |z|\le C,\qquad z=4N(u-u_*),                                        \tag{3}
+  \] since \(1/(d^2N u_* L)=O(H/N)\).
+\item
+  At any root of \(F_N(u)=h\) with \(|z|\) bounded and \(F_N'(u)<0\), the remaining stability and strict profile tests follow from ZC §§19--20. In detail the cross derivative is asymptotic to \(3dL/8\) before truncation, with error \(O(d^{-2}N^{-2}/u)=o(dL)\). Its positivity gives strict stability in the other symmetry sector. At fixed margins the continuum profile is nonincreasing in the northern hemisphere with angular slope asymptotic to \(-1/(4d)\) at the edge. On a fixed small multiple of \(d\) about the edge the slope is below \(-1/(8d)\). The truncated derivative error there is \(O(d^{-2}/N)=o(1/d)\) and the uniform value error on the full sphere is \(O(d^{-2}N^{-3/2})=o(1)\). Therefore the signs persist. This uses only strict negativity of the edge slope, with no lower bound on its magnitude.
+\end{itemize}
+
+Consequently if two admissible states occur at one threshold, there must be a zero of \(F_N'\) satisfying (3) and \(F_N''\ge0\). Indeed the two states have distinct latitudes and negative slopes, so a minimum occurs strictly between them. Past \(3\pi/8\) the derivative is increasing and cannot have a zero followed by a negative slope at the second state. Conversely two negative-slope crossings at a single height with bounded \(z\) suffice.
+
+\section{3. Center and curvature to the needed accuracy}\label{center-and-curvature-to-the-needed-accuracy}
+
+In angular variables put \[
+ s(u)=1-\tfrac12\sin^2u,\qquad U=\tfrac56+\frac{s-5/6}{1+6d^2}.
+\] Write \(R\) and \(B\) for ZC's regular homogeneous solutions evaluated at \(\sin u\), with \(B(u)=R(-u)\). Primes in this section are angular derivatives. From the Wronskian and ZC (10)--(12), \[
+ \begin{aligned}
+ F(u)&=A(u)-e^{-2u/d}C_0(u),\qquad C_0=s/4+O_{C^3}(d),\\
+ A&=U-\frac12\frac{U'-(R'/R)U}{B'/B-R'/R}.
+ \end{aligned}
+\] By ZC (11) the logarithmic derivatives of \(R,B\) are respectively \(-1/d+\tfrac12\tan u+O_{C^2}(d)\) and \(1/d+\tfrac12\tan u+O_{C^2}(d)\). In particular \[
+ A=\tfrac34 s-\tfrac d4(s'-\tfrac12s\tan u)+O_{C^2}(d^2).
+\] For \(u\sim dL\) this yields \[
+ A'=-\tfrac34 u+\tfrac38 d+O(d^2),\quad
+ A''=-\tfrac34+O(d),\quad
+ C_0=\tfrac14+O(d),\quad C_0'=O(dL),\quad C_0''=O(1).
+\]
+
+Put \(\epsilon=u_*\), \(x=\epsilon/d\) and \(\mathcal K=-F''(\epsilon)\). Evaluating at \(\epsilon\) gives \[
+ e^{-2x}=\frac{-A'}{2C_0/d-C_0'}=\tfrac32d^2(x-\tfrac12)(1+O(d)).
+\] Hence \(x=y+O(d)\) by taking logs in (1), since the derivative of \(2x+\log(x-1/2)\) is at least two. Also \[
+ \mathcal K=-A''+(-A')\frac{4C_0/d^2-4C_0'/d+C_0''}{2C_0/d-C_0'}
+           =\tfrac32 x+O(d).                                         \tag{4}
+\] Indeed the quotient is \(2/d+O(dL)\), and the constant \(3/4\) cancels the contribution from \(3d/8\) in \(A'\). It follows that \[
+ \frac{s(\epsilon)}{\pi d^2\mathcal K\sin(2\epsilon)}
+    =\mathcal B(1+O(d/L+\epsilon^2))
+    =\mathcal B(1+o(\epsilon)).                                      \tag{5}
+\] In the range of bounded \(z\) in (3), \(F'''=O(L/d)\) by the same continuum formula and ZC's \(C^3\) amplitude bounds. Throughout the proof the phase will use the exact \(\epsilon\), even when (5) suffices for the amplitude.
+
+\section{4. Phase accuracy for the truncated derivative}\label{phase-accuracy-for-the-truncated-derivative}
+
+Use the variables \[
+ \theta=(4N+3)\epsilon\pmod{2\pi},\quad -\pi\le\theta\le\pi,\qquad
+ q=\frac{\mathcal B}{N},\qquad
+ D_N(z)=\frac{4N}{\mathcal K}F_N'\!\left(\epsilon+\frac z{4N}\right).
+\] Uniformly for bounded \(z\) and \(N\ge\kappa H\) we claim \[
+ \begin{aligned}
+ D_N(z)&=-z+q\sin(\theta+z)+o(\epsilon),\\
+ D_N'(z)&=-1+q\cos(\theta+z)+O(\epsilon).
+ \end{aligned}                                                       \tag{6}
+\] Here \(q=O(1)\). The continuum errors in the two lines are \(O(1/(Nd))=o(\epsilon)\) by (4) and the bound on \(F'''\). The second line follows directly from ZC (20) with \(r=2\) and (5). Replacing the phase \((4N+3)u\) by \(\theta+z\) costs \(O(1/N)\) modulo \(2\pi\), and freezing the amplitude at \(\epsilon\) costs a relative \(O(1/(N\epsilon))=o(\epsilon)\).
+
+For the first line the \(O(u)\) error in ZC (20) needs refinement. Use \(j=2k\), \(m=2k+1/2\), \(\lambda=m^2-1/4\), \(P=P_{2k}(\sin u)\) and \(Q=\int_0^{\sin u} S(t)P_{2k}(t)\,dt\). Primes below are angular. For \(k>N\) we have by ZC (15) \[
+ Q=\frac{\cos u}{\lambda-6}\big[-(s-5/\lambda)P'+s'P\big],
+ \qquad Q'=s\cos u\,P .
+\] Let \(v=\sqrt{\cos u}\,P\) and \(b=(-1)^k\sqrt{2/(\pi m)}\). Then \[
+ v''+(m^2+\tfrac14\sec^2 u)v=0,\qquad
+ v(0)=b(1+O(m^{-2})),\qquad v'(0)=0 .
+\] The initial error uses the \(-1/(8k)\) correction in \(\binom{2k}k4^{-k}\) relative to \(1/\sqrt{\pi k}\), already contained in \(b\). On the short interval from zero to \(u\sim dL\), variation of constants as in ZC §13 gives \[
+ (v,v'/m)=b\big[(\cos(mu),-\sin(mu))+O(u/m+m^{-2})\big].
+\] Indeed the integral correction to either component is bounded by \(C(u/m)\sup|v|\). Using \(s'=O(u)\) and \(\tan u=O(u)\) now gives \[
+ (PQ)'=\frac{2s}{\pi m}\cos(2mu)+O(u/m^2+m^{-3}).
+\] The two leading parts here are \(s\cos u\) times \(P^2-(P'/m)^2\).
+
+Multiply by \(m/(1+d^2\lambda)\) and sum as in ZC (16). Replacing that weight by \(1/(d^2m)\) costs \(O(d^{-4}m^{-3})\) per weight. Absolute summation of all product errors gives \[
+ F'-F_N'=\frac{s}{2\pi d^2}
+       \sum_{k>N}\frac{\cos((4k+1)u)}{(k+1/4)^2}
+        +O(d^{-2}u N^{-2}+d^{-4}N^{-3}).
+\] The series on the right equals \[
+ -\frac{\sin((4N+3)u)}{2N^2\sin(2u)}+O(N^{-3}u^{-2}).
+\] To see this, isolate the geometric first term \(N^{-2}e^{i(4N+5)u}/(1-e^{4iu})\) and take its real part. The remaining first differences are monotone in modulus with first magnitude \(O(N^{-3})\), so one more geometric sum bound proves the estimate, including the replacement of \((N+5/4)^{-2}\) by \(N^{-2}\). Relative to the prefactor \(s/(4\pi d^2N^2\sin(2u))\), the aggregate error is \[
+ O\left(u^2+\frac{u}{d^2 N}+\frac1{Nu}\right)=o(\epsilon).
+\] Together with (5) this proves the first line of (6).
+
+\section{5. A local criterion at the merging peaks}\label{a-local-criterion-at-the-merging-peaks}
+
+Say that \(N\) succeeds if some threshold gives two admissible states. At a successful index in our range, §2 provides a bounded \(z\) with \(D_N(z)=0\), \(D_N'(z)\ge0\). Hence by (6) \[
+ q\ge1-O(\epsilon).                                                  \tag{7}
+\] Introduce \[
+ A_N=\frac{q-1}{\epsilon^{2/3}},\qquad T_N=\frac{\theta}{\epsilon}.
+\] Along successful sequences with \(A_N\) bounded, the two quantities \(T_N\) and \(w=z/\epsilon^{1/3}\) must also be bounded. In fact \(1-\cos(\theta+z)=O(\epsilon^{2/3})\) by (6). Thus \(z=O(\epsilon^{1/3})\) by the sine equation, and then \(\theta=O(\epsilon^{1/3})\) since we used a principal phase. Expanding the sine through its linear term in the same equation gives \(\theta=O(\epsilon)\).
+
+Whenever \(A_N\to a\) and \(T_N\to t\) are finite, define \[
+ V_N(w)=\frac{(4N)^2}{\mathcal K\epsilon^{4/3}}
+       \left[F_N\left(\epsilon+\frac{\epsilon^{1/3}w}{4N}\right)
+                           - F_N(\epsilon)\right].
+\] Then in \(C^2\) on compact \(w\) intervals, \[
+ V_N(w)\longrightarrow V(w)=tw+\tfrac a2w^2-\tfrac1{24}w^4.        \tag{8}
+\] Indeed the derivatives are \(D_N(\epsilon^{1/3}w)/\epsilon\) and \(D_N'(\epsilon^{1/3}w)/\epsilon^{2/3}\), so (6) and Taylor expansion suffice. The constants of integration vanish.
+
+For a successful sequence a subsequential limit of the bounded critical points satisfies \(V'=0\), \(V''\ge0\). This means \(a\ge0\) and \(t=-aw+w^3/6\) for \(|w|\le\sqrt{2a}\). Consequently \[
+ a\ge0,\qquad |t|\le c\,a^{3/2},\qquad c=\frac{2\sqrt2}3 .          \tag{9}
+\] Conversely, when \(a>0\) and the inequality is strict, the sequence succeeds eventually. Indeed \(V'\) then has three simple real zeros giving two maxima separated by a minimum. A level strictly between that minimum and the smaller maximum gives two simple descending crossings, since \(V\) tends to \(-\infty\) on the right. These persist at a common rescaled level by (8), and §2 checks the full admissibility conditions.
+
+\section{6. Uniform bound over all phases}\label{uniform-bound-over-all-phases}
+
+Put \(K=(2/c)^{2/3}=(3/\sqrt2)^{2/3}\). Fix \(a>K\) and aim at the real target \[
+ N^\circ=\mathcal B/(1+a\epsilon^{2/3}).
+\] Changing this by \(O(1/\epsilon)\) yields an integer \(N\) with \(|\theta|\le2\epsilon\). One can first move to a multiple of \(2\pi\) in phase, then round to the nearest integer. Since \(1/(\mathcal B\epsilon)=O(d^2 L)=o(\epsilon^{2/3})\), this has \(A_N\to a\). Every limit of \(T_N\) satisfies the strict condition in §5. By compactness the index succeeds for all sufficiently small \(d\).
+
+Together with (7) this proves \(0<M(d)<\infty\) for all sufficiently small \(d\) and \[
+ 0\le\liminf_{d\downarrow0}\ell(d)\le\limsup_{d\downarrow0}\ell(d)\le K,
+ \qquad \ell(d)=\frac{1-M(d)/\mathcal B}{\epsilon^{2/3}}.             \tag{10}
+\] Indeed the successful constructed indices exceed \(\kappa H\), and all successful indices above that cutoff satisfy (7). In particular \(M/\mathcal B\to1\) and \(A_M=\ell(d)+o(1)\).
+
+\section{7. Realizing every value in (10)}\label{realizing-every-value-in-10}
+
+The exact period in the real index variable is \[
+ r=\frac{\pi}{2\epsilon},\qquad
+ \mathcal B\sim C r^3\log r,\qquad C=\frac{8}{3\pi^4}.
+\] The equivalence follows from \(\epsilon\sim dL\), \(y\sim L\) and \(\log r\sim L\). The function \(r(d)\) tends continuously to infinity as \(d\downarrow0\). Continuity follows from the simple continuum critical point and smooth dependence on \(d>0\) locally, for instance by ZC's hypergeometric representation in §8.
+
+Fix \(s_0\in[0,K]\). Let \(D=c\,s_0^{3/2}\in[0,2]\), \(\beta=3/4-D/4\). For each sufficiently large integer \(p\) select \(d=d_p\) by the intermediate value theorem so that \[
+                   r=p+\frac{\beta}{C p^2\log p}.                    \tag{11}
+\] We may work on a fixed sufficiently small interval \(0<d\le d_0\), so \(d_p\to0\). For every sequence \(N/\mathcal B\to1\), let \(j\) be a nearest integer to \((N+3/4)/r\). Then \(j\sim C p^2\log p\) and \(j(r-p)\to\beta\). Consequently \[
+ T_N=4(N+3/4-jr)=4(N-jp)+D+o(1).
+\] Since \(N-jp\) is integral and \(0\le D\le2\), we have \(\liminf|T_N|\ge D\). Applying this at \(M\), the necessary bound (9) gives \(\liminf\ell(d_p)\ge s_0\).
+
+For the reverse bound take any \(a>s_0\) and the target of §6. Choose \(j\) nearest to \(N^\circ/p\) and set \(N=jp\). The error \(O(p)\) in the index still gives \(A_N\to a\). Here \(N+3/4-jr\to D/4\), so \(T_N\to D\) and the strict condition holds. Thus \(\limsup\ell(d_p)\le a\). Sending \(a\) down to \(s_0\) shows \(\ell(d_p)\to s_0\).
+
+This proves the full interval of limit values. Replacing \(\epsilon\) by \(dL\) in (10) and in the normalization of the cluster set makes no difference, because their ratio tends to one.
+\clearpage
+\section{The typical loss of spectral resolution}\label{the-typical-loss-of-spectral-resolution}
+
+A supplement to \emph{Beyond the leading ice-line resolution law}, on \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10150}{PC-91145}.
+
+\subsection{1. A limit distribution}\label{a-limit-distribution}
+
+Retain the notation of the main proof. In particular \(L=\log(1/d)\), \(e^{-2y}=(3/2)d^2(y-1/2)\) and \(\mathcal B=1/(3\pi d^3y^2)\). The main proof gives the sharp uniform scale of the integer effect. We now study its size at a typical diffusivity. The randomness below comes solely from sampling the parameter \(d\).
+
+\textbf{Theorem.} Take \(d\) uniformly in \([\delta,2\delta]\). As \(\delta\downarrow0\), \[
+ X_d=\frac{\mathcal B-M(d)}{\mathcal B^{3/5}}
+     \ \Longrightarrow\ X.
+\] The limit is positive and finite almost surely. Its continuous distribution function is \[
+ \Pr(X\le s)=\Pr\{\Lambda+\xi \text{ meets }\Omega_s\},
+ \qquad
+ \Omega_s=\{(x,t):0<x<s,\ |t|<b x^{3/2}\},\,
+ b=\frac{\sqrt2}{3\pi},\quad s>0.                                  \tag{T1}
+\] Here \(\Lambda\) is a random covolume-one planar lattice with invariant probability measure, and \(\xi\) is uniform modulo \(\Lambda\) conditionally on it. Section 4 gives elementary coordinates for both. The two tails satisfy \[
+ \begin{aligned}
+ \Pr(X\le s)&=\frac{4b}{5}s^{5/2}+O(s^5) &&(s\downarrow0),\\
+ \Pr(X>s)&\sim\frac{1}{4b\,\zeta(2)}s^{-5/2} &&(s\to\infty).
+ \end{aligned}                                                       \tag{T2}
+\]
+
+Thus the typical relative loss has scale \(\mathcal B^{-2/5}\) in the sense that its ratio to this scale lies in \([1/K,K]\) with limiting probability tending to one as \(K\to\infty\). This is much smaller than the sharp uniform scale \((dL)^{2/3}\) in the main proof. Measurability follows already from the original problem. At fixed \(N\) the stationary equations, distinctness, strict spectral test and profile tests are first-order conditions over the reals on polynomials, so the set of successful \(d\) is semialgebraic by quantifier elimination. Taking the supremum over a countable set preserves measurability.
+
+For context, planar lattice counting laws under a random shear have a substantial literature, for example \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n3-p12-p.pdf}{Marklof and Str\"{o}mbergsson, §6}. Here the center of the counting window, the shear and the scale all vary with the same physical parameter. We prove the required joint convergence directly by subdividing into Farey intervals. We also include the short derivation of the lattice integration formulas used below.
+
+\subsection{2. Sharper local estimates}\label{sharper-local-estimates}
+
+Write \(\epsilon=u_*\), \(r=\pi/(2\epsilon)\), and let \(\mathcal K\), \(D_N\), \(\theta\) and \(q\) have the meanings in §§3--4 of the main proof. As there, \(N\ge\kappa H\) for fixed \(0<\kappa<1/(3\pi)\), \(H=d^{-3}L^{-2}\). For bounded \(z\) we improve (6) to \[
+ \begin{aligned}
+ D_N(z)&=-z+q\sin(\theta+z)+O(d^2 L^3),\\
+ D_N'(z)&=-1+q\cos(\theta+z)+O(d^2 L^3).
+ \end{aligned}                                                       \tag{T3}
+\]
+
+\textbf{Amplitude.} Write \(R(u)\) for the homogeneous solution in angular variables and set \(\rho=R'/R\), \(\eta=\rho+1/d-\tfrac12\tan u\). On a fixed small compact neighborhood of zero \(\eta=O_{C^3}(d)\) by ZC (11), where ZC is \href{https://github.com/DelicateNorman/ice-line-resolution/blob/03ec2a445d3d047b6beb6c45f1358c667563a808/proof.md}{Zhang and Cui's note}. The equation for \(\sqrt{\cos u}\,R\) gives \[
+ \eta=\frac d2(\eta'+\eta^2+V),\qquad
+ V=\tfrac12+\tfrac14\tan^2u.
+\] Hence \(\eta=dV/2+O_{C^2}(d^2)\). With \(B(u)=R(-u)\) define \[
+ J=B'/B-\rho=2/d+O_{C^2}(d),\qquad
+ h=\tfrac12(B'/B+\rho)=\tfrac12\tan u+O_{C^2}(d^2)
+\] using evenness of \(V\). Therefore \[
+ A=\tfrac34U-\frac{U'-hU}{2J}
+   =\tfrac34U-\tfrac d4(U'-\tfrac12U\tan u)+O_{C^2}(d^3).
+\] Moreover the exact expression \(C_0=\allowbreak (U-A)e^{2u/d}\allowbreak R(u)/R(-u)\) has exponential ratio \[\exp(\int_{-u}^u\eta(t)\,dt)=\allowbreak 1+O(d|u|).\] At \(u=\epsilon\sim dL\) we get \[
+ A'=-3\epsilon/4+3d/8+O(\epsilon^3),\quad
+ A''=-3/4+O(\epsilon^2),\quad C_0=1/4+O(\epsilon^2).
+\] Here \(U-s\) is even and \(O_{C^2}(d^2)\), with \(s=1-\sin^2 u/2\). Using \(C_0'=O(\epsilon)\), \(C_0''=O(1)\) in the calculation of (4) now gives \[
+ \epsilon/d=y+O(\epsilon^2),\quad
+ \mathcal K=(3/2)\epsilon/d+O(L\epsilon^2),\quad
+ \frac{s(\epsilon)}{\pi d^2\mathcal K\sin(2\epsilon)}
+   =\mathcal B(1+O(\epsilon^2)).                                    \tag{T4}
+\]
+
+\textbf{Tail.} For the first line of (T3) the remaining errors in §4 of the main proof are \(O(1/(Nd)+u^2+u/(d^2N)+1/(Nu))=O(d^2L^3)\). For the second, use the same notation \(m,\lambda,P,Q\) there. The identities \[
+ P''=\tan u\,P'-\lambda P,\qquad
+ Q''=(s\cos u)'P+s\cos u\,P'
+\] and the estimates for \(v,v'/m\) give \[
+ (PQ)''=-\frac{4s}{\pi}\sin(2mu)+O(u/m+m^{-2}).
+\] Indeed the leading term is \(4s\cos u\,PP'\) and the lower order coefficients multiplying \(P^2\) or \((P')^2/m^2\) are \(O(u)\), with an additional \(O(m^{-2})\) error from the leading coefficient. Weighting as in §4 gives \[
+ F''-F_N''=-\frac{2s}{\pi d^2}
+  \sum_{k>N}\frac{\sin((4k+1)u)}{k+1/4}
+       +O(d^{-2}u N^{-1}+d^{-4}N^{-2}).
+\] The series equals \(\cos((4N+3)u)/(2N\sin(2u))+O(N^{-2}u^{-2})\) by the same two geometric sum bounds. This locally uniform formula and (T4) prove (T3). In particular \(d^2L^3=o(\mathcal B^{-3/5})\).
+
+\textbf{Dependence on \(d\).} We also need \[
+ \epsilon'(d)\sim L,\qquad \frac{dr}{dd}\sim-\frac rd,\qquad
+ \left|\frac{d\mathcal B}{dr}\right|=O(\mathcal B/r).               \tag{T5}
+\] These estimates use derivatives with respect to the parameter. To justify them, set \(\sigma=\partial_d\rho\). Differentiating the homogeneous equation gives \[
+ \sigma'=-2d^{-3}+(\tan u-2\rho)\sigma,\qquad
+ \sigma(u)=2d^{-3}\int_u^{\pi/2}
+             \frac{\cos t\,R(t)^2}{\cos u\,R(u)^2}\,dt .
+\] In this display the prime is angular. The boundary term vanishes by regularity of \(R\) at the pole, also immediate for each \(d\) by ZC §8's positive hypergeometric series. Uniformly for \(u\) near zero and \(0\le t-u\le c_0\) with \(c_0\) small and fixed, the integrand is \(e^{-2(t-u)/d}(1+O(d(t-u)))\) by the bound on \(\eta\). The rest is exponentially small by monotonicity of \(R\). Hence \(\sigma=d^{-2}+O(1)\) and \(\sigma'=O(1/d)\) by its differential equation.
+
+Consequently \(\partial_d h=O(1)\), \(\partial_d J=-2/d^2+O(1)\), and the angular derivatives of these parameter derivatives are \(O(1/d)\). The exact formula for \(A\) with \(J,h\) now gives \(\partial_d A,\partial_d A'=O(1)\). The ratio in \(C_0\) uses \(\partial_d\eta=\sigma-d^{-2}=O(1)\), so \(\partial_d C_0,\partial_d C_0'=O(1)\) as well. In \(F'=A'+e^{-2u/d}(2C_0/d-C_0')\) this gives, at \(u=\epsilon\), \[
+ \partial_d F'=O(1)+(-A')\big[2\epsilon/d^2+O(1/d)\big]\sim 3L^2/2 .
+\] Implicit differentiation at the critical point proves the first two parts of (T5). The last follows from (1) by implicit differentiation of \(y\).
+
+\subsection{3. Counting candidate indices}\label{counting-candidate-indices}
+
+Set \[
+ W=\mathcal B^{3/5},\qquad Q=W/r,\qquad J_0=\mathcal B/r .
+\] For integer \(N,j\) consider the points \[
+ (x,t)=\left(\frac{J_0-j}{Q},\ Q(N+3/4-jr)\right).                 \tag{T6}
+\] They form an affine unimodular lattice. Whenever \((x,t)\) stays bounded, \(N/\mathcal B\to1\) and \[
+ \frac{\mathcal B-N}{W}=x+O(1/W),\qquad
+ (q-1)\mathcal B^{2/5}=x+o(1),\qquad W\theta=2\pi t .              \tag{T7}
+\] Indeed the small phase representative is \(4\epsilon(N+3/4-jr)\). This change of variables explains the scale \(W\). A relative loss of order \(W/\mathcal B\) permits a phase of order \((W/\mathcal B)^{3/2}\) by the quartic profile. With \(W\) candidate indices, the product \(W(W/\mathcal B)^{3/2}\) is of order one at \(W=\mathcal B^{3/5}\).
+
+For any fixed \(s>0\) the following implications hold as \(d\downarrow0\).
+
+\begin{itemize}
+\tightlist
+\item
+  Points of (T6) in any fixed compact subset of \(\Omega_s\) eventually give successful indices with \((\mathcal B-N)/W<s\).
+\item
+  If \(X_d\le s\), there is a point of (T6) whose distance to \(\overline{\Omega_s}\) tends to zero.
+\end{itemize}
+
+To check this, repeat §5 of the main proof with \(\epsilon\) as a \textbf{scaling parameter} replaced by \(1/W\), retaining the exact \(\epsilon\) in the phase and in the center. Indeed (T3) has errors \(o(1/W)\). For a successful index with \((\mathcal B-N)/W\le s\), (T3) at the intermediate critical point implies \(q\ge1-o(1/W)\), so \((q-1)W^{2/3}\) is bounded. The same cosine and sine tests then force \(z=O(W^{-1/3})\) and \(\theta=O(1/W)\). Taking \(j\) for this principal phase gives bounded \((x,t)\). For any converging sequence of bounded points the local profile in (8) now has limiting coefficients \(a=\lim x\) and tilt \(2\pi\lim t\), by (T7). Thus success requires \(a\ge0\) and \(|2\pi\lim t|\le(2\sqrt2/3)a^{3/2}\), with strict inequality sufficient. Applying this at \(N=M\) proves the second assertion by subsequences. The first follows by compactness and the sufficiency test, which also checks the global temperature and stability conditions.
+
+\subsection{4. Joint limit of the lattice and the translation}\label{joint-limit-of-the-lattice-and-the-translation}
+
+We give explicit coordinates for the limiting probability. Take \[
+ 0<X,Y\le1,\qquad X+Y>1,\qquad 0<\rho_0<1
+\] with joint density \[
+ \frac{dX\,dY\,d\rho_0}{\zeta(2)XY}.                              \tag{T8}
+\] For this section \(X,Y\) are basis parameters. Form the two columns \[
+ v=(X,\rho_0/Y),\qquad w=(Y,-(1-\rho_0)/X) .
+\] Use the lattice they span and translate it by \(\gamma_1v+\gamma_2w\) for independent uniform \(\gamma_1,\gamma_2\) on \([0,1)\), independent of the basis. The columns have determinant \(-1\).
+
+We prove directly that (T6) converges to this law. By (T5) we may use \(r\) as the integration variable. Its range has length comparable to its lower endpoint, which tends to infinity. The density \(|dd/dr|/\delta\sim d/(r\delta)\) has relative variation \(o(1)\) on each unit interval uniformly throughout this range. We can discard the two incomplete intervals with total probability \(o(1)\). It suffices to prove convergence under uniform measure on any \([m,m+1]\) for integers \(m\to\infty\). Throughout this interval \[
+ \mathcal B\sim C m^3\log m,\quad Q\asymp m^{4/5}(\log m)^{3/5},
+ \qquad J_0'=O(J_0/m)
+\] by (T5) and §7 of the main proof, where now the prime means \(d/dr\).
+
+Set \(n=\lfloor Q(m)\rfloor\) so \(Q(r)/n\to1\) uniformly. Subdivide the unit interval by all reduced fractions of denominator at most \(n\), translated by \(m\). For neighboring fractions \(a/q_1<a'/q_2\) including the integer translation, write \[
+ r=a/q_1+\rho_0/(q_1q_2).
+\] The denominator pairs occur once each with \(q_1,q_2\le n\), \(q_1+q_2>n\), \(\gcd(q_1,q_2)=1\), and \(a'q_1-aq_2=1\). For completeness, starting with \(0/1,1/1\), a pair of determinant one has intermediate reduced fractions given by positive coprime integer combinations of the columns, since the inverse matrix is integral. The smallest intermediate denominator is \(q_1+q_2\), attained at the mediant. Inserting these successively proves the neighbor rule. Conversely for every allowed denominator pair the determinant equation has a unique solution with \(0\le a/q_1<1\) before translation, and it gives neighbors by the same denominator bound.
+
+A basis of (T6) before translation is precisely \(v,w\) above with \(X=q_1/Q(r)\), \(Y=q_2/Q(r)\). Indeed use \((j,N)=(-q_1,-a),(-q_2,-a')\) for the linear part. The offset \((J_0/Q,3Q/4)\) has coordinates \[
+ \gamma_1=(1-\rho_0)J_0/q_1+3q_2/4,\qquad
+ \gamma_2=\rho_0 J_0/q_2-3q_1/4\pmod1 .                            \tag{T9}
+\]
+
+First consider basis variables alone. The measure of each interval is \(1/(q_1q_2)\) and \(\rho_0\) is uniform therein. Pairs with \(\min(q_1,q_2)<\eta_0 n\) have total mass \(O(\eta_0)\) for \(0<\eta_0<1/2\), by summing over the smaller denominator and at most that many choices of the larger. On the remainder replace \(Q\) by \(n\) in the basis with error \(o(1)\). Weighted coprime Riemann sums yield (T8). Indeed the indicator for coprimality is \(\sum_{k\mid q_1,q_2}\mu(k)\) by M\"{o}bius inversion. Each fixed \(k\) gives the usual Riemann integral times \(1/k^2\), and the absolute contributions for \(k>K\) are bounded by a constant depending on \(\eta_0\) times \(\sum_{k>K}k^{-2}\). The coefficient is therefore \(1/\zeta(2)\). Letting \(\eta_0\) tend to zero also shows the total mass is one.
+
+To prove independence it suffices, by approximation on compact subsets, to integrate a continuous basis test against every nonconstant torus character with integer frequencies \((k_1,k_2)\). Keep \(\min(q_1,q_2)\ge\eta_0 n\). Replace \(J_0\) in (T9) by its value at the left endpoint of each interval. The absolute error in the two coordinates is \[
+ O_{\eta_0}(J_0/(mn^3))=o(1).
+\] Then the Fourier phase in cycles is linear in \(\rho_0\), with slope \[
+ \frac{J_0}{n}\left(-\frac{k_1}{q_1/n}+\frac{k_2}{q_2/n}\right).
+\] The factor \(J_0/n\) tends to infinity. Off any neighborhood of the line \(k_2X=k_1Y\) the integral tends uniformly to zero, by uniform continuity of the test and direct integration on short subintervals. The excluded line has zero mass in (T8), so its neighborhood can be taken arbitrarily small in limiting probability. This proves the asserted joint limit. It also rules out bias from the fixed fractional offset \(3/4\).
+
+For the limiting translated lattice the probability of meeting the boundary of \(\Omega_s\) is zero. Indeed a uniform translation has expected count in any bounded Borel set equal to its area, by tiling with a fundamental cell. Thus the convergence just proved and the two implications of §3 give the limit in (T1), by exhaustion from the inside by compact sets and from the outside by shrinking closed neighborhoods. For these approximations, meeting an open set is open in basis and shift coordinates, and meeting a bounded closed set is closed at any invertible basis. The same area argument implies continuity in \(s\). The tails below show that the limit is a proper distribution.
+
+\subsection{5. Lattice measure and the small tail}\label{lattice-measure-and-the-small-tail}
+
+We verify the invariant measure identification and the required instance of Siegel's mean value formula. On matrices with columns \(v=(X,Z)\), \(w=(Y,T)\) and determinant \(XT-YZ=-1\), the measure \[
+ d\nu=dX\,dY\,dZ/|X|
+\] on \(X\ne0\) is invariant under determinant-one left and right multiplication. Indeed disintegrate four-dimensional Lebesgue measure by the determinant, eliminating \(T\). The same calculation in other charts covers \(X=0\). In (T8) we have \(\rho_0=ZY\), hence the probability there is \(d\nu/\zeta(2)\) restricted to the displayed region.
+
+That region gives one basis for almost every lattice. To see this discard lattices with a horizontal or vertical vector, a countable union of null conditions. In the strip \(0<X\le1\) select the smallest positive slope and the largest negative slope of lattice points, choosing primitive representatives. Both signs occur. For example, given a basis with first horizontal coordinate positive, reduce integer multiples of the second vector modulo the first so the horizontal coordinate lies in \((0,1]\). This is possible for infinitely many multiples in each direction by irrationality of the ratio of horizontal coordinates, and the vertical coordinate then grows with opposite signs in the two directions. The slope extrema exist by discreteness on compact sets.
+
+These two vectors \(v,w\) must be a basis. Otherwise an extra lattice point \(av+bw\) in their fundamental parallelogram has \(0<a,b<1\) by primitivity. Either this point or \(v+w-(av+bw)\) has horizontal coordinate at most one, contradicting the empty sector between them. Also \(X+Y>1\) by the same test on \(v+w\). Conversely a basis satisfying those conditions has no intermediate slope in the strip, since such a vector would be a positive integer combination of \(v,w\). Thus the region is a fundamental domain up to null sets, proving the invariant probability claim.
+
+For any nonnegative Borel function \(f\) on the plane we obtain \[
+ \mathbb E\sum_{v\in\Lambda\ {\rm primitive}}f(v)
+    =\frac{1}{\zeta(2)}\int_{\mathbb R^2} f(v)\,dv .                 \tag{T10}
+\] Indeed, summing over the marked primitive column unfolds the domain for unmarked lattices to the domain for bases modulo \(w\mapsto w+k v\), \(k\in\mathbb Z\). Every primitive vector extends to such a basis by B\'{e}zout's identity, and those are exactly the possible changes of the second column. The domain has arbitrary \(v\) with \(X\ne0\) and \(0\le Y/X<1\). Integration in \(Y\) removes the factor \(1/|X|\) by right invariance. This proves (T10), counting both signs. Summing over positive integer multiples gives the same identity for all nonzero vectors with constant one.
+
+Let \(Z_s\) count translated lattice points in \(\Omega_s\), of area \(A_s=(4b/5)s^{5/2}\). Averaging over the translation and then the lattice gives \[
+ \mathbb E Z_s=A_s,\qquad
+ \mathbb E[Z_s(Z_s-1)]
+   =\mathbb E\sum_{v\in\Lambda\setminus\{0\}}
+               |\Omega_s\cap(\Omega_s-v)|=A_s^2 .
+\] Thus \(A_s-A_s^2/2\le\Pr(Z_s>0)\le A_s\). This proves the first line of (T2).
+
+\subsection{6. Empty regions and the large tail}\label{empty-regions-and-the-large-tail}
+
+By diagonal determinant-one scaling and invariance, the void probability for \(\Omega_s\) equals that for \(R\Omega_1\), with \(R=s^{5/4}\). Write \(\ell\) for the shortest nonzero vector length of the lattice. If \(R\Omega_1\) is empty of translated lattice points, then \(\ell\le C_0/R\) for some fixed large \(C_0\). Indeed choose a shortest vector, extend it to a basis and reduce the second along it until the parallel component has size at most \(\ell/2\). The perpendicular component has size \(1/\ell\). Since the second length is at least \(\ell\), this implies \(\ell^4\le4/3\). A centered fundamental parallelogram now shows that the covering radius is \(O(1/\ell)\). The region \(R\Omega_1\) contains a disk of fixed positive radius times \(R\), proving the bound.
+
+For large \(R\) the disk of radius \(C_0/R\) can contain at most one primitive pair \(\pm v\), since two independent lattice vectors have determinant of absolute value at least one. Suppose such a vector has direction \(e\) and length \(z/R\) with \(0<z\le C_0\). In the coordinates scaled down by \(R\), the translated lattice lies in rows parallel to \(e\) at perpendicular spacing \(1/z\). Each row has spacing \(z/R^2\) along itself. The transverse offset is uniform modulo \(1/z\) under a uniform translation. Let \(w(e)\) be the width of the projection of \(\Omega_1\) on \(e^\perp\). This projection is an open interval because \(\Omega_1\) is connected and open.
+
+Uniformly in the possible row shifts, the conditional void probability tends to \[
+                        (1-zw(e))_+ .
+\] In detail, if no row crosses the projection then the region is empty. If a row crosses its interior the row contains an open interval inside \(\Omega_1\) of some positive length. Once the spacing is smaller than this length the region is hit irrespective of the longitudinal shift. Averaging over the transverse offset proves the claim by dominated convergence for fixed \(z,e\).
+
+To integrate this limit, count both signs by (T10) and divide by two. The preceding lower and upper tests depend only on the short vector, since for the upper bound one can allow every configuration in which no row has an open interval longer than \(z/R^2\) inside the region. Thus the limit can be squeezed without any independence assumption on the other basis column. In polar coordinates, with \(C_0\) enlarged so \(C_0 w(e)>1\) for every direction, this gives \[
+ \lim_{R\to\infty}R^2\Pr\{(\Lambda+\xi)\cap R\Omega_1=\varnothing\}
+   =\frac1{2\zeta(2)}\int_0^{2\pi}\int_0^{C_0}
+               z(1-zw(e))_+\,dz\,d\theta
+   =\frac1{12\zeta(2)}\int_0^{2\pi}\frac{d\theta}{w(e)^2}.          \tag{T11}
+\] Here \(\theta\) can be taken as the angle of the normal to \(e\). The closed convex hull of \(\Omega_1\) is the triangle with vertices \((0,0),(1,b),(1,-b)\), since \(x^{3/2}\le x\) on \([0,1]\). Hence \[
+ w(e)=\max\{|\cos\theta|+b|\sin\theta|,2b|\sin\theta|\}.
+\] With \(t=\tan\theta\) in the first quadrant, the last integral in (T11) equals \[
+ 4\left(\int_0^{1/b}\frac{dt}{(1+bt)^2}
+      +\int_{1/b}^\infty\frac{dt}{4b^2t^2}\right)=\frac3b .
+\] Since \(R^2=s^{5/2}\), this proves the second line of (T2) and completes the distributional result.
+\clearpage
+\section{An exact small-loss law and the second term for large losses}\label{an-exact-small-loss-law-and-the-second-term-for-large-losses}
+
+This note refines both ends of the distribution in the typical-loss supplement for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10150}{PC-91145}. We use (T1), the primitive-vector formula (T10), and the short-vector reduction in §6 there. All probabilities in this note concern the \textbf{limiting random variable} \(X\). No rate of convergence in the physical parameter is claimed.
+
+Put \(b=\sqrt2/(3\pi)\), \(A=4b/5\), and \[
+ \Omega_s=\{(x,t):0<x<s,\quad |t|<b x^{3/2}\}.
+\] Then \[
+ \begin{aligned}
+ \Pr(X\le s)&=A s^{5/2}-C s^5 && (0<2b s^{5/2}\le1),\\
+ 0.004387794&<C<0.004387910,\\
+ \Pr(X>s)&=\frac{s^{-5/2}}{4b\zeta(2)}
+      +\frac{27(1-2^{-8/3})}{220b\,\zeta(2)(2b)^{2/3}}s^{-25/6}
+      +o(s^{-25/6}) && (s\to\infty).
+ \end{aligned}                                                       \tag{1}
+\] The small-loss coefficient \(C\) is given exactly below by an absolutely convergent integral series. The correction at the large end comes from the tip at the origin.
+
+\subsection{1. Consecutive pairs at small area}\label{consecutive-pairs-at-small-area}
+
+Let \(Z\) count hits of a random affine unimodular lattice in \(\Omega_s\). Their enclosing open triangle has area \(b s^{5/2}\). Three noncollinear hits would span a triangle of area at least \(1/2\), since the determinant of two lattice differences is integral. Thus in the indicated range all hits are collinear. The count of ordered consecutive pairs along that line is \(2(Z-1)_+\).
+
+Write their displacement as \(k v\) with \(v\) primitive and \(k\ge1\). Such a pair is consecutive exactly when every intermediate lattice point is outside. Averaging the first point over uniform translation and summing \(v\) by (T10), then changing displacement to the second point with Jacobian \(1/k^2\), gives \[
+ C=\frac1{2\zeta(2)}\sum_{k\ge1}\frac1{k^2}
+ \int_{\Omega_1^2}
+ \mathbf1\!\left\{(1-i/k)P+(i/k)Q\notin\Omega_1
+                  \text{ for all }1\le i<k\right\}\,dP\,dQ.            \tag{2}
+\] Indeed scaling both points by \(\operatorname{diag}(s,s^{3/2})\) multiplies this expression by \(s^5\) and preserves every intermediate-point test. Now \(\Pr(Z\ge1)=\mathbb EZ-\mathbb E(Z-1)_+\) proves the first equality in (1). For \(k=1\) the integral is \(A^2\). Nonconvexity allows strictly positive contributions for larger \(k\).
+
+\subsubsection{Evaluation by polygon areas}\label{evaluation-by-polygon-areas}
+
+Order the two horizontal coordinates as \(v y,y\) with \(0<v<1\), \(0<y<1\). Scale the vertical coordinates by \(b y^{3/2}\). They now lie in \((-a,a)\) and \((-1,1)\) where \(a=v^{3/2}\). Along the joining segment the allowed half-height is increasing and convex. If the vertical coordinate increases, only the upper boundary can be violated, and the parameters of violation form an interval by convexity. For decreasing vertical coordinate use reflection. Therefore for \(k\ge2\) it suffices to test the first and last intermediate points against the same boundary.
+
+For the upper boundary write the two vertical deficits from the endpoint maxima as \(u,w\). Put \(\lambda=1/k\) and \[
+ h_1=(1-\lambda)a+\lambda-((1-\lambda)v+\lambda)^{3/2},
+ \qquad
+ h_2=\lambda a+1-\lambda-(\lambda v+1-\lambda)^{3/2}.
+\] Let \(G_k(v)\) be the area of \[
+ 0<u<2a,\quad 0<w<2,\quad
+ (k-1)u+w\le k h_1,\quad u+(k-1)w\le k h_2 .
+\] The two choices of horizontal order, reflection in the horizontal axis and the Jacobian \(b^2 y^4\) give the integral in (2) as \((4b^2/5)\int_0^1G_k(v)\,dv\) for \(k\ge2\). In particular \[
+ C=\frac2{3\pi^4}\left(\frac{16}{25}
+        +\frac45\sum_{k=2}^\infty k^{-2}\int_0^1 G_k(v)\,dv\right).
+\] Both \(h_i\) decrease in \(v\) by differentiation. At zero \(h_1\le\lambda\) and \(h_2=(1-\lambda)(1-\sqrt{1-\lambda})\le\lambda/2\). Thus \(G_k(v)\le 1/(2(k-1)^2)\), so the series after \(k=K\) costs at most \(1/[6(K-1)^3]\) inside the sum.
+
+The accompanying tails.py checks the decimal bounds using rational arithmetic. In each of 1024 equal bins in \(v\), use the left value of \(2a\) and the right values of both heights for a lower area, reversing these choices for an upper area. The area integrates the positive part of the smaller of two affine functions, splitting at their crossing if necessary. The constraint \(w<2\) is redundant even with outward rounding. Powers \(x^{3/2}\) use integer square roots at scale \(2^{56}\), and \(\pi\) uses the Machin formula with consecutive alternating partial sums. Run \texttt{python\ -I\ tails.py} with ordinary Python and assertions enabled. The check uses \(K=32\) and includes the tail.
+
+\subsection{2. Loss through the tip at large area}\label{loss-through-the-tip-at-large-area}
+
+Use the notation of §6 of the typical-loss supplement. The void probability for \(\Omega_s\) equals that for \(R\Omega_1\), \(R=s^{5/4}\), by a determinant-one diagonal change. A void requires a unique pair of short primitive vectors \(\pm v\) of length \(z/R\) with \(0<z\le C_0\) for a fixed sufficiently large \(C_0\). In coordinates divided by \(R\), the lattice lies on rows of transverse spacing \(1/z\) and longitudinal spacing \[
+ h=z/R^2.
+\] Let \(n=(\cos\theta,\sin\theta)\) be a unit normal to the rows and let \(w=w(\theta)\) be the width of \(\Omega_1\) along \(n\). Here \(w=\max\{|\cos\theta|+b|\sin\theta|,2b|\sin\theta|\}\). The uniform affine translation yields a uniform transverse offset. Conditioned on that offset, the shift of any one row is uniform modulo its longitudinal spacing. This follows by taking \(v\) as the first basis vector and using independent uniform coefficients of the two basis columns.
+
+Let \(p_R\) be the conditional void probability at a fixed lattice. The event that no row crosses the projection gives the main term \((1-zw)_+\). Write \(E_R=p_R-(1-zw)_+\ge0\). We first give a uniform majorant. With \(\alpha=(6h/b)^{2/3}\), the connected open set \[
+ \alpha<x<1-\alpha,\qquad |t|<b x^{3/2}-3h
+\] has a disk of radius \(h\) about each of its points contained in \(\Omega_1\) for small \(h\). This uses the slope bound \(3b/2<1\) and \(\alpha>h\). Its projection width is at least \(w-O(h^{2/3})\), uniformly in the direction. Indeed, clipping \(x\) to \([\alpha,1-\alpha]\) and clipping the height to the smaller permitted range moves a point by at most \(O(\alpha+h)\). Every row crossing this smaller projection gives a hit. Consequently \[
+ 0\le E_R\le C z h^{2/3}.                                             \tag{3}
+\] For fixed \(z,\theta\) with \(zw>1\), the excess is eventually zero.
+
+Suppose \(zw<1\). There is at most one row meeting the projection, so the void excess is \(z\) times the integral, over the projected interval, of the conditional probability that that row misses. This expression depends only on the spacing and direction. For a slice consisting of one interval of length \(\ell\), the miss probability is \((1-\ell/h)_+\). A subinterval of length \(\ell\) gives the corresponding upper bound in all cases.
+
+For almost every direction the two projection extrema are distinct exposed vertices of the enclosing triangle. Near either vertex \((1,\pm b)\) there is a fixed open interior cone with this vertex. For fixed direction a slice a small distance \(\delta\) from such an extremum therefore contains an interval of length at least \(c_\theta\delta\) with \(c_\theta>0\). This follows by slicing a triangle in that cone with vertex at the extremum. The contribution to the integral is \(O_\theta(h)\). On any compact interior part of the projection, a finite cover by projections of interior disks of half their radii gives a uniform positive lower bound for an interval length.
+
+The tip at the origin is an exposed extremum exactly when \(|\cos\theta|>b|\sin\theta|\), apart from ties. Reverse the normal if necessary so \(a=\cos\theta>b|\sin\theta|\). A slice at small inward distance \(\delta>0\) has equation \(ax+t\sin\theta=\delta\). All of it satisfies \(x\le\delta/(a-b|\sin\theta|)\). In this range \(ax\pm b x^{3/2}\sin\theta\) are strictly increasing. Hence the slice is a single interval, with endpoint heights \[
+ t_\pm=\pm b(\delta/a)^{3/2}+O_\theta(\delta^2).
+\] The interval length is therefore \[
+ \ell(\delta)=2b\,a^{-5/2}\delta^{3/2}+O_\theta(\delta^2)
+\] because the height component of a unit vector along the row has magnitude \(a\). Substituting \(\delta=h^{2/3}u\) into the miss probability integral and using \(\ell(\delta)\gg_\theta\delta^{3/2}\) shows that \[
+ \lim_{R\to\infty}R^{4/3} E_R
+ =\mathbf1_{\{zw<1,\ |\cos\theta|>b|\sin\theta|\}}
+   \frac35 (2b)^{-2/3} |\cos\theta|^{5/3} z^{5/3} .                 \tag{4}
+\] Here \(\int_0^1(1-u^{3/2})du=3/5\). The formula holds away from a null set of directions and \(zw=1\).
+
+For clarity, (4) can be integrated using only (T10). On \(zw<1\) the one-row calculation is independent of the companion basis column. On \(zw>1\) the excess is at most \((1-z(w-Ch^{2/3}))_+\) by the smaller projection, in addition to (3). This upper bound becomes zero for each fixed \(zw>1\). Thus (3) supplies domination in both regions, with no assumption on how the companion column is distributed. Count both signs and divide by two, as in (T11). The main term is \(R^{-2}/(4b\zeta(2))\). The coefficient of \(R^{-10/3}\) is \[
+ \frac{3(2b)^{-2/3}}{10\zeta(2)}
+ \int_{|\cos\theta|>b|\sin\theta|} |\cos\theta|^{5/3}
+              \int_0^{1/w} z^{8/3}\,dz\,d\theta .
+\] The radial integral gives \((3/11)w^{-11/3}\). Substitution \(t=\tan\theta\) in the first quadrant yields \[
+ \int_{|\cos\theta|>b|\sin\theta|} |\cos\theta|^{5/3} w^{-11/3}\,d\theta
+ =4\int_0^{1/b}(1+bt)^{-11/3}\,dt
+ =\frac{3}{2b}(1-2^{-8/3}).
+\] This proves the second term in (1), since \(R^{-10/3}=s^{-25/6}\).
+\end{document}

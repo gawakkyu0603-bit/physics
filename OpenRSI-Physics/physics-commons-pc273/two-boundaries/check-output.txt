@@ -1,0 +1,48 @@
+[three] python -B shear.py
+Threshold slack in 10^-18 units 991052768
+Chart hypotheses and scalar threshold passed. Net cutoff 74963742492 / 1000000000000
+shear-b monomials 90687 squared residual bound in 10^-20 units 392000
+shear-a monomials 90687 squared residual bound in 10^-20 units 4226661
+Both regions passed at the closed radius 116621/1000000
+[three] python -B shear_upper.py
+Inner negative margin in 10^-14 units 589473447
+Outer negative margin in 10^-14 units 55941400
+[structure] python -B contact.py
+Contact radius in (a, a+10^-50) with a = 0.11513927204502936380840571338642697017543087766395
+[structure] python -B diagonal.py
+Diagonal radius in (b,b+10^-50) with b = 0.11652582077810156396818940007856514886319205613658
+[structure] python -B saddle.py
+Diagonal radius in (b,b+10^-50) with b = 0.11652582077810156396818940007856514886319205613658
+Four rank bounds, tangent residual and opposite curvatures passed.
+[structure] python -B inertia.py
+Contact radius in (a, a+10^-50) with a = 0.11513927204502936380840571338642697017543087766395
+Dimension 98 positive 35 negative 63
+Dimension 18 positive 0 negative 18
+[exclusion] python -B check.py
+Rank four excluded through 274039603/1000000000 using 47 leaves and 2585 restricted positive definite matrices.
+Negative determinant at 2740396031/10000000000 for this fixed certificate.
+[four] python -B elementary.py
+case 0 upper bound 0.342229264141114291185678805869
+case 1 upper bound 0.342201610970707662612856074849
+case 2 upper bound 0.350690877498236033793422152834
+winning partition lower bound 0.350690877498236033793422152833
+singleton supports and all 56,979 other partitions excluded through 0.352
+[four] python -B check.py
+case 0 KKT inverse and residual passed
+weights, constraint rank, and curvature passed
+distance in (0.342229264141114291185678805868, 0.342229264141114291185678805869)
+case 1 KKT inverse and residual passed
+weights, constraint rank, and curvature passed
+distance in (0.342201610970707662612856074848, 0.342201610970707662612856074849)
+case 2 KKT inverse and residual passed
+weights, constraint rank, and curvature passed
+distance in (0.350690877498236033793422152833, 0.350690877498236033793422152834)
+[four] python -B analytic.py
+case 0 fixed-code derivative has full row rank
+case 1 fixed-code derivative has full row rank
+case 2 fixed-code derivative has full row rank
+[defect] python -B check.py
+34400 dimension checks passed
+n = 11 both signs and 32 linear combinations passed
+n = 12 both signs and 32 linear combinations passed
+All eleven local checks passed.

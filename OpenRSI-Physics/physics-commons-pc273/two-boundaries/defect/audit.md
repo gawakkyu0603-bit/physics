@@ -1,0 +1,32 @@
+# Independent audit of simultaneous Gram defects
+
+27 December 2026 UTC. The reviewed files have the following SHA-256 digests.
+
+| File | Digest |
+|---|---|
+| proof.md | 4E23E666FD7D7A1008AB72BA966860E707B816CE5477D74F5673CED85449C282 |
+| input.md | B14E03BC1E4B573A1D1EBC6889B99330E36FE1B5EEA1CBE85EEA83A9315438F0 |
+| prior.md | 080718F58C7E803B25AEE42F60C2CE8510D9BDA5525B97F01E8BD35BA48200FD |
+| check.py | C8E4C8F2B96B2EC4BA4ED8C7343544F679D706C74E95B6D85E7656F536EF833E |
+
+**Assessment.** No mathematical correction was required in these versions. This result guarantees low simultaneous defect rank for both signs. The two frames may differ. Exact correction of the original pair in every instance in dimensions 11 and 12 remains open here. The new deduction is relatively short once the stronger scalar compression input is available.
+
+## Exact input
+
+I compared the argument in [input.md](input.md) against Lemmas A and B and Theorems B and C in [Abylkairov's version 1 note](https://github.com/sultan11th/rankk-scalar-compressions/blob/v1.0/notes/rankk_proof.md), linked in [issue 945](https://github.com/OpenRSI-Foundation/physics-commons/issues/945). The specialization $m=e^2$, $\delta=\min(k,e)$ uses Theorem C exactly when $\delta=k$. It is valid for arbitrary Hermitian lists and the larger-dimension reduction is by coordinate restriction. I did not repeat the original Lean build.
+
+For the independent derivation, the normalized frame expansion has quadratic coefficient $Z^*H_j Z-\{Z^*Z,G_j\}/2$ in the compressed matrix. Under zero first variation of every compression the loss yields (2), using $G_jT_j=T_jG_j$ and $\operatorname{tr} S=F$. The orthogonal-vector test forces full row rank. The stationary relations in $\ker M$ have dimension $p$ because $S$ vanishes on the common kernel of the traceless compressions. In the $c>0$ case the constraints on $y$ cost at most $pm+c+c(p^2-1)+cp(\delta-p)=pm+cp\delta$ complex dimensions. For $\delta=k$ the strict inequality follows from $p<k$. The orthogonality condition for the remaining real linear system has the factor two on Hermitian multipliers, and pairing a dual column with the right side uses exactly the conjugate of the scalar $x_i^*H_jy$ in (3). For $c=0$, the last traceless matrix can be set to zero by a real orthogonal rotation. There remain $k$ independent relations in the shorter matrix. Full rank of $M$ makes the map from the perpendicular complement injective, giving the claimed inverse. The Hermitian trace-orthonormal basis contracts any matrix to its trace times identity. Both branches yield the negative sum claimed.
+
+## Defect theorem
+
+* The auxiliary column maps have $\sum B_i^*B_i=I_r$ even when $r\ge k$. It would be invalid to assume a simultaneous kernel vector for all $B_iY_t$ in that range. The proof uses a separate vector for each diagonal, and a separate one for each linear combination in the positivity argument. This suffices. The case $r=0$ behaves as the exact prior theorem.
+* The bound (8) holds for both signs. In the enlarged frame, $0\preceq X_t^*A_i^*A_iX_t\preceq\|A_i\|^2I$. A kernel vector of $Z_{i,t}$ gives these same scalar bounds on $C_{ii}(t)$. Their difference controls $Z_{i,t}^*Z_{i,t}$. Thus (9) follows, and the limit preserves the original input metric. The linear subspace constraint is closed. In the line prescription the adjoint in $\mathcal U=\{a^*:a\in L\}$ accounts for the complex conjugation from $Z$ to $\zeta$.
+* In the positive case $Z^*Z\preceq W^*W$ handles every kernel of $W$. With $r\le de$ the unused dimension after accommodating $ek+d$ columns is at least $ke(e-2)+(e+1)(k-d)-\min(k,e)\ge1$. The adjoint completion is valid even for singular $C$. In the negative case, appending the $d$ rows adds the defect back with the right sign. In either case a zero list of errors gives an algebraic statement with zero amplitude, consistent with the stated scope.
+* An additional check on scope comes from trace-preserving lists. If $\sum A_i^*A_i=I$ then $\sum Z_i^*Z_i$ is scalar. Its rank is at most $r$, so $r<k$ forces $Z=0$. The corresponding exact dimension ranges already follow by taking fewer independent Hermitian matrices in the earlier compression bounds.
+* For (10), a nonzero component of $\omega$ bounds the absolute scalar compression by $\|H_j\|$ via a vector in the kernel of the added row. Thus $t\|Y_t\|^2\le2\|H_j\|/|\omega_j|$. This gives the specified ray with the correct sign. The uniform lower separation under absence of a genuine triple follows by compactness of frames. In the final ray argument, each of five half-spaces uses at most two orthogonality constraints. The eight coordinate half-spaces give compactness after the finite-intersection step. An added eigenvalue below or equal to the third largest preserves that eigenvalue, including ties. The hypotheses excluding $p=0,1$ in the final assertion suffice. They do not assert existence of a point outside the rank-two set.
+
+## Sources and tests
+
+The comparison included public Physics Commons issue searches for PC-273, PC-862 and scalar compression. The prior theorem is essential. [Li and Poon](https://arxiv.org/abs/0812.4772) treat joint numerical ranges and exact codes. [Li, Poon and Sze](https://arxiv.org/abs/0710.2898) treat stability of existing compressions under low rank perturbations. [Kukulski, Pawela and Puchała, Theorem 1(C)](https://arxiv.org/pdf/2206.05232) give a probabilistic correction criterion with a general output effect and a nonzero success condition. None of the checked statements furnished this particular rank, sign and subspace guarantee for arbitrary lists. This is a limited literature comparison.
+
+I reran [check.py](check.py) with assertions enabled. It passed 34,400 dimension tests and the two example sets, each covering 32 signed contractions. As an independent floating-point check of the isometric completion, I used 40 samples for each $(e,k,d,r)$ in $(2,3,1,1),(2,3,2,3),(2,3,2,4),(3,4,3,9)$, with NumPy seed 305. A random isometry into the space of $d$ by $e$ matrices generated the allowed rows and a random linear map generated $Z$. I formed $W$ by rotating the vertical stack of $C\otimes I_k$ and $Z$, with $C$ alternately an identity or a corank-one orthogonal projection. Taking $T=ZW^\dagger$ with the Moore–Penrose inverse and choosing the extra isometry in the left null space, the maximum Frobenius residual among $Q^*Q-I$, $Q^*W-Z$ and $W^*(I-QQ^*)W-C\otimes I_k$ was below $2\cdot10^{-13}$. This numerical check supplements the exact argument.

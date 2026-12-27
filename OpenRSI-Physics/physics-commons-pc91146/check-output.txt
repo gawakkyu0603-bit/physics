@@ -1,0 +1,19 @@
+Exact determinant, endpoint derivative and Laurent identities passed
+Lower bound 0.11824412200127239
+Right derivative in upper (10) -0.732778283811708
+gamma 0.1, dark duration 0, splice error -1.38e-10, attenuation error -6.97e-09
+gamma 0.03, dark duration 30, splice error -1.01e-10, attenuation error -1e-07
+gamma 0.01, dark duration 300, splice error -7.5e-10, attenuation error -9.2e-06
+
+Real diameter and annulus checked
+Mean bounds [1.0170000000000000000000000000 +/- 2.68e-30] [1.0225000000000000000000000000 +/- 2.34e-30] total error [0.0001495665454390803412889354095 +/- 8.52e-32]
+Single transverse crossing checked
+Cost below [0.71980000000000000000000000000 +/- 1.30e-30] total error [0.00010755327012803819444444444444 +/- 4.48e-33]
+Certified upper coefficient [0.32384375416974208533269973958 +/- 5.59e-30]
+
+Disk, physical interval and real diameter checked
+Annulus and mean second derivative [79.5175312601076556030339352 +/- 5.09e-26]
+All means checked, error [0.00046333065064368910114801952 +/- 6.17e-30]
+Crossing on both halves checked
+Cost checked, error [0.00046094258626302083333333333333 +/- 3.56e-33]
+Certified upper coefficient [0.29897999876371963147504092265 +/- 3.85e-30]

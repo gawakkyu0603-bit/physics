@@ -1,0 +1,37 @@
+Exact moment checks 76
+ d       N      epsilon         K      scaled center, curvature, first and second derivative errors
+0.0200    1287 0.0642286668 4.7947021   0.03721571 1.122395 0.06475695 0.1974909
+0.0100    7330 0.0380495138 5.6993004   0.0195111 0.8126644 0.05800953 0.1104145
+0.0050   43579 0.0220671799 6.6172767   0.01047048 0.5754453 0.04503347 0.06728703
+0.0025  268070 0.0125826260 7.5485799   0.005739837 0.3982804 0.02642552 0.03171309
+Lattice model p 1000 maximum parameter error 0.04077474
+Lattice model p 100000 maximum parameter error 0.001929996
+Lattice model p 10000000 maximum parameter error 8.966501e-05
+
+Exact Farey coordinate tests 2788
+Small and large tail coefficients 0.1200421755 1.0128558601
+s, modular-domain CDF, synthetic moving-shear CDF
+0.4 0.013062 0.012563
+1.0 0.114312 0.115187
+1.5 0.295500 0.292875
+2.0 0.533188 0.538500
+3.0 0.897375 0.895250
+4.0 0.960688 0.958250
+6.0 0.987250 0.985688
+
+1000000000 times lower and upper endpoints rounded outwards 4387794 4387910
+
+.02 center, K, balance errors in u^2 units 0.18042576 1.6944113 1.1899874 L times normalized balance gap 0.56208568
+N, angular latitude, K, normalized errors 1287 0.0642286668 4.7947021 0.0647569544847933 0.19749094377723425
+.01 center, K, balance errors in u^2 units 0.13476701 1.4752442 1.0810583 L times normalized balance gap 0.59563237
+N, angular latitude, K, normalized errors 7330 0.0380495138 5.6993004 0.05800952997805286 0.11041450994984806
+.005 center, K, balance errors in u^2 units 0.10750854 1.3387625 1.0109623 L times normalized balance gap 0.61503965
+N, angular latitude, K, normalized errors 43579 0.0220671799 6.6172767 0.045033463791777105 0.06728703371921985
+.0025 center, K, balance errors in u^2 units 0.090635215 1.2495543 0.96383594 L times normalized balance gap 0.62596183
+N, angular latitude, K, normalized errors 268070 0.0125826260 7.5485799 0.02642547916336911 0.03171308713770489
+1e-6 center, K, balance errors in u^2 units 0.061241358 1.0220075 0.83810782 L times normalized balance gap 0.61651755
+1e-12 center, K, balance errors in u^2 units 0.068227024 0.99738949 0.82630666 L times normalized balance gap 0.57875074
+1e-18 center, K, balance errors in u^2 units 0.0724837 0.99558251 0.82671019 L times normalized balance gap 0.55977504
+target D, actual continuum phase errors 0 0.16124195453504456 0.14404100538843193 0.11207973262126747
+target D, actual continuum phase errors 1 0.10114202155013521 0.09596387573287662 0.07471979258956932
+target D, actual continuum phase errors 2 0.048714119447757685 0.04796330017652576 0.03735988773108185
