@@ -1,0 +1,21 @@
+Exact identity and constant checks passed
+13.3.0
+padded binary64
+trial real lower 3.9052313640266
+curvature leaves 4 3872
+curvature leaves 5 1792
+determinant minimum lower 0.0089034666672045
+cover depth 0 reflection 2 local 0 excluded 1
+cover depth 1 reflection 3 local 0 excluded 5
+cover depth 2 reflection 7 local 0 excluded 38
+cover depth 3 reflection 13 local 0 excluded 69
+cover depth 4 reflection 26 local 0 excluded 238
+cover depth 5 reflection 62 local 0 excluded 593
+cover depth 6 reflection 150 local 0 excluded 2906
+cover depth 7 reflection 280 local 10 excluded 9880
+cover depth 8 reflection 274 local 210 excluded 8835
+cover depth 9 reflection 218 local 1077 excluded 5140
+cover depth 10 reflection 270 local 1815 excluded 7391
+cover depth 11 reflection 200 local 2048 excluded 6232
+worst excluded 3.9050219822118
+PASS

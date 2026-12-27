@@ -1,0 +1,14 @@
+certificate SHA256 d57c7e981e32efdaa997f1d27c607f7dc617162d903611fa898781a4c23bfde0
+lower 125 249 cells 19 max depth 6
+lower 249 460 cells 40 max depth 7
+lower 460 566 cells 38 max depth 7
+lower 566 641 cells 37 max depth 7
+lower 641 793 cells 27 max depth 7
+lower 793 1115 cells 19 max depth 6
+lower 1115 1573 cells 19 max depth 7
+lower 1573 2235 cells 17 max depth 7
+lower 2235 3507 cells 14 max depth 6
+lower 3507 7013 cells 11 max depth 5
+lower PASS 241 cells
+upper energy <= 12.436257972026864 slope <= 42.87122511124555 horizontal scale 312500000000000/312500001690121
+upper PASS

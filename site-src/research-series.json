@@ -234,6 +234,14 @@
       "title": "PC-91080 · A sharp asymptotic constant for inclination from one broadened line",
       "summary": "The worst ambiguity in the squared sine of stellar inclination has a single positive, finite asymptotic coefficient as the line-profile error tends to zero."
     },
+    "pc91083": {
+      "title": "PC-91083 · A quantitative towing gap from area one eighth",
+      "summary": "When the body area is at least one eighth in the prescribed units, removing the centerline symmetry constraint strictly lowers the least possible towing resistance."
+    },
+    "pc91084": {
+      "title": "PC-91084 · A global bound for the swallowtail integral and optimal quantum-walk phase tuning",
+      "summary": "In an asymptotically optimal walk to a distant site, the phase defect has to decay faster than the inverse three-fifths power of the distance."
+    },
     "pc91085": {
       "title": "PC-91085 · Geometric accumulation with a fixed amplitude at the cosmological growth bound",
       "summary": "For every sufficiently small fixed perturbation and every minimizer, both sequences of switching distances have a common finite positive amplitude after geometric rescaling."
@@ -241,6 +249,10 @@
     "pc91086": {
       "title": "PC-91086 · A recurrence test and a growth bound for excess work from qutrit batteries",
       "summary": "Excess work grows at least as fast as an iterated logarithm. Its size is comparable to the number of errors in a rounded Fibonacci recurrence."
+    },
+    "pc91088": {
+      "title": "PC-91088 · Failure of finite-period attainment near the two-colour reflection transition",
+      "summary": "Some refractive index ratios arbitrarily close to the transition from above admit no exact optimum made from a finite number of periodic designs."
     },
     "pc91095": {
       "title": "PC-91095 · The logarithmic correction for two-stage Brownian resetting equals two",

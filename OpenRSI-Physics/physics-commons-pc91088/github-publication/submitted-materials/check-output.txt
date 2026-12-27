@@ -1,0 +1,5 @@
+PASS change triples 301 012 213 130 and entry charges
+PASS 64 contrast parameter boxes, strict facet and transfer signs
+PASS transition bracket
+PASS nonzero charge words through 14 slots 17138
+Finite checks only. The proof treats unrestricted periods.
