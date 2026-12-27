@@ -1,0 +1,4 @@
+Exact rational checks passed for 2 <= n <= 10
+Inverse spectral arrays (balanced and perturbed): 54
+Directional second derivatives of individual summands: 4122
+Strict midpoint inequalities for exp(minimum span): 27
