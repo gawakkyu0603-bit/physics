@@ -174,6 +174,10 @@
       "title": "PC-91059 · Global optimality of three shrinking escape windows in a circular billiard",
       "summary": "For three shrinking escape windows in a circular billiard, the proposed region contains a global minimizer of the limiting escape cost."
     },
+    "pc91070": {
+      "title": "PC-91070 · A single preservation threshold for band-limited static dephasing",
+      "summary": "A qubit with static frequency disorder has a unique best spectrum at every positive bandwidth. A single threshold determines when the original in-band spectrum can be retained."
+    },
     "pc91073": {
       "title": "PC-91073 · Uniform exchange uniquely maximizes the finite Ising susceptibility",
       "summary": "Spreading the exchange budget equally across all pairs uniquely maximizes the zero-field susceptibility of the finite Ising model at mean weighted degree two."
