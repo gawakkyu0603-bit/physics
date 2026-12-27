@@ -1,0 +1,11 @@
+block 2 swap order 4
+block 4 swap order 8
+block 8 swap order 16
+block 16 swap order 32
+block 32 swap order 64
+block 64 swap order 128
+block 128 swap order 256
+block 256 swap order 512
+block 512 swap order 1024
+block 1024 swap order 2048
+PASS: presentations and half-block indices through 1024, binary partitions and dimension comparisons through 512

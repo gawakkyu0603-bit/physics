@@ -1,0 +1,8 @@
+axial lower bound 6321867581961129795/2305843009213693952
+local upper bound -9804681122187/281474976710656
+least Hessian determinant 315112106750027362081596933078832497851/12250165209153784684681485867543655612416
+PASS (also run verify.cpp)
+
+C++ output
+boxes 65213 accepted 32605 local 2 radial cells 560276928 max depth 40 finest 16384
+PASS (local rectangle and benchmark require check.py)

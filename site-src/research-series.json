@@ -286,6 +286,14 @@
       "title": "PC-91105 · Alternating or paired baths maximize heat input on the harmonic ring",
       "summary": "Only two temperature patterns need to be compared to maximize heat input into a harmonic ring, even when the fraction of hot sites can vary."
     },
+    "pc91106": {
+      "title": "PC-91106 · Two global classes of detunings satisfying the axial polarization bound",
+      "summary": "Two classes of changes to an elastic medium leave its best axially symmetric circular polarization unbeaten."
+    },
+    "pc91111": {
+      "title": "PC-91111 · The diagonal-pair coefficient is an unrestricted lower bound",
+      "summary": "In a square lattice game with rare contrarians, diagonal pairs give a lower bound on stationary payoff gain even when their surroundings keep changing."
+    },
     "pc91114": {
       "title": "PC-91114 · Two obstructions to embedded strings of nearly uniform speed",
       "summary": "A cosmic string loop that avoids self-intersection cannot make its speed as uniform as the previous general lower bound allowed."

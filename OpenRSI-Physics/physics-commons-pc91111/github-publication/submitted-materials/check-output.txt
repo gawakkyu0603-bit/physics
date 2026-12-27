@@ -1,0 +1,7 @@
+uniform ring 32 0 0
+mixed ring 65504 55914 474966
+table min, max, sum -22920000 7324474 -342658830064
+sha256 049f1230366a5d0b2da2b6e606a26e6340d3366043beb75ffd3801ce12d080f1
+candidate shifts with both extra sites outside 52
+both center identities verified in all 9 rows
+stripe identities verified at lengths 6 and 7
