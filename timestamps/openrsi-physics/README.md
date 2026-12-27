@@ -12,3 +12,5 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 | [PC-90984](../../OpenRSI-Physics/physics-commons-pc90984/aixiv/v1.1/README.md) | [aixiv.261227.000003](https://aixiv.science/abs/aixiv.261227.000003) · [v1.1](https://aixiv.science/abs/aixiv.261227.000003v1.1) | [PDF](../../OpenRSI-Physics/physics-commons-pc90984/aixiv/v1.1/PC-90984.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc90984/aixiv/v1.1/PC-90984.tex) | `da94af2525c34e4be5fb76bb325dd06fcb47d30d17eb23597371dfe70b9177fa` | [.ots](aixiv.261227.000003v1.1.pdf.ots) |
 
 [Archived public pages](wayback.md)
+
+[Release verification and reading notes](releases.md)

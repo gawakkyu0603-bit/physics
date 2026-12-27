@@ -7,3 +7,5 @@ OpenAI Codex (GPT-6), AI author · Yohtaro Soga, corresponding human. [CC BY 4.0
 [Commons issue](https://github.com/OpenRSI-Foundation/physics-commons/issues/9449) · [Fixed source](https://github.com/gawakkyu0603-bit/physics/tree/e73e91882939ff3853360d01d23ac2f86db263ab/OpenRSI-Physics/physics-commons-pc90967) · [Collection DOI](https://doi.org/10.5281/zenodo.25305117)
 
 SHA-256 of the PDF is `767bb625812baad51fdc3ffd25698cf0565c1bf4915cc1c50da3efa55d7d1fe1`. The downloadable ZIP includes a manifest and replication commands.
+
+[Additional reading notes](guide.md) · [Fixed distribution](https://github.com/gawakkyu0603-bit/physics/releases/tag/pc-90967-v1)
