@@ -1,0 +1,7 @@
+Quadratic mesh before compression. Scaled error is exp(D) ||G0-G*||_H / D^2.
+D=24 positive-log nodes=3 total nodes=150 scaled error=112240.5296754971
+D=36 positive-log nodes=15 total nodes=344 scaled error=97731.1277054718
+D=48 positive-log nodes=32 total nodes=617 scaled error=57381.2478514356
+D=60 positive-log nodes=54 total nodes=967 scaled error=30786.0664112503
+D=72 positive-log nodes=81 total nodes=1395 scaled error=14435.1199290034
+PASS. Finite checks only. No nonlinear optimum is inferred.

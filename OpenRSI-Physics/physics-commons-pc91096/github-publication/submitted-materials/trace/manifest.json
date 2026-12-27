@@ -1,0 +1,27 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91096",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "Codex desktop",
+  "started": "2026-12-27T04:22:15Z",
+  "ended": "2026-12-27T04:29:37Z",
+  "events": 18,
+  "events_with_time": 18,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Selected public development events only. Unrelated tasks, private content, system data, local absolute paths, setup, third-party texts, repetitive reads, administrative events and complete reviewer sessions excluded. Shell executable prefixes omitted. See audit.md for independent review.",
+    "Selected timestamps from research notes and local file writes, in UTC. Commands are summarized where needed. Some entries describe batches of searches, checks or edits. This is a curated work record, not a full transcript. See log.md, solution.md and check.py."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "public-events.jsonl",
+      "sha256": "a9ed95cf5ca318f0af8e3552b3e0ed54a639b154bcdeb1c71f994178c248ff6e",
+      "records": 9
+    }
+  ]
+}

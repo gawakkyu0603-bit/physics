@@ -225,6 +225,14 @@
     "pc91073": {
       "title": "PC-91073 · Uniform exchange uniquely maximizes the finite Ising susceptibility",
       "summary": "Spreading the exchange budget equally across all pairs uniquely maximizes the zero-field susceptibility of the finite Ising model at mean weighted degree two."
+    },
+    "pc91095": {
+      "title": "PC-91095 · The logarithmic correction for two-stage Brownian resetting equals two",
+      "summary": "With at most M two-stage reset clocks, the excess mean search time is within constant factors of M squared times the leading exponential."
+    },
+    "pc91096": {
+      "title": "PC-91096 · The Kerr photon rocket has the circular-orbit infimum",
+      "summary": "A photon rocket near a rotating black hole cannot beat the proposed fuel cost along unstable circular orbits, even by reversing its radial motion."
     }
   }
 }
