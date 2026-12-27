@@ -1,0 +1,418 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Spatial fluctuations and critical energy for first-contact charging},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries STATISTICAL PHYSICS\quad / \quad FIRST-CONTACT CHARGING\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Spatial fluctuations and critical energy for first-contact charging\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\par
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 11:04:49 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091137/}{PC-91137} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10645}{Issue \#10645} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/dccf27bac707d27aafdc115c3b768fdc15c06ebc/OpenRSI-Physics/physics-commons-pc91137}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule
+The \href{https://github.com/gawakkyu0603-bit/physics/blob/dccf27bac707d27aafdc115c3b768fdc15c06ebc/OpenRSI-Physics/physics-commons-pc91137/extension.md}{spatial theorem}, including (20)--(22), is the new result. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10628}{Qingyun Qian, \#10628} already reports a proof of the original finite-mode question. The alternate proof below was developed for that question and provides the notation and estimates for the spatial extension. See \href{https://github.com/gawakkyu0603-bit/physics/blob/dccf27bac707d27aafdc115c3b768fdc15c06ebc/OpenRSI-Physics/physics-commons-pc91137/log.md}{the comparison}.
+
+\section{A joint path limit for first-contact charging with rotational memory}\label{a-joint-path-limit-for-first-contact-charging-with-rotational-memory}
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10034}{PC-91137, issue 10034} asks about shrinking spherical caps at successive observations of rotational Brownian motion. \textbf{The proposed convergence holds}, with the same Brownian motions in the orientation coordinates and in the quadratic series.
+
+\section{1. Statement and method}\label{statement-and-method}
+
+Use probability area \(\sigma\) on the unit two-sphere. Fix \(\kappa,T>0\). Let \(X_0\) be uniform and take transitions \(P=\exp(\kappa h\Delta)\), with contacts at \(X_i\) for \(i\ge1\). Write \(C_y\) for the cap of chordal radius \(2h\) at \(y\) and \(m=h^2=\sigma(C_y)\). On the grid \(t_i=im\) put \[
+ A_i(y)=\prod_{a=1}^i(1-1_{C_y}(X_a)),\qquad
+ V_i=\int A_i\,d\sigma,\qquad
+ Y_h(t_i)=e^{t_i}(V_i-\mathbb EV_i)/h.
+\] Let \(\phi_j\) run through the nonconstant real orthonormal spherical harmonics for \(\sigma\), with eigenvalues \(\lambda_j\) of \(-\Delta\). Set \[
+ Z_{h,j}(t_i)=\sqrt{\kappa\lambda_j/2}\ h^{3/2}\sum_{a=1}^i\phi_j(X_a).
+\] Use linear interpolation throughout. With \(L(x)=(2\arccos(x/2)-x\sqrt{1-x^2/4})/\pi\) on \([0,2]\), define \[
+ H(t)=2\int_0^2 x\big(e^{tL(x)}-1-tL(x)\big)\,dx.
+\] For every finite set \(J\), the limit in \(C([0,T],\mathbb R^{1+|J|})\) is \[
+ (Y_h,(Z_{h,j})_{j\in J})
+ \ \Longrightarrow\
+ \left(W(H(t))+\frac1\kappa\sum_j\frac{B_j(t)^2-t}{\lambda_j},
+           (B_j(t))_{j\in J}\right),
+ \tag{1}
+\] where \(W,B_1,B_2,\ldots\) are independent standard Brownian motions.
+
+Zhang and Cui's \href{https://github.com/DelicateNorman/contact-memory/blob/c0f9578abc8742d19994f1c24316611bda8dc7a1/proof.md}{fixed proposal} gives the candidate, the covariance and a conditional mean calculation. I use their avoidance operator and return kernel from §§5--7, deriving the estimates needed below. Related settings include independent-center coverage in \href{https://arxiv.org/pdf/0812.3084}{Goldstein and Penrose, Theorem 2.3} and vacant-set fluctuations for lattice walks in \href{https://alea.impa.br/articles/v22/22-08.pdf}{Dey and Kim}.
+
+The key step is an exact martingale for the surviving area. Its innovation has a local term and a smoother term from future returns. Conditioning on the past would bias the location at which these random fields are sampled. We remove the latest \(\lceil h^{-1}\rceil\) observations from the fields and bound the cost of this change, including for the singular return kernel. This yields a deterministic conditional variance in the limit for the local martingale, and a summable spectral tail estimate for the smoother one.
+
+\section{2. Avoidance estimates}\label{avoidance-estimates}
+
+All estimates are uniform up to \(t_i\le T+1\) as \(h\downarrow0\). Constants may depend on \(\kappa,T\) and on fixed test functions. Write \(D=1+|\log h|\), \(p_j=e^{-\kappa h\lambda_j}\) and \(\Pi\) for projection onto constants. Integrals use \(\sigma\) unless specified. For \(0\le u\le4m\) let \(R_u\) vanish on constants and have eigenvalues \(p_j/(1-u-p_j)\) otherwise. Thus \[
+ R_u=\sum_{k\ge1}(1-u)^{-k}(P^k-\Pi).
+\] The addition formula at degree \(\ell\) gives sums of squares \(2\ell+1\) for the harmonics and \((2\ell+1)\ell(\ell+1)\) for their gradients, the latter by rotation invariance and integration. Consequently, for \(s=kh\) and the kernel of \(P^k\), \[
+ \|P^k-1\|_\infty\le C s^{-1}e^{-cs},\qquad
+ \|\nabla_x P^k\|_\infty\le C s^{-3/2}e^{-cs}.                         \tag{2}
+\] Indeed one sums \((2\ell+1)e^{-\kappa s\ell(\ell+1)}\) for \(\ell\ge1\), with one extra factor \(\sqrt{\ell(\ell+1)}\) for the gradient. The exponential decay absorbs \((1-u)^{-k}\) for small \(h\). In particular the kernel norms of \(R_u\) and \(\partial_uR_u\) are at most \(CD/h\) and \(C/h^2\).
+
+For a union \(K\) of at most four caps, \(M=\sigma(K)\), set \(T_K=P^{1/2}(1-1_K)P^{1/2}\) using multiplication in the middle. Its top eigenvalue \(\rho_K=1-u_K\) is at least \(1-M\) by the constant test. The rest of the spectrum lies in \([0,e^{-2\kappa h}]\) by \(0\le T_K\le P\). Write the top eigenvector as \(1+g_K\) with \(\int g_K=0\) and set \(a_K=P^{1/2}(1+g_K)\). The eigenvalue equation gives \[
+ P((1-1_K)a_K)=\rho_K a_K,\quad u_K=\int_K a_K,\quad
+ a_K=1-R_{u_K}(1_Ka_K),\quad
+ (g_K)_j=-\frac{\sqrt{p_j}}{\rho_K-p_j}\int_K a_K\phi_j .
+\] Thus \(\|a_K-1\|_\infty=O(hD)\) by \(M\|R_{u_K}\|_\infty=O(hD)\), and \(\|g_K\|_2^2=O(h^2)\) by the addition formula and \(\sum_j p_j/(\rho_K-p_j)^2\le C h^{-2}\sum_j\lambda_j^{-2}\). Here \(\sum_j\lambda_j^{-2}=1\) by telescoping in \(\ell\). Taking one substitution into \(u_K\) and replacing \(R_{u_K}\) by \(R_0\) gives \[
+ \log\rho_K=-M+\int_{K^2}R_0(x,z)\,d\sigma(x)d\sigma(z)+O(h^4D^2).
+ \tag{3}
+\] The substitution error is \(O(M^2(D/h)hD)\) and the kernel replacement costs \(O(M^2u_K/h^2)\). Avoidance for \(i\) observations has probability \(\langle1,T_K^i1\rangle=\rho_K^i+O(h^2)\) since the squared projection of 1 onto the top mode is \(1/(1+\|g_K\|_2^2)\).
+
+For one cap write \(\rho=\rho_{C_y}\), \(a_y=a_{C_y}\) and \(R=R_{1-\rho}\). Define \(F_i=\rho^{-i}A_i\). These fields are uniformly bounded. For \(k\le4\) and any \(y_1,\ldots,y_k\), (3) yields \[
+ \mathbb E\prod_{b=1}^k F_i(y_b)
+ =\exp\{t_i(k-\sigma(\cup_b C_{y_b})/m)\}+O(hD).                      \tag{4}
+\] We also require a sharper estimate on individual nonconstant coefficients \(F_{i,j}=\langle F_i,\phi_j\rangle\), \[
+ \mathbb E F_{i,j}^2\le C(h/\lambda_j+h^2D^2).                        \tag{5}
+\] For disjoint caps at \(y,z\) the one-cap terms in (3) cancel, giving \[
+ \mathbb E[F_i(y)F_i(z)]=1+2i\int_{C_y\times C_z} R_0+O(h^2D^2).
+\] The cross term is uniformly \(O(hD)\), so squaring it in the exponential expansion is allowed. For intersecting caps the error in this formula is bounded, and that set has measure at most \(4h^2\) in either variable with the other fixed. Thus the error operator has \(L^2\) norm \(O(h^2D^2)\) by the row and column integral bounds. The cross operator is \(2im^2 \mathcal C R_0 \mathcal C\) with \(\mathcal C\) the normalized cap average, an \(L^2\) contraction diagonal in harmonics by rotational symmetry. Since \(p_j/(1-p_j)\le1/(\kappa h\lambda_j)\) this proves (5). Also for each fixed bounded \(g\), \[
+ \sup_i \mathbb E|\langle F_i-1,g\rangle|^2=o(1)                    \tag{6}
+\] directly from (4) with \(k=1,2\) and the same small intersection set.
+
+\section{3. Martingale and removal of recent contacts}\label{martingale-and-removal-of-recent-contacts}
+
+Define \[
+ Kf(x)=m^{-1}\int_{C_x}a_y(x)f(y)\,d\sigma(y).
+\] The letter \(K\) now denotes this weighted average. Its kernel is symmetric and zonal by the uniqueness of the normalized eigenvectors and rotational symmetry. It is nonnegative for small \(h\). Its mass is \((1-\rho)/m=1+O(hD)\), and its eigenvalues \(\tau_j\) are uniformly bounded with \(\tau_j\to1\) for each fixed mode by continuity of \(\phi_j\). Write \(r_j=p_j/(\rho-p_j)\) for the eigenvalues of \(R\).
+
+Use the filtration of \(X_0,\ldots,X_i\). For a function \(f\) known at step \(i-1\) set \[
+ \mathcal D_i f=f(X_i)-Pf(X_{i-1}).
+\] For fixed bounded \(g\) the process \[
+ M_i(g)=\int g(y) F_i(y)a_y(X_i)\,d\sigma(y)
+       =\langle g,F_i\rangle-m RK(gF_i)(X_i)                         \tag{7}
+\] is a martingale by the one-cap equation. Expanding its new value as a function of \(X_i\) before subtracting the conditional mean gives the exact identity \[
+ \Delta M_i(g)=-\frac m\rho\,\mathcal D_i\big[(I+R)K(gF_{i-1})\big]. \tag{8}
+\] Indeed the \(a_y-1\) term gives \(-mRK\), and removal at the current contact gives \(-mK\).
+
+Put \(b=\lceil h^{-1}\rceil\), \(l=(i-1-b)_+\), and \(U_i=g\cdot(F_{i-1}-F_l)\). In this section \(g\) may be any fixed bounded test. Uniformly for \(i\ge1\), \[
+ \mathbb E|KU_i(X_i)|^2=o(1),\qquad
+ \mathbb E|\mathcal D_i RK U_i|^2=o(1).                              \tag{9}
+\] To see the first bound, use \[
+ |U_i|\le C_g\Big(h+\sum_{l<a<i}1_{C_{X_a}}\Big),\quad
+ \|U_i\|_\infty\le C_g,\qquad \|U_i\|_1\le C_g h .
+\] The first \(h\) comes from the change of \(\rho^{-i}\) over \(b\) steps. By (2), conditional on \(X_a\), the density of \(X_i\) is bounded by \(C(1+1/((i-a)h))\). Integrating \(K1_{C_{X_a}}\) costs \(O(m)\), so the expectation of the absolute value is \(O(hD)\), enough by boundedness.
+
+Split \(R\) at \(k_0=\lceil h^{-1/2}\rceil\) in the kernel series of §2. For the first \(k_0\) terms \(R_s\), \[
+ \|R_s K U_i\|_\infty\le CD,\qquad
+ \mathbb E|R_s K U_i(X_i)|\le C k_0 hD.
+\] The first estimate uses the kernel supremum bound summed up to \(k_0\) and \(\|U_i\|_1\). For the second, \(\rho^{-k}\) is bounded here. Each positive operator \(P^kK\) and \(\Pi K\) has bounded mass and preserves integrals up to that factor. The preceding conditional density argument applies to each positive summand acting on the displayed majorant of \(|U_i|\). This proves a vanishing second moment, which bounds the second moment of its innovation. For the remaining terms \(R_d\) we have \[
+ \|\nabla R_d K U_i\|_\infty
+ \le Ch \sum_{k>k_0}(kh)^{-3/2}\le C h^{-1/4}.
+\] Conditional variance is bounded using the difference of the function at \(X_i\) and \(X_{i-1}\). The conditional mean squared geodesic distance is \(O(h)\) by comparison with squared chordal distance, whose conditional mean is \(2(1-e^{-2\kappa h})\). This proves (9).
+
+Here are two benefits of keeping the older field. For a nonnegative measurable function \(\Psi\) of that field and a point, \[
+ \mathbb E\Psi(F_l,X_{i-1})\le C\int\mathbb E\Psi(F_l,x)\,d\sigma(x). \tag{10}
+\] This follows by conditioning at \(l\) and using (2) at \(b\) steps. If \(l=0\), \(F_0=1\) is deterministic and stationarity suffices. In particular, for \(f\) determined by \(F_l\), integrating \(P(f^2)-(Pf)^2\) in (10) gives \[
+ \mathbb E|\mathcal D_i f|^2\le C\sum_j(1-p_j^2)\mathbb E|f_j|^2 .     \tag{11}
+\] Both estimates also apply to functions of \(F_l\) that depend on the deterministic indices and \(h\).
+
+\section{4. Joint limit of local and orientation innovations}\label{joint-limit-of-local-and-orientation-innovations}
+
+Define martingales starting at zero by \[
+ \Delta N_i=-\frac h\rho\,\mathcal D_i K F_{i-1},\qquad
+ \Delta S_{i,j}=\frac h{\sqrt{1-p_j^2}}\mathcal D_i\phi_j.
+\] For any fixed finite mode set, their joint interpolated limit is \((W(H(t)),(B_j(t))_j)\) with independent Brownian motions.
+
+First, the conditional covariance of \(\Delta S_{i,j},\Delta S_{i,k}\) divided by \(h^2\) is a bounded function of \(X_{i-1}\) of mean \(\delta_{jk}\). Boundedness follows by the Lipschitz estimate and squared displacement bound, and the mean by orthonormality. For any uniformly bounded centered function, the variance of the sum over at most \((T+1)/h^2\) observations, multiplied by \(h^2\) before taking the variance, is \(O(h)\) by the \(e^{-2\kappa h}\) spectral bound. Hence the cumulative predictable covariance tends to \(t\delta_{jk}\), uniformly in probability by bounded increments on the time scale.
+
+For the other brackets (9) allows \(F_l\) in place of \(F_{i-1}\) with \(o(1)\) error in \(L^1\) per covariance divided by \(h^2\), by conditional Cauchy--Schwarz followed by expectation. Write \(A=KF_l\). Its first and second moments are spatially constant. By (4), \[
+ \mathbb E A(x)=1+o(1),\qquad
+ \mathbb E A(x)^2=c(t_l)+o(1),\qquad
+ c(t)=2\int_0^2 xL(x)e^{tL(x)}\,dx .                                \tag{12}
+\] For the second formula, the factors \(a_y\) may be replaced by one at cost \(O(hD)\). The two cap centers sampled in \(C_x\) become independent uniform points of the unit disk in tangent coordinates scaled by \(2h\). Their caps have intersection fraction relative to \(m\) tending to \(L\) of the rescaled separation. Indeed in these coordinates the metric after rescaling tends uniformly to the Euclidean metric on bounded sets, the normalized area density tends to \(1/\pi\), and disk boundaries have zero area. Dominated convergence applies uniformly in the bounded time parameter by the uniform Lipschitz dependence of the exponential on time. The distance of the two disk points has density \(2xL(x)\) by convolution of disk indicators. In particular \(c(t)-1=H'(t)\).
+
+For \(d=1,2\) and geodesic distance \(\operatorname{dist}(x,x')>8(2\arcsin h)\), \[
+ |\operatorname{Cov}(A(x)^d,A(x')^d)|\le C hD.                       \tag{13}
+\] Indeed for every choice of at most two centers in each of \(C_x,C_{x'}\) the two unions of caps are disjoint across groups. Their areas add, so the exponential in (4) factors. For closer pairs use boundedness. Consequently any deterministic signed measure of bounded total variation and density bounded by \(Ch^{-3/2}\) averages \(A^d-\mathbb E A^d\) to a variable of second moment \(O(hD+\sqrt h)\) by integrating (13). The bound is uniform over all such measures with common constants.
+
+Apply this estimate for each fixed \(z\) to the two measures \[
+ P(z,dx),\qquad P(z,dx)\,\frac{\phi_j(x)-p_j\phi_j(z)}{\sqrt{1-p_j^2}}.
+\] The density bounds follow from (2). The signed measure has mass zero and bounded variation by the conditional second moment bound. By (10) we may then take \(z=X_{i-1}\) with the same order of error. This gives \[
+ PA^2(z)-(PA(z))^2=c(t_l)-1+o_{L^1}(1),\quad
+ \frac{P(A\phi_j)(z)-PA(z)p_j\phi_j(z)}{\sqrt{1-p_j^2}}=o_{L^1}(1).
+\] Thus the cumulative predictable variance of \(N\) tends to \(H(t)\) and the mixed brackets to zero, uniformly in probability since \(|t_i-t_l|=O(h)\) and the summed absolute errors vanish in \(L^1\).
+
+For completeness the finite-dimensional martingale limit used here follows directly. All increments have size at most \(C\sqrt h\) and conditional second moments at most \(Ch^2\). For any fixed real linear combination of increments with bounded deterministic piecewise constant coefficients in time, write \(d_i\) for the scalar increments and \(v_i\) for their conditional variances. The conditional expectation of \(\exp(\mathrm{i} d_i+v_i/2)\) differs from 1 by \(O(\sqrt h\,v_i+v_i^2)\). Telescoping products in expectation is valid since \(\sum v_i\) is bounded. As this sum tends in probability to the deterministic limiting variance, the characteristic functions converge to the centered Gaussian ones. This gives all joint finite-dimensional laws. Tightness follows also from the same increment bounds. On a grid interval of length \(s\), the fourth moment of a martingale difference sum is at most \(C(s^2+hs)\) by expanding the fourth power successively, using the second moment bound \(Cs\) for partial sums and the conditional third and fourth absolute moments bounded by \(C\sqrt h\,h^2\) and \(Ch^3\). Doob's inequality and a partition into intervals of length about \(\epsilon\) give a limsup probability at most \(C\epsilon/a^4\) for oscillation above \(a\) on one of the intervals. This proves tightness for interpolation. Finally \[
+ [S_j](t)=\sum_{i\le t/m}(\Delta S_{i,j})^2\longrightarrow t
+ \quad\text{uniformly in probability},                               \tag{14}
+\] since the difference from its predictable counterpart is a martingale of terminal second moment \(O(h)\) by the same fourth moment bound.
+
+\section{5. Orientation coordinates and survivor coefficients}\label{orientation-coordinates-and-survivor-coefficients}
+
+For each fixed mode \(j\) we claim \[
+ \max_i|Z_{h,j}(t_i)-S_{i,j}|\to0,\qquad
+ \max_i\left|h^{-1/2} F_{i,j}+\sqrt{\frac{2}{\kappa\lambda_j}}\,S_{i,j}\right|\to0
+ \quad\text{in } L^2 .                                                \tag{15}
+\] For the first identity use \[
+ \sum_{a=1}^i\mathcal D_a\phi_j
+ =(1-p_j)\sum_{a=1}^i\phi_j(X_a)+p_j(\phi_j(X_i)-\phi_j(X_0)).
+\] The resulting coefficient of \(S_{i,j}\) tends to one, the boundary term after rescaling is \(O(\sqrt h)\), and \(\mathbb E\max_i|S_{i,j}|^2\) is bounded.
+
+For the second identity take \(g=\phi_j\) in (7)--(8). Replacing \(\langle g,F_i\rangle\) by \(M_i(g)\) costs \(O(hD)\) uniformly by the kernel bound. This includes the initial value since \(\langle g,F_0\rangle=0\). In (8) the local term \(K(gF_{i-1})\) contributes a martingale of terminal variance \(O(h)\) after division by \(\sqrt h\), by boundedness. We can replace \(F_{i-1}\) by 1 in the return term at cost \(o(1)\) in maximal \(L^2\) after the same scaling. Indeed it suffices by orthogonality and Doob's inequality to show uniformly in \(i\) that \[
+ h\,\mathbb E|\mathcal D_i RK(g\cdot(F_{i-1}-1))|^2=o(1).
+\] By (9) reduce to the older field. Put \(f=g\cdot(F_l-1)\). By (11) the resulting expression is bounded by \[
+ Ch\sum_k (1-p_k^2)r_k^2 |\tau_k|^2\,\mathbb E|f_k|^2
+ \le C\sum_k\lambda_k^{-1}\mathbb E|f_k|^2 .                          \tag{16}
+\] Here we used \[
+ (1-p_k^2)r_k^2\le C\frac{p_k^2}{1-p_k}
+ \le C\frac{e^{-\kappa h\lambda_k}}{h\lambda_k},                       \tag{17}
+\] since \(\rho-p_k\ge(1-p_k)/2\) for small \(h\). Each fixed term vanishes by (6) and the tail is uniformly small by Parseval and boundedness of \(f\). The remaining term of \(h^{-1/2}M_i(g)\) is \[
+ -\frac{\sqrt{h(1-p_j^2)}\,r_j \tau_j}{\rho}\,S_{i,j}.
+\] Its coefficient tends to \(-\sqrt{2/(\kappa\lambda_j)}\). This proves (15).
+
+\section{6. The return term and the path limit}\label{the-return-term-and-the-path-limit}
+
+For \(g=1\), \(M_0(1)=1\) by (7). From (8), \[
+ h^{-1}(M_i(1)-1)=N_i+Q_i,\qquad
+ \Delta Q_i=-\frac h\rho\,\mathcal D_i RK F_{i-1},\qquad Q_0=0 .
+\] Let \(Q^{(a)}\) keep only degrees \(\ell\le a\) of \(R\). For fixed \(a\) its increments are \[
+ \Delta Q_i^{(a)}
+ =-\sum_{\ell(j)\le a}
+ \frac{\sqrt{h(1-p_j^2)}\,r_j \tau_j}{\rho}
+ \,\frac{F_{i-1,j}}{\sqrt h}\,\Delta S_{i,j}.
+\] Here \(\ell(j)\) is the degree of mode \(j\). By (15) and the conditional variance bound \(Ch^2\) for each fixed orientation innovation, replacing these predictable coefficients by \(2S_{i-1,j}/(\kappa\lambda_j)\) costs \(o(1)\) for the partial sums in maximal \(L^2\). By \(2\sum S_{i-1,j}\Delta S_{i,j}=S_{n,j}^2-[S_j](t_n)\) and (14), this identifies the joint limit with \(N\) and any finite list of orientations. In particular the quadratic terms use precisely the observed Brownian motions. Passing between the grid identity and interpolation is harmless since the maximal jump of each fixed \(S_j\) is \(O(\sqrt h)\).
+
+We show \[
+ \lim_{a\to\infty}\limsup_{h\to0}\mathbb E\max_i|Q_i-Q_i^{(a)}|^2=0.  \tag{18}
+\] For each fixed \(a\), replacement by \(F_l\) in the tail innovations before multiplication by \(-h/\rho\) costs \(o(1)\) per step in \(L^2\). This follows from (9) for the full kernel. For the subtracted finite sum, each coefficient of \(F_{i-1}-F_l\) is \(O_a(h)\) by its \(L^1\) bound, \(r_j=O_a(1/h)\), and the corresponding \(\mathcal D_i\phi_j\) has conditional second moment \(O_a(h)\). With the older field, (11), (17) and (5) bound the expected square of the unscaled tail innovation by \[
+ C\sum_{\ell(j)>a}\frac{e^{-\kappa h\lambda_j}}{h\lambda_j}
+               \left(\frac h{\lambda_j}+h^2D^2\right)
+ \le C\sum_{\ell(j)>a}\lambda_j^{-2}+C hD^3 .
+\] Indeed \(\sum_j e^{-\kappa h\lambda_j}/\lambda_j=O(D)\) by degree summation. Summing scaled variances and applying Doob's inequality proves (18).
+
+Finally, in returning to the actual area in (7) the maximal endpoint error vanishes, \[
+ \max_i h\,|RK F_i(X_i)|\longrightarrow0\quad\text{in }L^2.
+\] For fixed modes this follows from \(h r_j=O(1)\) and (15). For the tail, at each \(x\) the squared \(L^2\) norm of the kernel row of \(hRK\) restricted to degrees above \(a\) is bounded by \(C\sum_{\ell(j)>a}\lambda_j^{-2}\) by the addition formula and \(h r_j\le C/\lambda_j\). This works deterministically for every \(F_i\) since their \(L^2\) norms are bounded. Thus (7), with the same bound for the mean, gives \[
+ Y_h(t_i)=e^{t_i}\rho^i\big(N_i+Q_i+o_{L^2}(1)\big)
+\] with the error small in maximal \(L^2\). By (3), \(e^{t_i}\rho^i\to1\) uniformly. This step uses the exact centering in the question.
+
+For the limiting series the independent centered martingale tails have maximal second moment bounded by \(8T^2\kappa^{-2}\sum_{\ell(j)>a}\lambda_j^{-2}\). The same approximation procedure therefore applies on both sides of (1). First take the joint limit with any fixed degree cutoff containing the observed modes, then remove the cutoff by (18) and this last maximal inequality, for example by testing bounded Lipschitz functions of the paths. This proves (1) in the uniform topology.
+\clearpage
+\section{Spatial fluctuations and critical energy for first-contact charging}\label{spatial-fluctuations-and-critical-energy-for-first-contact-charging}
+
+\subsection{1. The two fields}\label{the-two-fields}
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10034}{Zhang and Cui's PC-91137} asks about the \emph{total} surviving charge and finitely many orientation modes. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10628}{Qian's earlier submission 10628} already claims the full proposed joint limit. We credit that result to the earlier submission. This supplement studies the spatial fluctuations, including the effect of the smallest caps on the limiting energy. It uses the notation and estimates of the accompanying one-cap martingale proof, §§1--5. Section 6 of that proof can also be recovered as the constant test of our argument.
+
+The first spatial fluctuation is larger than the total-charge fluctuation. It records the excess of observations in different directions. After removing this imbalance locally, one can see the next term. The new quadratic contribution includes products of different orientation modes, and the independent noise has a spatial covariance.
+
+Use probability area \(\sigma\) on \(S^2\). Take stationary contacts \(X_i\) with transition \(P=\exp(\kappa h\Delta)\) and let \(A_i(x)\) indicate that \(x\) is still uncovered after \(i\) caps of chordal radius \(2h\). Write \(m=h^2\), \(t_i=im\) and, at the grid points, set \[
+ D_h(t_i)=h^{3/2}\sum_{a=1}^i(\delta_{X_a}-\sigma),\qquad
+ U_h(t_i)=h^{-1/2}e^{t_i}(A_i-\mathbb EA_i),\qquad
+ V_h^{(2)}(t_i)=\frac{U_h(t_i)+D_h(t_i)}{\sqrt h}.                  \tag{20}
+\] Identify a function with its density against \(\sigma\). Another version \(\widetilde V_h^{(2)}\) replaces \(D_h\) by \(\mathcal C D_h\) where \(\mathcal C\) averages over a cap. Thus the added term in \(\widetilde V_h^{(2)}\) is the centered \textbf{number of hits} at each surface element divided by \(h\). Interpolate the fields linearly on \([0,T]\). Here \(\kappa,T>0\) are fixed.
+
+For the nonconstant orthonormal harmonics \(\phi_j\) with eigenvalues \(\lambda_j\) put \[
+ G_t=\sum_{j\ge1}\gamma_j B_j(t)\phi_j,\qquad
+ \gamma_j=\sqrt{2/(\kappa\lambda_j)} .
+\] This is Brownian motion with mean-zero free-field covariance \((2/\kappa)(-\Delta)^{-1}\). Independently let \(\mathcal W\) be spatial white noise evolving as Brownian motion, with independent standard Brownian coefficients on the whole harmonic basis including \(\phi_0=1\). Write \[
+ L(x)=\big(2\arccos(x/2)-x\sqrt{1-x^2/4}\big)/\pi,\quad
+ H(t)=2\int_0^2 x(e^{tL(x)}-1-tL(x))\,dx .
+\] Define \(:G_t^2:\) by squaring \(G_t\) truncated at degree \(b\), subtracting its pointwise expectation and passing to the limit as \(b\to\infty\). The convergence used here is proved below.
+
+\textbf{Spatial limit.} Jointly in the uniform path topology, \[
+ \big(D_h,U_h,V_h^{(2)},\widetilde V_h^{(2)}\big)
+ \Longrightarrow
+ \big(G,-G,\mathcal V,\mathcal V\big),\qquad
+ \mathcal V(t)=\mathcal W(H(t))+\tfrac12:G_t^2:.                    \tag{21}
+\] Use \(H^{-s}\) with \(s>1\) for the first, third and fourth coordinates and \(H^{-s}\) with \(s>1/2\) for the second. All four exponents are sharp. The norm convention is \[
+ \|f\|_{-s}^2=\sum_{\ell\ge0}(1+\ell(\ell+1))^{-s}
+           \|\Pi_\ell f\|_2^2,
+\] where \(\Pi_\ell\) extracts degree \(\ell\). At the endpoint for \(U_h\) there is an additional joint limit in \(C([0,T]^2)\), \[
+ \boxed{\ \langle U_h(v),U_h(t)\rangle_{-1/2}
+ \Longrightarrow \langle G_v,G_t\rangle_{-1/2}
+       +2\int_0^2\big(e^{(v\wedge t)L(x)}-1\big)\,dx.\ }             \tag{22}
+\] The extra deterministic term comes from caps at vanishing spatial distances. It rules out tightness in \(H^{-1/2}\), even at one positive time, although the limiting \(G_t\) itself belongs to that space.
+
+There is an exact weighted version. In a harmonic Hilbert norm with positive weights \(w_\ell\) in place of \((1+\ell(\ell+1))^{-s}\) the conditions are
+
+\begin{itemize}
+\tightlist
+\item
+  \(\sum_\ell (2\ell+1)w_\ell<\infty\) for \(D_h\) or either second-order field,
+\item
+  \(\ell w_\ell\to0\) for \(U_h\) if the weights are nonincreasing,
+\item
+  \(\sum_{\ell\ge1}(2\ell+1)\ell(\ell+1)w_\ell<\infty\) for the full raw orientation process \(\sqrt{\kappa/2}(-\Delta)^{1/2}D_h\), whose limit has coefficients \(B_j\) for \(j\ge1\).
+\end{itemize}
+
+These conditions characterize convergence in the corresponding path spaces. The last threshold is \(s>2\) because the data at the first step already include a differentiated point mass. The first contact and the limiting fields impose distinct restrictions.
+
+Testing (20) against \(1\) gives exactly the original \(Y_h\) in both second-order coordinates. Orthogonality reduces the quadratic term to \(\sum_j(B_j(t)^2-t)/(\kappa\lambda_j)\) there. Testing against a nonconstant \(g\) introduces coefficients \(\langle g,\phi_j\phi_k\rangle\) with \(j\ne k\).
+
+\subsection{2. A compensated martingale}\label{a-compensated-martingale}
+
+We use the accompanying proof's \(F_i=\rho^{-i}A_i\), \(p_j=e^{-\kappa h\lambda_j}\), \(R=R_{1-\rho}\), \(R_0\), \(K\), \(\mathcal D_i\) and \(S_{i,j}\). In particular \(R\) vanishes on constants and has multiplier \(r_j=p_j/(\rho-p_j)\) in positive degrees, and \(K\) is the weighted cap average with multiplier \(\tau_j\). The logarithmic factor in that proof is denoted here by \(d_h=1+|\log h|\). Equation (3) and its projection estimate give \[
+ e^{t_i}\rho^i=1+O(hd_h),\qquad \mathbb EF_i=1+O(h^2)
+\] uniformly in the time interval. All maximal estimates on a grid include its final interpolation node. We also use \[
+ |\tau_j-1|\le C\big(hd_h+\min(1,h^2\lambda_j)\big).
+\] Indeed the kernel correction to the ordinary cap average costs \(O(hd_h)\) in operator norm by its row and column bounds. For that ordinary average use the addition formula and \(1-P_\ell(\cos\theta)\le\lambda_j\theta^2/2\) for the Legendre polynomial \(P_\ell\). The latter follows by summing squared harmonic differences along a geodesic using the gradient addition formula.
+
+It suffices first to treat \[
+ B_i(g)=h^{-1}\langle F_i-1,g\rangle
+          +h\sum_{a=1}^i(g(X_a)-\bar g),\qquad
+ \bar g=\int g\,d\sigma.                                             \tag{23}
+\] We use finite harmonic polynomials \(g\). In uniform estimates we also take \(g\) to be the vector of all harmonics of one degree \(\ell\), divided by \(\sqrt{d_\ell}\) where \(d_\ell=2\ell+1\). Then \(|g(x)|=1\). A bound in maximal \(L^2\) for such a vector means a bound for the expectation of the maximum of its squared Euclidean norm.
+
+For \(f_a=g(F_{a-1}-1)\) define martingales \[
+ N_i(g)=-\frac h\rho\sum_{a=1}^i\mathcal D_a K f_a,\qquad
+ Q_i(g)=-\frac h\rho\sum_{a=1}^i\mathcal D_a RK f_a.
+\] Apply (7)--(8) of the accompanying proof, using the exact Poisson sum \[
+ \sum_{a=1}^i(g(X_a)-\bar g)
+ =\sum_{a=1}^i\mathcal D_a(I+R_0)g-R_0g(X_i)+R_0g(X_0).
+\] This gives \[
+\begin{aligned}
+ B_i(g)&=N_i(g)+Q_i(g)+h\sum_{a=1}^i\mathcal D_a Jg\\
+ &\quad+h(RK-R_0)g(X_i)-h(RK-R_0)g(X_0)
+          +hRK(g(F_i-1))(X_i),\\
+ J&=(I+R_0)-\rho^{-1}(I+R)K .                                       \end{aligned}\tag{24}
+\] In particular the differential of the linear occupation term and the extra boundary terms come from the same identity.
+
+Each term in (24) after \(Q_i\) vanishes in maximal \(L^2\) for fixed \(g\) and is uniformly bounded there for normalized harmonic blocks. To check the first two corrections, the nonconstant multipliers satisfy \[
+ J_j=(1-p_j)^{-1}-\tau_j/(\rho-p_j),\qquad
+ |J_j|\le C(1+d_h/\lambda_j),\qquad
+ (RK-R_0)_j=-p_jJ_j.
+\] Indeed \(\rho-p_j\ge (1-p_j)/2\) and \(1-p_j\asymp\min(h\lambda_j,1)\). The eigenvalue shift in \(J_j\) costs at most \(Ch^2/(1-p_j)^2\). The martingale square bound is \(C(1-p_j^2)J_j^2\) by stationarity and Doob's inequality. This is bounded, and tends to zero at fixed degree since \(h d_h^2\to0\). The boundary cost at this degree is at most \(2h|J_j|\). Constants give zero in both cases.
+
+For the final term, the squared row norm of the kernel of \(hRK\) at degrees above \(b\) is at most \(C\sum_{\ell(j)>b}\lambda_j^{-2}\) by addition, as in the endpoint estimate of the accompanying proof. The vector \(g(F_i-1)\) has bounded spatial \(L^2\) norm. Each fixed coefficient tends to zero in maximal \(L^2\) for fixed \(g\) by (15), since the product of two harmonics is a finite harmonic polynomial. For its constant component use \[
+ \mathbb E\max_i|\langle F_i-1,1\rangle|^2=o(h).                       \tag{25}
+\] For a direct verification of (25), equation (4) and the small intersection set first give \(\sup_i\mathbb E\| \langle F_i-1,1\rangle\|^2=O(hd_h)\). A stronger maximal estimate follows from (7)--(8) with \(g=1\). Its endpoint is deterministically \(O(hd_h)\) by the return kernel bound. The local martingale costs \(O(h^2)\) in squared maximal norm. The return martingale has squared maximal norm bounded by \(Ch^2\) by the estimate in §3 below, which uses only single-time bounds. This proves (25) without using the conclusion of the spatial limit.
+
+\subsection{3. A bound uniform in the spatial degree}\label{a-bound-uniform-in-the-spatial-degree}
+
+The essential estimate is \[
+ \mathbb E\max_i\|\Pi_\ell B_i\|_2^2\le C d_\ell,                      \tag{26}
+\] where \(B_i\) is the distribution defined by (23). The local martingale \(N_i(g)\) is bounded in maximal \(L^2\) for any vector \(g\) with \(|g|\le1\), by boundedness of \(K\) on bounded functions and orthogonality in time. We prove the same for \(Q_i(g)\) and a limit for its tail when \(g\) is fixed.
+
+First the proof of (5) gives, for every real \(f\in L^2\), \[
+ \mathbb E|\langle F_i-1,f\rangle|^2
+ \le C h\sum_{k\ge1}\frac{|\langle f,\phi_k\rangle|^2}{\lambda_k}
+       +C h^2d_h^2\|f\|_2^2.                                        \tag{27}
+\] Indeed for disjoint caps the kernel is \(2im^2\mathcal C R_0\mathcal C\) up to a uniformly \(O(h^2d_h^2)\) error, including the \(O(h^2)\) mean correction. The remaining bounded kernel on intersecting caps costs \(O(h^2)\) in operator norm. This gives (27) also for tests with nonzero mean.
+
+Remove the most recent contacts in the return term by replacing \(F_{a-1}\) by \(F_{l(a)}\), with \(l(a)=(a-1-\lceil h^{-1}\rceil)_+\). The innovation before multiplication by \(-h/\rho\) changes by \(o(1)\) in \(L^2\), uniformly at each step and uniformly for \(|g|\le1\). Indeed in (9) one can take vector norms under the integrals. The same scalar majorant applies to the short sum and the same gradient bound to the long sum. The Hilbert-valued conditional mean minimizes mean squared distance. For any fixed finite truncation of \(R\), the same replacement is permissible because the discarded field has spatial \(L^1\) norm \(O(h)\), each fixed \(r_j\) is \(O(1/h)\) and the variance of \(\mathcal D_a\phi_j\) is \(O_j(h)\). Thus both the full and the tail martingales change by \(o(1)\) in maximal \(L^2\) for a fixed cutoff.
+
+For the retained field apply (11), (17) and (27) to \(g_c\phi_j\), summing over the components \(g_c\). The expected squared return innovation, restricted to \(\ell(j)>b\) and before the factor \(-h/\rho\), is bounded by \[
+ C\sum_{\ell(j)>b,\ k\ge1,c}
+   \frac{|a^c_{jk}|^2}{\lambda_j\lambda_k}+Ch d_h^3,\qquad
+ a^c_{jk}=\int g_c\phi_j\phi_k\,d\sigma .                             \tag{28}
+\] The error uses \(\sum_c\|g_c\phi_j\|_2^2\le1\) and \(\sum_{j\ge1}p_j/\lambda_j=O(d_h)\). The full double sum is at most one. In fact, use \(2/(\lambda_j\lambda_k)\le\lambda_j^{-2}+\lambda_k^{-2}\) and symmetry, followed by Bessel's inequality in \(k\), then \(\sum_j\lambda_j^{-2}=1\). Hence the series tail tends to zero for each fixed \(g\). The full bound works uniformly for every normalized degree block. Summing scaled variances and applying Doob's inequality proves the assertions about \(Q_i(g)\), and together with (24) yields (26).
+
+Here are the consequences in the original normalizations. At degree \(\ell\ge1\) the Poisson sum of §2 and the addition formula give \[
+ \mathbb E\sup_{t\le T}\|\Pi_\ell D_h(t)\|_2^2
+ \le C d_\ell\big(h+\lambda_\ell^{-1}\big),\qquad
+ \lambda_\ell=\ell(\ell+1).                                        \tag{29}
+\] In detail the martingale square costs \(C d_\ell h(1+p_\ell)/(1-p_\ell)\), and the endpoint square costs \(C d_\ell h^3 p_\ell^2/(1-p_\ell)^2\). In (29) and below \(p_\ell\) refers to degree when \(\ell\) is the index.
+
+Put \(c_i=e^{t_i}\rho^i\). Then \[
+ V_h^{(2)}(t_i)=c_iB_i+(1-c_i)D_h(t_i)/\sqrt h
+              +c_i(1-\mathbb EF_i)/h .
+\] By (26)--(29) the difference from \(B_i\) vanishes in maximal \(L^2\) at fixed degree. All terms have squared maximal norm at most \(C d_\ell\) in degree \(\ell\). The same conclusions hold with cap averaging, since the multiplier \(\mu_\ell\) of \(\mathcal C\) satisfies \(|\mu_\ell-1|\le C\min(1,h^2\lambda_\ell)\) and \[
+ |\mu_\ell-1|^2(1+1/(h\lambda_\ell))
+\] is uniformly bounded and tends to zero at fixed positive degree. Interpolation preserves the maximal bounds. Finally \(U_h=\sqrt h V_h^{(2)}-D_h\) gives \[
+ \mathbb E\sup_{t\le T}\|\Pi_\ell U_h(t)\|_2^2
+ \le C d_\ell\big(h+(1+\lambda_\ell)^{-1}\big).                       \tag{30}
+\] At degree zero one may use the smaller bound \(Ch\).
+
+\subsection{4. Joint identification of the two scales}\label{joint-identification-of-the-two-scales}
+
+For finitely many fixed test harmonics \(g\), the local martingales \(N_i(g)\) in (24) have joint limit \(\mathcal W(H(t))(g)\) together with the fixed \(S_j\) converging to the independent \(B_j\). We detail the changes to §4 of the accompanying proof. By (9) replace the old indicators as in §3, and write \(A=KF_{l(a)}\). On the support of the cap kernel \(|g(y)-g(x)|=O_g(h)\). Thus \[
+ K(g(F_{l(a)}-1))(x)=g(x)(A(x)-1)+O_g(hd_h).
+\] For \(z=X_{a-1}\), (10) and (12)--(13) give in \(L^1\) uniformly per step \[
+ \begin{aligned}
+ P[g(A-1)](z)&=o(1),\\
+ P[gg'(A-1)^2](z)&=(c(t_{l(a)})-1)P[gg'](z)+o(1),\\
+ P\left[g(A-1)
+      \frac{\phi_j-p_j\phi_j(z)}{\sqrt{1-p_j^2}}\right](z)&=o(1).
+ \end{aligned}                                                       \tag{31}
+\] Here \(g'\) denotes another test, \(c(t)=1+H'(t)\), and multiplication by a bounded fixed test preserves the density and total variation bounds for the measures used there. In the third line the contribution of the mean of \(A-1\) is \(o(1)\) by (12). Cumulative covariances follow by summing after multiplication by \(h^2/\rho^2\) or \(-h^2/\rho\). The centered part of \(P[gg'](X_{a-1})\) averages out in the second line, even with the deterministic bounded weights \(H'(t_{l(a)})\). Indeed the spectral variance estimate is still \(O(h)\) by bounding absolute covariances at lag \(k\) by \(Ce^{-2\kappa hk}\). This gives the bracket \(H(t)\langle g,g'\rangle\), uniformly by bounded increments. The mixed brackets vanish. The same jump and conditional variance bounds as in §4 there give the joint functional limit.
+
+Now use (15) and (25). For each fixed harmonic polynomial \(f\), \[
+ h^{-1/2}\langle F_i-1,f\rangle
+ =-\sum_{k\ge1}\gamma_k\langle f,\phi_k\rangle S_{i,k}+o(1)            \tag{32}
+\] in maximal \(L^2\), with a finite sum. At cutoff \(b\) the return martingale \(Q_i(g)\) has increments \[
+ -\sum_{\ell(j)\le b,\ j\ge1}
+   \frac{\sqrt{h(1-p_j^2)}\,r_j\tau_j}{\rho}
+    \frac{\langle F_{i-1}-1,g\phi_j\rangle}{\sqrt h}\Delta S_{i,j}.
+\] The first factor in each summand tends to \(\gamma_j\). By (32) and the fixed-mode conditional variance bound \(Ch^2\), the truncated process therefore differs in maximal \(L^2\) by \(o(1)\) from \[
+ \sum_{\ell(j)\le b,\ j\ge1,\ k\ge1}
+       \gamma_j\gamma_k a_{jk}\sum_{a=1}^i S_{a-1,k}\Delta S_{a,j},
+ \qquad a_{jk}=\int g\phi_j\phi_k\,d\sigma .                          \tag{33}
+\] For fixed \(g\) and \(b\), only finitely many \(k\) occur.
+
+To justify passage to the stochastic integrals, replace \(S_{a-1,k}\) by its value at the preceding endpoint of a deterministic time partition of mesh \(\eta\), rounded down to the grid. Use intervals of steps after one rounded endpoint up to and including the next. Each resulting maximal squared error is at most \(C(\eta+h^2)\) by Doob's inequality, the conditional variance bound and the second moment of the increments of \(S_k\). With this replacement the sum is a continuous path functional in the limit at fixed partition, since all limiting paths are continuous. The analogous Brownian integrals have maximal squared approximation error \(C\eta\) by the same argument. Thus (33) converges jointly with the local terms and fixed orientations to the corresponding sum of \(\int_0^t B_k\,dB_j\).
+
+By the Brownian integral isometry the terminal mean square of a sum of these integrals with deterministic coefficients is \(T^2/2\) times the sum of their squares. The series is square summable by (28). Consequently both the one-sided truncation in (33) and a symmetric degree truncation have the same limit in maximal \(L^2\). For the symmetric one, the product rule gives precisely \[
+ \tfrac12\sum_{j,k}\gamma_j\gamma_k a_{jk}
+       (B_j(t)B_k(t)-t\,1_{\{j=k\}}).
+\] This proves the claimed Wick interpretation, including the interactions between distinct modes. Its maximal mean square for normalized degree blocks is bounded by a constant independent of the output degree, by (28) and Doob's inequality. The same arguments prove convergence of the centered square truncations in \(L^2\) of the uniform path norm in every Hilbert space with \(\sum d_\ell w_\ell<\infty\), by summing the block bounds. The term \(\mathcal W(H(t))\) exists in those spaces by the same trace estimate.
+
+Equation (28) removes the prelimit cutoff after the fixed-cutoff passage. This proves all finite harmonic projections of (21) jointly, using (15) for \(D_h\) and (20) for \(U_h\). The bounds (26)--(29) allow removal of the output projection for \(D_h\) and both versions of the second-order field in the indicated trace classes. They also suffice for the orientation process with the additional factor \(\lambda_\ell\). These passages use the expected squared supremum of the omitted tail and bounded Lipschitz testing.
+
+\subsection{5. The spatial energy at critical regularity}\label{the-spatial-energy-at-critical-regularity}
+
+A first bound comes from (30) for \(\ell\le h^{-1}\) and the deterministic estimate \(\sup_t\|U_h(t)\|_2^2\le C/h\) for higher degrees. It gives \[
+ \mathbb E\sup_t\|U_h(t)\|_{-1/2}^2\le C .                            \tag{34}
+\] Indeed \((2\ell+1)/\sqrt{1+\lambda_\ell}\) is bounded, and on higher degrees the weight itself is at most \(h\). Hence for \(\ell w_\ell\to0\) the uniform tail in the weighted norm is small. This proves the remaining convergence in (21). The limit \(G\) has continuous paths in \(H^{-1/2}\) by its trace there and Doob's inequality.
+
+We now compute how much of (34) survives in arbitrarily high degrees. Use the weights \((\ell+1/2)^{-1}\) temporarily. For fixed \(R>0\) the multiplier \[
+ a_{h,R}(\ell)=\frac{1-e^{-2hR(\ell+1/2)}}{\ell+1/2}
+\] has the positive kernel, with \(d=|x-y|\) the chordal distance, \[
+ K_{h,R}(x,y)=\frac2d-\frac2{\sqrt{d^2+4\sinh^2(hR)}} .               \tag{35}
+\] Indeed the addition formula and the generating function \(\sum_{\ell\ge0}q^\ell P_\ell(z)=(1-2qz+q^2)^{-1/2}\) give the second kernel for \(q=e^{-2hR}\) with prefactor \(2\sqrt q\). Taking \(q\uparrow1\) by domination by \(2/d\) gives the first kernel. For fixed \(x\) the chordal radius \(d\) has density \(d/2\) on \([0,2]\). The mass is \(2(1-e^{-hR})\le2hR\). The positive operator and its kernel will carry the same symbol.
+
+We claim, uniformly in the two times in probability, \[
+ \langle U_h(v),K_{h,R}U_h(t)\rangle
+ \longrightarrow
+ J_R(v\wedge t),\quad
+ J_R(u)=2\int_0^2
+ \left(1-\frac x{\sqrt{x^2+R^2}}\right)(e^{uL(x)}-1)\,dx .              \tag{36}
+\]
+
+Here is the required multi-time version of (4). For at most four survival indicators evaluated at possibly different grid times, split the steps at the observation counts. In a block of length \(n_j\) let \(K_j\) be the union of the caps still required to be avoided. Stationarity gives the joint probability as \(\langle1,\prod_j T_{K_j}^{n_j}1\rangle\) with chronological product. The spectral projection bound in §2 of the accompanying proof gives \(\|T_K^n1-\rho_K^n1\|_2\le Ch\) uniformly. Telescoping from the right using the contractions bounds the total error by \(Ch\). Thus the joint probability is \[
+ \exp\left(-\sum_j n_j\sigma(K_j)\right)+O(hd_h)                      \tag{37}
+\] by (3). This argument includes repeated points and times. Define \(U_h^0(t_i)=\sqrt h U_h(t_i)\). In particular \[
+ \mathbb E[U_h^0(v,x)U_h^0(t,y)]
+ =\exp\left((v\wedge t)\frac{\sigma(C_x\cap C_y)}m\right)-1+O(hd_h)
+\] on the grid. Also, the covariance of two such products, at pairs \((x,y)\) and \((x',y')\), is \(O(hd_h)\) whenever all four cross distances between the pairs exceed \(4h\). This follows by expanding the centering and using additivity of the block areas in (37). Without separation the covariance is bounded.
+
+In (36) we integrate the product of the two \(U_h^0\) against the positive measure \(h^{-1}K_{h,R}(x,y)\,\allowbreak d\sigma(x)d\sigma(y)\). Its mass is at most \(2R\) and its two marginals are constant multiples of \(\sigma\). Two independent copies therefore give mass \(O_R(h^2)\) to failure of the cross-distance condition. The variance of the integral is \(O_R(hd_h+h^2)\). For its mean, the error contributes \(O_R(hd_h)\) and the main integrand vanishes for \(d>4h\). With \(d=2hx\), the radial density becomes \[
+ 2\left(1-\frac x{\sqrt{x^2+(\sinh(hR)/h)^2}}\right)\,dx.
+\] The overlap ratio tends to \(L(x)\) as in (12), giving (36) at each time pair by dominated convergence.
+
+For uniformity, removal of one cap changes \(A_i\) in \(L^1\) by at most \(m\). Thus \(U_h^0\) is uniformly bounded and is uniformly Lipschitz in time in \(L^1\), also under interpolation. The marginal mass bounds give a deterministic Lipschitz bound depending only on \(R,T\) for the left side of (36). A finite mesh gives uniform convergence in probability.
+
+The complementary multiplier is \(e^{-2hR(\ell+1/2)}/(\ell+1/2)\). By (30) the expectation of the uniform absolute contribution to the two-time inner product from degrees \(\ell>b\) with that multiplier is at most \[
+ C\sum_{\ell>b}e^{-2hR\ell}(h+\ell^{-2})\le C(1/R+1/b),\qquad b\ge1. \tag{38}
+\] For finitely many degrees the complementary multiplier converges to \((\ell+1/2)^{-1}\). The finite projections already converge jointly by §4. Now send \(b,R\to\infty\) and use the continuity of \(G\) in the critical norm. The deterministic function \(J_R\) converges uniformly to \(2\int_0^2(e^{uL(x)}-1)\,dx\). This proves (22) with the temporary weights. The difference between the two weight systems is \(O(\ell^{-3})\) at positive degree, so its contribution converges with the finite projections by (34) and the corresponding trace bound for \(G\). This gives (22) as written.
+
+\subsection{6. Necessity of the weights}\label{necessity-of-the-weights}
+
+For \(U_h\) suppose the weights are nonincreasing and \(n w_n\ge c>0\) along a subsequence. Fix \(t>0\) and set \(h=M/n\) on this subsequence, for a large constant \(M\). By (36) with \(R=1\) the weighted energy with multiplier \(a_{h,1}\) tends in probability to \(J_1(t)>0\). The degrees above \(n\) contribute at most \(C/(nh)=C/M\) deterministically. Choose \(M\) so that this is below \(J_1(t)/4\). For any fixed \(b\) the degrees up to \(b\) contribute \(o_{\mathbb P}(1)\) because \(a_{h,1}\le 2h\). With probability tending to one, the energy in \(b<\ell\le n\) in the proposed weights is therefore at least \[
+ \frac{w_n}{2h}\,\frac{J_1(t)}2\ \ge\ \frac{cJ_1(t)}{4M}.
+\] This contradicts tightness since compact sets have uniformly vanishing projection tails. Taking \(w_\ell=(1+\lambda_\ell)^{-1/2}\) gives the critical obstruction.
+
+For \(D_h\) the first positive grid point is a multiple of \(\delta_{X_1}-\sigma\), whose degree-\(\ell\) squared norm for \(\ell\ge1\) is exactly \(d_\ell\). This proves necessity for \(D_h\), and applying the derivative multiplier gives the orientation requirement.
+
+For either second-order field the limiting independent white component already forces summable weights. Indeed at any \(t>0\), condition on all \(B_j\). For each finite projection the conditional expectation of the exponential of minus its squared weighted norm is bounded by \[
+ \prod_{\ell\le b}(1+2H(t)w_\ell)^{-d_\ell/2}
+\] by integrating shifted independent Gaussians. If the weight trace diverges, so does the sum of \(d_\ell\log(1+2H(t)w_\ell)\), since \(H(t)>0\). The bound tends to zero, excluding a finite norm almost surely. The finite projections determine the only possible path limit, so tightness in that space is impossible even for the version using ordinary hit counts.
+\end{document}

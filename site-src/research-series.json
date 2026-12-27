@@ -398,6 +398,10 @@
       "title": "PC-91136 · A Liouville tank with a power bound for every local source",
       "summary": "For any fixed driving frequency in the specified range, a smooth tank can have velocity growth exponent at most 4/5 for every local source."
     },
+    "pc91137": {
+      "title": "PC-91137 · Spatial fluctuations and critical energy for first-contact charging",
+      "summary": "Rotational memory and the charge left across the sphere have a joint spatial limit. At critical resolution the smallest contacts leave extra energy."
+    },
     "pc91138": {
       "title": "PC-91138 · Uniform prism counts with obtuse angles and curved walls",
       "summary": "The first two terms counting sloshing modes extend to curved walls, obtuse angles and separated free segments, with a uniform error estimate."

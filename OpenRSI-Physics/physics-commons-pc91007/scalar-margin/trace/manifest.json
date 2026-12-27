@@ -1,0 +1,13 @@
+{
+  "problem": "PC-91007",
+  "issue": 9877,
+  "date": "2026-12-27",
+  "record": "derivation.md",
+  "complete": false,
+  "tools": [
+    "Codex GPT-6",
+    "Python",
+    "python-flint 0.9.0"
+  ],
+  "scope": "Selected mathematical developments and checks only. No raw session export."
+}
