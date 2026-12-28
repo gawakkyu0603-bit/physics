@@ -208,6 +208,60 @@ class PublicationRegressionTests(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 check_index(catalog, rel, soup)
 
+    def test_benchmark_return_links_preserve_paper_urls(self):
+        self.series_fixture()
+        for paper, expected in [('problem-1', ('../../openphysics-bench/index.html', 'Bench')),
+                                ('pc102', ('../index.html', 'Commons'))]:
+            for level in ('index', 'general', 'student', 'expert'):
+                soup = self.index_html(f'en/openrsi-physics/{paper}/{level}.html')
+                link = soup.select('.path a')[1]
+                self.assertEqual((link['href'], link.text), expected)
+
+    def test_index_supplements_survive_build_and_are_verified(self):
+        self.series_fixture()
+        layout = self.fixture.root / 'site-src/research-series.json'
+        series = json.loads(layout.read_text())
+        downloads = {'Proof & checks': 'downloads/pc101-check.pdf', 'ZIP': 'downloads/pc101-check.zip'}
+        series['standalone']['pc101']['index_downloads'] = downloads
+        layout.write_text(json.dumps(series))
+        for path in downloads.values():
+            self.fixture.write('docs/' + path, b'example')
+        self.build_successfully()
+        self.build_successfully()
+        rel = 'en/openrsi-physics/index.html'
+        soup = self.index_html(rel)
+        catalog = load_catalog(self.fixture.root)
+        check_index(catalog, rel, soup)
+        links = soup.select('.paper-index li p a')
+        self.assertEqual([(a.text, a['href']) for a in links],
+                         [(name, '../../' + path) for name, path in downloads.items()])
+        links[0].decompose()
+        with self.assertRaises(AssertionError):
+            check_index(catalog, rel, soup)
+        (self.fixture.root / 'docs' / downloads['ZIP']).unlink()
+        self.assertNotEqual(self.fixture.build().returncode, 0)
+        for invalid in ('downloads/pc102-check.pdf', 'downloads/pc101-ok/../../other.pdf'):
+            downloads['ZIP'] = invalid
+            layout.write_text(json.dumps(series))
+            with self.assertRaises(ValueError):
+                load_catalog(self.fixture.root)
+
+    def test_source_root_links_distinguish_files_and_directories(self):
+        paper = self.fixture.paper()
+        paper['source_path'] = 'stellar-physics/modes-research/v1'
+        self.fixture.fragments(paper, '<a href="{{SOURCE_ROOT}}">Sources</a>'
+                              '<a href="{{SOURCE_ROOT}}/paper/main.pdf">PDF</a>')
+        self.build_successfully()
+        rel = 'en/stellar-physics/modes/general.html'
+        soup = self.index_html(rel)
+        self.assertIn('/tree/main/', soup.find('a', string='Sources')['href'])
+        self.assertIn('/blob/main/', soup.find('a', string='PDF')['href'])
+        self.verify_successfully()
+        file = self.fixture.root / 'docs' / rel
+        file.write_text(file.read_text(encoding='utf-8').replace('/tree/main/', '/blob/main/'),
+                        encoding='utf-8')
+        self.assertIn('wrong blob or tree', str(verify_site(self.fixture.root)['errors']))
+
     def test_standalone_transition_preserves_guides_and_downloads(self):
         self.series_fixture()
         root = self.fixture.root
@@ -318,6 +372,42 @@ class PublicationRegressionTests(unittest.TestCase):
         insert_catalog_paper(papers, {"field": "new-field", "slug": "new"})
         self.assertEqual(papers[-1]["slug"], "new")
         self.assertEqual(papers[-3:-1], original[2:])
+
+    def test_material_update_survives_regeneration_on_every_reading_page(self):
+        paper = self.fixture.paper()
+        self.fixture.document(paper, "report", ".pdf")
+        self.fixture.document(paper, "archive", ".zip")
+        links = {"Expanded files": "https://example.org/tree/files",
+                 "Submission": "https://example.org/issues/1",
+                 "Earlier result": "https://example.org/issues/2"}
+        paper["material_update"] = dict(id="two-boundaries", title="Update & details",
+            summary="A new interval", documents={"report": "PDF", "archive": "Archive"}, links=links)
+        self.build_successfully()
+        self.build_successfully()
+        for audience in ("index", "general", "student", "expert"):
+            soup = self.index_html(f"en/stellar-physics/modes/{audience}.html")
+            self.assertEqual(len(soup.select("#two-boundaries")), 1)
+            panel = soup.select_one("#two-boundaries")
+            self.assertEqual(panel.h2.text, "Update & details")
+            targets = ["../../../downloads/modes-v1-report.pdf",
+                       "../../../downloads/modes-v1-archive.zip", *links.values()]
+            self.assertEqual([a["href"] for a in panel.select("a")], targets)
+            for href in targets:
+                self.assertEqual(len(soup.find_all("a", href=href)), 1)
+            self.assertTrue(soup.select_one('#downloads a[href$="main.pdf"]'))
+        self.verify_successfully()
+
+    def test_material_update_rejects_bad_references(self):
+        paper = self.fixture.paper()
+        update = paper["material_update"] = dict(id="update", title="Update", summary="Description")
+        for key, value in (("documents", {"missing": "No file"}),
+                           ("links", {"Bad URL": "javascript:void(0)"})):
+            with self.subTest(key=key):
+                update[key] = value
+                self.fixture.save()
+                with self.assertRaisesRegex(ValueError, "material_update"):
+                    load_catalog(self.fixture.root)
+                del update[key]
 
     def test_single_paper_without_supplement_or_optional_research_metadata(self):
         self.fixture.paper()
@@ -498,7 +588,7 @@ class PublicationRegressionTests(unittest.TestCase):
         (self.fixture.root / "docs" / optional["path"]).unlink()
         completed = self.fixture.build()
         self.assertNotEqual(completed.returncode, 0)
-        self.assertIn(optional["path"], completed.stdout + completed.stderr)
+        self.assertIn(str(Path(optional["path"])), completed.stdout + completed.stderr)
         report = verify_site(self.fixture.root)
         self.assertTrue(any("Configured document does not exist" in str(error) for error in report["errors"]))
 

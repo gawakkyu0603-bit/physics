@@ -169,6 +169,8 @@ def verify_site(root=ROOT):
                         checks["paper_source_links"] += 1
                         if not source_target.exists():
                             errors.append([rel, "missing source", str(source_target.relative_to(root))])
+                        elif source_target.is_dir() != (parsed.path.split('/')[3] == 'tree'):
+                            errors.append([rel, "source link uses the wrong blob or tree route", link])
                         continue
                     if (parsed.scheme, parsed.netloc) != (base_url.scheme, base_url.netloc):
                         continue

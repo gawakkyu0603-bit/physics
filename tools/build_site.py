@@ -69,6 +69,15 @@ def configure(root):
 def tr(lang,ja,en):return ja if lang=='ja' else en
 def url(page,target):return quote(os.path.relpath(DOCS/target,(DOCS/page).parent).replace(os.sep,'/'),safe='/')
 def papath(p,lang,name='index'):return paper_page_path(p,lang,name)
+
+def collection_link(p,page,lang):
+    # Benchmark papers keep their original published paths under openrsi-physics.
+    slug=p['field']
+    title=FIELDS_BY_SLUG[slug]['name'][lang]
+    if CATALOG.get('research_series') and slug=='openrsi-physics' and p['slug'].startswith('problem-'):
+        slug='openphysics-bench'
+        title=next(g['title'] for g in series_groups(CATALOG,lang) if g['slug']==slug)
+    return f'<a href="{url(page,lang+"/"+slug+"/index.html")}">{ea(title)}</a>'
 def ea(s):return escape(str(s),quote=True)
 
 def contained_path(base,relative):
@@ -131,7 +140,7 @@ def article_tokens(fragment,p,page,file):
         token=match.group(1)
         literal='{{'+token+'}}'
         if token=='SOURCE_ROOT':
-            target=source_url(p)
+            target=source_url(p,'blob' if fragment.startswith('/',match.end()) else 'tree')
             if target is None:
                 raise CatalogError(f'{file}: {{{{SOURCE_ROOT}}}} requires source_path for {p["field"]}/{p["slug"]} version {p["version"]}')
             return target
@@ -194,9 +203,27 @@ def audience_nav(p,page,lang,current=None):
     result+='</div></nav>'
     return result
 
+def primary_documents(p):
+    separate=p.get('material_update',{}).get('documents',{})
+    return [doc for doc in paper_documents(p) if doc['id'] not in separate]
+
+def material_update(p,page):
+    update=p.get('material_update')
+    if not update:return ''
+    links=[]
+    for identifier,label in update.get('documents',{}).items():
+        doc=document_for(p,identifier)
+        text=document_label({**doc,'label':label})
+        links.append(f'<a href="{url(page,doc["path"])}">{ea(text)}</a>')
+    for label,href in update.get('links',{}).items():
+        links.append(f'<a href="{ea(href)}">{ea(label)}</a>')
+    nav='<p>'+' · '.join(links)+'</p>' if links else ''
+    return (f'<section class="download-panel" id="{ea(update["id"])}">'
+            f'<h2>{ea(update["title"])}</h2><p>{ea(update["summary"])}</p>{nav}</section>')
+
 def downloads(p,page,lang):
     buttons=[]
-    for document in paper_documents(p):
+    for document in primary_documents(p):
         extension=Path(document['path']).suffix.lstrip('.').upper()
         badge=f' <span class="pdf-icon">{ea(extension)}</span>' if extension else ''
         style='button' if not buttons else 'button secondary'
@@ -254,12 +281,12 @@ def build_article(p,lang,audience):
     headings=''.join(f'<li><a href="#{ea(i)}">{ea(t)}</a></li>' for i,t in toc)
     metadata=''.join('<span>'+ea(p[key])+'</span>' for key in ('author','date') if p.get(key))
     metadata+='<span>'+ea(reading_label(p,audience,lang))+'</span>'
-    hero=f'''<section class="hero article-hero"><div class="hero-inner"><div class="path"><a href="{url(page,lang+'/index.html')}">Physics</a> / <a href="{url(page,lang+'/'+p['field']+'/index.html')}">{ea(FIELDS_BY_SLUG[p['field']]['name'][lang])}</a> / <a href="{url(page,papath(p,lang))}">{ea(p.get("short_title") or p["title"])}</a></div><p class="eyebrow">{ea(LABELS[audience][lang])}</p><h1>{ea(title)}</h1><div class="meta">{metadata}</div></div></section>'''
+    hero=f'''<section class="hero article-hero"><div class="hero-inner"><div class="path"><a href="{url(page,lang+'/index.html')}">Physics</a> / {collection_link(p,page,lang)} / <a href="{url(page,papath(p,lang))}">{ea(p.get("short_title") or p["title"])}</a></div><p class="eyebrow">{ea(LABELS[audience][lang])}</p><h1>{ea(title)}</h1><div class="meta">{metadata}</div></div></section>'''
     top=hero+audience_nav(p,page,lang,audience)
     bottomlinks=''.join(f'<a href="{url(page,papath(p,lang,a))}"><strong>{ea(LABELS[a][lang])}</strong><span>{ea(audience_description(p,a,lang))}</span></a>' for a in p['audiences'])
-    materials=''.join(f'<a href="{url(page,document["path"])}">{ea(document_label(document))}</a>' for document in paper_documents(p))
+    materials=''.join(f'<a href="{url(page,document["path"])}">{ea(document_label(document))}</a>' for document in primary_documents(p))
     toc_materials=f'<div class="toc-tools">{materials}</div>' if materials else ''
-    body=top+f'''<main id="main" class="reading-layout"><aside class="toc"><details open><summary>{tr(lang,'このページの目次','On this page')}</summary><ol>{headings}</ol>{toc_materials}</details></aside><div class="article-content" lang="{lang}">{fragment}{series_navigation(p,page,lang)}{downloads(p,page,lang)}<nav class="end-nav" aria-label="{tr(lang,'他の読み方','Other reading levels')}">{bottomlinks}</nav></div></main>'''
+    body=top+f'''<main id="main" class="reading-layout"><aside class="toc"><details open><summary>{tr(lang,'このページの目次','On this page')}</summary><ol>{headings}</ol>{toc_materials}</details></aside><div class="article-content" lang="{lang}">{fragment}{series_navigation(p,page,lang)}{downloads(p,page,lang)}<nav class="end-nav" aria-label="{tr(lang,'他の読み方','Other reading levels')}">{bottomlinks}</nav></div>{material_update(p,page)}</main>'''
     write(page,shell(page,lang,title,p['summary'][lang],body))
     plain=BeautifulSoup(fragment,'html.parser').get_text(' ',strip=True)
     BUILD_STATS[page]={'source_text_characters_including_tex':len(source_text),'source_words_including_tex':len(source_text.split()),'math_expressions':mathcount,'display_equations':len(article.select('.equation')),'figures':len(article.select('figure.diagram')),'tables':len(article.select('table')),'h2_sections':len(toc)}
@@ -287,6 +314,9 @@ def paper_index_list(papers,page,lang):
     for p in papers:
         summary=p.get('summary',{}).get(lang,'')
         description='<p>'+ea(summary)+'</p>' if summary else ''
+        if p.get('index_downloads'):
+            paths=p['index_downloads'].items()
+            description+='<p>'+' · '.join(f'<a href="{url(page,path)}">{ea(name)}</a>' for name,path in paths)+'</p>'
         label=(f"Paper {p['series_order']} — " if p.get('series') else '')+p['title']
         items.append(f'<li><h3><a href="{url(page,papath(p,lang))}">{ea(label)}</a></h3>{description}</li>')
     return '<ul class="paper-index">'+''.join(items)+'</ul>'
@@ -346,7 +376,7 @@ def catalog_page(lang,field=None,paper=None):
         return
     p=paper;page=papath(p,lang);title=p['title'];summary=p['summary'][lang]
     subtitle=p.get('subtitle','')
-    body=f'''<section class="hero"><div class="hero-inner"><div class="path"><a href="{url(page,lang+'/index.html')}">Physics</a> / <a href="{url(page,lang+'/'+p['field']+'/index.html')}">{ea(FIELDS_BY_SLUG[p['field']]['name'][lang])}</a></div><h1>{ea(title)}</h1><p class="lead">{ea(subtitle)}</p></div></section><main id="main" class="catalog">'''
+    body=f'''<section class="hero"><div class="hero-inner"><div class="path"><a href="{url(page,lang+'/index.html')}">Physics</a> / {collection_link(p,page,lang)}</div><h1>{ea(title)}</h1><p class="lead">{ea(subtitle)}</p></div></section><main id="main" class="catalog">'''
     body+='<section class="tldr catalog-summary"><h2>TL;DR</h2>'
     if summary:body+='<p>'+ea(summary)+'</p>'
     body+='<p>Three English guides cover the same research at different reading levels, including its assumptions, results, and open questions.</p></section>'
@@ -357,7 +387,7 @@ def catalog_page(lang,field=None,paper=None):
         body+=f'<section class="paper-feature"><div class="art">{graphic}</div><div class="info"><h2>About this paper</h2><p>{ea(subtitle)}</p><p class="subtle">{ea(" · ".join(metadata))}</p></div></section>'
     else:
         body+='<p class="catalog-intro">'+ea(' · '.join(metadata))+'</p>'
-    body+=series_navigation(p,page,lang)+reader_cards(p,page,lang)+scope_section(p,lang)+downloads(p,page,lang)
+    body+=series_navigation(p,page,lang)+reader_cards(p,page,lang)+scope_section(p,lang)+downloads(p,page,lang)+material_update(p,page)
     body+='</main>'
     write(page,shell(page,lang,title,summary or subtitle or title,body))
 
@@ -423,8 +453,12 @@ def publish_generated_files(existing_docs,previous):
     # When a paper moves to standalone maintenance, release ownership of its
     # guides and downloads even if the previous manifest still lists them.
     standalone = standalone_guide_paths(CATALOG)
-    for slug in CATALOG.get('research_series', {}).get('standalone', {}):
+    for slug,item in CATALOG.get('research_series', {}).get('standalone', {}).items():
         standalone.update((f'downloads/{slug}.pdf', f'downloads/{slug}.zip'))
+        for relative in item.get('index_downloads',{}).values():
+            if not contained_path(existing_docs,relative).is_file():
+                raise CatalogError(f'Missing index download: {relative}')
+            standalone.add(relative)
     for relative,record in previous.items():
         if relative in MANAGED_FILES or relative in standalone:continue
         target=contained_path(existing_docs,relative)

@@ -1,6 +1,6 @@
 # OpenPhysics-Bench
 
-[Physics research](../README.md) · [OpenRSI-Physics series](README.md) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/index.html)
+[Physics research](../README.md) · [OpenRSI-Physics series](README.md) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/openphysics-bench/index.html)
 
 These papers address numbered OpenPhysics-Bench and Frontier problems. Each submission thread records its review status. The archives and extracted files include the materials needed to reproduce the reported results.
 

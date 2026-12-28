@@ -569,7 +569,7 @@
     {
       "path": "en/openrsi-physics/pc268/expert.html",
       "role": "page",
-      "sha256": "28a94f7a2a7f6b5cf13b13cfbad4819b76fe1cd3a3df887fcb80ecee5bc71f75"
+      "sha256": "28d9a44c2647a984c30a6d31b9fef65a54661ff75a2ffc9a1a322df1e002d880"
     },
     {
       "path": "en/openrsi-physics/pc268/general.html",
@@ -584,7 +584,7 @@
     {
       "path": "en/openrsi-physics/pc268/student.html",
       "role": "page",
-      "sha256": "fab2b09abc5b2c819f8f0e5741b6650529f979bd77458606471f3ebcab794c00"
+      "sha256": "a8d4eef32bb75bbb963b0b547595568534313f9a7e46742232e27a64a03c8a54"
     },
     {
       "path": "en/openrsi-physics/pc273/expert.html",
@@ -949,142 +949,142 @@
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/expert.html",
       "role": "page",
-      "sha256": "30905f580b5f186d961ee0630e93080ec21a1dd637ade47c8388cb48f78781a8"
+      "sha256": "c7eed679a5a5bbc44b6b973b03bc7e2266eca3bac1eb8314c64a5dc5c36e6228"
     },
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/general.html",
       "role": "page",
-      "sha256": "77580046ec8af1ee7815fc6b241dd4d2794fd52f6fadc844a676d67e3d1a6895"
+      "sha256": "a2c6474a1571481b139363c7551ed03b06d15c84bfc835ba0fe183ebedabfee9"
     },
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/index.html",
       "role": "page",
-      "sha256": "6d6a70acce94f6352ff7e7dc187583468eb1935b2b5f406232575d1d348424de"
+      "sha256": "4501f6d07424be306f93e266b0a868969b7bb917b905657cc77f3b91c748b492"
     },
     {
       "path": "en/openrsi-physics/problem-17-kuramoto/student.html",
       "role": "page",
-      "sha256": "fa6995dfcc85f2d1f9b121ac53c1eed0dd3cadddd997ea9276ee22c6d8b226c5"
+      "sha256": "8916bfd21fb54789a6a29d567d7fbbf39af2ac1c9f2da65c09bc7767fe4147c6"
     },
     {
       "path": "en/openrsi-physics/problem-20-permanental-dominance/expert.html",
       "role": "page",
-      "sha256": "21806341712866cc0ee587dec6f6679c501d9f12b861985725307203391cb0b8"
+      "sha256": "7a9f9e02c0f0ef500f5f0441bef02825be4bb47a86bd92e7f73c267cb7ec8b01"
     },
     {
       "path": "en/openrsi-physics/problem-20-permanental-dominance/general.html",
       "role": "page",
-      "sha256": "add88732226593bbe6c0f909e71cf59f6c919aa1fd4c684c8a1e04aafb954a21"
+      "sha256": "bf3b953ec75551b131634338f64258943896b670f87ea829f2ae7101f37cb15f"
     },
     {
       "path": "en/openrsi-physics/problem-20-permanental-dominance/index.html",
       "role": "page",
-      "sha256": "d976e6ca7bfab7235fce25022343fedd93cd9ea3a87a73aa5b4c7ac8908a509f"
+      "sha256": "20ac15c0471255beee7d22346a4aede650c514dead62a9fe17315a704ae0b98d"
     },
     {
       "path": "en/openrsi-physics/problem-20-permanental-dominance/student.html",
       "role": "page",
-      "sha256": "ad065a85003a9cce7dd760f81df84430bbb27470280717ebdd90eaaca35a4218"
+      "sha256": "cfdcf08bb6031d95096fa15bada26bed1e655000cdb97a05619d440816502d2e"
     },
     {
       "path": "en/openrsi-physics/problem-34-central-configurations/expert.html",
       "role": "page",
-      "sha256": "43a64571a49e93a2c60dc4bc3e058e04db7783f95f6690ead48cc164d86f32b9"
+      "sha256": "0decfd7615960e5545977ed847dac18fda3f3605c5c66b66afe36d88b3254336"
     },
     {
       "path": "en/openrsi-physics/problem-34-central-configurations/general.html",
       "role": "page",
-      "sha256": "c5bceef6900f0e4468c5dbe3cc911f5386205ba5e3b6a87a50694f0fa46f4414"
+      "sha256": "c6785e55fffef805ce787eca40e02844845b8302baa16da9e0a74077e1729ab2"
     },
     {
       "path": "en/openrsi-physics/problem-34-central-configurations/index.html",
       "role": "page",
-      "sha256": "86220de1b67014d9ad55bf8174ee803029347de8cc3337a8f318606675d3a28b"
+      "sha256": "6b99785e478af480ff883eb348f9be386dc3f13cd86647aaa88932df70d3a480"
     },
     {
       "path": "en/openrsi-physics/problem-34-central-configurations/student.html",
       "role": "page",
-      "sha256": "a0faefd412766397d0829ecce3ac98d6d1f1246bb214e37316c601d4a97fdbb5"
+      "sha256": "7a6df1a58cb69bbd66a1bbd9dd6963ca77670ae04c4636eac9bed825a28e501e"
     },
     {
       "path": "en/openrsi-physics/problem-42-gluon-colour/expert.html",
       "role": "page",
-      "sha256": "f9b9f2d45f2455911952f1368c8c00202cbcf9817090dcf6c01e93bda53b371c"
+      "sha256": "54efef3956d9a0a858d9bd8826320c9d1032f02b721a6c83a3cb603ed3130736"
     },
     {
       "path": "en/openrsi-physics/problem-42-gluon-colour/general.html",
       "role": "page",
-      "sha256": "b0a541d00b73a918c96c8d4af12075be47e9490ef73b8b694376197217df1948"
+      "sha256": "5701d4feeefa6559495fbebd368a9996a3a4c8e6ececd77af0c38dae4fc250eb"
     },
     {
       "path": "en/openrsi-physics/problem-42-gluon-colour/index.html",
       "role": "page",
-      "sha256": "328af3cda31252c18d39eefd265bb4daa49f08eef068c2ef4e7ef5ab7ad8f262"
+      "sha256": "9607338f89513a82b107de2859b1c6707f43a24548136befbb160efff8609505"
     },
     {
       "path": "en/openrsi-physics/problem-42-gluon-colour/student.html",
       "role": "page",
-      "sha256": "a6a644bb1c59d097d3343d30cbdddf1826c4cbc7cadc46714960d08ee9bf725d"
+      "sha256": "3c2fa8ea02df41c3a8e1fb332b0e1e50471ed212b4b2514d01e1cf107d32f60f"
     },
     {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/expert.html",
       "role": "page",
-      "sha256": "9678ef7acc92b0c7dc9191a6fda58ace0ff5bb3012c17eb76252146e2761bcbe"
+      "sha256": "43df3d1e34a93f4e72576c1f6fcb3ad21fdcd6c2a3d8dfe33083f0a14a0bf2cf"
     },
     {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/general.html",
       "role": "page",
-      "sha256": "bc412fa53172e07c723c9a64405a7c4806a115908e1252712e8a90b1e21d7c2a"
+      "sha256": "a93dfa3e3233141f08d4fe009df01d3ad069f0bcb9960045590945a07e1a7ba6"
     },
     {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/index.html",
       "role": "page",
-      "sha256": "1589f792766d89fbdb7231a1461364533c9b6e9e195ff6ba179aee9699096d23"
+      "sha256": "ca354ead4275b9e6515bfeb0510a2db6adadcda0d4a1335b32e3cab4a3db1fb3"
     },
     {
       "path": "en/openrsi-physics/problem-5-hubbard-encoding/student.html",
       "role": "page",
-      "sha256": "432e744592698f345f77062e4657f23f6fea1a8f1f8e6417a44ca296a6c0d89b"
+      "sha256": "e91cfbb33536a0350f02a9fab4bda7ce29c11da2015ac328249414221afbbd91"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/expert.html",
       "role": "page",
-      "sha256": "0e5a4f0a5a306f1b71315c160c3358ec2e48dbfa5c734912d8e6cd5f825eabc6"
+      "sha256": "985a1d97364a3880cb6a7b802d5d2e235741457f4cc7490fc61fcf898b9bef30"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/general.html",
       "role": "page",
-      "sha256": "b168f2134ce34eee1702a61624cf718c5664571434e7584b4a15e170fbeb233b"
+      "sha256": "68a0f5ed8e00f9a1366dda3ae4810130b519593081bb08149e164f338049e390"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/index.html",
       "role": "page",
-      "sha256": "92ec345fcfef18e78f8d6e96f4f8cc6c4758b3fef380b21f945bf0197e2ec29c"
+      "sha256": "a02cdf6944d355ae8f6e3995b92da436159ca42093f206b637c6fff1e233ad24"
     },
     {
       "path": "en/openrsi-physics/problem-63-arboreal-gas/student.html",
       "role": "page",
-      "sha256": "28cdd20556a228485a284e25fb5beb070b0f1704d893fd8542bccf4c6761e7fe"
+      "sha256": "5f021a8817573a98d5f18f1b16476f398c7d7d6ece3eebb2514ca1f9e6c0af67"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/expert.html",
       "role": "page",
-      "sha256": "d0498026da6a2f83e00fbf67643ec103937043cd84c4920186770865489a23b4"
+      "sha256": "f3b4f896bb4fc755858a8a6fd651e021c8807fba0a75d1c2cf509301eeb8498e"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/general.html",
       "role": "page",
-      "sha256": "03dc1e1108deabcd77dcb57dc0b6a29b96111d3f964cfd0fb156d80bd4cd083c"
+      "sha256": "0970e7a3c8bb48accc0bcc10fc70ff96ed44f68da4c805c7f92d9b1462b1665f"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/index.html",
       "role": "page",
-      "sha256": "5d97de83e6a001fad1ce628b592faeca05bb957eee4c4b7f78d89ac746e59903"
+      "sha256": "a7ec66fd20b76ed16c7fefea49f7a6a98afcb65eefe72890a59ecee05675328f"
     },
     {
       "path": "en/openrsi-physics/problem-99-ppt-sharing/student.html",
       "role": "page",
-      "sha256": "364490577b80b46cfb5082b11bfc3c3715402c30a72a9f95236f8be7b08e3019"
+      "sha256": "bb4a546458247f294f67cdc5fa645d20e59f547c94d144cbdc4ac3f2dd15ea84"
     },
     {
       "path": "en/quantum-gravity/index.html",

@@ -864,8 +864,8 @@
     "h2_sections": 6
   },
   "en/openrsi-physics/problem-5-hubbard-encoding/general.html": {
-    "source_text_characters_including_tex": 2106,
-    "source_words_including_tex": 349,
+    "source_text_characters_including_tex": 2139,
+    "source_words_including_tex": 354,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
@@ -873,8 +873,8 @@
     "h2_sections": 7
   },
   "en/openrsi-physics/problem-5-hubbard-encoding/student.html": {
-    "source_text_characters_including_tex": 2213,
-    "source_words_including_tex": 350,
+    "source_text_characters_including_tex": 2246,
+    "source_words_including_tex": 355,
     "math_expressions": 8,
     "display_equations": 0,
     "figures": 0,
@@ -882,8 +882,8 @@
     "h2_sections": 7
   },
   "en/openrsi-physics/problem-5-hubbard-encoding/expert.html": {
-    "source_text_characters_including_tex": 2162,
-    "source_words_including_tex": 314,
+    "source_text_characters_including_tex": 2195,
+    "source_words_including_tex": 319,
     "math_expressions": 6,
     "display_equations": 0,
     "figures": 0,
@@ -918,8 +918,8 @@
     "h2_sections": 12
   },
   "en/openrsi-physics/problem-20-permanental-dominance/general.html": {
-    "source_text_characters_including_tex": 1892,
-    "source_words_including_tex": 300,
+    "source_text_characters_including_tex": 1925,
+    "source_words_including_tex": 305,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
@@ -927,8 +927,8 @@
     "h2_sections": 7
   },
   "en/openrsi-physics/problem-20-permanental-dominance/student.html": {
-    "source_text_characters_including_tex": 1958,
-    "source_words_including_tex": 296,
+    "source_text_characters_including_tex": 1991,
+    "source_words_including_tex": 301,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,
@@ -936,8 +936,8 @@
     "h2_sections": 7
   },
   "en/openrsi-physics/problem-20-permanental-dominance/expert.html": {
-    "source_text_characters_including_tex": 2102,
-    "source_words_including_tex": 300,
+    "source_text_characters_including_tex": 2135,
+    "source_words_including_tex": 305,
     "math_expressions": 1,
     "display_equations": 0,
     "figures": 0,

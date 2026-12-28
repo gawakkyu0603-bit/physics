@@ -50,6 +50,10 @@ def check_index(catalog, rel, soup):
     links = soup.select('.paper-index h3 > a[href]')
     assert [h.get_text(' ', strip=True) for h in headings] == [label(p) for p in expected], rel
     assert [target(rel, a) for a in links] == [paper_page_path(p, lang) for p in expected], rel
+    for link, paper in zip(links, expected):
+        downloads = link.find_parent('li').select('p a[href]')
+        assert [(a.get_text(strip=True), target(rel, a)) for a in downloads] == list(
+            paper.get('index_downloads', {}).items()), (rel, paper['slug'])
 
 
 def check_series(catalog, rel, soup, paper):

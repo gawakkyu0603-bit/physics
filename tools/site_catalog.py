@@ -142,7 +142,8 @@ def series_papers(catalog, slug):
         papers = [p for p in papers if not p['slug'].startswith('problem-')]
         for key, item in catalog['research_series']['standalone'].items():
             papers.append(dict(field=slug, slug=key, title=item['title'],
-                               summary={'en': item['summary']}))
+                               summary={'en': item['summary']},
+                               index_downloads=item.get('index_downloads', {})))
         papers.sort(key=lambda p: re.match(r'pc([0-9]+)', p['slug'])[1])
     return papers
 
@@ -223,6 +224,31 @@ def _normalize_documents(paper, label):
                 raise CatalogError(f'{label}.documents[{identifier}].page_count must be a positive integer')
         normalized.append(document)
     return normalized
+
+
+def _validate_material_update(paper, label):
+    update = paper['material_update']
+    label += '.material_update'
+    if not isinstance(update, dict):
+        raise CatalogError(f'{label} must be an object')
+    _slug(update.get('id'), f'{label}.id')
+    if update['id'] in ('main', 'downloads'):
+        raise CatalogError(f'{label}.id conflicts with the page layout')
+    for key in ('title', 'summary'):
+        if not isinstance(update.get(key), str) or not update[key].strip():
+            raise CatalogError(f'{label}.{key} must be a nonempty string')
+    for key in ('documents', 'links'):
+        items = update.get(key, {})
+        if not isinstance(items, dict) or not all(
+                isinstance(value, str) and value.strip() and name.strip() for name, value in items.items()):
+            raise CatalogError(f'{label}.{key} must map nonempty names to strings')
+    for identifier in update.get('documents', {}):
+        if document_for(paper, identifier) is None:
+            raise CatalogError(f'{label}: unknown document {identifier!r}')
+    for address in update.get('links', {}).values():
+        parts = urlsplit(address)
+        if parts.scheme != 'https' or not parts.hostname or parts.username is not None:
+            raise CatalogError(f'{label}.links requires absolute HTTPS addresses without credentials')
 
 
 def normalize_catalog(data):
@@ -314,6 +340,8 @@ def normalize_catalog(data):
             if not isinstance(scope, dict) or not isinstance(scope.get('en'), list) or not all(isinstance(s, str) for s in scope['en']):
                 raise CatalogError(f'{label}.scope must contain an en list of paragraphs')
         paper['documents'] = _normalize_documents(paper, label)
+        if 'material_update' in paper:
+            _validate_material_update(paper, label)
     catalog['all_papers'] = papers
     catalog['papers'] = select_latest_papers(papers)
     prefixes = {}
@@ -354,8 +382,17 @@ def load_catalog(root):
         except (OSError, json.JSONDecodeError) as exc:
             raise CatalogError(f'Cannot read research series {layout}: {exc}') from exc
         existing = {p['slug'] for p in data['papers'] if p['field'] == 'openrsi-physics'}
-        for slug in series['standalone']:
+        for slug, item in series['standalone'].items():
             if not re.fullmatch(r'pc[0-9]+(?:-[a-z0-9-]+)?', slug) or slug in existing:
                 raise CatalogError(f'Invalid or duplicate standalone PC entry: {slug}')
+            downloads = item.get('index_downloads', {})
+            if not isinstance(downloads, dict):
+                raise CatalogError(f'{slug}.index_downloads must map labels to file paths')
+            for name, value in downloads.items():
+                relative = safe_relative_path(value, f'{slug}.index_downloads')
+                if not name.strip() or not relative.startswith(f'downloads/{slug}-'):
+                    raise CatalogError(f'Invalid index download for {slug}: {relative}')
+            if len(set(downloads.values())) != len(downloads):
+                raise CatalogError(f'Duplicate index download for {slug}')
         data['research_series'] = series
     return normalize_catalog(data)

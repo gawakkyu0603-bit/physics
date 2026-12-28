@@ -943,9 +943,22 @@
           "A supplement to Issue 943 increases the guaranteed radius for the same two errors from 1/80000 to 1/400. The code can change with the perturbations. This analytical result leaves the best possible radius and the guarantee for arbitrary pairs open.",
           "Issue 1045 gives a sharp bound on the gain from right normalization. It also identifies six input dimensions with a worst-case code dimension of three, using the compression theorem of Abylkairov in Issue 945.",
           "The 19 December 2026 supplement to Issue 943 proves that the largest exact code has dimension three when each of the two specified errors changes by at most 0.07892 in operator norm. The code can depend on both changes. A four-dimensional code first becomes possible at a distance strictly between 0.24342 and 0.3443. The optimal radius for the existence of a three-dimensional code remains open.",
-          "A further supplement to Issue 943 extends the guarantee from Zhang and Cui’s 0.07944 to 0.09441 for the same pair. Each error can change independently by that much in operator norm, and the code may change with the pair. The first distance to a four-dimensional code lies strictly between 0.27125 and 0.343939591. Whether every pair in dimension eleven admits a three-dimensional code remains open.",
-          "Two frame families, phase selection and a sheared metric raise the guaranteed radius from 0.09445 to 0.116621 for the pair in Issue 943. The value 0.1166243 limits a specific retuning of the tests. The first distance to a four-dimensional code lies strictly between 0.2740396030 and 0.342201611. This bounds the guarantee of exactly three dimensions from above. The largest radius guaranteeing at least three remains unknown."
+          "A further supplement to Issue 943 extends the guarantee from Zhang and Cui’s 0.07944 to 0.09441 for the same pair. Each error can change independently by that much in operator norm, and the code may change with the pair. The first distance to a four-dimensional code lies strictly between 0.27125 and 0.343939591. Whether every pair in dimension eleven admits a three-dimensional code remains open."
         ]
+      },
+      "material_update": {
+        "id": "two-boundaries",
+        "title": "Update · Two boundaries for exact qutrit correction",
+        "summary": "Two frame families, phase selection and a sheared metric raise the guaranteed radius from 0.09445 to 0.116621 for the pair in Issue 943. The value 0.1166243 limits a specific retuning of the tests. The first distance to a four-dimensional code lies strictly between 0.2740396030 and 0.342201611. This bounds the guarantee of exactly three dimensions from above. The largest radius guaranteeing at least three remains unknown.",
+        "documents": {
+          "two-boundaries": "Update PDF",
+          "two-boundaries-archive": "Reproducibility ZIP"
+        },
+        "links": {
+          "Expanded files": "https://github.com/gawakkyu0603-bit/physics/tree/main/OpenRSI-Physics/physics-commons-pc273/two-boundaries/github-publication",
+          "Submission #10690": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10690",
+          "Earlier radius #8491": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8491"
+        }
       },
       "source_path": "OpenRSI-Physics/physics-commons-pc273/github-publication",
       "source_ref": "4a50ecd94635cdc44b86d5e6c4cd0b47988bd306",

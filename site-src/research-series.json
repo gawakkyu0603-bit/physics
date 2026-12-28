@@ -184,7 +184,7 @@
     },
     "pc91041": {
       "title": "PC-91041 · A finite diagram for isolated active-nematic bands",
-      "summary": "The number of isolated shear bands is uniformly bounded. At all but finitely many activities the count is even, and the two weak branches connect."
+      "summary": "The count is even at ordinary activities. Exceptional activities are locally finite for positive activity. Global finiteness and the connection between the two weak branches use Zhang and Cui's weak-activity result."
     },
     "pc91043": {
       "title": "PC-91043 · Compact saturation and a conditional uniqueness theorem for the friction pad",
@@ -280,7 +280,11 @@
     },
     "pc91098": {
       "title": "PC-91098 · The sharp wave resistance exponent on a disk by subharmonic comparison",
-      "summary": "The exponential rate of the least wave resistance on a disk lies strictly between 3.24805 and 3.249981."
+      "summary": "The exponential rate of the least wave resistance on a disk lies strictly between 3.24805 and 3.249981.",
+      "index_downloads": {
+        "Verification supplement": "downloads/pc91098-verification.pdf",
+        "Replication files": "downloads/pc91098-verification.zip"
+      }
     },
     "pc91099": {
       "title": "PC-91099 · Bounds and computability for the exchange of independent giant atoms",
@@ -340,7 +344,11 @@
     },
     "pc91119": {
       "title": "PC-91119 · Triangular elimination of the alternating vacuum for the half-filled Coulomb chain",
-      "summary": "A single dipole predicts the excitation gap of the half-filled Coulomb system with an exponentially small error uniform in the number of orbitals."
+      "summary": "A single dipole predicts the excitation gap of the half-filled Coulomb system with an exponentially small error uniform in the number of orbitals.",
+      "index_downloads": {
+        "Verification supplement": "downloads/pc91119-verification.pdf",
+        "Replication files": "downloads/pc91119-verification.zip"
+      }
     },
     "pc91120": {
       "title": "PC-91120 · An exact two-hole separation for the specified STO-3G algorithms",
@@ -352,7 +360,11 @@
     },
     "pc91122": {
       "title": "PC-91122 · Two transit curves determine the sharp radius error even with unknown contacts",
-      "summary": "Two transits of the same star give a sharp bound on the uncertainty in each planet radius, even when contact times are unknown."
+      "summary": "Two transits of the same star give a sharp bound on the uncertainty in each planet radius, even when contact times are unknown.",
+      "index_downloads": {
+        "Verification supplement": "downloads/pc91122-verification.pdf",
+        "Replication files": "downloads/pc91122-verification.zip"
+      }
     },
     "pc91123": {
       "title": "PC-91123 · Strict decrease of the inclination instability density near evection",
@@ -368,7 +380,11 @@
     },
     "pc91126": {
       "title": "PC-91126 · The cubic peak-speed delay as an effectively specified constant",
-      "summary": "With a fixed kinetic energy budget, the extra time needed for perfect mixing falls as the inverse cube of the peak speed limit."
+      "summary": "With a fixed kinetic energy budget, the extra time needed for perfect mixing falls as the inverse cube of the peak speed limit.",
+      "index_downloads": {
+        "Verification supplement": "downloads/pc91126-verification.pdf",
+        "Replication files": "downloads/pc91126-verification.zip"
+      }
     },
     "pc91127": {
       "title": "PC-91127 · Sharp resolution of the primordial oscillation from noisy Wilson coefficients",
@@ -376,7 +392,11 @@
     },
     "pc91128": {
       "title": "PC-91128 · A sharp level-set formula for the fourth-order critical-area penalty",
-      "summary": "Restricting a weakening fault patch to an ellipse increases its smallest critical area. A convergent formula determines the leading fourth-order coefficient."
+      "summary": "Restricting a weakening fault patch to an ellipse increases its smallest critical area. A convergent formula determines the leading fourth-order coefficient.",
+      "index_downloads": {
+        "Verification supplement": "downloads/pc91128-verification.pdf",
+        "Replication files": "downloads/pc91128-verification.zip"
+      }
     },
     "pc91129": {
       "title": "PC-91129 · A stronger population bound for strictly stable frictionless hopper arches",

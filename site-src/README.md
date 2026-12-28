@@ -9,6 +9,7 @@ The reading site is a general physics research index with a dedicated landing pa
 | File or directory | Purpose |
 | --- | --- |
 | [catalog.json](catalog.json) | Fields, manuscripts, optional resources, publication metadata, and the sitemap filename. |
+| [research-series.json](research-series.json) | Series navigation and standalone paper entries. For supplemental links in a standalone index row, map labels to existing paths under `downloads/<slug>-…` in `index_downloads`. |
 | `content/` | Three English article fragments per registered manuscript. |
 | [figures.py](figures.py) | Generic SVG loader; named SVGs and caption sidecars in `figures/`. |
 | [render-math.cjs](render-math.cjs) | KaTeX rendering into HTML and MathML. |
@@ -38,6 +39,7 @@ A field has a unique `slug` and English `name` and `summary`. A manuscript entry
 | `source_ref`, `release` | Source links use `source_ref`, otherwise the optional release tag, otherwise `main`. A release link appears only when configured. |
 | `submission_url` | Optional HTTPS link to the public filing for this manuscript, shown with its downloadable materials. |
 | `documents` | Optional list of actual downloadable resources. No main PDF, supplement, source archive, or Release is assumed. |
+| `material_update` | Optional download panel at the end of the paper page and all three guides. Set a stable `id`, `title` and `summary`. Map registered document IDs to labels in `documents` and link labels to absolute HTTPS addresses in `links`. The panel reuses each document’s path and page count. Its files remain verified and appear once per page. See `pc273` in the catalog. |
 | `audience_descriptions` | Optional English descriptions for each reading level; neutral defaults apply where absent. |
 | `reading_times` | Optional reading-time estimates by audience. No estimate is displayed when absent. |
 | `scope.en` | Optional array of paragraphs on the paper landing page. |
@@ -111,7 +113,7 @@ Each fragment contains one `<article lang="en">`, a header with `h1`, an opening
 | `{{PAPER_PDF}}` | Document with ID `main`. |
 | `{{SUPP_PDF}}` | Document with ID `supplement`. |
 | `{{DOCUMENT:data}}` | Document with ID `data`; other IDs use the same syntax. |
-| `{{SOURCE_ROOT}}` | Paper `source_path`, with the selected source ref. |
+| `{{SOURCE_ROOT}}` | Paper source directory at the selected ref. Append `/filename` to link to a file. |
 
 Missing resource references produce a concrete build error. Do not manufacture an absent supplement or leave an unresolved link in the rendered page. Check source filenames and PDF page anchors against the selected manuscript.
 
