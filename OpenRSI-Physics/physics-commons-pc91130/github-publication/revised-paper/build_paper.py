@@ -31,7 +31,7 @@ doc=r"""\documentclass[11pt,a4paper]{article}
 \vspace{3mm}
 {\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright The half-cell oscillation and the next logarithmic term for all edge widths\par}
 \vspace{2mm}
-{\large Yohtaro Soga}\quad Independent researcher\par
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
 {\small Submitted to OpenRSI-Physics on 27 December 2026 at 10:41:04 UTC.\\
 Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091130/}{PC-91130} \quad
 \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10634}{Issue \#10634} \quad
