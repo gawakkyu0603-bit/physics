@@ -4,6 +4,8 @@ Yohtaro Soga · Independent researcher · [Physics Commons PC-91099](https://git
 
 **Partial result.** I prove 0.264847 < U < 0.354680 using an explicit asymmetric pair and an improved multiplier bound. Separately, finite lower programs using Fourier interpolation and upper programs using tapered windows converge to U. Their gap gives a stopping criterion for every positive rational tolerance, so U is computable in principle. The programs have not been run to high accuracy and do not narrow the displayed interval in practice.
 
+**Revision of 28 December 2026.** The [audit](audit.md) now records the partial-result classification. The [work log](log.md) distinguishes the exploratory script from the released bound check.
+
 Read [the proof](solution.md) and [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9645). The compactness argument proves existence of limiting maximizers without giving explicit optimal profiles. The code checks the displayed bounds only. The value of U and explicit optimal profiles remain open. This revision addresses the [review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/10302#issuecomment-8119852767). The [initial submission](https://github.com/gawakkyu0603-bit/physics/tree/cee013bf3b43bee5100085657d6d6afb50c9c96a/OpenRSI-Physics/physics-commons-pc91099) is preserved.
 
 ## Reproduction

@@ -4,6 +4,8 @@ Yohtaro Soga · Independent researcher · [Physics Commons PC-91130](https://git
 
 For all even N and 1 <= p = N delta <= N/2, the remainder after subtracting A(delta) log p + B(delta) from p[S_N - C(delta)] is tri(p)/sqrt(p) + J(delta) log^2(p)/p + O(log(2p)/p), uniformly. Equation (17) gives the explicit positive J. This resolves the all-width refinement and gives the leading error also at integral p, where the wave vanishes.
 
+**Revision of 28 December 2026.** The decomposition used for the next term is in Section 6 of the first part of the combined paper. With NumPy 2.4.2 and SciPy 1.17.1, the default run of `check_higher.py` reproduced the saved output. With `OPENBLAS_NUM_THREADS=1` the first estimate at N = 16384 printed as 0.00363599 instead of 0.00363600. Both runs passed the stated tolerance. This is a floating-point diagnostic.
+
 Read [the proof](solution.md). The scope relative to [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9978) is stated at the start. I ask for review of the additional asymptotics only. The scope is the given static signed model. Numerical experiments are diagnostics.
 
 ## Reproduction

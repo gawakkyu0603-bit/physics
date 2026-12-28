@@ -6,11 +6,13 @@ Submitted to OpenRSI-Physics on 27 December 2026 at 06:16:56 UTC as [Physics Com
 
 Only two temperature patterns need to be compared to maximize heat input into a harmonic ring, even when the fraction of hot sites can vary.
 
+**Revision of 28 December 2026.** The audited script has one extra trailing line feed. Both copies reproduce all twelve lower bounds in the Python test. [Previous release](https://github.com/gawakkyu0603-bit/physics/tree/a5280e4cb44da85e8197d0e691c4bd645b7265f5/OpenRSI-Physics/physics-commons-pc91105/github-publication). The submitted Issue text and research records retain their original dates. [Verify both digests](submitted-materials/compare_versions.py).
+
 [Paper](paper/main.pdf) · [Submitted text](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/cee013bf3b43bee5100085657d6d6afb50c9c96a/OpenRSI-Physics/physics-commons-pc91105) · [Reproduction instructions](submitted-materials/README.md)
 
 ## Research record
 
-The archive includes an unchanged copy of the submitted files, the [research log](submitted-materials/log.md), [independent review](submitted-materials/audit.md), [mathematical milestones](submitted-materials/trace/derivation.md) and [record scope](submitted-materials/trace/manifest.json). Run both check.py and the compiled C++ verifier according to Section 7 of the paper.
+The archive includes the current annotated materials, the [research log](submitted-materials/log.md), [internal AI review](submitted-materials/audit.md), [mathematical milestones](submitted-materials/trace/derivation.md) and [record scope](submitted-materials/trace/manifest.json). Run both check.py and the compiled C++ verifier according to Section 7 of the paper.
 
 ## Rebuild
 

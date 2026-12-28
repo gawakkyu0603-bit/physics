@@ -4,6 +4,8 @@ Yohtaro Soga · Independent researcher · [Physics Commons PC-91105](https://git
 
 For all allowed parameters the steady hot input is bounded by the better of the alternating and paired words. Only a maximizing candidate, up to translation and repetition, gives equality. I use a binary cubic spectral comparison, scalar factorization, interval enclosures and a separate rational weak-coupling bound.
 
+**Revision of 28 December 2026.** The audited script has one extra trailing line feed. Both copies reproduce all twelve lower bounds in the Python test. Run `python -B compare_versions.py` to verify both file digests without changing any files.
+
 Read [the proof](solution.md). The scope relative to [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9729) is stated at the start. Computer-assisted proof under the binary64 conditions of Section 7. Both the compiled and Python verifiers are required. All 32 regions closed in 915338 tests. The separate weak certificate gives twelve positive margins.
 
 ## Reproduction

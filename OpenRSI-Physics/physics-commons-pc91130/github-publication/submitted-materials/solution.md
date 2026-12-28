@@ -407,7 +407,7 @@ $$
 
 ## 9. The resulting mass term
 
-We record the explicit contributions to $\mathcal L_p(v^+)$ beyond $p C(\delta)+A(\delta)\log p+B(\delta)+\operatorname{tri}(p)/\sqrt p$, retaining only terms larger than $O(\log(2p)/p)$. Use the decomposition of §6 in [the main proof](proof.md).
+We record the explicit contributions to $\mathcal L_p(v^+)$ beyond $p C(\delta)+A(\delta)\log p+B(\delta)+\operatorname{tri}(p)/\sqrt p$, retaining only terms larger than $O(\log(2p)/p)$. Use the decomposition in [Section 6, Summing the ramp](#6-summing-the-ramp), in the first part of this paper.
 
 **The half-line terms.** The $\sqrt N W_j$ part contributes an additional $16c_*\log^2p/p$ by (18). The $\beta W_j/\sqrt N$ part contributes
 $$

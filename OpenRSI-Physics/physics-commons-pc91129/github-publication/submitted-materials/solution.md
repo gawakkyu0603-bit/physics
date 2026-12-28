@@ -4,7 +4,7 @@
 $$
  W\le N\operatorname{arsinh}(101/237)+O(1).
 $$
-Sections 1–6 establish the preliminary bounds. Part II gives a third rank test and Part III sharpens it. The existence of arbitrarily wide stable clogs remains open.
+These bounds are asymptotic. Trimming the ends of the angle runs can incur a large cumulative loss. We do not evaluate that constant here, so the leading coefficient alone gives no finite-size threshold for an improvement. Sections 1–6 establish the preliminary bounds. Part II gives a third rank test and Part III sharpens it. The existence of arbitrarily wide stable clogs remains open.
 
 ## Part I. The first two layers
 
@@ -245,7 +245,7 @@ The spacing inequality (4) and $s=q+h+p+O(1)$ in §6 give $m-\lambda\le s+2h+p+O
 $$
  8m+\lambda\le6c+3q+3s+3h+3p+O(1)=6(c+s)+O(1).
 $$
-Since $\lambda\ge-O(1)$ and $N=m+1+s+c$, this proves the population bound. The same midpoint estimate as in [Zhang and Cui, §10](https://github.com/DelicateNorman/hopper-arches/blob/5c4e9778f5fb1210fdbd5d240e87065a9a89f9c7/Part I) gives the stated width coefficient.
+Since $\lambda\ge-O(1)$ and $N=m+1+s+c$, this proves the population bound. The same midpoint estimate as in [Zhang and Cui, §10](https://github.com/DelicateNorman/hopper-arches/blob/5c4e9778f5fb1210fdbd5d240e87065a9a89f9c7/proof.md#L179) gives the stated width coefficient.
 
 # Part III. Sharpening the count with contact triangles
 

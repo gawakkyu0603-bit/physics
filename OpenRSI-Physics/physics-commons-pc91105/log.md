@@ -1,5 +1,7 @@
 # PC-91105 research and verification record
 
+**Version note, 28 December 2026.** The checksum table below records the audited copy of `check.py` (2,706 bytes). The distributed copy (2,705 bytes) has SHA-256 `4288f6e6101047968520cd86fd77d5f0292f2e67bf12eca2fbfc7c48ab60206a`, as in [SHA256SUMS](SHA256SUMS). Both end in LF. The audited copy has one more LF at the end. The two versions reproduced the same twelve lower bounds and PASS line with CPython 3.14.11. This comparison covers the Python check only. See [the byte comparison](compare_versions.py).
+
 All dates are 2026-12-27, times UTC, minute resolution. This is a chronological record of work and evidence. The proof and reproducibility instructions are in `solution.md`. The record omits unrelated work, raw session data and intermediate command output. No external posts or edits were made.
 
 | Time | Activity and result |

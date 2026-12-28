@@ -14,14 +14,30 @@ def near(r):
 def up(r):return near(r)+2
 def low(r):return near(r)-2
 
+# Compare exact, outward-rounded endpoints even when the input balls overlap.
+def lower_min(a,b):
+    x,y=a.lower(),b.lower()
+    assert x.is_finite() and y.is_finite() and x.is_exact() and y.is_exact()
+    return x if x<y else y
+
+def upper_max(a,b):
+    x,y=a.upper(),b.upper()
+    assert x.is_finite() and y.is_finite() and x.is_exact() and y.is_exact()
+    return x if x>y else y
+
 def build():
     # Cell grid, affine coefficient data scaled by S
     grids=[]
     for j in range(N+1):
         a=[arb(0)]
-        while a[-1] < P/2:
-            h=(arb('.054')+max(arb(0),a[-1]*max(1,j)-arb('.84'))/4)/max(1,j)
-            a.append(min(a[-1]+h,P/2))
+        while True:
+            h=(arb('.054')+arb(0).max(a[-1]*max(1,j)-arb('.84'))/4)/max(1,j)
+            t=a[-1]+h
+            if t>P/2:
+                a.append(P/2)
+                break
+            assert a[-1]<t<P/2
+            a.append(t)
         if j:a=[-v for v in a[:0:-1]]+a
         cell=[]
         for i,u in enumerate(a):
@@ -36,7 +52,8 @@ def build():
             R=2*x*abs(x.sin())/P**2
             W=sum(R/(k*k*(k*k-(x/P)**2)) for k in range(N+1,2*N+2))
             W+=R*2/(3*(2*N+1)**3)
-            pad=max((u-a[i-1] if i else 0),(a[i+1]-u if i<len(a)-1 else 0))
+            pad=upper_max(u-a[i-1] if i else arb(0),
+                          a[i+1]-u if i<len(a)-1 else arb(0))
             cell.append((x,u,A,near(s),up(W),up(pad**2/4)))
         grids.append(cell)
     return grids
@@ -171,7 +188,7 @@ def narrow():
         m=arb(1)
         for j in range(320):
             x=arb(j)/200;y=arb(j+1)/200
-            m=min(m,(1-x.cos()+(-e*y).exp())/(1+y*y/3))
+            m=lower_min(m,(1-x.cos()+(-e*y).exp())/(1+y*y/3))
         assert 0<m<arb('.24') and n*m*(1-arb('.51')*m)/4>C
     print('narrow-band subintervals',64)
 if __name__=='__main__':

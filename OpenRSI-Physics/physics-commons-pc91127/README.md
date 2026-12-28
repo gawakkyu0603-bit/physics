@@ -4,6 +4,8 @@ Yohtaro Soga · Independent researcher · [Physics Commons PC-91127](https://git
 
 The limit is 2Y/sinh(pi Y), where Y > 1 is specified by equations (1) and (2) of the proof. It lies strictly between 0.08459146592637892455 and 0.08459146592637892456. Simultaneous control of polynomial growth on the interval, on the circle and at infinity gives the sharp transition. The formula extends to tolerances exp(-tau N) for 0 < tau < log(3+sqrt(8)).
 
+**Revision of 28 December 2026.** The Physics Commons review of the proposal also gives the lower bound near 0.08459. The matching upper bound proves convergence to that value. See [the review](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794#issuecomment-8115694972) and the [source chronology](log.md#source-clarification-28-december-2026).
+
 Read [the proof](solution.md). The scope relative to [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794) is stated at the start. Only the observable in the question is addressed. The analytic proof establishes the limit. The rational check encloses its value and does not require any finite-size extrapolation.
 
 ## Reproduction

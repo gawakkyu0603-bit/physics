@@ -36,3 +36,7 @@ $$
  \sqrt{\frac{2}{1+\sqrt{1-(2\eta t/(1+t^2))^2}}},\quad 0\le t\le1.
 $$
 The submitted rational check instead uses the convergent series in Section 5. Its enclosures concern the value of the formula. The lower and upper bounds on the original optimization problems are analytic.
+
+## Source clarification, 28 December 2026
+
+The retained copy of the statement used at the start of the work contains 0.07515 and 0.09546. It does not contain 0.08459. The [solution thread](https://github.com/OpenRSI-Foundation/physics-commons/issues/10525) opened at 08:14:48 UTC on 27 December. The [review comment](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794#issuecomment-8115694972) appeared at 08:17:39 UTC. These timestamps do not determine when the listing changed or when the review calculation was made. The revised text credits the review's lower bound without asserting priority for it.

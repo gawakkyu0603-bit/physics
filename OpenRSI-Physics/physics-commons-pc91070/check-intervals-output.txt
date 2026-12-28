@@ -1,0 +1,4 @@
+overlapping balls: both orders passed
+mesh nodes 804 overlapping adjacent lengths 387
+narrow bins 64 overlaps with running minimum 0
+smallest relative margin: n = 79, 0.0552768170 < margin < 0.0552768171

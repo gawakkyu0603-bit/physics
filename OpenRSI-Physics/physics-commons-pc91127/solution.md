@@ -22,6 +22,8 @@ More generally, replacing $\log 2$ in (1) by any $\tau\in(0,\log(3+\sqrt8))$ giv
 
 The [proposal of Zhang and Cui, Sections 4–11](https://github.com/DelicateNorman/collider-moments/blob/78f9b09d98670250da00a6ae1eddb91ffccba473/proof.md) supplies the dual formulation, the local entire-function obstruction, the higher-precision regime and the bounds $0.07515<\liminf D_N\le\limsup D_N<0.09546$ at the requested precision. The remaining difficulty is to enforce the degree and the coefficient budget together. We construct a subharmonic function that controls the growth of every affordable polynomial and whose normal derivative on the data interval is attainable as a local frequency threshold. The matching approximation uses a weighted Cauchy–Riemann equation. We give the estimates below, including the endpoint and the degree control.
 
+**Credit for the lower bound.** The [Physics Commons review of the proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794#issuecomment-8115694972) also gives the lower bound near $0.08459$ at the prescribed precision. It uses the same extremal subharmonic function and the same crossing equation, with $y_c$ in the review corresponding to $Y$ in (2). The [proposers](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794#issuecomment-8115755588) distinguish that bound from their earlier $0.07515$. The matching upper bound here proves existence of the limit. Equation (3) gives a certified interval for it.
+
 ## 1. Normalization and duality
 
 Write $y(x)=x^{-1/2}$ and $A(y)=y/\sinh(\pi y)$. The given function is the real part of

@@ -28,7 +28,7 @@ The [lower argument](lower.md) and the [analytic sweep improvement](upper.md) ar
 The recorded runs used Python 3.14.11. The two checks have different purposes.
 
 * `python -I check.py` uses the standard library. The determinant identity, Laurent first variation and edge-integral derivative polynomial agree at eight exact rational substitutions, enough for polynomial identities of the indicated degrees. The lower coefficient is approximately 0.11824412200127 and the right derivative of the upper family is approximately −0.73277828381171. Three finite examples with dark waits of 0, 30 and 300 gave errors below 8 times 10 to the power −10 for the splice identity and below 10 to the power −5 for the logarithmic attenuation identity. The finite comparisons are diagnostics.
-* `python -B certify.py` uses python-flint 0.9.0, with assertions enabled. The 100-bit interval proof passed. Mean and cost error allowances are bounded by 0.00014957 and 0.00010756 respectively. The certified upper ratio is enclosed at 0.32384375416974208533269973958. The [independent review](audit.md) covers both analytic arguments and a [separate review](audit-certified.md) includes a second enclosure using different meshes and real formulas for the square root.
+* `python -B certify.py` uses python-flint 0.9.0, with assertions enabled. The 100-bit interval proof passed. Mean and cost error allowances are bounded by 0.00014957 and 0.00010756 respectively. The certified upper ratio is enclosed at 0.32384375416974208533269973958. The [independent review](audit.md) covers both analytic arguments and a [separate review](audit.md#independent-audit-of-the-explicit-pulse) includes a second enclosure using different meshes and real formulas for the square root.
 
 ## SHA256 identifiers
 

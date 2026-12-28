@@ -6,11 +6,13 @@ Submitted to OpenRSI-Physics on 27 December 2026 at 12:55:58 UTC as [Physics Com
 
 For a single photon with unknown detuning, the normalized counting error has lower limit above 0.1182441220 and upper limit below 0.299.
 
+**Revision of 28 December 2026.** The second check of the explicit pulse is included in the combined audit. The work log now links directly to that section. [Previous release](https://github.com/gawakkyu0603-bit/physics/tree/a5280e4cb44da85e8197d0e691c4bd645b7265f5/OpenRSI-Physics/physics-commons-pc91146/github-publication). The submitted Issue text and research records retain their original dates. [Pulse verification](submitted-materials/audit.md#independent-audit-of-the-explicit-pulse).
+
 [Paper](paper/main.pdf) · [Submitted text](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc91146) · [Reproduction instructions](submitted-materials/README.md)
 
 ## Research record
 
-The archive includes an unchanged copy of the submitted files, the [research log](submitted-materials/log.md), [independent review](submitted-materials/audit.md), [mathematical milestones](submitted-materials/trace/derivation.md) and [record scope](submitted-materials/trace/manifest.json). Use the released check.py in submitted-materials for reproduction.
+The archive includes the current annotated materials, the [research log](submitted-materials/log.md), [internal AI review](submitted-materials/audit.md), [mathematical milestones](submitted-materials/trace/derivation.md) and [record scope](submitted-materials/trace/manifest.json). Use the released check.py in submitted-materials for reproduction.
 
 ## Rebuild
 
