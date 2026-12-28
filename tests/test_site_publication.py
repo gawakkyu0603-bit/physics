@@ -16,10 +16,13 @@ import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
+from bs4 import BeautifulSoup
+
 REPOSITORY = Path(__file__).resolve().parents[1]
 TOOLS = REPOSITORY / "tools"
 sys.path.insert(0, str(TOOLS))
 
+from check_public_presentation import check_index  # noqa: E402
 from site_catalog import load_catalog  # noqa: E402
 from import_public_bundle import insert_catalog_paper  # noqa: E402
 import submit_indexnow  # noqa: E402
@@ -151,6 +154,86 @@ class PublicationRegressionTests(unittest.TestCase):
         report = verify_site(self.fixture.root)
         self.assertEqual(report["error_count"], 0, json.dumps(report["errors"], indent=2))
         return report
+
+    def series_fixture(self):
+        fixture = self.fixture
+        fixture.catalog['fields'].append(dict(slug='openrsi-physics',
+            name={'en': 'Commons'}, summary={'en': 'Example'}))
+        layout = {'collections': [
+            dict(slug='openrsi-physics', title='Commons', summary='Example'),
+            dict(slug='openphysics-bench', title='Bench', summary='Example')],
+            'standalone': {'pc101': dict(title='Independent guide', summary='Example')}}
+        fixture.write('site-src/research-series.json', json.dumps(layout))
+        for name in ('index', 'general', 'student', 'expert'):
+            fixture.write(f'docs/en/openrsi-physics/pc101/{name}.html', 'Independent guide')
+        fixture.paper('star')
+        fixture.paper('pc102', field='openrsi-physics')
+        fixture.paper('problem-1', field='openrsi-physics')
+        self.build_successfully()
+        return load_catalog(fixture.root)
+
+    def index_html(self, rel):
+        return BeautifulSoup((self.fixture.root / 'docs' / rel).read_text(), 'html.parser')
+
+    def test_series_home_checks_counts_order_and_destinations(self):
+        catalog = self.series_fixture()
+        for rel in ('index.html', 'en/index.html'):
+            soup = self.index_html(rel)
+            check_index(catalog, rel, soup)
+            cards = soup.select('.series-entry')
+            self.assertEqual([a.h2.text for a in cards], ['Commons', 'Bench', 'Stellar physics'])
+            self.assertIn('Browse 2 papers', cards[0].span.text)
+            self.assertIn('View the paper', cards[1].span.text)
+            cards[0]['href'] = cards[1]['href']
+            with self.assertRaises(AssertionError):
+                check_index(catalog, rel, soup)
+            soup = self.index_html(rel)
+            soup.select_one('.series-entry span').string = 'Browse 3 papers'
+            with self.assertRaises(AssertionError):
+                check_index(catalog, rel, soup)
+
+    def test_separate_benchmark_and_standalone_paper_indexes(self):
+        catalog = self.series_fixture()
+        for slug, titles in [('openphysics-bench', ['Problem-1 research']),
+                             ('openrsi-physics', ['Independent guide', 'Pc102 research'])]:
+            rel = f'en/{slug}/index.html'
+            soup = self.index_html(rel)
+            check_index(catalog, rel, soup)
+            self.assertEqual([a.text for a in soup.select('.paper-index h3')], titles)
+            soup.select_one('.paper-index h3 a')['href'] = 'wrong/index.html'
+            with self.assertRaises(AssertionError):
+                check_index(catalog, rel, soup)
+            soup = self.index_html(rel)
+            soup.select_one('.paper-index li').decompose()
+            with self.assertRaises(AssertionError):
+                check_index(catalog, rel, soup)
+
+    def test_standalone_transition_preserves_guides_and_downloads(self):
+        self.series_fixture()
+        root = self.fixture.root
+        manifest = root / 'site-src/generated-files.json'
+        data = json.loads(manifest.read_text())
+        paths = ['en/openrsi-physics/pc101/index.html', 'downloads/pc101.pdf', 'downloads/pc101.zip']
+        for path in paths:
+            self.fixture.write('docs/' + path, b'preserve')
+            role = 'page' if path.endswith('.html') else 'document'
+            data['files'].append(dict(path=path, role=role, sha256=hashlib.sha256(b'preserve').hexdigest()))
+        manifest.write_text(json.dumps(data))
+        self.build_successfully()
+        owned = {f['path'] for f in json.loads(manifest.read_text())['files']}
+        for path in paths:
+            self.assertNotIn(path, owned)
+            self.assertEqual((root / 'docs' / path).read_bytes(), b'preserve')
+
+    def test_legacy_home_still_checks_the_paper_list(self):
+        self.fixture.paper('star')
+        self.build_successfully()
+        catalog = load_catalog(self.fixture.root)
+        soup = self.index_html('index.html')
+        check_index(catalog, 'index.html', soup)
+        soup.select_one('.paper-index h3').decompose()
+        with self.assertRaises(AssertionError):
+            check_index(catalog, 'index.html', soup)
 
     def test_pdf_only_import_preserves_companion_sources_and_other_catalog_entries(self):
         import zipfile

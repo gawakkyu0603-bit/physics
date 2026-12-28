@@ -25,12 +25,12 @@ try:
     from .site_catalog import (CatalogError, GENERATED_MANIFEST, document_for,
                               generated_page_paths, standalone_guide_paths, is_ownership_file,
                               load_catalog, paper_documents, paper_page_path,
-                              safe_relative_path, sitemap_filename)
+                              safe_relative_path, sitemap_filename, series_groups, series_papers)
 except ImportError:
     from site_catalog import (CatalogError, GENERATED_MANIFEST, document_for,
                              generated_page_paths, standalone_guide_paths, is_ownership_file,
                              load_catalog, paper_documents, paper_page_path,
-                             safe_relative_path, sitemap_filename)
+                             safe_relative_path, sitemap_filename, series_groups, series_papers)
 
 DEFAULT_ROOT=Path(__file__).resolve().parents[1]
 ROOT=DEFAULT_ROOT
@@ -291,17 +291,6 @@ def paper_index_list(papers,page,lang):
         items.append(f'<li><h3><a href="{url(page,papath(p,lang))}">{ea(label)}</a></h3>{description}</li>')
     return '<ul class="paper-index">'+''.join(items)+'</ul>'
 
-def series_papers(slug):
-    if slug=='openphysics-bench':
-        return [p for p in CATALOG['papers'] if p['field']=='openrsi-physics' and p['slug'].startswith('problem-')]
-    papers=[p for p in CATALOG['papers'] if p['field']==slug]
-    if slug=='openrsi-physics':
-        papers=[p for p in papers if not p['slug'].startswith('problem-')]
-        for key,item in CATALOG['research_series']['standalone'].items():
-            papers.append(dict(field=slug,slug=key,title=item['title'],summary={'en':item['summary']}))
-        papers.sort(key=lambda p:re.match(r'pc([0-9]+)',p['slug'])[1])
-    return papers
-
 def series_index(page,lang,slug=None):
     items=CATALOG['research_series']['collections']
     summary='Research by Yohtaro Soga. Choose a series to find papers, reading guides and reproducible calculations.'
@@ -314,14 +303,12 @@ def series_index(page,lang,slug=None):
         other='openphysics-bench' if slug=='openrsi-physics' else 'openrsi-physics'
         label=next(i['title'] for i in items if i['slug']==other)
         body+=f'<main id="main" class="catalog"><nav class="collection-links"><a href="{url(page,lang+"/index.html")}">All series</a> · <a href="{url(page,lang+"/"+other+"/index.html")}">{ea(label)}</a></nav>'
-        body+='<section class="catalog-intro"><h2>Papers</h2>'+paper_index_list(series_papers(slug),page,lang)+'</section>'
+        body+='<section class="catalog-intro"><h2>Papers</h2>'+paper_index_list(series_papers(CATALOG, slug),page,lang)+'</section>'
     else:
         body='<div class="series-home">'+body+'</div><main id="main" class="series-grid">'
-        groups=items+[dict(slug=f['slug'],title=f['name'][lang],summary=f['summary'][lang])
-                      for f in CATALOG['fields'] if f['slug'] not in {i['slug'] for i in items}]
-        for item in groups:
+        for item in series_groups(CATALOG, lang):
             group=item['slug']
-            count=len(series_papers(group))
+            count=len(series_papers(CATALOG, group))
             action='View the paper' if count==1 else f'Browse {count} papers'
             body+=f'<a class="series-entry" href="{url(page,lang+"/"+group+"/index.html")}"><h2>{ea(item["title"])}</h2><p>{ea(item["summary"])}</p><span>{action} <b aria-hidden="true">→</b></span></a>'
     html=shell(page,lang,title,summary,body+'</main>')
@@ -433,8 +420,13 @@ def publish_generated_files(existing_docs,previous):
         contained_path(existing_docs,relative)
     # A changed obsolete output requires explicit reconciliation. Check the
     # complete stale set before replacing even the first current output.
+    # When a paper moves to standalone maintenance, release ownership of its
+    # guides and downloads even if the previous manifest still lists them.
+    standalone = standalone_guide_paths(CATALOG)
+    for slug in CATALOG.get('research_series', {}).get('standalone', {}):
+        standalone.update((f'downloads/{slug}.pdf', f'downloads/{slug}.zip'))
     for relative,record in previous.items():
-        if relative in MANAGED_FILES:continue
+        if relative in MANAGED_FILES or relative in standalone:continue
         target=contained_path(existing_docs,relative)
         if not target.exists():continue
         if not target.is_file() or hashlib.sha256(target.read_bytes()).hexdigest()!=record['sha256']:

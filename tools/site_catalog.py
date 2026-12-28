@@ -122,6 +122,31 @@ def paper_page_path(paper, lang, name='index'):
     return f"{lang}/{paper['field']}/{paper['slug']}/{name}.html"
 
 
+def series_groups(catalog, lang):
+    """Ordered home cards, including fields outside the configured collections."""
+    groups = catalog['research_series']['collections']
+    listed = {group['slug'] for group in groups}
+    return groups + [
+        dict(slug=field['slug'], title=field['name'][lang], summary=field['summary'][lang])
+        for field in catalog['fields'] if field['slug'] not in listed
+    ]
+
+
+def series_papers(catalog, slug):
+    """Select the public index entries without changing their published paths."""
+    if catalog.get('research_series') and slug == 'openphysics-bench':
+        return [p for p in catalog['papers']
+                if p['field'] == 'openrsi-physics' and p['slug'].startswith('problem-')]
+    papers = [p for p in catalog['papers'] if p['field'] == slug]
+    if catalog.get('research_series') and slug == 'openrsi-physics':
+        papers = [p for p in papers if not p['slug'].startswith('problem-')]
+        for key, item in catalog['research_series']['standalone'].items():
+            papers.append(dict(field=slug, slug=key, title=item['title'],
+                               summary={'en': item['summary']}))
+        papers.sort(key=lambda p: re.match(r'pc([0-9]+)', p['slug'])[1])
+    return papers
+
+
 def generated_page_paths(catalog):
     paths = {'index.html'}
     if 'research_series' in catalog:
