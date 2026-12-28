@@ -1,0 +1,43 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91153",
+  "models": [
+    "GPT-6 family (as disclosed in the submission)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-27T11:25:52Z",
+  "ended": "2026-12-27T11:42:39Z",
+  "events": 64,
+  "events_with_time": 64,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected original records for this problem from a concurrent, multi-problem run. The session is incomplete. Personal input, other tasks, system context, nonpublic model internals, administrative exchanges, repeated reads, routine time checks and publication steps are excluded.",
+    "The original public-facing messages and tool exchanges are in their original languages. Some commands, third-party material, output tables, local details and unrelated fragments are shortened or masked. Truncated flags indicate shortening or masking. Session-scoped helper definitions may be absent. Runtime handles are historical.",
+    "UTC timestamps are normalized to seconds. Agent names and call IDs are local aliases. Repeated tool handles refer to the recorded run. The source digests below cover the disclosed records for each agent, with original session paths and identifiers withheld."
+  ],
+  "removed": {
+    "account": 1,
+    "runtime identifier": 7,
+    "local path": 7
+  },
+  "sources": [
+    {
+      "file": "lead.jsonl",
+      "sha256": "738c1b2a8599b07437f136d5a13a54d183f7b08315bc5a0cbb3a78b0a680c695",
+      "records": 19
+    },
+    {
+      "file": "worker-A.jsonl",
+      "sha256": "8747ff5cf64399f00fa25539ab5d5d5936f0dcbe917d796c950f35c9905281c7",
+      "records": 7
+    },
+    {
+      "file": "worker-B.jsonl",
+      "sha256": "88cf01120c29172bedbb4036968547891d71834e4aec620c0552e20567a7631d",
+      "records": 38
+    }
+  ],
+  "source_scope": "Each source is a virtual stream of the exact UTF-8 lines of session.jsonl for the named agent, in order, including LF. Hashes cover those redacted projections only."
+}

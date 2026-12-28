@@ -1,0 +1,47 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91108",
+  "models": [
+    "GPT-6 family (as disclosed in the submission)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-27T06:26:33Z",
+  "ended": "2026-12-27T06:39:15Z",
+  "events": 55,
+  "events_with_time": 55,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected original records for this problem from a concurrent, multi-problem run. The session is incomplete. Personal input, other tasks, system context, nonpublic model internals, administrative exchanges, repeated reads, routine time checks and publication steps are excluded.",
+    "The original public-facing messages and tool exchanges are in their original languages. Some commands, third-party material, output tables, local details and unrelated fragments are shortened or masked. Truncated flags indicate shortening or masking. Session-scoped helper definitions may be absent. Runtime handles are historical.",
+    "UTC timestamps are normalized to seconds. Agent names and call IDs are local aliases. Repeated tool handles refer to the recorded run. The source digests below cover the disclosed records for each agent, with original session paths and identifiers withheld."
+  ],
+  "removed": {
+    "local root": 1,
+    "runtime identifier": 3
+  },
+  "sources": [
+    {
+      "file": "lead.jsonl",
+      "sha256": "6166a559fb8b557d4addff6a88b873785ddd283c6d04b1b7513f751709a7d272",
+      "records": 19
+    },
+    {
+      "file": "worker-A.jsonl",
+      "sha256": "7fb6592ab9f41fc54ca157825a1ba7cb15750cbf71cf011d8772609c0186c089",
+      "records": 11
+    },
+    {
+      "file": "worker-B.jsonl",
+      "sha256": "9e12830096b4860d231b15ca967d68cbe4f4f373305cba8314cc0cab6a03f7a7",
+      "records": 20
+    },
+    {
+      "file": "worker-C.jsonl",
+      "sha256": "4f4ea1e6e804ae1c868c3f8341674ef5785cc3316b8464b8af39e47497742d71",
+      "records": 5
+    }
+  ],
+  "source_scope": "Each source is a virtual stream of the exact UTF-8 lines of session.jsonl for the named agent, in order, including LF. Hashes cover those redacted projections only."
+}
