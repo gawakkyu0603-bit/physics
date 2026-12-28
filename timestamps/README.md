@@ -55,7 +55,7 @@ The repository PDF and the aiXiv submission have different bylines and contribut
 
 ## Verification
 
-These receipts were first requested on 25 December 2026 UTC. At issuance four calendars returned pending attestations. A pending receipt still needs a Bitcoin attestation for independent verification. Even a verified timestamp establishes a bound on when the exact file existed. It cannot establish authorship or an earlier submission date.
+[Bitcoin verification, 28 December 2026](bitcoin/2026-12-28/README.md) provides upgraded proofs for 48 PDFs and 43 release asset manifests. The first requests were submitted on 25 December 2026 UTC, when four calendars returned pending attestations. The original receipts are preserved at their existing URLs. Download the upgraded copies for direct verification, or follow the steps below to upgrade a local copy of an original receipt.
 
 From the repository root, check all repository PDFs with `sha256sum -c timestamps/SHA256SUMS`. To inspect one receipt, download the PDF and its matching `.ots` file into the same directory. Keep the PDF filename and add `.ots` to it for the receipt. For example, with the [OpenTimestamps client](https://github.com/opentimestamps/opentimestamps-client) installed, run the following on local copies.
 
