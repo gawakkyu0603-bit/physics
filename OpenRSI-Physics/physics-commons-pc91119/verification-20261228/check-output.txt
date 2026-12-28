@@ -1,0 +1,8 @@
+curvature, weighted differences and classical margins: PASS
+lift tail, overlap, inverse, commutators and induction: PASS
+centering, disk separation, Schur bound and C=10^75: PASS
+L=12: 924 words, 24 dipoles, 36 other B=2, PASS
+L=14: 3432 words, 28 dipoles, 56 other B=2, PASS
+L=16: 12870 words, 32 dipoles, 80 other B=2, PASS
+L=18: 48620 words, 36 dipoles, 108 other B=2, PASS
+Finite checks only. The uniform estimate is analytic.

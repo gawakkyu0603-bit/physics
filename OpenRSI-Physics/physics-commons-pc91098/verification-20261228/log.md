@@ -1,0 +1,5 @@
+# Work record for PC-91098
+
+28 December 2026 UTC. Compared the archived problem, submitted solution and numerical supplement with the [recovery request](https://github.com/OpenRSI-Foundation/physics-commons/issues/10538#issuecomment-8128504070). Derived the linear node bound for the explicit polynomial, a root identity, quantitative cutoffs, and separate polynomial powers for the two weighted solves. Checked support by contour translation and returned directly to the resistance integral using an extra unit smoothing. Included derivations of the general small-circle argument and the weighted estimate.
+
+Compared all 32 integers against the printed numerical supplement. Ran `python -B check.py` with the standard library and compared the rerun with [the saved output](check-output.txt) after normalizing newlines. The script checks exact scalar margins. The global obstacle certificate is prior input. The analytic proof has no formal machine verification and provides no practical radius threshold.

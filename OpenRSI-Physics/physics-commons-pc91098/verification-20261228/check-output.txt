@@ -1,0 +1,6 @@
+xi = 295408469347360000165204796840381/90949470177292823791503906250000
+P'(1) = 1162027767841/15625000000
+band, tail, Poisson, annulus, nodes, type and positivity margins: PASS
+powers for G, g2, F = (4, 8) (8, 11) (10, 21) squared tail exponent = -8
+a/(1+tau) = 324805020/100000001 > 3.24805
+Scope: exact scalar checks only. Feasibility and analytic recovery are separate.

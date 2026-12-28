@@ -1,0 +1,36 @@
+# PC-91126 · Independent review of the enclosure and smooth recovery
+
+28 December 2026 UTC. A separate Codex reviewer checked the [supplement](supplement.md) against [the question](https://github.com/OpenRSI-Foundation/physics-commons/issues/9773), [the earlier solution](https://github.com/gawakkyu0603-bit/physics/blob/7ae08e4399eccf8c052047ceafaaeb59a9ec4262/OpenRSI-Physics/physics-commons-pc91126/solution.md), [Zhang and Cui, §§3–9](https://github.com/DelicateNorman/capped-stirring/blob/be4d5615ddd8a6cf4a91809c2d0ed022842a4959/proof.md) and the scope of [Gebhard’s energy-only result](https://iopscience.iop.org/article/10.1088/1361-6544/adffd9). I found no outstanding issue with the strict enclosure of width $0.00268$ or the recovery of a classical flow. The bounds apply to the lower and upper limits independently. Identifying them with the same limit uses the earlier solution's continuation theorem.
+
+## Lower estimate
+
+Reflection cancels a possible nonzero mean horizontal flow. The two conditional mean speeds then have absolute values $|m|/(1\pm\rho)$ wherever the corresponding color is present. The energy lower bound follows after weighting by the color fractions. The second reflection makes the quarter-interval energy factor four exact. For the clock, the integration by parts at $\lambda$ has no interface term because the two slopes of $z_*$ agree. The time derivative of the squared norm is controlled using $\int Z^2 Z_s^2=U^2\int z_s^2$. Truncating the clock as a function of $\int Z^2$ avoids dividing by zero at the two endpoints.
+
+The maximum-norm Lipschitz estimate forces $q(t,t)=t$, so both the moving boundary term in $F'$ and the endpoint term at $s=t$ in the integration by parts vanish. At zero the primitive $G$ vanishes. The last square in (5) subtracts $(wv/(2\sqrt\mu)+\sqrt\mu G/w)^2$, confirming the sign and the factor of the term involving $G$. Differentiation at fixed $s$ contributes the essential $-2(b+r\Delta b)z^3$ term in $3PG$. The lower bound uses no monotonicity of the startup.
+
+I independently evaluated all 44 interval integrals by exact rational interpolation. For reproducibility let $y=z^2$ and $x=(W_1-m)/m$. I evaluated the polynomial majorant as
+$$
+ \frac{1+16x^{15}+15x^{16}}{W_1^2}.
+$$
+Multiplication by $(1+x)^2$ verifies that this is the Taylor polynomial used in the supplement. The numerator also proves the upper inequality directly at $x\ge0$. The full integrand is polynomial of degree at most 17 separately in $r,y$ since $V^2$ is $y$ times a squared affine function of $y$. For both variables I used the 18 nodes $j/17$, $0\le j\le17$. Integrating the cardinal polynomials $\prod_{k\ne j}(17X-k)/(j-k)$ with moments $1/(d+1)$ for $r^d$ and $1/(2d+1)$ for $y^d$ gives the two lists of weights. I tested all 18 monomial moments of each list and summed the weighted values on the product grid. The resulting area bound begins $1.5316321601917220401462$. Its upward rounding agrees with $7658160801/5000000000$. The exact difference of fourth powers in §3, left minus right after rounding, is $0.000487810161010424446125028352$.
+
+## Upper path and join
+
+The affine intercept condition gives the minimum of $u$ at an endpoint in $z^2$. The cap follows by factoring $1-u-v$. Increasing $\beta$ does not increase the energy integrand at fixed intercept. At the starting $\beta$ of each step the denominator stays positive, including the endpoint $z=1$. The bound $2$ for the derivative with respect to $u$ holds on the diamond, so the trapezoid correction is sufficient.
+
+I separately reconstructed the steps using integer square roots and summed the rounded trapezoid expressions directly at the nodes. Each direct sum agreed with the quadratic form used for candidate selection. All 93,341 steps passed, covering 23,988,637 node evaluations. The smallest relative slack against $Nd$ occurred at $j=28650$ and was about $1.69\cdot10^{-15}$. I used integer comparisons throughout. The endpoint was $R=1338086801621/431846944768$ in lowest terms. The difference $(2R/3)^3-(R-0.12963)^2$ is positive, about $2.11\cdot10^{-5}$.
+
+The finite-interval interpolation has a potential obstruction at $s=R$ where the available speed vanishes. But the value mismatch there vanishes quadratically in $1-s/R$ and the available speed is at least linear. Dividing the difference of the squared profiles by their sum, at least $2(A-R)$, gives the stated bound on their difference. During the join the energy is at most $4R/\max(1,2\sqrt R)^2\le1$. Its duration tends to zero. Thereafter $\lambda\ge R>3/2$ makes the energy clock sufficient for the pointwise cap, including at the approach to the zero profile.
+
+## Smooth recovery
+
+The proof supplies the additional transport argument required beyond energy-only distributional sharpness. I checked in particular the following points.
+
+- In the upper layer, writing $v=-j/(1-p)$ gives $\dot Y=(h-Y)v_x$. Thus the remaining height and $1-p$ have the same logarithmic derivative. In both layers any fixed interior trajectory stays in an open smooth region with a positive minimum clearance over the compact time interval. A separate tube for each initial point suffices for dominated convergence. Spatial convolution preserves both bounds at every time. Splitting the integrals along the smooth graphs also gives time smoothness.
+- The two main errors are measured in area. For the ideal initial layers the discrepancy from the actual stripe is exactly the $L^1$ error of the fractions. Transport by the same smoothed flow preserves this error. The final ideal coloring balances the chosen grid, since the number of layers is a multiple of the grid count.
+- An adjacent swap needs integrated multiplier $S/2\le a^2$. A bump of length $12a$ and normalized maximum at most two realizes this with peak multiplier at most $a/6$. The resulting speed is at most one even as the omitted area tends to zero. The routing uses at most three passes of $4n$ rounds each, so $144\ell$ suffices. The exceptional areas add by area preservation for the finite list of swaps.
+- The tree transfers act on actual current areas. At most four transfers affect any cell. At round endpoints the error bound $5b_M+\ell^2/1000<0.06\ell^2$ leaves enough of either color. After correction and subdivision the finer imbalance is below $2\ell^2/1000<(\ell/2)^2/100$. The time slots form a summable series. Within a slot the displacement is at most $5C_0\ell$, which controls smooth tests between the balanced endpoints. The uniform scalar norm then yields the full weak limit. No smoothness at the accumulation time is assumed.
+
+The approximation and tail parameters are chosen separately for each fixed cap. Hence taking the infimum before passing to large $B$ introduces no uniformity requirement on mollification radii or derivatives.
+
+**Reproduction.** I ran [check.py](check.py) with Python 3.14.11 and assertions enabled, matching [the reference output](check-output.txt) line for line. An earlier code comment used $A$ in place of $G$ in the label for $3PG$. This was corrected, and I repeated the run. The independent interpolation and direct summations above are additional checks. The reduction and smooth recovery were reviewed analytically and have not been machine-formalized.
