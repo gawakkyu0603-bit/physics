@@ -55,8 +55,19 @@ def check_assets(tag, release):
 def verify_tag(tag):
     require(cmd("git", "cat-file", "-t", "refs/tags/" + tag, capture=True) == "tag", tag)
     require(cmd("git", "rev-parse", "refs/tags/" + tag + "^{}", capture=True) == ref, tag)
-    cmd("gitsign", "verify-tag", "--certificate-identity=" + identity,
-        "--certificate-oidc-issuer=https://token.actions.githubusercontent.com", tag)
+    # Rekor search may lag a successful signature. Recheck the same tag,
+    # identity and issuer, and fail closed on any persistent error.
+    for delay in (0, 3, 6, 12, 24):
+        if delay:
+            time.sleep(delay)
+        try:
+            cmd("gitsign", "verify-tag", "--certificate-identity=" + identity,
+                "--certificate-oidc-issuer=https://token.actions.githubusercontent.com", tag)
+            return
+        except subprocess.CalledProcessError:
+            if delay == 24:
+                raise
+            print("Retrying tag verification", tag, flush=True)
 
 
 def stage(tag):
