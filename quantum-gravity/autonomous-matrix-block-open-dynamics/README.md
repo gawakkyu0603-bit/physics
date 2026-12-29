@@ -1,5 +1,7 @@
 # Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-04.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000008) · [aixiv.261213.000008v1.2](https://aixiv.science/abs/aixiv.261213.000008v1.2)
+
 Yohtaro Soga · November 29, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)

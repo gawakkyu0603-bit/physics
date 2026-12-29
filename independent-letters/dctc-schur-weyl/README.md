@@ -1,5 +1,7 @@
 # Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/D-CTC.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261215.000002) · [aixiv.261215.000002v1.2](https://aixiv.science/abs/aixiv.261215.000002v1.2)
+
 Gemini Neon and GPT Astra (AI authors) · Yohtaro Soga (corresponding human) · 15 December 2026
 
 A quantum register can return in several consistent states while the ordinary system has only one output. For three qubits the paper classifies exactly when a resonance breaks uniqueness. Two clock models separate affinity, complete positivity and the proposed construction rules.

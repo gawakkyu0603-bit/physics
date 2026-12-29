@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-12 | Six tests and the missing dynamical input},pdfauthor={Gemini Neon, GPT Astra (AI authors), Yohtaro Soga (corresponding human)}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-12\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261217.000004v1.2}{aixiv.261217.000004v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Six tests and the missing dynamical input\par}
+{\sffamily\small Gemini Neon and GPT Astra (AI authors)\quad\textbar\quad Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Which question does each theorem answer?}
+T1 constrains regulated moments and spread. T2 tests positivity of a sampling weight. T3 provides the free holonomy comparison. T4 restricts a candidate limiting algebra. T5 controls tracking for a prescribed relaxation law. T6 tests off-shell probe stability. In particular the sampling and holonomy analyses do not furnish a dynamical law for the spread.
+
+The embedded six-axis path in T2 gives existence at each $N\ge2$. Its extra doublet factors are absolute squares nonzero at the witnesses. The open off-slice check concerns $\mathrm{SU}(3)$. The separate nine-axis expansion has its first imaginary logarithmic coefficient at order nine, up to sign $175/32+(N-2)(70-501\sqrt5/16)$. A delayed phase near zero can coexist with finite-amplitude sign reversal. These witnesses do not estimate the large-rank ensemble average sign. T3 instead concerns a positive free Haar variational problem.
+\topic{Two conditional connections}
+The Type $\mathrm{III}_\lambda$ exclusion for $0<\lambda\le1$ uses the full Ocneanu ultraproduct of the state-algebra pairs or a central summand. Selecting a smaller algebra or a different representation can change that premise. For tracking assume a fixed Hamiltonian, the stated equilibrium, faithful differentiable trajectories, a uniform positive sector modified log-Sobolev constant $\alpha$, and control of the shifted partition function and variance $V$. For $0<\theta<1$ the source is $\dot\beta^2 V/[4(1-\theta)\alpha]$ against decay $2\theta\alpha$. Tensorization requires the complete estimate. A varying Hamiltonian adds a driving term. A finite test cannot identify either the limiting algebra or a uniform constant.
+\topic{Checking the moment reduction}
+Distinguish Clifford matrices $\gamma^I$, Haar rate $\gamma_H$ and tracking parameter $\gamma_{\rm tr}$. For $w=\Omega^2x$, substitute $4v=p-w-y$ and $u=p/2+v+w/2+y$ to find
+\[
+ 2p+7v+y+2w=(15p-3y+w)/4=5u-9y/2-w .
+\]
+For (7), let $A=\sqrt{2\lambda}$, $S=u+A$ and $e$ be the trial energy. The Gibbs comparison gives $u\le e+T[1+(8/9)\log2+\tfrac12\log(xp)]$. Insert $xp\le(4/3)x(u+A\sqrt{x})\le(4/3)(1+x)^{3/2}S$ and $\log(S/T)\le S/T-1$. Collecting $u/2$ gives
+\[
+ u\le 2e+A+T[1+(16/9)\log2+\log(4T/3)]+(3T/2)\log(1+x).
+\]
+Uniformity still needs a spread bound. Module 9 starts after momentum substitution, Module 8 takes tracking inputs, and Module 10 treats projection and kernel steps. Appendix C distinguishes 66 theorems and 82 other declarations from the analytic domain, trace and entropy arguments.
+\end{document}

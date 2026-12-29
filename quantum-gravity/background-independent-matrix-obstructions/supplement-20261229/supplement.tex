@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-09 | Triality and the independent cosmological test},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-09\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000013v1.3}{aixiv.261213.000013v1.3}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Triality and the independent cosmological test\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Seven channels give a 26-dimensional algebra}
+In T2 the $\mathrm{SO}(8)$ adjoint square contains $1,28,300,350$ and three inequivalent 35s once each. Triality fixes the first four singlet channels and permutes the last three. Thus the seven-dimensional space is the sum of five trivial representations and a two-dimensional irreducible one. Pairwise quadratic Casimirs commute with triality, so their algebra lies in $M_5\oplus\mathbb C$.
+
+Interpolation at the five distinct direct eigenvalues gives projections $Q_i$ grouping the three 35s. The crossed singlet $f$ has overlap of modulus $\sqrt{\dim}/28$ with each direct vector. The five nonzero $Q_i f$ are orthogonal and span the fixed space. Hence
+\[
+ \frac{Q_i|f\rangle\langle f|Q_j}{\|Q_i f\|\|Q_j f\|}
+\]
+gives all its matrix units. Subtract their diagonal sum from the identity to isolate the remaining scalar block. This proves dimension $25+1$ and commutant $\mathbb C\oplus M_2$. The audited group examples do not classify all groups.
+\topic{H1--H4 and the distance scale}
+H1 uses induced one-loop Newton coupling on a product background. H2 identifies tree-level $\rho^{-2}$ gauge scaling with electromagnetism. H3 posits universal conformal rods and clocks. H4 selects weak-coupling FLRW solutions with specified internal space. A common conformal factor cancels in the dimensionless clock test. The distance test requires an actual expansion history. A new matter map would require recomputing redshift, transverse and radial distances and the sound ruler.
+
+Keep the supplied DESI Gaussian ALL GCcomb file order in \texttt{data/desi\_bao}. For data $d$, covariance $C$ and shape $f$, the stationary point of $(d-sf)^\mathsf TC^{-1}(d-sf)$ is $s=f^\mathsf TC^{-1}d/(f^\mathsf TC^{-1}f)$. Profile the flat comparison over $0.05\le\Omega_m\le0.95$ without a Bayesian prior. For $c_a=3/2$ the independent comparisons are
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Release & Entries & Model & Flat minimum & Difference\\\midrule
+DR2 &13&275.912476&10.271041&265.641435\\
+DR1 &12&107.233249&12.740532&94.492717\\\bottomrule
+\end{tabular}
+\end{center}
+Do not sum the releases. The contour argument does not derive these backgrounds. A physical connection needs a normalized state, an operational metric and a dynamical trajectory. Thermal scales break homogeneity but do not establish positivity of a real-time construction. The 41 formal theorems concern reduced identities. The channel decomposition and likelihood are separate calculations.
+\end{document}

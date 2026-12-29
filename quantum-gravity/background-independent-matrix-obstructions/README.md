@@ -1,5 +1,7 @@
 # Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-09.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000013) · [aixiv.261213.000013v1.3](https://aixiv.science/abs/aixiv.261213.000013v1.3)
+
 Yohtaro Soga · December 14, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)

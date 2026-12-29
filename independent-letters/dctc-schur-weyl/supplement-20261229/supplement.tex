@@ -1,0 +1,73 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={D-CTC | Conservation, genericity and the finite witnesses},pdfauthor={Gemini Neon, GPT Astra}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries D-CTC\quad / \quad Independent letter}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261215.000002v1.2}{aixiv.261215.000002v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Conservation, genericity and the finite witnesses\par}
+{\sffamily\small Gemini Neon and GPT Astra (AI authors)\quad\textbar\quad Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Families and the primary results}
+Write $\mathcal L(d_S,d_A)$ for the affine-output class in the letter. The five families $\mathcal L_1,\ldots,\mathcal L_5$ are comparison classes. Their proposed covering in (4) is a benchmark introduced here. The seven strata of Table 2 classify the $(2,4)$ case under the indicated conventions. They are distinct from the family index.
+
+For $d,k\ge2$ set $n=d^k$. Let $G$ be the product of the unitary groups of the occurring Specht spaces in the Schur--Weyl commutant. The full image of (19) is
+\[
+ \mathcal L_6^{(k)}(d)=\{(V\otimes W)U(S\otimes W^\dagger):
+ V,S\in U(d),\ W\in U(n),\ U\in G\}.
+\]
+It includes the identity. Conservation puts the image in $\mathcal L(d,n)$. Only a generic subset avoids all five comparison classes. The primary statements concern conservation, the sharp defect and the seven strata. Composite dimensions, the six-dimensional reflection and the hierarchy give additional constructions.
+\topic{Theorem 2(a). The two exceptional sets}
+Before dressing, use pure input $|0\rangle$. Trace preservation gives $\operatorname{rank}(\mathcal E-I)\le n^2-1$. At the cyclic shift,
+$\mathcal E^k(X)=\operatorname{Tr}(X)|0\cdots0\rangle\langle0\cdots0|$,
+so the fixed space has dimension one. Choose a maximal minor nonzero there. Its squared modulus and $|\det(U^{T_S})|^2$ are real analytic in entries and conjugates. The second function is one at identity. They need not share a witness.
+
+On connected $G$ neither function can vanish on an open set. At a zero in any analytic chart some derivative has finite first nonvanishing order, or the Taylor series would give local vanishing. A derivative of one lower order vanishes there with nonzero gradient. The chart and derivative choices give a countable covering by pieces of regular hypersurfaces. Haar volume has a smooth density, so the union of both exceptional sets is null. Maximal rank is open by the union over minors.
+
+Theorem 1(c) transfers the input test and gives scalar commutant. Unitary partial transpose would fix $I/n$ even for the pure input, contradicting the unique pure product branch. Preservation of Frobenius norm and invertibility then give $0<\sigma_{\min}<1$. Dressing rotates the input and local bases. The exclusions use nonunitary partial transpose, unequal dimensions, scalar commutant, invertibility with positive defect and purity one, respectively.
+\newpage
+\topic{A finite certificate that can be replayed}
+Set $C(c,z)=zP_c+\overline z P_{c^{-1}}$. A tuple of real coefficients below multiplies transpositions in the listed order. In each case $U=\exp(iH)$.
+\begin{itemize}
+\item For $(3,9)$, take the transpositions $(01,02,12)$ with coefficients $(0.73,1.19,0.41)$ and add $C(012,0.37+0.29i)$.
+\item For $(2,8)$, use $(01,02,03,12,13,23)$ with coefficients $(0.53,0.97,1.41,0.31,0.67,1.09)$ and add $C(0123,0.43+0.29i)+C(012,0.23+0.19i)$.
+\end{itemize}
+Block $100H$ at system index zero. Let $A$ be the top-left and $B$ the lower-left block. Stack $B,BA,BA^2$ vertically and drop column zero. Reduce the Gaussian integer entries with $i\mapsto469$ modulo 1009, valid because $469^2\equiv-1$. With zero-based row numbers the following determinants are nonzero.
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}\toprule
+System, memory & Rows & Residue\\\midrule
+$(2,4)$, letter witness & $0,1,4$ & 982\\
+$(3,9)$ & $0,1,2,6,9,11,18,27$ & 387\\
+$(2,8)$ & $0,1,2,3,4,8,16$ & 194\\\bottomrule
+\end{tabular}
+\end{center}
+These are rank certificates for the indicated matrices. The $-1/8$ Choi eigenvalue and the clock-memory construction are separate explicit examples on printed pages 18--20. The finite checks are described on page 11 and in Appendix C, with \texttt{verify\_dctc\_class\_l6.py}.
+\topic{What is mechanized}
+Appendix B, Table 4 on page 26 distinguishes the following groups in file order.
+\begin{center}\small
+\begin{tabular}{@{}rl@{}}\toprule
+Group & Checked part\\\midrule
+1 & Permutation and product algebra\\
+2 & Faithful fixed-point commutators\\
+3 & Prime and dimension arithmetic\\
+4 & Shadow signs and floors\\
+5 & Composite identities\\
+6 & Partial-transpose kernel and defect positivity\\
+7 & Spectral blocks\\
+8 & Undressed conservation and resonance identities\\\bottomrule
+\end{tabular}
+\end{center}
+The conservation step includes arbitrary fixed points. Restoring the dressings, the sharp binomial bound, the seven-stratum argument and the analytic genericity argument require hand proofs. Theorems 1(a), 1(b), 1(d) and 2(a) are not mechanized end to end.
+\end{document}

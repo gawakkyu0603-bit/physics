@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-09",
+  "title": "Scale-Invariance, Algebraic, and Cosmological-Clock Obstructions in Background-Independent Matrix Models",
+  "series": "quantum-gravity",
+  "heading": "Triality and the independent cosmological test",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000013v1.3",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000013v1.3",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000013v1.3.pdf",
+  "aiXiv_sha256": "79bdafce50c8eb8ea3e89cec292944cbcb2bf16a2af6529bb4a903b4252d8c21",
+  "aiXiv_receipt": "timestamps/ostqd-background-independent-ikkt.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-background-independent-ikkt/index.html",
+  "folder": "quantum-gravity/background-independent-matrix-obstructions",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-09.pdf",
+  "sha256": "c402712e461bffbe9a925254f2e69e34c2382d00aad99c6173db854e7dab3efc",
+  "receipt": "timestamps/editions-20261229/OSTQD-09.pdf.ots",
+  "pages": 52
+}

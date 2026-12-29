@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-13 | Which BFSS conclusions require an extra hypothesis?},pdfauthor={Gemini Neon, GPT Astra (AI authors), Yohtaro Soga (corresponding human)}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-13\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261224.000009v1.2}{aixiv.261224.000009v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Which BFSS conclusions require an extra hypothesis?\par}
+{\sffamily\small Gemini Neon and GPT Astra (AI authors)\quad\textbar\quad Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Reading the sixteen main results}
+Use Tables 1--4 for conventions and inputs. In the map below the page is the printed start of each statement. A finite implication may be exact even when its realization in the bare theory remains open.
+\begin{center}\small
+\begin{tabular}{@{}llp{9.5cm}@{}}\toprule
+Result & Page & Input to check before applying the conclusion\\\midrule
+T1--2 &15, 23& Code support, transition flatness, operator domains and the allowed shifts. See also C.5--6.\\
+T3 &26& Local operator and core assumptions in the massless model.\\
+T4 &31& Conditional on derivative scaling along a thermodynamic branch.\\
+T5 &38& Conditional on a normalizable zero-energy state in the required form domains.\\
+T6--8 &46, 52, 55& Discrete cover, moment data and spectral criterion respectively. The spectral criterion does not choose the state.\\
+T9--10 &57, 60& Cluster geometry and the specified representation for the Yukawa kernel.\\
+T11--12 &70, 74& Thermal background, active directions and lattice regulator. Keep the finite-cutoff tests distinct.\\
+T13--14 &79, 82& Two-matrix estimates and a conserved rotation generator in the indicated KMS problem.\\
+T15--16 &84, 88& Specified fuzzy-sphere family and representation cutoff.\\\bottomrule
+\end{tabular}
+\end{center}
+The additional valley statement T17 is on p.~103. The declaration index spans six modules. Its 340 entries include auxiliary definitions. They cannot establish the existence of a physical thermodynamic branch or convergence after removing the cutoff.
+\topic{T4. A direct residual test}
+Let $\lambda=g^2N$, $u=\beta\lambda^{1/3}$ and $F=N^2\lambda^{1/3}\Phi(u)+R$. In this paragraph $\mu=\partial_N F$ at fixed $g^2,T$, $S=-\partial_T F$ and $E=F+TS$. Acting on the leading term with $3N\partial_N$ differentiates its prefactor with weight seven and sends $u$ to $u$. The $T\partial_T$ derivative of $u$ gives $-u$. Thus
+\[
+ 3N\mu-7E+6TS=3N\partial_N R-7R+T\partial_T R .
+\]
+A small free-energy remainder alone is insufficient. It is this first-derivative combination that must be controlled. Heating additionally needs the emitted-energy balance, nonzero heat response and derivative control on $E$. The positive interior threshold uses $0<c_{\rm eff}<7$.
+\newpage
+\topic{T5. A bound conditional on existence}
+For the putative normalized zero-energy state write $K,Y,V$ for the kinetic, Yukawa and quartic quadratic forms. Assume all are finite and the scaled positivity test is available for real $t$. Then
+\[
+ K+tY+t^2V\ge0,\qquad K+Y+V=0.
+\]
+The polynomial reaches its minimum at $t=1$, hence $Y+2V=0$ and $K=V=-Y/2$. This argument needs no virial commutator. Uncertainty with the elementary Yukawa bound gives $x_2\ge(9/(512\lambda))^{1/3}$. With the additional chiral force estimate, put $p=2K/9>0$. The stronger bound is the minimum over $p$ of
+\[
+ \max\left\{\frac{1}{4p}+\frac{3p^2}{80\lambda},
+                  \frac{9p^2}{32\lambda}\right\}.
+\]
+The curves cross at $p^3=40\lambda/39$. Up to this point the first decreases, and afterwards the second increases. Substitution yields $(2025/(86528\lambda))^{1/3}$. Entry 184 checks the scalar step. Neither minimization nor the positive-trap partition argument constructs the required state.
+\topic{Tier IV and the clock constraint}
+If $C_{\rm mod}$ were derived dynamically, the clock identification would still require matching the representation and the observable map. At finite code dimension $d$, on the specified support, the recovery estimate implies
+\[
+ 1-F_e\le \frac{\epsilon_{\rm KL}^2}{d\,\lambda_{\min}(c)},\qquad
+ \epsilon_{\rm KL}\le\sqrt{\eta d\,\lambda_{\min}(c)}
+ \quad\Longrightarrow\quad 1-F_e\le\eta.
+\]
+This is useful only with an explicit code, channel and support gap. The clock constraint does not bound those data. Similarly the flat-transition constants $2+B$ and $4+4B$ use a shift bound $B$. They require compatible domains, shifted test vectors and cutoff-uniform Duhamel estimates. A clock identification alone supplies none of these.
+
+For the application in Section 7.2 the first open item in Table 16 is decisive. One still has to construct the untruncated unlabeled observable algebra and realize the code and dynamics on it. Before those identifications, the inequalities are tests of a proposed realization. They do not produce a Hawking evaporation law.
+\end{document}

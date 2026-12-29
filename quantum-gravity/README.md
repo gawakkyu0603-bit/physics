@@ -1,5 +1,9 @@
 # Quantum gravity
 
+[Supplemented manuscripts and source records · 29 December 2026](../timestamps/editions-20261229/README.md#ostqd)
+
+[OSTQD-01](https://aixiv.science/abs/aixiv.261213.000001v1.4) · [OSTQD-02](https://aixiv.science/abs/aixiv.261213.000002v1.3) · [OSTQD-03](https://aixiv.science/abs/aixiv.261213.000003v1.3) · [OSTQD-04](https://aixiv.science/abs/aixiv.261213.000008v1.2) · [OSTQD-05](https://aixiv.science/abs/aixiv.261213.000009v1.2) · [OSTQD-06](https://aixiv.science/abs/aixiv.261213.000010v1.2) · [OSTQD-07](https://aixiv.science/abs/aixiv.261213.000011v1.2) · [OSTQD-08](https://aixiv.science/abs/aixiv.261213.000012v1.2) · [OSTQD-09](https://aixiv.science/abs/aixiv.261213.000013v1.3) · [OSTQD-10](https://aixiv.science/abs/aixiv.261213.000014v1.3) · [OSTQD-11](https://aixiv.science/abs/aixiv.261214.000001v1.3) · [OSTQD-12](https://aixiv.science/abs/aixiv.261217.000004v1.2) · [OSTQD-13](https://aixiv.science/abs/aixiv.261224.000009v1.2) · [OSTQD-14](https://aixiv.science/abs/aixiv.261226.000003v1.1)
+
 Research on quantum theory, gravitation, spacetime, and quantum information. Browse the [English reading site](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/index.html).
 
 ## OSTQD research series

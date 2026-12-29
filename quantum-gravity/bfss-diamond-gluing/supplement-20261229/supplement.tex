@@ -1,0 +1,78 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-14 | What the overlap and recovery tests measure},pdfauthor={Gemini Neon, GPT Astra (AI authors), Yohtaro Soga (corresponding human)}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-14\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261226.000003v1.1}{aixiv.261226.000003v1.1}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright What the overlap and recovery tests measure\par}
+{\sffamily\small Gemini Neon and GPT Astra (AI authors)\quad\textbar\quad Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Problem and observables}
+At matrix size $N$ let $K\ge3$ diamonds carry accessible algebras $\mathcal M_i$, windows $W_i$ and transitions $S_{ij}$. Compare two transports on the same state $\sigma$. In the finite protocol $D_\ell$ denotes their discrepancy along comparison $\ell$ with weight $w_\ell$. Independently, an isometry $V$ encodes a code into $AB$. Erase $A$ and decode from $B$. Let $F_e$ be the squared fidelity with the original purified code input. Then
+\[
+ \Delta_{\rm spat}=\sum_\ell w_\ell\operatorname{Tr}(\sigma D_\ell^\dagger D_\ell),
+ \qquad \Delta_{\rm obs}=\Delta_{\rm spat}+1-F_e.
+\]
+Recovery of a general mixed tripartite state need not recover this input.
+\topic{Approach and finite results}
+The scattering test examines transport before any gluing assumption. In the gluing test even commuting windows can lose mass. With identity transitions and $W_i=I/2$, the intermediate loss $W_k S_{jk}(I-W_j)S_{ij}W_i$ is $I/8$, so $\Delta_{\rm spat}=1/64$ for normalized weights even at $F_e=1$. The independent regulated two-matrix example yields $0.02166612+0.02470813=0.04637425$. The latter is a finite diagnostic. The qubit diamond equality uses the unrotated Petz channel and the hypotheses of T2.
+\topic{Proof locations and limitations}
+\begin{center}\small
+\begin{tabular}{@{}llp{8.4cm}@{}}\toprule
+Statement & Printed start & Proof route and scope\\\midrule
+T1 &8& Section 2.1, finite scattering and delay counterexamples\\
+T2 &10& C.3, p.~67 for (a)--(d), finite channel assumptions\\
+T3 &14& C.9, p.~82, conditional continuum bridge\\
+T4--6 &17, 20, 24& C.4, p.~69 and C.10, p.~84 for the wall result. Retain regulator and state hypotheses.\\
+T7--9 &27, 30, 35& C.6--8, pp.~74, 77, 78 for the indicated spectral, counting and UV steps\\
+T10--12 &43, 45, 48& C.5, C.1 and C.13, pp.~73, 65, 95 respectively\\
+T13--15 &51, 53, 56& C.2, p.~67 and Section 7.4, constraint and graph arguments\\\bottomrule
+\end{tabular}
+\end{center}
+Section 1.5 identifies the five model-measure inputs and the relevant scripts. Neither the finite identities nor the counterexamples construct singlet overlap algebras with cycles and internal factorization. Uniform continuum control is still required. Neither large-$N$ alternative of (1) has been proved for interacting BFSS.
+\newpage
+\topic{Checking the supercharge normalization in (2)--(3)}
+Work on a common smooth test core. With $\operatorname{Tr}(T^aT^b)=\delta^{ab}$, let $F^a_{ij}=f^{abc}X_i^bX_j^c$, $\gamma^{ij}=[\gamma^i,\gamma^j]/2$ and $\{\Psi_s^a,\Psi_t^b\}=\delta^{ab}\delta_{st}$. The real symmetric Clifford generators obey $\{\gamma^i,\gamma^j\}=2\delta_{ij}I$. With ordered indices $i,j$ in the supercharge use
+\[
+ Q_\alpha=\left(P_i^a\gamma^i_{\alpha s}
+       -\tfrac g2 F^a_{ij}\gamma^{ij}_{\alpha s}\right)\Psi_s^a .
+\]
+The kinetic square in the anticommutator is $\delta_{\alpha\beta}P^2$. In the potential square the four-form vanishes by Jacobi, the two-form cancels by symmetry and the scalar part is
+\[
+ \delta_{\alpha\beta}\frac{g^2}{2}\sum_{i,j,a}(F^a_{ij})^2
+ =-\delta_{\alpha\beta}g^2\sum_{i<j}\operatorname{Tr}[X_i,X_j]^2 .
+\]
+The ordered sum is twice the unordered sum. This term is twice the quartic Hamiltonian.
+\topic{The cross term}
+Using $\gamma^i\gamma^{jk}+(\gamma^i\gamma^{jk})^\mathsf T=
+2(\delta_{ij}\gamma^k-\delta_{ik}\gamma^j)$ in the momentum part gives
+$-2g\gamma^j_{\alpha\beta}X_j^a G_{\rm bos}^a$.
+When $P$ differentiates $F$, the commutator $[P,X]=-i$ in a common component gives $ig f^{abc}X_j^b\Psi_s^a\Psi_t^c$ times the tensor
+\[
+ \operatorname{Sym}_{st}\sum_i
+ (\gamma^i_{\alpha s}\gamma^{ij}_{\beta t}
+ +\gamma^i_{\beta s}\gamma^{ij}_{\alpha t})
+ =\delta_{\alpha\beta}\gamma^j_{st}
+   -\gamma^j_{\alpha\beta}\delta_{st} .
+\]
+Here $\operatorname{Sym}_{st}$ averages over the two orders. The first contraction yields $2\delta_{\alpha\beta}H_Y$ and the second $-2g\gamma^j_{\alpha\beta}X_j^aG_{\rm ferm}^a$. In particular the trace expression for $H_Y$ in (2) has coefficient $g/2$ with both fermion indices summed. The colour identity $f^{acd}f^{bcd}=2N\delta^{ab}$ fixes the adjoint contraction and does not multiply that coefficient again. Combining the terms,
+\[
+ \{Q_\alpha,Q_\beta\}
+ =2\delta_{\alpha\beta}H_{\rm BFSS}
+   -2g\gamma^j_{\alpha\beta}X_j^aG^a .
+\]
+The spinor trace kills both Gauss terms since $\operatorname{tr}\gamma^j=0$. Consequently $\sum_\alpha Q_\alpha^2/16=H_{\rm BFSS}$ on the core even before singlet restriction. Extending a core identity to closed operators is a separate domain question.
+\end{document}

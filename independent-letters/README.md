@@ -1,5 +1,9 @@
 # Independent short letters
 
+[Supplemented manuscripts and source records · 29 December 2026](../timestamps/editions-20261229/README.md#independent-letter)
+
+[D-CTC](https://aixiv.science/abs/aixiv.261215.000002v1.2)
+
 Self-contained papers with their own scope, citations and reproduction instructions.
 
 [Fixed-Point Uniqueness, Spectral Resonances, and Multi-Copy Schur–Weyl Models of Linear Deutsch Closed Timelike Curves](dctc-schur-weyl/README.md)

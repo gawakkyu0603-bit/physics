@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-04",
+  "title": "Autonomous U(N) Matrix-Block Open Dynamics, Gauss-Law Obstructions to Inward Port Closure, and Finite-N Non-Isometric Trace Codes",
+  "series": "quantum-gravity",
+  "heading": "Gauss constraints before and after a block split",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000008v1.2",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000008v1.2",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000008v1.2.pdf",
+  "aiXiv_sha256": "b1f195433b94725bafa4e861771ac91786f17d8d0d8afb78a0dd417ef44c6f1c",
+  "aiXiv_receipt": "timestamps/ostqd-matrix-gauss.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-gauss/index.html",
+  "folder": "quantum-gravity/autonomous-matrix-block-open-dynamics",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-04.pdf",
+  "sha256": "5e925340c9038d7282843cd086df47ddfb27fc1f528fab889b3c3691af9036b6",
+  "receipt": "timestamps/editions-20261229/OSTQD-04.pdf.ots",
+  "pages": 33
+}

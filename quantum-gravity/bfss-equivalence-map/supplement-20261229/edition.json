@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-13",
+  "title": "Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics",
+  "series": "quantum-gravity",
+  "heading": "Which BFSS conclusions require an extra hypothesis?",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261224.000009v1.2",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261224.000009v1.2",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261224.000009v1.2.pdf",
+  "aiXiv_sha256": "365b6525e1a37bdc02e446030e2cd748e622f87357c68b4bef1cb51c8d5ed9db",
+  "aiXiv_receipt": "timestamps/aixiv.261224.000009v1.2.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-equivalence-map/index.html",
+  "folder": "quantum-gravity/bfss-equivalence-map",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-13.pdf",
+  "sha256": "17df6d1414d1157360b61c72cbaa1f01fae1c70656d8a076bd12230a9eb4319c",
+  "receipt": "timestamps/editions-20261229/OSTQD-13.pdf.ots",
+  "pages": 140
+}

@@ -1,5 +1,7 @@
 # Nonperturbative Modular Nuclearity, Non-Tracial KMS Obstructions, and Observer-Separated Bridge Foundations in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-11.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261214.000001) · [aixiv.261214.000001v1.3](https://aixiv.science/abs/aixiv.261214.000001v1.3)
+
 **OSTQD research series — Paper 11** · Yohtaro Soga · 2026-12-14
 
 Modular nuclearity and trivial half-sided inclusions for an isolated Dirichlet core, a divergent cubic sum and conditional KMS moment bounds.

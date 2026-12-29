@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-11 | The finite-box dilemma and its order of limits},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-11\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261214.000001v1.3}{aixiv.261214.000001v1.3}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright The finite-box dilemma and its order of limits\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{A short route through Theorem 1}
+Here $N$ is parent rank, $M_O$ the isolated core rank and $R$ the Dirichlet radius. Theorem 1 starts on printed page 8 and part (d) appears on page 13. For the compactness implication, read part (c) and then the boundary qualification in T4(e). The status, platform and limit tables on pages 5, 9 and 10 distinguish three other calculations.
+
+In (a) the free Cartan factor diverges as $(\beta\mu)^{-9}$. The essential-spectrum obstruction assumes that spectrum, and coercivity is at fixed rank. In (b) the $\mathrm{SO}(9)$ one-loop cancellation and angular thermal correction require distinct hypotheses. Inverting the momentum--velocity relation produces the positive $4A^2p^6$ term. In (d) the colour contraction fixes $2\sqrt{\lambda/m}\,N^2/(N^2-2)$. One-channel stabilization and competition in the two-particle-irreducible approximation additionally assume their respective models.
+\topic{The compactness calculation}
+In the isolated Gibbs Hilbert--Schmidt representation let $\rho=e^{-\beta H_R}/Z_R(\beta)$ and write its eigenvalues $p_i$. The map $a\mapsto\rho^{1/4}a\rho^{1/4}$ expands in matrix units with coefficient functionals of norm at most one and weights $(p_i p_j)^{1/4}$. Its nuclear norm is bounded by
+\[
+ \sum_{i,j}(p_i p_j)^{1/4}
+ =\left(\sum_i p_i^{1/4}\right)^2
+ =\frac{Z_R(\beta/4)^2}{\sqrt{Z_R(\beta)}} .
+\]
+Finite Dirichlet heat traces give compactness for each box. For either sign of half-sidedness, assume common cyclicity and separation, translation covariance and compactness on the smaller algebra. The modular half-orbits are then precompact. Translation scaling and strong continuity give translation fixation on a dense set and hence equality. Compactness alone would not suffice.
+\topic{What would have to survive the limit?}
+One must specify a coupling to the bath, the limiting algebra and state, and the order of removing $R$ and taking rank large. The displayed bound is not uniform in those parameters. A nontrivial limiting inclusion cannot inherit all the finite-box hypotheses.
+
+Under the half-commutator convention the linear Yukawa term has no direct second derivative. The eight transverse terms give $8\lambda m_0$ under rotation invariance and the stated moment and domain conditions. A wall may invalidate the spectral identity by changing the domain. The formal map indexes 138 declarations including 90 theorems. The eigenvector and scalar tests do not prove heat-kernel estimates or existence of the interacting limit.
+\end{document}

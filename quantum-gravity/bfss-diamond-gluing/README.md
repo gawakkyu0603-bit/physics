@@ -1,5 +1,7 @@
 # Nonperturbative Spectral, Convex-Bootstrap, Pfaffian, and Multi-Overlap Gluing Architecture in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-14.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261226.000003) · [aixiv.261226.000003v1.1](https://aixiv.science/abs/aixiv.261226.000003v1.1)
+
 Yohtaro Soga · 26 December 2026 · 111 pages
 
 [Manuscript](materials/paper/main.pdf) · [aiXiv](https://aixiv.science/abs/aixiv.261226.000003) · [PDF timestamps](../../timestamps/README.md#paper-14) · [Reading guides](https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html) · [Reproduction](materials/README.md) · [Citation](CITATION.cff)
