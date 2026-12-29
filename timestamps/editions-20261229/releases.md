@@ -12,7 +12,7 @@ Replay checks cover both the unversioned and v1.0 records for all ten submission
 
 [Software Heritage request](https://archive.softwareheritage.org/api/1/origin/save/2821361/) was accepted. Snapshot and directory verification are pending.
 
-The 20 earlier Physics Commons submission receipts were [verified against Bitcoin headers](../openrsi-physics/bitcoin-20261229/README.md). For each newly stamped file, check the detached receipt for a Bitcoin attestation before relying on a block time.
+The 20 earlier Physics Commons submission receipts were [verified against Bitcoin headers](../openrsi-physics/bitcoin-20261229/README.md). [Verified copies of 81 receipts](bitcoin/README.md) cover the 10 new aiXiv originals, 35 supplemented PDFs, their checksum list and the 35 asset manifests.
 
 ## OSTQD
 
