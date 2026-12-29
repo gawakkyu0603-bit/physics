@@ -2,27 +2,41 @@
   "checks": {
     "html_pages": 566,
     "article_pages": 120,
-    "local_links": 12255,
-    "paper_source_links": 1136,
+    "local_links": 12380,
+    "paper_source_links": 1156,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
     },
     "document_sha256": {
       "downloads/ostqd.pdf": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
+      "downloads/editions-20261229/OSTQD-01.pdf": "a85d2119c36978ae0746e4a3b90e472da7886348676d655454c2d3bc915127fd",
       "downloads/ostqd-sk-jt.pdf": "b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df",
+      "downloads/editions-20261229/OSTQD-02.pdf": "a5367500954dfc4b6397ce17304166f0fb5613c2fc225ecd7bb0e7cde4bf15b3",
       "downloads/ostqd-layer2-type2.pdf": "5519e2ea4feffe3596f715f5930f66826a26550f002efe127315b98e474302c5",
+      "downloads/editions-20261229/OSTQD-03.pdf": "3ffdee6aedf3a73f9feca35e982d50eb7eb78933ea6fe18071bdff89678ee15a",
       "downloads/ostqd-matrix-gauss.pdf": "b1f195433b94725bafa4e861771ac91786f17d8d0d8afb78a0dd417ef44c6f1c",
+      "downloads/editions-20261229/OSTQD-04.pdf": "5e925340c9038d7282843cd086df47ddfb27fc1f528fab889b3c3691af9036b6",
       "downloads/ostqd-matrix-qrf-rs.pdf": "ce05255937e049afa86e15930f7753ac8c4bf17e626f04061aead0a0113a9199",
+      "downloads/editions-20261229/OSTQD-05.pdf": "d90194da8e58f783b22571d3cf3f61563c21afd69b84f1b3a1294794c0fc9b63",
       "downloads/ostqd-susy-matrix-rcpl.pdf": "ae623196d20ce016c9d345247e6b7dc3cdc5141083ce50dc8d7fca14831dc045",
+      "downloads/editions-20261229/OSTQD-06.pdf": "fa7688644d6e79dd719ec89f8b34c7363c906a880ac4fe1b041ce24b8f914645",
       "downloads/ostqd-typeiii-comb-sym-bath.pdf": "cb10de49c5960bd8cdc4ad8bfaa34bf09c1728b91a8c6a5efa37ff2540c281f9",
+      "downloads/editions-20261229/OSTQD-07.pdf": "f39b1d04cb921d243335e579cf000682203189139fbe25c3a63de2880626261c",
       "downloads/ostqd-bfss-holonomy-qrf-selection.pdf": "65bef4267a6ec00c30c1519e7c1acf899f90961e952bc00c8cb8c16e0afd42ec",
+      "downloads/editions-20261229/OSTQD-08.pdf": "e32e31acfec321b471ef15289e95ba70f6ac1927fc867fbffef1a5b0de8a3b20",
       "downloads/ostqd-background-independent-ikkt.pdf": "79bdafce50c8eb8ea3e89cec292944cbcb2bf16a2af6529bb4a903b4252d8c21",
+      "downloads/editions-20261229/OSTQD-09.pdf": "c402712e461bffbe9a925254f2e69e34c2382d00aad99c6173db854e7dab3efc",
       "downloads/ostqd-matrix-kms-hsmi.pdf": "06a38bcb1ed62bd7f10eabd11f32e05c30237eb59182a5d718bbb26c0583df1e",
+      "downloads/editions-20261229/OSTQD-10.pdf": "9598e5bf6d07acc716f8b3bb68d6fd78a0df252b177e277f00c43e113e5d88c7",
       "downloads/ostqd-bfss-kms-hsmi-foundation.pdf": "7ade1c574692d9fb9850423f2814975a8a923b8f70f7b4961366ddece32022d7",
+      "downloads/editions-20261229/OSTQD-11.pdf": "c358748ba433b341b06c2505ae02a1918473ec3ae60a0e73f2c1868310988305",
       "downloads/ostqd-bfss-evaporation.pdf": "cc770e805c8cb83eab39eab590e54253c4924ebbbd6fbd07ff54c54a90512ef7",
+      "downloads/editions-20261229/OSTQD-12.pdf": "67f71489a81e46d1b6a66ef108db4499999e737c7befe4b0600d182b4269adb9",
       "downloads/ostqd-bfss-equivalence-map.pdf": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
+      "downloads/editions-20261229/OSTQD-13.pdf": "17df6d1414d1157360b61c72cbaa1f01fae1c70656d8a076bd12230a9eb4319c",
       "downloads/ostqd-bfss-diamond-gluing.pdf": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
+      "downloads/editions-20261229/OSTQD-14.pdf": "1dd33a4240d3dbcd2e35b50f6b9f95457dd360c6dfbd634a97e9ea479608601a",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
       "downloads/pc268.zip": "d7ddc97949d3243237659fcdae3f0fec52f05cb44c48e42829d5fe915ada4b0b",
       "downloads/pc268-regularized.pdf": "5f85023bab18e49faa69b4deaf3e0f7d28c1987653b3fff631b2c81db4053394",
@@ -105,7 +119,8 @@
       "downloads/problem-99-ppt-sharing.zip": "f82d6a64a82c9f90139ad2fdc08dbf0f32d470f05e62c756a65203fdcf4f5c82",
       "downloads/problem-99-ppt-sharing-horodecki.pdf": "9be413e44ecab51a52f59f7a5d6eec78dc6ebe792d957046683dad9bd3998439",
       "downloads/problem-99-ppt-sharing-horodecki.zip": "132f7d3775b88fa36b4a0f5cf4c915cc36d0072981c4760bf883d986aa8eb0e0",
-      "downloads/dctc-schur-weyl.pdf": "ca0ee339c0283b68bac509110740e929acfd1b035b22bf7396437d3f6fabf3af"
+      "downloads/dctc-schur-weyl.pdf": "ca0ee339c0283b68bac509110740e929acfd1b035b22bf7396437d3f6fabf3af",
+      "downloads/editions-20261229/D-CTC.pdf": "e3daa821d192c2243fe794f8580863a3ff40b451ee070745423dc9b700b8d40b"
     },
     "document_identity": {
       "quantum-gravity/ostqd/v1/main": {
@@ -116,12 +131,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-01.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-sk-jt/v1/main": {
         "path": "downloads/ostqd-sk-jt.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-sk-jt/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-02.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-layer2-type2/v1/main": {
@@ -132,12 +161,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-layer2-type2/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-03.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-matrix-gauss/v1/main": {
         "path": "downloads/ostqd-matrix-gauss.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-matrix-gauss/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-04.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-matrix-qrf-rs/v1/main": {
@@ -148,12 +191,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-matrix-qrf-rs/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-05.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-susy-matrix-rcpl/v1/main": {
         "path": "downloads/ostqd-susy-matrix-rcpl.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-susy-matrix-rcpl/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-06.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-typeiii-comb-sym-bath/v1/main": {
@@ -164,12 +221,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-typeiii-comb-sym-bath/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-07.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-bfss-holonomy-qrf-selection/v1/main": {
         "path": "downloads/ostqd-bfss-holonomy-qrf-selection.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-holonomy-qrf-selection/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-08.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-background-independent-ikkt/v1/main": {
@@ -180,12 +251,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-background-independent-ikkt/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-09.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-matrix-kms-hsmi/v1/main": {
         "path": "downloads/ostqd-matrix-kms-hsmi.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-matrix-kms-hsmi/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-10.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-bfss-kms-hsmi-foundation/v1/main": {
@@ -196,12 +281,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-bfss-kms-hsmi-foundation/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-11.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-bfss-evaporation/v1/main": {
         "path": "downloads/ostqd-bfss-evaporation.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-evaporation/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-12.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "quantum-gravity/ostqd-bfss-equivalence-map/v1/main": {
@@ -212,12 +311,26 @@
           "source_bytes"
         ]
       },
+      "quantum-gravity/ostqd-bfss-equivalence-map/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-13.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-bfss-diamond-gluing/v1/main": {
         "path": "downloads/ostqd-bfss-diamond-gluing.pdf",
         "identity": "verified",
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-diamond-gluing/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/OSTQD-14.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       },
       "openrsi-physics/pc268/v1/main": {
@@ -882,6 +995,13 @@
         "methods": [
           "sha256",
           "source_bytes"
+        ]
+      },
+      "independent-letters/dctc-schur-weyl/v1/supplemented-20261229": {
+        "path": "downloads/editions-20261229/D-CTC.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
         ]
       }
     },

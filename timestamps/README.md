@@ -1,5 +1,7 @@
 # aiXiv records and PDF timestamps
 
+[Supplemented editions · 29 December 2026](editions-20261229/README.md) · [OpenRSI-Physics submissions and Bitcoin proofs](openrsi-physics/README.md)
+
 The aiXiv links identify the papers and their public editions. Each [OpenTimestamps](https://opentimestamps.org/) file below covers the exact PDF in the same row. A link to an earlier edition does not extend a timestamp to that edition. Check the SHA-256 digest before using a receipt.
 
 [Wayback Machine snapshots](wayback.md) cover the public article overviews, aiXiv records and individual editions. The [Software Heritage index](software-heritage.md) identifies archived source directories and PDF files. See also the [signed release guide](../PAPER_RELEASES.md).
