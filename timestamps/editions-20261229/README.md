@@ -2,7 +2,7 @@
 
 These are separate distributions of manuscripts based on the linked aiXiv editions. The submission links retain their original edition numbers. Each source record lists both PDF hashes and receipts. The original repository papers and releases remain available.
 
-[Verified public captures](captures.md) · [SHA-256 list](SHA256SUMS) · [List timestamp](SHA256SUMS.ots) · [Submission records](../README.md) · [Physics Commons records](../openrsi-physics/README.md)
+[Signed releases and archival evidence](releases.md) · [aiXiv captures](captures.md) · [Guide captures](guide-captures.md) · [SHA-256 list](SHA256SUMS) · [List timestamp](SHA256SUMS.ots) · [Submission records](../README.md) · [Physics Commons records](../openrsi-physics/README.md)
 
 Each detached receipt covers the exact linked bytes. Calendar acceptance precedes Bitcoin confirmation. A timestamp documents existence of those bytes by a block time. The linked public records document submission and attribution.
 
