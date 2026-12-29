@@ -1,5 +1,7 @@
 # Multi-Probe Quantum Reference Frame Selection, SU(N) Holonomy Projection, Spin(9) Clifford Bethe–Salpeter Dynamics, and Obstructions to Naive Zero-Dimensional Reconstructions: Scoped Theorems and Effective-Model Benchmarks Motivated by BFSS Matrix Quantum Mechanics
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-08.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000012) · [aixiv.261213.000012v1.2](https://aixiv.science/abs/aixiv.261213.000012v1.2)
+
 Yohtaro Soga · December 5, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)

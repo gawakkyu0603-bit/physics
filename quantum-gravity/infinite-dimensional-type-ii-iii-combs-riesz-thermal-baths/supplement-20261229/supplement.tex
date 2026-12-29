@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-07 | From one-step tests to a thermal limit},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-07\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000011v1.2}{aixiv.261213.000011v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright From one-step tests to a thermal limit\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Which results depend on one another?}
+The predual inequalities of T1 enter the modular test T2 with a specified state, and T3 adds repeated uses and memory. T4 constructs a covariant block independently. The finite window of T5 reaches a mixing bath only under the extra hypotheses of Corollary 1. The formal checks in the verification table follow these five groups.
+
+For $\Phi$ the nonselective channel, the reverse posterior divides by $\omega(\Phi^\dagger E_x)$, while the relative test divides by $\omega(E_x)$. With positive denominators and a nonzero numerator equality requires equal marginals. A null event admits no posterior. In the diffuse example the trace-preserving expectation fixes $s$ and $1-s$. Both cross effects equal $\epsilon s(1-s)$. Dividing by $s$ and $1-s$ respectively and approaching the endpoints gives two suprema $\epsilon$. A finite spectrum separated from the endpoints loses those witnesses.
+\topic{Block coordinates and bath assumptions}
+For a separated cluster of the centered radius matrix define
+$P_{\rm BH}(X)=(2\pi i)^{-1}\oint(zI-R^2)^{-1}\,dz$.
+The off-block constraint sums Sylvester maps $W\mapsto AW+WB$ over coordinates. At $N=2$ centered Pauli vectors square to scalars. Even $(2Z,X)$ has $R^2=5I$. An oriented Gram axis would add a choice and can become degenerate.
+
+At finite positive $\beta$ the required limit has stationary KMS two-point functions and vanishing higher connected functions with controlled moments. The regular quasi-free CCR representation after quotienting null directions must satisfy the factor hypotheses. An absolutely continuous integrable spectrum with weight on an interval and no residual atoms gives decay of smeared correlations. A finite-window experiment cannot supply cutoff-uniform control or classify the probe as a type III factor.
+\topic{One-input-at-a-time sensitivity in Section 6}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{\qquad}lrr@{}}\toprule
+Change & $.01$ & $.001$ & Change & $.01$ & $.001$\\\midrule
+Baseline &3.197&5.310 & Coupling $0.5$ &1.736&4.058\\
+Width $0$ &3.199&5.311 & Coupling $1.5$ &3.954&6.034\\
+Width $0.05$ &3.198&5.311 & Temperature $3$ &5.385&9.026\\
+Width $0.30$ &3.193&5.305 & Dirac control &2.978&5.173\\
+Interval $0.3$ &1.772&4.085 & Matched control &3.089&5.218\\
+Interval $1.2$ &4.399&6.470 &&&\\\bottomrule
+\end{tabular}
+\end{center}
+Entries give $U_{\rm floor}/U_{\rm BH}$ at the two indicated $h$ values. Baseline width/mass, interval, coupling and temperature are $(0.15,0.6,1,1.5)$. The sample extrema occur under coupling and temperature changes.
+\end{document}

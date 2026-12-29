@@ -1,5 +1,7 @@
 # Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-07.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000011) · [aixiv.261213.000011v1.2](https://aixiv.science/abs/aixiv.261213.000011v1.2)
+
 Yohtaro Soga · December 4, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)

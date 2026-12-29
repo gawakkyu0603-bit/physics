@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-02 | Horizon contact terms and the frozen JT closure},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-02\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000002v1.3}{aixiv.261213.000002v1.3}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Horizon contact terms and the frozen JT closure\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{What fixes the contact in Proposition 3?}
+Take a free chiral current, horizon scale $\kappa$ and a prescribed smooth dephasing band. Set $b(\omega)=\exp(-s\Gamma(\omega)/2)$. Use the reference obtained by excluding $|x|+|y|<\epsilon$ and taking $\epsilon\downarrow0$. The coefficient relative to this reference is
+\[
+ c_*=\frac1{2\kappa}\int_0^\infty
+       \frac{1-b(\omega)}{\sinh^2(\pi\omega/\kappa)}\,d\omega .
+\]
+The Mellin matrix has positive reciprocal diagonal entries and off-diagonal $-b$, so its determinant $1-b^2$ is nonnegative. This gives an extension attaining the bound. For necessity, fix the value at the crossing, set higher jets to zero and let the logarithmic cutoffs vary increasingly slowly. Agreement off the crossing localizes the difference to a distribution of finite order there. The test isolates its constant contact.
+
+Adding a constant contact to the reference subtracts that constant from the quoted coefficient. For fixed switching $\chi$, the minimal term contributes $c_*|\chi(0)|^2$, hence disappears for a node at the crossing. Smearing or changing the ultraviolet completion would require new estimates. No prescription for a dynamical gravitational horizon follows.
+\topic{A quantitative check on freezing the noise}
+In Section 4 let $A=2\pi^2 C$, $r=T/T_0=e^{-ku}$. The drift is linear with rate $2k$ and the leading variance is $K_2=4AT^3(1-r)$. Restoring the derivative of the variance rate adds $3D'_2 K_2$ to the third-moment source. Integrating with the same drift gives
+\[
+ K_3^{\rm frozen}=-6AT^4(1-r^2),\quad
+ \Delta K_3=36AT^4(1-r)^2,\quad
+ \frac{\Delta K_3}{|K_3^{\rm frozen}|}=6\tanh(ku/2).
+\]
+The ratio starts at $3ku+O((ku)^3)$ and exceeds one for $ku>\log(7/5)$. At $u=30$ the two results in F3 are $-158.80$ and $+28.29$. Large $CT$, a window $1/T\ll\Delta u\ll1/(2k)$ and small $ku$ motivate freezing. This comparison controls one omitted source only.
+\topic{Independent tests}
+For the Heisenberg generator, subtracting $\{H,G(H)\}$ from $G(H^2)$ gives the sum of commutator squares. Conserving both moments forces every jump to commute. Section 8 indexes 40 formal checks, with the contact limit and Markov reduction left to analysis. In Section 6 KMS locking assumes a coupled port, greybody propagation a stationary exterior, and erasure a trivial final internal space. None of the three supplies the hypotheses of the next.
+\end{document}

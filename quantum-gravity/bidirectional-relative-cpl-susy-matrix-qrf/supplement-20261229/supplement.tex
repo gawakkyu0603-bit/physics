@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-06 | What a two-use error controls},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-06\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000010v1.2}{aixiv.261213.000010v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright What a two-use error controls\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Additive, relative and posterior errors}
+For instrument $\mathcal I$ put $E_x=\mathcal I_x^\dagger(I)$ and define the two positive cross effects
+\[
+ F_x=\mathcal I_x^\dagger(I-E_x),\qquad
+ B_x=\sum_{y\ne x}\mathcal I_y^\dagger(E_x).
+\]
+For either family $C_x$, the additive error is $\max_x\|C_x\|$, whereas the relative error is the least $\delta$ with $C_x\le\delta E_x$ for every $x$. Because $E_x\le I$, the former never exceeds a finite latter. In finite dimension, equality at positive $\delta$ requires a maximizing unit vector of first-outcome probability one, since both inequalities in $\langle C_x\rangle\le\delta\langle E_x\rangle\le\delta$ must saturate. The converse follows on such a saturating vector. The reverse posterior instead conditions on the second marginal.
+
+For instance measure a bit and then prepare zero. Giving input one probability $0.001$ yields average mismatch $0.001$ but forward relative error one. On input one the reverse numerator for zero is one with zero first marginal, excluding any finite reverse multiplier. An outcome-neighborhood repeatability test or a prior average cannot determine this ratio.
+\topic{A protected branch in Section 7}
+For S6 Model 1 use parity projections $P_x$, $W=U(t/2)$ and $K_x=W(P_x\otimes I)W$. Trace the environment out of $K_x(\rho\otimes\rho_E)K_x^\dagger$. At $r=3$, $t=1.7$ choose the specified mixture with $p_{\min}=0.25$. This is an input selection. For fresh uses the two binary additive maxima coincide at $0.000874695$, giving protected ratios at most $0.00349878$. At threshold $\tau=1/2$,
+\[
+ a=\frac{\epsilon_F}{(1-\tau)p_{\min}},\quad
+ b=\frac{\epsilon_B}{\tau p_{\min}},\qquad
+ 2\sqrt a+b+\max(a,b)\simeq0.18130.
+\]
+Here $a=b\simeq0.00699756$. The measured norm $0.000977$ illustrates the slack. Rare outcomes and retained environments require their own bounds.
+\topic{Where the background enters}
+Eliminating the longitudinal mode after differentiating gauge invariance gives $K_c V_{\rm tot}=V_{\rm BFG}+r^{-2}A^\dagger E_{\rm op}$. Taking the adjoint determines the commutator. Dropping the residual requires the equations of motion. The centered commuting extremum uses AM--GM on separations. Rotations preserve them, while positive scaling preserves eigenspaces in the homogeneous case. Mass terms need separate treatment. The graded single-colour construction assumes $\Pi^{\mathsf T}=\Pi$. A forbidden ground-sector flip under a gapped perturbation does not rule out excited transitions.
+\end{document}

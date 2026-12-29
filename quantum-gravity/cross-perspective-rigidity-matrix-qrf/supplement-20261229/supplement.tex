@@ -1,0 +1,50 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-05 | Spectral localization and the radial probe test},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-05\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000009v1.2}{aixiv.261213.000009v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Spectral localization and the radial probe test\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{A trace-norm estimate without a commutation assumption}
+Write $\delta_e=(M-1)\epsilon$ for accumulated error and reserve $\delta_c$ for partial dephasing. In Theorem 1(b) set $P=\mathbf1_{(\tau,1]}(E_x)$, $0<\tau<1$. For $z\in[0,1]$ the indicator is at most $z/\tau$ and its complement at most $(1-z)/(1-\tau)$. Functional calculus therefore gives
+\[
+ P\le E_x/\tau,\qquad I-P\le(I-E_x)/(1-\tau).
+\]
+For a branch $\sigma=AA^\dagger$ let $D=(I-P)A$. The identity
+$\sigma-P\sigma P=DA^\dagger+PAD^\dagger$ costs at most $2\|D\|_2\|A\|_2$ by Schatten Cauchy--Schwarz. Here $\|A\|_2^2\le1$ and summing the unequal outcomes gives $\|D\|_2^2\le\delta_e/(1-\tau)$. The other projected branches are positive with total trace at most $\delta_e/\tau$. The combined bound is $2\sqrt{\delta_e/(1-\tau)}+\delta_e/\tau$. Table 4 covers exact algebra and dual tests. The last step to the trace norm uses finite-dimensional singular-value duality.
+\topic{Two diagnostics with different inputs}
+In Section 4 concatenate the transverse blocks $A_a$ horizontally to form $A$. Before realification the kinetic and potential matrices are
+\[
+ K=I+A^\dagger A/r^2,\quad
+ V_{ab}=(m^2+g^2r^2+g^2\textstyle\sum_c A_c^2)\delta_{ab}
+ -g^2 A_a A_b+2g^2[A_a,A_b] .
+\]
+The Pauli choices $(Z,0)$ at $(r,m,g)=(2,1,1)$ and $(Z,X/2)$ at $(1.5,0,1)$ give real Frobenius commutator norms zero and $1.885618$. In the latter case kinetic-only overlap $0.975942$ changes to $0.976523$.
+
+Section 6 instead renews a 15-state Gibbs bath at $\beta=0.25$ and retains the probe output. Use bare energies $(0,1,2.37)$, dispersion $2.4$, mixing $1.5(R/r)^2$ and time $3$. With branch Choi matrices $\sqrt J(Q_x\otimes I_3)\sqrt J$ for computational rank-one $Q_x$, maximize the largest two-use effect eigenvalue over the six ordered unequal pairs.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrrr@{}}\toprule
+100 & 10 & 5 & 3 & 2 & 1.5 & 1.2 & 1\\
+\midrule
+.010716 & .010957 & .011914 & .015947 & .032859 & .071246 & .124387 & .163914\\\bottomrule
+\end{tabular}
+
+Radius $r/R$ above and optimized mismatch below.
+\end{center}
+For the same channel the equal split $\Phi/3$ gives $1/9$ per pair. The instrument and renewal assumption are physical inputs. Neither follows from a radius or an evaporation model.
+\end{document}

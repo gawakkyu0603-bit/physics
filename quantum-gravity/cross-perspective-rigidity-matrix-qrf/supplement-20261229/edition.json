@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-05",
+  "title": "Universal Quantitative Rigidity of Cross-Perspective Layer-2 Instruments and Controlled Gauged Matrix-QRF Benchmarks",
+  "series": "quantum-gravity",
+  "heading": "Spectral localization and the radial probe test",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000009v1.2",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000009v1.2",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000009v1.2.pdf",
+  "aiXiv_sha256": "ce05255937e049afa86e15930f7753ac8c4bf17e626f04061aead0a0113a9199",
+  "aiXiv_receipt": "timestamps/ostqd-matrix-qrf-rs.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-qrf-rs/index.html",
+  "folder": "quantum-gravity/cross-perspective-rigidity-matrix-qrf",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-05.pdf",
+  "sha256": "d90194da8e58f783b22571d3cf3f61563c21afd69b84f1b3a1294794c0fc9b63",
+  "receipt": "timestamps/editions-20261229/OSTQD-05.pdf.ots",
+  "pages": 30
+}

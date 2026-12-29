@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-03 | Branch consistency and two different stability floors},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-03\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000003v1.3}{aixiv.261213.000003v1.3}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Branch consistency and two different stability floors\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{A biased example for Theorems 1 and 2}
+The rational Bell-pair settings $(Z,X)$ and $(4Z\pm3X)/5$ give $14/5$ by the standard CHSH test. The signed-mass relation of Oas, de Barros and Carvalhaes gives $M=1+2\mathcal N$ with $\mathcal N=\max(0,(S_{\max}-2)/4)$. The construction here preserves the one-site biases while attaining that value.
+
+Mix a $+++-$ PR box with the deterministic all-plus assignment in proportions $3/4$ and $1/4$. Each mean is $1/4$, and the correlators $(1,1,1,-1/2)$ give $S=7/2$. Represent the PR box by giving weight $3/16$ to each of the eight assignments at $+2$ and $-1/16$ to each of the eight at $-2$. Symmetry gives zero means and the indicated four signs. Rescale by $3/4$ and add $1/4$ at all-plus. The total negative mass is $8(3/4)(1/16)=3/8$, as required.
+\topic{The role of purity}
+Let $\mathcal H_0$ consist of Hermitian directions centered in the right marginal. For a pure state in Schmidt coordinates the partial expectation is $T_\rho(H)=DH^{\mathsf T}D$, with $D_{ii}=\sqrt{\lambda_i}$. Thus
+\[
+ \|T_\rho(H)\|_F^2=\sum_{ij}\lambda_i\lambda_j|H_{ji}|^2
+ \ \ge\ \lambda_{\min}^2\|H\|_F^2 .
+\]
+For $(0.8,0.2)$ the off-diagonal ratio is $0.4$ and the centered diagonal ratio is approximately $0.27440$. The bound need not be attained. For a mixed isotropic qubit state of visibility $1/4$ the map on traceless directions is transpose divided by eight. It remains injective but its floor is $1/8$, below the marginal minimum $1/2$.
+\topic{Branches and scope of the formal checks}
+For instrument maps $\mathcal I_x$, let $p_x$ be the mass of $\mathcal I_x(\rho)$. Normalize by $p_x$ only for $p_x>0$. A common clock prescription, algebra and trace are assumptions. An entropy conversion error at most $\eta$ per state costs at most $2\eta$ in the difference, giving $[-2\eta,H(p)+2\eta]$. Observer-algebra models motivate these choices without selecting an instrument.
+
+Section 8 indexes 61 Lean declarations. T1 covers finite assemblages, the entrywise estimate and CHSH witness. T2 covers the negativity bound and examples. T3 checks finite clock averaging and entropy cancellations. T4 checks pullback identities and scalar polar estimates. Biased attainment, adaptive chains, crossed products, entropy domains, polar decomposition and purification use the analytic arguments.
+\end{document}

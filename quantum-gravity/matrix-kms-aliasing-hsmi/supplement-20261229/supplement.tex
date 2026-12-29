@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-10 | Exact inclusion tests and numerical diagnostics},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-10\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000014v1.3}{aixiv.261213.000014v1.3}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Exact inclusion tests and numerical diagnostics\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{A witness in the standard representation}
+In T1(c) assume a common cyclic separating vector $\Omega$ and the exact standard representations. With $V=J_{\mathcal N}J_{\mathcal M}$ the normalized defect $\|Vv-v\|^2/\|v\|^2$ is defined on every nonzero vector. Global modular invariance supplies a state-preserving conditional expectation by Takesaki. Cyclicity for the smaller algebra makes the implementing projection the identity. A strictly positive exact witness therefore rules out global invariance. It neither selects a time nor proves half-sidedness. Without cyclicity a vector in the complement could fail this test even for an invariant inclusion.
+
+Borchers--Wiesbrock reconstruction starts with an inclusion and standardness. Proposition 1 asks whether observations imply those inputs. Even a lag lattice plus finitely many moments and bounded kernels can agree for spectra with different logarithmic behavior. A grid isometry or one-particle proxy needs an independent identification with the standard subspace.
+\topic{When the word estimate applies}
+The bounded master-field assumption (BMFA) in T2 bounds the normalized generators in the planar GNS representation. Uniform bounds surviving the limit or positive-form bounds on all polynomial test vectors would suffice. A commutator can act at $\ell$ positions in a word of length $\ell$ and increase length by at most two. Iteration gives the product $\ell(\ell+2)\cdots(\ell+2j-2)$ times the corresponding norm factors. A few moments cannot bound all those words. Flat directions and cutoff dependence require separate control. The sampling obstruction survives without BMFA.
+\topic{Claim and evidence}
+\begin{center}\small
+\begin{tabular}{@{}lp{5cm}p{7.3cm}@{}}\toprule
+Claim & Finite checks & Further input\\\midrule
+T1 & Module 1, frequency identities & Modular representation and exact witness\\
+T2 & Module 3, factorial bound & BMFA and operator word estimates\\
+T3 & Module 2, aliasing and Hankel tests & Spectral geometry and density construction\\
+T4 & Modules 4--5, cuts and duality & CAR, domains and gauge constraints\\
+T5 & Finite compatibility identities & Continuum composition and reconstruction\\\bottomrule
+\end{tabular}
+\end{center}
+The Level-1 CAR interval $[0.47039359,0.80463522]$ uses $10^{-8}$ stopping tolerances. Certification needs validated dual feasibility, positivity margins and truncation control. The separate $\tau=8$ problem has condition number about $1.67\cdot10^7$. Its rational check treats quadrature, tails, interpolation, dual inequalities and primal weights at all four input corners, giving $[0.74368732,0.74368781]$ for that box only.
+\end{document}

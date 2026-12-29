@@ -86,6 +86,13 @@
           "source_path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/v1/paper/main.pdf",
           "sha256": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
           "page_count": 40
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-01.pdf",
+          "sha256": "a85d2119c36978ae0746e4a3b90e472da7886348676d655454c2d3bc915127fd",
+          "page_count": 41
         }
       ]
     },
@@ -140,6 +147,13 @@
           "source_path": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity/v1/paper/main.pdf",
           "sha256": "b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df",
           "page_count": 43
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-02.pdf",
+          "sha256": "a5367500954dfc4b6397ce17304166f0fb5613c2fc225ecd7bb0e7cde4bf15b3",
+          "page_count": 44
         }
       ],
       "downloads_intro": "Read the paper or explore its source files and reproduction materials."
@@ -194,6 +208,13 @@
           "source_path": "quantum-gravity/observer-separated-selective-instruments-type-ii/materials/paper/main.pdf",
           "sha256": "5519e2ea4feffe3596f715f5930f66826a26550f002efe127315b98e474302c5",
           "page_count": 36
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-03.pdf",
+          "sha256": "3ffdee6aedf3a73f9feca35e982d50eb7eb78933ea6fe18071bdff89678ee15a",
+          "page_count": 37
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -248,6 +269,13 @@
           "source_path": "quantum-gravity/autonomous-matrix-block-open-dynamics/materials/paper/main.pdf",
           "sha256": "b1f195433b94725bafa4e861771ac91786f17d8d0d8afb78a0dd417ef44c6f1c",
           "page_count": 32
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-04.pdf",
+          "sha256": "5e925340c9038d7282843cd086df47ddfb27fc1f528fab889b3c3691af9036b6",
+          "page_count": 33
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -302,6 +330,13 @@
           "source_path": "quantum-gravity/cross-perspective-rigidity-matrix-qrf/materials/paper/main.pdf",
           "sha256": "ce05255937e049afa86e15930f7753ac8c4bf17e626f04061aead0a0113a9199",
           "page_count": 29
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-05.pdf",
+          "sha256": "d90194da8e58f783b22571d3cf3f61563c21afd69b84f1b3a1294794c0fc9b63",
+          "page_count": 30
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -356,6 +391,13 @@
           "source_path": "quantum-gravity/bidirectional-relative-cpl-susy-matrix-qrf/materials/paper/main.pdf",
           "sha256": "ae623196d20ce016c9d345247e6b7dc3cdc5141083ce50dc8d7fca14831dc045",
           "page_count": 33
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-06.pdf",
+          "sha256": "fa7688644d6e79dd719ec89f8b34c7363c906a880ac4fe1b041ce24b8f914645",
+          "page_count": 34
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -410,6 +452,13 @@
           "source_path": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths/materials/paper/main.pdf",
           "sha256": "cb10de49c5960bd8cdc4ad8bfaa34bf09c1728b91a8c6a5efa37ff2540c281f9",
           "page_count": 40
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-07.pdf",
+          "sha256": "f39b1d04cb921d243335e579cf000682203189139fbe25c3a63de2880626261c",
+          "page_count": 41
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -464,6 +513,13 @@
           "source_path": "quantum-gravity/multi-probe-qrf-holonomy-bfss-selection/materials/paper/main.pdf",
           "sha256": "65bef4267a6ec00c30c1519e7c1acf899f90961e952bc00c8cb8c16e0afd42ec",
           "page_count": 55
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-08.pdf",
+          "sha256": "e32e31acfec321b471ef15289e95ba70f6ac1927fc867fbffef1a5b0de8a3b20",
+          "page_count": 56
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -519,6 +575,13 @@
           "source_path": "quantum-gravity/background-independent-matrix-obstructions/materials/paper/main.pdf",
           "sha256": "79bdafce50c8eb8ea3e89cec292944cbcb2bf16a2af6529bb4a903b4252d8c21",
           "page_count": 51
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-09.pdf",
+          "sha256": "c402712e461bffbe9a925254f2e69e34c2382d00aad99c6173db854e7dab3efc",
+          "page_count": 52
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -574,6 +637,13 @@
           "source_path": "quantum-gravity/matrix-kms-aliasing-hsmi/materials/paper/main.pdf",
           "sha256": "06a38bcb1ed62bd7f10eabd11f32e05c30237eb59182a5d718bbb26c0583df1e",
           "page_count": 41
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-10.pdf",
+          "sha256": "9598e5bf6d07acc716f8b3bb68d6fd78a0df252b177e277f00c43e113e5d88c7",
+          "page_count": 42
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -629,6 +699,13 @@
           "source_path": "quantum-gravity/bfss-kms-hsmi-foundation/materials/paper/main.pdf",
           "sha256": "7ade1c574692d9fb9850423f2814975a8a923b8f70f7b4961366ddece32022d7",
           "page_count": 76
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-11.pdf",
+          "sha256": "c358748ba433b341b06c2505ae02a1918473ec3ae60a0e73f2c1868310988305",
+          "page_count": 77
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -684,6 +761,13 @@
           "source_path": "quantum-gravity/bfss-evaporation/materials/paper/main.pdf",
           "sha256": "cc770e805c8cb83eab39eab590e54253c4924ebbbd6fbd07ff54c54a90512ef7",
           "page_count": 64
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-12.pdf",
+          "sha256": "67f71489a81e46d1b6a66ef108db4499999e737c7befe4b0600d182b4269adb9",
+          "page_count": 65
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -739,6 +823,13 @@
           "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
           "sha256": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
           "page_count": 139
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-13.pdf",
+          "sha256": "17df6d1414d1157360b61c72cbaa1f01fae1c70656d8a076bd12230a9eb4319c",
+          "page_count": 140
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -794,6 +885,13 @@
           "source_path": "quantum-gravity/bfss-diamond-gluing/materials/paper/main.pdf",
           "sha256": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
           "page_count": 111
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/OSTQD-14.pdf",
+          "sha256": "1dd33a4240d3dbcd2e35b50f6b9f95457dd360c6dfbd634a97e9ea479608601a",
+          "page_count": 113
         }
       ],
       "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
@@ -2267,6 +2365,13 @@
           "source_path": "independent-letters/dctc-schur-weyl/materials/paper/main.pdf",
           "sha256": "ca0ee339c0283b68bac509110740e929acfd1b035b22bf7396437d3f6fabf3af",
           "page_count": 27
+        },
+        {
+          "id": "supplemented-20261229",
+          "label": "Supplemented edition · 29 Dec 2026",
+          "path": "downloads/editions-20261229/D-CTC.pdf",
+          "sha256": "e3daa821d192c2243fe794f8580863a3ff40b451ee070745423dc9b700b8d40b",
+          "page_count": 29
         }
       ],
       "downloads_intro": "Read the manuscript or inspect the source, Lean proofs, numerical checks and plotted data.",

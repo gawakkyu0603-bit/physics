@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-01 | Which observer algebra carries the dynamics?},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-01\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000001v1.4}{aixiv.261213.000001v1.4}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Which observer algebra carries the dynamics?\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{The two domains in Definition 1}
+In (2), both $\mathrm{ad}_H(X)=[H,X]$ and the Schr\"odinger generator act complex linearly on $M_d(\mathbb C)$. A restriction on jumps constrains coefficients. The Bohr block condition still tests every operator. In regime (a) evolve the specified extension, then restrict the expectations. In (b) the adjoint evolution must also preserve the accessible algebra. Testing only the induced evolution can miss a failure on a complementary block.
+
+The span argument uses two fields. Spectral resolution writes every Hermitian matrix as a real linear combination of rank-one states. Conversely every real combination is Hermitian. For arbitrary $X$, apply the result to $(X+X^\dagger)/2$ and $(X-X^\dagger)/(2i)$ and use complex linearity.
+\topic{A common budget, two optima}
+Set $\omega=T_H=1$ and use the unnormalized trace. The budget is $\sum_j\|L_j-\operatorname{Tr}(L_j)I/d\|_F^2=1$. Isometric mixing of jumps preserves this sum. So does simultaneous unitary conjugation of both clocks, the jumps and the algebra. Changing access with the clocks held fixed is a different operation.
+
+Put $R=N_R-I/2$, $L=N_L-I/2$. These orthogonal unit vectors give a direct comparison under the two-moment commutator test.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Allowed jump & Commutes with $H_B$ & Commutes with $H_A$ & Mean rate\\\midrule
+Exterior $R$ & yes & no & $2n(1-n)$\\
+Full $(R-L)/\sqrt2$ & yes & yes & $0$\\\bottomrule
+\end{tabular}
+\end{center}
+The exterior admissible line is spanned by $R$. With $n=1/(1+e)$ the squared commutator cost is $8n(1-n)\simeq1.572895466$. Averaging over the four labelled inputs divides it by four, giving $0.393223866$. This is a budget-dependent comparison.
+\topic{Evidence and the gravitational interpretation}
+The cloning boundary is inherited. The explicit channels give witnesses across it. Of the 50 Lean declarations, \texttt{two\_time\_commutation} is sufficient on matrices, \texttt{algebra\_\allowbreak nonclosure\_\allowbreak counterexample} tests distinguishability after evolution and \texttt{bps\_sufficient\_\allowbreak not\_necessary\_\allowbreak for\_commutation} separates covariance from immunity. The closure interpretation, compactness and infinite-time limits use the analytic proofs.
+
+A Hawking application requires a mode decomposition fixing the state and clocks, causal and detector restrictions selecting the jumps, a reduced generator with error estimates and a calibration of $s$ to physical time. The variance rate alone supplies neither backreaction nor the relation to energy flux.
+\end{document}

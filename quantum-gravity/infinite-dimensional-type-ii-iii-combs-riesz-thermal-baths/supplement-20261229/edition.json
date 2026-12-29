@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-07",
+  "title": "Infinite-Dimensional Type II/III Relative-CPL Rigidity, Multi-Step Process-Tensor Combs, Covariant Operator-Valued Riesz Decompositions, and Large-N_BH Planar Yang–Mills–Yukawa Effective Thermal Baths",
+  "series": "quantum-gravity",
+  "heading": "From one-step tests to a thermal limit",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000011v1.2",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000011v1.2",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000011v1.2.pdf",
+  "aiXiv_sha256": "cb10de49c5960bd8cdc4ad8bfaa34bf09c1728b91a8c6a5efa37ff2540c281f9",
+  "aiXiv_receipt": "timestamps/ostqd-typeiii-comb-sym-bath.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-typeiii-comb-sym-bath/index.html",
+  "folder": "quantum-gravity/infinite-dimensional-type-ii-iii-combs-riesz-thermal-baths",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-07.pdf",
+  "sha256": "f39b1d04cb921d243335e579cf000682203189139fbe25c3a63de2880626261c",
+  "receipt": "timestamps/editions-20261229/OSTQD-07.pdf.ots",
+  "pages": 41
+}

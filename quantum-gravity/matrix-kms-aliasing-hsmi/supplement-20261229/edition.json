@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-10",
+  "title": "Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics",
+  "series": "quantum-gravity",
+  "heading": "Exact inclusion tests and numerical diagnostics",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000014v1.3",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000014v1.3",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000014v1.3.pdf",
+  "aiXiv_sha256": "06a38bcb1ed62bd7f10eabd11f32e05c30237eb59182a5d718bbb26c0583df1e",
+  "aiXiv_receipt": "timestamps/ostqd-matrix-kms-hsmi.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-matrix-kms-hsmi/index.html",
+  "folder": "quantum-gravity/matrix-kms-aliasing-hsmi",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-10.pdf",
+  "sha256": "9598e5bf6d07acc716f8b3bb68d6fd78a0df252b177e277f00c43e113e5d88c7",
+  "receipt": "timestamps/editions-20261229/OSTQD-10.pdf.ots",
+  "pages": 42
+}

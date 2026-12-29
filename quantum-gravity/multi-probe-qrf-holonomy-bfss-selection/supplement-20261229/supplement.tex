@@ -1,0 +1,45 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,xcolor,microtype,needspace,fancyhdr}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{navy}{HTML}{10355C}\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={OSTQD-08 | Probe agreement, bath width and finite-time transfer},pdfauthor={Yohtaro Soga}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{teal}\small\sffamily\bfseries OSTQD-08\quad / \quad Observer-separated two-time quantum dynamics}
+\fancyhead[R]{\small\sffamily\color{navy}29 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{navy}Supplement to \href{https://aixiv.science/abs/aixiv.261213.000012v1.2}{aixiv.261213.000012v1.2}\quad\textbar\quad Printed page references follow the source.}
+\fancyfoot[R]{\footnotesize\color{teal}\sffamily S\,\thepage}
+\renewcommand{\headrulewidth}{.5pt}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\smallskip\noindent{\large\sffamily\bfseries\color{navy}#1}\par\nobreak}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.15}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\raggedbottom\widowpenalty=9000\clubpenalty=9000
+\begin{document}
+{\sffamily\bfseries\color{navy}\fontsize{20}{23}\selectfont\raggedright Probe agreement, bath width and finite-time transfer\par}
+{\sffamily\small Yohtaro Soga\par
+\footnotesize Correspondence\quad\href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\quad\textbar\quad Editorial assistance by OpenAI Codex (GPT-6)\par}
+\smallskip
+\topic{Two separate chains of assumptions}
+The broadcasting isometry and probe agreement lead to rigidity. Symmetry adds an intertwining constraint, and clock compression requires modular assumptions (T1--T3). The bath calculation instead starts from chosen holonomy statistics and planar closure. The Clifford channels and valley calculations have further hypotheses (T4--T6). Here $\gamma$ is a Gram overlap, $\Gamma^I$ a Clifford matrix, $\gamma_B$ a damping input, $P_1$ a holonomy moment and $P_+$ a band projection.
+
+A link to BFSS would require a gauge-invariant code, physical dilation, accessible probe algebras and relational clock, with uniform agreement and compression errors as regulators are removed. For mixing, decay of all relevant smeared connected covariances suffices in the regular quasi-free setting. Integrable absolutely continuous spectral densities provide one route. KMS, nondegeneracy and factoriality remain independent tests. Slow tails may decay without time integrability, whereas residual atoms can obstruct decay.
+\topic{Sensitivity to damping and displacement}
+At $P_1=0$, $D=8$, $T=1.5$, $U=2U_{\rm BH}$ and 32768 intervals, the full-band flip probabilities multiplied by $10^4$ are $1.00106,1.11114,1.31371$ for widths $\gamma_B/m_{\rm BH}=0.10,0.15,0.30$. The absolute low-window weight stays below $10^{-16}$ across twelve grid/width choices. At $P_1=0.05$ with 8192 intervals it ranges from $0.00449$ to $0.00464$. Same-sign occupation differences cancel. Opposite-sign leakage still depends on the spectrum. A residual below $10^{-9}$ tests stopping accuracy.
+
+For frequencies $a,b$ and displacement $q$ the rank-$M$ overlap is
+\[
+ \left(\frac{2\sqrt{ab}}{a+b}\right)^M\exp[-Mabq^2/(a+b)] .
+\]
+At $M=3$, $a=3$, $b=1$ the seven-state rank 1--4 example gives the following comparison. Peaks use the first states at ranks 3 and 4 and 200 times from $0.5$ to $50$.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+$q$ &1.2 &1.6 &2.0\\\midrule
+Overlap &.025438 &.002047 &.00008016\\
+Sampled absolute peak &.020725 &.001668 &.0000653\\\bottomrule
+\end{tabular}
+\end{center}
+At $q=1.6$ changing only $J$ to zero or $0.7$ gives $0.001364$ or $0.005972$. The suppression persists but finite-time transfer depends on internal mixing.
+\topic{Verification boundary}
+The 66 entries in \texttt{AxiomCheck.lean} cover probe Gram identities, the symmetry test, thermal and valley scalars, Clifford channels and finite obstructions. Continuous clock domains, Tomita theory, the planar limit and all-time clustering require separate analysis.
+\end{document}

@@ -1,5 +1,7 @@
 # Matrix KMS Cones, Aliasing Horizons, Gauge-Singlet Trichotomy, and Half-Sided Modular Inclusions in Thermal Matrix Quantum Mechanics
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-10.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000014) · [aixiv.261213.000014v1.3](https://aixiv.science/abs/aixiv.261213.000014v1.3)
+
 Yohtaro Soga · December 14, 2026
 
 [Citation metadata](CITATION.cff) · [Series index](../README.md)

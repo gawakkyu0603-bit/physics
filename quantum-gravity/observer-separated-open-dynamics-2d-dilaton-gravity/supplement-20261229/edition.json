@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-02",
+  "title": "Consistency Audits of Observer-Separated Open Dynamics in 2D Dilaton Gravity: KMS Covariance, Non-Gaussian JT Fluctuations, and Chiral-Horizon Obstructions",
+  "series": "quantum-gravity",
+  "heading": "Horizon contact terms and the frozen JT closure",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000002v1.3",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000002v1.3",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000002v1.3.pdf",
+  "aiXiv_sha256": "b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df",
+  "aiXiv_receipt": "timestamps/ostqd-sk-jt.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-sk-jt/index.html",
+  "folder": "quantum-gravity/observer-separated-open-dynamics-2d-dilaton-gravity",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-02.pdf",
+  "sha256": "a5367500954dfc4b6397ce17304166f0fb5613c2fc225ecd7bb0e7cde4bf15b3",
+  "receipt": "timestamps/editions-20261229/OSTQD-02.pdf.ots",
+  "pages": 44
+}

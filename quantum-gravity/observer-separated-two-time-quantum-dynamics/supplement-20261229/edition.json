@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-01",
+  "title": "Observer-Separated Two-Time Quantum Dynamics: Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions",
+  "series": "quantum-gravity",
+  "heading": "Which observer algebra carries the dynamics?",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000001v1.4",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000001v1.4",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000001v1.4.pdf",
+  "aiXiv_sha256": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
+  "aiXiv_receipt": "timestamps/ostqd.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd/index.html",
+  "folder": "quantum-gravity/observer-separated-two-time-quantum-dynamics",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-01.pdf",
+  "sha256": "a85d2119c36978ae0746e4a3b90e472da7886348676d655454c2d3bc915127fd",
+  "receipt": "timestamps/editions-20261229/OSTQD-01.pdf.ots",
+  "pages": 41
+}

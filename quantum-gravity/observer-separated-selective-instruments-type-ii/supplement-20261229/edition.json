@@ -1,0 +1,18 @@
+{
+  "paper": "OSTQD-03",
+  "title": "Observer-Separated Selective Instruments, Born-Weighted Branching, and Non-Isometric Pullback Defects in Type II Gravitational Algebras",
+  "series": "quantum-gravity",
+  "heading": "Branch consistency and two different stability floors",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261213.000003v1.3",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261213.000003v1.3",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261213.000003v1.3.pdf",
+  "aiXiv_sha256": "5519e2ea4feffe3596f715f5930f66826a26550f002efe127315b98e474302c5",
+  "aiXiv_receipt": "timestamps/ostqd-layer2-type2.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/quantum-gravity/ostqd-layer2-type2/index.html",
+  "folder": "quantum-gravity/observer-separated-selective-instruments-type-ii",
+  "pdf": "docs/downloads/editions-20261229/OSTQD-03.pdf",
+  "sha256": "3ffdee6aedf3a73f9feca35e982d50eb7eb78933ea6fe18071bdff89678ee15a",
+  "receipt": "timestamps/editions-20261229/OSTQD-03.pdf.ots",
+  "pages": 37
+}
