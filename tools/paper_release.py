@@ -60,6 +60,9 @@ def receipt(data, proof):
 
 
 def build(tag):
+    editions = json.loads(read("timestamps/editions-20261229/distributions.json"))
+    if tag in editions:
+        return supplemented(tag, editions[tag])
     match = re.fullmatch(r"(ostqd-(\d{2,})|dctc)-v([1-9]\d*)", tag)
     ensure(match, f"Invalid paper release tag {tag!r}")
     papers = json.loads(read("site-src/catalog.json"))["papers"]
@@ -116,6 +119,59 @@ def build(tag):
             files[name] = extra
             meta.setdefault("separate_submission_receipts", []).append(
                 {"edition": url, "sha256": digest, "receipt": name})
+    return distribution(tag, files, meta, pdf, proof)
+
+
+def supplemented(tag, folder):
+    """Build one date-specific edition without replacing the canonical source."""
+    ensure(re.fullmatch(r"(?:quantum-gravity|independent-letters|OpenRSI-Physics)/[a-z0-9-]+", folder), folder)
+    record = folder + "/supplement-20261229/edition.json"
+    meta = json.loads(read(record))
+    name = meta["paper"]
+    prefix = "dctc" if name == "D-CTC" else name.lower()
+    ensure(tag.rsplit("-v", 1)[0] == prefix and meta["folder"] == folder, tag)
+    paths = tracked(folder + "/")
+    ensure(record in paths and folder + "/README.md" in paths, "Missing source records")
+    files = {}
+    for path in paths:
+        ensure(path.startswith(folder + "/") and not re.search(r"[\r\n\\]", path)
+               and ".." not in PurePosixPath(path).parts, path)
+        files[path] = read(path)
+    pdfpath = "docs/downloads/editions-20261229/" + name + ".pdf"
+    proofpath = "timestamps/editions-20261229/" + name + ".pdf.ots"
+    ensure(meta["pdf"] == pdfpath and meta["receipt"] == proofpath, tag)
+    pdf = read(pdfpath)
+    proof = read(proofpath)
+    ensure(pdf.startswith(b"%PDF-") and sha(pdf) == meta["sha256"], tag)
+    receipt(pdf, proof)
+    files[pdfpath] = pdf
+    files[proofpath] = proof
+    submitted = meta["aiXiv_receipt"]
+    ensure(re.fullmatch(r"timestamps/(?:openrsi-physics/)?[a-z0-9.-]+\.pdf\.ots", submitted), submitted)
+    original = read(submitted)
+    ensure(original.startswith(MAGIC + bytes.fromhex(meta["aiXiv_sha256"])), "Wrong submission receipt")
+    files[submitted] = original
+    guide = meta["guide"]
+    site = "https://gawakkyu0603-bit.github.io/physics/"
+    ensure(guide.startswith(site) and pdfpath[5:] in read("docs/" + guide[len(site):]).decode(), guide)
+    url = meta["aiXiv_url"]
+    ensure(url == "https://aixiv.science/abs/" + meta["aiXiv"], url)
+    links = []
+    for source in ["wayback.md", "openrsi-physics/wayback.md",
+                   "openrsi-physics/commons-20261227-pc8.md", "editions-20261229/captures.md"]:
+        links.extend(re.findall(r"\((https://web\.archive\.org/web/\d{14}/(https://[^)]+))\)",
+                                read("timestamps/" + source).decode()))
+    pages = []
+    for page in [guide, url.rsplit("v", 1)[0], url]:
+        captures = sorted({link for link, target in links if target == page})
+        if page != guide:
+            ensure(captures, "Missing aiXiv archive " + page)
+        pages.append({"url": page, "captures": captures})
+    meta.update(tag=tag, paper_id=name, paper=pdfpath, pdf_receipt=proofpath, public_pages=pages)
+    return distribution(tag, files, meta, pdf, proof)
+
+
+def distribution(tag, files, meta, pdf, proof):
     files["PUBLICATION.json"] = (json.dumps(meta, ensure_ascii=False, indent=2) + "\n").encode()
     inside = sums(files)
     files["SHA256SUMS"] = inside

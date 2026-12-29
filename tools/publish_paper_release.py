@@ -65,11 +65,12 @@ def stage(tag):
         record = json.loads(z.read("PUBLICATION.json"))
     links = record["public_pages"]
     title = record["title"]
+    source = (f"Supplemented edition of 29 December 2026 based on {record['aiXiv']}. " if "paper_id" in record else "")
     message = (
         f"{title}\n\n"
         f"[Reading guide]({links[0]['url']}) · [aiXiv]({links[1]['url']}) · "
         f"[Verification instructions](https://github.com/{repo}/blob/{ref}/PAPER_RELEASES.md)\n\n"
-        f"The attached PDF is the repository manuscript. Its SHA-256 digest is `{record['sha256']}`. "
+        f"{source}The attached PDF is the repository manuscript. Its SHA-256 digest is `{record['sha256']}`. "
         "The ZIP contains the paper, research materials, archive links and per-file checksums. "
         "The version in the tag applies to this distribution. aiXiv has its own edition numbers. "
         "The automatically generated source archives cover the full repository. "
@@ -104,7 +105,7 @@ def run():
     ap.add_argument("tags", help="Comma-separated release tags")
     args = ap.parse_args()
     tags = args.tags.split(",")
-    require(1 <= len(tags) <= 30 and len(tags) == len(set(tags)), "Invalid batch")
+    require(1 <= len(tags) <= 35 and len(tags) == len(set(tags)), "Invalid batch")
     require(repo == "gawakkyu0603-bit/physics" and os.environ["GITHUB_REF"] == "refs/heads/main", repo)
     require(cmd("git", "rev-parse", "HEAD", capture=True) == ref, "Checkout mismatch")
     commit = api("commits/" + ref)
@@ -113,7 +114,7 @@ def run():
     current = inventory()
     fresh = []
     for tag in tags:
-        require(re.fullmatch(r"(?:ostqd-\d{2,}|dctc)-v[1-9]\d*", tag), "Invalid tag")
+        require(re.fullmatch(r"(?:ostqd-\d{2,}|dctc|pc-\d{5})-v[1-9]\d*", tag), "Invalid tag")
         cmd("python3", "tools/paper_release.py", tag, out / tag)
         with (out / tag / (tag + "-assets.sha256")).open() as f:
             print(tag, f.read(), flush=True)

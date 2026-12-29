@@ -20,7 +20,7 @@ def check_certificate(payload, raw):
 
 
 def prepare(tags):
-    ensure(1 <= len(tags) <= 30 and len(set(tags)) == len(tags), "Invalid tag list")
+    ensure(1 <= len(tags) <= 35 and len(set(tags)) == len(tags), "Invalid tag list")
     with TemporaryDirectory() as tmp:
         base = Path(tmp)
         manifests = []
