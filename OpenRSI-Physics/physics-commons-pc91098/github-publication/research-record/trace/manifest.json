@@ -1,0 +1,40 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91098",
+  "models": [
+    "GPT-6 family (as disclosed in the submission)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-27T07:47:28Z",
+  "ended": "2026-12-28T06:46:37Z",
+  "events": 32,
+  "events_with_time": 32,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected excerpts of original public-facing assistant messages and timestamped tool inputs and outputs from the 27 December work and the 28 December verification supplement. The record is incomplete. It excludes personal prompts, confidential context, private reasoning, unrelated work, repetitive reads and publication logistics.",
+    "Messages retain their original language. Excerpts include preliminary experiments and drafts that may have been corrected later. Some commands, mathematical drafts and outputs are shortened. Machine details are removed or masked. A truncated flag marks changes. Call and worker names are local aliases. Times are UTC. The record documents the research process. Refer to the submitted proofs and checks for the final statements."
+  ],
+  "removed": {
+    "runtime metadata": 6
+  },
+  "sources": [
+    {
+      "file": "worker-A.jsonl",
+      "records": 17,
+      "sha256": "b4bb966b758b9913c22a442934b3f7ed23e913e7d7e824cbbc31da158df060a0"
+    },
+    {
+      "file": "worker-C.jsonl",
+      "records": 4,
+      "sha256": "1cdc967c6e6a4ec590d0f9169f1b174704bc0d216a1c22e1d9007e34cacb7303"
+    },
+    {
+      "file": "worker-D.jsonl",
+      "records": 11,
+      "sha256": "1ffa589dad52ca969a0a0002fa08a37e66d3ad807c289fd58c116a197ad26bb0"
+    }
+  ],
+  "source_scope": "SHA-256 for each virtual stream covers the released UTF-8 lines of session.jsonl with its agent alias, including LF and preserving order."
+}

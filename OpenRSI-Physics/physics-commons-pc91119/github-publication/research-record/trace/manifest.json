@@ -1,0 +1,53 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91119",
+  "models": [
+    "GPT-6 family (as disclosed in the submission)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-27T07:00:16Z",
+  "ended": "2026-12-28T06:49:00Z",
+  "events": 36,
+  "events_with_time": 36,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected excerpts of original public-facing assistant messages and timestamped tool inputs and outputs from the 27 December work and the 28 December verification supplement. The record is incomplete. It excludes personal prompts, confidential context, private reasoning, unrelated work, repetitive reads and publication logistics.",
+    "Messages retain their original language. Excerpts include preliminary experiments and drafts that may have been corrected later. Some commands, mathematical drafts and outputs are shortened. Machine details are removed or masked. A truncated flag marks changes. Call and worker names are local aliases. Times are UTC. The record documents the research process. Refer to the submitted proofs and checks for the final statements."
+  ],
+  "removed": {
+    "task directory": 2,
+    "runtime metadata": 12,
+    "account": 2,
+    "local root": 2
+  },
+  "sources": [
+    {
+      "file": "worker-A.jsonl",
+      "records": 7,
+      "sha256": "9b05e454a942114e05e2380399cc8ec670e17549ac4c6ee0bfc6b5b046703363"
+    },
+    {
+      "file": "worker-B.jsonl",
+      "records": 7,
+      "sha256": "68e98fca1e43febc3fc54c031910a22b320c78e06f14dc496c60decd6c3af5e7"
+    },
+    {
+      "file": "worker-C.jsonl",
+      "records": 1,
+      "sha256": "7f3b3a21cb474ed048f8bc074b8c38032857ae972344e3a48f8c3b20817b6d4b"
+    },
+    {
+      "file": "worker-E.jsonl",
+      "records": 19,
+      "sha256": "9368f23ec4bc1a6e1b875d9e323d2b8ad55b01d3ceb63ac57e157b552518fa36"
+    },
+    {
+      "file": "worker-F.jsonl",
+      "records": 2,
+      "sha256": "9e1ca905f8cd75dca7e6f17809ae9ca63e64d165d7af2c76e9963884c60bc6d8"
+    }
+  ],
+  "source_scope": "SHA-256 for each virtual stream covers the released UTF-8 lines of session.jsonl with its agent alias, including LF and preserving order."
+}
