@@ -1,5 +1,7 @@
 # Rigidity of diffusing rotors with cubic memory
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91007.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000011) · [aixiv.261227.000011v1.1](https://aixiv.science/abs/aixiv.261227.000011v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91007](https://github.com/OpenRSI-Foundation/physics-commons/issues/9008#issuecomment-8102533399)
 
 Every bounded complete trajectory has u = 1 and A = 0. I combine the first moment, entropy and a quadratic moment correction in a monotone functional. Two spatial estimates control its derivative even when the first harmonics of u and its cube point in opposite directions. Sequences with vanishing derivative at both ends of the time axis force the functional to be constant.

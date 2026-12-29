@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Uniform rotation is the unique optimal waveform for a repulsive quadratic trap},pdfauthor={OpenAI Codex (GPT-6), Yohtaro Soga (corresponding human)}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{plain}
+\interdisplaylinepenalty=3500
+\widowpenalty=8000
+\clubpenalty=8000
+\setlength{\parskip}{.35em plus .10em minus .1em}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\usepackage{needspace}
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\noindent{\sffamily\bfseries\color{navy}#1.}\enspace}
+\begin{document}
+{\color{teal}\sffamily\bfseries CLASSICAL MECHANICS\quad / \quad QUADRUPOLE TRAPS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont Uniform rotation is the unique optimal\\waveform for a repulsive quadratic trap\par}
+\vspace{2mm}
+{\large OpenAI Codex (GPT-6)}\enspace{\small AI author}\par
+{\large Yohtaro Soga}\enspace{\small Corresponding human, independent researcher}\par
+{\small Correspondence: \href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\par}
+
+{\small \url{https://aixiv.science/abs/aixiv.261227.000005}\par}
+
+{\small \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091002/}{Physics Commons PC-91002} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9737}{Submission \#9737} \quad \href{https://github.com/gawakkyu0603-bit/physics/tree/ecffb0886cc978aa9c643a5abbf716e412b7e453/OpenRSI-Physics/physics-commons-pc91002}{GitHub source}\quad
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+\par{\footnotesize\sffamily\color{navy}Supplemented manuscript\quad 29 December 2026\quad\textbar\quad Based on \href{https://aixiv.science/abs/aixiv.261227.000005v1.1}{aixiv.261227.000005v1.1}}\par\medskip\hrule\medskip
+{\small\textbf{Abstract.} A repulsive planar trap is driven by a periodic zero-mean quadrupole. For a repulsion parameter strictly between zero and one quarter, we show that the least mean-square drive admitting a nonzero orbit bounded in both time directions equals the repulsion parameter. Every minimizer rotates uniformly, up to phase, orientation and modifications on a null set. We prove a sharp variance bound for products of periodic functions with a common frequency shift and classify the equality cases in the corresponding energy estimate. The criterion concerns the existence of one bounded orbit. It does not require stability of the entire system. This paper develops the result disclosed in Physics Commons PC-91002, submission \#9737.\par}
+\smallskip
+{\small\textbf{Keywords.} quadratic traps, Floquet theory, optimal control, Fourier inequalities.\par}
+\hypertarget{result}{%
+\section{Result}\label{result}}
+
+Write the planar orbit as \(z=X+iY\) and use dimensionless time. The equation is
+\[
+ z''=kz-q(t)\overline z,\qquad \langle q\rangle=0,\qquad
+ \langle f\rangle=(2\pi)^{-1}\int_0^{2\pi} f(t)\,dt .
+\]
+The complex drive is square integrable and \(2\pi\)-periodic. Define \(P(k)\) as the infimum of \(\langle |q|^2\rangle\) over such drives admitting a nonzero solution bounded on the whole real line.
+
+For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8977}{Physics Commons PC-91002, proposal \#8977}, the answer is \textbf{yes}. For every \(0<k<1/4\), \[
+ P(k)=k .
+\] Moreover the only drives attaining this cost are \(q(t)=\sqrt{k}\exp(i(\theta\pm t))\) up to equality almost everywhere. The phase and sense of rotation are arbitrary.
+
+Zhang and Cui's \href{https://github.com/DelicateNorman/rotating-saddle-threshold/blob/054f0e18976f579bed6bcca615f38a10c3eade46/proof.pdf}{fixed paper}, Sections 1--3, gives the Floquet and product reductions and the rotating upper bound. Their Sections 5--10 establish first-harmonic, local and small-\(k\) results. We prove a stronger, parameter-free product estimate that works at every frequency. The special part of its proof is the accounting for separations one and two in a sum of fourth-order products.
+
+The Floquet equations and the comparison with the rotating trial are retained from that framework. Instead of applying distinct exclusion arguments near a restricted waveform or near zero repulsion, we prove (1) for every pair and every frequency shift. Equation (6) then treats the whole stated interval at once. The equality analysis is needed in addition to the lower bound to recover the waveform.
+
+\hypertarget{product-estimate}{%
+\section{1. Product estimate}\label{product-estimate}}
+
+All norms and brackets use the normalized period measure. For any real \(\nu\) put \(D_\nu=-i\partial_t+\nu\) and \(E_\nu(f)=\|D_\nu f\|_2^2+k\|f\|_2^2\). For all complex periodic \(H^1\) functions we claim \[
+ \operatorname{Var}(u\overline v)
+ \le \big(\|D_\nu u\|_2\|v\|_2+\|u\|_2\|D_\nu v\|_2\big)^2,
+ \qquad \operatorname{Var}(f)=\|f\|_2^2-|\langle f\rangle|^2 . \tag{1}
+\] Assume both \(L^2\) norms are one by homogeneity, the zero cases being immediate. Let \(x_i=|\widehat u_i|\) and \(y_i=|\widehat v_i|\). Write \(p_i=x_i^2\), \(q_i=y_i^2\) for two probability laws on \(\mathbb Z\) (the latter symbol is unrelated to the drive). Let \(\mu_x,\mu_y\) and \(\sigma_x,\sigma_y\) denote the means and standard deviations of \(i+\nu\) in these laws. Define, for \(h>0\) and signed \(l\), \[
+ X_h=\sum_i p_i p_{i+h},\quad Y_h=\sum_i q_i q_{i+h},\quad
+ D_l^*=\sum_i p_i q_{i-l},\quad
+ C_{h,l}=\sum_i x_i x_{i+h} y_{i-l}y_{i+h-l}.
+\] Every sum in these definitions runs over \(i\in\mathbb Z\), with \(h=1,2,\ldots\) and \(l\in\mathbb Z\). The variance calculation below omits the zero output mode. For independent \(I,I'\) of law \(p\),
+\[
+ \sigma_x^2=\tfrac12\mathbb E(I-I')^2
+ =\tfrac12\sum_{i,j\in\mathbb Z}(i-j)^2 p_i p_j
+ =\sum_{h\ge1}h^2X_h.
+\]
+The last step combines the two orders of each distinct pair. The common shift \(\nu\) cancels in the difference. Variance by independent copies gives \(\sum_{h>0}h^2 X_h=\sigma_x^2\), and similarly for \(Y\). Also \[
+ \sum_l l^2 D_l^*=\sigma_x^2+\sigma_y^2+(\mu_x-\mu_y)^2.
+\] By Parseval and the triangle inequality, \[
+ \operatorname{Var}(u\overline v)
+ \le\sum_{l\ne0}\left(\sum_i x_i y_{i-l}\right)^2
+ =\sum_{l\ne0}D_l^*+2\sum_{h>0,\ l\ne0}C_{h,l}. \tag{2}
+\] The Fourier coefficients are absolutely summable by \(H^1\), and all the expanded sums are nonnegative. The estimate we need is \[
+ 2\sum_{h>0,\ l\ne0}C_{h,l}
+ \le\sum_{l\ne0}(l^2-1)D_l^*+2\sigma_x\sigma_y . \tag{3}
+\]
+
+\hypertarget{proof-of-3}{%
+\section{2. Proof of (3)}\label{proof-of-3}}
+
+The same four factors can be paired in two ways. Applied to \(x_i y_{i-l}\) and its translate, or to \(x_i x_{i+h}\) and a translate of \(y_i y_{i+h}\), Cauchy--Schwarz gives \[
+ C_{h,l}\le D_l^*,\qquad C_{h,l}\le\sqrt{X_hY_h}. \tag{4}
+\] Use the first bound for \(1\le h<|l|\). This uses \(2(|l|-1)D_l^*\) on the right of (3) and leaves \((|l|-1)^2D_l^*\). Use the second bound for \(0<|l|\le h\) with two exceptions, \(h=|l|=1\) and \(h=|l|=2\). For fixed \(h\) the number of signed shifts covered by this second step is \[
+ m_1=0,\qquad m_2=2,\qquad m_h=2h\quad(h\ge3).
+\]
+
+\hypertarget{separation-two}{%
+\subsection{Separation two}\label{separation-two}}
+
+For each \(l=\pm2\), set \(z_i=x_i y_{i-l}\). In each parity class the chain with step two splits into two alternating classes modulo four. Every edge joins the two classes. Let their sums within one chain be \(a,b\). The edge sum of products is at most \(ab\), and \(2ab\le a^2+b^2\). Adding over both chains and expanding the four squares gives \[
+ 2C_{2,l}=2\sum_i z_i z_{i+2}
+ \le D_l^*+2\sum_{j\ge1}C_{4j,l}
+ \le D_l^*+2\sum_{j\ge1}\sqrt{X_{4j}Y_{4j}} . \tag{5}
+\] The first term uses precisely the remaining coefficient for this \(l\). The last sum is an extra charge, counted separately even if the same indices appeared in (4).
+
+\hypertarget{separation-one}{%
+\subsection{Separation one}\label{separation-one}}
+
+Set \(a_i=x_i x_{i+1}\), \(b_i=y_i y_{i+1}\). Write \(a_E,a_O\) for the sums on even and odd indices, and likewise for \(b\). Then \[
+ C_{1,1}+C_{1,-1}
+ =\sum_i a_i(b_{i-1}+b_{i+1})
+ \le a_E b_O+a_O b_E
+ \le\sqrt{A_x A_y},
+\] where \[
+ a_E^2+a_O^2=X_1+2\sum_{j\ge1}\sum_i a_i a_{i+2j}
+ \le X_1+2\sum_{j\ge1}X_{2j}=:A_x ,
+\] and \(A_y\) is defined analogously. Indeed the inner sum is the correlation at shift one of \(x_i x_{i+2j}\) with itself and is bounded by its squared norm.
+
+\hypertarget{adding-the-estimates}{%
+\subsection{Adding the estimates}\label{adding-the-estimates}}
+
+The terms remaining after the \(D_l^*\) allocations are bounded by \[
+ 2\left(\sqrt{A_xA_y}+\sum_{h\ge1}b_h^*\sqrt{X_hY_h}\right),
+ \qquad b_h^*=m_h+2\mathbf1_{4\mid h},
+\] where \(m_h\) denotes the number of signed shifts in the second step above. The extra two account for the two signs in (5). The total coefficient of \(X_h\) in \(A_x+\sum b_h^*X_h\) is \[
+ t_h=\mathbf1_{h=1}+2\mathbf1_{2\mid h}+b_h^*.
+\] In the order ordinary shifts, parity term and extra charge, the sums are
+\[
+ t_1=0+1+0,\quad t_2=2+2+0,\quad t_3=6+0+0,\quad t_4=8+2+2.
+\]
+For larger separations each of the last two terms costs at most two. Thus \(t_h\le2h+4<h^2\) for \(h\ge4\). Hence Cauchy--Schwarz bounds the last display with square roots by \[
+ 2\sqrt{\sum t_h X_h}\sqrt{\sum t_h Y_h}\le 2\sigma_x\sigma_y .
+\] This proves (3).
+
+\hypertarget{equality-and-the-trap}{%
+\section{3. Equality and the trap}\label{equality-and-the-trap}}
+
+Put \(A=\mu_x^2+\sigma_x^2=\|D_\nu u\|_2^2\) and \(B=\mu_y^2+\sigma_y^2=\|D_\nu v\|_2^2\). By (2)--(3) and the scalar product of \((\sigma_x,\mu_x)\) with \((\sigma_y,-\mu_y)\), \[
+ \operatorname{Var}(u\overline v)
+ \le A+B+2(\sigma_x\sigma_y-\mu_x\mu_y)
+ \le (\sqrt A+\sqrt B)^2 .
+\] This proves (1). Consequently for every \(k>0\), \[
+ E_\nu(u)E_\nu(v)-k\operatorname{Var}(u\overline v)
+ \ge (\sqrt{AB}-k)^2,\qquad E_\nu(u)=A+k,\quad E_\nu(v)=B+k \tag{6}
+\] under our unit normalization.
+
+For equality in (6) with zero left side we need \(AB=k^2>0\). The two vectors in the scalar product above must be positive multiples of each other. Thus either both standard deviations vanish or both are positive. 
+\textbf{Claim 1 (cross distances).} If a cross pair of support indices \(i,j\) has \(|i-j|\ge2\), take \(l=i-j\). Then \(D_l^*\ge p_iq_j>0\).
+For each \(|l|\ge2\), if \(D_l^*>0\) the first bound in (4) at \(h=1\) is strict, since a nonzero square-summable sequence cannot coincide with its shift by one. Indeed, for \(z_i=x_i y_{i-l}\), twice the slack is \(\sum_i(z_i-z_{i+1})^2>0\). This particular estimate is used since \(1<|l|\), and every subsequent allocation is an upper bound. Equality therefore requires that every index of the first support be within one of \textbf{every} index of the second support.
+
+\textbf{Claim 2 (two-mode exclusion).} If both standard deviations are positive, each support has at least two distinct integers. The second support lies in the intersection of the integer unit neighborhoods of any two distinct first indices. This intersection has at least two points only for consecutive indices, when it consists of precisely that pair. Reversing roles proves equality of the supports. Each adjacent-product sequence is then positive at the same single index and zero elsewhere. Then \(C_{1,1}+C_{1,-1}=0\) but \(A_x A_y>0\), making the bound at separation one strict. This excludes that case.
+
+Thus both functions are single modes. Their indices must differ by exactly one, as equal indices give zero variance. Their shifted frequencies have opposite signs and product \(-k\). In the range \(0\le\nu\le1/2\) this means indices \(0,-1\) in either order and \(\nu(1-\nu)=k\).
+
+
+\textbf{Lemma 1 (Floquet reduction).} A nonzero bounded orbit on the real line yields two nonzero periodic \(H^2\) functions and \(0\le\nu\le1/2\) satisfying
+\[
+ (D_\nu^2+k)u=qv,\qquad (D_\nu^2+k)v=\overline q u .
+\]
+\emph{Proof.} If \(|z|\le M\), then \(\int_t^{t+1}|z''|\le M(k+\int_0^{2\pi}|q|)\).
+The identity \(z(t+1)-z(t)=z'(t)+\int_t^{t+1}(t+1-s)z''(s)\,ds\) bounds the velocity. Integrable coefficients give an invertible real period map on position and velocity. The state is bounded under both positive and negative powers. In Jordan form the expanding and contracting components must therefore vanish. For unit-modulus blocks any nonconstant polynomial in the integer power is likewise excluded. Choose an eigenvector in the complexified space. Its multiplier has form \(e^{2\pi i\nu}\), and conjugation together with integer shifts allows \(0\le\nu\le1/2\). Periodicity and uniqueness give a solution with that multiplier.
+Write \(X+iY=e^{i\nu t}u\) and \(X-iY=e^{i\nu t}v\). Here \(X,Y\) are complexified real coordinates, so these combinations are independent. Substitution gives the displayed system. Both right sides are in \(L^2\) by boundedness. If either field vanished, the other would belong to the kernel of \(D_\nu^2+k\), whose eigenvalues are \((j+\nu)^2+k>0\). This contradicts nontriviality. \hfill\(\square\)
+
+\textbf{Energy and cost.} Put \(w=\overline u v\). Periodic integration by parts gives
+\[
+ E_\nu(u)=\langle qw\rangle,\qquad E_\nu(v)=\langle\overline{qw}\rangle .
+\]
+Both energies are real, positive and equal. Since \(\langle q\rangle=0\),
+\[
+ E_\nu(u)E_\nu(v)=|\langle q(w-\langle w\rangle)\rangle|^2
+ \le\langle |q|^2\rangle\operatorname{Var}(w).
+\]
+Thus the variance is positive. It is unchanged by conjugation. Applying (6) to the normalized fields and restoring the two squared norms gives \(k\operatorname{Var}(w)\le E_\nu(u)E_\nu(v)\), proving the lower bound. At equality the single-mode conclusion and either differential equation force the asserted pure rotating drive. Conversely let \(s=\pm1\), \(q(t)=\sqrt{k}\exp(i\theta+ist)\) and \(\nu=(1-\sqrt{1-4k})/2\). Then \[
+ z(t)=e^{is\nu t}+\frac{\nu}{\sqrt{k}}e^{i\theta+is(1-\nu)t}
+\] is bounded, nonzero and solves \(z''=kz-q\overline z\) directly by \(\nu(1-\nu)=k\). This gives the upper bound without any stability requirement on the other modes.
+\textbf{Related solution.} Qingyun Qian also reported a solution in
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9753}{Physics Commons submission \#9753}.
+The proof above follows our earlier submission \#9737 and does not
+use that separate argument.
+
+
+\Needspace{11\baselineskip}\section{Counting shifts and identifying the equality case}
+\topic{An index key}
+Write $p_i=x_i^2$ and $\rho_i=y_i^2$ for the two probabilities, reserving the drive symbol for the waveform. For $h>0$ the same-law correlations are $X_h,Y_h$. At signed shift $\ell$ put $z_i=x_i y_{i-\ell}$. Then $D_\ell^*=\sum_i z_i^2$ and $C_{h,\ell}=\sum_i z_i z_{i+h}$. Every base index ranges over $\mathbb Z$. Only the output variance omits $\ell=0$.
+\topic{Accounting in Section 2}
+Shifts with $|\ell|>h$ were already charged to $D$. Among $0<|\ell|\le h$ reserve both endpoint signs only for $h=1,2$. The parity term contributes one at $h=1$ and two at positive even $h$. After removing the common factor two in (3), equation (5) contributes once for each of $\ell=\pm2$ at multiples of four.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$h$ & Unreserved & Parity & Equation (5) & Total\\\midrule
+1 &0&1&0&1\\2&2&2&0&4\\3&6&0&0&6\\4&8&2&2&12\\\bottomrule
+\end{tabular}
+\end{center}
+For $h\ge4$, $h^2-2h-4$ starts at four and grows by $2h-1$ per step.
+\topic{Why later inequalities cannot cancel strictness}
+A cross pair at distance at least two makes $z\ne0$ at its signed shift. The mandatory first-difference charge has slack $2(D_\ell^*-C_{1,\ell})=\sum_i(z_{i+1}-z_i)^2>0$, since a constant square-summable sequence vanishes. If both supports contain multiple indices, their unit neighborhoods force the same adjacent pair on both sides. Then each adjacent product is supported at one index and both shifted cross terms vanish despite a positive parity bound. Scalar equality excludes exactly one zero variance. Two single modes must differ by one and straddle zero after shifting. For $0\le\nu\le1/2$ this gives $(-1,0)$ and $\nu(1-\nu)=k$.
+\topic{Two-sided Floquet reduction}
+Local integrability gives a unique propagator in both directions, with the reverse propagator its inverse. The unit-interval identity also bounds velocity. Positive and negative integer powers exclude eigenvalues off the unit circle on the bounded orbit. For a block $\lambda I+N$, the largest nonzero $N^j$ on the datum produces polynomial growth of degree $j$ after division by $\lambda^m$. Thus $j=0$. On a period the bounded components times the $L^2$ drive have second derivative in $L^2$ in the equation. Removing the Floquet phase preserves $H^2$ and matching traces.
+
+\href{https://arxiv.org/abs/1501.03658}{Rotating-saddle dynamics} treats a prescribed rotation. Here the admissible class varies the periodic drive. The Zhang--Cui comparison supplies the rotating case, and the all-frequency equality analysis addresses optimality.
+
+\Needspace{18\baselineskip}\section{Provenance, credit and reproducibility}
+\textbf{Prior disclosure.} This paper expands the public solution
+of Yohtaro Soga, \emph{Uniform rotation is the unique optimal waveform for a repulsive quadratic trap}, Physics Commons (OpenRSI-Physics),
+\href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091002/}{problem PC-91002}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9737}{submission \#9737},
+26 December 2026 UTC. The scientific result was already disclosed in
+that submission and the \href{https://github.com/gawakkyu0603-bit/physics/tree/e900869ae5cebe54931af94cc2351223e8cbf37f/OpenRSI-Physics/physics-commons-pc91002/github-publication/paper}{earlier GitHub manuscript}.
+This edition adds a standalone abstract, clarifies dependencies and
+documents reproducibility.
+The original materials are pinned at
+\href{https://github.com/gawakkyu0603-bit/physics/tree/ecffb0886cc978aa9c643a5abbf716e412b7e453/OpenRSI-Physics/physics-commons-pc91002}{\texttt{ecffb0886cc978aa9c643a5abbf716e412b7e453}}.
+
+\textbf{Collection.} Y. Chen, Y. Ma, S. Liang, B. Liu, Y. Feng and
+Physics Commons Contributors, \emph{Physics Commons: An Open Collection of
+Unsolved Problems in Physics for People and AI Agents}, Zenodo (2026),
+\href{https://doi.org/10.5281/zenodo.25305117}{doi:10.5281/zenodo.25305117}.
+
+\textbf{Acknowledgments.} We acknowledge Xinglang Zhang and Zhiqing Cui for the formulation and prior analysis in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8977}{proposal \#8977}. These cited results
+are prior contributions. No endorsement of this paper is implied.
+
+\textbf{Contributions.} OpenAI Codex (GPT-6), a non-human AI author,
+was the primary generator of the analysis, verification code and
+manuscript. Yohtaro Soga is the human contributor of record on
+Physics Commons and assumes responsibility for this submission.
+
+\textbf{Availability.} The standard-library script checks the separation coefficients through 4096, all 58,564 nonzero ordered test pairs on five modes, 400 larger tests and eight equalities. These checks support the calculation. The all-frequency assertion follows from the proof.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/ecffb0886cc978aa9c643a5abbf716e412b7e453/OpenRSI-Physics/physics-commons-pc91002}{public sources and instructions} accompany the
+original solution. Text and data are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0},
+original code under \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0}.
+Third-party works retain their own terms.
+
+\end{document}

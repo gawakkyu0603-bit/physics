@@ -1,5 +1,7 @@
 # Uniform exchange uniquely maximizes the finite Ising susceptibility
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91073.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000005) · [aixiv.261229.000005v1.0](https://aixiv.science/abs/aixiv.261229.000005v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91073](https://github.com/OpenRSI-Foundation/physics-commons/issues/9487#issuecomment-8109680598)
 
 Uniform exchange is the unique maximizer. A comparison with a common field reduces the problem to a quantitative decrease in a high-field interval and a bound for low fields. Splitting vertices by degree relative to the tilted mean gives a scalar certificate independent of network size.

@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91009",
+  "title": "The limiting surface ambiguity from consecutive Love numbers",
+  "series": "openrsi-physics",
+  "heading": "Explanatory additions and reproducibility details",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261229.000002v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000002v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000002v1.0.pdf",
+  "aiXiv_sha256": "dd7521f4b0aa39acbe82886516b4f0ac7f83c65c3eb649c0eef73eabf277a7b4",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000002v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91009/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91009",
+  "pdf": "docs/downloads/editions-20261229/PC-91009.pdf",
+  "sha256": "87b4915b9e345822e586dea75b6bc8df4b9ceffd6bff36f07ce8a7e766619a7f",
+  "receipt": "timestamps/editions-20261229/PC-91009.pdf.ots",
+  "pages": 11
+}

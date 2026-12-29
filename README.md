@@ -1,5 +1,7 @@
 # Physics research
 
+[Supplemented editions · 29 December 2026](timestamps/editions-20261229/README.md) · [OpenRSI-Physics submissions](timestamps/openrsi-physics/README.md)
+
 Research papers, reading guides and reproducible calculations by Yohtaro Soga.
 
 [English reading site](https://gawakkyu0603-bit.github.io/physics/en/index.html) · [Publication records and timestamps](timestamps/README.md)

@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91102",
+  "title": "Equal currents attain the critical dipole error scale",
+  "series": "openrsi-physics",
+  "heading": "Explanatory additions and reproducibility details",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261229.000011v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000011v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000011v1.0.pdf",
+  "aiXiv_sha256": "df13c5ad72eed4e8751a6b0ddfed5d459c30b03a41407503d101976157611ef3",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000011v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91102/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91102",
+  "pdf": "docs/downloads/editions-20261229/PC-91102.pdf",
+  "sha256": "b69dd6bd78913b6a5162b58b741de9b2b67d69aac78ef39dd83ba56364e8981d",
+  "receipt": "timestamps/editions-20261229/PC-91102.pdf.ots",
+  "pages": 7
+}

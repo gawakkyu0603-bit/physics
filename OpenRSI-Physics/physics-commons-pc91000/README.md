@@ -1,5 +1,7 @@
 # Sharp efficiency of a two-harmonic thermal Josephson diode
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91000.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000009) · [aixiv.261227.000009v1.1](https://aixiv.science/abs/aixiv.261227.000009v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91000](https://github.com/OpenRSI-Foundation/physics-commons/issues/8970#issuecomment-8102035879)
 
 **Answer.** The proposed quarter-period design is globally optimal for the absolute stationary peak-height efficiency. The bound uses the exact candidate in the question, with approximate value 0.3536322364000572.

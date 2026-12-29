@@ -1,5 +1,7 @@
 # No return of pair entanglement in ideal Dicke superradiance
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-90967.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000001) · [aixiv.261227.000001v1.1](https://aixiv.science/abs/aixiv.261227.000001v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-90967](https://openrsi.foundation/openrsi-physics/commons/p/PC-090967/)
 
 For every finite ensemble in the stated model, the pair remains entangled at every later finite time once the witness turns negative. The new result is strict motion of the threshold for all sizes above 32. The proof combines a pure birth representation, analytic comparisons and a finite interval computation.

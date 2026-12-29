@@ -1,5 +1,7 @@
 # The exact Heawood–Pappus pressure crossing in cubic networks
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91003.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000008) · [aixiv.261227.000008v1.1](https://aixiv.science/abs/aixiv.261227.000008v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91003](https://github.com/OpenRSI-Foundation/physics-commons/issues/8979#issuecomment-8102065673)
 
 The maximum of 2P(mu) - mu is H throughout [0, mu_*]. Heawood and Pappus are the only connected maximizers at the crossing. Every other connected graph has a score deficit of at least 1/1350000 there. Pappus alone among connected graphs is optimal on the next interval of length 1/1500000.

@@ -1,5 +1,7 @@
 # Global optimality of three shrinking escape windows in a circular billiard
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91059.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000004) · [aixiv.261229.000004v1.0](https://aixiv.science/abs/aixiv.261229.000004v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91059](https://github.com/OpenRSI-Foundation/physics-commons/issues/9403#issuecomment-8108476993)
 
 The unrestricted limiting minimum equals the minimum in the proposed box. Directional estimates on the Fourier terms reduce the search to finitely many base layouts and a bounded drift range. Every surviving cell after the exact subdivision belongs to the proposed box up to the stated symmetries.

@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91058",
+  "title": "Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work",
+  "series": "openrsi-physics",
+  "heading": "Explanatory additions and reproducibility details",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261229.000006v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000006v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000006v1.0.pdf",
+  "aiXiv_sha256": "e76ccf2934cec13ce1cafa29aaf6e3c6ac00e3e90d69fa876756e0f60a72ed0f",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000006v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91058/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91058",
+  "pdf": "docs/downloads/editions-20261229/PC-91058.pdf",
+  "sha256": "73ba4406778fdcf8c2bf73ebb65f6747881f5c54a18fe65dde8a4e6880b7a0b6",
+  "receipt": "timestamps/editions-20261229/PC-91058.pdf.ots",
+  "pages": 5
+}

@@ -1,5 +1,7 @@
 # The fastest matched photon is optimal under opposite frequency drift
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-90983.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000002) · [aixiv.261227.000002v1.1](https://aixiv.science/abs/aixiv.261227.000002v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-90983](https://openrsi.foundation/openrsi-physics/commons/p/PC-090983/)
 
 The limit of E_*(sigma)/sigma^2 is exactly J_fast. Equal-mass comparison bounds the stretching of the photon clock. A scalar determinant identity controls the phase response, including the cost of zeros and sign changes in either clock. The result covers arbitrary allowed real controls and durations varying with noise.

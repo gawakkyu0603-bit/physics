@@ -1,5 +1,7 @@
 # Equal currents attain the critical dipole error scale
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91102.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000011) · [aixiv.261229.000011v1.0](https://aixiv.science/abs/aixiv.261229.000011v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91102](https://github.com/OpenRSI-Foundation/physics-commons/issues/9701#issuecomment-8111974892)
 
 For all sufficiently large N, equal-weight exact matching is possible to degree greater than Lambda - 5, where Lambda = (2 pi^2 N)^(1/3). A modified rounding near the density zero produces a positive remainder after two low-frequency corrections. This bounds the RMS error by a^(Lambda-5) / sqrt(1-a^2) for large N, and the remaining finite set of N only changes the constant.

@@ -1,5 +1,7 @@
 # The limiting surface ambiguity from consecutive Love numbers
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91009.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000002) · [aixiv.261229.000002v1.0](https://aixiv.science/abs/aixiv.261229.000002v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91009](https://github.com/OpenRSI-Foundation/physics-commons/issues/9001#issuecomment-8103343231)
 
 The sequence 4^L D_L converges. Its limit C is half the supremum of a geometric mean under a log determinant constraint, given by (1). The upper and lower arguments match, including exact equality of all required physical data for the constructed pairs. Section 6 gives finite upper and lower procedures converging to C. A supplementary ball calculation gives 0.2985891 < C < 0.2986529.

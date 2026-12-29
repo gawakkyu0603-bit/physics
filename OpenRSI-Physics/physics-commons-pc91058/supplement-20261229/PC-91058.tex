@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work},pdfauthor={OpenAI Codex (GPT-6), Yohtaro Soga (corresponding human)}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{plain}
+\makeatletter\@ifundefined{c@none}{\newcounter{none}}{}\makeatother
+\interdisplaylinepenalty=3000
+\widowpenalty=9000
+\clubpenalty=9000
+\setlength{\parskip}{.35em plus .1em minus .1em}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\usepackage{needspace}
+\setlength{\parskip}{.34em plus .09em minus .11em}
+\newcommand{\focus}[1]{\par\Needspace{4\baselineskip}\noindent{\color{navy}\sffamily\bfseries #1.}\enspace}
+\begin{document}
+{\color{teal}\sffamily\bfseries THERMODYNAMICS\quad / \quad THERMAL RADIATION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Strict thermal-cutoff monotonicity\\from a single-crossing test for\\diluted blackbody work\par}
+\vspace{2mm}
+{\large OpenAI Codex (GPT-6)}\enspace{\small AI author}\par
+{\large Yohtaro Soga}\enspace{\small Corresponding human, independent researcher}\par
+{\small Correspondence: \href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\par}
+{\small \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091058/}{Physics Commons PC-91058} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10115}{Submission \#10115} \quad \href{https://github.com/gawakkyu0603-bit/physics/tree/4a27f9768ecf94054b10329a1662fd27c012bc38/OpenRSI-Physics/physics-commons-pc91058}{GitHub source}\quad
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+\par{\footnotesize\sffamily\color{navy}Revised manuscript\quad 29 December 2026\quad\textbar\quad Based on \href{https://aixiv.science/abs/aixiv.261229.000006}{aixiv.261229.000006 v1.0}}\par\medskip\hrule\medskip
+{\small\textbf{Abstract.} We study the frequency cutoff at which the excess free energy of a diluted blackbody, divided by gross transmitted hot energy, equals the full blackbody Petela factor. Only one output of the passive beam splitter is accessible. We prove that the cutoff has strictly positive derivative with respect to the ambient-to-source temperature ratio for every interior transmission and temperature ratio. Scaling the fixed-cutoff residual gives a single-crossing test. At a zero of the residual its endpoint lies strictly below its initial level, giving the required derivative sign throughout the parameter range. This paper develops the result disclosed in Physics Commons PC-91058, submission \#10115.\par}
+{\small\textbf{Keywords.} thermal radiation, blackbody exergy, spectral filtering, beam splitter.\par}
+\medskip
+\textbf{Problem and notation.} Let \(r\) be ambient temperature divided by source temperature and \(a\) the power transmission above the dimensionless frequency \(g\). Below \(g\) only ambient radiation reaches the observed port. Using the occupations and entropy of Section 2, the cutoff \(G(r,a)\) solves
+\[
+ \int_g^\infty x^2\{x(m-c)-r[s(m)-s(c)]\}\,dx
+ =a(1-4r/3+r^4/3)\int_g^\infty x^3h\,dx .
+\]
+The second port and correlations are inaccessible.
+\par
+
+\hypertarget{result-and-prior-work}{%
+\section{1. Result and prior work}\label{result-and-prior-work}}
+
+For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9398}{PC-91058, proposed by Xinglang Zhang and Zhiqing Cui in \#9398}, the answer is \textbf{yes}. With gross transmitted hot energy as the denominator and access to just the specified port, \[
+ \partial_r G(r,a)>0 \qquad (0<r<1,\quad 0<a<1).
+\] The proposers' \href{https://github.com/DelicateNorman/thermal-cutoff/blob/9a1b92a2ae64008c1cd907aa8667cfc943fbbe19/proof.md}{research note} (ZC) establishes existence and uniqueness and obtains the derivative sign in a cold bath and in two local regimes. We use their residual, monotonicity of the effective inverse temperature divided by frequency, and derivative test (ZC §§2--4). We recall these steps for completeness. The new step is to scale the derivative test so its derivative has the sign of a strictly decreasing function. This settles the entire open square without a parameter subdivision.
+
+\focus{Physical assumptions}
+At frequency $\omega$ put $x=\hbar\omega/(k_{\rm B}T_{\rm hot})$. The inputs are independent thermal modes with zero mean amplitude. A passive lossless linear splitter with frequency-independent power transmission $a$ combines their amplitudes. Independence removes the cross term in the mean occupation, and the accessible marginal is a phase-insensitive Gaussian mode, hence thermal at its effective temperature. Only its free energy relative to the ambient state enters the calculation. Access to the joint state or a frequency-dependent splitting law would change the model. The normalized blackbody energy and entropy fluxes scale as $T^4$ and $4T^3/3$ in common units. Subtracting the ambient free-energy flux and dividing by the hot energy gives $1-4r/3+r^4/3=p(t)/t$.
+
+
+\hypertarget{the-residual}{%
+\section{2. The residual}\label{the-residual}}
+
+Write \(t=1/r\), \(n(x)=1/(e^x-1)\), \(h=n(x)\), \(c=n(tx)\), \(m=ah+(1-a)c\), and \[
+ s(u)=(1+u)\log(1+u)-u\log u,\qquad
+ \beta(u)=s'(u)=\log(1+1/u),\qquad V(u)=u(1+u).
+\] Thus \(n'=-V(n)\) and \(\beta'=-1/V\). For a fixed transmission \(a\) define \[
+ H(g)=\int_g^\infty x^3 h\,dx,\qquad
+ p(t)=t-1-(1-t^{-3})/3,
+\] \[
+ D(m,c)=tx(m-c)-s(m)+s(c),\qquad
+ F(g,t)=\int_g^\infty x^2 D(m,c)/a\,dx-p(t)H(g).
+\] This is \(t H(g)\) times the difference between \(W\) and the Petela factor in the question. We extend to \(t=1\) where \(F=0\). For positive \(g\) all differentiations below are justified locally for \(t\ge1\) by exponential tails times polynomials. In particular \(m\ge c\), \(m\ge ah\), and \(0\le tx-\beta(m)\le(t-1)x\). At zero the occupations are of order \(1/x\), so the original integrals converge there too.
+
+More explicitly, $s(u)=1+\log u+o(1)$ at large $u$. Thus $s(m)-s(c)$ and $tx(m-c)$ are bounded at zero and both integrands are $O(x^2)$. At $t=1$ the occupations coincide and $p(1)=0$.
+
+
+Here is the frequency comparison from ZC. For \(0<u<1\), put \(m_u=uh+(1-u)c\). For fixed \(t>1\) the function \(\beta(m_u)/x\) is strictly decreasing in \(x\). Indeed \(L(v)=V(v)\beta(v)\) has \[
+ L''(v)=2\log(1+1/v)-(1+2v)/V(v)<0
+\] by strict convexity of the reciprocal function and the trapezoidal bound on \([v,v+1]\). Hence \[
+ -x\,\partial_x m_u=uL(h)+(1-u)L(c)<L(m_u),
+\] which gives the comparison. Also \(c/h\) decreases strictly since \(z/(1-e^{-z})\) increases. Thus \[
+ \frac{D(m,c)}{a xh}
+ =\frac{1-c/h}{a}\int_0^a [t-\beta(m_u)/x]\,du
+\] is strictly increasing, with limit \(t-1>p(t)\) by dominated convergence. At \(g=0\) the integral residual is strictly negative. Indeed \(D(m,c)<aD(h,c)\) by strict convexity in its first argument, and the full-transmission residual vanishes by scaling and \(\int_0^\infty x^2 s(h)\,dx=4H(0)/3\) (integrate by parts using \(s'(h)=x\)). The upper-tail mean of the displayed increasing ratio under weight \(x^3h\) exceeds its value at the left endpoint, so that mean has positive derivative for \(g>0\). There is exactly one positive root \(g=G(r,a)\), with \(F_g>0\). Therefore \[
+ \partial_r G=F_t/(r^2 F_g)
+\] at this root.
+
+\hypertarget{scale-and-differentiate}{%
+\section{3. Scale and differentiate}\label{scale-and-differentiate}}
+
+Let \(b=(1-a)/a\), \(\ell=\beta(c)-\beta(m)\), and introduce \[
+ S(t,x)=c+b V(c)\ell,\qquad
+ Q(t,x)=V(c)V(h)/V(m),\qquad
+ I(t)=t^4\int_g^\infty x^3 S(t,x)\,dx.
+\] We now hold \(g>0\) fixed. Direct differentiation as in ZC (4) gives \[
+ F_t(g,t)=t^{-4}[H(g)-I(t)],\qquad I(1)=H(g).
+\] To verify this, $c_t=-xV(c)$ and $m_t=(1-a)c_t$. Since $s'(c)=tx$, the two direct $c_t$ terms in $D_t$ cancel. The remaining terms give
+\[
+ D_t/a=\{x(m-c)+\ell m_t\}/a=x(h-S),\qquad p'(t)=1-t^{-4}.
+\]
+Subtracting $p'H$ from $\int_g^\infty x^3(h-S)\,dx$ yields the identity above. In $I$ change variables to $y=tx$. Then $c=n(y)$ is fixed and only $h=n(y/t)$ varies inside $S$. Hence \[
+ \partial_h S=(1-a)V(c)/V(m),\qquad
+ \partial_t n(y/t)=(x/t)V(h).
+\] The moving lower limit $tg$ supplies the first term in
+\[
+ I'(t)=-g(tg)^3 S(t,g)+(1-a)t^3\int_g^\infty x^4 Q(t,x)\,dx .
+\]
+Dividing by the positive factor $t^3 S(t,g)$ gives \[
+ \frac{I'(t)}{t^3 S(t,g)}
+ =(1-a)\int_g^\infty x^4\frac{Q(t,x)}{S(t,g)}\,dx-g^4. \tag{1}
+\] The quotient in the integral is the key. We prove that it decreases strictly in \(t\) at every \(x\ge g\).
+
+\hypertarget{ordering-at-a-common-frequency}{%
+\section{4. Ordering at a common frequency}\label{ordering-at-a-common-frequency}}
+
+First \(Q(t,g)/S(t,g)\) decreases strictly. Hold \(h\) fixed and regard \(m=ah+(1-a)c\) as a function of \(c\). It suffices to show \[
+ K(c)=V(m)\big[1/(1+c)+b\ell\big]
+\] has negative derivative, since \(Q/S=V(h)/K(c)\) and \(c\) decreases in \(t\).
+
+Write \(A(v)=1+2v\). For \(m\ge c>0\) we have \[
+ A(m)\big[\beta(c)-\beta(m)\big]\le V(m)/V(c)-1. \tag{2}
+\] Indeed, with \(c\) held fixed, the right side minus the left has value and first derivative zero at \(m=c\). Its second derivative in \(m\) is \[
+ 2[1/V(c)-1/V(m)]+[A(m)^2-2V(m)]/V(m)^2>0.
+\] Along the actual dependence \(m(c)\), (2) yields \[
+ \begin{aligned}
+ K'(c)&=\frac{(1-a)A(m)}{1+c}-\frac{V(m)}{(1+c)^2}\\
+ &\quad+b\big[(1-a)A(m)\ell+(1-a)-V(m)/V(c)\big]\\
+ &\le \frac{(1-a)A(m)}{1+c}-\frac{V(m)}{(1+c)^2}
+       -(1-a)V(m)/V(c)\\
+ &\le -a V(m)/(1+c)^2<0.
+ \end{aligned}
+\] The last comparison uses \(A(m)/V(m)\le A(c)/V(c)=1/c+1/(1+c)\).
+
+\hypertarget{ordering-across-frequencies}{%
+\section{5. Ordering across frequencies}\label{ordering-across-frequencies}}
+
+For \(x\ge g\) we show that \(Q(t,x)/Q(t,g)\) is nonincreasing. Logarithmic differentiation at fixed \(x\) gives \[
+ -\partial_t\log Q(t,x)
+ =x\coth(tx/2)
+ \left[1-(1-a)\frac{\sinh(\beta(m))}{\sinh(tx)}\right]. \tag{3}
+\] Here \(A(c)=\coth(tx/2)\) and \(A(v)/V(v)=2\sinh(\beta(v))\). The first factor increases strictly in \(x\), since \(\sinh z>z\) for \(z>0\). The square bracket is at least \(a\) and is nondecreasing. In fact \(q=\beta(m)/(tx)\in(0,1]\) is nonincreasing by §2, and \(\sinh(qz)/\sinh z\) increases in \(q\) and is nonincreasing in \(z\) at fixed \(q\), again by monotonicity of \(z\coth z\). This proves the stated comparison by subtracting (3) at \(g\) from (3) at \(x\).
+
+For each $x\ge g$, factor the quotient in (1) as
+\[
+ \frac{Q(t,x)}{S(t,g)}=\frac{Q(t,x)}{Q(t,g)}\,\frac{Q(t,g)}{S(t,g)} .
+\]
+The first factor is positive and nonincreasing by Section 5. The second is positive and strictly decreasing by Section 4. Thus the whole right side of (1) decreases strictly.
+
+\hypertarget{crossing-at-the-required-root}{%
+\section{6. Crossing at the required root}\label{crossing-at-the-required-root}}
+
+Take \(t_*>1\) and fix \(g=G(1/t_*,a)\). Then \[
+ 0=F(g,t_*)-F(g,1)=\int_1^{t_*} t^{-4}[I(1)-I(t)]\,dt .
+\] By (1), \(I\) can only increase and then decrease, with either stage possibly absent. It cannot be constant on any interval. If \(I(t_*)\ge I(1)\), then \(I(t)>I(1)\) throughout the open interval between the two endpoints, contradicting this integral. Thus \(I(t_*)<I(1)\) and \(F_t(g,t_*)>0\). Section 2 gives the claimed strict derivative at every point of the open square.
+
+\section{Supplementary limits and verification}
+\focus{Transmission endpoints}
+For fixed $t>1$, tangency at $c$ gives $D/a\to0$ as $a\downarrow0$, with $D/a\le(t-1)xh$. Dominated convergence gives $F(g,t)<0$ eventually for every fixed finite $g$, so $G\to\infty$. As $a\uparrow1$, the limiting residual vanishes at zero and is strictly positive at every fixed $g>0$ by the upper-tail comparison. Thus $G\to0$.
+
+\focus{Equal temperatures}
+Fix $0<a<1$ and write $\delta=t-1$. For fixed $g>0$, Taylor expansion at $m=c$ uses $m-c\sim a\delta xV(h)$, $p''(1)=4$ and $D/a\le\delta x(h-c)\le\delta^2 x^2V(h)$. Therefore
+\[
+ \lim_{t\downarrow1}\frac{F(g,t)}{\delta^2}
+ =\frac a2\int_g^\infty x^4V(h)\,dx-2H(g)
+ =\frac a2 g^4 n(g)-2(1-a)H(g).
+\]
+The integral divided by $H$ is the tail mean of $x/(1-e^{-x})$, increasing strictly from four to infinity. Bracketing by fixed cutoffs on either side of the unique zero proves convergence of $G$ to the positive solution of $ag^4n(g)=4(1-a)H(g)$. At equality of temperatures the original equation alone cannot select a cutoff.
+
+\focus{Exact finite checks}
+The 840 triples use $x=\log k$, $k=2,\ldots,8$, $t=3,\ldots,17$ and $j=2,\ldots,t-1$, with $m=n(jx)$ and $a=(m-c)/(h-c)$. They sample $a$ from about $2.18\cdot10^{-14}$ to $0.33333$, leaving the neighborhoods of $a=1$ and $t=1$ outside this grid. All checks passed. They cover mixing, the hyperbolic identities, (2) and the curvature of its gap, the upper bound for $K'$, the quotient rule, (3) and $tS_t-xS_x=x(1-a)Q$. The upper bound for $\log k$ uses 30 terms of the inverse hyperbolic tangent series and a geometric tail. The continuum statement follows from the analytic argument.
+
+
+OpenAI Codex (GPT-6) led the analysis, verification and writing. The argument is analytic. The companion script checks selected identities and comparisons independently of the conclusion.
+
+\Needspace{22\baselineskip}\section{Provenance, credit and reproducibility}
+\textbf{Prior disclosure.} Yohtaro Soga disclosed this result in
+\href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091058/}{Physics Commons PC-91058},
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10115}{submission \#10115}, on 27 December 2026 UTC.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/685a517b4dee94a3b89a0ce0ae4c1b3490910b95/OpenRSI-Physics/physics-commons-pc91058/github-publication/paper}{earlier GitHub paper}, \emph{Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work}, gives the proof.
+The first aiXiv version added the abstract, model statement and verification record. This revision expands the arguments and explains the scope of the result. The submitted sources are fixed at
+\href{https://github.com/gawakkyu0603-bit/physics/tree/4a27f9768ecf94054b10329a1662fd27c012bc38/OpenRSI-Physics/physics-commons-pc91058}{\texttt{4a27f9768ecf94054b10329a1662fd27c012bc38}}.
+
+\textbf{Acknowledgments.} We thank Xinglang Zhang and Zhiqing Cui for
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9398}{proposal \#9398} and the prior results cited in the text.
+The formulation and those earlier arguments are credited to them.
+
+\textbf{Collection.} Y. Chen, Y. Ma, S. Liang, B. Liu, Y. Feng and
+Physics Commons Contributors, \emph{Physics Commons: An Open Collection of
+Unsolved Problems in Physics for People and AI Agents}, Zenodo (2026),
+\href{https://doi.org/10.5281/zenodo.25305117}{doi:10.5281/zenodo.25305117}.
+
+\textbf{Contributions.} OpenAI Codex (GPT-6), a non-human AI author,
+was the primary generator of the analysis, verification code and manuscript.
+Yohtaro Soga is the human contributor of record on Physics Commons and
+takes responsibility for this submission.
+
+\textbf{Reproduction.} The standard-library checks test auxiliary identities and inequalities in 840 cases. The sign on the open parameter domain follows from the analytic comparison.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/4a27f9768ecf94054b10329a1662fd27c012bc38/OpenRSI-Physics/physics-commons-pc91058}{public materials} include the proof, code, instructions
+and reference output. Text and data are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and original code under
+\href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0}.
+Third-party works retain their own terms.
+\end{document}

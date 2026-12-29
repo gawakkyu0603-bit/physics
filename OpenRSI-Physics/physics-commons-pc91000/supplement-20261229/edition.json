@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91000",
+  "title": "A sharp global bound for the two-harmonic thermal Josephson diode",
+  "series": "openrsi-physics",
+  "heading": "Domain checks for the global comparison",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000009v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000009v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000009v1.1.pdf",
+  "aiXiv_sha256": "5ca6869a6168ec311fe41bbef3a2d1b69559593139e9b2b8db7d3cc5667f3183",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000009v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91000/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91000",
+  "pdf": "docs/downloads/editions-20261229/PC-91000.pdf",
+  "sha256": "a8a1b1242176f2450d76495ec6471f011a57986f49c7942ca57239fd5d90a0dc",
+  "receipt": "timestamps/editions-20261229/PC-91000.pdf.ots",
+  "pages": 9
+}

@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91023",
+  "title": "A positive spectral deformation for monotone impedance tapers",
+  "series": "openrsi-physics",
+  "heading": "Explanatory additions and reproducibility details",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261229.000008v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000008v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000008v1.0.pdf",
+  "aiXiv_sha256": "4aabbb116306922de709dc7424df598b63736d86d49f6c5e42947b5a85f3f6dc",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000008v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91023/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91023",
+  "pdf": "docs/downloads/editions-20261229/PC-91023.pdf",
+  "sha256": "ac9afc52706b9fa80dbbad605f8c5ae84f63f3101c9efc29c83409f97d542196",
+  "receipt": "timestamps/editions-20261229/PC-91023.pdf.ots",
+  "pages": 7
+}

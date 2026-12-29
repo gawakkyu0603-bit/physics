@@ -1,5 +1,7 @@
 # Strict thermal-cutoff monotonicity from a single-crossing test for diluted blackbody work
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91058.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000006) · [aixiv.261229.000006v1.0](https://aixiv.science/abs/aixiv.261229.000006v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91058](https://github.com/OpenRSI-Foundation/physics-commons/issues/9398#issuecomment-8108472388)
 
 The cutoff derivative with respect to r is strictly positive for every 0 < r < 1 and 0 < a < 1. At fixed positive cutoff the scaled integral can increase and then decrease at most once. A zero integral condition at the cutoff forces the endpoint strictly below the initial level.

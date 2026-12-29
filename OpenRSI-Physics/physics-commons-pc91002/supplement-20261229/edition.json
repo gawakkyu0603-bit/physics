@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91002",
+  "title": "Uniform rotation is the unique optimal waveform for a repulsive quadratic trap",
+  "series": "openrsi-physics",
+  "heading": "Counting shifts and identifying the equality case",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000005v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000005v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000005v1.1.pdf",
+  "aiXiv_sha256": "2d09c9dda4146f4c10b57586d02879795680c82a694ffe2bc00113673cfefb51",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000005v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91002/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91002",
+  "pdf": "docs/downloads/editions-20261229/PC-91002.pdf",
+  "sha256": "a8d7f67ba81a17ac509d8244b1b3bf208fe0be1fa3a900c57ef12bd961703cf7",
+  "receipt": "timestamps/editions-20261229/PC-91002.pdf.ots",
+  "pages": 6
+}

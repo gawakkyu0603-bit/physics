@@ -1,0 +1,18 @@
+{
+  "paper": "PC-90991",
+  "title": "A limit for the optimal gain of a high-order nulling array",
+  "series": "openrsi-physics",
+  "heading": "From finite tests to the limiting penalty",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000007v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000007v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000007v1.1.pdf",
+  "aiXiv_sha256": "84c45aaf6d7955ac2f73543e92a307c1257e8ebe82fe47ca2f6d97333189d176",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000007v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc90991/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc90991",
+  "pdf": "docs/downloads/editions-20261229/PC-90991.pdf",
+  "sha256": "e7f902a203464522b03a733460fa16656d4a6b03111bf4493cd1d61485789ba7",
+  "receipt": "timestamps/editions-20261229/PC-90991.pdf.ots",
+  "pages": 13
+}

@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91070",
+  "title": "A single preservation threshold for band-limited static dephasing",
+  "series": "openrsi-physics",
+  "heading": "Explanatory additions and reproducibility details",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261229.000003v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000003v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000003v1.0.pdf",
+  "aiXiv_sha256": "293a84c7fcee0e73017c7b75d5e1dd7af45773c607b46e02ebdf385d28eb90e7",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000003v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91070/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91070",
+  "pdf": "docs/downloads/editions-20261229/PC-91070.pdf",
+  "sha256": "35e10da2c4f49e32cf30d3aea7ae4337fcecd3a5ebe2dd59eb94c0a47987e72b",
+  "receipt": "timestamps/editions-20261229/PC-91070.pdf.ots",
+  "pages": 8
+}

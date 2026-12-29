@@ -1,0 +1,18 @@
+{
+  "paper": "PC-90983",
+  "title": "The fastest matched photon is optimal under opposite frequency drift",
+  "series": "openrsi-physics",
+  "heading": "The clock comparison and its numerical margins",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000002v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000002v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000002v1.1.pdf",
+  "aiXiv_sha256": "151259e926eaa0784b72789b2606c1caabd555fb67a2b7b7307d5e19731d67b7",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000002v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc90983/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc90983",
+  "pdf": "docs/downloads/editions-20261229/PC-90983.pdf",
+  "sha256": "19cd779a4d0a0c6e08b192bb1874bef54509570821fdd9adec0e2bfd15636d0e",
+  "receipt": "timestamps/editions-20261229/PC-90983.pdf.ots",
+  "pages": 10
+}

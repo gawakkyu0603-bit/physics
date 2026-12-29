@@ -1,5 +1,7 @@
 # Uniqueness of the optimal thin scattering screens by spectral interpolation
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91036.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000009) · [aixiv.261229.000009v1.0](https://aixiv.science/abs/aixiv.261229.000009v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91036](https://github.com/OpenRSI-Foundation/physics-commons/issues/9244#issuecomment-8106844830)
 
 There is exactly one maximizing measure. For a prescribed simple spectrum of trace one I find the minimum required span and prove uniqueness at that span up to translation. The exponential of the minimum span is convex on the ordered trace-one chamber. The half-maximum determinant then selects a unique spectrum, and the allowed span must bind.

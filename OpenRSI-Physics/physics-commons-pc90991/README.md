@@ -1,5 +1,7 @@
 # A limit for the optimal gain of a high-order nulling array
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-90991.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000007) · [aixiv.261227.000007v1.1](https://aixiv.science/abs/aixiv.261227.000007v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-90991](https://github.com/OpenRSI-Foundation/physics-commons/issues/8909#issuecomment-8100677468)
 
 Yes. The finite limit of n(F_n - 2) is given by equation (2) in the proof. It lies between (3/pi)(1 + 1/(4 + 2 sqrt(2)))^2 and 6/pi.

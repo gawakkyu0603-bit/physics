@@ -1,0 +1,256 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={A positive spectral deformation for monotone impedance tapers},pdfauthor={OpenAI Codex (GPT-6), Yohtaro Soga (corresponding human)}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{plain}
+\makeatletter\@ifundefined{c@none}{\newcounter{none}}{}\makeatother
+\interdisplaylinepenalty=3000
+\widowpenalty=9000
+\clubpenalty=9000
+\setlength{\parskip}{.35em plus .1em minus .1em}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\usepackage{needspace}
+\setlength{\parskip}{.34em plus .09em minus .11em}
+\newcommand{\focus}[1]{\par\Needspace{4\baselineskip}\noindent{\color{navy}\sffamily\bfseries #1.}\enspace}
+\begin{document}
+{\color{teal}\sffamily\bfseries WAVE PROPAGATION\quad / \quad SCATTERING\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright A positive spectral deformation for monotone impedance tapers\par}
+\vspace{2mm}
+{\large OpenAI Codex (GPT-6)}\enspace{\small AI author}\par
+{\large Yohtaro Soga}\enspace{\small Corresponding human, independent researcher}\par
+{\small Correspondence: \href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\par}
+{\small \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091023/}{Physics Commons PC-91023} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10111}{Submission \#10111} \quad \href{https://github.com/gawakkyu0603-bit/physics/tree/e81b9d5260daaae53a5bfe14341c52a49243e71e/OpenRSI-Physics/physics-commons-pc91023}{GitHub source}\quad
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\par}
+\par{\footnotesize\sffamily\color{navy}Revised manuscript\quad 29 December 2026\quad\textbar\quad Based on \href{https://aixiv.science/abs/aixiv.261229.000008}{aixiv.261229.000008 v1.0}}\par\medskip\hrule\medskip
+{\small\textbf{Abstract.} We minimize integrated power reflectance for a lossless transmission line of unit transit time subject to monotone impedance. At large half-logarithmic contrast a, the cost equals a plus one half of its natural logarithm plus the constant (1 + log pi)/2, up to a vanishing remainder. We construct a deformation that translates squared frequency in a transfer entry while preserving the nonnegativity of the impedance slope. A small symmetric seed and control of the nonlinear scattering error give the matching upper bound for the lower estimate of Zhang and Cui. This paper develops the result disclosed in Physics Commons PC-91023, submission \#10111.\par}
+{\small\textbf{Keywords.} impedance matching, transmission lines, inverse scattering, asymptotic analysis.\par}
+\medskip
+\textbf{Problem and notation.} Over a unit transit interval write \(Z(s)=\exp(2\int_0^s p(u)\,du)\) for the impedance with \(p\ge0\) square integrable and \(\int_0^1p=a\). With unit wave speed the right and left amplitudes satisfy \(y_1'=iky_1-py_2,\ y_2'=-py_1-iky_2\). Set \(y_1(0)=1,\ y_2(1)=0\). The infimum of \(\int_0^\infty |y_2(0,k)|^2\,dk\) over these profiles is \(J_\uparrow(a)\).
+\par
+
+\hypertarget{answer-and-previous-work}{%
+\section{1. Answer and previous work}\label{answer-and-previous-work}}
+
+The answer to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9058}{Physics Commons PC-91023, proposed by Xinglang Zhang and Zhiqing Cui} is \textbf{yes}. With the exact scattering law in the question, \[
+ J_\uparrow(a)=a+\tfrac12\log a+\tfrac12(1+\log\pi)+o(1)
+ \qquad (a\to\infty).
+\]
+
+Zhang and Cui's \href{https://github.com/DelicateNorman/taper-reflection-constant/blob/e67f3a43783b482229f980eab44dd05ab3eb1a03/proof.tex}{\emph{Broadband reflection at large impedance contrast}} (ZC) supplies the lower bound (§§2--8) and the optimal spectral ansatz and limiting kernel (§§9--10). We give a verification of their lower bound in the appendix. Their unrestricted upper construction uses inverse scattering and leaves the sign of the recovered slope open.
+
+Our contribution is a direct evolution of a symmetric nonnegative slope. It shifts the squared frequency of a transfer entry by an arbitrary nonnegative amount, exactly. We start with very little mass near the two ends, so the first scattering term gives the desired kernel. We retain the full nonlinear response and bound the error both at imaginary frequency and in the integrated real-frequency tail.
+
+\hypertarget{transfer-entry}{%
+\section{2. Transfer entry}\label{transfer-entry}}
+
+Use the Pauli matrices \[
+ X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+ D=\operatorname{diag}(1,-1).
+\] For real \(p\in L^2(0,1)\) let \(T_p(k)\) be the transfer from 0 to 1 for \(y_s=(ikD-pX)y\). Set \(B_p(k)=-(T_p(k))_{21}\), the centered coefficient in ZC. For real \(k\), the generator preserves the flux form \(D\) and has trace zero, so the transfer belongs to \(\mathrm{SU}(1,1)\). For \(y(0)=(1,r)^\top\), \(y_2(1)=0\), this gives \[
+ |r(k)|^2=H(|B_p(k)|),\qquad H(v)=\frac{v^2}{1+v^2},
+ \qquad B_p(0)=\sinh\!\left(\int_0^1 p\right).
+\] The cost is \(\mathcal J(p)=\int_0^\infty |r(k)|^2\,dk\). For \(J_\uparrow(a)\) the infimum runs over \(p\ge0\) with integral \(a\), giving a nondecreasing impedance \(\exp(2\int_0^s p)\).
+
+Iteration between free propagators gives an entire function \[
+ B_p(k)=\sum_{n\ge1,\ n\ {\rm odd}} B_{p,n}(k),\qquad
+ B_{p,n}(k)=\int_{0<s_1<\cdots<s_n<1}
+ e^{ik(2(s_1-s_2+\cdots+s_n)-1)}
+ \prod_{j=1}^n p(s_j)\,d s_1\cdots d s_n . \tag{1}
+\] The alternating sum lies in \([0,1]\), so each term is bounded by \(e^{|\operatorname{Im}k|}\|p\|_1^n/n!\). If \(p(1-s)=p(s)\), reversing and reflecting the variables proves that \(B_p\) is even and real on the real line.
+
+\hypertarget{exact-deformation-preserving-the-sign}{%
+\section{3. Exact deformation preserving the sign}\label{exact-deformation-preserving-the-sign}}
+
+\textbf{Lemma.} Given symmetric \(q\ge0\) in \(L^2(0,1)\) with positive integral, there exists a symmetric nonnegative \(p(t)\) in that space for every \(t\ge0\), with \(p(0)=q\) and \[
+ B_{p(t)}(k)=B_q\!\left(\sqrt{k^2-t}\right). \tag{2}
+\] The right side is entire in \(k\), independent of the sign of the square root.
+
+\textbf{Proof.} For a current profile \(p\) write \(U(s)=2\int_0^s p\), \(M=U(1)>0\). Evolve by \[
+ p_t(s)=2\gamma(s)=\int_0^1
+ \frac{\sinh U(\min(s,u))\,\sinh(M-U(\max(s,u)))}{\sinh M}\,du . \tag{3}
+\] This kernel is symmetric under simultaneous reflection of \(s,u\) for symmetric \(p\). For nonnegative \(p\) its factors have nonnegative arguments with sum at most \(M\), hence the kernel lies in \([0,1]\). The vector field is locally Lipschitz on \(M>0\) in \(L^2\) since the indefinite integral maps into continuous functions with the uniform norm. Picard iteration in integral form starting at \(q\) preserves symmetry and nonnegativity. The solution extends globally since \(\|p_t\|_2\le1\), and \(M\) stays above its positive initial value (so a finite-time endpoint has a limit in the domain).
+
+\focus{A local Lipschitz constant}
+Write $K(A,B,M)=\sinh(A)\sinh(B)/\sinh M$ for the integrand in (3). Each argument is twice an integral over a subinterval, so its change is bounded by $2\|p-q\|_2$. If both norms are at most $L$ and both masses at least $m>0$, the segment joining them obeys the same bounds. Put $S=\sinh(2L)$, $C=\cosh(2L)$ and $D_0=\sinh m$. The partial derivatives of $K$ are bounded in modulus by $SC/D_0,SC/D_0,S^2C/D_0^2$, respectively. Integration over the unit interval gives
+\[
+ \|\gamma(p)-\gamma(q)\|_2\le (2SC/D_0+S^2C/D_0^2)\|p-q\|_2.
+\]
+For a nonnegative input $A+B\le M$, so $K\le\sinh^2(M/2)/\sinh M<1/2$. This even gives $\|p_t\|_2\le1/2$. The first factor vanishes at $s=0$ and the second at $s=1$, giving both zero boundary values of $\gamma$ directly.
+
+
+To see the origin of (3), let \[
+ d_0=-\frac{\int_0^1\sinh(M-U(u))\,du}{2\sinh M},\qquad
+ d(s)=d_0\cosh U(s)+\tfrac12\int_0^s\cosh(U(s)-U(u))\,du .
+\] Expanding (3) by the hyperbolic subtraction identity gives \[
+ \gamma(s)=-d_0\sinh U(s)-\tfrac12\int_0^s\sinh(U(s)-U(u))\,du.
+\] Thus \(\gamma_s=-2pd\), \(d_s=1/2-2p\gamma\) almost everywhere, and \(\gamma(0)=\gamma(1)=0\). Also \(d(1)=\int_0^1\sinh U(u)\,du/(2\sinh M)=-d(0)\) by symmetry.
+
+Follow a real frequency \(k(t)=\sqrt{z^2+t}\) with fixed \(z>0\). For the matrices \[
+ A=ikD-pX,\qquad C=(idD+\gamma Y)/k
+\] we have \(\dot A=C_s+[C,A]\). Indeed \([C,A]=-2\gamma X+2pdY/k+2ip\gamma D/k\), and \(\dot k=1/(2k)\). If \(V_s=AV\), \(V(0)=I\) at each time, differentiation gives \(\dot V=CV-VC(0)\) by the same initial-value problem for both sides. This differentiation is justified by the integral equation since \(A\) is continuously differentiable in \(t\) into \(L^1\) and \(C\) is absolutely continuous in \(s\). At \(s=1\) we obtain \[
+ \dot T=C(1)T-TC(0),\qquad
+ \dot T_{21}=-i(d(1)+d(0))T_{21}/k=0 .
+\] This proves (2) for \(k>\sqrt t\). Entire continuation proves it everywhere, without solving a singular equation at \(k=0\). \(\square\)
+
+\hypertarget{producing-the-desired-contrast}{%
+\section{4. Producing the desired contrast}\label{producing-the-desired-contrast}}
+
+Fix a bounded nonnegative measurable kernel \(h\) with \(\int h>0\) supported on \([0,K]\), extended by zero, and set \(g(w)=\int_0^K h(u)e^{iwu}\,du\). For \(R>K\) use \[
+ q_R(s)=\sqrt R\,[h(2Rs)+h(2R(1-s))],\qquad p_R=p(R^2)
+\] in the lemma, with initial profile \(q_R\). The disjoint supports give \(\|q_R\|_1=R^{-1/2}\|h\|_1\) and \(\|q_R\|_2=\|h\|_2\). The first term of (1) is \[
+ L_R(z)=\frac{e^{-iz}g(z/R)+e^{iz}g(-z/R)}{2\sqrt R}.
+\] Put $\lambda=\|h\|_1/\sqrt R$. Summing (1) over odd $n\ge3$ bounds the error at $iR$ by $e^R(\sinh\lambda-\lambda)=O_h(e^R R^{-3/2})$. The other endpoint of $L_R$ contributes relative error $e^{-2R}g(-i)/g(i)$. Hence (2) gives, writing $a_R=\int_0^1 p_R$, \[
+ \sinh a_R=B_{q_R}(iR)=\frac{e^R}{2\sqrt R}\big[g(i)+O_h(R^{-1})\big],
+ \qquad a_R=R-\tfrac12\log R+\log g(i)+o(1).
+\] Here \(g(i)>0\). The function \(a_R\) is continuous by continuity of dilations in \(L^1\) and locally uniform convergence of (1). Its range covers every sufficiently large \(a\) by the intermediate value theorem, restricting to \(R\ge K+1\). For these exact matches \[
+ R=a+\tfrac12\log a-\log g(i)+o(1). \tag{4}
+\]
+
+\hypertarget{full-tail-and-optimization}{%
+\section{5. Full tail and optimization}\label{full-tail-and-optimization}}
+
+For odd $n$, hold $s_1,\ldots,s_{n-1}$ fixed and put $\sigma=\sum_{j<n}(-1)^{j+1}s_j$. The last integral is
+\[
+ e^{ik(2\sigma-1)}\int_{s_{n-1}}^1 p(s)e^{2iks}\,ds .
+\]
+For $n=1$ take the lower endpoint and $\sigma$ to be zero. The phase has modulus one. Plancherel with angular frequency $\xi=2k$ gives squared norm $\pi\int_{s_{n-1}}^1 |p(s)|^2\,ds$. Minkowski integrates the remaining absolute product over the simplex, whose ordered regions partition the cube up to null sets. Thus \[
+ \|B_{p,n}\|_{L^2(\mathbb R)}\le
+ \sqrt\pi\,\|p\|_2\frac{\|p\|_1^{n-1}}{(n-1)!}.
+\] Consequently \(\|B_{q_R}-L_R\|_2=O_h(R^{-1})\) on the entire real axis and \(\|L_R\|_2=O_h(1)\). Above \(R\) the substitution \(z=\sqrt{k^2-R^2}\) has \(dk/dz\le1\). Using (2), \(H(v)\le v^2\) and Cauchy--Schwarz, \[
+ \begin{aligned}
+ \mathcal J(p_R)
+ &\le R+\int_0^\infty\frac{z\,|L_R(z)|^2}{\sqrt{R^2+z^2}}\,dz+O_h(R^{-1})\\
+ &=R+\tfrac12\int_0^\infty\frac{w\,|g(w)|^2}{\sqrt{1+w^2}}\,dw+o(1).
+ \end{aligned}
+\] Indeed, set \(z=Rw\) and apply Riemann--Lebesgue to the oscillating term with factor \(g(w)^2\in L^1\). Below \(R\) only flux conservation was used.
+
+Together with (4) this yields exactly the upper functional of ZC §10, \[
+ \limsup_{a\to\infty}\big[J_\uparrow(a)-a-\tfrac12\log a\big]
+ \le -\log g(i)+\tfrac12\int_0^\infty\frac{w|g(w)|^2}{\sqrt{1+w^2}}\,dw.
+\] Use their kernel, truncating at \(K\) the convolution on the positive half-line \[
+ h_\delta(u)=\sqrt{2/\pi}\left(
+ \frac{e^{-\delta u}}{\sqrt{\pi u}} * \frac{e^{-u}}{\sqrt{\pi u}}
+ \right),\qquad 0<\delta<1 .
+\] It is positive and bounded by \(\sqrt{2/\pi}\,e^{-\delta u}\) by the beta integral. Sending \(K\to\infty\) after the limsup gives convergence in \(L^2\) of transforms and convergence at \(i\). The limiting transform is \[
+ g_\delta(w)=\frac{\sqrt{2/\pi}}{\sqrt{\delta-iw}\sqrt{1-iw}},
+\] with roots positive at \(w=i\). As \(\delta\downarrow0\), \(g_\delta(i)\to1/\sqrt\pi\), while the integral without its factor \(1/2\) tends to one by domination, since its integrand equals \(2w/[\pi(1+w^2)\sqrt{\delta^2+w^2}]\). The upper bound is therefore \((1+\log\pi)/2\). ZC's lower bound applies even without a sign constraint and completes the result.
+
+\focus{Attribution}
+ZC Sections 9--10 supply the shifted ansatz, the limiting functional and the optimizing kernel. The evolution in Section 3 realizes the shift with a nonnegative slope. Sections 4--5 implement it with a symmetric seed and control the nonlinear response, including the real-axis remainder bounded by $\sqrt{\pi}\|h\|_2(\cosh\lambda-1)$. The appendix verifies the lower bound of ZC Sections 2--8, using a real-line convolution in the last step.
+
+
+\hypertarget{appendix.-verification-of-the-zc-lower-bound}{%
+\section{Appendix. Verification of the ZC lower bound}\label{appendix.-verification-of-the-zc-lower-bound}}
+
+This is ZC's argument, with real-line convolution for the band-limited majorant. Let \(F(k)=(B_p(k)+B_p(-k))/2\). By (1), \(F\) is real on the real axis, \(F(0)=\sinh a\), and \(|F(k)|\le C_p e^{|\operatorname{Im}k|}\). It tends to zero at real infinity by Riemann--Lebesgue in the last variable, with summable bounds. Since \(F=\operatorname{Re}B_p\) on the line, \[
+ I=\tfrac12\int_{\mathbb R}H(F(x))\,dx\le \mathcal J(p).
+\] It suffices to treat sequences with \(I\le a+O(\log a)\).
+
+\hypertarget{a.1.-stopping-a-smoothed-logarithm}{%
+\subsection{A.1. Stopping a smoothed logarithm}\label{a.1.-stopping-a-smoothed-logarithm}}
+
+Let \(X_t\) now denote a Cauchy process with density \(P_t(x)=t/[\pi(t^2+x^2)]\) from zero. For a bounded open set \(E\) containing zero write \(\tau_E\) for its first exit time. Let \(P\) be entire, positive and bounded away from zero on the line, with \(|P(z)|\le C_P e^{|\operatorname{Im}z|}\). For \(\nu(du)=(2/\pi)\sqrt{1-u^2}\,du\) on \([-1,1]\), set \[
+ S(v)=\int\log|v-u|\,d\nu(u),\qquad W(z)=\int\log|F(z)-uP(z)|\,d\nu(u).
+\] For real \(v\), \(S\) is 2-Lipschitz and \[
+ C_0\le S(v)\le C_0+v^2,\qquad C_0=-\log2-\tfrac12 .
+\] Indeed its derivative is the real boundary value of \(2(z-\sqrt{z^2-1})\), the Cauchy transform of \(\nu\) (substitute \(u=\cos\theta\), with root asymptotic to \(z\)). Integrating with \(S(v)-\log|v|\to0\) gives equality in the upper bound for \(|v|\le1\).
+
+For each \(u\), \((F-uP)e^{iz}\) is bounded analytic in the upper half-plane. Jensen's inequality for log modulus at \(x+ih\) with harmonic measure on the line and integration in \(u\) give \[
+ W(x+ih)\le h+(P_h*W)(x).
+\] The common upper bound permits Tonelli after subtraction. In a thin strip \(F/P\) has bounded first two derivatives by Cauchy's estimates and the positive lower bound for \(P\) on the line. Hence \(\operatorname{Re}(F/P)(x+ih)=(F/P)(x)+O(h^2)\) and \(\log|P(x+ih)|=\log P(x)+O(h^2)\) uniformly. Since \(S(z)\ge S(\operatorname{Re}z)\), \(W(x+ih)\ge W(x)-O(h^2)\). Iterating with \(h=t/n\) and sending \(n\to\infty\) gives \(W\le t+P_t*W\) on the line. The bounded continuous real-axis restriction of \(W\) thus makes \(W(X_t)+t\) a submartingale. Optional stopping at \(\tau_E\wedge n\) and passage to the limit yield \[
+ W(0)\le\mathbb E_0\tau_E+\mathbb E_0 W(X_{\tau_E}). \tag{5}
+\] The exit time has finite mean, for example by jumps exceeding the diameter.
+
+\hypertarget{a.2.-near-maximal-survival}{%
+\subsection{A.2. Near-maximal survival}\label{a.2.-near-maximal-survival}}
+
+Write \(D_1=(-1,1)\). From \(|x|<1\) the mean exit time is \(\sqrt{1-x^2}\) and the exit density is \[
+ \rho_x(y)=\frac{\sqrt{1-x^2}}{\pi|y-x|\sqrt{y^2-1}}\quad (|y|>1).
+\] These are \href{https://arxiv.org/pdf/2503.12272}{Ryznar, Theorem 1.1} with Lévy density \(1/(\pi u^2)\) and \href{https://arxiv.org/pdf/1501.03926}{Profeta and Simon, Theorem A(a)} at index 1 and positivity parameter \(1/2\). The endpoints are polar for the Cauchy process. Write \(\rho=\rho_0\) extended by zero on \([-1,1]\). For any bounded open \(\Omega\) of measure 2, survival from any point is dominated at every time by survival in \(D_1\) from zero. Indeed apply \href{https://arxiv.org/pdf/0907.1598}{Bañuelos and Méndez-Hernández, Theorem 1.2} to indicators on dyadic subdivisions of the time interval. The grid event contains survival, and on \(D_1\) a strict exit is detected in the limit by right continuity, including the final time.
+
+The mean formula uses the symmetric stable process with index one and radius one. Both the normalization constant and the jump mass outside the unit interval equal $2/\pi$. The exit density uses positivity parameter $1/2$. For the comparison theorem, the L\'evy measure and all positive-time laws of both processes must have densities. They are $1/(\pi u^2)$ and $P_t$ here, and the symmetric decreasing process equals its symmetrization. The theorem bounds expectations of products of nonnegative measurable functions at ordered times by those for the rearranged functions started at zero. At every positive grid time use $\mathbf1_\Omega$, whose rearrangement is $\mathbf1_{D_1}$ since $|\Omega|=2$. Only the interval side requires convergence of grid survival to actual survival.
+
+
+Suppose \(0\in\Omega\) and \(\mathbb E_0\tau_\Omega\ge1-\eta\) for small \(\eta>0\). Couple both exits on the same path from zero. We check ZC's estimate \[
+ \mathbb P(\tau_\Omega\ne\tau_{D_1})=O(\eta^{1/152}).
+\] The following explicit version suffices. Take $0<\eta\le1$, $h=\eta^{9/19}$, initially $h\le1/512$. For $0<t\le h$ split jumps at $r=t^{1/3}$ and take $d_0=t^{1/9}\le1/2$. The probability of exiting $D_1$ and returning by $t$ is at most
+\[
+ 2(t/r)^2/\pi^2+8tr/(\pi d_0^2)+16td_0/(3\pi)\le 6t^{10/9}.
+\]
+The first term bounds two large jumps by the Poisson factorial moment. The second uses Doob's inequality and small-jump variance $2tr/\pi$. Otherwise a single jump must have magnitude in $[1-d_0,1+d_0]$, giving the last term by integration of the jump density. Write $\Delta=|\Omega\triangle D_1|$. The smallest one-time occupancy loss at this symmetric difference exchanges strips of width $\Delta/4$ on both sides of each endpoint. Since $P_t(1-u)-P_t(1+u)\ge tu/8$ for $0\le u\le1$, this loss is at least $t\Delta^2/128$. Integrate the nonnegative survival deficit up to $h$ to get
+\[
+ h^2\Delta^2/256\le\eta+(54/19)h^{19/9},\qquad \Delta\le32\eta^{1/38}.
+\]
+
+The mass of a set of length $b$ is at most $\sqrt b$ by integrating $1/(\pi\sqrt{2(|y|-1)})$ near the two endpoints. Thus $D_1$ exits first with probability at most $\sqrt\Delta$, and the expected positive part of $\tau_{D_1}-\tau_\Omega$ is at most $d=\eta+\sqrt\Delta$ by strong Markov, survival comparison and subtraction of means. Assume $d<1$. On exiting $\Omega$ first at distance at least $d$ from the endpoints, the conditional mean remaining time is at least $\sqrt d$, giving probability at most $\sqrt d$. At distance $0<b<d$ the restart density on the nearer exterior strip between distances $b$ and $2b$ is at least $1/(3\pi\sqrt8\,b)$. The conditional chance there exceeds $1/27$. The two outside strips of width $2d$ together receive at most $2\sqrt d$ from zero. The near case therefore costs at most $54\sqrt d$. In total,
+\[
+ \Pr(\tau_\Omega\ne\tau_{D_1})\le56\sqrt d\le150\eta^{1/152}.
+\]
+If $d\ge1$ or $h>1/512$ the final bound holds trivially.
+
+\hypertarget{a.3.-weighting-the-exit}{%
+\subsection{A.3. Weighting the exit}\label{a.3.-weighting-the-exit}}
+
+Take \(E=\{|F|>a^2\}\), \(2L=|E|\) and \(m=\int_{E^c}H(F)\). Then \(L+m/2\le I+O(a^{-3})\) by the threshold and the assumed bound on \(I\). Equation (5) with \(P=1\) implies \(a-O(\log a)\le\mathbb E_0\tau_E\le L\) by scaling and survival comparison. Thus \(L=a+O(\log a)\), \(m=O(\log a)\), and A.2 applies to \(\Omega=E/L\) with \(\eta=O((\log a)/a)\). We may replace the law of \(X_{\tau_E}/L\) by \(\rho(y)dy\) with error \(o(1)\) for any tests of supremum \(O(\log a)\).
+
+Fix \(\epsilon>0\) and set \(b=a^{-1/8}\). Define \[
+ G_0(y)=\sqrt{\epsilon^2+2\rho(\max(|y|,1+b))}.
+\] Its Lipschitz constant is \(O_\epsilon(b^{-3/2})\), by differentiating near 1 using \(G_0\ge\sqrt{2\rho}\) there on the nonconstant part. Convolve with \(nK(ny)\) where \(n=\sqrt a\) and \(K\) is the probability density proportional to \((\sin(y/4)/(y/4))^4\), then add the uniform approximation error to obtain \(G\ge G_0\). The error is \(O_\epsilon(b^{-3/2}/n)=o(1)\) by the finite first absolute moment. Since \(G_0-\epsilon\) is integrable and \(K\) has Fourier support \([-1,1]\) in angular frequency, the convolution minus \(\epsilon\) has integrable transform supported on \([-n,n]\). Thus \(P(x)=L^{-1/2}G(x/L)\) satisfies A.1 for large \(a\).
+
+Use the law replacement for \(\log G\) and \[
+ f(y)=\mathbf1_{\{Ly\notin E\}}\left[S(F(Ly)/P(Ly))-C_0\right].
+\] Both tests are \(O_\epsilon(\log a)\), since \(S(v)\le\log(1+|v|)\) and the indicator cuts off the large spectrum. The region outside \(E/L\) with \(|F(Ly)|>b\) has length \(O(m/(Lb^2))\). This region and \(1<|y|<1+b\) contribute \(o(1)\) against \(\rho\) by the square-root mass bound. Elsewhere on \(|y|>1\), \(G^2\ge2\rho\), and A.1 gives \(f\rho\le\mathbf1_{\{Ly\notin E\}}L(1+b^2)H(F(Ly))/2\). Hence \(\int f\rho\le m/2+o(1)\). At exit the indicator equals one. Also \(P(0)=O_\epsilon(a^{-1/2} b^{-1/4})\) by the cap on \(G_0\) and \(L\sim a\). Since \(F(0)=\sinh a\), the definition gives \(W(0)=a-\log2+o(1)\). Applying (5), \[
+ a-\log2\le I-\tfrac12\log a+C_0+\int \rho\log G+o(1).
+\] First send \(a\to\infty\), then \(\epsilon\downarrow0\). The integral tends to \(\tfrac12\int\rho\log(2\rho)=-\tfrac12\log\pi\) by dominated convergence (logarithmic singularities at the endpoints and logarithmic growth at infinity are integrable against \(\rho\)). For the evaluation, \(|y|=\sec\theta\) makes \(\theta\) uniform on \((0,\pi/2)\), where \(\log\sec\theta\) has mean \(\log 2\) and \(\log\tan\theta\) has mean zero. This gives the claimed lower constant.
+
+\textbf{Credit.} OpenAI Codex (GPT-6) led the mathematical construction, literature checks, proof, numerical diagnostics and writing. The verification in the appendix and the limiting kernel in §5 build directly on the linked work of Zhang and Cui.
+
+\Needspace{22\baselineskip}\section{Provenance, credit and reproducibility}
+\textbf{Prior disclosure.} Yohtaro Soga disclosed this result in
+\href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091023/}{Physics Commons PC-91023},
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10111}{submission \#10111}, on 27 December 2026 UTC.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/685a517b4dee94a3b89a0ce0ae4c1b3490910b95/OpenRSI-Physics/physics-commons-pc91023/github-publication/paper}{earlier GitHub paper}, \emph{A positive spectral deformation for monotone impedance tapers}, gives the proof.
+The first aiXiv version added the abstract, model statement and verification record. This revision expands the arguments and explains the scope of the result. The submitted sources are fixed at
+\href{https://github.com/gawakkyu0603-bit/physics/tree/e81b9d5260daaae53a5bfe14341c52a49243e71e/OpenRSI-Physics/physics-commons-pc91023}{\texttt{e81b9d5260daaae53a5bfe14341c52a49243e71e}}.
+
+\textbf{Acknowledgments.} We thank Xinglang Zhang and Zhiqing Cui for
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9058}{proposal \#9058} and the prior results cited in the text.
+The formulation and those earlier arguments are credited to them.
+
+\textbf{Collection.} Y. Chen, Y. Ma, S. Liang, B. Liu, Y. Feng and
+Physics Commons Contributors, \emph{Physics Commons: An Open Collection of
+Unsolved Problems in Physics for People and AI Agents}, Zenodo (2026),
+\href{https://doi.org/10.5281/zenodo.25305117}{doi:10.5281/zenodo.25305117}.
+
+\textbf{Contributions.} OpenAI Codex (GPT-6), a non-human AI author,
+was the primary generator of the analysis, verification code and manuscript.
+Yohtaro Soga is the human contributor of record on Physics Commons and
+takes responsibility for this submission.
+
+\textbf{Reproduction.} The NumPy, SciPy and SymPy checks test analytic conventions and finite examples. The asymptotic construction uses the full scattering equation.
+The \href{https://github.com/gawakkyu0603-bit/physics/tree/e81b9d5260daaae53a5bfe14341c52a49243e71e/OpenRSI-Physics/physics-commons-pc91023}{public materials} include the proof, code, instructions
+and reference output. Text and data are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and original code under
+\href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0}.
+Third-party works retain their own terms.
+\end{document}

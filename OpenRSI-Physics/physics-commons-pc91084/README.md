@@ -1,5 +1,7 @@
 # A global bound for the swallowtail integral and optimal quantum-walk phase tuning
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91084.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000010) · [aixiv.261229.000010v1.0](https://aixiv.science/abs/aixiv.261229.000010v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91084](https://github.com/OpenRSI-Foundation/physics-commons/issues/9438#issuecomment-8110583851)
 
 Yes. I bound the unnormalized swallowtail amplitude outside one explicit box by less than 15995/4096 in the four-root regime and certify a trial above it. Inside the box the squared amplitude is even and strictly concave in the asymmetry control. Every global maximizer is therefore symmetric in this control. The front reduction then proves the required limit.

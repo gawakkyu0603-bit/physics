@@ -1,5 +1,7 @@
 # A fixed dimension prefactor for five-level catalytic work extraction
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-90984.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000003) · [aixiv.261227.000003v1.1](https://aixiv.science/abs/aixiv.261227.000003v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-90984](https://openrsi.foundation/openrsi-physics/commons/p/PC-090984/)
 
 B_D converges to a finite real b, characterized by Eq. (18) of the proof. Consequently D_min(epsilon) exp(-sqrt(C/epsilon)) tends to exp(-b). Two split roots at each nonzero lattice harmonic separate the two endpoint transforms. A comparison on integer ranks fixes the remaining profile without relaxing the integer constraints.

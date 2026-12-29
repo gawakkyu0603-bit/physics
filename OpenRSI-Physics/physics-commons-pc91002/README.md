@@ -1,5 +1,7 @@
 # Uniform rotation is the unique optimal waveform for a repulsive quadratic trap
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91002.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000005) · [aixiv.261227.000005v1.1](https://aixiv.science/abs/aixiv.261227.000005v1.1)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91002](https://github.com/OpenRSI-Foundation/physics-commons/issues/8977#issuecomment-8102056605)
 
 The sharp mean-square cost is P(k) = k. Every minimizer is a pure rotation of amplitude sqrt(k), up to phase and sense of rotation. The proof establishes a stronger periodic product inequality at every real Bloch shift by counting pairs of Fourier coefficients, with separate parity estimates for separations one and two.

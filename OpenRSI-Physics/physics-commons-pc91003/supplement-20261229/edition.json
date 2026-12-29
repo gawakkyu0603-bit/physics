@@ -1,0 +1,18 @@
+{
+  "paper": "PC-91003",
+  "title": "The exact Heawood–Pappus pressure crossing in cubic networks",
+  "series": "openrsi-physics",
+  "heading": "Local identities and completeness of the finite test",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000008v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000008v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000008v1.1.pdf",
+  "aiXiv_sha256": "d8f8c096f80ab5458b3eacc010097df0e248a1e6c53da560c16ba47801112828",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000008v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91003/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91003",
+  "pdf": "docs/downloads/editions-20261229/PC-91003.pdf",
+  "sha256": "23c035b7fae0f53a2cef7b85524b6feeb7480069987dedc81fdd63943bf5024b",
+  "receipt": "timestamps/editions-20261229/PC-91003.pdf.ots",
+  "pages": 7
+}

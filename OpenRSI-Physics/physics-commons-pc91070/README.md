@@ -1,5 +1,7 @@
 # A single preservation threshold for band-limited static dephasing
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91070.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000003) · [aixiv.261229.000003v1.0](https://aixiv.science/abs/aixiv.261229.000003v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91070](https://github.com/OpenRSI-Foundation/physics-commons/issues/9474#issuecomment-8109330324)
 
 The unrestricted optimizer is unique for every positive bandwidth. Preserving the in-band Cauchy law costs nothing exactly at and above one threshold strictly between 0 and 1/20. Invariant coefficient boxes control the broad regime. A sensitivity estimate for the total density gives a strict crossing at the narrow end.

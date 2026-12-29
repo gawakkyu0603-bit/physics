@@ -1,5 +1,7 @@
 # A positive spectral deformation for monotone impedance tapers
 
+[Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-91023.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261229.000008) · [aixiv.261229.000008v1.0](https://aixiv.science/abs/aixiv.261229.000008v1.0)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91023](https://github.com/OpenRSI-Foundation/physics-commons/issues/9058#issuecomment-8106035338)
 
 The monotone infimum satisfies J_up(a) = a + (log a)/2 + (1 + log pi)/2 + o(1). A positive evolution translates the squared frequency in the scattering coefficient. Starting at a small symmetric seed gives an admissible slope of the prescribed mass with a matching cost.

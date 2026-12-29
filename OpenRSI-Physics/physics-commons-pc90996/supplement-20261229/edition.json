@@ -1,0 +1,18 @@
+{
+  "paper": "PC-90996",
+  "title": "Two injection energies identify a reversible three-state cooling environment",
+  "series": "openrsi-physics",
+  "heading": "Details of the identification argument",
+  "date": "2026-12-29",
+  "aiXiv": "aixiv.261227.000006v1.1",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261227.000006v1.1",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261227.000006v1.1.pdf",
+  "aiXiv_sha256": "27e42314636eaaf29a255f5055443183e83d0153a97fc40259c36e227b6f2f17",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261227.000006v1.1.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc90996/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc90996",
+  "pdf": "docs/downloads/editions-20261229/PC-90996.pdf",
+  "sha256": "0b489eaed9128081f1c6f7dcae7de55a259bd2aae05521884ae6abbae8580e0e",
+  "receipt": "timestamps/editions-20261229/PC-90996.pdf.ots",
+  "pages": 7
+}
