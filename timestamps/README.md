@@ -1,6 +1,6 @@
 # aiXiv records and PDF timestamps
 
-[PC-91070 · Corrected certificate, 30 December 2026](editions-20261230/README.md) · [aiXiv source](https://aixiv.science/abs/aixiv.261229.000003v1.0) · [Corrected PDF](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Receipt](editions-20261230/PC-91070.pdf.ots) · SHA-256 `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60`
+[PC-91070 · Corrected certificate, 30 December 2026](editions-20261230/README.md) · [aiXiv v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) · [Original aiXiv submission](https://aixiv.science/abs/aixiv.261229.000003v1.0) · [Corrected PDF](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Receipt](editions-20261230/PC-91070.pdf.ots) · SHA-256 `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60`
 
 [Supplemented editions · 29 December 2026](editions-20261229/README.md) · [OpenRSI-Physics submissions and Bitcoin proofs](openrsi-physics/README.md)
 

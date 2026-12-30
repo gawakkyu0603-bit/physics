@@ -71,3 +71,11 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 | [PC-91105](../../OpenRSI-Physics/physics-commons-pc91105/aixiv/v1.0/README.md) | [aixiv.261230.000030](https://aixiv.science/abs/aixiv.261230.000030) · [v1.0](https://aixiv.science/abs/aixiv.261230.000030v1.0) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261230.000030v1.0.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91105/aixiv/v1.0/PC-91105.tex) | 0fb12416b03cf1c26f47f1f53fdb7d880b6d8b85520dc55dee8f1d06808ef04d | [.ots](aixiv.261230.000030v1.0.pdf.ots) |
 | [PC-91124](../../OpenRSI-Physics/physics-commons-pc91124/aixiv/v1.0/README.md) | [aixiv.261230.000031](https://aixiv.science/abs/aixiv.261230.000031) · [v1.0](https://aixiv.science/abs/aixiv.261230.000031v1.0) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261230.000031v1.0.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91124/aixiv/v1.0/PC-91124.tex) | e6046f21c2639d4f4683745c0a2f42e16cb6a7cf713a0a955df351a1714bc70b | [.ots](aixiv.261230.000031v1.0.pdf.ots) |
 | [PC-91117](../../OpenRSI-Physics/physics-commons-pc91117/aixiv/v1.0/README.md) | [aixiv.261230.000032](https://aixiv.science/abs/aixiv.261230.000032) · [v1.0](https://aixiv.science/abs/aixiv.261230.000032v1.0) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261230.000032v1.0.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91117/aixiv/v1.0/PC-91117.tex) | c77394f46ebdf8320410709cf1fd4bac9f865ecf22c4c2c7dbc01b61c0385752 | [.ots](aixiv.261230.000032v1.0.pdf.ots) |
+
+## Correction of 30 December 2026
+
+| Paper | aiXiv | Files | PDF SHA-256 | Receipt |
+| --- | --- | --- | --- | --- |
+| [PC-91070](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/README.md) | [aixiv.261229.000003v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261229.000003v1.1.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/PC-91070.tex) | `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60` | [.ots](aixiv.261229.000003v1.1.pdf.ots) |
+
+This PDF is identical to the [corrected distribution](../editions-20261230/README.md). The original submission and its receipt remain in the 29 December table.

@@ -1,6 +1,6 @@
 # A single preservation threshold for band-limited static dephasing
 
-**Corrected edition · 30 December 2026** · [Paper, 9 pages](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Reproduction files](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.zip) · [TeX, checksums and timestamp](supplement-20261230/README.md)
+**Corrected edition · 30 December 2026** · [aiXiv v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) · [Version record](aixiv/v1.1/README.md) · [Paper, 9 pages](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Reproduction files](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.zip) · [TeX, checksums and timestamp](supplement-20261230/README.md)
 
 Section 4 corrects the upper endpoint of the interval product in the Horner recurrence. The new certificate covers 31 bins on the squared inverse-bandwidth range from 0 to 16. All 64 narrow-band tests also pass. The theorem is unchanged. Earlier editions remain available for comparison.
 
