@@ -1,6 +1,8 @@
 """Rigorous cell certificate for normalized inverse bandwidth up to four.
 Requires python-flint 0.9.0, no external data."""
 from flint import arb, acb, ctx
+if not __debug__:
+    raise RuntimeError("Run the interval certificate with assertions enabled.")
 ctx.prec=620
 from math import factorial
 P=arb.pi()
@@ -94,6 +96,13 @@ def series(z,j,cell):
         out.append(b)
     return out
 
+def horner_step(U, V, a, b, k):
+    """Enclose k + [U,V] * [a,b] / S, in integer units of 1/S."""
+    assert U <= V and a <= b
+    p, q, r, s = U*a, U*b, V*a, V*b
+    # The ceiling of the largest product uses the smallest negated product.
+    return k + min(p,q,r,s)//S, k - min(-p,-q,-r,-s)//S
+
 def signbounds(z,j,cell,table,l,h):
     M=mass(l);m=mass(h)
     a=(z*S-h)//(z+1);b=-((l-z*S)//(z+1))
@@ -103,9 +112,7 @@ def signbounds(z,j,cell,table,l,h):
     for (x,u,A,f,W,pad),c in zip(cell,table):
         U=V=0
         for k in c[::-1]:
-            p,q,r,s=U*a,U*b,V*a,V*b
-            U=k+min(p,q,r,s)//S
-            V=k-max(-p,-q,-r,-s)//S
+            U,V=horner_step(U,V,a,b,k)
         if not j%2: U,V=-V,-U
         U+=min(m*f,M*f)//S
         V-=min(-m*f,-M*f)//S
@@ -117,7 +124,7 @@ def mass(z):
     x=(arb(z)/S).sqrt()
     return near(C*x.atan()/x)
 
-def verify(z,gs,table,l,h,verbose=False):
+def verify(z,gs,table,l,h,verbose=False,accepted=None):
     # All computations below use exact integers.
     J=N+1
     L=mass(l)+2; H=mass(h)-2
@@ -165,20 +172,24 @@ def verify(z,gs,table,l,h,verbose=False):
          and R>0 and K*K<4*(U+arb(".02")/(1+arb(h)/S)**2)*R and K/J<(d*4/P**2-U/(6*J**2))/2 and
          2*C/norm/(P**2)<U and W/(P*f)+2*U/J**2<d)
     if verbose: print("bounds",l/S,h/S,it,round(float(d),5),surplus/S,lower,round(float(U),4),round(float(K*K/(4*R)),4))
+    if ok and accepted is not None:
+        accepted.append((z,l,h,lo[0],surplus))
     return ok
 
 def cover():
+    accepted=[]
     gs=build()
     for z,start,end in [(0,0,35),(1,35,175),(3,175,440),(7,440,1010),(15,1010,1600)]:
         t=[series(z,j,q) for j,q in enumerate(gs)]
         def visit(l,h):
-            if verify(z,gs,t,l,h):return 1
+            if verify(z,gs,t,l,h,accepted=accepted):return 1
             if h-l<S//1000:
                 verify(z,gs,t,l,h,True)
                 raise AssertionError
             b=(l+h)//2
             return visit(l,b)+visit(b,h)
         print('z centre',z,'certified subintervals',visit(start*S//100,end*S//100))
+    return accepted
 
 def narrow():
     ctx.prec=120
@@ -192,5 +203,13 @@ def narrow():
         assert 0<m<arb('.24') and n*m*(1-arb('.51')*m)/4>C
     print('narrow-band subintervals',64)
 if __name__=='__main__':
-    cover()
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--bins', action='store_true', help='list each accepted box in exact scaled integers')
+    args=parser.parse_args()
+    bins=cover()
     narrow()
+    if args.bins:
+        print('z0 l*S h*S d_minus*S surplus')
+        for row in bins:
+            print(*row)

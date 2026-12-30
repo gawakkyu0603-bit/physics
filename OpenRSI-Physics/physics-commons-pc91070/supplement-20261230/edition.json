@@ -1,0 +1,22 @@
+{
+  "paper": "PC-91070",
+  "title": "A single preservation threshold for band-limited static dephasing",
+  "series": "openrsi-physics",
+  "heading": "Correction to the interval certificate in Section 4",
+  "date": "2026-12-30",
+  "aiXiv": "aixiv.261229.000003v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261229.000003v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261229.000003v1.0.pdf",
+  "aiXiv_sha256": "293a84c7fcee0e73017c7b75d5e1dd7af45773c607b46e02ebdf385d28eb90e7",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261229.000003v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91070/index.html",
+  "folder": "OpenRSI-Physics/physics-commons-pc91070",
+  "pdf": "docs/downloads/editions-20261230/PC-91070.pdf",
+  "sha256": "8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60",
+  "receipt": "timestamps/editions-20261230/PC-91070.pdf.ots",
+  "pages": 9,
+  "previous_pdf": "docs/downloads/editions-20261229/PC-91070.pdf",
+  "previous_sha256": "35e10da2c4f49e32cf30d3aea7ae4337fcecd3a5ebe2dd59eb94c0a47987e72b",
+  "verification_archive": "docs/downloads/editions-20261230/PC-91070.zip",
+  "verification_sha256": "41a45d78d4d414ef512ea85ce14ec0cd0a374ebe67eca398bb1eff1061029c69"
+}

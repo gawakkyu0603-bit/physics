@@ -101,7 +101,29 @@ For $|\delta|\ge1/2$ use $1-\cos\delta\ge4\delta^2/\pi^2$ to get $F_j\le0$. For 
 
 ## 4. Numerical certificate details
 
-Run the supplied check.py with assertions enabled and python-flint 0.9.0. For $z$ in $[0,16]$ the program uses 620-bit Arb balls and integers scaled by $S=10^{11}$. Its five initial intervals with breakpoints $0,0.35,1.75,4.4,10.1,16$ subdivide into $4,5,4,8,8$ certified intervals respectively. The grid in each cell starts at the center, grows out to the endpoints, and uses the actual adjacent lengths in the interpolation test. All tests are inequalities on the entire bins and cells.
+**Correction of 30 December 2026.** The previous implementation formed the upper endpoint of the interval product from the smallest of its four corner products. The result could exclude valid values. The following certificate replaces the earlier 29-bin calculation. The theorem and the analytic bounds on the tails are unchanged.
+
+At a Horner step let $[L,H]$ and $[a,b]$ be integer endpoint pairs for the accumulator and argument in units of $1/S$, with $S=10^{11}$. For the scaled coefficient $k$ and $\mathcal P=\{La,Lb,Ha,Hb\}$ the updated bounds are
+
+$$
+L'=k+\left\lfloor\frac{\min\mathcal P}{S}\right\rfloor,\qquad
+H'=k+\left\lceil\frac{\max\mathcal P}{S}\right\rceil
+   =k-\left\lfloor\frac{\min(-\mathcal P)}{S}\right\rfloor .
+$$
+
+Bilinearity gives the two extrema at corners. For example, in unscaled units the product of $[1,2]$ and $[0,1/4]$ has upper endpoint $1/2$. The previous rule returned zero.
+
+Run `python -B check.py --bins` and `python -B check_intervals.py` with python-flint 0.9.0 and assertions enabled. For $z$ in $[0,16]$ the program uses 620-bit Arb balls and scaled integers. The grid extends from each cell centre to both ends. The interpolation allowance uses the larger adjacent mesh length. Each of the 31 accepted bins passes the box, opposite-peak and tail tests. The last two columns round down the separate minima over each row. The integer `surplus` includes the tail deduction and rounding allowance.
+
+| Range of $z$ | Bins | Lower bound on $d_-$ | Lower bound on surplus divided by $S$ |
+|---|---:|---:|---:|
+| 0 to 0.35 | 5 | 0.40766 | 0.01606 |
+| 0.35 to 1.75 | 6 | 0.33374 | 0.01441 |
+| 1.75 to 4.4 | 4 | 0.27531 | 0.00275 |
+| 4.4 to 10.1 | 8 | 0.21993 | 0.00760 |
+| 10.1 to 16 | 8 | 0.18972 | 0.00464 |
+
+The first row has internal cuts at 0.04375, 0.0875, 0.175 and 0.2625. The second row has cuts at 0.525, 0.7, 0.875, 1.05 and 1.4. The last three rows use equal subdivisions. See [all scaled endpoints and margins](check-bins.txt). The separate endpoint tests compare 2,352 Horner steps with exact rational arithmetic. All 64 narrow-band intervals in Section 5 also pass.
 
 For reproducibility, here is the evaluation of the tail. At a reference $z_0$ in $0,1,3,7,15$ use the right data $H(0)=C\arctan(\sqrt{z_0})/\sqrt{z_0}$ by continuity, $H'(0)=-1$. At a positive center $X=j\pi$ and $z_0=0$ use $H'=C(\operatorname{Si}(X)-\pi/2)$, $H=C\cos X+XH'$. At $z_0>0$, put $a=\sqrt{z_0}$ and
 $$

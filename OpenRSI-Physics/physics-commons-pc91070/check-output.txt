@@ -1,5 +1,5 @@
-z centre 0 certified subintervals 4
-z centre 1 certified subintervals 5
+z centre 0 certified subintervals 5
+z centre 1 certified subintervals 6
 z centre 3 certified subintervals 4
 z centre 7 certified subintervals 8
 z centre 15 certified subintervals 8

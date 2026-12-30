@@ -1,5 +1,7 @@
 # aiXiv records and PDF timestamps
 
+[PC-91070 · Corrected certificate, 30 December 2026](editions-20261230/README.md) · [aiXiv source](https://aixiv.science/abs/aixiv.261229.000003v1.0) · [Corrected PDF](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Receipt](editions-20261230/PC-91070.pdf.ots) · SHA-256 `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60`
+
 [Supplemented editions · 29 December 2026](editions-20261229/README.md) · [OpenRSI-Physics submissions and Bitcoin proofs](openrsi-physics/README.md)
 
 The aiXiv links identify the papers and their public editions. Each [OpenTimestamps](https://opentimestamps.org/) file below covers the exact PDF in the same row. A link to an earlier edition does not extend a timestamp to that edition. Check the SHA-256 digest before using a receipt.

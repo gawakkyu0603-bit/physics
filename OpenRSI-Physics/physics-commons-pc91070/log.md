@@ -1,5 +1,7 @@
 # PC-91070 research and verification record
 
+> **Correction, 30 December 2026.** This historical record predates the correction to the upper endpoint in the Horner computation. Its 29-bin calculation is superseded by the [31-bin certificate](supplement-20261230/README.md). The original record follows.
+
 Yohtaro Soga (Independent researcher), assisted by OpenAI Codex. Times are approximate, UTC, 27 December 2026.
 
 - 02:40–02:41. Read the official statement, [proposal #9474](https://github.com/OpenRSI-Foundation/physics-commons/issues/9474), organizer comments and [assignment](https://github.com/OpenRSI-Foundation/physics-commons/issues/9474#issuecomment-8109330324). Reviewed the [proposers' paper source](https://github.com/DelicateNorman/dephasing-bandwidth-transition/blob/c1338e1836a3a0caade40fca4527b2b38daa29d1/proof.tex) and their development record. Searched the issue index for both identifier formats and dephasing with Cauchy. Searched the literature for bandlimited positive-definite approximation, best uniform approximation by entire functions and the exponential target. No additional result on this threshold was located in those searches. The selection of this question followed an initial assessment of a different pulse problem.

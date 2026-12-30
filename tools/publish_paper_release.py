@@ -76,7 +76,9 @@ def stage(tag):
         record = json.loads(z.read("PUBLICATION.json"))
     links = record["public_pages"]
     title = record["title"]
-    source = (f"Supplemented edition of 29 December 2026 based on {record['aiXiv']}. " if "paper_id" in record else "")
+    source = ""
+    if "paper_id" in record:
+        source = f"{record['heading']} ({record['date']}), based on {record['aiXiv']}. "
     message = (
         f"{title}\n\n"
         f"[Reading guide]({links[0]['url']}) · [aiXiv]({links[1]['url']}) · "

@@ -1,5 +1,25 @@
 """Endpoint and margin checks for check.py. Run with assertions enabled."""
-from check import arb, ctx, P, C, S, build, lower_min, upper_max
+from fractions import Fraction
+from itertools import combinations_with_replacement, product
+from math import ceil, floor
+
+from check import arb, ctx, P, C, S, build, lower_min, upper_max, horner_step
+
+
+def horner_endpoints():
+    # [1,2] times [0,1/4] must retain its upper endpoint 1/2.
+    assert horner_step(S, 2*S, 0, S//4, 0) == (0, S//2)
+    # Include zero, signed nonmultiples of S, point intervals and exact products.
+    data = (-2*S-1, -S, -1, 0, 1, S, 2*S+1)
+    factors = (-S//4, -S//7, -1, 0, 1, S//7, S//4)
+    cases = 0
+    for (lo, hi), (a, b), k in product(combinations_with_replacement(data, 2),
+                                       combinations_with_replacement(factors, 2),
+                                       (-S-1, 0, S+1)):
+        corners = [k + Fraction(x*y, S) for x in (lo, hi) for y in (a, b)]
+        assert horner_step(lo, hi, a, b, k) == (floor(min(corners)), ceil(max(corners)))
+        cases += 1
+    print("Horner endpoint checks against exact fractions", cases)
 
 
 def overlapping_balls():
@@ -50,6 +70,7 @@ def margins():
 
 
 if __name__ == '__main__':
+    horner_endpoints()
     overlapping_balls()
     mesh()
     margins()

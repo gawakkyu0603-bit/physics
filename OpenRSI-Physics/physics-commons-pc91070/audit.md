@@ -1,5 +1,7 @@
 # Independent AI review and response
 
+> **Correction, 30 December 2026.** This historical record predates the correction to the upper endpoint in the Horner computation. Its 29-bin calculation is superseded by the [31-bin certificate](supplement-20261230/README.md). The original record follows.
+
 We clarified the implication of uniqueness for domination of the mandatory measure. The sensitivity argument uses an explicit lower bound on the locations of contacts. The independent report follows.
 
 # Independent technical review of PC-91070

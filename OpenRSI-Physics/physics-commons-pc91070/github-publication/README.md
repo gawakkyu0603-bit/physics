@@ -1,5 +1,7 @@
 # A single preservation threshold for band-limited static dephasing
 
+> **Archived publication.** The [corrected manuscript](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) and [corrected code](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.zip) of 30 December 2026 supersede the interval calculation in this directory. See the [new verification record](../supplement-20261230/README.md).
+
 Yohtaro Soga · Independent researcher · PC-91070
 
 Submitted to OpenRSI-Physics on 27 December 2026 at 03:02:02 UTC as [Physics Commons Issue #10126](https://github.com/OpenRSI-Foundation/physics-commons/issues/10126). See that issue for the review status.
@@ -12,7 +14,7 @@ A qubit with static frequency disorder has a unique best spectrum at every posit
 
 ## Research record
 
-The archive includes the current annotated materials, the [research log](submitted-materials/log.md), [internal AI review](submitted-materials/audit.md), [redacted development trace](submitted-materials/trace/session.jsonl) and [omissions](submitted-materials/trace/manifest.json). The trace contains earlier revisions. Use the released check.py in submitted-materials for reproduction.
+The archive includes the current annotated materials, the [research log](submitted-materials/log.md), [internal AI review](submitted-materials/audit.md), [redacted development trace](submitted-materials/trace/session.jsonl) and [omissions](submitted-materials/trace/manifest.json). The trace contains earlier revisions. The files in submitted-materials reproduce the earlier computation only.
 
 ## Rebuild
 

@@ -60,9 +60,14 @@ def receipt(data, proof):
 
 
 def build(tag):
-    editions = json.loads(read("timestamps/editions-20261229/distributions.json"))
-    if tag in editions:
-        return supplemented(tag, editions[tag])
+    matches = []
+    for date in ("20261229", "20261230"):
+        editions = json.loads(read(f"timestamps/editions-{date}/distributions.json"))
+        if tag in editions:
+            matches.append((editions[tag], date))
+    ensure(len(matches) <= 1, f"Duplicate distribution tag {tag}")
+    if matches:
+        return supplemented(tag, *matches[0])
     match = re.fullmatch(r"(ostqd-(\d{2,})|dctc)-v([1-9]\d*)", tag)
     ensure(match, f"Invalid paper release tag {tag!r}")
     papers = json.loads(read("site-src/catalog.json"))["papers"]
@@ -122,11 +127,12 @@ def build(tag):
     return distribution(tag, files, meta, pdf, proof)
 
 
-def supplemented(tag, folder):
+def supplemented(tag, folder, date):
     """Build one date-specific edition without replacing the canonical source."""
     ensure(re.fullmatch(r"(?:quantum-gravity|independent-letters|OpenRSI-Physics)/[a-z0-9-]+", folder), folder)
-    record = folder + "/supplement-20261229/edition.json"
+    record = f"{folder}/supplement-{date}/edition.json"
     meta = json.loads(read(record))
+    ensure(meta["date"] == f"{date[:4]}-{date[4:6]}-{date[6:]}", "Edition date mismatch")
     name = meta["paper"]
     prefix = "dctc" if name == "D-CTC" else name.lower()
     ensure(tag.rsplit("-v", 1)[0] == prefix and meta["folder"] == folder, tag)
@@ -137,8 +143,8 @@ def supplemented(tag, folder):
         ensure(path.startswith(folder + "/") and not re.search(r"[\r\n\\]", path)
                and ".." not in PurePosixPath(path).parts, path)
         files[path] = read(path)
-    pdfpath = "docs/downloads/editions-20261229/" + name + ".pdf"
-    proofpath = "timestamps/editions-20261229/" + name + ".pdf.ots"
+    pdfpath = f"docs/downloads/editions-{date}/{name}.pdf"
+    proofpath = f"timestamps/editions-{date}/{name}.pdf.ots"
     ensure(meta["pdf"] == pdfpath and meta["receipt"] == proofpath, tag)
     pdf = read(pdfpath)
     proof = read(proofpath)
@@ -146,6 +152,17 @@ def supplemented(tag, folder):
     receipt(pdf, proof)
     files[pdfpath] = pdf
     files[proofpath] = proof
+    if "verification_archive" in meta:
+        archive = pdfpath[:-4] + ".zip"
+        ensure(meta["verification_archive"] == archive, "Unexpected verification archive")
+        files[archive] = read(archive)
+        ensure(sha(files[archive]) == meta["verification_sha256"], "Verification archive mismatch")
+        with zipfile.ZipFile(io.BytesIO(files[archive])) as source:
+            for item in ("check.py", "check_intervals.py", "check-bins.txt",
+                         "check-output.txt", "check-intervals-output.txt", "solution.md"):
+                ensure(source.read(item) == files[folder + "/" + item], f"Stale {item}")
+            tex = name + ".tex"
+            ensure(source.read(tex) == files[f"{folder}/supplement-{date}/{tex}"], "Stale manuscript")
     submitted = meta["aiXiv_receipt"]
     ensure(re.fullmatch(r"timestamps/(?:openrsi-physics/)?[a-z0-9.-]+\.pdf\.ots", submitted), submitted)
     original = read(submitted)
