@@ -1,5 +1,7 @@
 # A weak real magnet with broadband conversion and order 1/L energy excess
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000031) · [aixiv.261230.000031v1.0](https://aixiv.science/abs/aixiv.261230.000031v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91124.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91124](https://github.com/OpenRSI-Foundation/physics-commons/issues/9731#issuecomment-8114463563)
 
 Yes. I construct a smooth real field with Q at least 1/2 throughout the closed band [1,2], sup norm O(L^(-1/2)) and energy (log 2)/pi + O(1/L). Quadratic phases and a spectral margin protect the edges. A change of triangular factors gives a quadratic error bound in the inverse construction.

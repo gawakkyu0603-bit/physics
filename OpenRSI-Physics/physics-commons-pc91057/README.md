@@ -1,5 +1,7 @@
 # Eventual uniqueness of a saturated stellar core at fixed inertia
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000025) · [aixiv.261230.000025v1.0](https://aixiv.science/abs/aixiv.261230.000025v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91057.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91057](https://github.com/OpenRSI-Foundation/physics-commons/issues/9386#issuecomment-8108204472)
 
 Yes. For each fixed 0 < p < 1 and all sufficiently large finite C, the two-layer profile in the question uniquely minimizes the squared radial frequency up to null sets. A median flux estimate determines the cap multiplier, and strict local increase of the reduced contact function rules out even arbitrarily close splitting.

@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91050",
+  "title": "The logarithmic correction to the maximum number of four-particle impacts",
+  "folder": "OpenRSI-Physics/physics-commons-pc91050",
+  "aiXiv": "aixiv.261230.000028v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000028v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000028v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000028v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91050/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91050.pdf",
+  "sha256": "cbfabc05f63a6fc4e0f3c5749ddfec0b8070fba2831b78e80748de0329cac63f",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000028v1.0.pdf.ots",
+  "pages": 7,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/2fda85f1dd5e36ad02588d9d503d794c49471588/OpenRSI-Physics/physics-commons-pc91050",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10134"
+}

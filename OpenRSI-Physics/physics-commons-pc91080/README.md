@@ -1,5 +1,7 @@
 # A sharp asymptotic constant for inclination from one broadened line
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000029) · [aixiv.261230.000029v1.0](https://aixiv.science/abs/aixiv.261230.000029v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91080.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91080](https://github.com/OpenRSI-Foundation/physics-commons/issues/9574#issuecomment-8110401040)
 
 For L = log(1/delta), (L/log L) omega(delta) converges to a finite strictly positive K. Formula (6) characterizes K by a variational problem with a Fourier gap. Rescaling near the line edge preserves the operator on the curvature. A localization and moment correction allow the converse construction by two admissible stars.

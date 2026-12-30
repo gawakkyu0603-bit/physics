@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91088",
+  "title": "Failure of finite-period attainment near the two-colour reflection transition",
+  "folder": "OpenRSI-Physics/physics-commons-pc91088",
+  "aiXiv": "aixiv.261230.000026v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000026v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000026v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000026v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91088/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91088.pdf",
+  "sha256": "e3cf17a3db588886cff911d85d64ed7279a1937547d44bfa4c180dbae5a399db",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000026v1.0.pdf.ots",
+  "pages": 7,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/8d15def031b5880836331204e36b942b6fb8c45c/OpenRSI-Physics/physics-commons-pc91088",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10253"
+}

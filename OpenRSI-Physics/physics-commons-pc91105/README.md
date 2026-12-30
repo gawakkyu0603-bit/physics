@@ -1,5 +1,7 @@
 # Alternating or paired baths maximize heat input on the harmonic ring
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000030) · [aixiv.261230.000030v1.0](https://aixiv.science/abs/aixiv.261230.000030v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91105.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91105](https://github.com/OpenRSI-Foundation/physics-commons/issues/9729#issuecomment-8112293323)
 
 For all allowed parameters the steady hot input is bounded by the better of the alternating and paired words. Only a maximizing candidate, up to translation and repetition, gives equality. I use a binary cubic spectral comparison, scalar factorization, interval enclosures and a separate rational weak-coupling bound.

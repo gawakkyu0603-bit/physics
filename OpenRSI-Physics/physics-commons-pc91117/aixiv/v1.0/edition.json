@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91117",
+  "title": "A freely bending neck has a single onset of a cylindrical sleeve",
+  "folder": "OpenRSI-Physics/physics-commons-pc91117",
+  "aiXiv": "aixiv.261230.000032v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000032v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000032v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000032v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91117/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91117.pdf",
+  "sha256": "c77394f46ebdf8320410709cf1fd4bac9f865ecf22c4c2c7dbc01b61c0385752",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000032v1.0.pdf.ots",
+  "pages": 11,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/c2c42c66216dde833b7d6fc361658473367eab03/OpenRSI-Physics/physics-commons-pc91117",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10515"
+}

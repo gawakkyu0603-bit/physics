@@ -1,5 +1,7 @@
 # Geometric accumulation with a fixed amplitude at the cosmological growth bound
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000027) · [aixiv.261230.000027v1.0](https://aixiv.science/abs/aixiv.261230.000027v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91085.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91085](https://github.com/OpenRSI-Foundation/physics-commons/issues/9503#issuecomment-8110587110)
 
 Yes. With the actual bias of the minimizer, rho = r s and some finite A > 0, the even distances equal A rho^n and the odd ones A r rho^n, each with relative error O(rho^n). A contact comparison fixes every rescaled oscillatory limit up to scale. A rational inverse estimate for the logarithmic errors rules out cumulative drift.

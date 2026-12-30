@@ -1,5 +1,7 @@
 # No bounded ambiguity near maximal mixing in mass-to-flavor tomography
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000023) · [aixiv.261230.000023v1.0](https://aixiv.science/abs/aixiv.261230.000023v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91110.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91110](https://github.com/OpenRSI-Foundation/physics-commons/issues/9750#issuecomment-8112460231)
 
 I obtain liminf D(c)/log^2(1/c) >= 1/36 as c decreases to zero. A scalar integral identity confines a reflected pair of zeros. Comparison with a constant column gives only one frequency window, and the common divisor there has at most one zero counted with multiplicity.

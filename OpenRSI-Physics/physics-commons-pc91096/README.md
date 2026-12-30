@@ -1,5 +1,7 @@
 # The Kerr photon rocket has the circular-orbit infimum
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000024) · [aixiv.261230.000024v1.0](https://aixiv.science/abs/aixiv.261230.000024v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91096.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91096](https://github.com/OpenRSI-Foundation/physics-commons/issues/9635#issuecomment-8111383973)
 
 The infimum equals the proposed circular-orbit integral C, with 0 <= C_n - C = O(n^(-2)). A potential depending on radius and radial direction is nonincreasing on coasts and increases by at most the rapidity cost across each permitted impulse.

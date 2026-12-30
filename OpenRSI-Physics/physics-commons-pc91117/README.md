@@ -1,5 +1,7 @@
 # A freely bending neck has a single onset of a cylindrical sleeve
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000032) · [aixiv.261230.000032v1.0](https://aixiv.science/abs/aixiv.261230.000032v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91117.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91117](https://github.com/OpenRSI-Foundation/physics-commons/issues/9834#issuecomment-8113633212)
 
 The minimizer is unique up to height translation. For kappa >= K there is no sleeve. For 0 < kappa < K there is exactly one critical radius, with no sleeve below it and positive sleeve length above it. At the critical radius both the sleeve length and initial angle derivative vanish. The proof uses inverse variables for uniqueness and a matrix comparison for the change of sign at every candidate transition.

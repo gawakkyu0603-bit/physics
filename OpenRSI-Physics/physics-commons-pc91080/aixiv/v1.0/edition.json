@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91080",
+  "title": "A sharp asymptotic constant for inclination from one broadened line",
+  "folder": "OpenRSI-Physics/physics-commons-pc91080",
+  "aiXiv": "aixiv.261230.000029v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000029v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000029v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000029v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91080/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91080.pdf",
+  "sha256": "6b43844606c985adf4eafde1c1bc6ae2d5c06a77c8fe7af7646c326b0273d1c7",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000029v1.0.pdf.ots",
+  "pages": 9,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/7ad10fed7affa097d3a5524004244e166b072008/OpenRSI-Physics/physics-commons-pc91080",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10228"
+}

@@ -1,5 +1,7 @@
 # The logarithmic correction to the maximum number of four-particle impacts
 
+[aiXiv](https://aixiv.science/abs/aixiv.261230.000028) · [aixiv.261230.000028v1.0](https://aixiv.science/abs/aixiv.261230.000028v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261230/PC-91050.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91050](https://github.com/OpenRSI-Foundation/physics-commons/issues/9203#issuecomment-8108175213)
 
 Yes. For L = log(1/delta) the maximum is (2/beta)(1-exp(-pi/nu))(L-log L)+O(1), with the constants of the question. The terminal amplitude cost gives the logarithmic subtraction. A clipped fixed point and backward flight construction give the matching bound.

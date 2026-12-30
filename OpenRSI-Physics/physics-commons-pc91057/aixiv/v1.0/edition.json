@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91057",
+  "title": "Eventual uniqueness of a saturated stellar core at fixed inertia",
+  "folder": "OpenRSI-Physics/physics-commons-pc91057",
+  "aiXiv": "aixiv.261230.000025v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000025v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000025v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000025v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91057/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91057.pdf",
+  "sha256": "b5243af00b0ff301f38cbbc0f295a234064975f61b720f5b52c4c41cf1c806c2",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000025v1.0.pdf.ots",
+  "pages": 6,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/2fda85f1dd5e36ad02588d9d503d794c49471588/OpenRSI-Physics/physics-commons-pc91057",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10135"
+}

@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91085",
+  "title": "Geometric accumulation with a fixed amplitude at the cosmological growth bound",
+  "folder": "OpenRSI-Physics/physics-commons-pc91085",
+  "aiXiv": "aixiv.261230.000027v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261230.000027v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261230.000027v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261230.000027v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91085/index.html",
+  "pdf": "docs/downloads/aixiv-20261230/PC-91085.pdf",
+  "sha256": "43e3e7ce5819a6167d8e235b7fc5303f523379ddedc02a77435f7415ce1bd509",
+  "receipt": "timestamps/openrsi-physics/aixiv.261230.000027v1.0.pdf.ots",
+  "pages": 12,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/b77aba77ce8dc2f5b4220905b861c690a723a9d5/OpenRSI-Physics/physics-commons-pc91085",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10239"
+}
