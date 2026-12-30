@@ -1,0 +1,21 @@
+{
+  "tips": {
+    "https://mempool.space/api/": 982293,
+    "https://blockstream.info/api/": 982293
+  },
+  "height": 982282,
+  "hash": "000000000000000000017205b9f156c734024e72183b50bc73641e4d036cd579",
+  "header": "00000020f4327f24e2ee3bb907d808f96f7b5109cc4ef97e197f00000000000000000000167286c947b0a1f3daf70d98edaf9bf4f75d807bf68fb8c01394747bf3d71eb3b6be346bda3802178e4f9005",
+  "block_time_utc": "2026-12-30T08:20:06+00:00",
+  "checked_utc": "2026-12-30T10:55:35.911388+00:00",
+  "receipts": {
+    "pc-91070-v2-assets.sha256.ots": {
+      "file_sha256": "5d08d36391a9b43d8878b0fae1b12ffd254258dd9004ba98efb1abc76ff30ad8",
+      "ots_sha256": "3f1e01b90e3c902b5c2aaac33bc7d8d265a4f5dbe597d8b59bcaa8c1db255147"
+    },
+    "pc-91070-v2.pdf.ots": {
+      "file_sha256": "8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60",
+      "ots_sha256": "717356de68f0c54420e1e8d1d631a299a09fac63c6fe878207eb2df829582528"
+    }
+  }
+}

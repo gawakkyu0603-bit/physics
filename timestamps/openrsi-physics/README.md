@@ -57,7 +57,7 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 
 ## Submissions of 30 December 2026
 
-[SHA-256 list](20261230/SHA256SUMS) · [List receipt](20261230/SHA256SUMS.ots)
+[SHA-256 list](20261230/SHA256SUMS) · [List receipt](20261230/SHA256SUMS.ots) · [Verified Bitcoin proofs](20261230/bitcoin/README.md)
 
 | Paper | aiXiv | PDF and source | SHA-256 | Receipt |
 |---|---|---|---|---|
@@ -78,4 +78,4 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 | --- | --- | --- | --- | --- |
 | [PC-91070](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/README.md) | [aixiv.261229.000003v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261229.000003v1.1.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/PC-91070.tex) | `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60` | [.ots](aixiv.261229.000003v1.1.pdf.ots) |
 
-This PDF is identical to the [corrected distribution](../editions-20261230/README.md). The original submission and its receipt remain in the 29 December table.
+This PDF is identical to the [corrected distribution](../editions-20261230/README.md). [Verified Bitcoin proofs](../editions-20261230/bitcoin/README.md) cover the same PDF and the release manifest. The original submission and its receipt remain in the 29 December table.
