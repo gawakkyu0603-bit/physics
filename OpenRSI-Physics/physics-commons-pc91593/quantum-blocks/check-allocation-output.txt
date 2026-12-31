@@ -1,0 +1,2 @@
+Weighted diagonal product tests: 2808
+Mixed example: rank 8, two entangled conditionals, noncommuting Bob inputs confirmed

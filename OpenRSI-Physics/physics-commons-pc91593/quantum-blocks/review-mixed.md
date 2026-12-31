@@ -1,0 +1,39 @@
+# Independent review of the allocation, lifting and mixed-block results
+
+**Conclusion.** I find the finite comparisons and exponent conclusions valid under the stated factorizations of the marginals. In particular there is no exponential overhead for strings containing different types of blocks. These are sufficient conditions for [PC-91593](https://github.com/OpenRSI-Foundation/physics-commons/issues/15778). The unrestricted problem remains open by this method.
+
+| Manuscript | SHA-256 |
+|---|---|
+| allocation.md | 8F35CBA63E3938C12BE0F7406BC6CFE70ED6D11B0CFDA5DC062DDF40FD9A1458 |
+| lifting.md | 50ECC8F7D9E1B002EE4ED50D847F9C4784FC01243ABC2099B08827396EA85ED4 |
+| mixed.md | DEA02E79CCB0D50F38925CC7FD34818EC07847A08649864A78CA3917EFE66E73 |
+
+## Allocation
+
+I checked the two endpoint tensor identities against [George, Berta and Tomamichel (GBT)](https://arxiv.org/abs/2612.34883v1), Proposition 3.8, (107)–(108), and the finite-parameter duality against (271)–(274). The separation of the dual minimizers at adjacent scales gives a trace norm bound $H_i+H_{i-1}\le2H_i$ and dual causal bound $H_i/t_i+H_{i-1}/t_{i-1}\le(1+\sqrt2)H_i/t_i$. In the second term the precise identity $t_m/t_i=t_{m-i}$ is needed. Taking the larger of $2$ and $1+\sqrt2$ is valid since the two terms use complementary parts of the same minimizing decomposition of the second functional. At zero budget $a\le b$ makes the ordinary norm constraint redundant. This gives the endpoint $H_0=b^*$ and accounts for the extra summand of coefficient one.
+
+The upper bound applies to a joint map without assuming it factors. Only the maximizing lower construction uses a product of maps. GBT Propositions A.2–A.3 give complete-positive domination for these maps, which can be tensored and then tested against arbitrary purifications, even if the filtered input is subnormalized and its reference marginal has changed. The cost is $27^2$ on squared overlaps. Remark 7.4 of GBT concerns failure of exact multiplicativity of a different, optimized interpolation quantity. I found no assertion in GBT of the finite budget allocation inequality (A) or the resulting conditional block theorem. This is a comparison with that paper, not a priority survey.
+
+## Lifting
+
+Projecting the original Alice output to its target support before changing coordinates preserves the original squared overlap exactly. The projection is a contraction, so its traced output removes a positive CP term. This resolves a possible pitfall with freely completing the output map on an unused space. The unit combination of Kraus operators then preserves the overlap and has both domination properties of (3), in agreement with GBT Lemma 6.2 and Theorem 6.4.
+
+On a main spectral band $S^+=P$. On the last positive band $S^+T_gS^+=P/M$ and the last bound of (4) gives the ordinary contraction bound. The inverse filter costs no additional factor in the squared causal norm beyond $J=M/K$ by the Choi formula (88). The zero eigenspace has zero amplitude by (4). Endpoints belong to exactly one positive band. Summing their amplitudes therefore recovers the original overlap, including $M=1$.
+
+For the corrected decoder $I-F_i^2=S_i^2-S_i^4/4\ge3S_i^2/4$ on real labels. The condition $N\ge2K+1$ guarantees $r\ge1/2$, so the inverse power of $A_i$ is legal. Earlier entries remain independent uniform draws excluding the designated label when conditioning on its position in the array. Conditioning on actual quantum failures would be inappropriate. The proof instead averages the joint branch CP map. Its Choi matrix dominates the outer product of the mean vectorized Kraus operator by positivity of covariance. The inverse power cancels the ordered mean product exactly. The geometric coefficient exceeds $1/3$ at finite height since $1-r^2<2K/(N-1)$. This yields $1/4$ in CP order and preserves entanglement with an arbitrary reference.
+
+The correct branch can be isolated in the reduced state because the random seeds, flags, and histories are kept in orthogonal registers. Fresh resources for every possible guess and equal message lengths make mismatched controls legal. Returning Bob's full environment and retaining Alice's true label are essential for the final purification argument. The forward copies have input-independent corrected transcripts. The factors are $1/[4(m+1)^2]$ before local rounding and $1/27$ for pure-block rounding. At $m=0$ the no-signalling comparator is equal to the protocol channel by trace preservation and CP domination. Its Bob marginal and backward return of its environment attain the converse by Uhlmann's theorem.
+
+## Mixed and heterogeneous products
+
+The trace over $C$ in (1) is taken in physical coordinates. In the input purification, the entire Bob system and all its purifying degrees of freedom outside $R_{gS}$ can be placed in the merging test. The splitting test has trivial Bob input. The filter on all of Bob's inputs can couple arbitrary copies and still leaves the splitting purification untouched. For a word of flags, group the merging factors into one test and the splitting factors into another. Equation (A) is used once on those two tests. Each block may have its own optimal split since the two forward-only strings concatenate into a common register of $\log_2 J$ bits. No communication identifying the split is needed on a correctly decoded word. One common band across all words costs $m+1$ in amplitude. No factor counting flags occurs. This gives precisely $4\cdot27^2(m+1)^2[1+(1+\sqrt2)m]^2$ in the denominator for squared fidelity.
+
+The example has negative partial-transpose eigenvalue $1/16-\sqrt2/4$ and a nonzero commutator of the two Bob marginals. Local flag projection certifies entanglement already on $R:B$. A product-input partition would imply separability. A pure-target partition would have eight blocks in an eight-dimensional reference, implying one-dimensional reference supports and again separability. Both obstructions persist in tensor powers.
+
+There is a stronger way to see the scope. On each original flag, the linear slices of the target by output operators span the full reference matrix space. The pure factor has Schmidt rank two, and the mixed factor has two independent off-diagonal slices and diagonal coefficient matrix $\frac1{16}\left(\begin{smallmatrix}9&1\\1&5\end{smallmatrix}\right)$ of determinant $11/64$. The output flag isolates each such full matrix space. Every alternative orthogonal reference partition must commute with all slices and therefore can only merge original flags. Every nonempty merger remains mixed with entangled input. Thus allowing the two simpler hypotheses to vary across alternative flags cannot account for this example either. Tensor products preserve this slice argument.
+
+## Finite checks
+
+I reran the exact lifting tests for $(M,K)=(1,1),(4,1),(4,2),(4,4)$, with 625, 625, 1,296 and 6,561 arrays per real label respectively. The allocation script passed 2,808 weighted diagonal cases and the stated quantum example. These scripts check finite instances.
+
+Separately, for transmission with trivial Bob input and Alice output, the causal norm is the trace norm. With nonnegative diagonal test entries $f_j$ in descending order the support function is $\sum_{j=0}^{d-1} f_j\min(1,\max(0,2^{i/2}-j))$. I tested (A) on all pairs of length-three vectors over $\{0,1,2\}$ at $m=0,\ldots,8$, for 6,561 comparisons. I also enumerated four rows of ordered preceding failure paths with filters $\operatorname{diag}(0.9,0.4)$ and $\left(\begin{smallmatrix}0.6&0.25i\\-0.25i&0.65\end{smallmatrix}\right)$. For $(K,N)=(1,5),(2,7),(3,8),(4,9)$ the geometric CP coefficients were approximately $0.26154,0.29210,0.31615,0.33369$. The Choi residuals were positive semidefinite to $10^{-11}$. This numerical check supplements the exact covariance argument.

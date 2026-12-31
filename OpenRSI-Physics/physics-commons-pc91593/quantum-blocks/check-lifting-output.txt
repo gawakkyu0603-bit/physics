@@ -1,0 +1,4 @@
+M 1 K 1 rows 4 arrays per label 625 test paths 340
+M 4 K 1 rows 4 arrays per label 625 test paths 340
+M 4 K 2 rows 2 arrays per label 1296 test paths 624
+M 4 K 4 rows 1 arrays per label 6561 test paths 2340
