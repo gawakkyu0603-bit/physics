@@ -1,0 +1,6 @@
+even forms with distinct nonisotropic roots 16
+singular octic: maximum branch intersection 4, minimum Bezout product 7
+smooth numerical profiles (absent, transverse, tangent) 11322 11026 267473
+local order checks including fractional bounds 54756
+shear derivative gcd checks 20 parameter checks 400
+imprimitive derivative and inversion checks 196

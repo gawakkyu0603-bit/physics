@@ -1,0 +1,2 @@
+unit-circle comparisons 3510 residue checks 405
+local degree pairs 4096
