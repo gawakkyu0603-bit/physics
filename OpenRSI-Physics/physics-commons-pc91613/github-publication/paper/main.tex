@@ -1,0 +1,227 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Sharp bounds for filtered Werner resources near the separable boundary},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries QUANTUM INFORMATION / DISTILLATION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Sharp bounds for filtered Werner resources\\near the separable boundary\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 14:22:50 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091613/}{PC-91613}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16151}{Issue \#16151}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/9a7e4a3b5bff226eb771dc967901775eeb744213/OpenRSI-Physics/physics-commons-pc91613}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\section{Scope and notation}\label{scope-and-notation}
+
+This is a partial result for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15866}{PC-91613, proposal \#15866}. It answers the first auxiliary question in \href{https://zenodo.org/records/25730577/files/Jung_2026_johnston-lovitz-abs-undistill.pdf}{Jung, Open Questions (1)} about \href{https://arxiv.org/pdf/2612.34897}{Johnston and Lovitz (JL), Appendix A}. It limits a sufficient method for absolute undistillability. A state outside a preparation cone need not be distillable. No assumption on undistillability of any Werner state is needed for the cone estimates.
+
+Let the output be \(\mathbb C^d\otimes\mathbb C^n\) with \(3\le d\le n\). Write \(\Gamma\) for transposition on the second factor. Interchanging the convention for \(\Gamma\) in JL amounts to a full transpose. Denote the flip on two copies of \(\mathbb C^D\) by \(F_D\) and suppress the positive normalizing scalar on \(I-tF_D\). For a positive input \(Z\) take all local filters \[
+            (A\otimes B)Z(A\otimes B)^* .
+\] Let \(K_{d,t}\) be their closed convex cone for \(Z=I-tF_d\). This is the cone used in JL's Lemma 10. For general resource dimensions and collections see the second part of this paper. For a cone \(K\) define \[
+ h(K)=\sup\{\|W\|_1:W=W^*,\quad {\rm Tr}\,W=1,\quad
+                   {\rm Tr}(WX)\ge0\text{ for all } X\in K\}.
+\] Here \(\|\cdot\|_1\) is the trace norm. Write \(K_{k,t}^{+}\) for the larger closed convex cone allowing all of the following generators.
+
+\begin{itemize}
+\tightlist
+\item
+  Arbitrary positive operators with positive partial transpose (PPT).
+\item
+  Filtered products of at most \(k\) inputs \(I-t_i F_{D_i}\) with arbitrary local dimensions and \(0\le t_i\le t\). The two filters may act jointly on all the respective local inputs.
+\end{itemize}
+
+This enlargement is used solely to strengthen the obstruction. No assertion of undistillability of arbitrary mixtures in the enlargement is made.
+
+\section{Result}\label{result}
+
+For \(0\le t\le 1/2\), put \(L(d,t)=d/\sqrt{\max(1,dt)}\). Then \[
+     c L(d,t)\le h(K_{1,t}^{+})\le h(K_{d,t})\le 2 L(d,t) .       \tag{1}
+\] Here and below the constants are independent of \(n\). The same orders hold with \(K_{k,t}^{+}\) for any fixed \(k\ge1\), with a lower constant depending only on \(k\). More precisely set \[
+ \tau=\frac12\left[\left(\frac{1+t}{1-t}\right)^k-1\right],
+ \qquad r=\min(d,\max(1,\lceil d\tau\rceil)).
+\] Then \[
+ h(K_{k,t}^{+})\ \ge\ \frac{d\sqrt r}{160(2r+128d\tau)}.           \tag{2}
+\] In particular for a single Werner input even the conjectural choice \(t=1/2\) cannot yield a dimension-independent neighborhood via this method. In Jung's parametrization \(t=(dp+1)/(d+p)\) the order for \(1/d\ll p\le (d-2)/(2d-1)\) is \(\sqrt{d/p}\), larger than the order \(1/p\) of the invariant witness. For fixed positive \(p\) in this range the witnesses below necessarily break the symmetry in large dimension.
+
+For orientation, a fixed-parameter obstruction for single inputs can also be approached through Schmidt number. Each Werner input above has Schmidt number at most two, since it is a positive combination of the identity and the antisymmetric projector, which is a sum of projectors on vectors of Schmidt rank two. In particular the Gaussian mean-width estimates in \href{https://arxiv.org/abs/1010.1485}{Szarek, Werner and \.{Z}yczkowski, \S{}4} and the argument in \href{https://arxiv.org/abs/1802.04975}{Huber, Lami, Lancien and Müller-Hermes, \S{}IV} already imply a lower order of at least \(\sqrt d\) for this restricted cone without the PPT summands. Indeed, on square outputs a traceless Gaussian Hermitian matrix \(G\) can simultaneously have Hilbert-Schmidt norm at least a constant times \(d^2\), operator norm at most a constant times \(d\), and maximum \(M\) on normalized vectors of Schmidt rank at most two of order at most \(\sqrt d\). The witness \((MI-G)/(d^2 M)\) then has trace norm at least a constant times \(\sqrt d\) minus one by the Hilbert-Schmidt and operator bounds. We do not claim this fixed-parameter consequence as new. This observation loses the dependence on \(t\). The construction here controls that dependence and survives addition of the full PPT cone.
+
+\section{1. The upper bound and the exact meaning of the ceiling}\label{the-upper-bound-and-the-exact-meaning-of-the-ceiling}
+
+Every cone considered contains all product projectors. A nonzero dual element therefore has positive trace, by averaging on product vectors and using that their projectors span. For \(W\) in the defining supremum of \(h(K_{d,t})\), JL's Lemma 11 and the filter calculation in their Appendix A, (A5), give \[
+ h^2+(d+1)((h-d+1)_+^2-1)\le d/t,\qquad h=\|W\|_1
+\] when \(t>0\). That calculation uses only cone membership. Hence \(h\le\sqrt{d/t+d+1}\). Also \(h\le d\) for every block positive trace-one matrix, by the block estimate in JL's proof of Lemma 11 (diagonal blocks contribute one, off-diagonal blocks at most \(d-1\)). This proves the upper bound including \(t=0\).
+
+For each of these cones the largest \(\varepsilon\) for which all positive definite matrices with eigenvalue ratio at most \(1+\varepsilon\) belong to the cone is exactly \[
+                    2/(h(K)-1),
+\] with value infinity at \(h(K)=1\). Indeed a matrix with smallest eigenvalue one is \(I+\varepsilon E\) with \(0\le E\le I\) under this bound. For fixed \(W\) the smallest pairing is \(1-\varepsilon(\|W\|_1-1)/2\), attained on choosing \(E\) the negative spectral projection of \(W\). Apply closed cone duality. The sufficient direction is precisely JL Lemma 10's separation calculation. Thus the order of the radius for (1) in large dimension is \(\sqrt{\max(1,dt)}/d\). Normalizing a separating matrix to trace one does not change the ratio.
+
+\section{2. A low-rank positive matrix with large transposed trace norm}\label{a-low-rank-positive-matrix-with-large-transposed-trace-norm}
+
+For \(1\le r\le d\) there is a matrix \(P\ge0\) on the square \(d\) by \(d\) system of rank at most \(r\) such that, writing \(R=P^\Gamma\), \[
+ \tfrac12 rd^2\le {\rm Tr}\,P\le 2rd^2,\qquad
+ \sup_{\|a\|=\|b\|=1}\langle a\otimes b,P(a\otimes b)\rangle\le128d,
+\] \[
+                         \|R\|_1\ge d^3\sqrt r/80 .                \tag{3}
+\]
+
+Take \(P=GG^*\) for a \(d^2\) by \(r\) matrix of independent standard circular complex Gaussian entries with mean square one. Its trace is the sum of \(N=rd^2\) independent mean-one exponentials. The probabilities of failure at the two ends are at most \((\sqrt{\mathrm e}/2)^N\) and \((2/\mathrm e)^N\) by the exponential moment bound at parameters \(-1\) and \(1/2\).
+
+The square root of the product supremum is the supremum of \(| \langle a\otimes b,Gz\rangle |\) over three complex unit spheres. Take \(1/8\)-nets of respective sizes at most \(17^{2d},17^{2d},17^{2r}\) by disjoint ball packing. Replacing each argument in turn costs at most \(3/8\) of the supremum in all. A fixed triple has squared modulus distributed as a mean-one exponential. Hence exceeding \(128d\) has probability at most \(17^{6d}\exp(-50d)\).
+
+For clarity we derive the needed Gaussian moment. For \(\gamma=(1234)\) and \(c(\pi)\) the cycle count, \[
+ {\mathbb E}\,{\rm Tr}\,R^4
+    =\sum_{\pi\in S_4} r^{c(\pi)}
+      d^{c(\gamma\pi)+c(\gamma^{-1}\pi)}
+    \le 24 r^2 d^6.                                             \tag{4}
+\] In the cyclic product, factor \(j\) contributes \(G_{a_j b_{\gamma(j)},s_j}\overline{G_{a_{\gamma(j)} b_j,s_j}}\). Pairing each unbarred variable with barred factor \(\pi(j)\) produces the three free index counts in (4), by the complex Gaussian moment formula. For the identity permutation the two exponents of \(d\) sum to two, for a transposition to four. Otherwise the sum is at most six by the triangle inequality in transposition length, since \(\gamma^2\) has length two. This gives (4). The moment method is classical, see \href{https://arxiv.org/abs/1011.0275}{Aubrun} and \href{https://arxiv.org/abs/1211.1525}{Fukuda and \'{S}niady, Lemma 2.2 and its proof}.
+
+By Markov's inequality we can require \({\rm Tr}\,R^4\le96r^2d^6\) with failure probability at most \(1/4\). The four failure bounds sum to less than one for \(N\ge9,d\ge3\). The same realization therefore meets all requirements. Partial transposition preserves the Hilbert-Schmidt norm. Thus \({\rm Tr}\,R^2={\rm Tr}\,P^2\ge({\rm Tr}\,P)^2/r\ge rd^4/4\). Hölder gives \[
+       \|R\|_1\ge ({\rm Tr}\,R^2)^{3/2}/({\rm Tr}\,R^4)^{1/2}
+               \ge d^3\sqrt r/80 .
+\]
+
+\section{3. Simultaneous filters and products}\label{simultaneous-filters-and-products}
+
+Work first on square outputs. We claim \[
+                       W=R+128d\tau I
+\] is in the dual of the enlarged cone. Its partial transpose is positive, so the PPT generators pose no restriction.
+
+Fix local filters \(A,B\) and write \(D_0={\rm Tr}(A^*A){\rm Tr}(B^*B)\). For a subset \(S\) of the input positions, let \(X_S\) be the filtered output with flips on \(S\) and identities elsewhere. After partial transpose each flip becomes an unnormalized maximally entangled projector. Writing the columns of the filters using index \(j\) on \(S\) and residual indices \(a,b\) on its complement, we have \[
+ X_S^\Gamma=\sum_{a,b}|\psi_{ab}\rangle\langle\psi_{ab}|,
+ \qquad \psi_{ab}=\sum_j A_{j,a}\otimes\overline{B_{j,b}} .
+\] For any such vector the triangle inequality after applying \(P^{1/2}\) and (3) show that its squared image norm is bounded by \(128d(\sum_j\|A_{j,a}\|\|B_{j,b}\|)^2\). Cauchy-Schwarz and summation give \[
+            0\le {\rm Tr}(RX_S)={\rm Tr}(PX_S^\Gamma)\le128dD_0.
+\] This uses the product bound even when the filters entangle the different local inputs.
+
+Expand the filtered Werner product \(X\) in these terms. Only odd subsets can hurt. Their unsigned coefficient sum is \((\prod_i(1+t_i)-\prod_i(1-t_i))/2\), at most \(\tau\prod_i(1-t_i)\). On the other hand \({\rm Tr}\,X\ge D_0\prod_i(1-t_i)\) by the least eigenvalues. Hence \({\rm Tr}(WX)\ge0\). The conclusion passes to closed conic combinations. For \(n>d\) extend \(W\) by zero outside a fixed \(d\) by \(d\) output subspace. Compression on the second side preserves PPT and is absorbed into the filters.
+
+Finally, put \(b=128d\tau\). The trace norm of \(W\) is at least both \({\rm Tr}\,W\) and \(\|R\|_1-bd^2\). Since \({\rm Tr}\,W\ge bd^2\), it is at least \(\|R\|_1/2\). Dividing by \({\rm Tr}\,W\le(2r+b)d^2\) proves (2). For \(k=1\), \(t\le\tau\le2t\le1\), so \(r\ge\max(1,dt)\) and \(r\le3\max(1,dt)\). In particular \(c=1/42000\) works in (1). For fixed \(k\), \(t\le\tau\le(3^k-1)t\) by convexity and the chord from zero to \(1/2\), giving the same order. Even for growing \(k\) at \(t=1/2\), (2) forces divergence if \(3^k=o(\sqrt d)\).
+
+On the square, a flip-invariant family in the sense of invariance under all \(U\otimes U\) consists of combinations of \(I\) and \(F_d\). For a trace-one dual member the flip expectation is at most \(1/t\) by testing the unfiltered resource and at least \(-1\) by testing \(I+F_d\) (a positive multiple of the average projector onto \(a\otimes a\)). The two eigenspaces give trace norm equal to the maximum of one and the absolute flip expectation. Hence the divergent order for fixed \(t>0\) cannot be attained by that invariant family. This explains the role of non-covariant witnesses in Jung's question.
+
+\par\bigskip
+\section{The input dimension and distance from the separable boundary}\label{the-input-dimension-and-distance-from-the-separable-boundary}
+
+We sharpen the estimate to allow arbitrary resource sizes, even when the size times the Werner parameter barely exceeds one. Use the notation and estimates of the main proof.
+
+For a \textbf{nonempty} collection of allowed inputs \(I-tF_s\), \(s\ge2\), \(0\le t\le1/2\), define \[
+ p(s,t)=\max(0,(st-1)/(s-t)),\qquad p_*=\sup p(s,t).
+\] This is the negative part of the normalized flip expectation. Let \(K\) be the closed convex cone generated by all individual locally filtered inputs from this collection on the \(d\) by \(n\) output. One can also allow arbitrary PPT summands. For either choice \[
+ \frac{1}{42000}\frac{d}{\sqrt{\max(1,dp_*)}}
+ \le h(K) \le 2\frac{d}{\sqrt{\max(1,dp_*)}}.                \tag{5}
+\] In particular, a single input in dimension \(s\) gives the same order with \(p_*\) replaced by \((t-1/s)_+\), since their ratio when positive is \(1/(1-t/s)\in[1,4/3]\). If \(p_*=0\) the value is exactly \(d\).
+
+For the upper bound, take one allowed pair with \(p=p(s,t)>0\). For \(s\ge d\), restriction to the first \(d\) coordinates gives \(I-tF_d\) with \(t\ge p\). For \(s<d\) embed isometrically on both sides into dimension \(d\) and average over \(U\otimes U\), as in \href{https://arxiv.org/pdf/2611.34921\#page=5}{Faisal, Lemma 1}. The result is in the span of the identity and flip, with the same normalized flip expectation \(-p\), hence proportional to \(I-uF_d\) with \(u=(dp+1)/(d+p)\ge p\). Subsequent local filters preserve membership in the original cone. Thus the proof of the upper bound in \S{}1 applies with parameter at least \(p\). Here \(u\le t\) for \(s<d\) by substitution. Pass to the supremum. For \(p_*=0\) use the general block positive bound \(d\).
+
+For the lower bound one can replace \(\tau\) in (2) by \(2p_*\). Here is a proof which works also for products. Split each input as \[
+ I-t_iF_{s_i}=S_i-q_iF_{s_i},\qquad
+ S_i=I-u_i F_{s_i},\quad u_i=\min(t_i,1/s_i),\quad
+ q_i=t_i-u_i\le p_* .
+\] Each \(S_i\) is separable. At \(u_i=1/s_i\) this follows by twirling a product projector with orthogonal factors, whose flip expectation is zero. The smaller parameters follow by convex combination with the identity.
+
+For an individual input the filtered \(S_i\) term has nonnegative pairing with \(R\). The negative term costs at most \(128d q_i D_0\) by \S{}3. The output trace is at least \((1-t_i)D_0\ge D_0/2\). Thus \(W=R+128d(2p_*)I\) works with \(r=\max(1,\lceil 2dp_*\rceil)\le d\). The trace estimate gives (5). If \(p_*=0\), test instead with \(F_d/d\) extended by zero. Its partial transpose is positive and its trace norm is \(d\). All the generators in this case are PPT.
+
+Now allow any filtered products of up to \(k\) inputs from the collection. For the term with flips on \(J\) and \(S_i\) elsewhere, expand the complementary product in rank-one product projectors and absorb each pair of local vectors into the filters. The resulting terms pair nonnegatively with \(R\). Their total pairing is at most \[
+              128d D_0\prod_{i\notin J}(1+u_i).
+\] Indeed the bound in \S{}3 applies to each pair of reduced filters and the sum of their products of squared Hilbert-Schmidt norms is the trace after filtering the identity on \(J\) and the complementary product of the \(S_i\). Apply \(S_i\le(1+u_i)I\).
+
+Consequently only the odd subsets can cost anything. For \(l\le k\) inputs, divide by the trace lower bound \(D_0\prod_i(1-t_i)\), discarding zero filters. We may take in (2) \[
+ \tau=\frac{(3+2p_*)^k-(3-2p_*)^k}{2},
+\] since \(q_i/(1-t_i)\le2p_*\), \((1+u_i)/(1-t_i)\le3\), and replacing \(l\) by \(k\) increases the nonnegative odd binomial sum. This value is between \(2p_*\) and \(2k4^{k-1}p_*\) by the mean value theorem. Thus (5) holds up to constants depending only on \(k\) also for these cones, which include all the single inputs. This is a statement about bounded numbers of \textbf{resource factors}. The copy number in the original distillability criterion is a different variable.
+
+\par\bigskip
+\section{Appendix. Average Schmidt rank and a stronger product obstruction}\label{appendix.-average-schmidt-rank-and-a-stronger-product-obstruction}
+
+This strengthens the bounded-product result for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15866}{PC-91613}. Resource factors here are distinct from copies of an output in the distillability test.
+
+\subsection{1. The bound}\label{the-bound}
+
+Let \(3\le d\le n\). For a cone \(K\) on \(\mathbb C^d\otimes\mathbb C^n\) let \(h(K)\) be the supremum of \(\|W\|_1\) over trace-one Hermitian \(W\) with nonnegative trace pairing against \(K\). Use the second-factor partial transpose \(\Gamma\). A positive operator has a decomposition of cost at most \(L\) if \[
+ X=\sum_i a_i|v_i\rangle\langle v_i|,\quad a_i\ge0,\quad\|v_i\|=1,\quad
+ \sum_i a_i(\operatorname{SR}(v_i)-1)\le L\sum_i a_i .                 \tag{1}
+\]
+
+\textbf{Theorem.} On any such rectangular system let \(K\) be generated by these operators and arbitrary positive operators of positive partial transpose (PPT), taking the closed convex cone. Then \[
+             h(K)\ge\frac{d}{100000\sqrt{\max(1,dL)}}.                 \tag{2}
+\] The witness has \(W^\Gamma\ge0\). In particular the cone of Schmidt number at most \(q\) enlarged by PPT summands has \(h\ge\sqrt{d/q}/100000\) in all these dimensions, using \(L=q-1\).
+
+Without PPT summands the \(\sqrt{d/q}\) obstruction already follows from \href{https://arxiv.org/pdf/1010.1485\#page=9}{Szarek, Werner and \.{Z}yczkowski, \S{}4} and \href{https://arxiv.org/pdf/1802.04975\#page=9}{Huber, Lami, Lancien and Müller-Hermes, \S{}IV, (8) and Theorem IV.1}. Their Gaussian mean-width estimate gives \(\mathbb E M=O(\sqrt{qd})\) for the maximum \(M\) of a traceless GUE matrix \(G\) on unit vectors of Schmidt rank at most \(q\) on the square. Simultaneously one can achieve \(M=O(\sqrt{qd})\), \(\|G\|_2\gtrsim d^2\) and \(\|G\|_\infty\lesssim d\) by Markov and the usual Gaussian norm bounds. Subtracting \(G\) from \(MI\) and normalizing gives the stated order by \(\|G\|_1\ge\|G\|_2^2/\|G\|_\infty\) and \(h\ge1\). Below the full PPT cone and the average in (1) are allowed, including \(L\) tending to zero.
+
+\subsection{2. A simultaneous estimate}\label{a-simultaneous-estimate}
+
+On the square system, for any integer \(1\le r\le d^2\) take \(P=GG^*\) with \(G\) of size \(d^2\times r\) and independent standard circular complex Gaussian entries of mean square one. Write \(R=P^\Gamma\). We can arrange simultaneously \[
+ \tfrac12 rd^2\le{\rm Tr}\,P\le2rd^2,\qquad
+ \|R\|_1\ge d^3\sqrt r/80,                                            \tag{3}
+\] and for every unit \(v\) of Schmidt rank at most \(j\), for all \(1\le j\le d\), \[
+      |\langle v,(R-rI)v\rangle|\le48\sqrt{rdj}+432dj.                 \tag{4}
+\]
+
+For (3) the trace is a sum of \(N=rd^2\) independent mean-one exponentials. The lower and upper failure probabilities are bounded by \((\sqrt{\mathrm e}/2)^N\) and \((2/\mathrm e)^N\) using exponential moments at \(-1\) and \(1/2\). The Wick formula, as in \href{https://arxiv.org/pdf/1211.1525\#page=8}{Fukuda and \'{S}niady, Lemma 2.2 and proof}, gives for \(\gamma=(1234)\) and cycle count \(c\) \[
+ {\mathbb E}\,{\rm Tr}\,R^4
+    =\sum_{\pi\in S_4}r^{c(\pi)}d^{c(\gamma\pi)+c(\gamma^{-1}\pi)}
+    \le24r^2d^6 .
+\] The index pairs in a cyclic factor are \((a_i,b_{\gamma(i)})\) and \((a_{\gamma(i)},b_i)\), sharing a column index. Matching its Gaussian variable to the conjugate at \(\pi(i)\) gives the displayed free index counts. The identity contributes \(r^4d^2\), each transposition \(r^3d^4\), both bounded by \(r^2d^6\) for the full range \(r\le d^2\). For the other terms \(c(\pi)\le2\), and the two exponents of \(d\) sum to at most six by the triangle inequality for transposition length applied to \(\gamma^2\). Markov costs at most \(1/4\) to ensure \(\operatorname{Tr} R^4\le96r^2d^6\). On the trace event \(\operatorname{Tr} R^2=\operatorname{Tr}P^2\ge rd^4/4\). The norm bound follows from \(\|R\|_1\ge({\rm Tr}\,R^2)^{3/2}/({\rm Tr}\,R^4)^{1/2}\).
+
+For (4) put \(H=R-rI\). For any fixed unit \(z\), the eigenvalues \(\lambda_i\) of \((|z\rangle\langle z|)^\Gamma\) have squares summing to one, absolute values at most one, and sum one. Thus \(\langle z,Hz\rangle\) is a sum of \(r\) independent copies of \(\sum_i\lambda_i(E_i-1)\) with independent mean-one exponentials \(E_i\), by unitary invariance of the Gaussian columns. Since \(-x-\log(1-x)\le x^2\) for \(|x|\le1/2\), the log moment generating function at \(\theta\) is at most \(r\theta^2\) for \(|\theta|\le1/2\). Using \(\theta=\pm\min(a/(2r),1/2)\) gives \[
+       {\mathbb P}\{|\langle z,Hz\rangle|>a\}
+         \le2\exp[-\min(a^2/(4r),a/4)] .                               \tag{5}
+\]
+
+Identify vectors with matrices so that the vector norm becomes the Frobenius norm and Schmidt rank becomes rank. Every unit matrix of rank at most \(j\) is \(AB^*\) with \(A,B\) of size \(d\times j\), \(\|A\|_2=1\) in Frobenius norm, \(B^*B=I_j\). Take \(1/16\)-nets with centers in these respective sets in the Frobenius and operator norms. Each has at most \(33^{2dj}\) elements by packing disjoint balls of radius \(1/32\) inside the radius-\(33/32\) ball in the same real normed space. The product net has at most \(33^{4dj}\) members. Replacing \(AB^*\) by \(A'B'^*\) costs the sum of two matrices \((A-A')B^*\) and \(A'(B-B')^*\), each of rank at most \(j\) and norm at most \(1/16\) in Frobenius norm.
+
+Let \(M_j\) be the supremum of \(|\langle v,Hw\rangle|\) on pairs of unit vectors of Schmidt rank at most \(j\). Replacing the arguments one at a time by the net costs at most \(4M_j/16\). For each pair of net vectors, test the normalized nonzero combinations \(v+i^\ell w\), \(0\le\ell<4\), in (5). Polarization gives \(|\langle v,Hw\rangle|\le2a\) if all tests pass, since their squared unnormalized lengths sum to eight. The combinations need no rank constraint. With \(a=16\sqrt{rdj}+144dj\) the failure probability over all \(j\) is at most \[
+       8\sum_{j=1}^d 33^{8dj}\exp(-36dj)<1/8 .
+\] Here \(8\log 33<28\) and \(d\ge3\). Since \(M_j\le8a/3\) this proves (4). Adding the three earlier failure bounds gives less than one for \(N\ge9\), so a common realization exists.
+
+\subsection{3. The witness}\label{the-witness}
+
+Put \(C=2^{14}\), \(r=\max(1,\lceil CdL\rceil)\). If \(r>d^2\), then \(L>d/C\), and the normalized identity already proves (2). Otherwise take (3)--(4) and put \(W_0=R+rI\). It pairs nonnegatively with every PPT input since \(W_0^\Gamma=P+rI\ge0\).
+
+Normalize a nonzero decomposition in (1) so that \(\sum_i a_i=1\), and write \(j_i=\operatorname{SR}(v_i)\). Product vectors give nonnegative expectations against \(R\) directly. On the other terms \(\sum_{j_i\ge2}a_i j_i\le2L\). Cauchy--Schwarz and (4) imply \[
+      {\rm Tr}(R X)\ge -48\sqrt{2rdL}-864dL
+         \ge -r\left(48\sqrt{2/C}+864/C\right)>-r.
+\] Thus \(W_0\) is dual feasible. Its norm is at least both \(\operatorname{Tr}W_0\ge rd^2\) and \(\|R\|_1-rd^2\), hence at least \(\|R\|_1/2\). After dividing by \(\operatorname{Tr}W_0\le3rd^2\) the norm is at least \(d/(480\sqrt r)\), which implies (2) since \(r\le2C\max(1,dL)\).
+
+For \(n>d\) let \(m=\lfloor n/d\rfloor\). Place a copy of \(R\) on each of \(m\) disjoint coordinate blocks of length \(d\) on the second system, with zero on the remainder, obtaining \(R'\). Use \(W'_0=R'+rI\) with the shift on the \textbf{whole} space. Each unit vector of rank \(j\) has block components of ranks at most \(j\) and total squared norm at most one on the full blocks. For \(j=1\) the expectation of \(R'\) is nonnegative. For \(j\ge2\) the lower bound \(-48\sqrt{rdj}-432dj\) holds by applying (4) to each normalized nonzero component, multiplying by its squared norm and summing. Thus the preceding proof of feasibility uses the original weights in (1), and the partial transpose is positive. Since \(n<2md\), the trace is at most \(4mrd^2\), and the trace norm is at least \(\|R'\|_1/2=m\|R\|_1/2\). The normalized bound \(d/(640\sqrt r)\) still implies (2) because \(r\le(C+1)\max(1,dL)\) and \(640\sqrt{C+1}<100000\).
+
+\subsection{4. Werner products with joint local filters}\label{werner-products-with-joint-local-filters}
+
+Use any list of resources \(Z_i=I-t_iF_{s_i}\), where \(F_s\) is the flip, \(s_i\ge2\) and \(0\le t_i\le1/2\). Write \[
+ p_i=\max(0,(s_i t_i-1)/(s_i-t_i)),\quad
+ u_i=\max(0,(s_i t_i-1)/(s_i-1)),\quad
+ Z_i=S_i+u_i(I-F_{s_i}).
+\] Here \(S_i=(1-u_i)I-(t_i-u_i)F_{s_i}\) is separable. For \(u_i>0\) it is proportional to the Werner operator at \(1/s_i\), obtained by twirling an orthogonal product pair under \(U\otimes U\). For \(u_i=0\) use the same boundary and the identity. The other summand admits a decomposition by vectors of Schmidt rank two, using the antisymmetric basis.
+
+Tensor these decompositions and apply arbitrary joint local filters. A term with \(l\) antisymmetric factors has Schmidt rank at most \(2^l\) even after filtering. Its trace times this bound is accounted for by doubling the antisymmetric summands before tensoring. In the positive semidefinite order \[
+ S_i+2u_i(I-F_{s_i})
+ \ \le\ (1+2u_i/(1+t_i))Z_i
+ \ =\ \frac{1+3p_i}{1+p_i} Z_i .
+\] Indeed on the symmetric subspace the increment is zero and on the antisymmetric subspace it is \(2u_i\). These inequalities tensorize and remain valid after filter congruence. Taking traces proves (1) for every filtered output with \[
+              L=\prod_i\frac{1+3p_i}{1+p_i}-1.                         \tag{6}
+\] This also applies after compression on the second output, since the compression can be absorbed into that filter. Thus (2) holds for any collection of such products with \(L\) the supremum of (6), including arbitrary PPT summands. If there are at most \(k\) factors, then \(p_i\le t_i\le1/2\) yields \(1+L\le(5/3)^k\). In particular \(h\) diverges whenever \((5/3)^k=o(d)\), even if the number of resource factors grows. For one factor, \(L=2p/(1+p)\) recovers the full parameter order alongside the earlier upper bound.
+
+\subsection{5. Matching orders for Schmidt number and average cost}\label{matching-orders-for-schmidt-number-and-average-cost}
+
+For \(2\le q\le d\), any trace-one dual witness against all vectors of Schmidt rank at most \(q\) has \(\|W\|_1\le\sqrt{\lceil d/\lfloor q/2\rfloor\rceil}\). Split the first space into \(m=\lceil d/\lfloor q/2\rfloor\rceil\) blocks of size at most \(\lfloor q/2\rfloor\). Each compression to one or two blocks is positive. With \(D\) the block diagonal of \(W\), this gives \(W=D^{1/2}KD^{1/2}\) with each \(K_{ij}\) a contraction. Indeed Cauchy--Schwarz for the two-block positive form bounds each off-diagonal pairing by the product of the two corresponding diagonal seminorms. Restrict to their supports, invert the square roots there and extend by zero. Therefore \[
+ \|W\|_1\le\|D^{1/2}\|_2\|KD^{1/2}\|_2\le\sqrt m\,\operatorname{Tr}D=\sqrt m ,
+\] by summing squared Frobenius norms of the blocks. This matches (2) in order for the Schmidt-number cone with or without PPT summands. At \(q=1\) the correct value is \(d\), witnessed by the normalized flip and bounded by the general block-positive estimate.
+
+For the cost cone and \(1\le L\le d-1\), take \(q=\lfloor1+L\rfloor\) in this upper bound. For \(0<L<1\), (6) includes all filtered \(I-(L/2)F_d\) since \(2p/(1+p)\le L\). Thus \href{https://arxiv.org/pdf/2612.34897\#page=6}{Johnston and Lovitz, Lemma 11 and (A5)} give \(h\le\min(d,\sqrt{2d/L+d+1})\). For \(L=0\) use the block-positive estimate, and for \(L\ge d-1\) every positive operator is allowed and \(h=1\). Hence (2) is sharp in order throughout \(0\le L\le d-1\).
+
+\end{document}

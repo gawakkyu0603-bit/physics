@@ -1,0 +1,2 @@
+Normalized singular lines: 1080
+Mixed corner checks: 30

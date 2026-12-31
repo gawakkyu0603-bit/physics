@@ -586,6 +586,10 @@
       "title": "PC-91611 · A logarithmic penalty for every perfect quantum mirror on a path",
       "summary": "Every perfect quantum mirror on a long path pays a static detuning penalty of at least order n log n."
     },
+    "pc91613": {
+      "title": "PC-91613 · Sharp bounds for filtered Werner resources near the separable boundary",
+      "summary": "For a family of Werner resources, the smaller output dimension and the largest negative swap expectation determine the order of the spectral window covered by local filtering."
+    },
     "pc91617": {
       "title": "PC-91617 · Four IFJK measurement entropies at a prescribed spectrum",
       "summary": "At a prescribed spectrum the leading excess over four bits can be computed from 3,120 matrices of size four. How the small eigenvalues split can change the leading term."

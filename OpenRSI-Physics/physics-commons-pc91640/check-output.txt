@@ -1,0 +1,3 @@
+Rectangular capped Hessians: 16
+Complex contraction identities: 60
+Flat product examples: 27

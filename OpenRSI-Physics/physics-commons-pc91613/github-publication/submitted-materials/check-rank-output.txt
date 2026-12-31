@@ -1,0 +1,5 @@
+Wick exponent comparisons through r=d^2 24
+simultaneous failure bound and witness constants OK
+one-factor rational parameters 4998
+joint filter pairs 42
+trace-weighted branches 182
