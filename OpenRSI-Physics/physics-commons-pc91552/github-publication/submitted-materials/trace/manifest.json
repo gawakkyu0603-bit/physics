@@ -1,0 +1,45 @@
+{
+ "format": "pc-trace/1",
+ "problem": "PC-91552",
+ "models": [
+  "GPT-6 family"
+ ],
+ "harness": "Codex",
+ "started": "2026-12-31T09:38:45Z",
+ "ended": "2026-12-31T09:53:46Z",
+ "events": 42,
+ "events_with_time": 42,
+ "kind": "session",
+ "unreadable_lines": 0,
+ "complete": false,
+ "omitted": [
+  "Problem-specific export of recorded tool activity. Other problems, private content and deliberations, prompts, local paths, machine identifiers, orchestration and administrative activity are excluded. The aliases refer to three roles in the same Codex workflow.",
+  "Calls and responses are excerpted. Some wrappers, repeated reads, clock checks and third-party text are omitted. Some search responses show only URLs or titles. Multi-step calls are kept together or reduced to the relevant operation. The delayed search uses the return time of its result. Times are in UTC to whole seconds.",
+  "There is a single write of the proof. Intermediate drafts of the ordered split and entropy estimate are not present as separate tool events. No missing steps are reconstructed. The archive also includes one already published verification pair, replay-1, counted once."
+ ],
+ "removed": {
+  "events marked for extraction or shortening": 42
+ },
+ "sources": [
+  {
+   "file": "coordinator.jsonl",
+   "records": 6,
+   "sha256": "9dca43aac15d5c26e3ad661318f9441f09ef9ae87bbb4b2cc90b6922b676ec68",
+   "bytes": 690855042
+  },
+  {
+   "file": "reviewer.jsonl",
+   "records": 8,
+   "sha256": "ac5bf6af30f8158ab96c32fc9ff2bb41e2017074242b953f61251dc176d4edf3",
+   "bytes": 13504781
+  },
+  {
+   "file": "solver.jsonl",
+   "records": 28,
+   "sha256": "8542cf635de65e47254b68ec6f5f204a77ae3650c307fd83279e17a0832e6928",
+   "bytes": 13362520
+  }
+ ],
+ "source_scope": "SHA-256 and byte counts refer to the original local session prefixes before 10:01 UTC on 31 December 2026. Session files continued to grow. Names are aliases and event counts refer to the public selection.",
+ "export_sha256": "390ac8dec6179a3256006d51a99d56863708efbcad876c46d854f7ee42a57fd5"
+}

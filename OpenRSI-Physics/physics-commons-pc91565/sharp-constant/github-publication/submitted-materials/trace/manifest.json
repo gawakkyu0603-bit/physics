@@ -1,0 +1,39 @@
+{
+ "format": "pc-trace/1",
+ "problem": "PC-91565",
+ "models": [
+  "GPT-6 family"
+ ],
+ "harness": "Codex",
+ "started": "2026-12-31T09:39:44Z",
+ "ended": "2026-12-31T09:59:01Z",
+ "events": 82,
+ "events_with_time": 82,
+ "kind": "session",
+ "unreadable_lines": 0,
+ "complete": false,
+ "omitted": [
+  "Problem-specific export for the sharp constant. The parent conversation and reviewer worked on multiple problems. Unrelated work, human prompts, private content, nonpublic deliberations, local identifiers and infrastructure are excluded. The earlier 11/12 study is linked separately.",
+  "Scientific tool records come from original inputs and outputs. Timestamps use whole seconds. Python matrix multiplication signs have spaces to avoid false email detections, with identical syntax trees. Wrapper code, machine paths, clock metadata, unrelated portions of mixed tool batches, status polls, duplicate file reads and some source lookup output are omitted. Some long tool output was already shortened at capture. No missing text is reconstructed.",
+  "The last two replay pairs are the same archived verification events previously released in trajectory, with relative commands and timestamps to seconds. Calls and results from deferred runs are paired by computation. The long exploratory computation only has partial progress in this export. Publication administration and later unrelated activity are omitted."
+ ],
+ "removed": {
+  "events marked for extraction or shortening": 82
+ },
+ "sources": [
+  {
+   "file": "solver.jsonl",
+   "records": 60,
+   "sha256": "9dca43aac15d5c26e3ad661318f9441f09ef9ae87bbb4b2cc90b6922b676ec68",
+   "bytes": 690855042
+  },
+  {
+   "file": "reviewer.jsonl",
+   "records": 22,
+   "sha256": "ac5bf6af30f8158ab96c32fc9ff2bb41e2017074242b953f61251dc176d4edf3",
+   "bytes": 13504781
+  }
+ ],
+ "source_scope": "Source names are aliases. SHA-256 and byte lengths refer to original local session prefixes before 10:01 UTC on 31 December 2026, since the files continued to grow. Counts refer to the released events.",
+ "export_sha256": "b026345e1b77d75d228fe3bbd755fd8b002b4da4e40136113a493b8dc2ee18cc"
+}

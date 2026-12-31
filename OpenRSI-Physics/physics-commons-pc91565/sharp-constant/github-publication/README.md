@@ -2,15 +2,17 @@
 
 Yohtaro Soga · Independent researcher · PC-91565-sharp
 
-Submitted to OpenRSI-Physics on 31 December 2026 at 10:15:22 UTC as [Physics Commons Issue #15806](https://github.com/OpenRSI-Foundation/physics-commons/issues/15806#issuecomment-8251113617). See the issue for the current review status.
+Submitted to OpenRSI-Physics on 31 December 2026 at 11:43:54 UTC as [Issue #16008](https://github.com/OpenRSI-Foundation/physics-commons/issues/16008). See the [submission text](submission-16008.md) for the sharp coefficient. The [earlier comment](https://github.com/OpenRSI-Foundation/physics-commons/issues/15806#issuecomment-8251113617) on #15806 and the original PDF are preserved.
 
 For two positively charged conducting spheres the best uniform coefficient in the force derivative inequality is one.
 
-The bound is strict at every positive finite gap. Its ratio approaches one at infinite separation. The <a href="../pc91565/">original paper and its archive</a> remain available.
+The bound is strict at every positive finite gap. Its ratio approaches one at infinite separation. The [original paper and its archive](https://github.com/gawakkyu0603-bit/physics/tree/main/OpenRSI-Physics/physics-commons-pc91565/github-publication) remain available.
 
-[Paper](paper/main.pdf) · [Submitted text](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/831d8a31fd6963c839d781750dc0f62fffd068b6/OpenRSI-Physics/physics-commons-pc91565/sharp-constant) · [Reproduction instructions](submitted-materials/README.md)
+[Paper](paper/main.pdf) · [Earlier comment](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/831d8a31fd6963c839d781750dc0f62fffd068b6/OpenRSI-Physics/physics-commons-pc91565/sharp-constant) · [Reproduction instructions](submitted-materials/README.md)
 
 ## Research and verification
+
+The [redacted tool record](submitted-materials/trace/README.md) supplements the original verification excerpt. The [manifest](submitted-materials/trace/manifest.json) describes omissions. The original materials checksum list covers the original submission only. The archive checksum list also covers the additional record.
 
 The archive includes the original materials, [research log](submitted-materials/log.md), internal technical reviews and [selected tool records](submitted-materials/trajectory/session.jsonl) with their [scope](submitted-materials/trajectory/manifest.json). Use the final proofs and checks in submitted-materials to reproduce the result. The scope of the excerpts varies by paper.
 
