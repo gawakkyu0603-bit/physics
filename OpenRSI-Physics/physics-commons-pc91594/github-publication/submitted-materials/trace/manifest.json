@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91594",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T11:45:41Z",
+  "ended": "2026-12-31T11:58:31Z",
+  "events": 30,
+  "events_with_time": 30,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "The record covers the extension after the prior issue, not the earlier unpublished work on the original question. These are selected original scientific tool inputs and results. Private content, deliberations, prompts, unrelated tasks, local identifiers, machine details and administration are omitted.",
+    "Some events show just a title, digest, error or URL. Long calls and results are excerpted. Code prepared in stages is grouped with its completion and final timestamp. Replays are shown as equivalent portable commands. All times use UTC to seconds.",
+    "Early exploratory estimates and code preceding the antipodal sign correction and interval refinement are superseded. The proof input is an excerpt, with wrapper and formatting fragments omitted. The replay uses a local import path for python-flint 0.9.0."
+  ],
+  "removed": {
+    "events marked for extraction or shortening": 30
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 30,
+      "sha256": "79752712097356ac10a6236f9a35e15792c2c652fded676071d842ac59070f18"
+    }
+  ],
+  "source_scope": "Digest of this public selection only. An excerpt of research and review activity, followed by one rerun by the coordinator."
+}

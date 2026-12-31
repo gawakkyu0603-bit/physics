@@ -1,0 +1,20 @@
+# PC-91608 extension record
+
+## Scope and precedence
+
+The proposed result is in [proof.md](proof.md), SHA-256 `E4E7F6AF4C0FE05946D63986335A586B8C41613A0C3AA63F8B4C0BCD2082951C`. The result is an extension of the published answer to the issue. No priority is claimed for the negative answer itself.
+
+- [Zhang and Cui, #15811](https://github.com/OpenRSI-Foundation/physics-commons/issues/15811), [fixed partial proof](https://github.com/DelicateNorman/single-spectrum-circular-lens/blob/0c6e4e4802f1450873770e05a3aab1570a069f4e/proof.md), establish one-sided inversion results and uniqueness if the complete aligned spectrum is added. Their example of aligned degeneracy has a different off-axis moment.
+- [Gitchw, #15972](https://github.com/OpenRSI-Foundation/physics-commons/issues/15972), [fixed proof at 96457bc1](https://github.com/gitchw/physics-commons-contributions/blob/96457bc1ca8f4c1af1fef029e9cb7172d474c407/pc91608/proof.md), establishes a distinct pair in every neighborhood of the specified base with identical off-axis measure, unchanged image neighborhoods and matching arbitrary finitely many continuous observables. The near-base statement, freedom to match finitely many tests, two inverse branches, half-integral estimates, and prevention of collapse in the antipodal argument are all prior work. The earlier unpublished pair draft  is superseded for the purpose of this extension and is not used.
+- The added claim concerns **one common value** of the spectrum and the finite tests for an entire compact connected set of infinite covering dimension. Within that same set, arbitrary sufficiently small changes of the convergence as functions in the stated smoothness class can be prescribed on smaller intervals inside preassigned windows. The spectrum and the final subintervals are selected by existence arguments. No continuous section, equality with the base spectrum, or matching of all aligned data is asserted.
+- The argument uses G §§1–6 directly. The change in §1 is to retain the estimate for one input and pass to a finite-codimensional uniform outward inequality. §§2–5 exploit infinitely many extra coordinates, a projection argument, and essential families of cube faces. For terminology see [On the weak and pointwise topologies in function spaces](https://link.springer.com/article/10.1007/s13398-015-0248-0). The separation, coloring, component and dimension arguments used here are included in full.
+
+## Activity, 2026-12-31 UTC
+
+- 11:45–11:47. Read #15972 and the fixed proof. Compared it with the previous local draft and checked the definition of an essential family. The GitHub identifier search returned #15811 and #15972.
+- 11:47–11:49. Wrote the extension. A second search across titles, bodies and comments for PC-91608 again returned just those two issues. The proposal comments concerned intake and acceptance, and the solution comment concerned intake. This is a limited source comparison, not a certification of novelty or of official review status.
+- 11:49–11:51. Independently implemented the finite checks in [check.py](check.py) with standard-library Python and exact rationals. Run `python -I -B check.py` in this directory. See [check.txt](check.txt) for output. The logarithm bounds use the positive series in one minus the radius ratio. The tests verify the branch margins and a subinterval in the available window, the strict coefficient in (1), disjoint same-color cells on sample grids, and recovery of nine polynomial Taylor tests through the local differential equation and outer inverse. They do not construct a common-spectrum family or certify a topological existence argument.
+
+## Final check
+
+31 December 2026 UTC. The [independent internal review](audit.md) covers the proof in this folder. A further run of the final verification script reproduced the expected output. The [time-stamped tools](trace/session.jsonl) include selected original research and review activity and the final replay. Superseded calculations are retained as historical evidence. Only the attached final proof and program state the current claims.

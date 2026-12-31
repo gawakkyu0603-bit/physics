@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91599",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T11:45:48Z",
+  "ended": "2026-12-31T11:58:09Z",
+  "events": 24,
+  "events_with_time": 24,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "The record covers the extension after the prior issue, not the earlier unpublished work on the original question. These are selected original scientific tool inputs and results. Private content, deliberations, prompts, unrelated tasks, local identifiers, machine details and administration are omitted.",
+    "Some events show just a title, digest, error or URL. Long calls and results are excerpted. Code prepared in stages is grouped with its completion and final timestamp. Replays are shown as equivalent portable commands. All times use UTC to seconds.",
+    "The original draft and initial log contain a superseded estimate. Use the revised argument in Section 3 of proof.md as checked in audit.md. The audit event is an excerpt spanning draft and save."
+  ],
+  "removed": {
+    "events marked for extraction or shortening": 24
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 24,
+      "sha256": "86617e034015af799d36da036f99f8ef8e2c4678290d98c91677268996f5050c"
+    }
+  ],
+  "source_scope": "Digest of this public selection only. An excerpt of research and review activity, followed by one rerun by the coordinator."
+}

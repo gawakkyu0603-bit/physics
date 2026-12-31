@@ -1,0 +1,45 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91596",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T10:24:32Z",
+  "ended": "2026-12-31T10:34:23Z",
+  "events": 50,
+  "events_with_time": 50,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Problem-specific excerpts. No original assignment prompt was available in publishable form. Human messages, private content, other topics, administrative activity and orchestration are excluded.",
+    "Retained recorded assistant updates, scientific operations and returned excerpts. Cut tool wrappers, paths, machine details, unrelated portions of batch calls, duplicate reads, some traceback frames and most third-party text. Search results are selected links or headings. Timestamps are UTC to whole seconds.",
+    "The first stored section of the proof produced no text output. It has a call only. No unrecorded intermediate steps were reconstructed. The verification pair is carried over once from the original public excerpt."
+  ],
+  "removed": {
+    "events marked as excerpts": 50
+  },
+  "sources": [
+    {
+      "file": "solver.jsonl",
+      "sha256": "b4a798d58076e424d7e25d88f0fd329d49a961675371a55dd82ebf1a992ff567",
+      "bytes": 16612661,
+      "records": 38
+    },
+    {
+      "file": "reviewer.jsonl",
+      "sha256": "f43e7b7895e3a52dba160045b905fc78789ae6e0d70fab0e0dbb8f6cc76cc67b",
+      "bytes": 14028920,
+      "records": 10
+    },
+    {
+      "file": "verification.jsonl",
+      "sha256": "f48e20fd32219b71a6b06b423f476a4dbe63b406d44adee72f3836b039f9c153",
+      "bytes": 622,
+      "records": 2
+    }
+  ],
+  "source_scope": "SHA-256 and sizes identify the two original session prefixes before 10:35 UTC on 31 December 2026 and the full original public verification excerpt. Source names are aliases. Counts refer to selected events.",
+  "export_sha256": "d61742533ffd4f903823e647abe2b67efac681824c0106dc446fae25a74e4371"
+}

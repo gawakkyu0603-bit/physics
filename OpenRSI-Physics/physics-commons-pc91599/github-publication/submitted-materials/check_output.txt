@@ -1,0 +1,5 @@
+Positive transformed coefficient minima 3/8, 50/27, 5
+Positive transformed coefficient minima 43/243, 43/243, 4
+Energy estimate factor 15/8 and cap 273375/32
+Window bracket divided by gamma squared -99/5000
+All checks passed

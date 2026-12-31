@@ -1,0 +1,45 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91598",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T10:25:35Z",
+  "ended": "2026-12-31T10:31:57Z",
+  "events": 55,
+  "events_with_time": 55,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Only selected original PC-91598 scientific activity is included. Private content, internal instructions and deliberations, unrelated tasks, local paths, operational details and administrative work are omitted. No private prompt or coordination message is included. The question appears as an excerpt of a recorded tool result.",
+    "Public reports are excerpted in their original language. Tool names and IDs are normalized. Calls may show just a mathematical payload or patch hunk. Repeated reads and most third-party text are omitted. Search returns may show only URLs. Original delayed outputs are paired at return time. UTC times are truncated to seconds.",
+    "The first proof block was stored without printed output. Its companion block wrote the joint draft. No missing derivation or failed attempt was reconstructed. The empty filtered literature result is retained. The two earlier published verification pairs are included once."
+  ],
+  "removed": {
+    "events excerpted or normalized": 55
+  },
+  "sources": [
+    {
+      "file": "solver.jsonl",
+      "records": 51,
+      "bytes": 111573,
+      "sha256": "2f9637f2f61e38c15e10441b2436e7b177d40288dff9a9f57aeb6ef1a6f11d34"
+    },
+    {
+      "file": "reviewer.jsonl",
+      "records": 15,
+      "bytes": 63257,
+      "sha256": "de3c14b36b60be7035d663c938ac20f255d7f77f3a5a27b5fdfdbe384e1b3434"
+    },
+    {
+      "file": "verification.jsonl",
+      "records": 4,
+      "bytes": 1117,
+      "sha256": "720e2874a8df98ff95ae1c0fcc36520c5a524749daad2b712171595fc66c620b"
+    }
+  ],
+  "source_scope": "The solver and reviewer digests cover the selected original response-item lines in source order, before excerpting. The verification digest covers the four-line published verification record. File names are aliases. Counts are source records and may differ from exported events.",
+  "export_sha256": "81449a39e4f7de1d1838d65019ca548e98ddfd1a1c924c4cbc7acc370ab1514d"
+}

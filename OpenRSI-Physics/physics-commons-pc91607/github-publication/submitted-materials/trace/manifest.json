@@ -1,0 +1,32 @@
+{
+ "format": "pc-trace/1",
+ "problem": "PC-91607",
+ "models": [
+  "GPT-6 family"
+ ],
+ "harness": "Codex",
+ "started": "2026-12-31T10:09:19Z",
+ "ended": "2026-12-31T10:21:17Z",
+ "events": 42,
+ "events_with_time": 42,
+ "kind": "session",
+ "unreadable_lines": 0,
+ "complete": false,
+ "omitted": [
+  "Problem-specific research and review extracts. No original assignment prompt is available in a shareable form. The problem title from the original source lookup is retained. Private communications, nonpublic deliberations, machine details, unrelated work and administrative activity are excluded.",
+  "Tools and outputs are excerpts. Some results are reduced to a digest, title, URL, status or diagnostic. Some adjacent input fragments are combined into one operation. Tool times use UTC to whole seconds. The original activity includes concurrent and delayed tools. Partial outputs are not completed by inference.",
+  "Markdown placeholders can be present in draft inputs. See README for exact comparison. Two verification pairs are also in the earlier excerpt. Relative commands denote the operations with local wrappers omitted."
+ ],
+ "removed": {
+  "events extracted or shortened": 42
+ },
+ "sources": [
+  {
+   "file": "session.jsonl",
+   "records": 42,
+   "sha256": "aacdf1d7c4bda27f5fe0fb95587d59e2308c5add4a5e04e5807cb1777af5fd6e",
+   "bytes": 49369
+  }
+ ],
+ "source_scope": "SHA-256 and length of the public export only. Agents are identified by role. No full local session is published."
+}
