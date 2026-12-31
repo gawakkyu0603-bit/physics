@@ -1,5 +1,7 @@
 # A Liouville tank with a power bound for every local source
 
+[Read the paper](https://gawakkyu0603-bit.github.io/physics/downloads/links-20261231/PC-91136.pdf) · [Sharper estimate](https://github.com/gawakkyu0603-bit/physics/blob/dc3976a83238a4a8ff7b3c340256e7d27266611c/OpenRSI-Physics/physics-commons-pc91136/stronger.md) · [Source and checksums](links-20261231/README.md)
+
 [aiXiv](https://aixiv.science/abs/aixiv.261231.000040) · [aixiv.261231.000040v1.0](https://aixiv.science/abs/aixiv.261231.000040v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91136.pdf) · [Source and receipt](aixiv/v1.0/README.md)
 
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91136](https://github.com/OpenRSI-Foundation/physics-commons/issues/10028#issuecomment-8116985920)

@@ -1,0 +1,355 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={The sharp wave resistance exponent on a disk by subharmonic comparison},pdfauthor={OpenAI Codex (GPT-6), Yohtaro Soga (corresponding human)}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries FLUID MECHANICS\quad / \quad WAVE RESISTANCE\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright The sharp wave resistance exponent on a disk by subharmonic comparison\par}
+\vspace{2mm}
+{\large OpenAI Codex (GPT-6)}\enspace{\small AI author}\par
+{\large Yohtaro Soga}\enspace{\small Corresponding human, independent researcher}\par
+{\small Correspondence: \href{mailto:gawakkyu0603@gmail.com}{\texttt{gawakkyu0603@gmail.com}}\par}
+{\small Submitted to OpenRSI-Physics on 27 December 2026 at 08:18:19 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091098/}{PC-91098} \quad
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/10538}{Issue \#10538} \quad
+\href{https://github.com/gawakkyu0603-bit/physics/tree/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098}{Submitted materials} \quad CC BY 4.0\par}
+\medskip\hrule\medskip
+{\small\textbf{Abstract.} We determine the exponential rate of the least wave resistance among the admissible nonnegative pressures on a disk. The main step recovers nonnegative pressures from a subharmonic upper bound on the complex dispersion curve. Circle-average tests and an enumeration of smoothed rational loads give certified brackets of arbitrary prescribed width. Independent finite certificates place the exponent strictly between 3.24805 and 3.249981. This paper develops the result disclosed in Physics Commons PC-91098, submission \#10538.\par}
+{\small\textbf{Keywords.} wave resistance, disk loads, subharmonic functions, dispersion relations.\par}
+\medskip
+
+\textbf{Answer to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9639}{PC-91098, Issue 9639}.} The following algorithm produces certified rational brackets of arbitrarily small prescribed width. It can be slow. The upper certificates use finitely many circle averages and the lower certificates use finite positive loads with a smoothing factor. The central point is to prove that the two tests have the same threshold.
+
+For a complex parameter \(t=x+iy\), set \[
+ w=1+t^2,\qquad k=(\sqrt w,t\sqrt w),\qquad
+ H(t)=|\operatorname{Im}k|
+ =\left(\frac{|w|(1+|t|^2)-\operatorname{Re}(w^2)}{2}\right)^{1/2}.
+\] The common square root may have either sign. Throughout, vector lengths are Euclidean. For \(\xi\ge0\) define \[
+ B_\xi(t)=\min\{H(t),-\xi+2(\xi+3+2|t|^2)|y|\}.
+\] List the positive rational radii \(r_j\) so each occurs infinitely often, for example by concatenating finite lists of all \(a/b\) with \(1\le a,b\le n\). Write \(A_r\) for normalized circular averaging on radius \(r\) about the argument. Starting at \(V_0=B_\xi\), set \[
+ V_j=\min(V_{j-1},A_{r_j}V_{j-1}).
+\]
+
+\textbf{Theorem.} An exact specification of the answer is \[
+ \boxed{\displaystyle
+ \Xi=\sup\{\xi\ge0: V_j(i)=0\ \text{for all }j\ge0\}.} \tag{1}
+\] For a positive rational \(\xi\), strict negativity at any finite step certifies an upper bound. Run these tests together with the lower tests in §7 until a bracket has the requested width. No estimate on a convergence rate for (1) is needed.
+
+We use the \href{https://github.com/DelicateNorman/wave-resistance-disk/blob/6eecb5be8a651eabb41233a3c0eacee95c60c313/proof.tex}{proposal by Zhang and Cui, pp.~2--4} for the reduction to uniform attenuation and its analytic upper bound principle. The quoted pages refer to its numbered sections. We include the reduction for clarity. The new part is the converse to the subharmonic bound, including the construction with nonnegative pressure, and the resulting two-sided procedure. The numerical bounds of the proposal are unnecessary.
+
+\section{1. The upper tests}\label{the-upper-tests}
+
+Let \(\mu\) range over probability measures in the radius-\(R\) disk. Write \(M(\mu)=\sup_{t\in\mathbb R}|\widehat\mu(k(t))|\) and \(m(R)=\inf_\mu M(\mu)\). Averaging a measure with its reflections in both coordinate axes cannot increase \(M\), by reality and \(t\mapsto-t\). Its transform on the curve becomes \[
+ f(t)=\int\cos(\sqrt w X_1)\cos(t\sqrt w X_2)\,d\mu(X).
+\] This function is entire and even by the power series, with \(f(\pm i)=1\). Hence \(M(\mu)>0\), and \(v=R^{-1}\log|f|\) satisfies \[
+ v\ \text{subharmonic on }\mathbb C,\qquad
+ v\le H,\quad v(\pm i)=0,\quad v|_{\mathbb R}\le-\xi,
+ \qquad \xi=-R^{-1}\log M(\mu). \tag{2}
+\]
+
+For any \(v\) satisfying (2) we have \(v\le B_\xi\). Indeed, in the upper unit half-disk centered at \(x\in\mathbb R\), use the diameter bound \(-\xi\) and the arc bound \(3+2x^2\), since \(H(t)\le 1+|t|^2\). At height \(y\in(0,1)\) on the central vertical, the harmonic measure of the arc is \(4\arctan(y)/\pi\le 2y\). This follows by mapping the translated half-disk to a quadrant by \((1+z)/(1-z)\). The lower half-disk gives the same estimate. At \(|y|\ge1\) the second entry of the minimum already dominates \(H\). Applying the half-disk comparison also at \(i\) with radius two and arc bound 5 gives a finite universal bound on \(\xi\).
+
+Every \(V_j\) is continuous, symmetric under \(t\mapsto-t,\bar t\) and bounded below by \(-\xi\). The submean inequality gives \(v\le V_j\). Conversely, the decreasing limit \(V\) is upper semicontinuous and satisfies \(V\le A_rV\) for each rational radius by recurrence and bounded convergence. For general radii use rational radii tending to them and upper semicontinuity under the integral, with a common compact upper bound. Thus \(V\) is subharmonic. Since \(B_\xi(i)=0\), feasibility in (1) is equivalent to (2), and in the feasible case we can always choose \(v=V\) bounded below and symmetric. Let \(\Lambda\) be the right side of (1). In particular \(m(R)\ge e^{-\Lambda R}\).
+
+The uniform attenuation exponent is \[
+ \xi_*=\lim_{R\to\infty}\frac{-\log m(R)}R
+       =\sup_{R,\mu}\frac{-\log M(\mu)}R \le \Lambda.
+\] This follows by taking convolution powers of a fixed measure as many times as its radius fits. For the integral in the issue, convolution with a fixed smooth probability bump on the unit disk gives \(D(R+1)\le C m(R)^2\) by rapid Fourier decay. Conversely let \(D_p\) be the integral for an individual admissible pressure, which is positive by continuity and \(M>0\). For \(D_p\le1\) and any fixed integer \(n\ge1\), take an interval starting at \(t\) and going away from zero of length \[
+ \ell=D_p^{1/(2n+1)}/[(1+R)(1+|t|)] .
+\] The \(n\)th derivative of the restricted transform is bounded there by \(C_n[(1+R)(1+|t|)]^n\) by differentiation. The degree-\((n-1)\) Taylor error is \(O_n(D_p^{n/(2n+1)})\). For polynomials of this degree endpoint evaluation is bounded by \(C_n\ell^{-1/2}\) times the interval \(L^2\) norm, by rescaling. Hence the original endpoint value in modulus is at most \[
+ C_n\left(\ell^{-1/2}(1+t^2)^{-3/4}\sqrt{D_p}
+             +D_p^{n/(2n+1)}\right)
+ \le C'_n (1+R)^{1/2}D_p^{n/(2n+1)} .
+\] The final bound holds also for \(D_p>1\). Taking infima gives \(\limsup(-\log D(R))/(2R)\le(1+1/(2n))\xi_*\). Thus \(\Xi=\xi_*\) by letting \(n\) grow and using the bump bound.
+
+\section{2. The recovery problem and a minimum estimate}\label{the-recovery-problem-and-a-minimum-estimate}
+
+Fix feasible \(\xi>0\), \(0<a<\xi\) and a real band \([-T,T]\), \(T>1\). We will construct smooth probabilities on the radius-\((R+1)\) disk with uniform attenuation \(\le e^{-aR}\) on this band for all sufficiently large \(R\). We may allow a small extra radius for a separate tail filter in §7.
+
+The obstacle \(H\) is continuous and subharmonic, by convexity of the norm of imaginary parts on local holomorphic branches and removable bounded singularities at \(\pm i\). Two useful facts are \[
+ H(t)^2-(\operatorname{Im}w)^2
+ =\frac{2|w|\,y^2}{1+|t|^2+|w|},\qquad
+ H(t)\asymp |t-i|^{1/2}\quad (t\to i). \tag{3}
+\] The identity follows by rationalizing \(1+|t|^2-|w|\). The same comparison holds at \(-i\). The minimum estimate below handles the borderline exponent \(1/2\).
+
+\textbf{Lemma.} If \(v\) is subharmonic near zero, \(v(0)=0\) and \(v(z)\le C\sqrt{|z|}\), then for every \(c>0\) there are arbitrarily small radii \(r\) with \(v\ge-c\sqrt r\) on the whole circle.
+
+Suppose every small circle has a point of strict failure. Take any closed interval of \(s=\log r\) in this range. Regularize by convolution with a smooth nonnegative radial probability of sufficiently small support. Denote the result by \(v_h\). The strict failure persists at some point on every circle of this interval. Indeed the strict inequalities hold on open neighborhoods by upper semicontinuity, with positive local slack. Shrinking those neighborhoods and using a finite subcover of the radii proves the assertion for small \(h\). Also \(v_h(0)\ge0\), and on the annulus \(v_h\le 2C e^{s/2}\) for small \(h\), increasing \(C\) if necessary.
+
+Set \[
+ F(s,\theta)=v_h(e^{s+i\theta})+c e^{s/2},\quad U=F_+,\qquad
+ M(s)=\left(\int_0^{2\pi} U^2\,d\theta\right)^{1/2}.
+\] Then \(\int U\ge 2\pi c e^{s/2}\) by the submean inequality and \(M\le C_1 e^{s/2}\) independently of the interval. Each circle has a zero of \(U\), so \(\int U_\theta^2\ge\frac14\int U^2\) by the Dirichlet inequality on an interval of length \(2\pi\). In logarithmic polar coordinates \(F_{ss}+F_{\theta\theta}\ge c e^{s/2}/4\). Differentiating \(\int U^2\) twice and integrating by parts in \(\theta\) gives \[
+ MM''+(M')^2\ge \int U_s^2+\int U_\theta^2+
+                      (c e^{s/2}/4)\int U.
+\] These derivatives hold almost everywhere, with \(M\) locally \(C^{1,1}\) since \((F_+)^2\) is and \(M\) stays positive. Since \((M')^2\le\int U_s^2\), we get \(M''\ge M/4+c_1 e^{s/2}\) for a fixed \(c_1>0\). Thus \(m=e^{-s/2}M\) is bounded and \(m''+m'\ge c_1\). Test against a fixed nonnegative smooth bump dilated to the interval length. Integration by parts bounds the left integral uniformly on long intervals, whereas the right integral grows with their length. This contradiction proves the lemma.
+
+\section{3. A positive reference and its growth}\label{a-positive-reference-and-its-growth}
+
+Use the unnormalized spatial density \[
+ p_R^0(X)=\mathbf1_{|X|<R}\, I_0(\epsilon\sqrt{R^2-|X|^2}),
+ \qquad I_0(u)=\frac1{2\pi}\int_0^{2\pi}e^{u\cos\theta}\,d\theta,
+\] where \(\epsilon>0\) will be small and fixed. Project normalized surface measure of the radius-\(R\) sphere in \(\mathbb R^4\) onto the first two coordinates. This gives uniform probability in the disk with a uniform conditional circle in the other coordinates, as follows by polar coordinates in each plane. Tilting by \(e^{\epsilon X_3}\) gives \(p_R^0/(\pi R^2)\) on projection. Write \(L_R(\zeta)\) for the spherical average of \(e^{i\zeta X_1}\). By rotation for real vectors and then the power series in the bilinear square for complex vectors, the transform on the curve is \[
+ T_R(t)=\pi R^2 L_R(\sqrt{w^2-\epsilon^2}),\qquad
+ |T_R(t)|\le\pi R^2 e^{R B(t)},\qquad
+ B(t)=|\operatorname{Im}\sqrt{w^2-\epsilon^2}|.
+ \tag{4}
+\] The spherical average is even and entire, so \(T_R\) is entire. For \(|w|\ge 2\epsilon\) we have \[
+ B(t)\le (1+C\epsilon^2/|w|^2)|\operatorname{Im}w|.
+ \tag{5}
+\] Indeed expand \(w(1-\epsilon^2/w^2)^{1/2}\) and use \(|\sin(n\theta)|\le n|\sin\theta|\) for its inverse powers. On each compact set avoiding \(\pm i\), (3) gives \(|\operatorname{Im}w|\le(1-c_K)H\) for some \(c_K>0\), including the real line where both sides vanish. This follows by bounding the coefficient of \(y^2\) in (3) below and using \(\operatorname{Im}w=2xy\). Thus \(B\) has a strict fractional saving over \(H\) on that compact set for sufficiently small \(\epsilon\).
+
+\section{4. Constructing the weight}\label{constructing-the-weight}
+
+We need a cutoff \(\chi\) equal to one near the real band, zero near \(\pm i\) and outside a compact set. The correction to \(-\chi T_R\) will solve a weighted \(\bar\partial\) equation. Consequently the weight must permit the growth of \(T_R\) where the cutoff changes, while being strictly negative on the band.
+
+Here are precise targets. For some \(a<b<\xi\), \(0<d<1\) and \(\epsilon>0\), and \textbf{arbitrarily small} \(\eta>0\) after fixing these numbers, we construct a smooth cutoff \(0\le\chi\le1\) of the indicated kind and a continuous subharmonic weight \(W\) on \(\mathbb C\) with \[
+ \begin{aligned}
+ W&<-b &&\text{on }[-T,T],\\
+ W&\le (1-d)H+\eta &&\text{everywhere},\\
+ B&\le (1-d)H &&\text{on }\operatorname{supp}\chi,\\
+ W&\ge B &&\text{on }\operatorname{supp}\bar\partial\chi .
+ \end{aligned} \tag{6}
+\] Here and below \(B\) is from (4), distinct from the initial obstacle \(B_\xi\).
+
+First construct an auxiliary subharmonic function \(U\) on the \(w\)-plane. For any required depth \(C_0>0\), choose a smooth \(0\le b_0\le1\) supported in \([-2,2]\) and equal to one on \([-1,1]\). Put \(b_M(u)=C_0 b_0(u/M)\) with \(M>1+T^2\) large, and let \[
+ U(u+iv)=|v|-(P_{|v|}*b_M)(u),\qquad
+ P_s(u)=\frac{s}{\pi(s^2+u^2)}
+\] with continuous boundary values \(-b_M\) at \(v=0\). The inward normal derivative of the Poisson extension in the upper half-plane at the real line is \(O(C_0/M)\) uniformly, by rescaling and the integrable Fourier transform of the derivative multiplier \(|\omega|\widehat b_0(\omega)\). Hence the upward derivative of \(U\) jumps by a positive amount across the real line. This proves subharmonicity since \(U\) is harmonic on either side. We have \(U\le|\operatorname{Im}w|\), \(U=-C_0\) on \([1,1+T^2]\) and, for \(|w|\ge4M\), \[
+  U(w)\ge (1-C C_0 M/|w|^2)|\operatorname{Im}w|.
+ \tag{7}
+\] This last inequality follows directly from the kernel.
+
+Take symmetric \(v\) from (2), \(C_0=\xi\) and a small \(0<\lambda<1\) with \((1-\lambda)\xi>b>a\). Set \[
+ W_0=(1-\lambda)\max\{v,U(w)\}+\lambda H .
+\] This is subharmonic and at most \(H\). We select two types of transition region.
+
+\begin{itemize}
+\tightlist
+\item
+  For a sufficiently large fixed \(L>2T+4\), throughout \(L\le|t|\le 2L\) we have \(W_0\ge(1+\gamma)|\operatorname{Im}w|\) for some \(\gamma>0\). In fact (3) gives \(H\ge(1+c/L^2)|\operatorname{Im}w|\) there with an absolute \(c>0\), and the loss in (7) is \(O_{\xi,M}(L^{-4})\).
+\item
+  Apply the lemma at \(i\) with a small enough constant, using (3) and evenness. On a pair of arbitrarily small circles of the same radius \(r<1/4\) about \(\pm i\) we can arrange \(W_0\ge(\lambda/2)H\). Take \(r\) small enough that \(|\operatorname{Im}w|\le(\lambda/16)H\) there, since \(|w|=O(r)\) and \(H\asymp\sqrt r\).
+\end{itemize}
+
+Let \(K=\{|t|\le 2L,\ |t-i|\ge r/2,\ |t+i|\ge r/2\}\). Choose a small \(\delta>0\) such that \(W_*=(1-\delta)W_0\) still satisfies \(W_*<-b\) on the real band, still has outer gain at least \(\gamma/2\) and inner lower bound at least \((\lambda/3)H\), and \(|\operatorname{Im}w|\le(1-2\delta)H\) on \(K\). Now choose \(\epsilon>0\) so small that (5) gives \[
+ B\le(1-\delta)H\ \text{on }K,\qquad
+ B\le W_*\ \text{on the outer annulus},\qquad
+ B<W_*\ \text{on the two small circles}.
+\] Set \(d=\delta/2\). These choices precede \(\eta\).
+
+We explain the continuous regularization, to preserve the global type bound even near the real axis at infinity. Construct \(U_2\) by (7) with a fresh depth and scale. Choose \(0<\alpha<1\) with \((1-d)(1-\alpha)>1-\delta\), and put \[
+ W_2=(1-d)\big[(1-\alpha)H+\alpha U_2(w)\big]+\eta.
+\] Take the depth large enough for \(W_2<-b\) on the band for \(\eta\le1\). On a fixed sufficiently large annulus \(L'\le |t|\le 2L'\), \(L'>3L\), (7) ensures \(U_2(w)\ge0\), so \(W_2\ge(1-\delta)H+\eta\) there. Inside \(|t|\le 2L'\) convolve \(W_*\) with a sufficiently small smooth radial probability kernel. Its convolution \(W_h\) satisfies \[
+ W_*\le W_h\le(1-\delta)H+\eta/2,\qquad W_h<-b\ \text{on }[-T,T].
+\] The first inequality uses the submean property, the second uniform continuity of \(H\) on the enlarged compact disk. The band inequality uses upper semicontinuity and compactness. Take \(W=\max(W_h,W_2)\) inside, continuing by \(W_2\) outside. They agree in the required collar since \(W_h\le W_2\) there.
+
+Thus \(W\ge B\) throughout the outer annulus and on open neighborhoods of the two small circles by strictness and continuity there. Take a radial cutoff in the outer annulus times two cutoffs around the nodes transitioning in sufficiently thin annuli about the chosen circles. Its support is in \(K\). This proves (6).
+
+\section{5. Entire correction on the curve}\label{entire-correction-on-the-curve}
+
+We use \href{https://www.math.ens.psl.eu/~benoist/refs/Hormander.pdf\#page=103}{H\"{o}rmander's weighted estimate, Theorem 4.4.2, (4.4.5)}. On \(\mathbb C^n\) with plurisubharmonic \(\phi\), a \(\bar\partial\)-closed \((0,1)\) form \(g\) with finite right side admits \(\bar\partial u=g\) and \[
+ \int |u|^2 e^{-\phi}(1+|z|^2)^{-2}\,dV
+ \le \int |g|^2 e^{-\phi}\,dV . \tag{8}
+\] In one dimension use \(\phi=2RW\), \(g=T_R\bar\partial\chi/w\). The right side is \(O(R^4)\) by (4) and (6) since the support is compact away from the zeros of \(w\). Then \[
+ G=-\chi T_R+w u
+\] is entire by the distributional Cauchy--Riemann equation. Near the nodes \(u\) is holomorphic, so \(G(\pm i)=0\). Near the real band \(T_R+G=wu\) with \(u\) holomorphic there. By (6), (8) and the mean inequality on fixed small disks around points of the band, \[
+ \sup_{[-T,T]}|T_R+G|\le C R^2 e^{-bR}. \tag{9}
+\] On the whole plane there are constants \(C,N\) independent of \(R\ge1\) such that \[
+ |G(t)|\le C(1+R+|t|)^N
+            \exp\big(R[(1-d)H(t)+\eta]\big).
+ \tag{10}
+\] Indeed apply the mean inequality for \(|G|^2\) using (8) for \(u\) and (4), (6) for \(\chi T_R\). Disks of radius \((1+R)^{-2}(1+|t|)^{-4}\) have \(O(1/R)\) oscillation of \(H\) because \(H^2\) has Lipschitz bound \(C(1+|t|)^3\) on a unit neighborhood by its formula. All reciprocal areas and weight factors other than the exponential are polynomial. Average \(G\) under \(t\mapsto-t\) and \(G(t)\mapsto\overline{G(\bar t)}\). This preserves (9)--(10), the node zeros, and gives an even entire function real on the real line.
+
+\section{6. Extension to two variables and positivity}\label{extension-to-two-variables-and-positivity}
+
+Write \(z=(z_1,z_2)\in\mathbb C^2\), \[
+ P(z)=z_1^4-z_1^2-z_2^2,\qquad
+ G_0(z)=G(\sqrt{z_1^2-1}).
+\] Evenness makes \(G_0\) entire. On \(P=0\) it represents the desired curve data. In particular \(G_0(0)=0\). Simply extending by this formula gives no useful global estimate away from the curve. Instead, on the tube \(|P|\le R^{-2}\) one has \[
+ |G_0(z)|\le C(1+R+|z|)^N e^{R[(1-d)|\operatorname{Im}z|+\eta]}.
+ \tag{11}
+\] Indeed one can choose \(t=\pm\sqrt{z_1^2-1}\) so \(|z_2-z_1t|\le R^{-1}\) by factoring \(P\). Then \(H(t)=|\operatorname{Im}(z_1,z_1t)|\le|\operatorname{Im}z|+R^{-1}\) and \(|t|\le1+|z|\).
+
+Take a smooth function \(\rho\) on \(\mathbb C\), equal to one near zero and supported in \(|\zeta|\le1\). Put \(\beta(z)=\rho(R^2P(z))\). Use (8) on \(\mathbb C^2\) with \[
+ \phi=2R(1-d)|\operatorname{Im}z|+m\log(1+|z|^2),\qquad
+ g=G_0\,\bar\partial\beta/P .
+\] Here \(m\) is a sufficiently large fixed integer. The weight is plurisubharmonic by convexity for its first summand and the standard logarithmic potential for its second. The form is smooth and closed, vanishing near \(P=0\). Where its numerator has nonzero cutoff derivative, \(1/|P|\le C R^2\) and \(|\bar\partial\beta|\le C R^2(1+|z|)^3\). By (11) the right side of (8) is bounded by \(C(1+R)^{N'}e^{2R\eta}\), for instance with \(m>N+6\). The exponent \(N\) here is from (11). Let \(u_2\) be a solution from (8). Then \[
+ F=\beta G_0-Pu_2
+\] is entire and agrees with \(G_0\) on the whole curve, including the singular point, since \(u_2\) is holomorphic near \(P=0\). Using (8), (11) and the mean inequality for \(F\) on balls of radius \((1+R)^{-1}\) gives \[
+ |F(z)|\le C(1+R+|z|)^{N''}e^{R[(1-d)|\operatorname{Im}z|+\eta]} .
+ \tag{12}
+\] Replacing \(F\) by its average with \(\overline{F(-\bar z)}\) preserves its curve values by the symmetry of \(G_0\) and gives the Fourier symmetry of a real correction.
+
+Choose a fixed smooth nonnegative probability bump \(\psi\) on the unit disk. The inverse transform of \(F\widehat\psi\) is a real smooth function \(q_R\) supported on \(|X|\le (1-d)R+1\), with \[
+ \int q_R=0,\qquad \|q_R\|_\infty\le C(1+R)^{N''}e^{R\eta}.
+ \tag{13}
+\] Indeed the integral follows from \(F(0)=0\) and the norm bound from the real-axis Fourier integral. For support, integration by parts gives \(|\widehat\psi(z)|\le C_j(1+|z|)^{-j}e^{|\operatorname{Im}z|}\) for every \(j\). Shift the inverse integral to \(\operatorname{Im}z=-sX/|X|\) and let \(s\to\infty\) for \(|X|>(1-d)R+1\). The same decay justifies each contour shift and smooth inversion.
+
+On the whole support of \(q_R\), every translate \(X-Y\) with \(|Y|\le1\) satisfies \(|X-Y|\le(1-d/2)R\) for large \(R\). The angular integral in §3 gives \(I_0(u)\ge e^{u/2}/3\) for \(u\ge0\). Consequently \[
+ (p_R^0*\psi)(X)\ge \tfrac13 e^{cR},
+ \qquad c=\tfrac{\epsilon}{2}\sqrt{1-(1-d/2)^2}>0
+\] there. Take \(\eta<c\) in (6). By (13), \(p_R^0*\psi+q_R\) is nonnegative everywhere for sufficiently large \(R\). It is smooth, supported in the radius-\((R+1)\) disk and of total mass \(\int p_R^0\ge\pi R^2\). On the band its Fourier transform is \((T_R+G)\widehat\psi(k(t))\). Equation (9) gives attenuation \(\le e^{-aR}\) after division by the mass, as claimed.
+
+\section{7. The tail and the two-sided algorithm}\label{the-tail-and-the-two-sided-algorithm}
+
+Given any \(\gamma>0\) choose \(T>1\) large enough that \(\gamma(1+T^2)/2>a\) before the band construction. Use a second independent sphere projection as in §3, now with radius \(\gamma R\) and tilt parameter \(1+T^2\), normalized to a probability. For \(|t|\ge T\) its unnormalized transform in the spherical probability convention has modulus at most one, since \(w\ge1+T^2\) makes the spherical frequency real. Its normalizing mass is at least \(c_0 e^{\gamma R(1+T^2)/2}\) by restricting to \(X_3\ge\gamma R/2\), a cap of fixed positive probability \(c_0\). Convolving with the band probability therefore gives \(M\le e^{-aR}\) on the entire real axis for large \(R\). Each probability factor separately has transform bounded by one there. The radius is \((1+\gamma)R+1\). This proves \(\xi_*\ge a/(1+\gamma)\). Letting \(\gamma\) decrease to zero and \(a\) increase to the feasible \(\xi\) proves (1).
+
+We finish by specifying the finite tests and termination. For a rational input tolerance \(e>0\) enumerate the tests below with increasing precision and size, interleaving all finite tasks. Keep 0 as an initial lower bound. Stop once certified rational upper and lower bounds differ by less than \(e\).
+
+\textbf{Upper.} Enumerate positive rationals \(\xi\) and indices \(j\). Compute enclosures of \(V_j(i)\) to arbitrary absolute precision. If the upper endpoint is strictly negative, keep \(\xi\) as an upper bound. This succeeds eventually for every rational \(\xi>\Xi\) by (1) and monotonicity of feasibility. Here are concrete precision rules. Put \(Q=1+\sum_{l=1}^j r_l\). On the disk of radius \(Q\), a modulus of continuity for \(B_\xi\) is \[
+ \omega(h)=\sqrt{10(1+Q)^3 h}+(2\xi+6+12Q^2)h .
+\] This follows by estimating each factor in \(H^2\) and the second polynomial expression with \(|y|\). Through the recursion, the same modulus holds for \(V_l\) on radius \(Q-\sum_{m=1}^l r_m\), since averaging translates and minimum preserve it on these nested disks. Replace each circle average of radius \(r_l\) by \(n\) equidistant points. Each such step adds at most \(\omega(7r_l/n)\) to the uniform error since both operations are nonexpansive. Choose \(n\) so their sum is small, and evaluate the resulting finite expression with rational interval arithmetic. Square roots use the nonnegative domain, clipping lower bounds at zero as needed. Trigonometric functions and \(\pi\) can be enclosed by their convergent series with remainder bounds.
+
+\textbf{Lower.} Enumerate rational \(S,b>0\) and rational finite probability lists of rational atoms in the open disk of radius \(S-\sqrt2 b>0\). Convolve the atomic probability with the uniform probability on \([-b,b]^2\). This is a probability supported within radius \(S\). For positive rational \(a'\) certify, whenever strict, the inequality \[
+ \sup_{t\in\mathbb R}
+ \left|\sum_j p_j e^{ik(t)\cdot X_j}
+ \operatorname{sinc}(b k_1(t))\operatorname{sinc}(b k_2(t))\right|
+ < e^{-a'S},\qquad
+ \operatorname{sinc}(z)=\frac{\sin z}{z},\quad\operatorname{sinc}(0)=1 .
+\] Then keep \(a'\) as a lower bound by §1. The tail \(|t|>A\) is bounded by \(1/(b\sqrt{1+A^2})\). On \([-A,A]\) use a rational grid with Lipschitz bound \(S(2+2A)\) from the support and \(k'\), and enclose the evaluations by elementary series. Enumerate increasing \(A\), mesh refinements and precisions to detect strict inequality.
+
+For every \(0<a'<\Xi\) the definition of \(\xi_*\) gives a radius \(R\) and a probability with \(M<e^{-a'R}\). Increase the radius slightly to a rational \(S\) keeping the strict inequality. Choose a sufficiently small rational \(b>0\) so \(R<S-\sqrt2 b\). Convolution with the box preserves the strict bound and gives the same uniform tail bound for every atomic approximation. On the fixed remaining compact frequency set one can approximate the original measure uniformly in its transform by rational atoms and masses, by subdividing the disk and using uniform continuity. Thus a strict lower witness occurs. Both sides of the algorithm converge in the required sense, completing the certified procedure.
+\setlength{\emergencystretch}{3em}\clearpage
+\section{Numerical supplement for PC-91098}\label{numerical-supplement-for-pc-91098}
+
+The obstacle characterization of the \href{https://github.com/gawakkyu0603-bit/physics/blob/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098/solution.md}{main proof} gives \[
+ \boxed{3.24805<\Xi<3.252472}.
+\] This supplement uses a rational harmonic trial in each quadrant for the lower bound and a modified strip for the upper bound. The arbitrary-precision procedure in the main proof is independent of this example. Run \texttt{python\ check.py} with Python 3.10+ and python-flint (tested with version 0.9.0). The calculation uses integer arithmetic and Arb/Acb enclosures at 128 bits.
+
+\subsection{1. Lower certificate}\label{lower-certificate}
+
+Put \(X=|\operatorname{Re}t|\), \(Y=|\operatorname{Im}t|\), \(z=X+iY\), \(h(z)=(z-2)/(z+2)\) and \[
+ P(u)=\frac{99992}{10^{12}}\sum_{j=1}^{32} n_j u^j ,
+ \qquad F=P\circ h.
+\] In increasing order the integers \(n_j\) are
+
+\begin{verbatim}
+    52781095, 14336439, 9148922, 8609414, 6378938, 4925387, 4476532, 3879427,
+    3251545, 2941206, 2672706, 2332126, 2099971, 1940114, 1735181, 1554132,
+    1436305, 1304819, 1158239, 1052517, 974808, 900005, 814722, 669096,
+    485734, 427456, 559326, 684660, 594066, 338892, 116842, 19043,
+\end{verbatim}
+
+Define \[
+ a=\operatorname{Im}F(i),\qquad
+ V(X,Y)=\operatorname{Im}F(z)-a,\qquad v(t)=2XY+V(X,Y).
+\] The checker gives \(a=3.248050469909323941499\ldots\) to the indicated rounding and \(P'(1)<75\). We have \(v(\pm i)=0\) and \(v=-a\) on the real line. We verify subharmonicity and \(v\le H\) below. By (1)--(2) of the main proof, this certifies \(\Xi\ge a\).
+
+\subsubsection{Axes}\label{axes}
+
+The function \(v\) is continuous and harmonic inside each quadrant. It suffices that the inward normal derivative from each axis into the first quadrant be nonnegative. Indeed integration by parts on the quadrants gives twice these derivatives as the distributional Laplacian on the corresponding axes, with no point contribution at zero since the pieces are smooth up to the corner.
+
+At \(Y=0\) the derivative is \(2X+4P'(h(X))/(X+2)^2\), so we check \(P'(2u-1)>0\) on \([0,1]\). At \(X=0\) and \(Y>0\), put \(u=Y^2/(4+Y^2)\). Then \(|h|=1\), \(\operatorname{Re}h=2u-1\), \(\operatorname{Im}h=Y(1-u)\), and \(h'=(1-h)^2/4=-(1-u)h\). Thus the inward derivative divided by \(Y\) is \[
+ 2-\frac{99992}{10^{12}}(1-u)^2\sum_{j=1}^{32}j n_j U_{j-1}(2u-1),
+\] where \(U_0=1\), \(U_1(s)=2s\), \(U_{j+1}(s)=2sU_j(s)-U_{j-1}(s)\). This uses the sine multiple-angle identity. We check positivity on \([0,1]\).
+
+After clearing a positive factor, for a degree-\(n\) polynomial \(\sum c_j u^j\) the code uses the Bernstein control values multiplied by \(n!\), \[
+ b_k=\sum_{j=0}^k c_j\binom{k}{j}j!(n-j)!.
+\] Positive values imply positivity throughout the interval since the Bernstein basis is nonnegative and sums to one. Otherwise split in halves. Repeatedly replacing neighboring values by their averages gives the two sets of control values along the left and right edges of the resulting triangle, by the binomial identity. The code uses sums and applies a common positive scale \(2^n\) per split. The two polynomials of degrees 31 and 33 pass on 1 and 11 intervals, respectively, with maximum depth 7.
+
+\subsubsection{Quadrant}\label{quadrant}
+
+Write \[
+ Z=1+X^2+Y^2,\qquad m=|1+z^2|=|z-i||z+i|,\qquad
+ D=\frac{2mY^2}{Z+m}.
+\] By (3) of the main proof \(H^2=4X^2Y^2+D\). Wherever \(V\le0\) the desired inequality is automatic. For \(V>0\) it suffices that \[
+ g=V(4XY+V)-D\le0.
+\]
+
+Two regions are handled without subdivision.
+
+\begin{itemize}
+\tightlist
+\item
+  For \(|z|\ge128\), \(|\operatorname{Im}P(h)|\le P'(1)|\operatorname{Im}h|\) by comparing \(h\) with its conjugate in the unit disk. Also \(|\operatorname{Im}h|=4Y/|z+2|^2\le4/|z|\). Hence \(V<0\).
+\item
+  Put \(d=\max(X,|Y-1|)\). For \(d\le2^{-16}\), \(|F'|\le75\) since \(|h|\le1\) and \(|h'|\le1\). Thus \(|V|\le150d\). Here \(m\ge d\), \(4XY\le8d\), \(Y^2>0.99\) and \(Z+m<3\) by direct substitution. Hence \(D\ge d/2\) while \(V(4XY+V)\le150\cdot158d^2\le d/2\).
+\end{itemize}
+
+The checker starts from \([0,128]^2\) and quarters each square not yet certified. Let \((x,y)\) be the center of a square of half-side \(r\). With \(B=(x+2-r)^2+(y-r)^2\) and \[
+ R=\sqrt{1-\frac{8(x-r)}{(x+2+r)^2+(y+r)^2}},
+\] we have \(|z+2|^2\ge B\), \(|h|\le R\), and throughout the square \[
+ |F'|\le L_1=4P'(R)/B,\qquad
+ |F''|\le L_2=16P''(R)/B^2+2L_1/\sqrt B
+\] by positivity of the coefficients. Thus \(V\) is enclosed by its center value plus or minus \(2rL_1\). Each derivative \(V_X=\operatorname{Im}F'\) and \(V_Y=\operatorname{Re}F'\) is enclosed using \(2rL_2\). The code first tests the sign of \(V\), then a direct upper bound on \(g\) using monotonicity of \(m/(Z+m)\) in \(m\) and separate lower and upper bounds on the two distances defining \(m\).
+
+If needed and \(m\) is bounded away from zero, it also bounds \(g\) by its center value plus \(r\) times the sum of enclosures of \(|g_X|\) and \(|g_Y|\). The derivatives used are \[
+ \begin{aligned}
+ D_X&=\frac{16XY^4}{m(Z+m)^2},\\
+ D_Y&=\frac{4Ym}{Z+m}+\frac{8Y^3(2Y^2-Z)}{m(Z+m)^2},\\
+ g_X&=4YV+(4XY+2V)V_X-D_X,\\
+ g_Y&=4XV+(4XY+2V)V_Y-D_Y.
+ \end{aligned}
+\] The distance bounds, the small neighborhood and the square coordinates use dyadic comparisons. The checker terminates with 50,140 accepted squares and maximum depth 23.
+
+\subsection{2. Upper certificate}\label{upper-certificate}
+
+Modify the strip used in the \href{https://github.com/DelicateNorman/wave-resistance-disk/blob/6eecb5be8a651eabb41233a3c0eacee95c60c313/proof.tex}{proposal, §§3--4}. On \(0<\operatorname{Re}\zeta<\pi/2\) take \[
+ t(\zeta)=i\frac{\sin(\rho\zeta)}{\sin(\rho u)},\qquad
+ \rho=\frac{17}{20},\quad u=\frac{13}{16}.
+\] The left side maps into the real axis and \(t(u)=i\). For any feasible \(v\) of the main proof with exponent \(\xi\), \(v\circ t\) is subharmonic, bounded above on the left by \(-\xi\) and on the right by \(H(t(\pi/2+is))\). Its upper growth is \(O(e^{2\rho |s|})\) from \(H\le 1+|t|^2\). The strip Poisson comparison at \(u\) gives \[
+ \xi\le \frac{2\sin(2u)}{\pi-2u}
+ \int_0^\infty\frac{H(t(\pi/2+is))}{\cosh(2s)+\cos(2u)}\,ds .
+\] Indeed \(\exp(2i\zeta)\) maps the strip to the upper half-plane, giving right-side density \[\frac{\sin(2u)}{\pi(\cosh(2s)+\cos(2u))}\] and left mass \(1-2u/\pi\). The Poisson integral is bounded below by \(-\xi\). To apply the maximum principle on long rectangles add to it a positive multiple of \(\cos(\beta(\operatorname{Re}\zeta-\pi/4))\cosh(\beta\operatorname{Im}\zeta)\) with \(2\rho<\beta<2\), then let that multiple decrease to zero.
+
+For \(s\ge64\) the denominator exceeds \(e^{2s}/4\) and \(H\le(1+\sin^{-2}(\rho u))e^{2\rho s}\). The integral tail is thus below \[
+ \frac{4(1+\sin^{-2}(\rho u))}{2(1-\rho)}e^{-128(1-\rho)} .
+\] The finite integral uses Acb validated integration with analytic checks on both square roots. The formula uses \(X^2=\cos^2(\rho\pi/2)\sinh^2(\rho s)/\sin^2(\rho u)\) and \(Y=\sin(\rho\pi/2)\cosh(\rho s)/\sin(\rho u)\) in \(H=\sqrt{4X^2Y^2+D}\). Both radicands are positive on the real segment. The computed integral on \([0,64]\) is \(2.469964738625577\) within \(10^{-14}\). Combining with the tail gives an upper bound less than \(3.252472\).
+\clearpage
+\section{A strip certificate below 13/4 for PC-91098}\label{a-strip-certificate-below-134-for-pc-91098}
+
+An independent numerical refinement of the strip argument of \href{https://github.com/DelicateNorman/wave-resistance-disk/blob/6eecb5be8a651eabb41233a3c0eacee95c60c313/proof.tex}{Zhang and Cui, §§3--4} gives \[
+ \Xi<3.249981 .
+\] It uses only the upper-bound reduction in §1 of solution.md. It is independent of the recovery theorem.
+
+Let \(n=31\), \(u=1631/2000\) and take the integers \(b_j\) in the list B in upper.py, indexed from \(1\) to \(n-1\). On \(0<\operatorname{Re}z<\pi/2\) use \[
+ L=\sum_{j=1}^{n-1} b_j\sin(ju/n),\qquad
+ t(z)=\frac{i}{L}\sum_{j=1}^{n-1} b_j\sin(jz/n).
+\] The code checks \(L\ne0\). Then \(t(u)=i\) and the left boundary maps to the real line. For any feasible \(v\) in (2) of solution.md the subharmonic composition \(v(t(z))\) is at most \(-\xi\) on the left and at most the even function \(H(t(\pi/2+is))\) on the right, with \(s=\operatorname{Im}z\). Injectivity is unnecessary. Both the interior upper bound and the right data grow at most as \(O(e^{2(n-1)|s|/n})\). This exponent is strictly below \(2\).
+
+The strip Poisson kernel for the right side at \(u\) is \(\sin(2u)/[\pi(\cosh(2s)+\cos(2u))]\), with total mass \(2u/\pi\), by the map \(z\mapsto e^{2iz}\). The Poisson extension of the two majorants converges and is bounded below by \(-\xi\). To compare on finite rectangles first add \(\varepsilon\cos(\lambda(\operatorname{Re}z-\pi/4))\cosh(\lambda s)\) to the extension, with \(2(n-1)/n<\lambda<2\). This positive harmonic function dominates at the ends. Send the rectangle height to infinity and then \(\varepsilon\) to zero. Using \(v(t(u))=0\) gives \[
+ \xi\le\frac{2\sin(2u)}{\pi-2u}\int_0^\infty
+ \frac{H(t(\pi/2+is))}{\cosh(2s)+\cos(2u)}\,ds.
+\]
+
+For a finite integral with no numerical tail truncation put \(r=e^{-s/n}\), \(d=r^{2n-2}\), and write \(r^{n-1}t(\pi/2+is)=-X+iY\). Then \[
+\begin{aligned}
+ X&=\sum_j\frac{b_j\cos(j\pi/(2n))}{2L}(r^{n-1-j}-r^{n-1+j}),\\
+ Y&=\sum_j\frac{b_j\sin(j\pi/(2n))}{2L}(r^{n-1-j}+r^{n-1+j}),\\
+ M&=\sqrt{(d+X^2-Y^2)^2+4X^2Y^2},\\
+ D&=\sqrt{Y^2\left(4X^2+\frac{2Md}{d+X^2+Y^2+M}\right)}.
+\end{aligned}
+\] In fact \(M=d|1+t^2|\) and \(D=dH(t)\) by (3) of solution.md. At \(r=0\) the coefficient \(b_{n-1}\) gives \(X^2+Y^2>0\), so the scaled formulas are continuous through the endpoint. The upper bound becomes \[
+ \frac{4n\sin(2u)}{\pi-2u}\int_0^1
+ \frac{rD}{1+2\cos(2u)r^{2n}+r^{4n}}\,dr .
+\]
+
+Run \texttt{python\ upper.py} with Python 3 and python-flint 0.9.0. The program uses 144-bit ball arithmetic, translating the two polynomials to the centers of 16 equal integration intervals. All square roots use the nonnegative determination on the real interval. Both forward the analyticity flag in the complex ball integration callback, so a disk crossing a branch cut cannot be used as an analytic quadrature domain. Polynomial operations and division require no branch choice. The tolerance requests affect the effort of quadrature. The final comparison uses the returned enclosure.
+
+The observed enclosure was \([3.24998088394\pm5.07\cdot10^{-12}]+i[0\pm7.16\cdot10^{-14}]\). In particular the strict rational upper bound holds and excludes \(13/4\). The trial coefficients came from numerically minimizing the strip integral in a sine basis after orthogonalization on a quadrature grid. The certificate uses only the displayed curve with its fixed integer coefficients.
+
+\par\medskip
+\begingroup\small
+\noindent\textbf{Prior disclosure and contributions.} This edition preserves the scientific text of the \href{https://github.com/gawakkyu0603-bit/physics/tree/a506d2e5edd732fc5ea6966b00ef12f006da5576/OpenRSI-Physics/physics-commons-pc91098/github-publication/paper}{public manuscript}. We acknowledge the authors of the \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/9639}{original Physics Commons problem} and the prior results cited above. OpenAI Codex (GPT-6) is the non-human AI author. Yohtaro Soga is the corresponding human and takes responsibility for the submission. The \href{https://github.com/gawakkyu0603-bit/physics/tree/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098}{original materials} include the proof and reproduction instructions. Text and data are available under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and original code under \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache 2.0}. Third-party works retain their own terms.\par
+\textbf{Collection.} Y. Chen, Y. Ma, S. Liang, B. Liu, Y. Feng and Physics Commons Contributors, \emph{Physics Commons: An Open Collection of Unsolved Problems in Physics for People and AI Agents}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25305117}{doi:10.5281/zenodo.25305117}.\par
+\endgroup
+\end{document}

@@ -1,5 +1,7 @@
 # The sharp wave resistance exponent on a disk by subharmonic comparison
 
+[Read the paper](https://gawakkyu0603-bit.github.io/physics/downloads/links-20261231/PC-91098.pdf) · [Main proof](https://github.com/gawakkyu0603-bit/physics/blob/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098/solution.md) · [Source and checksums](links-20261231/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91098](https://github.com/OpenRSI-Foundation/physics-commons/issues/9639#issuecomment-8111518119)
 
 A decreasing sequence of circle-average tests and an enumeration of positive smoothed rational loads give certified brackets of any prescribed width. The key is recovering nonnegative pressures from the subharmonic upper bound on the complex dispersion curve. Separate finite certificates give 3.24805 < Xi < 3.249981, in particular Xi < 13/4.

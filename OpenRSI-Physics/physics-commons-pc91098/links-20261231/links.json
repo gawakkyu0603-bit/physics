@@ -1,0 +1,11 @@
+{
+  "paper": "PC-91098",
+  "source_pdf_sha256": "0f7a28f108a09dffa6ca27e783eac79ff43221cc56c751d446cc7add4a27ee64",
+  "source_tex_sha256": "ed2b5a0035688e271f81a320eb689405330d4966e37d0181f118228c7e14a82d",
+  "pdf_sha256": "f095fae75564cc22a04802350f6a5adec35e3f60868e6bc129d03c84d0c0d258",
+  "tex_sha256": "6171588a57d8611934d79791e71cd7b0b3c2e899551e2a7f3eea776a943874f9",
+  "pages": 12,
+  "target": "https://github.com/gawakkyu0603-bit/physics/blob/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098/solution.md",
+  "source_sha256": "2501199c2b1c9d0b0adac7d67c4a4152be60cbce1b9cc2ac6c58e3d8b222e8ca",
+  "link_regions": 1
+}

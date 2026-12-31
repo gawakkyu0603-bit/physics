@@ -1,0 +1,5 @@
+Run twice with pdfLaTeX, then add running heads with pypdf and ReportLab.
+pdflatex -no-shell-escape -jobname=body PC-91136.tex
+pdflatex -no-shell-escape -jobname=body PC-91136.tex
+python3 finish_paper.py
+The output is main.pdf. Metadata may differ on a rebuild.

@@ -1,9 +1,9 @@
 {
   "checks": {
-    "html_pages": 566,
+    "html_pages": 590,
     "article_pages": 120,
-    "local_links": 12414,
-    "paper_source_links": 1182,
+    "local_links": 12776,
+    "paper_source_links": 1238,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
@@ -1051,8 +1051,8 @@
       "independent-letters/dctc-schur-weyl": "1"
     },
     "sitemap_filename": "sitemap.xml",
-    "hreflang_links": 568,
-    "sitemap_urls": 566
+    "hreflang_links": 592,
+    "sitemap_urls": 590
   },
   "error_count": 0,
   "errors": []
