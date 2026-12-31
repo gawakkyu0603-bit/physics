@@ -1,0 +1,4 @@
+1669 distinct lengths including zero
+Second derivative of the limiting local cost, divided by B, is at most -1/2 on [3/4,5/4]
+201 Fourier energies and flux pairings passed
+Riccati and inversion coefficient checks passed

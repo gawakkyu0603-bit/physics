@@ -1,0 +1,4 @@
+Degree-four identity on 625 interpolation nodes passed
+Raw determinants 11/4 75/4
+Direct second-derivative checks 1365
+Block overlap tests through q=600 passed

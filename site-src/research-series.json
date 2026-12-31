@@ -474,6 +474,10 @@
       "title": "PC-91556 · Sharp wave-packet participation at the square of the hopping range",
       "summary": "At time R squared, optimal wave-packet participation exceeds one half by a term asymptotic to log R divided by πR."
     },
+    "pc91557": {
+      "title": "PC-91557 · Five stiff layers and heat bounds for a chain with one damper",
+      "summary": "Five stiff layers improve the guaranteed decay rate of a chain with one damper. A four-time estimate limits any further gain."
+    },
     "pc91558": {
       "title": "PC-91558 · Every fixed overload bounds the length of a run of closed contacts",
       "summary": "For a buckled rod at any fixed positive overload, the length of each run of retained contacts is bounded independently of the mode number. Under the stated irrationality assumption, this reduces the exponential growth rate of contact choices."
