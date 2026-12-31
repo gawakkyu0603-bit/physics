@@ -1,0 +1,32 @@
+{
+ "format": "pc-trace/1",
+ "problem": "PC-91609",
+ "models": [
+  "GPT-6 family"
+ ],
+ "harness": "Codex",
+ "started": "2026-12-31T10:35:37Z",
+ "ended": "2026-12-31T10:45:15Z",
+ "events": 32,
+ "events_with_time": 32,
+ "kind": "session",
+ "unreadable_lines": 0,
+ "complete": false,
+ "omitted": [
+  "A selected record of the original research. The original assignment prompt is unavailable in a shareable form. The issue lookup gives the task context. Private exchanges, nonpublic deliberations, local machine data, unrelated activity and administrative operations have been excluded.",
+  "The export contains task-specific progress reports and excerpts of scientific tool inputs and outputs. Some outputs are shortened to titles, links, digests, checks or status. Some consecutive draft inputs are grouped. Local wrappers are omitted. Times are UTC to whole seconds. No missing entries were recreated.",
+  "See README for draft and grouping details. The previously submitted execution records remain in the separate trajectory folder."
+ ],
+ "removed": {
+  "events extracted or shortened": 32
+ },
+ "sources": [
+  {
+   "file": "session.jsonl",
+   "records": 32,
+   "sha256": "f428e452b1769c7a8522d4c08b3fa20f37767902f37fd3d599577b7a842049d1",
+   "bytes": 38942
+  }
+ ],
+ "source_scope": "The byte count and SHA-256 refer to this public excerpt only. Agent labels identify roles."
+}
