@@ -1,0 +1,8 @@
+Python 3.14.11
+Exact energy, transfer determinants and paired sine sums: 40 passed
+cos=1, sin=0, W_48=0.679383873381
+cos=0.6, sin=0.8, W_48=0.696789752275
+cos=0, sin=1, W_48=0.718778209265
+cos=-1, sin=0, W_48=0.747285995574
+Physical example: 4 floating-point comparisons passed
+

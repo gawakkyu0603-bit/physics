@@ -1,0 +1,18 @@
+# PC-91549 — Review of the full-range curvature certificate
+
+Reviewed 31 December 2026, 07:28–07:33 UTC. I compared the candidate proof with [the question](https://github.com/OpenRSI-Foundation/physics-commons/issues/15653) and [Zhang and Cui, fixed source, §§2–6](https://github.com/DelicateNorman/resetting-quantile-curvature/blob/fd4d6b6c8a69bf05a60193b502c6aa73dc953f40/proof.md). I found no remaining mathematical gap in the reviewed argument. This is an internal second-agent review. The result relies on the correctness of real-ball arithmetic and remains subject to expert review.
+
+## Large time and high rate
+
+- I checked the regularized cut, the two derivatives of the repeated-node divided differences, the jet quotient rule and the reciprocal-variable tail in tail.py. The series tail estimates are below $9\cdot10^{-44}$ for the divided differences and $1.1\cdot10^{-20}$ for the Bernoulli series, using the stated geometric ratios. Both are covered by the added radii. The small-variable branch is guarded on the whole box.
+- For $J=tq_{ty}$ the coefficient of the undifferentiated kernel is $2x(x^2+w^2-1)$. Replacing its magnitude by $2x(x^2+w^2+1)$ is essential when $x<1$. The corrected text and program both use $h+1$. The curvature expression multiplied by $N/t$ is $N(U-p'M/p)+2MV+(k^2/N)M^2W$. Here $N=-L_t>0$ follows analytically from the positive hitting density. This justifies the branch dropping a strictly positive $W$ term even if the ball for $N$ reaches zero.
+- For $x\ge6$ I checked the change from scaling by $k$ to scaling by $y$, including the factor $\delta^2$ in $U$. The bound $20x^4g<6.1\cdot10^{-12}$ suffices. The enclosure for $W$ contains zero, so scaling it by 20 covers $0<k^2/N\le20$. No actual time at $k=0$ is required. The limiting boxes include the zero-rate endpoint.
+- In the pole band $4\le y\le20$, $z\ge y+20$, the stated bounds for the cut and its scaled derivatives are below $2.6\cdot10^{-6}$ absolutely and $7\cdot10^{-6}$ after division by $\lambda t$. I checked the factors $a'/w,a''/w$ and the sign of the mixed derivative. For $y\ge20$ the analytic bound from short.md applies at $yt\ge1.9$. At $rt^2>4$ one has $yt>2\sqrt{1-e^{-y}}$, as needed for the high-rate join. I also rechecked the first-CDF-term score and variance bounds, the endpoint contribution at $m=2$ and the perturbation of the five normalized entries.
+
+## Reproduction and coverage
+
+With Python 3.14.11 and python-flint 0.9.0 I reran check_short.py, tail.py and large.py. All passed. The respective box counts were 3, 273, 7419, 1433 and 29. A further run with the original 90-bit constants and 120-bit subsequent arithmetic changed the split ratios to 1, 1, 8, 0.3 and 2 and enlarged the far endpoint to 0.17. It passed with counts 3, 273, 5712, 1438 and 21. The scripts accept a subdivision only after both children pass.
+
+I verified the dyadic strip endpoints and rate-coverage inequalities independently with rational arithmetic, and checked all 140 listed strips and their totals in verification.txt. The 13199 rectangles cover the intermediate region through the required joins. The records sum to 93260 accepted rate subintervals and 73680 retained CDF terms. The Cauchy bound uses $2m\sqrt{ad}$ whenever the branch comparison is inconclusive. The earlier ambiguous description has been corrected. The moment recurrence, falling-factorial tail bounds and determinant signs agree with the code.
+
+My direct rerun of the compact Taylor calculation sampled the first, middle and last rate rectangles in strips $(-7,20),(-7,31),(-6,18),(-5,31),(-2,17),(0,25),(1,31)$. All 21 passed. For the rest of the compact sweep I verified its coverage, code and saved output without rerunning every rectangle myself.

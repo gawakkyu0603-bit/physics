@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91547",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T07:06:34Z",
+  "ended": "2026-12-31T07:19:48Z",
+  "events": 12,
+  "events_with_time": 12,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Pairs 1 to 3 and 5 are exploratory numerical tests. Pair 1 retains only the first ten output lines. Pair 4 is the first coefficient checker before the extension. Pair 6 is an excerpt from a draft write.",
+    "Only selected tool inputs and outputs of the original solver. Empty JSON objects indicate patch responses. Drafts and experiments are historical. Use the final proofs and scripts for verification. Wrappers, other work, private content, user messages, other agents and machine metadata omitted."
+  ],
+  "removed": {
+    "wrappers and metadata": 12
+  },
+  "sources": [
+    {
+      "file": "solver.jsonl",
+      "records": 12,
+      "sha256": "f4641b9fce2159c2b2cbff60ab61bc81735f93204329b0a9047ef3fff1c497be"
+    }
+  ],
+  "source_scope": "SHA-256 of the released session.jsonl bytes. Timestamps truncated to UTC seconds."
+}

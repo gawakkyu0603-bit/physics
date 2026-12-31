@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91549",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T07:11:20Z",
+  "ended": "2026-12-31T07:29:19Z",
+  "events": 18,
+  "events_with_time": 18,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected mathematical tool inputs and responses from the solver. Pairs 1, 3 and 6 are draft excerpts. Pair 2 includes a check run, pair 4 is an early Taylor implementation, pair 7 is a floating-point estimate. The other pairs record edits to the domain and bounds. Empty JSON objects are responses to file edits. Wrappers, unrelated output, private content, other sessions and system metadata were omitted. For the final certificate use the code and verification.txt."
+  ],
+  "removed": {
+    "wrappers and metadata": 18
+  },
+  "sources": [
+    {
+      "file": "solver.jsonl",
+      "records": 18,
+      "sha256": "961ceee4d8f0115af0de5b2af6fdbb522796f007ed034835d8ec57072e9cb808"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}

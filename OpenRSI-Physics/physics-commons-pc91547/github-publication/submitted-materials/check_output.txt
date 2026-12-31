@@ -1,0 +1,6 @@
+PASS: independent embedded-walk and simplex coefficients vs. formula (3)
+Exact rational modes = 12   N = 0..48   k = 1..18
+Coefficient comparisons including (5) = 10584
+PASS: shifted series bound (4), leading signs, analytic constants
+PASS: primitive estimate constants and large-time strict margin
+Scope: finite checks, not an official checker or a proof of the general claim.
