@@ -1,5 +1,7 @@
 # Sharp resolution of the primordial oscillation from noisy Wilson coefficients
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000037) · [aixiv.261231.000037v1.0](https://aixiv.science/abs/aixiv.261231.000037v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91127.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91127](https://github.com/OpenRSI-Foundation/physics-commons/issues/9794#issuecomment-8114469685)
 
 The limit is 2Y/sinh(pi Y), where Y > 1 is specified by equations (1) and (2) of the proof. It lies strictly between 0.08459146592637892455 and 0.08459146592637892456. Simultaneous control of polynomial growth on the interval, on the circle and at infinity gives the sharp transition. The formula extends to tolerances exp(-tau N) for 0 < tau < log(3+sqrt(8)).

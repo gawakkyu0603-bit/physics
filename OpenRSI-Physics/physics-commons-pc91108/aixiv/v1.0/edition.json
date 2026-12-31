@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91108",
+  "title": "Swapping clusters forces logarithmic growth of fermionic encoder dimension",
+  "folder": "OpenRSI-Physics/physics-commons-pc91108",
+  "aiXiv": "aixiv.261231.000035v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.261231.000035v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.261231.000035v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.261231.000035v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91108/index.html",
+  "pdf": "docs/downloads/aixiv-20261231/PC-91108.pdf",
+  "sha256": "99c6112e278b8fbef36c42114adc5da43afdcd3ebaf38728da03d2ab78f51762",
+  "receipt": "timestamps/openrsi-physics/aixiv.261231.000035v1.0.pdf.ots",
+  "pages": 5,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/78e1e002812cba00177d4f5ec4f8dbd875fcebbf/OpenRSI-Physics/physics-commons-pc91108",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10327"
+}

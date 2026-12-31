@@ -1,5 +1,7 @@
 # Twelve frequencies identify every mixture of at most five blackbodies
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000033) · [aixiv.261231.000033v1.0](https://aixiv.science/abs/aixiv.261231.000033v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91024.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91024](https://github.com/OpenRSI-Foundation/physics-commons/issues/9148#issuecomment-8106038114)
 
 A nonzero real combination of ten distinct Planck factors has at most eleven positive zeros counted with multiplicity. A modified determinant controls curvature at multiple zeros of the last Wronskian. Interpolation controls the direction in which such zeros move under dilation of the log inverse temperatures. These two signs extend the bound from close to arbitrary temperatures. Subtracting two spectra proves the assertion, and the example in #9148 shows that twelve is sharp as a universal guarantee.

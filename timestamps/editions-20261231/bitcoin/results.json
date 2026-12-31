@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-31T07:02:33.250429+00:00",
+  "sources": [
+    "https://mempool.space/api/",
+    "https://blockstream.info/api/"
+  ],
+  "proofs": [
+    {
+      "file": "pc-90992-v2-assets.sha256.ots",
+      "sha256": "fbefa0b326b459b26762656b5f2f029b5e19457af5038cdf1968de2531be884d",
+      "ots_sha256": "fabcfec31e779bc1793c0641c38d45e1bf1a690c1cf97443607caf54d61892ed",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982406,
+          "confirmations": 6,
+          "tips": [
+            982411,
+            982411
+          ],
+          "hash": "00000000000000000002135c8a2753d245873940257874093145b2fa08851906",
+          "header": "00c00223c8026fd2e77be7f62fc4bbc9352e93ca04a93de8b7c8010000000000000000004735800662c31b6c89acf81c5eec16f23232aabcb9dc0f52b0431a3d4cfd330ab3f4356bda3802171db93108"
+        }
+      ]
+    },
+    {
+      "file": "pc-90992-v2.pdf.ots",
+      "sha256": "41b0c25c228efd3260c1187ffcd8c78f9d3b9020a0d99f81151d3273d95b69e9",
+      "ots_sha256": "6f6cafd8cb09073e4e2b09c088cb3c7f9b2b82ff059c622666adfc81ab97c781",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982406,
+          "confirmations": 6,
+          "tips": [
+            982411,
+            982411
+          ],
+          "hash": "00000000000000000002135c8a2753d245873940257874093145b2fa08851906",
+          "header": "00c00223c8026fd2e77be7f62fc4bbc9352e93ca04a93de8b7c8010000000000000000004735800662c31b6c89acf81c5eec16f23232aabcb9dc0f52b0431a3d4cfd330ab3f4356bda3802171db93108"
+        }
+      ]
+    }
+  ]
+}

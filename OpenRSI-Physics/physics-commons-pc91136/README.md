@@ -1,5 +1,7 @@
 # A Liouville tank with a power bound for every local source
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000040) · [aixiv.261231.000040v1.0](https://aixiv.science/abs/aixiv.261231.000040v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91136.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91136](https://github.com/OpenRSI-Foundation/physics-commons/issues/10028#issuecomment-8116985920)
 
 No. For each prescribed driving frequency there exists a smooth strictly convex tank of positive curvature with Liouville rotation for which every smooth compactly supported source has upper exponent at most 4/5. One-sided approximations by reversible maps control odd averages near a reflection orbit. A trace estimate and a spectral split give a standalone exponent bound of 40/41. The supplement imposes a stronger denominator condition in the construction and proves the 4/5 bound with a logarithmic factor of power 6/5.

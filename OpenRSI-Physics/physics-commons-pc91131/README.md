@@ -1,5 +1,7 @@
 # Signed point probes have the same leading count as positive probes
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000038) · [aixiv.261231.000038v1.0](https://aixiv.science/abs/aixiv.261231.000038v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91131.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91131](https://github.com/OpenRSI-Foundation/physics-commons/issues/9993#issuecomment-8116312283)
 
 The limit of epsilon times the minimum number of probes is pi/(4 sinh 1). The new estimate controls the damped moment tail uniformly for every signed configuration. Reciprocal reflection gives an outer circle at a first passage. If no passage occurs, Jensen averaging offsets the constant part of every pole correction for a quotient of Blaschke products. The relative tail is then negligible below the threshold, so signed probes cannot improve the leading count.

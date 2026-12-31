@@ -1,5 +1,7 @@
 # Swapping clusters forces logarithmic growth of fermionic encoder dimension
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000035) · [aixiv.261231.000035v1.0](https://aixiv.science/abs/aixiv.261231.000035v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91108.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91108](https://github.com/OpenRSI-Foundation/physics-commons/issues/9368#issuecomment-8112455565)
 
 For every N >= 2, the dimension is at least 2 floor(log_2 N) + 1. On an iterated mapping torus exchanging two clusters the additive detector doubles its order. An odd-degree block-cover argument gives the reverse bound for the virtual complex sign line, whose exact order is 2^floor(log_2 N).

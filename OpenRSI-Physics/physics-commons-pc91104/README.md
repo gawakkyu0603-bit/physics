@@ -1,5 +1,7 @@
 # The universal core threshold for collinear three-vortex scattering
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000034) · [aixiv.261231.000034v1.0](https://aixiv.science/abs/aixiv.261231.000034v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91104.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91104](https://github.com/OpenRSI-Foundation/physics-commons/issues/9725#issuecomment-8112291478)
 
 The threshold satisfies 0.62774388432182114186 < q_* < 0.62774388432182114187. Compactness and first variations show that a last contact forces an uncut stretched exponential. A strict crossing reduces the universal question to scalar shape tests with arbitrary precision. In particular all admissible cores at q=1 satisfy the inequality.

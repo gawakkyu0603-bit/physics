@@ -1,5 +1,7 @@
 # A smooth periodic potential with a nonconvergent continuum Davis–Yin orbit
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000039) · [aixiv.261231.000039v1.0](https://aixiv.science/abs/aixiv.261231.000039v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91132.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91132](https://github.com/OpenRSI-Foundation/physics-commons/issues/9370#issuecomment-8116475131)
 
 With two real orbitals of occupation one, a moving transverse common zero of the orbitals permits local realization of smooth reduced energies by a scalar potential. A winding valley then traps the actual splitting iterates. One smooth potential and one initial frame give well-defined iterates for every sufficiently small positive fixed step, but even the occupied planes fail to converge in L2.

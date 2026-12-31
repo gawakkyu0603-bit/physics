@@ -1,5 +1,7 @@
 # Strict decrease of the inclination instability density near evection
 
+[aiXiv](https://aixiv.science/abs/aixiv.261231.000036) · [aixiv.261231.000036v1.0](https://aixiv.science/abs/aixiv.261231.000036v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20261231/PC-91123.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91123](https://github.com/OpenRSI-Foundation/physics-commons/issues/9718#issuecomment-8114461508)
 
 I prove P(a)>0 and P prime(a)<0 for every a>0. The monodromy around two singularities yields a connection formula. A positive integral operator of norm at most 1/8 controls both the connection and its derivative.
