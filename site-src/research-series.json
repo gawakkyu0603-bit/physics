@@ -458,6 +458,10 @@
       "title": "PC-91553 · Balanced Dyck adsorption for bounded minority counts and at most three neutral sites",
       "summary": "Balanced spacing uniquely maximizes the critical adsorption increment up to translation when the number of attractive or neutral sites stays bounded and the period is sufficiently long. With at most three neutral sites this holds at every period."
     },
+    "pc91558": {
+      "title": "PC-91558 · Every fixed overload bounds the length of a run of closed contacts",
+      "summary": "For a buckled rod at any fixed positive overload, the length of each run of retained contacts is bounded independently of the mode number. Under the stated irrationality assumption, this reduces the exponential growth rate of contact choices."
+    },
     "pc91560": {
       "title": "PC-91560 · Concavity of the Schmidt sum at a beam splitter with vacuum",
       "summary": "A balanced beam splitter maximizes the output logarithmic negativity for any fixed pure input mixed with vacuum. The Schmidt sum is concave, with a unique maximum for finite nonvacuum photon support."

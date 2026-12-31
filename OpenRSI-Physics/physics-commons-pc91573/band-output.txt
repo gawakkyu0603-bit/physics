@@ -1,0 +1,4 @@
+Inverse exponent interval [2, 61/20]
+Cells 26994 subdivisions 6748 max depth 19
+Leaves [('det', 2524), ('jet', 11233), ('multi', 174), ('r1', 816), ('r23', 2943), ('r4', 1275), ('sign', 586), ('sign1', 695)]
+PASS

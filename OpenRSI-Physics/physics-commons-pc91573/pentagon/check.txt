@@ -1,0 +1,6 @@
+Patch 0 Jacobian determinant [-1.481e+5 +/- 36.6]
+Patch 1 Jacobian determinant [1.750e+6 +/- 4.68e+2]
+Patch 2 Jacobian determinant [-0.00046 +/- 2.78e-6]
+Cells 36290 subdivisions 9072 max depth 29
+Leaves [('ad', 2072), ('det0', 8207), ('det1', 2972), ('det2', 4085), ('det3', 2400), ('det4', 239), ('patch0', 59), ('patch1', 25), ('patch2', 2), ('r1', 1400), ('r23', 3851), ('r4', 787), ('sign', 530), ('sign1', 589)]
+PASS

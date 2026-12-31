@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91558",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T09:11:21Z",
+  "ended": "2026-12-31T09:15:37Z",
+  "events": 8,
+  "events_with_time": 8,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Two exploratory calculations and two selected mathematical draft writes from the original solver. The first calculation omits the tilt contribution. The second uses the same code with the tilt correction appended. Empty objects record successful edits. Private material, other actions, file paths, metadata and wrappers omitted."
+  ],
+  "removed": {
+    "wrappers and metadata": 8
+  },
+  "sources": [
+    {
+      "file": "excerpts.jsonl",
+      "records": 8,
+      "sha256": "e7c02527f9f81507c72fb129fc969c2bd4de9566536ee7b423153fb9b5cf1d3d"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}
