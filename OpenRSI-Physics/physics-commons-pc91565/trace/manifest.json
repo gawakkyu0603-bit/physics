@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91565",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T07:06:18Z",
+  "ended": "2026-12-31T07:09:19Z",
+  "events": 12,
+  "events_with_time": 12,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Only six timestamped numerical and symbolic tool input/output pairs from the original lead session. The first five are exploratory. The last pair gives the original exact certificate implementation and result before a guard change. Wrappers, other work, user prompts, private content, other agents, publication tasks and machine metadata are omitted. One exploratory output was truncated at collection."
+  ],
+  "removed": {
+    "execution wrappers and metadata": 12
+  },
+  "sources": [
+    {
+      "file": "lead.jsonl",
+      "records": 12,
+      "sha256": "a5a0e03717804cb0872d3ca64fa36480cbe9ae6aa9aee7de10b58a095bdc67de"
+    }
+  ],
+  "source_scope": "SHA-256 covers the released UTF-8 session.jsonl lines, including LF. UTC timestamps."
+}
