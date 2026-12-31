@@ -490,6 +490,10 @@
       "title": "PC-91572 · Absolute convergence in the branch variable for the honeycomb matching entropy",
       "summary": "An absolute bound on connected loop contributions controls the honeycomb matching entropy with a complex weight for branching. A local ratio converges with an explicit error before truncation in edge count."
     },
+    "pc91573": {
+      "title": "PC-91573 · Reflection and bifurcation in equilateral five-body configurations",
+      "summary": "For exponents from 2 through 3.05 the equilateral five-body problem has three shapes, including crossings. In the symmetric convex family the count changes from one to three just above a critical exponent near 3.12037."
+    },
     "pc91574": {
       "title": "PC-91574 · A computable sharp limit for critical-current ambiguity from transmission moments",
       "summary": "The largest critical-current ambiguity for short Josephson junctions with n matching power sums is asymptotic to C/n². The limit has a certified evaluation procedure and satisfies 0.3905 < C ≤ 1.125."

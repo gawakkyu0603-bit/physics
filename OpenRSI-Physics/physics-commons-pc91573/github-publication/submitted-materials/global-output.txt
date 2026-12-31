@@ -1,0 +1,4 @@
+central strip Counter({'third_boxes': 5307, 'isolated_boxes': 1426, 'isolated_depth': 18, 'third_depth': 12})
+left Counter({'third_boxes': 5307, 'left_boxes': 1841, 'isolated_boxes': 1426, 'left_depth': 22, 'isolated_depth': 18, 'third_depth': 12})
+middle Counter({'third_boxes': 5307, 'left_boxes': 3556, 'isolated_boxes': 1426, 'left_depth': 22, 'isolated_depth': 18, 'third_depth': 12})
+complete Counter({'third_boxes': 5307, 'left_boxes': 3556, 'isolated_boxes': 1426, 'right_boxes': 447, 'left_depth': 22, 'isolated_depth': 18, 'third_depth': 12, 'right_depth': 12})

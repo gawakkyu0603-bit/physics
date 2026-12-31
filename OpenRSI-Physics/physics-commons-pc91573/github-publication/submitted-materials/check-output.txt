@@ -1,0 +1,5 @@
+P ((0 + 0*sqrt(5)), (5 + 5*sqrt(5)), (10 + 2*sqrt(5)), (4 + 4*sqrt(5)), (32 + 32/5*sqrt(5)))
+F3 ascending in A-3: [(-116 + 142/5*sqrt(5)), (-78 + 26*sqrt(5)), (-10 + 4*sqrt(5))]
+corrected F4 ascending in A-3: [(-2617/60 + 2281/60*sqrt(5)), (-219/4 + 1741/60*sqrt(5)), (-187/12 + 91/12*sqrt(5)), (-5/4 + 7/12*sqrt(5))]
+3.120368562858 < Ac < 3.120368562859
+All exact tests passed.

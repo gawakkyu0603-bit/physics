@@ -1,0 +1,494 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Reflection and bifurcation in equilateral five-body configurations},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries CELESTIAL MECHANICS / CENTRAL CONFIGURATIONS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Reflection and bifurcation in\\equilateral five-body configurations\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 09:49:02 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091573/}{PC-91573}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15900}{Issue \#15900}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Theorem (computer-assisted).} Let \(2\le k\le61/20\) be real. Suppose five distinct planar points \(q_i\) satisfy \(|q_{i+1}-q_i|=1\) cyclically. Crossings are allowed. For positive \(m_i\) summing to one, center of mass \(c\) and common \(\lambda>0\), assume \[
+\sum_{j\ne i} m_j\frac{q_j-q_i}{|q_j-q_i|^k}=-\lambda(q_i-c).
+\] Then a line reflection preserves the physical mass distribution and induces a reversal of the cycle.
+
+The exponent is the power in the denominator of the \textbf{vector} interaction. The interval includes the relative-equilibrium equations for point vortices with positive circulations (\(k=2\)), Newtonian gravitation (\(k=3\)), and an open neighborhood of the Newtonian exponent. The count below uses this symmetry theorem. The bifurcation and global count sections use the letter \(A\) for the same exponent \(k\).
+
+\textbf{Scope and prior result.} \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15739}{PC-91573} asks about \(k=3\). \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15862}{Qian's earlier submission 15862} already gives a computer-assisted proof at that exponent using the complementary ordering and relabeling below. The contribution here is uniform control over the continuous exponent interval. We use the two-term equations of \href{https://arxiv.org/pdf/2112.06755}{Deng and Hampton}, equation (4), and reduce the remaining constraints to a linear system with five rows. After relabeling, two adjacent lengths are exchanged. A directional derivative excludes distinct exchanged roots, even if a symmetric root moves with \(k\). The calculation bounds the values and the directional derivatives as functions of \(k\) with rigorous Taylor remainders.
+
+\section{1. Necessary equations and zero factors}\label{necessary-equations-and-zero-factors}
+
+Number the vertices from zero, take \(p_i=q_{2i}\) modulo 5, and relabel the masses in the same order. Write \([u,v]\) for the oriented planar determinant. Then \[
+|p_{i+2}-p_i|=1,\quad E_i=p_{i+1}-p_i,\quad
+a_i=|E_i|,\quad d_i=a_i^{-k}-1,\quad D_i=[E_i,E_{i+1}].
+\] With \(c\) the center of mass, subtraction of the unit interaction \(c-p_i\) gives \[
+F_i=m_{i+1}d_i E_i-m_{i-1}d_{i-1}E_{i-1}
+=(1-\lambda)(p_i-c).
+\] Taking \([E_i,F_{i+1}-F_i]=0\) gives the two-term Laura--Andoyer equations \[
+m_{i+2}d_{i+1}D_i=m_{i-1}d_{i-1}D_{i-1}. \tag{1}
+\]
+
+In particular \textbf{every \(d_i\) and \(D_i\) is nonzero}. Suppose by cyclic relabeling that \(d_0=0\). Use complex coordinates \(p_0=0,p_1=1,p_3=v=\exp(i\pi/3)\), up to reflection. Put \(p_2=u\) with \(|u|=1\). The two distinct unit-circle intersections about \(1,u\) are \(p_0,p_4\), so \(p_4=1+u\) by midpoint symmetry. Since \(1,u,v\) are three distinct points on the unit circle, \(D_1\ne0\). Equation (1) at \(i=1\) forces \(d_2=0\). Thus \(|v-u|=1\), giving \(u=1\) or \(u=v^2\). The first repeats \(p_1\) and the second gives \(p_4=v\), both impossible. Now any vanishing \(D_i\) propagates by (1) to all five, forcing collinearity. Five unit steps along one line cannot close.
+
+The ratios in (1) connect the five masses in a single cycle. Substitution therefore shows that for a common nonzero factor \(K\), \[
+m_j=K\,\frac{d_{j+2}}{D_jD_{j-2}}. \tag{2}
+\] In particular the normalized masses are unique. By (1) and positivity, \(d_i d_{i+1}D_i\) all have the same sign.
+
+For a second necessary condition use the five rows \[
+L_i=([p_i,E_i],E_{i,x},E_{i,y}),\qquad
+w_i=\frac{d_{i-1}d_{i+1}}{D_{i+2}}.
+\] Indeed \([E_i,F_i]=m_{i-1}d_{i-1}D_{i-1}=K w_i\), while \([E_i,(1-\lambda)(p_i-c)]\) is a common linear combination of the three entries of \(L_i\). Thus \[
+w\ \text{is in the column space of } L. \tag{3}
+\] No division by \(1-\lambda\) is needed.
+
+\section{2. A bounded parameter domain}\label{a-bounded-parameter-domain}
+
+By a cyclic shift choose \(r=a_0=\min_i a_i\). Reverse the order via \(i\mapsto1-i\) if necessary to make \(a_2\ge a_3\), giving \(a_2\ge1/2\) since \(|p_2-p_4|=1\). Both \(a_1\) and \(a_4\) are at least \(\max(r,1-r)\ge1/2\) by the triangle inequality.
+
+Also \(r\le(1+\sqrt5)/2<13/8\). In fact, for the original unit edge vectors \(e_i=q_{i+1}-q_i\), their sum vanishes and the \(a_i\) are the lengths of \(e_j+e_{j+1}\) in some order. By Parseval on the five-cycle the sum of their squares is at most \[
+\max_{1\le n\le4}|1+\exp(2\pi i n/5)|^2\sum_j|e_j|^2
+=5((1+\sqrt5)/2)^2.
+\]
+
+Finally \(a_1\le39/20\). Otherwise \(r\ge a_1-1>19/20\). For the midpoint \(M\) of \(p_1,p_2\), the median identity and \(|p_4-p_1|=|p_4-p_2|=1\) give \[
+a_4\le |p_0-M|+|p_4-M|
+=\sqrt{(1+r^2)/2-a_1^2/4}+\sqrt{1-a_1^2/4}
+< r/\sqrt2+\sqrt{79}/40 <r,
+\] a contradiction.
+
+Use a Euclidean isometry to put \[
+p_0=(-r/2,0),\quad p_1=(r/2,0),\quad p_3=(0,h),\quad
+h=\sqrt{1-r^2/4}.
+\] Take \(p_2=p_0+u\), \(u=(x,y)=(\cos(\pi t),\sin(\pi t))\), \(-1\le t\le1\). Let \(J(x,y)=(-y,x)\). Both possible points \(p_4=p_1+v\), \(v=(X,Y)\), are covered by \[
+v=\tfrac12 E_1+s\sqrt{1/a_1^2-1/4}\,J E_1,\qquad
+E_1=(x-r,y),\quad s\in\{-1,1\}.
+\] The squared lengths used in the test are \[
+\begin{aligned}
+a_1^2&=1+r^2-2rx,&a_4^2&=1+r^2+2rX,\\
+a_2^2&=2-rx-2hy,&a_3^2&=2+rX-2hY.
+\end{aligned}
+\] This domain imposes no convexity or simplicity condition.
+
+\section{3. Two forms of the test}\label{two-forms-of-the-test}
+
+The first form uses minors of (3), with row and column scalings to avoid singular interval expressions when \(r\) or \(a_3\) is small. Put \[
+\delta_1=d_1/r,\quad \delta_4=d_4/r,\qquad
+R=r^k,\quad c_0=1-R,\quad c_3=1-a_3^k.
+\] Write \[
+b_k(a)=\frac{a^{-k}-1}{1-a^2}
+=\frac{k}{2}\int_0^1(1+u(a^2-1))^{-k/2-1}\,du.
+\] At \(a=1\) take \(b_k(1)=k/2\). The integral gives monotone decrease in \(a>0\), and the quotient gives monotone increase in \(k>0\), since \(-\log(a)/(1-a^2)>0\) for \(a\ne1\). Hence bounds at two opposite endpoints suffice. We have \(\delta_1=(2x-r)b_k(a_1)\), \(\delta_4=(-2X-r)b_k(a_4)\) and \(d_2=(1-a_2^2)b_k(a_2)\). For the sign test of \S{}1 we can replace \((d_0,\ldots,d_4)\) by \[
+(1-r,\,2x-r,\,1-a_2^2,\,1-a_3^2,\,-2X-r)
+\] and \(D_0,D_4\) by \(y,Y\) respectively, since \(D_0=ry,\ D_4=rY\).
+
+Normally set \(\tau=1\), \(E'_3=E_3\). When \(a_3^2<1/2\) we may instead set \[
+z=p_3-p_1=(-r/2,h),\quad S=v+z,\quad E'_3=JS/|S|,\quad
+\tau=2[z,v]/|S|.
+\] Indeed \(E_3=v-z=\tau E'_3\) by equal unit lengths, \(|S|^2=4-a_3^2\) and here \(a_3=|\tau|\). In either convention put \(b=a_3^k/\tau\), evaluated in the second as \(\mathrm{sgn}(\tau)|\tau|^{k-1}\). Define \(D'_2=[E_2,E'_3]\) and \(D'_3=[E'_3,E_4]\).
+
+Take line rows \(\ell=(L_0/r,L_1,L_2,L_3/\tau,L_4)\), so \(\ell_0=(0,1,0)\) and \(\ell_3\) uses \(E'_3\). Define \[
+\begin{aligned}
+(B_0,\ldots,B_4)&= (D'_2,D'_3,Y,y,D_1),\\
+(P_0,\ldots,P_4)&=
+(Rr b\delta_4\delta_1,\ c_0 b d_2,\ R\delta_1 c_3,\ R b d_2\delta_4,\ c_3 c_0).
+\end{aligned}
+\] All five four-row determinants of \((B_i\ell_i,P_i)\) must vanish. To see this, multiply the last column of \((L,w)\) by \(R a_3^k\), divide rows 0 and 3 by \(r\) and \(\tau\) respectively, and multiply each row by \(B_i\). Every scaling is valid at a true solution. The resulting formulas can be evaluated on boxes touching collisions.
+
+The second form directly eliminates the three common coefficients in (3) using rows 0, 1 and 4. Put \[
+A=w_0/r,\quad B=\frac{w_1-A(x-r)}{y},\quad
+C=\frac{w_4+A(X+r)}{Y},\qquad
+T=\frac{(B+C)h}{r}-A,\quad U=\frac{B-C}{2}.
+\] Indeed the three coefficients of \(L\) must be \(((B+C)/r,A,U)\). Rows 2 and 3 therefore require \[
+\begin{aligned}
+f&=w_2-T(x-r/2)-U(h-y)=0,\\
+g&=w_3+T(X+r/2)-U(Y-h)=0. \end{aligned}\tag{4}
+\] Here \(D_1=h(x-r)+ry/2\), \(D_3=-h(X+r)+rY/2\), and \(D_2=(x-r/2)(h-Y)-(X+r/2)(h-y)\). This form is used for differentiation only on boxes where all divisions and square roots are regular.
+
+\section{4. Excluding two distinct exchanged roots}\label{excluding-two-distinct-exchanged-roots}
+
+For \(s=1\) relabel via \(\sigma(i)=2-i\), then normalize the new points as in \S{}2, without requiring that the new first edge be shortest. This normalization reverses orientation since \[
+[p_1-p_2,p_4-p_2]=-[E_1,v]<0.
+\] The new branch is again positive because \([p_0-p_1,p_3-p_1]=-rh<0\) before normalization. In the new coordinates the first two lengths are \(a_1,r\) and the new vertical component of \(u\) is \(ry/a_1\), by taking the determinant of \(p_1-p_2\) with \(p_0-p_2\) and reversing orientation.
+
+Fix the sign of \(y\) and use coordinates \((r,a)\) with \(a=a_1\), setting \[
+x=\frac{1+r^2-a^2}{2r},\qquad y=\pm\sqrt{1-x^2}.
+\] A true solution and its relabeling give zeros of both components in (4) at \((r,a)\) and \((a,r)\) on the same branch with the same sign of \(y\). If a square containing these two points has regular formulas throughout and \[
+(\partial_r-\partial_a) f\ne0\quad\text{throughout},\qquad
+\text{or}\qquad (\partial_r-\partial_a)g\ne0\quad\text{throughout},
+\tag{5}
+\] then \(r=a\). Otherwise the two distinct points would contradict Rolle's theorem on the joining segment. The segment need not respect the shortest-edge condition, which was used only to select a representative.
+
+When \(r=a\) the relabeled normalized configuration reconstructs exactly the original positions, because \(r,a\), the sign of \(y\), and \(s\) determine them. The orientation-reversing isometry realizes \(\sigma\) and fixes \(p_1\), so it is a line reflection. The permuted masses are a second solution with the same normalized labeled positions, hence are identical by (2).
+
+\section{5. Uniform enclosures in the exponent}\label{uniform-enclosures-in-the-exponent}
+
+Write \(I=[2,61/20]\), \(M=101/40\), \(W=21/20\), \(N=8\). Every product \(d_i d_j\) occurring in (4) is \[
+(a_i a_j)^{-k}-a_i^{-k}-a_j^{-k}+1.
+\] Thus (4) is linear in functions \(b^{-k}\) with positive shape-dependent \(b\), and in the constant 1. For \(z=-\log b\) the normalized order-\(n\) derivative with respect to \(k\) is \[
+e^{kz}z^n/n!.
+\] The function \texttt{expseq} forms these coefficients at \(M\) for \(0\le n<N\) and on the entire interval \(I\) at \(n=N\). The routine \texttt{series} combines them by the two linear expressions in (4), with the constant 1 entering only at \(n=0\). All operations also propagate the relevant shape derivatives by the chain rule.
+
+More explicitly, for \(F=f,g\) let \(C_n=\partial_k^n F/n!\). For a shape box \(Q\) in \((r,t)\) with midpoint \(m\) and exponent set \(J\), use the coefficient enclosure \[
+C_n(m,J)+\partial_r C_n(Q,J)(Q_r-m_r)
++\partial_t C_n(Q,J)(Q_t-m_t).
+\] This follows by integration along the segment from \(m\). Here \(J=\{M\}\) for \(n<N\), and \(J=I\) at \(n=N\). The entries \texttt{u,v,dr,dt} of \texttt{AD} store the whole-box value, the midpoint value and both whole-box partial derivatives. For (5) take \(Q\) instead to be the square of the interval hull of \(r,a_1\), and initialize the \texttt{dr} derivatives of \((r,a)\) to \((1,-1)\). That slot gives interval coefficients directly for the directional derivative on the whole square. In this case Taylor's theorem is applied to the directional derivative itself. Shape and exponent derivatives commute on the regular domain. We never differentiate a choice of the unknown intermediate point in Taylor's theorem.
+
+On any exponent subinterval \(J'\subset I\), Horner evaluation of these coefficient intervals at \(J'-M\) encloses the target function throughout. The order-\(N\) coefficient covers the Lagrange remainder separately for each function, point and exponent. If no regular enclosure for a division, logarithm or square root is obtained, the corresponding test is skipped.
+
+\section{6. Reproduction and finite covering}\label{reproduction-and-finite-covering}
+
+Run \texttt{python\ band.py} with CPython and \texttt{python-flint==0.9.0}. The standalone code uses outward-enclosing Arb real balls at 80 bits, with the output recorded in \texttt{band.txt}. The initial domain has both signs and \([0,13/8]\times[-1,1]\). A depth-\(d\) box with indices \(i,j\) uses \[
+\frac{13}{8\,2^d}[i,i+1],\qquad
+-1+\frac{2}{2^d}[j,j+1].
+\] The four children double both indices and independently add 0 or 1. The code processes each box as follows.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Exclude by a strict violation of the bounds in \S{}2 or by two certified opposite signs in \S{}1.
+\item
+  Exclude if any scaled determinant in \S{}3 omits zero throughout \(I\). In evaluating nonnegative powers on a ball meeting zero, \texttt{powpos} uses the upper bound from its absolute upper endpoint, since all exponents used there are positive. The signed factor \(b\) near \(\tau=0\) is enclosed symmetrically if its sign is uncertain.
+\item
+  For a sufficiently narrow shape box (angular radius below \(1/128\)), try \S{}5. The exponent recursion starts at the full interval and bisects it, using the offsets \[
+  W\left(2^{-j}[i,i+1]-\tfrac12\right),\qquad 0\le i<2^j,
+  \] from \(M\) at exponent depth \(j\). Each subinterval must either exclude a zero in (4) or, from \(j=2\) onward, certify (5) with \(s=1\) and a definite sign of \(y\). If a subinterval remains undecided at \(j=8\), this test cannot close the shape box.
+\item
+  When the angular radius is below \(1/256\), the code can also repeat the determinant test separately on eight equal exponent subintervals. Each must certify an exclusion.
+\item
+  Subdivide every unresolved shape box. Reaching depth 25 unresolved raises an exception.
+\end{enumerate}
+
+Every terminal decision therefore establishes impossibility or symmetry throughout the relevant part of the parameter space. The run processes 26,994 boxes, including 6,748 subdivisions, with greatest shape depth 19. Of the leaves, 2,524 close by a determinant on \(I\), 174 by the eight-part determinant test, 11,233 by \S{}5, and the remaining 6,315 by geometry and sign. There are no unresolved boxes. Equation (5) and \S{}4 give the asserted reflection for every actual configuration. \(\square\)
+
+\section{Background}\label{background}
+
+\href{https://arxiv.org/pdf/2112.06755}{Deng and Hampton}, \S{}\S{}3--5, discuss fixed-mass finiteness for rational exponents, the symmetric families and their Newtonian classification conjecture. \href{https://arxiv.org/pdf/2204.03808}{Alvarez-Ramírez, Gasull and Llibre} classify Newtonian equilateral pentagons under an axis assumption. The present proof does not invoke these classifications. For the earlier Newtonian symmetry proof see \href{https://github.com/QingyunQian/OpenProblemHunter/tree/c9b509981f06ab45e2eb730c25ad2125490ca6ea/problems/mathematical-physics/PC-091573-equilateral-five-body-reflection}{Qian's pinned materials}.
+
+\clearpage
+\section{Counting the shapes without assuming simplicity}\label{counting-the-shapes-without-assuming-simplicity}
+
+\textbf{Corollary (computer-assisted).} For every real exponent \(2\le k\le61/20\), allowing the positive normalized masses to vary, there are exactly three solutions up to plane isometries and cyclic shifts and reversals of the specified unit cycle. They are the regular pentagon, the regular star, and a single concave solution. The latter depends real analytically on \(k\). The count includes self-intersections.
+
+The classification at \(k=3\) is already accounted for by the prior work described in the main text. This calculation gives the count throughout the interval without invoking an earlier symmetric classification.
+
+\textbf{Reduction.} In the notation of the uniform reflection proof, the reflection interchanges \(p_0,p_2\) and \(p_3,p_4\), fixing \(p_1\). The length \(r=|p_1-p_0|=|p_1-p_2|\) is the shortest complementary edge. In the unit-edge order \((p_0,p_2,p_4,p_1,p_3)\) write the positions as \[
+ (-1/2,0),\ (1/2,0),\ (x,y),\ (0,z),\ (-x,y),
+\] \[
+ y=\sqrt{1-(x-1/2)^2},\quad w=\pm\sqrt{1-x^2},\quad z=y+w .
+\] Here a reflection of the entire drawing makes \(y\ge0\). We allow \(x\) or \(z\) negative. The three complementary lengths satisfy \[
+ a^2=1+2x,\qquad b^2=1/4+z^2,\qquad d^2=4x^2,\qquad
+ 1/2\le b=r\le\min(a,d).
+\] Thus \(x\) is in \([-3/8,-1/4]\cup[1/4,1]\) and \(y>0\). No complementary length equals 1 by the zero-factor argument. In particular \(w=0\) is excluded since it gives \(b=1\). Also \(z=0\) implies \(y^2=w^2\), hence \(x=1/4\) and \(d=b=1/2\). In this case the difference of the vertical components of \(H_0,H_3\) below is \(\alpha y\ne0\), impossible for two points at the same height.
+
+Normalize masses temporarily to \((M,M,1,L,1)\). Write \[
+ \alpha=1-a^{-k},\quad\beta=1-b^{-k},\quad\gamma=1-d^{-k},
+ \qquad B=2xz,\qquad T=w+B .
+\] Use \(H_i=\sum_{j=i\pm2}m_j(1-|q_i-q_j|^{-k})(q_j-q_i)\) in this order. Subtracting the unit interaction shows that \(H_i\) must be affine in \(q_i\) with a common scalar linear part. This is sufficient too, since the mass-weighted sum vanishes and the original interaction gives a positive central multiplier by pairing opposite forces and taking the inner product with positions. The mirror-section component calculation in the bifurcation proof works with either sign of \(x,w,z\). More explicitly, write \(H_0=(h,k_0), H_2=(-u,v), H_3=(0,j)\). Then \[
+ 2h=2\alpha(x+1/2)+L\beta,\quad k_0=\alpha y+L\beta z,\quad
+ u=M\alpha(x+1/2)+2x\gamma,\quad v=-M\alpha y,\quad j=-2M\beta z .
+\] From \(k_0-j=2hz\), \(k_0-v=2hy\), \(u=2xh\) we obtain the equivalent test \[
+ M=\frac{\alpha T}{2z\beta}>0,\qquad L=\frac{\alpha y(2x-M)}{\beta w}>0,\qquad
+ G=2BT\alpha\beta-T^2\alpha^2-4Bw\beta\gamma=0.
+\]
+
+\textbf{Interval test.} Run \texttt{python\ count.py} in the same environment as the uniform reflection certificate. The program uses 92-bit Arb arithmetic. Here \(a,b,d\) in the code are squared lengths. The expressions for \(J\) are the ordinary product rule for \(\partial_xG\) at fixed \(k\). The square-root argument \(1-x^2\) is intersected with the nonnegative half-line because \(x\le1\) and \(x\ge-3/8\). All exclusions require strict comparisons. An indeterminate division cannot certify any sign.
+
+Three marked intervals of \(x\) are \[
+ [-.315,-.304]\quad(w<0),\qquad
+ [.530,.544]\quad(w<0),\qquad
+ [.804,.814]\quad(w>0).
+\] Outside them, a box closes if \(b>a\) or \(b>d\), if \(G\) misses zero, or if either mass is negative. Within them the program checks that \(J\) never vanishes and both masses are positive. For the middle interval it also checks that \(b\) is the shortest length. On each marked interval the denominators are nonzero, by the displayed ranges and signs. The unmarked intervals include their common endpoints with marked intervals. Bisection splits the shape coordinate when its width times 16 exceeds the exponent width and otherwise splits the exponent. Overlapping outward-rounded endpoints ensure coverage. Depth 36 without a decision raises an error.
+
+For fixed \(k\), Rolle's theorem now gives at most one root in each marked interval. The first and last contain the equal-mass regular star and regular convex pentagon respectively, with \(x=(1\mp\sqrt5)/4\). They solve the equations by symmetry. On the middle interval a separate check of opposite endpoint signs on 1,024 equal exponent subintervals proves existence. Here \(0<z<y\), the apex lies inside the trapezoid of the other four points, and the solution is concave. The nonzero derivative gives analytic dependence by the implicit function theorem and uniqueness. The three types are inequivalent, also as physical point sets with masses at fixed scale. The two regular sets have different radii. The successful calculation visits 489,620 boxes, including subdivisions, and completes all 1,024 sign checks.
+
+\clearpage
+\section{Bifurcation of the regular equilateral five-body configuration}\label{bifurcation-of-the-regular-equilateral-five-body-configuration}
+
+For five planar vertices with \(|q_{i+1}-q_i|=1\) (indices modulo five), consider \[
+ \sum_{j\ne i}m_j\frac{q_j-q_i}{|q_j-q_i|^A}
+    =\lambda(c-q_i),\qquad m_i>0,\qquad
+ c=\frac{\sum m_iq_i}{\sum m_i},\qquad \lambda>0 .
+\] The real exponent is \(A\ge2\). We allow the mass ratios to vary with the shape. Normalize the total mass to one when counting solutions. Isometries and dihedral relabelings are identified. Near a regular convex pentagon this also counts physical mass distributions, since the boundary order of the convex hull is intrinsic.
+
+\textbf{Theorem.} Put \(R=\sqrt5\), \(p=(1+R)/2\). The sole bifurcation exponent from the regular convex pentagon is the unique root \[
+ \frac{A_c}{p^{A_c}-1}=\frac{2}{R},\qquad
+ 3.120368562858<A_c<3.120368562859 .
+ \tag{1}
+\] In a neighborhood of that shape, for all \(A\) sufficiently close to \(A_c\), the only solution for \(A\le A_c\) is the regular pentagon. For \(A>A_c\) there are exactly three solutions there, the regular pentagon and two distinct nonregular convex pentagons. All have reflection symmetry of positions and masses. No symmetry hypothesis is imposed in this local classification. For each fixed \(A\ne A_c\) the regular solution is locally isolated, also under sufficiently small variations of \(A\).
+
+Globally there are at least three reflection-symmetric convex solutions for \textbf{every} \(A>A_c\). Within the symmetric convex family of type A4 there are exactly three for all sufficiently large \(A\). The two limiting shapes and approach rates are given in \S{}5.
+
+\textbf{Relation to earlier work.} \href{https://arxiv.org/pdf/2112.06755\#page=10}{Deng and Hampton, pp.~10--11} report numerical evidence for a transition in their symmetric convex type A4, the proposed counts on either side, and the two limiting shapes. They report interval uniqueness in A4 on \([2,3]\). Their separate \href{https://arxiv.org/pdf/2112.06755\#page=12}{Conjecture 1, p.~12} concerns positive masses in the \textbf{Newtonian case} \(A=3\) only. That conjecture describes the regular pentagon and star with equal masses and the symmetric configurations of the paper. The \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15739}{Newtonian reflection problem} has a \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15862}{prior submission by Qian}. This note concerns the homogeneous family. The next part completes the symmetric convex count for all exponents.
+
+\subsection{1. Eliminating masses near the regular pentagon}\label{eliminating-masses-near-the-regular-pentagon}
+
+Write \(T=\sum m_i\) and \[
+ H_i=\sum_{j=i\pm2}m_j(1-|q_j-q_i|^{-A})(q_j-q_i).
+\] The full acceleration is \(T(c-q_i)-H_i\). Thus centrality is equivalent to \(H_i=k(c-q_i)\) for a common scalar \(k\). Indeed \(\sum m_iH_i=0\) by cancellation of pairs, so even \(H_i=b-kq_i\) suffices. Then \(\lambda=T-k\) is positive by \[
+ \lambda\sum_i m_i |q_i-c|^2=\sum_{i<j}m_i m_j|q_i-q_j|^{2-A}.
+\]
+
+The diagonal parallelism equations \(H_{i+2}-H_i\parallel q_{i+2}-q_i\) determine a unique normalized mass vector near the regular pentagon, even before requiring centrality. In the complementary order \(v_j=q_{2j}\) put \(E_j=v_{j+1}-v_j\), \(\delta_j=1-|E_j|^{-A}\), \(D_j=[E_j,E_{j+1}]\), with \([u,v]\) the oriented determinant. Denote masses in this order by \(\mu_j\). Taking determinants along \(E_j\) gives \[
+ \mu_{j+2}\delta_{j+1}D_j=\mu_{j-1}\delta_{j-1}D_{j-1},\qquad
+ \mu_j\ \propto\ \frac{\delta_{j+2}}{D_jD_{j-2}} .
+ \tag{2}
+\] The formula satisfies each equation by substitution. The ratios connect all indices since the step is three modulo five. At the regular pentagon all \(\delta_j\) are positive and all \(D_j\) have the same nonzero sign. The normalized formula is therefore positive, real analytic and equivariant under relabeling in a neighborhood, by uniqueness. At the regular pentagon all masses are equal. These are the two-term Laura--Andoyer equations used by \href{https://arxiv.org/pdf/2112.06755}{Deng and Hampton, equation (4)}.
+
+\subsection{2. The mirror section}\label{the-mirror-section}
+
+Use the symmetric convex section \[
+ q_0=(-1/2,0),\quad q_1=(1/2,0),\quad q_2=(x,y),\quad
+ q_3=(0,z),\quad q_4=(-x,y),
+\] \[
+ \tfrac12<x<1,\qquad y=\sqrt{1-(x-\tfrac12)^2},\qquad
+ w=\sqrt{1-x^2},\qquad z=y+w.
+\] This is type A4. The section has diagonal lengths \[
+ a=\sqrt{1+2x},\qquad b=\sqrt{1/4+z^2},\qquad d=2x ,
+\] all greater than one. The regular value is \(x_*=p/2\), with \(a=b=d=p\). Here and throughout this section the vertices are in strictly convex boundary order. For example the turn at \(q_2\) has determinant \(xy+(x-1/2)w>0\) and that at \(q_3\) has determinant \(2xw>0\). Conversely the boundary order and a reflection fixing \(q_3\) give these coordinates for an A4 configuration, since \(d>1\) and the apex is above the segment \(q_2q_4\). All \(D_j\) have the same nonzero sign by strict convexity. Thus (2) still applies and the masses respect the reflection. Up to scaling they are \((M,M,1,L,1)\).
+
+Set \(\alpha=1-a^{-A}\), \(\beta=1-b^{-A}\), \(\gamma=1-d^{-A}\) and \(D=2xz/w\). Centrality is equivalent to the single equation \[
+ F(x,A)=1+D-\frac{(1+D)^2}{2D}\frac{\alpha}{\beta}
+                  -2\frac{\gamma}{\alpha}=0 .
+ \tag{3}
+\] The required masses are \[
+ M=\frac{\alpha}{\beta}\left(x+\frac{w}{2z}\right),
+ \qquad L_*=\frac{\alpha}{\beta}\frac{y}{w}(2x-M).
+ \tag{4}
+\] To check the equivalence write \(H_0=(h,k_0)\), \(H_2=(-u,v)\), \(H_3=(0,j)\), so \[
+ 2h=2\alpha(x+1/2)+L\beta,\quad k_0=\alpha y+L\beta z,\quad
+ u=M\alpha(x+1/2)+2x\gamma,\quad v=-M\alpha y,\quad j=-2M\beta z .
+\] The reflected components supply \(H_1,H_4\). Centrality requires and suffices for \(k_0-j=2hz\), \(k_0-v=2hy\), \(u=2xh\). The first two give (4) and the third becomes \(2xh-u=x\alpha F\) at those masses. At a root of (3), \(\alpha/\beta<2D/(1+D)\) since \(\gamma>0\). This implies \(0<M=x(1+1/D)\alpha/\beta<2x\) and \(L_*>0\). Thus every root gives genuine positive masses.
+
+\subsection{3. Exact expansion and the two local branches}\label{exact-expansion-and-the-two-local-branches}
+
+Let \(t=x-x_*\), \(s=A/(p^A-1)\), \(s_*=2/R\), and write \(F=\sum_{n\ge1}f_n(A)t^n\), since the regular solution persists. We obtain \[
+ f_1=5(1-R)(s-s_*),\qquad
+ f_2=q f_1+(-15+5R)(s-s_*)^2,\qquad q=4-2R/5 .
+ \tag{5}
+\] The function \(s\) decreases strictly with negative derivative on \(A>0\), since \(1-e^{-A\log p}<A\log p\). Its values at 3 and 4 straddle \(s_*\). Hence \(f_1'(A_c)>0\). The root bracket in (1) follows by comparing \(A\log p\) to \(\log(1+AR/2)\), using the rational series bound in the accompanying check.
+
+A coordinate used below restricts on this section to \[
+ P=d^2-p b^2+a^2/p=P_1t+P_2t^2+O(t^3),\qquad
+ P_1=5+5R,\quad P_2=10+2R.
+\] At \(A=A_c\), putting \(B=A_c-3\), direct expansion gives \[
+ \begin{aligned}
+ f_3={}&-116+142R/5+(-78+26R)B+(-10+4R)B^2<0,\\
+ J:={}& f_4-(q+2P_2/P_1) f_3\\
+ ={}&(-2617+2281R)/60+(-3285+1741R)B/60\\
+ &+(-187+91R)B^2/12+(-15+7R)B^3/12>0 .
+ \end{aligned}
+ \tag{6}
+\] Each coefficient of the first polynomial is negative and each coefficient of the second is positive.
+
+For reproducibility, treat \(s\) temporarily as an independent variable. For each \(\ell=a,b,d\) substitute in the ratios in (3) \[
+ \frac{1-\ell^{-A}}{1-p^{-A}}=
+ 1-\frac{s}{A}\left((\ell^2/p^2)^{-A/2}-1\right).
+\] The coefficient of order \(n\ge1\) in this normalized expression has degree at most \(n-1\) in \(A\), by the binomial expansion and cancellation of \(A\). The constant is one. Products and inverses of these normalized series retain this degree bound, and the coefficient of order \(n\) has degree at most \(n\) in \(s\). The same bounds hold for \(f_n\). To expand a power \(C=Y^\nu\) use \(YC'=\nu Y'C\), or \[
+ C_n=\frac{\sum_{j=1}^n((\nu+1)j-n)Y_j C_{n-j}}{nY_0}.
+\] At \(t=0\) the values of \(y/w\) and \(yw\) are \(p\) and \(R/4\). These rules suffice for (5)--(6) using arithmetic in \(\mathbb Q(R)\). The companion \texttt{check.py} verifies the identities by interpolation on \(A=3,4,5,6\), with \(s=s_*\) in (6) and additionally \(s=s_*\pm1\) in (5). It brackets (1) by bounding \(\sqrt5\) by integer square root and using the first 52 terms of \(2\sum_{j\ge0}r^{2j+1}/(2j+1)\) for \(\log u\), \(r=(u-1)/(u+1)>0\). The tail is at most \(2r^{105}/(105(1-r^2))\).
+
+Apply the analytic implicit function theorem to \(F/t\), using the removable value at zero. All nearby nonregular solutions on the section lie on a single curve \(A=A(t)\). Its first derivative vanishes by (5). Comparing coefficients through order three in \(F/t\) and writing the result in \(P\) gives \[
+ A=A_c-\frac{f_3}{f_1'P_1^2}P^2
+        -\frac{J}{f_1'P_1^3}P^3+O(P^4),
+ \tag{7}
+\] where all \(f_n\) and \(f_1'\) on the right are evaluated at \(A_c\). Here \(f_2'=qf_1'\) accounts for the mixed derivative in the cubic term. The quadratic coefficient is strictly positive and the cubic coefficient is nonzero. Hence there is one branch on each side of \(x_*\) above \(A_c\), and neither branch extends below it. The two shapes are distinct even without labels. A nonregular convex pentagon can have at most one reflection axis, as two axes would yield a nonidentity rotational symmetry of order five. The fixed vertex of the unique reflection therefore determines \(d\) and hence \(x\) intrinsically.
+
+\subsection{4. Exclusion of asymmetric branches}\label{exclusion-of-asymmetric-branches}
+
+Here the masses are those of (2), normalized to sum to one on the full neighborhood. Work modulo isometries. Locally one can fix \(q_0,q_1\) as above and keep \(q_3\) above their line. The four remaining length constraints on six coordinates have full rank at the regular shape. Indeed a relation of their gradients would balance two nonparallel incident edge vectors at each free vertex. This forces all coefficients to vanish. We thus have a real analytic surface, with the dihedral group acting by relabeling followed by normalization.
+
+Let \(\omega=e^{2\pi i/5}\) and use the complex coordinate and residual \[
+ Z=\sum_{i=0}^4\omega^{2(i-3)}|q_{i+1}-q_{i-1}|^2,\qquad
+ W_i=[q_{i+1}-q_i,H_{i+1}-H_i],\qquad
+ U=\frac{1}{\mathrm i}\sum_{i=0}^4\omega^{2i}W_i ,
+ \tag{8}
+\] where \(\mathrm i^2=-1\). Every central configuration satisfies \(U=0\). Under \(q_i\mapsto q_{i+1}\) both \(Z\) and \(U\) acquire the factor \(\omega^{-2}\). Under \(q_i\mapsto q_{1-i}\) both are conjugated. Indeed in the latter case the normalizing isometry reverses orientation and \(W_i\mapsto-W_{-i}\). On the mirror section \(Z=P\), hence the differential of \(Z\) is nonzero at the regular shape. Its image is invariant under a nontrivial rotation of order five, so is all of \(\mathbb C\). The inverse function theorem makes \(Z\) a local coordinate. We may shrink to a group-invariant neighborhood. The real axis corresponds to the mirror section by local injectivity and \(P_1\ne0\). Its five dihedral images are exactly the lines \(\mathrm{Im}Z^5=0\).
+
+We verify that the residual \(U\) restricted to this section equals \(F\) times a nonvanishing real analytic factor. To compute the restriction use the masses of (2) rescaled to \((M,M,1,L,1)\) and the component notation of \S{}2. The diagonal parallelisms imply \[
+ k_0-j=2hz,\qquad k_0-v=y(h+u)/(x+1/2).
+\] Thus \(M\) still has the value in (4), but \(L\) need not equal \(L_*\). Put \(\Delta=u-2xh\). Subtracting the equation for \(L_*\) gives \[
+ \beta w(L-L_*)=\frac{y\Delta}{x+1/2},\qquad
+ \left(1+\frac{xy}{w(x+1/2)}\right)\Delta=-x\alpha F .
+\] With these rescaled masses the two determinants on one side are \[
+ W_1=\frac{y\Delta}{x+1/2},\qquad
+ W_2=-\left(\frac{xy}{x+1/2}+w\right)\Delta.
+\] The other two are their negatives and \(W_0=0\). Thus (8) for the normalized masses gives \[
+ U=\frac{2}{2M+2+L}\left(\sin(4\pi/5)W_1+\sin(8\pi/5)W_2\right).
+\] The two coefficients of \(\Delta\) inside the parentheses have the same strictly positive sign. This proves the claimed factorization.
+
+Now regard \(U\) as a real analytic function of \(Z,\overline Z,A\). Equivariance restricts the monomials \(Z^j\overline Z^k\) to \(j-k\equiv1\pmod5\), with real coefficients by reflection. Through degree four this gives \[
+ U=u_1(A)Z+u_3(A)Z|Z|^2+u_4(A)\overline Z^4+O(|Z|^5).
+ \tag{9}
+\] The factorization on the real axis and (5) give \(u_1(A_c)=0\), \(u_1'(A_c)\ne0\), and \(u_1(A)\ne0\) at every other exponent. At each such other exponent the derivative in shape is invertible, proving isolation there. Substituting (7) and real \(Z=P\) in \(U/Z=0\) gives \[
+ u_4(A_c)=u_1'(A_c)\frac{J}{f_1'(A_c)P_1^3}\ne0.
+\] This is why the fourth-order calculation is needed.
+
+For \(Z=\rho e^{\mathrm i\theta}\ne0\) the imaginary part of \(U/Z\) is \[
+ -u_4(A)\rho^3\sin(5\theta)+O(\rho^4|\sin(5\theta)|).
+\] To see uniformity even arbitrarily close to an axis, the remainder after taking the imaginary part vanishes on each axis by equivariance. Its angular derivative is \(O(\rho^4)\) uniformly for \(A\) in a small closed neighborhood of \(A_c\) by analyticity of (9). The distance in angle to the nearest axis is at most \(\pi|\sin(5\theta)|/10\). The claimed bound follows from the mean value theorem. Since \(u_4\) stays away from zero, every sufficiently close solution lies on an axis. After relabeling, the section analysis in \S{}3 therefore gives all solutions. Equation (2) restores the reflection of the masses as well.
+
+\subsection{5. Global lower bound and the large-exponent limits}\label{global-lower-bound-and-the-large-exponent-limits}
+
+At \(x=1/2\) the continuous extension has \(\gamma=0\), \(\alpha<\beta\), \(D>1\). Therefore \(F>(D^2-1)/(2D)>0\). As \(x\uparrow1\), \(\beta\to0\) while \(\alpha\) stays positive and \(D\to\infty\), so \(F\to-\infty\). For every \(A>A_c\) the sign of \(F_x(x_*,A)=f_1(A)\) is positive. There must be a zero strictly on each side of \(x_*\). Positivity and distinctness were proved in \S{}\S{}2--3.
+
+On every compact subinterval of \((1/2,1)\) the limit as \(A\to\infty\) is \[
+ F_\infty=\frac{D^2-4D-1}{2D}
+\] with convergence also of the first derivative. Here \(D\) increases strictly since \(y^2/w^2=1+(x-1/4)/(1-x^2)\) increases. Thus the regular root is simple in the limit and all additional roots must approach the endpoints.
+
+For a sequence of roots with \(x\to1/2\) we have \(\alpha,\beta\to1\) and \(D\to D_0=1+2/\sqrt3\). Equation (3) implies \(\gamma\to(D_0^2-1)/(4D_0)=1-1/\sqrt3\). Thus \[
+ A(x-1/2)\ \longrightarrow\ \tfrac14\log 3.
+\] For roots with \(x\to1\), divide (3) by \(D\). Then \(\alpha,\gamma\to1\) and \(\beta\to1/2\). Since \(\log b=(\sqrt3/2)w+O(w^2)\), this gives \[
+ A\sqrt{1-x^2}\ \longrightarrow\ 2\log(2)/\sqrt3 .
+\]
+
+For uniqueness near each endpoint let \(\varepsilon=1/A\). On the left set \(x=1/2+\varepsilon v\). On the right set \(w=\varepsilon v\) and \(x=\sqrt{1-w^2}\). Near the respective positive limiting values of \(v\), the left equation \(F=0\) and right equation \(F/D=0\) have smooth extensions to \(\varepsilon=0\). Indeed \(\ell^{-1/\varepsilon}\) extends by zero for \(\varepsilon\le0\) if \(\ell\) stays strictly above one, as all derivatives then decay exponentially up to polynomial factors in \(1/\varepsilon\). For \(\ell(0,v)=1\) the quotient \(\log(\ell)/\varepsilon\) is analytic by removable division. Use \(1/D=w/(2xz)\) in the right equation. The two limiting functions are \[
+ 2(e^{-2v}-1/\sqrt3),\qquad
+ 1-\frac{1}{2(1-e^{-\sqrt3 v/2})}.
+\] Each has a simple root at the stated limit. The implicit function theorem gives exactly one root in each scaled neighborhood for sufficiently large \(A\). A sequence of any further roots with unbounded \(A\) would have a subsequence tending to an endpoint or staying in a compact interior subinterval. The scaled limits and interior simplicity exclude every case. This proves the large-exponent assertion. \(\square\)
+
+\clearpage
+\section{Global count for symmetric convex equilateral five-body configurations}\label{global-count-for-symmetric-convex-equilateral-five-body-configurations}
+
+This continues \emph{Bifurcation of the regular equilateral five-body configuration} (the companion note). We use its notation and equation (3). In particular the interaction is the vector difference divided by distance to the power \(A\), and the masses are positive and allowed to vary. The discussion on \href{https://arxiv.org/pdf/2112.06755\#page=10}{pp.~10--11 of Deng and Hampton} gives a numerical prediction for their type A4. The following result proves that prediction, including uniqueness at the transition.
+
+\textbf{Theorem (computer-assisted).} For every real \(2\le A\le A_c\) there is exactly one type A4 solution, the regular pentagon. For every \(A>A_c\) there are exactly three. The two nonregular shapes depend analytically on \(A\) in this open range. Their parameters \(x\) move strictly monotonically away from \(x_*=p/2\) and together cover \((1/2,1)\setminus\{x_*\}\). Each such \(x\) occurs at exactly one exponent. Here \(p=(1+\sqrt5)/2\) and \(A_c/(p^{A_c}-1)=2/\sqrt5\). The theorem counts reflection-symmetric convex pentagons with their unit cycle in boundary order, up to isometry, dihedral relabeling and mass normalization. No global conclusion about asymmetric shapes is used.
+
+\subsection{1. A root test}\label{a-root-test}
+
+For clarity, the full strictly convex mirror section is covered. The reflection of a convex pentagon in boundary order fixes one vertex and swaps the endpoints of the opposite edge. Place that edge horizontally as in \S{}2 of the companion note and use the upper half-plane. Strict convexity gives \(0<x<1\), \(y>0\) and \(z>y\). All determinants \(D_j\) in the complementary order of (2) have the same nonzero sign. Thus the two-term equations and positive masses force all \(\delta_j\) to have the same sign, since the index step is two modulo five. The diagonal \(a=\sqrt{1+2x}>1\) makes that sign positive. Therefore \(d=2x>1\) as required.
+
+Recall \[
+ y=\sqrt{1-(x-1/2)^2},\quad w=\sqrt{1-x^2},\quad z=y+w,\quad
+ a=\sqrt{1+2x},\quad b=\sqrt{1/4+z^2},\quad d=2x,
+\] \[
+ \alpha=1-a^{-A},\quad \beta=1-b^{-A},\quad\gamma=1-d^{-A},\quad
+ D=2xz/w,\quad C=\frac{(1+D)^2}{2D},
+\] \[
+ F=1+D-C\frac{\alpha}{\beta}-2\frac{\gamma}{\alpha}.
+\] On \(1/2<x<1\) all zeros are physical by \S{}2 of the companion note. We will prove \[
+ F=0,\qquad x\ne x_* \quad\Longrightarrow\quad F_x<0 .
+ \tag{10}
+\] This is a condition at the roots. It suffices for the count. Indeed \(F\) has positive sign at \(1/2\) and negative sign near \(1\). At \(x_*\) it crosses downwards for \(A<A_c\), crosses downwards with a cubic zero at \(A_c\), and crosses upwards for \(A>A_c\) by (5)--(6) of the companion note. A second downward crossing on the same side would require an intervening zero that is not a downward crossing. The endpoint signs now give the counts by continuity.
+
+Further, for \(\ell>1\) the derivative \[
+ \partial_A\log(1-\ell^{-A})=\frac{\log\ell}{\ell^A-1}
+\] decreases strictly with \(\ell\) because \(1-e^{-u}<u\) for \(u>0\). On the left \(d<a<b\) and on the right \(b<a<d\). Thus \(F_A<0\) on the left and \(F_A>0\) on the right. By (10) and the implicit function theorem the roots depend analytically on \(A\), with \(x'(A)<0\) on the left and \(x'(A)>0\) on the right. By \S{}\S{}3 and 5 of the companion note they approach \(x_*\) as \(A\downarrow A_c\) and the respective endpoints as \(A\to\infty\).
+
+\subsection{2. Large exponents}\label{large-exponents}
+
+Here \(A\ge64\) and primes are \(x\)-derivatives except where indicated. We use \[
+ A(6/5)^{-A}<0.0006 ,
+\] which follows by direct integer comparison at 64 and monotone decrease thereafter. In particular any distance at least \(6/5\) has inverse power below \(0.001\). Also \(D'>4\) and \(D>2\), since \(y/w>1\) increases strictly.
+
+\textbf{Left part, \(1/2<x\le3/5\).} Here \(w\ge4/5\), \(D\le2.7\), \(C<3\) and \[
+ D'\le 2(1+1/w)+2x^2/w^3<6 .
+\] We have \(\alpha>0.999\), \(\beta'<0\) and \(0<\alpha'=Aa^{-A}/a^2<0.001\). At a root, \[
+ \frac{\gamma}{\alpha}=\frac{1+D-C\alpha/\beta}{2}
+ \le\frac{D^2-1}{4D}+\frac{C(1-\alpha)}2 <0.6 .
+\] Consequently \(\gamma'=A(1-\gamma)/x>2A/3\). Since \(C'>0\), we obtain \[
+ F_x\le D'-2\gamma'/\alpha+2\gamma\alpha'/\alpha^2<0 .
+\]
+
+\textbf{Middle part, \(3/5\le x\le19/20\).} All three distances are at least \(6/5\) and their absolute logarithmic derivatives are less than 4. For \(b\), use \(|b'/b|\le |z'|/z\), \(w>0.312\), \(y>0.866\), \(|z'|\le 0.45/y+0.95/w\) and \(z=y+w\). For \(a,d\) the bounds are immediate. Thus \(\alpha,\beta,\gamma>0.999\) and their derivatives have absolute value less than \(0.003\). Both ratios \(e=\alpha/\beta\) and \(r=\gamma/\alpha\) have derivatives bounded in absolute value by \(0.007\). Here \(D<8\), \(C<7\), and \[
+ F_x=D'\left(1-\frac{e}{2}(1-D^{-2})\right)-Ce'-2r'>0 .
+\] The only root in this interval is \(x_*\).
+
+\textbf{Right part, \(19/20\le x<1\).} Use \(w\) as independent variable and \(v=1/D=w/(2xz)\). Then \(D>7\) by \(w<0.313\) and \(y>0.866\). Also \(x_w=-w/x\), \(z_w\ge1\) and \[
+ 0<v_w\le\frac{1}{2x^3z}<0.7,\qquad
+ \frac{b_w}{b}=\frac{zz_w}{z^2+1/4}>0.6 ,
+\] since \(0.866<z<1.313\). Here \(\alpha>0.999\), \(-0.001<\alpha_w<0\), \(\gamma_w<0\). At a root, \[
+ \frac\alpha\beta=\frac{2D}{1+D}-\frac{4D}{(1+D)^2}\frac\gamma\alpha
+ >\frac{14}{8}-\frac{28}{64\cdot0.999}>1.31 .
+\] It follows that \(\beta<0.8\) and \(\beta_w=A(1-\beta)b_w/b>0.12 A\). Define \[
+ K=F/C=\frac{2}{1+v}-\frac{\alpha}{\beta}
+          -\frac{4v}{(1+v)^2}\frac{\gamma}{\alpha}.
+\] Differentiating and keeping the positive term \(\alpha\beta_w/\beta^2\) gives the lower bound \[
+ K_w\ \ge\ 0.999\cdot0.12 A-(2+4/0.999)\,0.7
+              -4v\frac{0.001}{0.999^2}>0 .
+\] Since \(x_w<0\) and \(C>0\), this proves (10) at these roots.
+
+\subsection{3. Finite range and the regular root}\label{finite-range-and-the-regular-root}
+
+For \(2\le A\le64\), the accompanying integer verifier establishes the following four statements. All endpoints in the tests are inclusive. Write \(S=[49/64,55/64]\).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Certified condition
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+third & \(x\in S,\ A\in[3,7/2]\) & \(F_{xxx}<0\) \\
+isolated & \(x\in S,\ A\in[2,3]\cup[7/2,64]\) & \(F_x\ne0\) \\
+left & \(x\in[1/2,49/64]\cup[55/64,61/64],\ A\in[2,64]\) & \(F\ne0\) or \(F_x<0\) \\
+right & \(0\le w\le5/16,\ A\in[2,64]\) & \(E\ne0\) or \(E_w>0\) \\
+\end{longtable}
+}
+
+The last row uses \(x=\sqrt{1-w^2}\), \(v=w/(2xz)\), \(g=(1+v)\alpha\), and \[
+ E=g(2\beta-g)-4v\beta\gamma .
+\] For \(w>0\) this equals \(2v\alpha\beta F\) with positive multiplier, so \(E_w>0\) at a root implies \(F_x<0\). At \(w=0\) the formula for \(E\) remains regular. The charts overlap because \((61/64)^2+(5/16)^2>1\).
+
+The isolated test leaves only the known regular root on \(S\) at each of its exponents. For the third test, write \(t=x-x_*\), \(s=A/(p^A-1)\), \(s_*=2/\sqrt5\). From (5) of the companion note, \[
+ f_2=\eta f_1,\qquad
+ \eta=4-2\sqrt5/5+\frac{-15+5\sqrt5}{5(1-\sqrt5)}(s-s_*).
+\] Here \(|\eta|<4\) since \(0<s<1\) in this range, and \(|t|<0.06\) on \(S\), so \(1+\eta t>0\). Taylor's formula for a nonregular root yields \[
+ 0=\frac{F(x,A)}t=f_1(1+\eta t)
+   +t^2\int_0^1\frac{(1-u)^2}{2}F_{xxx}(x_*+ut,A)\,du.
+\] Eliminating \(f_1\) from the Taylor formula for \(F_x\) gives \[
+ \frac{F_x(x,A)}{t^2}=
+ \int_0^1 (1-u)\left(1-\frac{(1-u)(1+2\eta t)}{2(1+\eta t)}\right)
+                   F_{xxx}(x_*+ut,A)\,du <0.
+\] The parenthesis is positive, being affine in \(u\) with positive endpoint values. This proves (10) even as a root approaches \(x_*\). No separation threshold on that approach is used.
+
+\subsection{4. Reproducibility and enclosure rules}\label{reproducibility-and-enclosure-rules}
+
+Run \texttt{python\ -I\ -B\ global.py} with standard Python. The preceding Taylor identities can be checked separately with \texttt{python\ -I\ -B\ check.py}. The verifier covers the four rows of the table by recursive bisection. It processes 5,307, 1,426, 3,556 and 447 boxes respectively, including internal nodes. The respective maximum depths are 12, 18, 22 and 12. Failure to certify by depth 52 raises an exception. The tests depend only on integer operations. Floating point is used solely in the diagnostic representation of an interval.
+
+\begin{itemize}
+\tightlist
+\item
+  Intervals have integer endpoints at scale \(B=2^{80}\). Addition and subtraction are exact. Products use the minimum and maximum of the four endpoint products with directed integer division. Positive reciprocals use floor and ceiling division of \(B^2\) by the opposite endpoints. Square roots use integer square root, with \(\lceil\sqrt n\rceil=\lfloor\sqrt{n-1}\rfloor+1\) for positive integers. A nonpositive lower bound where strict positivity is needed defers the test.
+\item
+  To enclose \(u^{-h}\), the only bases are \(a^2,b^2,d\) with true values at least one, so intersecting the base with \([1,\infty)\) is valid. The extreme powers follow by monotonicity in base and exponent. After inversion, a dyadic exponent endpoint \(m/2^j\) is handled by \(j\) square roots and binary powering to the integer \(m\). Every operation is rounded down for the lower bound and up for the upper bound. This proves continuous exponent coverage without transcendental library routines.
+\item
+  The routine \texttt{data} evaluates \(F,F_x\) or \(E,E_w\) by the product and quotient rules. The factor derivatives are \(A(1-\alpha)x'/a^2\), \(A(1-\beta)zz'/b^2\), \(A(1-\gamma)x'/x\) for the chosen coordinate. A function value test can also use its value at the midpoint of the shape interval plus the whole-box derivative times the displacement interval. The exponent interval is held unchanged, so this encloses every derivative segment at fixed exponent.
+\item
+  The routine \texttt{third} computes \(F_{xxx}/6\) by ordinary power series through order three, with interval coefficients centered at every point of the current box. For \(Y^\nu\) it uses the recurrence in \S{}3 of the companion note, treating the exponent as constant in the shape variable. All square-root arguments and required denominators are positive on this strip.
+\item
+  The algorithm bisects the shape interval when its width times 16 exceeds the exponent width and otherwise bisects the exponent interval. Both child intervals include the splitting point. No undecided box is accepted.
+\end{itemize}
+
+This completes the proof for all real \(A\ge2\). \(\square\)
+
+\end{document}
