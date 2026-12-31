@@ -1,0 +1,5 @@
+coherent instances 97
+subset checks 1154
+subsets violating the factor-one cut bound 158
+proposal lists expanded 4353
+coherent index checks 1365

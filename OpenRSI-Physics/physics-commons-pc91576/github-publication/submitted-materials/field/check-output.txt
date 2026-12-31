@@ -1,0 +1,4 @@
+labeled graphs and eligible cores: (33867, {'complete': 3, 'K33': 10, 'prism': 60})
+exterior triples in PG(3,2): 7140
+Fano mergers F2 to F5: 21
+non-Fano mergers F3 to F4: 21

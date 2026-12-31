@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Length bounds and prime-power transfers for five-party stabilizer entropies},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries QUANTUM INFORMATION / STABILIZER STATES\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Length bounds and prime-power transfers\\for five-party stabilizer entropies\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 15:20:18 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091576/}{PC-91576}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16264}{Issue \#16264}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/c806ac30b70f9b41d1a6ddfc361f2d16cba81560/OpenRSI-Physics/physics-commons-pc91576}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Overview.} For five parties and a purifier, the connectivity vector of a finite abelian \(p\)-group profile of total subgroup length at most eleven belongs to every cyclic-qudit cone. The transfer at length thirteen preserves the residue characteristic. The final two sections give separate results for six cyclic coordinates, including all codes at a prime square. The unrestricted cone question remains open.
+
+\section{Six subspaces of total rank at most four}\label{six-subspaces-of-total-rank-at-most-four}
+
+This note concerns \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15743}{PC-91576}. The six labels include the purifier. For an arrangement \(U_1,\dots,U_6\) of vector subspaces over a field put \[
+ r(A)=\dim\sum_{i\in A}U_i,\qquad E=\{1,\dots,6\},\qquad
+ \lambda_r(A)=r(A)+r(E\setminus A)-r(E).
+\]
+
+\textbf{Theorem.} If \(r(E)\le4\), the same rank function \(r\) has a representation over every infinite field. In particular for every prime \(p\) there is a finite extension of \(\mathbb F_p\) over which it is representable, with no change in ranks.
+
+\textbf{Consequence.} Put \(N=\sum_i r(\{i\})\). If \(\min(r(E),N-r(E))\le4\), then \(\lambda_r\) belongs to every cyclic-qudit cone \(C_d\). In particular, the entropy ray of any finite-field CSS code state of length at most nine, partitioned among the six labels, belongs to every \(C_d\). Grouping any two sites of the seven-site Fano or non-Fano construction cannot separate the cones.
+
+\href{https://arxiv.org/abs/2610.18905}{Song and Cao} relate the entropy problem to linear or subgroup ranks on one additional label. Their six-party separation uses seven labels, and they leave the five-party comparison open. \href{https://doi.org/10.1109/ISIT.2014.6875348}{Dougherty} studies six-variable rank inequalities computationally. The result here is an explicit low-total-rank obstruction to a characteristic-dependent witness. It gives no bound on the total rank needed to generate the whole cone. In particular it leaves the question about arbitrary stabilizer states open.
+
+\section{1. Reductions and the projective plane}\label{reductions-and-the-projective-plane}
+
+Use projective terminology. A point, a line and a plane are vector subspaces of dimensions one, two and three. Work over the chosen infinite target field. A generic choice below avoids finitely many proper algebraic conditions on an affine space or a product of projective spaces. Such choices exist over any infinite field by the nonvanishing of a product of nonzero polynomials on some affine chart.
+
+In a fixed ambient dimension we can omit zeros, the ambient space, duplicate subspaces and all hyperplanes, restoring them after representing the smaller elements. Indeed a hyperplane has to contain precisely the previously contained smaller elements. Their sum has dimension at most the hyperplane dimension and contains none of the excluded elements, facts encoded by ranks. If the sum has codimension one the hyperplane is forced. Distinct forced hyperplanes stay distinct by the rank of their combined generating sets. Otherwise choose a generic hyperplane through the sum, avoiding containment of any excluded element and equality with any other already chosen or forced hyperplane. Two distinct hyperplanes span the ambient space, so no further ranks need checking.
+
+In vector dimension three, any arrangement with at most six distinct points and arbitrarily many lines is transferable. By the preceding reduction it suffices to preserve collinearity among the points. Use induction, restoring a last point \(P\) after at most five other points. The lines through \(P\) determined by pairs of the others have disjoint sets of old points, so there are at most two. With zero or one prescribed line, a generic choice works. With two, their intersection is forced and is not an old point, since the old incidences were preserved. A third distinct line determined by old points must share an old point with at least one of the two, so cannot also pass through the new intersection. This proves the assertion, including repeated labels after restoration. Smaller ambient dimensions are immediate.
+
+\section{2. A plane containing three elements}\label{a-plane-containing-three-elements}
+
+Work in vector dimension four. After \S{}1 only distinct points and lines remain. Suppose a projective plane \(H\) contains all but at most three of these subspaces. Choose a vector \(e\) outside \(H\). For each exterior element write \[
+ U_i=A_i+\langle e+b_i\rangle,\quad A_i=U_i\cap H,\quad b_i\in H,
+ \qquad D_{ij}=A_i+A_j+\langle b_i-b_j\rangle.
+\] Here \(\dim A_i\le1\). Keep the internal elements and the subspaces \(A_i,D_{ij}\) inside \(H\). This list determines the original ranks. For a nonempty set of exterior indices \(I\), the sum of their subspaces meets \(H\) in \[
+ \sum_{i\in I}A_i+\sum_{\{i,j\}\subseteq I}D_{ij}.
+\] Add the selected internal elements to this expression and add one to the resulting rank for the exterior coordinate.
+
+The list in \(H\) has at most six distinct points. If \(m\le3\) elements are exterior and \(z\) of them have \(A_i=0\), the nonzero \(A_i\) add at most \(m-z\) points. A \(D_{ij}\) that is a new point must have \(A_i=A_j=0\), so there are at most \(\binom z2\le z\) such points. Section 1 therefore transfers the whole list with all its ranks.
+
+It remains to choose consistent differences in the target. For each pair set \(C_{ij}=A_i+A_j\). The transferred \(D_{ij}\) still contains \(C_{ij}\) with codimension at most one in \(D_{ij}\). For two exterior elements choose a difference in \(D_{ij}\) outside \(C_{ij}\) when the latter is proper. For three exterior elements consider \[
+ \{(x_{12},x_{23},x_{31})\in D_{12}\oplus D_{23}\oplus D_{31}:
+                       x_{12}+x_{23}+x_{31}=0\}.
+\] Each coordinate projection is onto its \(D_{ij}\). Indeed \(D_{12}\subseteq D_{23}+D_{31}\) and its cyclic variants hold in the original arrangement by the difference identity, and survive by preservation of ranks. Thus a generic tuple avoids \(C_{ij}\) in each coordinate where this is required. It is a tuple of differences \(x_{ij}=b_i-b_j\) because its sum is zero. With at most one exterior element there are no differences to impose. The formula for \(U_i\) now reconstructs the arrangement.
+
+\section{3. No plane contains three elements}\label{no-plane-contains-three-elements}
+
+There are at most two points. With two points neither lies on a listed line, since that line and the two points would be coplanar. With one point, it is either free or constrained to a single line skew to every other line. It can be restored generically after restoring the lines. A point constrained to a skew line avoids every plane generated by an intersecting pair of other lines, since a line contained in such a plane would meet them. Free points avoid the listed lines, all planes spanned by intersecting pairs, and each plane spanned by a line and a previously restored point. The cases with fewer than three elements are immediate. With the no-three-coplanar condition, all ranks of triples and larger sets are four.
+
+For the lines, form the graph joining two lines if they meet. This graph together with the no-three-coplanar condition determines their ranks. A triangle must be concurrent, since three pairwise meeting lines that are not concurrent are coplanar. It follows that a line outside a maximal clique of size at least three meets at most one member. Meeting two would force it through their common point.
+
+We reproduce the graph by induction, with no three lines coplanar. If a vertex has degree at most two, delete it and then restore it as follows.
+
+\begin{itemize}
+\tightlist
+\item
+  Degree zero or one allows a generic line or a generic line through a generic point of its sole neighbor, respectively.
+\item
+  For two meeting neighbors, take a generic line through their intersection. No other line passes through it, since any other common neighbor would give a triangle, hence would already have met the deleted line in the source. Avoid planes spanned by intersecting pairs of previous lines.
+\item
+  For two skew neighbors, join a generic point of one to a generic point of the other. No third line is forced to meet every such join. For a fixed point of the first line off the third, the joins sweep a plane through the second. A third line meeting every join would have to lie in this plane. Varying the first point forces it into the intersection of those planes, which is the second line itself. The new line cannot be coplanar with two previous lines since it meets just its two skew neighbors.
+\end{itemize}
+
+It remains to treat at most six vertices with minimum degree at least three. A triangle-free graph of this kind is \(K_{3,3}\): the neighbors of any vertex are independent and each needs at least three vertices on the other side. This forces exactly three on each side and all cross edges. Use three lines of each ruling of the rank-one \(2\times2\) matrices in projective three-space. Explicitly, take subspaces \(u_i\otimes k^2\) and \(k^2\otimes v_j\) for three distinct projective points in each copy of \(k^2\), with \(k\) the target field.
+
+If there is a triangle, choose a maximal clique containing it. A complete graph is realized by lines through a common point with generic directions. Otherwise at least three vertices are outside the clique by the degree bound and the at-most-one-neighbor property. The graph must consist of two triangles and a perfect matching. Take basis vectors \(P,Q,R,S\) in the target. Use the three lines joining \(P\) to \(R,S,R+S+Q\) and the three joining \(Q\) to \(R,S,R+S+P\), in those orders. Matched pairs lie in the three distinct planes through \(PQ\) generated respectively by \(R,S,R+S\). Lines from different planes can meet only on \(PQ\). Each triangle spans the full four-dimensional space by construction, so no triple is coplanar. This exhausts the graph cases and proves the theorem. Applying it over the algebraic closure of a prime field uses only finitely many entries, hence only a finite extension.
+
+\section{4. Entropy and the dual rank}\label{entropy-and-the-dual-rank}
+
+Choose a matrix \(G\) of row rank \(r(E)\) whose column blocks are bases for the \(U_i\). Use these six coordinate blocks to group the \(N\) sites. A generator matrix of the orthogonal complement of the row code has block ranks \[
+ r^\perp(A)=\sum_{i\in A}\dim U_i-r(E)+r(E\setminus A).
+\] Indeed the subcode of that complement vanishing on \(A\) is the kernel of the complementary column submatrix. Thus \(\lambda_{r^\perp}=\lambda_r\) and \(r^\perp(E)=N-r(E)\). Apply the theorem to the smaller-rank presentation. For a length-\(n\) code with possibly redundant columns the same argument uses the actual block sizes and \(n\) in place of \(N\).
+
+For clarity, a finite-field CSS code state here is the uniform superposition over a linear code. For a code over \(\mathbb F_{p^a}\), expanding each coordinate in a fixed \(\mathbb F_p\) basis gives a linear code on prime-dimensional sites. The entropy across the cut \(A\) is \(a\log_2(p)\,\lambda_r(A)\). In fact the codewords supported entirely on either side span two disjoint subcodes of dimensions \(r(E)-r(E\setminus A)\) and \(r(E)-r(A)\). The cosets of their sum give mutually orthogonal product terms on both sides in the Schmidt decomposition, all of equal weight. Local translations and character phases preserve this entropy.
+
+For a target \(d\), choose any prime \(p\mid d\) and apply the theorem in that characteristic. Write \(k=d/p\). Embed each prime site by \(|j\rangle\mapsto|kj\rangle\) inside a cyclic \(d\)-site. These basis states span the \(+1\) eigenspace of \(Z_d^p\), and \(X_d^k,Z_d\) restrict there to the prime Pauli pair. The translated code shifts and dual-code phase checks commute in the full cyclic space, as their commutator exponents are multiples of \(d\). Together with the local \(Z_d^p\) checks their joint \(+1\) eigenspace is one-dimensional. Hence this embedding preserves the entropies and is admissible also for composite \(d\). Positive rescaling is allowed in \(C_d\).
+
+Consequently a finite-field presentation separating two of the cones by such a connectivity vector would require both total rank and complementary rank at least five. The participating dimensions are unbounded in the problem. The argument does not reduce arbitrary six-subspace arrangements to these low ranks.
+
+\clearpage
+\section{A length-eleven obstruction for finite-field CSS witnesses}\label{a-length-eleven-obstruction-for-finite-field-css-witnesses}
+
+This extends the total-rank-four result of \href{https://github.com/gawakkyu0603-bit/physics/blob/c806ac30b70f9b41d1a6ddfc361f2d16cba81560/OpenRSI-Physics/physics-commons-pc91576/field/proof.md}{the accompanying proof}. Keep the six labels including the purifier and write \(r(A)\) for the dimension of the sum of the selected subspaces.
+
+\textbf{Theorem.} If \(r(E)=5\) and \(\sum_i r(\{i\})\le 11\), the rank function has a representation over every infinite field. Consequently a finite-field CSS code state on at most eleven sites, grouped in any way among the six labels, gives a vector in every \(C_d\) from \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15743}{PC-91576}. The comparison allows a change of field and a common positive scaling of entropies.
+
+The conclusion concerns the length of a finite-field generator matrix for a code state, with one site per field coordinate. It gives no classification of arbitrary non-CSS stabilizer states on eleven sites.
+
+\subsection{1. Passing from dimension five to four}\label{passing-from-dimension-five-to-four}
+
+Use the omission and restoration rule of proof.md \S{}1 for zeros, duplicates, ambient spaces and hyperplanes. There remain \(n\le6\) distinct elements of vector dimensions one to three in a five-dimensional ambient space. Points and lines have vector dimensions one and two. Sums of singleton dimensions only decrease under omission.
+
+Suppose a hyperplane \(H\) contains all but \(m\le3\) of the remaining elements. As in proof.md \S{}2, for the exterior elements keep inside \(H\) the data \[
+ A_i=U_i\cap H,\qquad
+ U_i=A_i+\langle e+b_i\rangle,\qquad
+ D_{ij}=A_i+A_j+\langle b_i-b_j\rangle
+\] with \(e\) fixed outside \(H\) and \(b_i\in H\). The reconstruction from ranks in \S{}2 works in all dimensions when \(m\le3\). The only question is whether the internal elements, \(A_i\) and \(D_{ij}\) are transferable inside \(H\), now of vector dimension four.
+
+Here each \(A_i\) has dimension at most two. In counting the necessary data one can omit any \(D_{ij}=A_i+A_j\), since adjoining a sum of existing subspaces preserves rank transfer. One can also omit hyperplanes of \(H\) by the restoration rule. More precisely one first restores hyperplanes using only the necessary smaller elements and then forms all the prescribed sums. Zero and duplicate labels need no extra places. A pair contributes an extra point or line only in the following situations.
+
+\begin{itemize}
+\tightlist
+\item
+  Both \(A_i,A_j\) vanish.
+\item
+  Exactly one vanishes and the other is a point.
+\item
+  The two are the same point.
+\end{itemize}
+
+Indeed an extra element must have dimension at most two and strictly exceed \(A_i+A_j\).
+
+For \(m\le2\), the exterior data need at most \(m\) places. If \(m=3\), with \(z\) zero directions, the number of places is at most four. For \(z=3\) there are only the three pairs, and for \(z=2\) there is in addition at most one nonzero direction. For \(z=1\) with two distinct nonzero directions there are at most two extra pairs, and with two identical ones at most three. For \(z=0\), distinct directions need three places and a single repetition needs at most two plus one extra pair. The only way to need four places for \(z=0\) is a common point \(A\) and three distinct extra lines through it.
+
+It follows immediately from the rank-four theorem that transfer is possible if \(n\le5\) or \(m\le2\). It is also possible for \(n=6,m=3,z=0\). To handle its one exceptional count, the three extra lines and \(A\) belong to a projective plane in \(H\): their span lies in \[
+ A+\langle b_1-b_2,b_2-b_3\rangle,
+\] of dimension at most three. Choose such a plane. Among the at most seven retained elements there are at most three exterior to that plane, and at least three internal lines. Apply the plane construction of proof.md \S{}2 again. The number of distinct points on the resulting plane list is at most four, since each exterior element contributes at most one point on average by the counting argument of \S{}2 and the three internal lines contribute none. Thus the plane lemma of \S{}1 applies. The differences can be reconstructed at both levels.
+
+\subsection{2. Choosing the hyperplane}\label{choosing-the-hyperplane}
+
+For \(n\le4\) one element fits into a hyperplane and leaves at most three exterior. The empty case is immediate. For \(n=5\) at least two elements have dimension at most two, since \(1+4\cdot3>11\). Choose a hyperplane containing them.
+
+For \(n=6\) there must be a point since \(6\cdot2>11\). If there are at least four points, put four in \(H\), giving \(m\le2\). With exactly three put all three in \(H\). With exactly two put both and one line in \(H\), possible since there must be a line by the dimension budget. In the latter two cases there are no exterior points, so \(z=0\).
+
+With exactly one point \(P\) all other elements are lines. If \(P\) and two lines fit into a hyperplane, use it. Otherwise \(P\) together with any two lines spans dimension five. The lines are then pairwise skew and \(P\) belongs to none of their pairwise sums. Transfer the five lines by the \(n=5\) case and restore the point generically off all the pairwise sums. This preserves all the ranks. The proof now covers every case.
+
+\subsection{3. Entropy consequence}\label{entropy-consequence}
+
+For a generator matrix of length \(L\le11\) and row rank \(r\), one of \(r,L-r\) is at most five. The orthogonal complement code has the same connectivity function by proof.md \S{}4. Use the lower-rank presentation. Its sum of singleton ranks is at most \(L\), regardless of redundant columns. Apply either the rank-four theorem or the theorem above. Expansion over prime fields and the cyclic-site embedding of proof.md \S{}4 then give the claimed entropy consequence. Hence any field-code witness of dependence for this problem has length at least twelve.
+
+\clearpage
+\section{Two long cyclic factors and a bound on total subgroup length}\label{two-long-cyclic-factors-and-a-bound-on-total-subgroup-length}
+
+Let \(G\) be a finite abelian \(p\)-group and let \(U_i\) be any finite family of subgroups, with \(G=\sum_{i\in E}U_i\). Write \[
+ \ell(A)=\log_p|A|,\quad h(S)=\ell\Big(\sum_{i\in S}U_i\Big),
+ \qquad L=\sum_{i\in E}\ell(U_i).
+\] The connectivity of \(h\) is \(\lambda_h(S)=h(S)+h(E\setminus S)-h(E)\).
+
+\textbf{Theorem.} Each of the following hypotheses suffices for \(h\) to be represented exactly as the dimensions of sums of subspaces over \(\mathbb F_p\).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The group \(pG\) can be generated by at most two elements. Equivalently \(G\) has at most two cyclic factors of order greater than \(p\) in its invariant-factor decomposition.
+\item
+  The group has exponent dividing \(p^2\) and \(\sum_i\dim_{\mathbb F_p}pU_i\le6\).
+\item
+  The total length \(L\) is at most thirteen.
+\end{enumerate}
+
+There is no restriction on the number of labels in these statements. By the finite character dictionary in \href{https://arxiv.org/abs/2610.18905v2}{Song and Cao, Proposition 2 and its proof}, the connectivity of each such profile is realized by the entropy of a prime-dimensional CSS code state up to the factor \(\log_2 p\). This gives an inclusion into the prime cone for a subclass of the composite-dimension sources in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15743}{PC-91576}. An additional consequence for six labels and \(L\le11\) is given at the end.
+
+\subsection{1. Two long factors}\label{two-long-factors}
+
+Embed \(G\) in \[
+       R^2\oplus\mathbb F_p^s,\qquad R=\mathbb Z/p^e\mathbb Z
+\] using a common exponent and padding if needed. Put \(T=\mathbb F_p[t]/(t^e)\). We describe an elementwise transfer \((x,z)\mapsto (x',z)\) with \(x\in R^2\), \(x'\in T^2\), that preserves the length of the subgroup generated by \textbf{every} list, using \(T\)-module spans on the target, where \(t\) kills the final summand. Each such span is in particular an \(\mathbb F_p\)-vector space.
+
+For nonzero \(x\) extract its common \(p\)-adic valuation \(a<e\). Write it uniquely in one of the forms \[
+     p^a u(1,b)^t,\quad\text{or}\quad p^a u(b,1)^t
+                         \quad\text{with } b\equiv0\pmod p
+                         \text{ in the second case}.
+\] Here \(u\) is a unit and \(u,b\) are read modulo \(p^{e-a}\). Choose their standard nonnegative representatives. Use this formula as a lift of \(x\) to \(\mathbb Z_p^2\). In the target lift, replace \(p^a\) by \(t^a\) and \(u,b\) by the polynomials of their digits, replacing \(p\) by \(t\) and the digits by their residues. Then reduce modulo \(t^e\) to obtain \(x'\). Send zero to zero with zero lift.
+
+For every pair of lifted columns the determinant valuation and its leading coefficient modulo the maximal ideal agree, with a zero determinant on both sides treated separately. Within the same chart the determinant is a product of the two scale factors and the signed difference of the two \(b\) values. The first differing digit determines both valuation and leading residue of this difference, including in characteristic two. Across charts the residual factor is \(\pm(1-b_1 b_2)\), a unit with known reduction. This comparison also holds when the two extra columns \(p^e e_1,p^e e_2\) in the source and \(t^e e_1,t^e e_2\) in the target are included, with \(e_i\) the standard basis vectors.
+
+Take any sublist of the original columns. Form the two-row matrix of its lifts enlarged by the two extra columns, and similarly in the target. Select a pair with least determinant valuation \(v\). Its determinant is nonzero since the extra columns are present. Every other column has integral coordinates in this pair by Cramer's rule. Thus the pair is a basis of the lattice spanned by the enlarged list. The subgroup generated in the first two coordinates has length \(2e-v\) by the index formula. Moreover the full coordinate matrix of the enlarged list in this basis has identical reduction over \(\mathbb F_p\) in source and target. Each coordinate is a determinant ratio, and only its valuation and first residue are needed here.
+
+To include the elementary summand let \(\overline H\) denote this reduced coordinate matrix and \(Z\) the matrix of the \(z\) components, extended with zero extra columns. The subgroup of the generated image in the kernel of the first-coordinate projection has dimension \[
+                        \dim_{\mathbb F_p} Z(\ker\overline H).        \tag{1}
+\] Indeed a relation modulo \(p^e\) among the first two coordinates gives an exact relation among the enlarged lifts after adjusting the two extra coefficients. Conversely every reduced relation lifts to an exact one. Lift the coefficients arbitrarily, then subtract their resulting two lattice coordinates, both divisible by \(p\), from the coefficients of the chosen basis columns. This preserves all coefficient residues. The same argument uses \(t\) on the target side. Thus (1) is identical in the two settings. Adding \(2e-v\) proves length preservation.
+
+Apply this construction to a list of generators for each \(U_i\), with the same rule for all lists. For each label use the \(\mathbb F_p\)-span of the transferred generators and their successive \(t\) multiples. Sums of these spaces are exactly the transferred spans for the corresponding unions of lists, proving the first assertion.
+
+\subsection{2. At most six non-elementary generators at exponent two}\label{at-most-six-non-elementary-generators-at-exponent-two}
+
+Embed \(G\) in \(R^b\) with \(e=2\). Choose invariant-factor generators separately in each \(U_i\). Their number of order \(p^2\) is \(\dim pU_i\). Concatenate the lists and distinguish the order-\(p^2\) generators from those of order \(p\). Write the former as columns of \(\widehat A+pD\) and the latter as columns \(pB\). Here \(A\) is the reduction of the former set of columns and \(\widehat A\) is a lift for which the columns of every subset span a direct summand of \(R^b\) of the original reduction rank.
+
+Here is a proof of the required lifting fact, since it applies to arbitrary subgroups. If \(A\) has redundant rows, first use an invertible row operation on the reduction to make those rows zero, lift the full-row-rank block, restore the zero rows and undo the operation with an invertible lift. For a full-row-rank matrix it suffices to keep every zero maximal minor zero. Indeed extend a basis for the reduction of any selected column set to a basis of the ambient space with other columns. Its determinant lifts to a unit. Cramer's rule then gives zero coefficients in the added positions for each remaining column of the selected set. This proves the direct summand property.
+
+In ranks one and two lift each projective direction once, duplicate by unit multiples as needed and keep zero columns zero. In rank three, after removing parallel repetitions and zero columns, lift the points of the projective plane in order. There are at most five earlier points. The next point can lie on at most two distinct lines determined by earlier pairs, since those pairs must be disjoint. With none prescribed choose any lift. With one prescribed line lift a linear combination of its determining pair. With two use the cross product of their lifted line covectors and adjust by a unit to obtain the prescribed reduction. The cross product has nonzero reduction since the original two lines were distinct. Earlier points on either line already lie in the lifted span by the vanishing determinant and independence of the pair modulo \(p\), so every required collinearity is retained. Restore parallel elements and zeros. For rank greater than three take the orthogonal row complement, of rank at most two, lift it, and take its complement back over \(R\). In the charts \([I\ M]\) and \([-M^t\ I]\) complementary maximal minors agree up to sign. Column permutations and invertible lifted row changes restore the specified reduction. Full square rank is immediate. This completes the lifting proof. The correction \(D\) can be chosen for any such lift.
+
+Replace the two lists by the following columns over \(\mathbb F_p\), \[
+        \binom A D,\quad \binom 0 A
+              \quad\text{for the first list, and}\quad \binom 0 B
+              \quad\text{for the second list}.
+\] Each pair belonging to an order-\(p^2\) generator stays with its original label. In a union of lists, restrict all matrices to the selected columns. The dimension of the projection to the upper block is \(\operatorname{rank} A\). The lower block of the kernel of this projection is \[
+                 \operatorname{im} A+\operatorname{im} B+D(\ker A).
+\] In the source the reduction has the same rank. Its kernel, read after division by \(p\), has exactly this same description since \(\operatorname{im}\widehat A\cap pR^b=p\operatorname{im}\widehat A\) and multiples of \(p\) in the coefficients supply all of \(\operatorname{im} A\). This proves the second assertion.
+
+\subsection{3. Duality and total length}\label{duality-and-total-length}
+
+Let \(J=\bigoplus_i U_i\) and let \(K\) be the kernel of the sum map \(J\to G\). Consider the character group of \(K\) and the subgroups obtained by restricting to \(K\) all characters of each individual \(U_i\) pulled back along the coordinate projection. Their profile is \[
+           h'(S)=\sum_{i\in S}\ell(U_i)-h(E)+h(E\setminus S).
+                                                               \tag{2}
+\] In fact the order of the sum of these subgroups is the order of \(\operatorname{pr}_S K\), since finite abelian characters separate points and extend from subgroups. The kernel of that projection has length \(\sum_{i\notin S}\ell(U_i)-h(E\setminus S)\). The new ambient length is \(L-h(E)\) and the sum of the new individual lengths is at most \(L\). The isomorphism types need not agree. Each dual label is an image of the corresponding individual character group and can be smaller, so no identification of the two direct sums is assumed.
+
+If \(L\le13\), one of \(h(E),L-h(E)\) is at most six. Choose the corresponding presentation. A group of length at most six either has at most two cyclic factors of order greater than \(p\) or is precisely \((\mathbb Z/p^2\mathbb Z)^3\). In the latter case each non-elementary generator uses two units of length, so there are at most six of them across all labels. Thus the chosen presentation is representable over \(\mathbb F_p\) by \S{}\S{}1--2.
+
+If the dual presentation was used, represent its subspaces by column blocks padded with zero columns to the \textbf{original} block lengths \(\ell(U_i)\). Take the ordinary field orthogonal complement of the row code. Applying (2) again with the same block lengths returns \(h\) exactly. This proves the third assertion.
+
+For six labels and \(L\le11\), the resulting field presentation is a grouped linear code with at most eleven coordinates. Combining with the accompanying \emph{A length-eleven obstruction for finite-field CSS witnesses}, \S{}3, as a separate finite-field input places its connectivity vector in every cyclic-qudit cone \(C_d\). For larger lengths the residue-characteristic inclusion just proved does not by itself imply that conclusion. In particular the original unrestricted question remains open.
+
+\clearpage
+\section{Transferring six-coordinate free codes at all prime powers}\label{transferring-six-coordinate-free-codes-at-all-prime-powers}
+
+Let \(R=\mathbb Z/p^e\mathbb Z\) with \(e\ge1\), and let \(E\) index six coordinates. For \(C\le R^6\) define \(h(S)=\log_p|\operatorname{pr}_S C|\). Every prime \(q\) is allowed, including \(q=p\).
+
+\textbf{Theorem.} If \(C\) is free as an \(R\)-module then there is a finite extension \(K/\mathbb F_q\) and a linear code on six groups of \(e\) coordinates over \(K\) with all projection dimensions equal to \(h(S)\). This is also true for nonfree \(C\) if \(C\) or \(C^\perp\) is generated by at most two elements, in which case the number of coordinate groups can be arbitrary.
+
+The result applies to one cyclic coordinate per system in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15743}{PC-91576}. One can also group the six coordinates in any fashion. In view of \href{https://arxiv.org/abs/2610.18905v2}{Song and Cao}, Proposition 2 and its proof, the uniform CSS superposition on \(C\) has entropy vector given by the connectivity of \(h\) times \(\log_2p\). For the new code use restriction of scalars to \(\mathbb F_q\), giving the same connectivity times \([K:\mathbb F_q]\log_2 q\). The theorem concerns these code profiles, without a claim about an unrestricted number of qudits per party.
+
+The construction is an elementary transfer of determinant valuations. The low-rank phenomenon is related to the tropical Grassmannian of \href{https://arxiv.org/abs/math/0304218}{Speyer and Sturmfels}. We prove the needed mixed-characteristic statement directly, with integral target valuations and a finite residue extension.
+
+\subsection{1. Valuations of small maximal minors}\label{valuations-of-small-maximal-minors}
+
+Suppose \(U\) has \(k\) rows and \(n\) columns over \(\mathbb Q_p\) with every maximal minor nonzero. Write \(\nu_I\) for the \(p\)-adic valuation of its minor on \(I\), normalized by \(\nu(p)=1\). If \(k\le2\), or if \(k=3\) and \(n\le6\), we can reproduce all \(\nu_I\) over \(K((t))\), where \(K\) is a sufficiently large finite extension of \(\mathbb F_q\) and \(\nu(t)=1\). The first \(k\) target columns can be any basis of the correct determinant valuation.
+
+Start with this basis and proceed one column at a time. For the next unknown column \(x\) prescribe the valuations \(a_J\) of all linear forms \[
+                    l_J(x)=\det(U_J,x),\qquad |J|=k-1
+\] on the earlier columns. For \(k=1\) use the coordinate itself. For \(k=2\) the determinants of pairs of these forms are, up to sign, earlier two-column minors. For \(k=3\) the forms are cross products of earlier column pairs. Any three distinct pairs on at most five indices share an endpoint between two of them. With those two pairs ordered as \((i,j),(i,k')\) and the third as \((u,v)\), the determinant of the three covectors is, up to sign, \[
+                 [i j k']\,[i u v],\qquad
+                 [a b c]=\det(U_a,U_b,U_c).
+\] This follows from the cross-product identity, valid in characteristic two as well. A repeated index in a bracket makes it zero. Thus all maximal determinant valuations of the system of forms, including infinite ones, are determined by the earlier data.
+
+Normalize each form in the source by \(p^{-a_J}\) and in the target by \(t^{-a_J}\). In both systems choose the same \(k\) forms with minimal finite determinant valuation. The forms span because the earlier columns contain a basis. By Cramer's rule every normalized form is a linear combination of the chosen ones with integral coefficients, and the coefficient valuations agree in source and target. At least one coefficient per form is a unit, since the actual source column gives unit values on all normalized forms. In the target prescribe values on the chosen basis with residues avoiding the finitely many proper hyperplanes on which any normalized form vanishes. This is possible over any finite extension with cardinality greater than the total number of forms used at that step. Solving the basis system then gives a column having all specified valuations. The induction proves the assertion.
+
+If \(n\le6\) and \(3<k<n\), and the original matrix has minimum maximal-minor valuation zero, choose a basis of unit determinant and work in the chart \([I\ M]\) after a permutation and a row change of determinant valuation zero. Complementary maximal minors of \([-M^t\ I]\) have the same valuations. Its row count is at most two. Transfer those minors, normalizing to the indicated identity block, and dualize back. In every case with minimum valuation zero the target can be taken integral with a unit maximal minor. Indeed normalization at that minor gives integrality by Cramer's rule. The extreme cases \(k=0,n\) with a free code of rank \(k\) just give zero and full profiles.
+
+\subsection{2. Projection lengths of free codes}\label{projection-lengths-of-free-codes}
+
+A free code of rank \(k\) has a generator with rows independent modulo \(p\). Otherwise a nonzero reduced relation, lifted and multiplied by \(p^{e-1}\), would contradict the independence of the free basis. Lift such a generator to a matrix \(U\) over \(\mathbb Z_p\) with no zero maximal minor. This is possible by perturbing entries by multiples of \(p^e\), as finitely many nonzero determinant polynomials cannot vanish everywhere on that product of infinite sets. The minimum maximal-minor valuation is zero.
+
+For a coordinate set \(S\) we have \[
+     h(S)= ek-\min_{|I|=k}\big(\nu_I+e|I\setminus S|\big).          \tag{1}
+\] Indeed column and row images of the restricted generator have equal order by diagonal reduction. The column image is the reduction of the lattice generated by the columns in \(S\) together with \(p^e\mathbb Z_p^k\). The latter lattice of multiples is generated by all \(p^eU_i\), since a unit minor exists. The index exponent is the minimum valuation of a maximal minor of this combined list, by Smith reduction. No nonzero minor uses both copies of a column, and inside \(S\) the unscaled copy always minimizes, giving (1).
+
+Transfer the valuations by \S{}1, and reduce the target generator modulo \(t^e\). The same computation over \(K[[t]]\) gives length (1) for every coordinate projection. In the \(K\)-basis \(1,t,\ldots,t^{e-1}\) length equals dimension, proving the assertion.
+
+\subsection{3. Nonfree codes on up to two generators}\label{nonfree-codes-on-up-to-two-generators}
+
+Let \(k\le2\) be a row generator count. There need not be a unit maximal minor. Lift the generator as before, now imposing nonvanishing of all maximal minors of the augmented list \[
+                   [p^e I_k\mid U].
+\] Each determinant in this list is still a nonzero polynomial in the free entries, up to a nonzero constant. Apply \S{}1 to the augmented list with target initial basis \(t^e I_k\). The remaining columns are integral because minors with \(k-1\) initial columns have valuation at least \((k-1)e\). For projection onto \(S\), take the minimum valuation of a maximal minor using only the initial columns and columns of \(S\). This is the lattice index exponent, so again subtracting it from \(ek\) gives the projection length on both sides. The case \(k=0\) is immediate.
+
+Finally \(h_{C^\perp}(S)=e|S|-h_C(E)+h_C(E\setminus S)\) by the annihilator formula. This transform is involutive and holds unchanged for the target grouped field code with \(e\) entries in each group. Thus the dual case follows by taking an ordinary field orthogonal complement.
+
+\clearpage
+\begingroup\setlength{\parskip}{.28em plus .10em minus .10em}\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\section{Six cyclic coordinates at exponent two}\label{six-cyclic-coordinates-at-exponent-two}
+
+\textbf{Theorem.} Let \(p,q\) be any primes, let \(R=\mathbb Z/p^2\mathbb Z\) and \(E=\{1,\ldots,6\}\). For any submodule \(C\le R^6\) write \[
+                     h(S)=\log_p|\operatorname{pr}_S C|
+                           \qquad (S\subseteq E).
+\] There exists a finite extension \(K/\mathbb F_q\) and a linear code in \((K^2)^6\) whose projection to every \(S\) has dimension \(h(S)\) over \(K\). The code over \(R\) need not be free.
+
+Consequently every CSS entropy vector from one cyclic \(p^2\) coordinate per system, \textbf{including the purifier}, occurs up to a constant factor over any prime dimension. This gives an inclusion for a subclass in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15743}{PC-91576}. It also treats the connectivity functions of any six cyclic subgroups of an abelian group of exponent dividing \(p^2\). Only the number of generators in this statement is restricted, not the ambient abelian group.
+
+We use \href{https://arxiv.org/abs/2610.18905v2}{Song and Cao, arXiv:2610.18905v2}, Proposition 2 and its proof, for the following correspondence. The entropy vector of the uniform code state is the connectivity function \[
+               \lambda_h(S)=h(S)+h(E\setminus S)-h(E)
+\] times \(\log_2 p\). A character of an abelian group restricted to the six chosen generators gives the six coordinates of a code over \(R\). The full character group gives projection sizes equal to the orders of the generated subgroups by finite character duality. In the other direction use restriction of scalars on the constructed \(K\) code, giving \([K:\mathbb F_q]\log_2 q\) times \(\lambda_h\). The proof below addresses the simultaneous transfer of projection sizes. It does not address arbitrary numbers of coordinates per party, as required for equality of the unrestricted cones.
+
+\subsection{1. Elementary facts about six columns}\label{elementary-facts-about-six-columns}
+
+Two indexed matrices have the same matroid here if the ranks of \textbf{all} corresponding column sets agree. We will use the following facts.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A represented matroid on at most six columns can be represented over the algebraic closure of any finite field.
+\item
+  For a full row rank matrix \(A\) over \(\mathbb F_p\) on at most six columns one can lift its entries to a matrix \(\widehat A\) over \(R\) so that every zero maximal minor stays zero. Consequently every column subset spans a direct summand of the free ambient module with the prescribed reduction rank.
+\end{enumerate}
+
+Here and below only finitely many entries in an algebraic closure are used, hence they all belong to a common finite extension. To prove the facts, ranks at most two require just choosing distinct projective directions and respecting loops and parallel columns. For rank three discard zeros and parallel repetitions and place the projective points in order. A new point can be required to lie on at most two distinct lines through pairs of old points, since these lines use disjoint old pairs and there are at most five old points. With no line or one line, avoid the finitely many unwanted incidences over an infinite field. With two required lines take their intersection. It cannot be an old point by the already fixed collinearities. Any third old-pair line through that intersection would need two further old points, since a line sharing an old point with a required line could meet it only there. This is impossible. For lifting a given configuration use representatives with the required reductions. On one required line lift the two coefficients in the linear combination of its defining vectors. On two lines take the cross product of their line covectors, and multiply by a unit to obtain the specified reduction. The cross product has nonzero reduction because the two reduced lines are distinct. Reinsert any parallel elements with matching scalars. All required dependent triples remain dependent and nonzero reduced minors are units.
+
+For higher rank take the orthogonal complement of the row space and use ranks at most two. Complementary maximal minors agree up to sign and a common unit by writing a generator as \([I\ A']\) and a dual generator as \([-A'^t\ I]\), with column permutations as needed. This works over \(R\) as well, and an invertible change of row basis recovers the prescribed reduction. Finally extend a maximal independent set of the chosen columns modulo \(p\) to an ambient column basis using the full matrix. Cramer's rule gives zero coefficients at all added basis positions for the other chosen columns, proving the direct summand claim.
+
+\subsection{2. A two-level presentation}\label{a-two-level-presentation}
+
+Let \(M\) be the reduction of \(C\) modulo \(p\), and let \(N=\{x\in\mathbb F_p^6:p\tilde x\in C\}\), with \(\tilde x\) any lift. Write \(r=\dim M\), \(m=\dim N\). Then \(M\subseteq N\). Use the same letters for generator matrices when specifying column ranks, and choose a basis of \(N\) extending one of \(M\), \[
+                M=A,\qquad N=\begin{pmatrix} A\\ B\end{pmatrix}.
+\] A generating matrix of \(C\) has rows \[
+             \begin{pmatrix}\widehat A+pD\\pB\end{pmatrix},
+\] where \(D\) is an \(r\) by \(6\) residue matrix and \(\widehat A\) is as in \S{}1. Indeed choose any lifts in \(C\) of the basis of \(M\), then the remaining kernel of reduction is \(pN\) and the rows \(pA\) are already generated.
+
+Write \(r_M(S), r_N(S)\) for the respective column ranks. Define \(W_S\le\mathbb F_p^6\) as the relations among columns of \(N\) supported on \(S\), and \(X_S\) as the span of \(A\) columns in \(S\). Then \[
+    h(S)=r_M(S)+r_N(S)+\delta(S),
+    \qquad
+    \delta(S)=\dim\big((D W_S+ X_S)/X_S\big).                  \tag{1}
+\] To check (1), column and row images over \(R\) have the same order by diagonal reduction over the principal ideal ring. For the column map on \(S\), reduce the top rows modulo \(p\) and read the bottom rows after division by \(p\). This gives image of size \(p^{r_N(S)}\). Above zero, a lifted relation has coefficient vector \(x\) reducing to an element of \(W_S\). Its top part \(\widehat A x\) lies in \(pX_S\) by the direct summand assertion in \S{}1. All of \(pX_S\) is obtained by varying \(x\) by multiples of \(p\). The remaining term is \(pD\bar x\). This proves the formula.
+
+For arbitrary matrices \(A,B,D\) over a field the right side of (1) is also the rank of the corresponding pairs of columns of \[
+             \begin{pmatrix}
+                         A & 0\\ B & 0\\ D & A
+              \end{pmatrix}.                                  \tag{2}
+\] This follows by first projecting onto the top two row blocks. In particular for \(q=p\) the theorem already follows. For an arbitrary \(q\) we aim to reproduce the ranks in (1) over \(k=\overline{\mathbb F}_q\). We may change all three matrices. If \(\delta\) vanishes identically, just realize \(M\) and \(N\) separately by \S{}1 and take their direct sum.
+
+The orthogonal code \(C^\perp\) has projection profile \[
+             h^\perp(S)=2|S|-h(E)+h(E\setminus S).
+\] Indeed the annihilator of its projection on \(S\) consists of codewords of \(C\) supported on \(S\). The same formula holds for pairs of field columns, so a transfer for the dual suffices. Its two ranks are \((6-m,6-r)\), either by diagonal form with \(r\) unit factors and \(m-r\) factors \(p\), or by annihilators. When \(m=r\), the code is free and this case is treated in the companion proof on free codes. For \(r=0\) we have \(\delta=0\). In all remaining cases we may assume \[
+          r=1,\quad\text{or}\quad (r,m)=(2,3),(2,4)          \tag{3}
+\] after passing to the dual if needed. Index sets and column directions used below always retain their labels.
+
+\subsection{3. One-dimensional first level}\label{one-dimensional-first-level}
+
+Let \(r=1\) and \(L\) be the indices of zero columns of \(A\). Only subsets of \(L\) can have a correction. The span of \(N_L\) contains no column of \(N\) outside \(L\) because the first row is \(A\). Thus in any representation of \(N\) we can choose a linear functional vanishing on precisely the columns of \(L\), by avoiding finitely many proper subspaces. Use it as the first row.
+
+For \(S\subseteq L\) the extra term is the rank increase upon adding the row \(D\) to \(N_S\). If the relation space \(W_L\) has dimension at most two, this behavior can be reproduced in any realization of \(N\). Indeed the dimensions of all \(W_S\) are determined by \(N\), and coincidences among their one-dimensional members are determined by \(W_S\cap W_T=W_{S\cap T}\). Choose a functional on \(W_L\) having the original vanishing pattern on these subspaces. In dimension two a nonzero functional kills just one line, which can be prescribed if marked and chosen generically otherwise. Extend the functional to a row on all columns.
+
+Otherwise consider the matrix consisting of \(N_L\) with \(D_L\) appended as a row, together with one additional column having only a final \(1\). It has at most six columns. Realize it by \S{}1 over \(k\), and quotient by that extra column to obtain a realization of \(N_L\). The appended coordinate before quotient gives the desired rank increases. If \(|L|=5\), the single outside column is independent of \(N_L\), so this realization extends to \(N\). If \(|L|\le4\), the assumption \(\dim W_L\ge3\) implies \(\operatorname{rank}N_L\le1\). All such representations agree up to ambient basis and individual nonzero column scalings, so the realization fits any realization of \(N\). These scalings also apply to the appended row. This completes the first case.
+
+\subsection{4. Two two-dimensional levels facing each other}\label{two-two-dimensional-levels-facing-each-other}
+
+Let \((r,m)=(2,4)\). Let \(Y\) have two rows forming a basis of \(\ker N\) as row vectors, and write \(x_i,y_i\) for the columns of \(A,Y\). Thus \[
+                  \sum_i x_i y_i^t=0.
+\] The ranks of \(N\) are determined by the matroid of \(Y\) by ordinary duality. Put \(Y_J=\operatorname{span}_{j\in J} y_j\) in this section. With \(T=DY^t\), the correction is the rank of the map \[
+           (Y_{E\setminus S})^\perp
+              \xrightarrow{\,T\,} k^2 \longrightarrow k^2/X_S,       \tag{4}
+\] using the original field first. This follows from writing relation vectors as \(Y^t u\). Any \(T\) can be implemented by \(D\).
+
+Assume some correction is positive. For such an \(S\), \(\dim X_S\le1\) and \(\dim Y_{E\setminus S}\le1\). Hence there are lines \(x_*,y_*\) such that each nonzero tensor \(x_i\otimes y_i\) belongs to one of the two planes \[
+                x_*\otimes k^2,\qquad k^2\otimes y_*.
+\] Here a line may be chosen arbitrarily when the corresponding span is zero. Keep the patterns of zero columns and of coincident directions on each of the two projective lines, including these auxiliary directions. We can choose directions over \(k\) and a matrix \(T\) so that (4) has exactly the same rank for every \(S\). For invertible \(T\), the only further data are coincidences of an \(x\) direction with the image under \(y\mapsto T(y^\perp)\) of a \(y\) direction. Choose any invertible \(T\) and assign distinct directions to the distinct classes on the common projective line after this identification. For rank one the further data are coincidences with the image line and with the direction whose annihilator is the kernel. Preserve these separately. Rank zero is immediate.
+
+The matroid of the six tensors is unchanged. Within either plane only zeros and coincident directions matter. The planes intersect in the line \(x_*\otimes y_*\), and whether a selected span in either plane contains this line is also determined by those data. The original sum relation has all coefficients nonzero, so each tensor belongs to the span of all the others. Over \(k\) the new relation space consequently has no identically zero coordinate. It contains a relation with all coefficients nonzero by finite avoidance. Absorb these coefficients by rescaling the \(x_i\). Now \(AY^t=0\). Complete the rows of \(A\) to a basis of the annihilator of the rows of \(Y\) to obtain \(N\), and choose \(D\) realizing \(T\). This proves the case.
+
+\subsection{5. A small affine interpolation lemma}\label{a-small-affine-interpolation-lemma}
+
+We use the following elementary observation in the final case. Suppose we have at most \(s\) labelled affine points \((b_j,z_j)\) in a plane, and \(l\) distinct marked finite slopes with \(s+l\le5\). We are given new first coordinates over an infinite field with exactly the same equality pattern, and new distinct marked finite slopes, in correspondence with the original ones. One can choose the new second coordinates to preserve all coincidences, all collinear triples, and all pair incidences with the marked slopes. Verticality is already specified.
+
+Discard coincident points and reinsert them afterwards. For one or two points choose the slope when needed and otherwise avoid the marked slopes. If \(s=3\), a collinear triple can be placed on the required line, including a vertical line when necessary. For a noncollinear triple, at most two edges can have prescribed finite slopes since these must be distinct. If two do, fit them successively at their common vertex. The distinct slopes ensure noncollinearity and no third finite edge can repeat either of them. If at most one does, the remaining height is free, so avoid coincidences, undesired slopes and collinearity. Vertical edges cause no difficulty since their two heights can be required to differ.
+
+For \(s=4\) and one marked slope, use a shear in each field making that slope horizontal. We must respect the horizontal classes. With no horizontal pair we may first realize the collinearities by the unmarked argument below, then shear generically to avoid a horizontal edge. With a horizontal pair and an oblique collinear triple, that triple uses three different horizontal classes. Put it on any line of nonzero finite slope. The fourth point is at the height of one of the three and at a different first coordinate from that partner, so it cannot lie on the oblique line. All triples involving it and two of the original three are therefore noncollinear. Without an oblique triple choose distinct generic heights for the horizontal classes. Each unintended oblique collinearity involving three distinct first coordinates and three different classes imposes a nontrivial linear equation. Triples with repeated first coordinates or heights are already decided.
+
+Finally suppose no slope is marked and \(s\le5\). For each nonvertical line bearing at least three points the first coordinates on it are distinct. If one line contains four or more points, place them on that line and choose the remaining point off it. If there are two different nonvertical triples, they must share one point and use all five points. Place them on two distinct nonvertical lines through that point. Every other triple contains two points on one of the lines, so no further collinear triple is introduced. There cannot be three distinct such lines on five points with three points on each, by pairwise intersections of size at most one. With only one such triple place it first, then choose the other heights generically. Without one choose all heights generically. This proves the lemma.
+
+\subsection{6. A plane projected from a point}\label{a-plane-projected-from-a-point}
+
+Let \((r,m)=(2,3)\) and use homogeneous columns \[
+            N_j=(x_j,b_j),\qquad x_j\in k^2,\quad b_j\in k .
+\] Again the data are first taken over the original field. Let \(L\) consist of the indices with \(x_j=0\). Partition the others into groups \(I\) by the distinct directions of \(x_j\), and let \(d\ge2\) be the number of groups. By simultaneous rescaling of columns in \(A,B,D\), write \(x_j=x_I\) throughout \(I\) and normalize every nonzero \(b_j\) on \(L\) to one. Write \(c_j\) for the column of \(D\). In this notation only subsets of \(L\) or of \(L\cup I\) for a single \(I\) can have positive correction.
+
+\subsubsection{Realizing the projection}\label{realizing-the-projection}
+
+First realize \(N\) and the projection center \(O=(0,0,1)\) together over \(k\). If there are at most five distinct nonzero projective points among the columns of \(N\), apply \S{}1 including \(O\). This covers \(L\ne\varnothing\). Otherwise there are six distinct points and \(L\) is empty. A positive correction now needs at least three points on one of the lines through \(O\), since it needs a column dependence in a group. If no correction is positive we already finished in \S{}2. Realize the six points alone. There are at most two groups with at least two points. If there is only one, choose \(O\) on that line avoiding marked points and unintended incidences. This is possible since any pair from other groups determines a different line. If there are two, use the intersection of their lines. It is not a marked point and there is at most one remaining point. Such a remaining point cannot lie on either line by the original matroid. Thus all required direction classes are preserved. Choosing coordinates at the center now gives the new \(x_I,b_j\) with the stated normalizations.
+
+\subsubsection{\texorpdfstring{Realizing the data on \(L\)}{Realizing the data on L}}\label{realizing-the-data-on-l}
+
+Choose \(c_j\) on \(L\) so as to preserve the matroid of the following list in three dimensions, \[
+               (c_j,b_j)\quad (j\in L),\qquad (x_I,0)\quad
+                                    \text{for every group }I.       \tag{5}
+\] For \(d\le3\) use \S{}1 on at most six columns and then identify the line at infinity and the two or three specified directions by a projective change of coordinates. Indeed a projective line admits arbitrary identifications of ordered pairs or triples of distinct points, and the transformation extends to the plane. Rescale the columns at finite points to last coordinate one. For \(d\ge4\) there are at most two columns on \(L\). Additional points at infinity are chosen with the right coincidences. For two finite points choose them coincident if prescribed, otherwise choose their difference in the required marked direction or in an unmarked direction. For one finite point its location is immaterial. Zero columns remain zero. These choices preserve (5). For \(S\subseteq L\) the correction equals the rank of the columns \((c_j,b_j)\) on \(S\) minus the rank of the row \(b\) there, so it is now fixed.
+
+\subsubsection{Completing each group}\label{completing-each-group}
+
+Fix \(I\) and a nonzero linear form \(\ell\) on the first plane with kernel the line of \(x_I\). Use the old and new forms in their respective fields. For \(S\subseteq L\cup I\) meeting \(I\), \(\delta(S)\) is exactly the increase in rank from adding the row \(\ell(c_j)\) to the columns of \(N\) in \(S\). Equivalently keep the ranks of all sublists of \[
+      (1,b_j,\ell(c_j))\quad (j\in I),\qquad
+      (0,b_j,\ell(c_j))\quad (j\in L).                             \tag{6}
+\] The original ranks before adding the row are already fixed. The columns on \(L\) in (6) are points at infinity or zero. Their coincidences, zero pattern and vertical direction are fixed by (5), because this is projection of (5) from \((x_I,0)\). The points on \(I\) are affine with specified first coordinates \(b_j\) whose equality pattern is fixed by \(N\). The number of these points plus the number of distinct marked finite slopes at infinity is at most \(|I|+|L|\le5\), as another nonempty group exists. The lemma of \S{}5 supplies the desired heights. Choose any \(c_j\) giving those heights under \(\ell\). Different groups use disjoint new columns, so all choices can be made simultaneously. This preserves the ranks in (6), completing (1) and the proof.
+
+\par\endgroup
+\end{document}

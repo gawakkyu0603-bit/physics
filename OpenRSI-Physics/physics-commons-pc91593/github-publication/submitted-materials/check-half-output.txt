@@ -1,0 +1,3 @@
+exact list flows 97
+subset checks, singular D, noncommuting L and D, unit-factor failures (1154, 313, 840, 258)
+coherent index checks 1365
