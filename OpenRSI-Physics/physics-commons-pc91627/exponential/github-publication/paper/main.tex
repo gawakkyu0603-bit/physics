@@ -1,0 +1,881 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Positive exponential rate for continuous conduction on the critical diamond},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries STATISTICAL PHYSICS / DYNAMICAL PERCOLATION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Positive exponential rate for continuous\\conduction on the critical diamond\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 13:48:26 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091627/}{PC-91627}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16123}{Issue \#16123}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+Use the stationary product distribution of the bonds and the redraw dynamics of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627}. At depth \(k\) we use observation units, so each bond redraws at rate \(\zeta^{-k}\). Put \[
+ p=(\sqrt5-1)/2,\quad b=1-p=p^2,\quad \zeta=4b,\quad
+ r=\log_\zeta 2,\qquad \alpha=2(r-1)>5/4 .
+\]
+
+\textbf{Theorem.} There are positive constants \(C,c\) such that \[
+                   q_k(T)\le C e^{-cT}\qquad(\zeta^k\ge4T).
+\] Consequently the limit \(q(T)\) has a strictly positive exponential rate, \[
+ q(T)=\exp[-\lambda T+o(T)],\qquad 0<\lambda<0.26121.
+\] The upper bound on \(\lambda\), existence of both limits, and a constructive multiplicative equivalent for \(q(T)\) are due to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16066}{submission \#16066}. There the lower bound on \(\lambda\) is zero. The new statement here is strict positivity. A multiplicative comparison with \(e^{-\lambda T}\) itself is not asserted.
+
+\section{1. Ingredients and purpose of the induction}\label{ingredients-and-purpose-of-the-induction}
+
+Write \(H(x)=1-(1-x_1x_2)(1-x_3x_4)\) for the gate, \(f_d\) for the depth-\(d\) conducting indicator, \(P_s\) for the Markov semigroup in that subtree's own units and \(Y_s=P_s f_d\). At depth \(h\) below a given root, \(R=\zeta^h\) divides both elapsed times and prediction lags when passing to the local units. At fixed time, \(Y_s\) is the multilinear composition of the \(Y_{s/R}\) in the descendant subtrees by independence of future redraws.
+
+The proof uses the following earlier estimates from these notes.
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/strength-cuts.md}{Two-scale note, \S{}\S{}1--2}. One has \[
+   (H(x)-p)_+^r\le\tfrac12\sum_i(x_i-p)_+^r,\qquad
+   \mathbb E(Y_s-p)^2\le C s^{-\alpha}\quad(1\le s\le\zeta^d).        \tag{1}
+  \]
+\item
+  \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/iterate.md}{Iteration note, \S{}2}. We use the centered exponential moment calculation (3)--(5) for trees with marked terminals, including its choices \(a=6/5\) and \(c_B=\zeta^{-\ell}\), \(\ell=5/4\). We spell out the needed threshold dependence below. The fixed-number iteration in \S{}\S{}3--4 of that note is not used.
+\end{itemize}
+
+We seek an exponential cost \textbf{per specified entry} for large prediction errors at separated times. A difficulty is that an unusual conditional mean at a single node could pass to a later prediction at the same node without any improvement. We avoid this by always passing down a further fixed number of levels. A deviation at a node forces a sum of squared deviations in the descendant predictions that grows faster than the time conversion between levels. This pays for both selecting rare entries and continuing the induction at a smaller remaining depth.
+
+\section{2. A deterministic gain from descending a fixed number of levels}\label{a-deterministic-gain-from-descending-a-fixed-number-of-levels}
+
+Let \(z\) be the value of a height-\(D\) tree of \(H\) at inputs \(x_i\in[0,1]\), \(D\ge1\), and \(R_*=\zeta^D\). Then \[
+       \sum_{i=1}^{4^D}(x_i-p)^2\ge c_1 R_*^\alpha |z-p|^2         \tag{2}
+\] for a numerical \(c_1>0\). For an upper deviation use (1) and the power mean inequality to get \((z-p)_+\le\zeta^D(4^{-D}\sum_i(x_i-p)^2)^{1/2}\). Here \(4/\zeta^2=\zeta^\alpha\).
+
+For a lower deviation of size \(u>0\), \(1-z\ge p^2+u\). The complement is the product of two intermediate values \(1-z_1z_2\) and \(1-z_3z_4\) from the four children. One must exceed \(p+u/4\) since \((p+u/4)^2<p^2+u\). Each intermediate value is the root of a height-\((D-1)\) tree of \(H\) at inputs \(1-x_ix_j\) for disjoint leaf pairs. Indeed taking the complement swaps parallel and series, and grouping first the parallel pair and then the two following series pairs gives \(H\) again. The upper-deviation estimate for this tree, together with \(|1-x_ix_j-p|\le |x_i-p|+|x_j-p|\), proves (2), for example with \(c_1=\zeta^{-\alpha}/32\).
+
+Here is a selection rule used for a list of \(n\) nodes at a common depth, distinct at any one time, all with predictions differing from \(p\) by at least \(u>0\). Descend \(D\) levels for each prediction and divide the lag by \(R_*\). There is a sublist of \(n'\) distinct descendant entries at the corresponding times, all deviating by at least a common \(u'\), with \[
+ n'(u')^2\ge \frac{c_2 R_*^\alpha}{(1+D)^2}\, n u^2,\qquad
+ u'\ge c_D u.                                                       \tag{3}
+\] Here \(c_2\) is absolute and \(c_D>0\) depends only on \(D\). There are at most \(2^{C_D n}\) choices of the sublist and threshold. To see this, sort the \(4^D\) absolute deviations per node in decreasing order and use bins of ranks \([2^j,2^{j+1})\), \(0\le j\le2D\). By (2) one bin has \(2^j\) times the square of its first entry at least \(c_1 R_*^\alpha u^2/(2D+1)\). Keep the first \(2^j\) entries of the entire ordering, with threshold \([c_1 R_*^\alpha u^2/(2^j(2D+1))]^{1/2}\). Choose a bin index used by at least \(n/(2D+1)\) nodes. The choices are among the subsets of \(n4^D\) entries and the \(2D+1\) thresholds. This proves the rule.
+
+\section{3. Conditional tail with a variable threshold}\label{conditional-tail-with-a-variable-threshold}
+
+Fix \(\nu=1/10\). We will choose a small constant \(\chi>0\). Let \(s_0\) be large, \(s\ge s_0\), and \(s^{-\chi}\le\eta\le1\). For fixed \(D\) define \[
+ L_0=4R_* s_0^{1-\nu},\qquad
+ H_0=\lfloor\log_\zeta(s/L_0)\rfloor .
+\] For all sufficiently large \(s_0\) depending on \(D\), \(H_0\ge (\nu/2)\log_\zeta s\). Let \(s+t\le\zeta^d\), \(t\ge0\). Consider the prediction \(Y_s\) at time \(t\) in a depth-\(d\) subtree, given the entire configuration at time zero. For nodes at relative depth \(h\le H_0\) put \(R=\zeta^h\), \[
+       U=Y_{(s+t)/R},\qquad V=P_{t/R}(Y_{s/R}^2)
+\] evaluated at time zero in that node's subtree. These are the conditional first and second moments of its predictor at time \(t/R\). We use a fixed small \(\epsilon>0\) independent of \(s,s_0,D,\eta\). Call a node a warning when \[
+           |U-p|>\epsilon/8
+              \quad\text{or}\quad V>\mathbb E V+\epsilon/4.       \tag{4}
+\] The expectation in (4) uses stationary product measure. For large \(s_0\), (1) gives \(\mathbb E V\le p^2+\epsilon/4\). Thus a node without a warning has conditional mean within \(\epsilon\) of \(p\) and conditional variance at most \(\epsilon\).
+
+There are constants \(c_3,c_4>0\), independent of \(s_0,D,\eta\), such that outside the following two alternatives \[
+ |Y_{s+t}-p|\ge\eta/2,\qquad
+ \sum_{\text{warnings}} c_B^h\ge c_3\eta^r,                        \tag{5}
+\] the conditional probability that \(|Y_s-p|\ge\eta\) at time \(t\) is bounded by \[
+              \exp[-c_4\eta^r(s/L_0)^a],\qquad a=6/5 .             \tag{6}
+\] In stationarity the unconditional bound (6) also holds for \(1\le s\le\zeta^d\) in our range \(s\ge s_0\).
+
+We verify this uniform form carefully. In the centered upper-tail calculation of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/iterate.md}{the iteration note, \S{}2}, use the same constants \(c,\omega,\lambda_0,\gamma,\kappa,\theta\) as there, writing \(\lambda_0\) for the variance parameter called \(\lambda\) there. In particular \[
+ \zeta^a<4^\kappa<
+       \gamma^{-\kappa}\lambda_0^{-r/2}=:\mathcal D .
+\] At height \(H_0\) with root mean \(\mu\) and total weight \(B_0\) of the marked terminals (parents of first exceptional children), (5) and its iteration in that note bound the probability of an upward deviation from \(\mu\) by \(z\) by \[
+ \exp\left(4^j-\gamma^{-j}\lambda_0^{-r H_0/2}
+                                (\theta z^r-B_0)\right),\qquad
+ j=\lfloor\kappa H_0\rfloor .                                     \tag{7}
+\] The constants in that calculation do not depend on \(z\). The small tolerance for means and variances is used only in the gate increment and variance comparisons. We compare here with the actual mean, so the tolerance need not be smaller than \(z\).
+
+For a downward deviation from \(\mu\) by \(z\), the product of two intermediate variables described in \S{}2 increases by \(z\) above its mean, the product of their means by independence. One intermediate variable must increase by at least \(z/2\), since both lie in \([0,1]\). Apply (7) at height \(H_0-1\). Intermediate means and variances are within the required tolerance whenever the paired original nodes are, by decreasing the fixed original tolerance by a factor of two. The original warning weight bounds the marked-terminal weight in either tree up to a fixed factor at most \(c_B^{-2}\). Indeed a pairing shifts depth by one and stopping at a parent by at most one more. Choosing \(c_3\) sufficiently small ensures the roots used in (7) are nonexceptional and \(B_0\le\theta z^r/2\) for the needed upward thresholds \(z\ge\eta/4\). Outside (5) a deviation from \(p\) by \(\eta\) needs a deviation from the conditional root mean by at least \(\eta/2\).
+
+Choose \(\chi>0\) so small that \[
+      r\chi<\tfrac{\nu}{2}\log_\zeta(\mathcal D/4^\kappa),
+      \qquad 2\chi<1/100 .
+\] Then \(\eta^r(\mathcal D/4^\kappa)^{H_0}\) grows at least as a positive power of \(s\). Thus the positive term in the exponent of (7) is absorbed uniformly. This proves (6), including the constant factor for the two intermediate variables. For the unconditional version, all predictor means equal \(p\) and the variances are at most \(C L_0^{-\alpha}\) by (1), so the same calculation applies with no exceptions.
+
+\section{4. An induction on remaining depth}\label{an-induction-on-remaining-depth}
+
+Fix \(T,k\) with \(\zeta^k\ge4T\), and extend the stationary process to the whole real line. We prove a bound for any deterministic list of \(J\ge1\) entries. All entries are at a common depth \(j\) below the root, with remaining depth \(d=k-j\). They may have different sites at different times, with no repetitions at a single time. The times have total span at most \(T\) in original observation units and gaps at least \(\zeta^j s/2\) between distinct times. The common lag is \(s\) in local units, \(s_0\le s\le\zeta^d\). The target is \[
+ \Pr\left(|Y_s-p|\ge\eta\ \text{at every listed entry}\right)
+       \le\exp[-\rho J s\eta^2],\qquad
+ \rho=s_0^{-1+1/100},\quad s^{-\chi}\le\eta\le1 .                 \tag{8}
+\] We choose the fixed integer \(D\) large enough first, then \(s_0\) sufficiently large depending on \(D\). We induct on \(d\). If \(\zeta^d<s_0\) there are no admissible lists.
+
+\subsubsection{Thinning the times}\label{thinning-the-times}
+
+Put \(m=\lceil s^\nu\rceil\). If there are at most \(m\) times, a single time has at least \(J/m\) entries. Apply the unconditional version of (6) at that time by independence. Otherwise partition the ordered distinct times into classes by index modulo \(m\) and keep the class with the largest number \(J_1\ge J/m\) of entries. Its times are separated by at least \(\zeta^j t\), with \(t=ms/2\). We have \(s+t\le\zeta^d\), since the original list has more than \(m\) times, so \(\zeta^j t\le T\) and \(s\le t\).
+
+At each retained time condition on the history through the time \(\zeta^j t\) earlier. A listed entry is flagged when one of (5) holds at that earlier configuration. Conditional on the history, the unflagged entries at this time have probability at most (6) each, independently across the distinct subtrees. Earlier retained observations are in that history. The probability that at least \(J_1/2\) entries are unflagged and have the target deviation is therefore at most \[
+         2^{J_1}\exp[-c_4 J_1\eta^r(s/L_0)^a/2].                 \tag{9}
+\] For any fixed subset of entries condition backwards in time, then sum over the subsets. Both this bound and the preceding single-time estimate are at most \(\exp(-3\rho J s\eta^2)\) for all large \(s_0\). In fact \(r<2\), and uniformly over \(s\ge s_0\), \[
+ \frac{(s/L_0)^a}{m s\rho}\ge
+ c_D\frac{s^{a-1-\nu}}{s_0^{a(1-\nu)}\rho}
+ \ge c_D s_0^{\nu(a-1)-1/100}\longrightarrow\infty .
+\] Also \(\eta^r(s/L_0)^a\) tends to infinity uniformly by the small choice of \(\chi\).
+
+It remains to treat either at least \(J_1/4\) entries with the first alternative of (5), or at least \(J_1/4\) entries with the second. Throughout, the earlier times are a common shift of the retained times. A new lag \((s+t)/R'\) at an additional relative depth with time divisor \(R'\) therefore satisfies the gap condition, since \(t\ge(s+t)/2\). The upper admissibility condition for this lag follows from \(s+t\le\zeta^d\).
+
+\subsubsection{A large conditional mean}\label{a-large-conditional-mean}
+
+Select \(\lceil J_1/4\rceil\) entries with \(|Y_{s+t}-p|\ge\eta/2\) and apply (3) to them at depth \(D\). The induction hypothesis applies to each possible selected descendant list. Its lag \(s'=(s+t)/R_*\) is at least \(s^{1+\nu}/(2R_*)\), hence at least \(s_0\) for large \(s_0\). Its threshold is at least \(c_D\eta/2\ge (s')^{-\chi}\), since \(s^{\nu\chi}\) eventually exceeds any fixed constant. If a proposed threshold exceeds one, the event is empty. The required depth exists because \(\zeta^d\ge s\).
+
+From (3) the new cost \(J' s'(\eta')^2\) is at least \[
+ c_5\frac{R_*^{\alpha-1}}{(1+D)^2} J_1(s+t)\eta^2
+      \ge \frac{c_5}{2}\frac{R_*^{\alpha-1}}{(1+D)^2} J s\eta^2,  \tag{10}
+\] where \(c_5\) is independent of \(D\). The number of choices is at most \(\exp(C_D J_1)\). Its logarithm is negligible compared with \(\rho J_1(s+t)\eta^2\) since \(\rho s^{1+\nu-2\chi}\) tends to infinity uniformly. As \(\alpha>1\), choosing \(D\) large and then \(s_0\) large bounds this case by \(\exp(-3\rho J s\eta^2)\).
+
+\subsubsection{Many warnings}\label{many-warnings}
+
+Sum the weights of warnings over the flagged entries of the second kind. At some depth \(0\le h\le H_0\) and for one of the two types in (4) there must be at least \[
+        n=\left\lceil c_6 J_1\eta^r R^\ell/(1+h)^2\right\rceil,
+                        \qquad R=\zeta^h ,                       \tag{11}
+\] warnings, by summability of \((1+h)^{-2}\). The constant \(c_6>0\) is independent of \(D\). Distinct retained subtrees at one time have disjoint descendants. For this depth and type the number of possible choices of \(n\) entries is at most \[
+              \binom{J_1 4^h}{n}\le\exp(C n\log s)
+\] whenever the selection is possible. This uses (11), \(\eta\ge s^{-\chi}\) and \(R\le s\).
+
+For the first type all selected entries already have first-moment deviation at least \(\epsilon/8\). For the second type we use positive association as in \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/iterate.md}{the iteration note, \S{}3}. All sampled bits at all times are associated, by the monotone construction from independent uniforms for the successive two-state transitions. Both \(V\) and \(2U-V\) are increasing by monotonicity of \(x^2\) and \(2x-x^2\) on \([0,1]\) and the common-redraw coupling. On conditioning on the increasing event that every selected \(V\) exceeds its mean by \(\epsilon/4\), each conditional expectation of \(2U-V\) is at least its stationary mean. Thus the conditional expectation of the average of \(U\) on those entries is at least \(p+\epsilon/8\). With conditional probability at least \(\epsilon/32\) a fraction at least \(\epsilon/32\) of them exceed \(p+\epsilon/16\), by boundedness. Consequently in either case we can bound the probability by a constant times a union over subsets of at least \(c_7 n\) entries with first-moment deviations at least \(c_7\), where \(c_7>0\) is independent of \(D\).
+
+Now apply (3) at a further depth \(D\) to these first moments. The new lag \[
+          s'=(s+t)/(R R_*)\ge
+          2 s_0^{1-\nu}s^\nu \ge s_0
+\] uses \(R\le s/L_0\) and the definition of \(L_0\). Thus there are enough levels and the new threshold, at least a fixed positive constant depending on \(D\), exceeds \((s')^{-\chi}\) for large \(s_0\). By induction and (3) the cost for each selected list is at least \[
+ J' s'(\eta')^2
+   \ge c_8\frac{R_*^{\alpha-1}}{(1+D)^2} n\frac{s+t}{R}
+   \ge c_9\frac{R_*^{\alpha-1}}{(1+D)^2} J s\eta^2 .               \tag{12}
+\] Here \(c_8,c_9>0\) are independent of \(D\). For the last step use (11), \(J_1\ge J/m\), \(\eta^r\ge\eta^2\) and \(\inf_{h\ge0}\zeta^{(\ell-1)h}/(1+h)^2>0\).
+
+All selections at this depth cost at most \(\exp(C_D n\log s)\) including the constant probability comparison. This cost is absorbed using the \textbf{first} lower bound in (12), since \[
+ \frac{\rho(s+t)}{R\log s}\ge
+     c_D\,\frac{s_0^{1/100}(s/s_0)^\nu}{\log s}
+                   \longrightarrow\infty
+ \quad\text{uniformly for }s\ge s_0.
+\] The additional \(2(H_0+1)\) choices are absorbed as well. For clarity, one can absorb this common factor into every individual union bound since \(n\ge1\). Using the second lower bound in (12), the case contributes at most \(\exp(-3\rho J s\eta^2)\) for \(D\) sufficiently large and then \(s_0\) sufficiently large.
+
+All appeals to the induction hypothesis have descended at least \(D\ge1\) levels. Choose \(D\) once so that the coefficients of \(J s\eta^2\) in (10) and (12) exceed 10, then take \(s_0\) large enough in the uniform estimates. The three cases sum to at most \(\exp(-\rho J s\eta^2)\) because \(\rho s\eta^2\ge s_0^{1/100-2\chi}\) tends uniformly to infinity. This proves (8).
+
+\section{5. From predictions to the exponential rate}\label{from-predictions-to-the-exponential-rate}
+
+At the original root take \(s=s_0\) and \(K=\lfloor T/s_0\rfloor\) observations at \(0,s_0,\ldots,(K-1)s_0\). For \(T\ge 2s_0\) the list conditions hold. The actual indicators one step later minus their predictions are bounded martingale differences. Except on an event of probability at most \(e^{-cK}\), persistence forces the average prediction to be at least \(p+b/2\). Then at least a fraction \(b/4\) of the predictions exceed \(p+b/4\). Apply (8) to every subset of \(\lceil bK/4\rceil\) observations with threshold \(b/4\). The total upper bound for this alternative is \[
+       2^K\exp[-\rho (bK/4)s_0(b/4)^2]\le e^{-K}
+\] by enlarging \(s_0\) once more, since \(\rho s_0=s_0^{1/100}\). All constants are now fixed independently of \(k,T\). This proves the theorem, enlarging the prefactor on bounded intervals. The depth limit is taken for fixed \(T\). The existing logarithmic-rate result in \#16066 then gives \(\lambda>0\).
+
+\section{6. One choice of constants}\label{one-choice-of-constants}
+
+The order of choices in the proof suffices. The following values make the slack and the uniformity in \(D\) explicit. No numerical value of the final exponential rate is inferred from them.
+
+Take \(\epsilon=10^{-7}\), \(\chi=10^{-4}\), and in the centered calculation use \[
+ c=0.501,\quad\omega=0.146,\quad\lambda_0=0.585,\quad
+ \kappa=3/8,\quad\theta=e^{-300}.
+\] The gate comparisons of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/iterate.md}{the iteration note, \S{}2} hold even at tolerance \(d_*=2\epsilon\), covering the intermediate variables. For the increment comparison, write the raised inputs as \(\mu_i+(1-\mu_i)t_i\), \(0\le t_i\le1\). Interpolate from \(t_i=0\) along this segment. Compared with all means \(p\), the change in each increment integrand, before the factor \(t_i\), is at most \(4d_*\) since the first and mixed derivatives in distinct variables are bounded by one. Thus the ratio of the upper increment to the \(\ell^r\) norm of the input increments is at most \[
+ \frac{2^{-1/r} b+16d_*}{b-d_*}<2^{-1/r}\cdot1.0001<c^{1/r}.
+\] In the variance comparison the linear coefficients are at most \(b+3d_*\) and the eleven higher coefficients have modulus at most one. Hence \((b+3d_*)^2+11d_*<\omega\) suffices. Also \(4\omega<\lambda_0\).
+
+We have \(c_B>0.58\) and \(1/2<\gamma=c\lambda_0^{-r/2}<4/5\). In the induction proving the centered exponential moment, the normalized marked weight \(b_x\) in that note only needs the small-moment argument when \(b_x<(4\gamma-1)/(1-c/c_B)<25\). Then \(\mathbb E D_x\le26\) and \(\log\mathbb E e^{\theta D_x/\gamma}\le54\) for its normalized deviation \(D_x\). Our \(\theta\) gives \((26\theta)^{1/5}e^{54}<1\). The exponents satisfy \[
+ \zeta^{6/5}<4^{3/8},\qquad
+ \frac{\mathcal D}{4^{3/8}}=(4c)^{-3/8}\lambda_0^{-5r/16}
+      >(4c)^{-3/8}\lambda_0^{-65/128}>1.01>\zeta^{20r\chi}.
+\] These comparisons use \(13/8<r<5/3\), \(\zeta<1.53\) and \(\zeta^r=2\).
+
+In order, one can now take \[
+ c_1=\zeta^{-\alpha}/32,\quad c_2=c_1/4,\quad c_3=\theta/256,\quad
+ c_5=c_2/16,
+\] \[
+ c_6=c_3/32,\quad c_7=\epsilon/32,\quad
+ c_8=c_2 c_7^3,\quad c_9=c_8 c_6/2000.
+\] Indeed \(c_B^{-2}c_3<\theta 4^{-r}/2\), and \(\sum_{h\ge0}(1+h)^{-2}<2\). For the last constant use \(\zeta^{\ell-1}>1.1\) and \(1.1^h\ge (1+h)^2/1000\) by the first three binomial terms. Taking \(D=10000\) more than suffices in (10) and (12). For example, \(c_2>1/512\), \(e^{-300}>3^{-300}\), and \(\zeta^{\alpha-1}>1.1\). These give \[
+ \frac{(1/512)(10^{-7}/32)^3\,3^{-300}\,(11/10)^{10000}}
+      {256\cdot32\cdot2000\cdot10001^2}>10
+\] by integer comparison. The constants \(c_D,C_D\) in (3) may depend on this fixed \(D\). Only after fixing \(D\) do we increase \(s_0\), using the uniform powers in \S{}\S{}3--5. In particular, the induction does not choose \(s_0\) afresh when descending the tree.
+
+\clearpage
+\section{Persistence on the diamond decays faster than every fixed stretched exponential of exponent below one}\label{persistence-on-the-diamond-decays-faster-than-every-fixed-stretched-exponential-of-exponent-below-one}
+
+Use the model of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627}, with the stationary depth-\(k\) process observed in units in which each bond redraws at rate \(\zeta^{-k}\). Write \[
+ p=(\sqrt5-1)/2,\quad b=1-p=p^2,\quad \zeta=4b,\quad
+ r=\frac{\log 2}{\log\zeta},\qquad \alpha=2(r-1)>5/4 .
+\]
+
+\textbf{Theorem.} For every fixed \(0<\beta<1\) there are \(C_\beta,c_\beta>0\) such that \[
+ q(T)\le C_\beta\exp(-c_\beta T^\beta)\qquad(T\ge1).
+\] Consequently \[
+                 \lim_{T\to\infty}\frac{\log(-\log q(T))}{\log T}=1 .
+\] This leaves open whether \(-\log q(T)\) has positive linear rate.
+
+\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16066}{Submission \#16066} already establishes existence, a constructive equivalent and an upper bound with exponent \(\alpha/(1+\alpha)\). We use its stationary predictor method and the one-sided gate inequality proved in \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/strength-cuts.md}{the two-scale note}. We now prove a conditional predictor estimate allowing a controlled collection of exceptional subtrees. If that estimate cannot be used, many exceptions must occur. We turn those exceptions into a new prediction problem over a sparser set of times, with a larger choice of independent spatial samples. A growing logarithmic quantity makes the number of repetitions bounded for each fixed \(\beta\).
+
+\subsection{1. Preliminaries}\label{preliminaries}
+
+For a depth-\(d\) subtree let \(f_d\) be its open indicator, \(P_u\) its semigroup in its own observation units, \(Y_u=P_u f_d\). At depth \(h\) below a reference root all elapsed times are divided by \(R=\zeta^h\) in these local units. We use the following two results of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/strength-cuts.md}{the two-scale note, \S{}\S{}1--2} only: \[
+ \begin{split}
+  (H(x)-p)_+^r&\le \tfrac12\sum_i(x_i-p)_+^r,\qquad
+  H(x)=1-(1-x_1x_2)(1-x_3x_4),\\
+  \mathbb E(Y_u-p)^2&\le C u^{-\alpha}
+        \qquad(1\le u\le\zeta^d).
+ \end{split}                                                        \tag{1}
+\] For convenience the second estimate follows by composing the variance polynomial of the gate. Its slope at one is \(\zeta\) and its slope at zero is \(4b^2=\zeta^{-\alpha}\). We will also need a two-sided stationary tail, proved below.
+
+Use fixed constants \[
+          a=6/5,\qquad \ell=5/4,\qquad c_B=\zeta^{-\ell}.
+\] In particular \(1/2<c_B<1\) and \(\ell>10/9\). All bounds below on finite trees are uniform in their depths. Constants may depend on a fixed deviation threshold or fraction of samples.
+
+\subsection{2. A tree estimate allowing exceptional vertices}\label{a-tree-estimate-allowing-exceptional-vertices}
+
+First consider a tree of \(H_0\) levels of the multilinear gate \(H\). Its leaves are independent random variables in \([0,1]\), possibly with different laws. Denote values by \(V_x\) and their means and variances by \(\mu_x,v_x\). Give a vertex at depth \(j\) weight \(c_B^j\). Call a vertex exceptional if \[
+                |\mu_x-p|>\epsilon \quad\text{or}\quad v_x>\epsilon .
+\] For every fixed \(0<\eta<1\) there exist \(\epsilon,\delta>0\) such that if the sum of weights of all exceptional vertices is at most \(\delta\), then \[
+        \Pr(|V_{\rm root}-p|\ge\eta)
+                  \le C_\eta\exp[-c_\eta\zeta^{a H_0}].           \tag{2}
+\]
+
+\subsubsection{Upper deviations}\label{upper-deviations}
+
+We first establish the upper tail only. For any \(c>1/2\) sufficiently close to \(1/2\), and any \(\omega>b^2\) sufficiently close to \(b^2\), the following hold whenever the four children are nonexceptional, by choosing \(\epsilon\) sufficiently small: \[
+ (V_x-\mu_x)_+^r\le c\sum_i(V_i-\mu_i)_+^r,\qquad
+                   v_x\le\omega\sum_i v_i.                        \tag{3}
+\] For the first inequality replace each \(V_i\) by \(\max(V_i,\mu_i)\), using \(\mu_x=H(\mu_i)\) by independence. Write the new inputs as \(\mu_i+(1-\mu_i)t_i\), \(0\le t_i\le1\). The increment of \(H\) from \(\mu\) differs from that for the vector with all means \(p\) and the same \(t_i\) by at most \(C\epsilon\sum t_i\). This follows by expanding the polynomial in the \(t_i\), whose constant term cancels. Use (1) and \(1-\mu_i=b+O(\epsilon)\). For the second inequality expand around the child means. The centered monomials are orthogonal, the linear coefficients are \(b+O(\epsilon)\) and all higher variance terms are bounded in total by \(C\epsilon\sum_i v_i\).
+
+Choose \(c<c_B\) and choose \(\lambda>4\omega\) close to \(4b^2\), both with the preceding small slack. We require \[
+ \gamma=c\lambda^{-r/2}<1,\qquad 4\gamma>1,\qquad
+ \omega^{r/2}<c_B,\qquad
+ \frac{a\log\zeta}{\log4}<\kappa<
+         \min\left(1,\frac{\log(\lambda^{-r/2})}{\log(4\gamma)}\right).
+                                                                    \tag{4}
+\] These choices are possible by continuity. At \(c=1/2\), \(\omega=b^2\), \(\lambda=4b^2\), one has \(\gamma=2^{r-2}\) and the quotient on the right equals \(\alpha\log\zeta/\log4\), strictly above the lower endpoint.
+
+Assume the root is nonexceptional. Stop each branch at the first vertex with an exceptional child. Call such stopping vertices marked. They are terminals even when strictly above the bottom. Every remaining internal vertex has four nonexceptional children. At a vertex of the stopped tree of remaining original height \(l\) put \[
+ B_x=\sum_{z\ {\rm marked\ below}\ x} c_B^{\operatorname{dist}(x,z)},\quad
+ D_x=\frac{(V_x-\mu_x)_+^r}{\lambda^{rl/2}},\quad
+ b_x=\frac{B_x}{\lambda^{rl/2}} .
+\] The sum includes \(x\) itself if marked. At the root \(B_x\le\delta/c_B\). Unfolding the second inequality in (3), and allowing variance one at terminals, gives \[
+ v_x\le\lambda^l+\sum_{z\ {\rm marked\ below}\ x}\omega^{\operatorname{dist}(x,z)},
+ \qquad \mathbb E D_x\le 1+b_x .
+\] The last step uses \(r/2<1\) and (4). At internal vertices \(D_x\le\gamma\sum_i D_i\) and \(\gamma\sum_i b_i=(c/c_B)b_x\).
+
+There exists a fixed \(\theta>0\) such that \[
+                       \log\mathbb E e^{\theta D_x}\le1+b_x .       \tag{5}
+\] At a bottom terminal \(D_x\le1\), and at a marked terminal \(D_x\le b_x\). For an internal vertex independence and the induction hypothesis give \[
+ \log\mathbb E e^{\theta D_x/\gamma}\le4+(c/c_B)b_x/\gamma.
+\] By Hölder this proves (5) if \(4\gamma+(c/c_B)b_x\le1+b_x\). Otherwise \(b_x\) is bounded by a fixed constant. In that case use \[
+ \mathbb E e^{\theta D_x}-1
+     \le(\theta\mathbb E D_x)^{1-\gamma}
+                       (\mathbb E e^{\theta D_x/\gamma})^\gamma
+\] by \(e^z-1\le z^{1-\gamma}e^z\) for \(z\ge0\) and Hölder. The uniform bounds just obtained make this at most one for small enough \(\theta\le1\).
+
+For each integer \(0\le j\le l\), iteration gives \[
+             \log\mathbb E e^{\theta\gamma^{-j}D_x}
+                            \le 4^j+\gamma^{-j}b_x .
+\] Indeed one step uses independence at the four children with parameter \(j-1\) and \(c/c_B<1\). A marked terminal satisfies this bound directly for any \(j\). At the root use \(j=\lfloor\kappa H_0\rfloor\). Choose \(\epsilon<\eta/2\) and \(\delta<1\) so small that \(\delta/c_B\le\theta(\eta/2)^r/2\). The exponential Markov bound for \(V_{\rm root}\ge p+\eta\) is \[
+ \exp\left\{4^j-\tfrac12\theta(\eta/2)^r\gamma^{-j}\lambda^{-rH_0/2}\right\}.
+\] By (4) the second term in magnitude grows faster than the first, which itself has order strictly above \(\zeta^{a H_0}\). This proves the upper tail in (2), enlarging the prefactor at bounded heights.
+
+\subsubsection{Lower deviations}\label{lower-deviations}
+
+For \(H_0\ge1\), the root complement is the product of the two variables \(1-V_1V_2\) and \(1-V_3V_4\). Each of these is the root of a tree of height \(H_0-1\) with the \textbf{same} gate \(H\). Indeed a variable \(1-V_iV_j\) at this intermediate stage is the parallel combination of \(1-V_i\) and \(1-V_j\), each of which is the product of two such intermediate variables at the next stage. All bottom variables in each tree come from disjoint pairs of original leaves.
+
+When both original vertices are nonexceptional, an intermediate vertex has mean within \(2\epsilon\) of \(1-p^2=p\) and variance at most \(2\epsilon\) by independence and boundedness. Pairing vertices one level lower multiplies the possible total exceptional weight by at most \(1/c_B\). Apply the upper-tail argument to each new tree at deviation \(\eta/4\), decreasing the original \(\epsilon,\delta\) accordingly. If both intermediate roots are at most \(p+\eta/4\), the original complement is at most \((p+\eta/4)^2<p^2+\eta\). This proves (2) also for lower deviations. The case \(H_0=0\) is covered by a constant.
+
+\subsection{3. Conditional predictions}\label{conditional-predictions}
+
+For a fixed deviation \(\eta\), choose \(\epsilon,\delta\) from (2). Let \(s\) be large and \(s+t\le\zeta^d\). For a single subtree of depth \(d\), consider the random variable \(Y_s\) at time \(t\) conditional on the full starting configuration. Take \(H_0=\lfloor\log_\zeta(s/L_0)\rfloor\) for a large constant \(L_0=L_0(\eta)\). Each vertex at depth \(h\le H_0\) supplies a random predictor \(Y_{s/R}\), evaluated at local time \(t/R\), with \(R=\zeta^h\). These predictors combine by \(H\) and are conditionally independent across disjoint subtrees. Their conditional means and second moments are \[
+             U=Y_{(s+t)/R},\qquad V=P_{t/R}(Y_{s/R}^2)
+\] on the starting configurations in their own subtrees. By (1), \(\mathbb E V\le p^2+\epsilon/4\) in stationarity when \(L_0\) is large enough.
+
+Mark a vertex as a warning when \[
+      |U-p|>\epsilon/8\qquad\text{or}\qquad V>\mathbb E V+\epsilon/4. \tag{6}
+\] Every exceptional vertex of (2) has a warning. In fact without a warning \(V-U^2\le3\epsilon/4\). Consequently unless the warnings have total weight exceeding \(\delta\), the conditional probability of \(|Y_s-p|\ge\eta\) is at most \(C_\eta e^{-c_\eta s^a}\). The same bound holds unconditionally in stationarity, by applying (2) directly to the tree of the predictors under product measure, whose means are all \(p\) and variances are uniformly small by the choice of \(L_0\).
+
+We will transfer a list of warnings of the second type to large first moments. On the stationary process all finite samples of all bits are associated. For each bit, its transition probability to be one is increasing in its previous state, so at ordered times its states can be generated by increasing functions of independent uniforms. Independent bits and products preserve association. Both \(V\) and \(2U-V\) are increasing in the sampled bits since \(x^2\) and \(2x-x^2\) are increasing for \(0\le x\le1\) and the semigroup preserves monotonicity. For any predetermined list of vertices and times the event \(E\) that every listed \(V\) exceeds its expectation by \(\epsilon/4\) is increasing. Conditional on \(E\) of positive probability, each \(2U-V\) has expectation at least its stationary mean by association. Thus the conditional expectation of the average of the corresponding \(U\)'s is at least \(p+\epsilon/8\). Boundedness implies that with conditional probability bounded below by a positive constant, a fixed positive fraction of these \(U\)'s exceed \(p+\epsilon/16\). For example a fraction \(\epsilon/32\) with conditional probability at least \(\epsilon/32\) suffices, by splitting according to whether that fraction is achieved. For warnings of the first type no probability comparison is needed.
+
+\subsection{4. Lists of space-time samples}\label{lists-of-space-time-samples}
+
+Here is the iteration in detail. Fix \(0<\beta<\beta_1<\beta_0<1\). Put \[
+ B=T^{\beta_0},\quad L=\log T,\quad d_0=(1-\beta_0)/100,\quad
+                    D=\lfloor B e^{-d_0 L}\rfloor .
+\] Choose \(\beta_1\in(\beta,1)\) first and then \(\beta_0\in(\beta_1,1)\) sufficiently close to one that \(\beta_0-\beta_1>d_0\). Assume \(T\) sufficiently large and \(\zeta^k\ge 4T\). We use absolute time on the original depth-\(k\) process and extend the stationary process to all real times.
+
+A list uses \(K\) deterministic times of total span at most \(T\). At each time choose \(M\) distinct subtrees at one common depth \(j\) below the original root, the same depth throughout the list. Their identities may vary with time. The choices are deterministic. At each entry observe \(Y_s\) in local subtree units, so its absolute prediction lag is \(\zeta^j s\). Time gaps are at least \(\zeta^j s/2\), and \(\zeta^j s\le4T\). A list event requires at least a fixed fraction \(\theta>0\) of the \(KM\) entries to have \(|Y_s-p|\ge\eta\), for a fixed \(\eta>0\). Thresholds and fractions may decrease by fixed factors or fixed functions at each iteration, always remaining positive and independent of \(T\).
+
+Write \[
+      S=\log s,\qquad u=\log(B/(KM)),\qquad \Phi=S-0.9u .
+\] We keep \(KM\le D\) and \(u\le S\). Our starting list has \(M=1\), \(j=0\), \(s=T^{1-\beta_1}\) and \(K=\lfloor T/s\rfloor\) times \(0,s,\ldots,(K-1)s\). Thus \[
+           S-u=(1-\beta_0)L+o(1),\qquad
+           \Phi\ge \tfrac12(1-\beta_0)L                           \tag{7}
+\] for large \(T\). At these times the actual indicators one step later minus the predictors are martingale differences bounded by one. Persistence outside an event of probability at most \(e^{-cK}\) forces the predictor average to exceed \(p+b/2\) by the bounded martingale inequality. This implies the starting list event for \(\eta=\theta=b/4\).
+
+\subsubsection{Termination and the cost of a step}\label{termination-and-the-cost-of-a-step}
+
+When \(M s^a\ge B\), the list event has probability at most \(\exp(-c B)\). Indeed some time has a fraction at least \(\theta\) of its entries large. At each one time the entries are independent with the stationary tail of \S{}3. The union over subsets costs at most \(2^M\) and the union over times at most \(K\). These factors are absorbed since \(s\) grows as a positive power of \(T\) and \(KM\le D\).
+
+Otherwise put \[
+ m=\left\lceil KM s^a/B\right\rceil,\qquad t=ms/2 .
+\] Here \(m\le K\) and \(m\ge2\) for large \(T\) since \(a>1\), \(u\le S\) and \(S\ge\Phi\) grows at least as in (7). Split the times by index modulo \(m\). Some class has the required fraction of large entries. Fix a class with \(K'\) times. Its gaps are at least \(\zeta^j t\) and \(K'\ge K/(2m)\). The new lag obeys \(\zeta^j(s+t)\le4T\), since \(K\ge2\), \(\zeta^j s\le2T/(K-1)\) and \(m\le K\).
+
+At each class time examine the configuration \(\zeta^j t\) time units earlier. Call an entry flagged if at that earlier time the corresponding warnings of \S{}3 have total weight greater than \(\delta\). Conditional on the history through this earlier time, the unflagged entries have individual probabilities at most \(Ce^{-cs^a}\) of a large deviation and are independent within the time. The preceding class observation is already in that history. Thus the probability that at least \(\theta K'M/2\) entries are large and unflagged is at most \[
+           2^{K'M}(Ce^{-cs^a})^{\theta K'M/2}\le e^{-c'B}.         \tag{8}
+\] For each prescribed subset the product estimate follows by conditioning successively, starting at the last time. The last inequality uses \(K'M s^a\ge c B\). Hence it suffices to treat at least \(\theta K'M/2\) flagged entries.
+
+\subsubsection{Passing to descendants}\label{passing-to-descendants}
+
+By summing the warning weights over flagged entries, for some depth \(0\le h\le H_0\) and one of the two types in (6), there are at least \[
+         c K'M R^\ell/(1+H_0),\qquad R=\zeta^h,
+\] distinct warning entries at that relative depth over the class. The ancestors at each time are distinct, so there is no duplication. Group the times by the number of these warnings at the time, using bins \([2^i,2^{i+1})\) for positive counts. There are \(O(L)\) bins because the number cannot exceed \(M4^h\), polynomial in \(T\). Some bin gives \(K''\) times each with at least \(M''=2^i\) such warnings and \[
+                    K''M''\ge c K'M R^\ell/L^2 .
+\] If necessary reduce \(M''\) to \(\lfloor D/K''\rfloor\), which is at least one since \(K''\le K\le D\). After this operation \[
+              K''M''\ge \min(D/2,\ c K'M R^\ell/L^2).             \tag{9}
+\]
+
+Take a union over deterministic lists of these selected warning entries. At one step all candidate entries together number at most a polynomial in \(T\) since \(K M\le D\) and \(4^{H_0}\) is polynomial. Thus all choices including the class, type, depth, times and bins cost at most \(\exp(O(D\log T))=\exp(o(B))\). For any fixed choice the transfer at the end of \S{}3 bounds its probability by a constant times a new list-event probability. The new list has parameters \(K'',M'',j+h\) and lag \(s'=(s+t)/R\). All times have undergone the same backward shift, preserving the span. The gaps are at least \(\zeta^j t\ge\zeta^{j+h}s'/2\). Subtrees are distinct at each selected time. This verifies the list conditions and explains why the selections can be made without conditioning the new stationary probabilities on adaptively selected locations.
+
+\subsubsection{Progress}\label{progress}
+
+Put \(x=\log R\), so \(0\le x\le S\). From the definition of \(m\) and (9), \[
+ \begin{split}
+ S'&=(1+a)S-u-x+O(1),\\
+ u'&\le\max\{aS-\ell x+O(\log L),\ d_0 L+O(1)\}.                 \end{split}\tag{10}
+\] When the first alternative controls \(u'\), \(S'-u'\ge S-u+(\ell-1)x-O(\log L)\) and \[
+            \Phi'-\Phi\ge0.1(aS-u)+(0.9\ell-1)x-O(\log L).
+\] When the second controls \(u'\), \(S'-u'\ge(a-1)S-d_0L-O(1)\) and \[
+            \Phi'-\Phi\ge(a-1.1)S-0.9d_0L-O(1).
+\] Since \(S\ge\Phi\ge50d_0 L\), both alternatives give \(\Phi'\ge1.01\Phi\) for large \(T\). The slack \(S-u\) starts at \(100d_0L+o(1)\), loses at most \(O(\log L)\) in the first alternative and is at least \(9d_0L-O(1)\) after the second. Thus \(u\le S\) is preserved for any fixed number of steps. The cap gives \(u\ge d_0 L\) throughout.
+
+Choose a fixed integer \(J\) with \(1.01^J(1-\beta_0)/2>2\). For sufficiently large \(T\) all these estimates hold for the first \(J\) steps because the successive thresholds and constants constitute only a fixed finite list. The process must terminate before then, as \(S\le\log(4T)\) and \(\Phi\le S\). At every step the losses in (8) and at termination are at most \(e^{-c B}\), with a positive constant depending on the fixed number of steps. The total cost of the finite sequence of unions and constant probability comparisons is \(\exp(o(B))\). Therefore the starting list-event probability is at most \(e^{-c'B}\).
+
+The initial martingale comparison now gives \(q_k(T)\le e^{-c T^{\beta_1}}+e^{-c' T^{\beta_0}}\), uniformly for \(\zeta^k\ge4T\). First take the depth limit, then enlarge the constant at bounded \(T\). The theorem follows, including the logarithmic limit by the lower bound \(p e^{-bT}\) of \#16066 \S{}1.
+
+\clearpage
+\section{Two time scales for the critical diamond}\label{two-time-scales-for-the-critical-diamond}
+
+For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627}, write \[
+ p=(\sqrt5-1)/2,\quad b=1-p=p^2,\quad \zeta=4b,\quad
+ r=\frac{\log 2}{\log\zeta},\qquad \alpha=2(r-1).
+\] Here \(r=1.63527\ldots\) and \(\alpha=1.27055\ldots\). Use observation units, so that at depth \(k\) each bond redraws at rate \(\zeta^{-k}\). Let \(q_k(T)\) be the probability of conduction throughout \([0,T]\) in stationarity.
+
+\textbf{Theorem.} For each \(\beta<\beta_*=\alpha r/(1+\alpha r)=0.67508\ldots\) there are positive constants \(c,C\) such that \[
+ q(T)=\lim_{k\to\infty}q_k(T)\le C\exp(-cT^\beta),\qquad T\ge1.
+\] In particular \(\beta=2/3\) works. This does not decide positivity of the exponential rate.
+
+\textbf{Prior result.} \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16066}{The prior submission \#16066} already proves existence and a constructive asymptotic equivalent. Its \S{}3 establishes an upper bound with exponent \(\alpha/(1+\alpha)=0.55958\ldots\) by estimating a stationary predictor and sampling at separated times. We use its predictor method. The new ingredients are a sharp gate inequality, splitting only the atypically large predictors until they cross depth-dependent thresholds, and controlling a second conditional prediction by monotonicity. The first sample grid must contain many high predictors if success is to persist without a large martingale deviation. A single bad prediction on this grid is insufficient.
+
+\subsection{1. The one-sided gate inequality}\label{the-one-sided-gate-inequality}
+
+Put \(H(x)=1-(1-x_1x_2)(1-x_3x_4)\). We claim \[
+ (H(x)-p)_+^r\le \tfrac12\sum_{i=1}^4(x_i-p)_+^r,\qquad x\in[0,1]^4. \tag{1}
+\] Equivalently the factor on the power mean is \(\zeta\) since \(\zeta^r=2\). The exponent in that formulation is optimal by \(x=(1,1,p,p)\).
+
+Raise inputs below \(p\) to \(p\) and average within each branch. This increases the products and decreases the right-hand side. The two resulting pairs have values \(p+u,p+xu\) respectively for \(0\le x\le1\), \(0<u\le b\), excluding the trivial case. We must show \[
+ \frac{H-p}{u}
+   =2b(1+x)+A(x)u-2px(1+x)u^2-x^2u^3
+   \le(1+x^r)^{1/r},\qquad A(x)=p(1+x^2)-4bx .
+\] For \(x\le9/40\) the derivative in \(u\) is nonnegative. It is minimized at \(u=b\), \(x=9/40\), since \(A\) decreases. There it exceeds \(0.02\). At \(u=b\) the ratio equals 1.
+
+For \(x\ge9/40\), \(x<1\), the three terms following \(2b(1+x)\) are at most \[
+ \frac{A(x)_+^2}{8px(1+x)}
+ \le 0.115(1-x)^2 .
+\] Indeed \(A(x)/(1-x)=p(1-x)-(4b-2p)x/(1-x)\) decreases, so the coefficient after division by \((1-x)^2\) is maximized at \(9/40\). Both numerical comparisons follow directly from \(0.61803<p<0.61804\). On the other hand for \(M=((1+x^r)/2)^{1/r}\), \[
+ M-(1+x)/2\ge (r-1)(1-x)^2/8 .
+\] The function \(s^r\) has second derivative at least \(r(r-1)\) on \((0,1]\) and first derivative at most \(r\). Apply the two bounds to its midpoint Jensen gap. Since \(r>13/8\) and \(\zeta>3/2\), multiplication by \(\zeta\) gives a coefficient above \(0.115\). This proves (1), including \(x=1\) by continuity. The convenient bounds \(13/8<r<5/3\) follow by checking \(\zeta^{13}<2^8\) and \(\zeta^5>2^3\).
+
+\subsection{2. Predictors and a comparison for increasing functions}\label{predictors-and-a-comparison-for-increasing-functions}
+
+Let \(f_d\) be the conducting indicator at depth \(d\), \(P_u\) the stationary Markov semigroup on configurations in its own observation units, and \(Y_u=P_uf_d\). Means below use stationary product measure. We need the uniform estimates \[
+ \Pr(Y_u-p\ge z)\le C\exp(-cz^2u^\alpha),\qquad
+ \mathbb E e^{\theta(Y_u-p)}\le\exp(C\theta^2u^{-\alpha})
+ \quad (1\le u\le\zeta^d,\ z,\theta\ge0).                           \tag{2}
+\] Here and throughout, positive constants can change from line to line. We include the argument extending the predictor estimate of \#16066 \S{}3 to variable thresholds.
+
+Write \(a=4b^2=\zeta^{-\alpha}\). If four independent inputs have mean \(p\) and variance \(pb\,s\), the normalized variance of \(H\) is \(S(s)=\sum_{i=1}^4 c_i s^i\) with nonnegative coefficients, \(S(1)=1\), \(S'(1)=\zeta\), \(c_1=a\). This follows by expanding the multilinear gate in centered inputs and taking squared coefficients, or by the explicit formula \[
+ S(s)=\big(1-2(1-p^2)^2+[1-2p^2+(p^2+pb s)^2]^2-p^2\big)/(pb).
+\] Every level takes one independent group of four descendant predictors into the predictor above them by \(H\). A single bond starts with normalized variance \(e^{-2u/\zeta^d}\).
+
+Take \(n=\lfloor\log_\zeta u\rfloor\) and \(m=d-n\). Let \(V_j\) be the predictor at level \(m+j\) counting upwards from the bottom, so \(V_n=Y_u\). Its normalized variance is \(S^{\circ(m+j)}(e^{-2u/\zeta^d})\). After \(m\) iterations this is uniformly below one. Indeed \(1-S(1-x)\ge\zeta x/(1+C x)\) on \([0,1]\) by the derivative at zero of the left side and positivity for \(x>0\). Iterate the reciprocal inequality and use \(\zeta^{-m}/(1-e^{-2u/\zeta^d})=O(1)\). On the resulting interval \([0,s_*]\) with \(s_*<1\), \(S(s)\le\eta s\) for some \(\eta<1\), and \(S(s)\le as(1+C s)\). The product of the correction factors is bounded by geometric summability. Thus \(\operatorname{Var}V_j\le C a^j\).
+
+Set \(W_j=((V_j-p)_+/a^{j/2})^r\). Its mean is bounded uniformly since \(r<2\). By (1), \[
+ W_{j+1}\le\gamma\sum_{i=1}^4 W_{j,i},\qquad \gamma=2^{r-2}<1,
+\] with independent copies on the right. There exists \(\delta>0\) with \(\mathbb E e^{\delta W_j}\le2\) for all \(j\). Indeed \(W_0\le1\), and the inductive bound gives \(\mathbb E e^{\delta W_{j+1}/\gamma}\le16\). Use \(e^x-1\le x^{1-\gamma}e^x\) for \(x\ge0\) and Hölder to bound the next excess over 1 by \((\delta \mathbb E W_{j+1})^{1-\gamma}16^\gamma\le1\) for small fixed \(\delta\).
+
+Iterating yields \(\mathbb E\exp(\delta\gamma^{-l}W_n)\le2^{4^l}\) for \(0\le l\le n\). For \(y=z a^{-n/2}\) at least a fixed large \(K\) and \(z\le1\), take \(l=\lfloor\log_2(y/K)\rfloor\le n\). Markov's inequality bounds the tail by \(\exp(4^l[\log2-\delta(y/2^l)^r])\le e^{-c y^2}\). Bounded \(y\) only changes \(C\), and \(z>1\) is trivial. This proves the first part of (2). For \(U=Y_u-p\), \(\sigma=u^{-\alpha/2}\), use \[
+ e^{\theta U}\le 1+\theta U+\tfrac12\theta^2 U^2 e^{\theta U_+}.
+\] The variance bound and the first tail estimate give \(\mathbb E[U^2 e^{\theta U_+}]\le C\sigma^2 e^{C\theta^2\sigma^2}\) by completing the square in the exponent. Since \(\mathbb E U=0\) this implies the second estimate, increasing \(C\) if necessary.
+
+For any nondecreasing \(K\)-Lipschitz function \(\phi\) and \(v\ge0\) set \[
+ Z=P_v\phi(Y_u),\qquad B=K Y_{v+u}-Z .
+\] Both are increasing in the starting bits by the common-redraw coupling and monotonicity of \(x\mapsto Kx-\phi(x)\). By positive association of product measure, for \(\theta\ge0\), \[
+ \mathbb E e^{\theta(Z-\mathbb E Z)}
+ \le\mathbb E e^{\theta K(Y_{v+u}-p)}
+ \le\exp(C\theta^2 K^2(v+u)^{-\alpha})\quad (1\le v+u\le\zeta^d).    \tag{3}
+\] Indeed the two centered exponentials for \(Z,B\) are increasing, and the second has mean at least one.
+
+\subsection{3. Decomposing the high predictors}\label{decomposing-the-high-predictors}
+
+Choose any \(1<v<r\) and put \[
+ s=T^{1/(1+\alpha v)},\quad L=\log s,\quad N=\lfloor T/s\rfloor .
+\] Work at large \(T\) and then sufficiently large depth \(k\) that \(\zeta^k\ge 4T\). At each of the \(N\) times \(js\), \(0\le j<N\), the conditional probability of success one step later is \(Y_s\) of the current configuration. The actual next indicators minus these predictors are martingale differences bounded by one. Thus outside an event of probability \(\le e^{-c N}\), persistence requires the predictors to have mean at least \(p+b/2\). In particular the mean of their positive deviations to power \(r\) is at least \((b/2)^r\).
+
+At depth \(h\) down from the root write \(R=\zeta^h\). Each of the \(n_h=4^h=R^{2r}\) subtrees has its own time divided by \(R\). At any fixed sample its predictor \(Y_{s/R}\) has positive deviation \(y=(Y_{s/R}-p)_+\). Define \[
+ w_h=L^2(R/s)^{\alpha/2},\qquad d_h=w_h/L.
+\] Stop at depth \(H\) equal to the first \(h\) with \(w_h\ge1\). Then \(H=O(L)\), \(R\le s\) throughout, and \(w_h\) is bounded. For \(1\le h\le H\) put \[
+ \phi_h(x)=\min\{1,(2(x-p)/d_h-1)_+\}.
+\] Its Lipschitz constant is \(2/d_h\) and its stationary mean at \(Y_{s/R}\) is at most \(Ce^{-cL^2}\) by (2).
+
+Start with a root whose deviation exceeds \(w_0\) and split any node with deviation above its current threshold by (1). At the next depth \(h\), ignore children with \(y<d_h\). Their contribution to the right of (1) is at most \(2d_h^r\), hence at most \(C L^{-r}\) times the parent's \(r\)th power since successive \(w_h\) have constant ratio. A child with \(d_h\le y\le w_h\) contributes at most \(w_h^r\phi_h(Y_{s/R})\) before the factor \(1/2\). Continue splitting the children with \(y>w_h\). The cumulative multiplicative cost is at most \((1-C L^{-r})^{-H}=O(1)\) because \(r>1\). There are no continuing children at \(H\).
+
+Allow the omitted small roots a cost \(w_0^r=o(1)\) per sample. Sum over the samples, extending all nonnegative stopped sums to all subtrees at that depth. For some \(1\le h\le H\) we must therefore have \[
+ \frac1{N n_h}\sum_{j=0}^{N-1}\sum_{i=1}^{n_h}
+       \phi_h(Y_{s/R}^{(i)}(js/R))\ \ge\
+        \delta_h:=\frac{c_0}{L R^r w_h^r}.                         \tag{4}
+\] Here the time in parentheses denotes evaluation on the stationary configuration of that subtree. The denominator uses \(2^{-h}n_h=R^r\) and \(c_0>0\) is sufficiently small. Discard depths with \(\delta_h>1\). At all remaining depths the stationary mean of each summand is below \(\delta_h/4\) since \(\delta_h\ge c/(L s^r)\).
+
+\subsection{4. Conditioning on a second time scale}\label{conditioning-on-a-second-time-scale}
+
+Fix a surviving depth. Put \(m=\lceil R s^{v-1}\rceil\), \(t=ms\), and split the sample indices into residue classes modulo \(m\). We have \(R s^v\le t\le 2R s^v\). For a class of length \(J\), \(J\ge cT/t\) since \(R\le s\) and \(T=s^{1+\alpha v}\) with \(\alpha>1\). Some class must satisfy (4) with the same threshold.
+
+In a fixed class, condition successively on the full configuration one class step earlier. One may extend the stationary chains to negative times for the first step. Conditional on that configuration the \(n_h\) summands at a given step are independent, bounded by one and nonnegative. Their conditional means are copies, evaluated on the preceding configuration, of \[
+ Z=P_{t/R}\phi_h(Y_{s/R}).
+\] The probability that (4) holds on the class while the sum of all conditional means is at most \(J n_h\delta_h/2\) is at most \(e^{-cJ n_h\delta_h}\). Indeed \(\mathbb E(e^X\mid\mathrm{past})\le\exp((e-1)\mathbb E(X\mid\mathrm{past}))\) for \(0\le X\le1\), and the successive compensated exponentials have product expectation at most one. Otherwise some preceding configuration has average conditional mean over the subtrees above \(\delta_h/2\).
+
+At that fixed preceding time the subtrees are independent in stationarity. Their conditional means have expectations below \(\delta_h/4\). Apply (3) with Lipschitz constant \(2/d_h\) and optimize the exponential Markov bound. The probability of this second alternative at the specified time is at most \[
+ \exp\left[-c n_h\delta_h^2 d_h^2((s+t)/R)^\alpha\right].
+\] The range restriction in (3) holds since \(s+t\le4T\le\zeta^k\). No independence between consecutive preceding times is required.
+
+Finally the two exponents satisfy, uniformly in the surviving depth, \[
+ \begin{aligned}
+ J n_h\delta_h
+ &\ge c T s^{-v} R^{r-1}w_h^{-r}/L
+ \ge c T s^{r-1-v}L^{-1-2r},\\
+ n_h\delta_h^2 d_h^2((s+t)/R)^\alpha
+ &\ge c L^{-4} w_h^{2-2r}s^{\alpha v}
+ \ge c L^{-4}s^{\alpha v}.
+ \end{aligned}
+\] For the first inequality on the second step use \(\alpha/2=r-1\) and \(R\le s\), so \(R^{r-1}(s/R)^{r(r-1)}\ge s^{r-1}\). As \(v<r\), the first bound dominates \(T/s=s^{\alpha v}\) for large \(s\). Taking the union over depths, classes and sample times costs a polynomial factor only. Including the first martingale bound and passing to the depth limit yields \[
+ q(T)\le C\exp[-c\, T^{\alpha v/(1+\alpha v)} /(\log T)^4]
+\] for large \(T\). Let \(v\) be fixed sufficiently close to \(r\) for the claimed exponent. In particular \(v=8/5\) gives \(\alpha v>2\) since \(r>13/8\). Absorbing the logarithmic loss gives the stated \(2/3\) bound.
+
+\clearpage
+\section{A smaller computation from low-order joint probabilities}\label{a-smaller-computation-from-low-order-joint-probabilities}
+
+For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627} we use \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/proof.md}{the relative grid estimates}, in particular (3), (4) and (7). We give an additional bound on the distribution of the number of missed observations, relative to the probability of missing none. It permits a finite approximation using only small subsets of a fine time grid.
+
+The \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16066}{earlier solution, \#16066}, already gives monotonicity, existence and an asymptotic equivalent by moment recursion and positive quadrature. Its explicit word table goes to order proportional to \(T^{2/(1+\log_4\zeta)}\), with exponentially small relative error in \(T\). Here we target a vanishing relative error at a slower rate and reduce the number of table entries for that purpose. The comparison concerns the displayed constructions, without any lower bound on possible algorithms. This argument does not decide positivity of the asymptotic exponential rate.
+
+\subsection{1. Statement}\label{statement}
+
+Use \(p=(\sqrt5-1)/2\), \(r=1-p\), \(\zeta=4r\). Let \(T\ge1\) and choose an integer \(b\ge1\). Set
+
+\[
+ m=\lceil128 b T^2\rceil,\qquad
+ h=\lceil\log_\zeta m\rceil,\qquad \delta=T/m.
+\]
+
+Measure the depth-\(h\) output at times \(0,\delta,\ldots,m\delta\) in units where the final bits refresh at rate \(\zeta^{-h}\). The grid proof uses the probability \(A_m(T)\) of success at all these times. We give an explicit \(B_b(T)\) from algebraic approximations to joint success probabilities involving at most
+
+\[
+ D+2,\qquad D=O\big(T\log m+\sqrt m(1+\log b)\big)
+\]
+
+times at once. The approximation satisfies
+
+\[
+ \frac{(1-5T^2/m)e^{-5rT^2/m}}{1+1/(4b)}
+ \ \le\ \frac{q(T)}{B_b(T)}
+ \ \le\ \frac{e^{5rT^2/m}}{1-1/(4b)}.                     \tag{1}
+\]
+
+For rational \(T\) given with \(L\) input bits, the output is an exact algebraic number in \(\mathbb Q(\sqrt5)\). The bit cost is at most \(\exp(O((D+2)\log m))\operatorname{poly}(L+m)\). In particular \(b=\lceil\log_2(2T)\rceil\) gives an asymptotic equivalent with relative error \(O(1/\log(2T))\), at bit cost
+
+\[
+                   \exp(O(T\log^2(2T)))\operatorname{poly}(L).
+\]
+
+The full grid table at this precision in the grid proof has \(\exp(\Theta(T^2\log(2T)))\) entries. Both costs can be large.
+
+\subsection{2. How many observations can fail?}\label{how-many-observations-can-fail}
+
+Keep the endpoints mandatory. Let \(P_j\) denote the probability of success at both endpoints and failure at exactly \(j\) of the \(m-1\) interior points. Thus \(P_0=A_m(T)\). We will prove the uniform estimate
+
+\[
+ \frac{P_j}{P_0}\le
+ \exp\!\left(1280\frac{T^2}{m}+138\,T\sqrt{\frac jm}\right),
+ \qquad 1\le j<m.                                           \tag{2}
+\]
+
+The argument works at every finite depth in its scaled time units, regardless of the size of \(P_0\).
+
+\textbf{Filling one gap.} Condition on any finite collection of successful samples including the two ends of a gap of duration \(s\). The conditional chance of filling in all the missing grid observations in that gap is at least
+
+\[
+                       \exp[-10\min(s^2,s)].                \tag{3}
+\]
+
+Indeed for \(s\le1/\sqrt{10}\) a failure requires at least two changes. By (7) of the grid proof we have probability of success at least \(1-5s^2\ge e^{-10s^2}\). For larger \(s\), positive association bounds the conditional probability below by the unconditioned one, at least \(p e^{-rs}\) by (4) of that proof. This is enough since \(-\log p+rs\le 10\min(s^2,s)\) for \(s\ge1/\sqrt{10}\). To see association, at successive times each refreshed bit has a conditional success probability increasing in its previous value. Independent uniforms realize the observations as increasing functions of independent random variables, and the gate functions are increasing too.
+
+\textbf{Thinning.} Keep each interior point independently with probability \(u\in[64\delta,1/2]\). For any fixed retained set, apply (3) successively in its gaps, always conditioning on all previously imposed successes. The probability of success at the retained points and endpoints divided by \(P_0\) is at most
+
+\[
+ \exp\!\left(\sum_i X(g_i)\right),\qquad
+ X(g)=10\min(\delta^2g^2,\delta g),
+\]
+
+where the gap lengths \(g_i\) are in grid steps. We claim that the expectation of this bound is at most \(\exp(\lambda m)\) with \(\lambda=640\delta^2/u\).
+
+Let \(G\) be geometric on \(1,2,\ldots\) with success probability \(u\). As \(10\delta\le u/4\), we have \(e^{10\delta}\le 1+u/2\) and \(t=(1-u)e^{10\delta}\le1-u/2\). Hence
+
+\[
+ \begin{aligned}
+ E(e^{X(G)}-1)
+ &\le 10\delta^2 E[G^2 e^{10\delta G}]\\
+ &=10\delta^2 u e^{10\delta}\frac{1+t}{(1-t)^3}
+ \le 320\delta^2/u^2,\\
+ E(1-e^{-\lambda G})
+ &=\frac{e^\lambda-1}{u+e^\lambda-1}
+ \ge\frac{\lambda}{u+\lambda}\ge320\delta^2/u^2 .
+ \end{aligned}
+\]
+
+The last inequality uses \(\lambda\le u\). Since \((e^{X}-1)e^{-\lambda G}\le e^X-1\), this proves \(E e^{X(G)-\lambda G}\le1\). It also holds with \(G\) replaced throughout the latter expectation by \(\min(G,N)\) for every integer \(N\ge1\). In fact \(\lambda\le10\delta\), so the exponent is nonpositive up to \(g=\lambda/(10\delta^2)\) and nondecreasing thereafter. A cutoff below that point leaves an integrand at most one. A later cutoff can only decrease it. Now generate the gaps successively by independent geometric variables truncated to the number of steps remaining. Induction on that remaining number proves the claim.
+
+Alternatively conditioning first on the set of failed observations, we obtain
+
+\[
+                \sum_{j=0}^{m-1} (1-u)^j P_j
+                 \le P_0\exp(640 T^2/(mu)).
+\]
+
+Choose \(u=\min(1/2,64T/\sqrt{mj})\), admissible since \(m\ge128T\). Using \(-\log(1-u)\le2u\) proves (2). In the capped case \(j\le128 T\sqrt{j/m}\), and in the other case the two exponents add up to \(138 T\sqrt{j/m}\).
+
+\subsection{3. A polynomial filter for zero failures}\label{a-polynomial-filter-for-zero-failures}
+
+Let \(C_d(\cos t)=\cos(dt)\) denote the Chebyshev polynomial. For each integer \(s\ge0\) with \(a_s=2^s<m\) set
+
+\[
+ d_s=\lceil100 T\rceil+
+       \left\lceil\sqrt{m/a_s}\right\rceil
+       (8+\lceil\log_2 b\rceil+s),
+ \qquad D=\sum_s d_s.
+\]
+
+Use the product polynomial
+
+\[
+ R(x)=\prod_s
+ \frac{C_{d_s}((m+a_s-2x)/(m-a_s))}
+      {C_{d_s}((m+a_s)/(m-a_s))}.
+\]
+
+We have \(R(0)=1\), and each factor has modulus at most one on \([0,m]\), by the cosine formula and \(C_d(\cosh t)=\cosh(dt)\). On \([a_s,m]\) its modulus is at most \(2e^{-2d_s\sqrt{a_s/m}}\), because the inverse hyperbolic cosine at the normalizing argument is \(2\operatorname{arctanh}\sqrt{a_s/m}\). Also \(\lceil\sqrt{m/a_s}\rceil\le2\sqrt{m/a_s}\). Summing the geometric series with and without the factor \(s\) gives the asserted bound on \(D\).
+
+Put \(\epsilon=1/(8b)\). For \(a_s\le j<2a_s\) with \(j<m\),
+
+\[
+ 2d_s\sqrt{a_s/m}
+ \ge 1280 T^2/m +138 T\sqrt{j/m}+\log(4/\epsilon)+2\log a_s .
+\]
+
+Indeed \(200>138\sqrt2\), \(1280 T^2/m\le10\), and \(16+2\lceil\log_2 b\rceil+2s\ge10+\log(32b)+2s\log2\). By (2), \(|R(j)|P_j\le \epsilon P_0/(2a_s^2)\). Each such dyadic range has at most \(a_s\) indices, giving
+
+\[
+              \left|\sum_{j=0}^{m-1} R(j)P_j-P_0\right|
+                   \le\epsilon P_0.                         \tag{4}
+\]
+
+A uniform absolute approximation to the indicator of zero failures would have to be very precise to justify this step. The count bound (2) instead permits a different error tolerance at each scale.
+
+\subsection{4. Computing the answer}\label{computing-the-answer}
+
+For \(t\) a variable let \(U(t)=R(m-1-t)\), and set \(c_l=\Delta^l U(0)\) with \(\Delta U(t)=U(t+1)-U(t)\). At integer \(t=0,\ldots,m-1\) we have the Newton expansion \(U(t)=\sum_{l=0}^{\min(D,m-1)}c_l\binom{t}{l}\). Thus the sum on the left of (4) before subtraction is
+
+\[
+ \sum_{l=0}^{\min(D,m-1)} c_l
+ \sum_{\substack{S\subseteq\{1,\ldots,m-1\}\\|S|=l}}
+        v_{\rm out}(S\cup\{0,m\}).                           \tag{5}
+\]
+
+Here \(v_{\rm out}\) is the grid table after the \(2h\) transforms in (1) of the grid proof. The identity follows by counting the \(l\)-subsets of successful interior points, while imposing both endpoint successes. Explicitly start with \(v(\varnothing)=1\) and
+
+\[
+ v(\{i_1<\cdots<i_k\})=
+ p\prod_{\ell=1}^{k-1}(p+r w^{i_{\ell+1}-i_\ell}),
+ \qquad w=e^{-\delta/\zeta^h}.
+\]
+
+Iterate \(v(S)\leftarrow\sum_{J\subseteq S}(-1)^{|J|}v(J)^2\) simultaneously \(2h\) times. Every entry uses only its subsets. Throughout it suffices to keep sets of size at most \(D+2\).
+
+\textbf{Algebraic output.} Define \(B_b(T)\) by (5) with \(w\) replaced in the initialization by the Taylor polynomial for \(e^{-x}\) at \(x=\delta/\zeta^h\) through degree \(2m\). This modification changes (5) by at most \(\epsilon P_0\). In fact the replacement \(\widehat w\) lies in \([0,1]\) by alternating terms and differs from \(w\) by at most \(1/(2m+1)!\le2^{-2m}\). The modified table describes a genuine stationary sampled process. In each grid step each bit independently keeps its value with probability \(\widehat w\) and otherwise redraws from Bernoulli \(p\). Couple it to the original step process by common initial values, uniforms and redraws. The probability of any discrepancy is bounded by \(4^h m 2^{-2m}\). The statistic is \(R(j)\) multiplied by the indicator of both endpoint successes, of modulus at most one. Its expectation changes by at most
+
+\[
+      2\cdot4^h m 2^{-2m}\le 8m^5 2^{-2m}
+           \le 2^{-m}\le \epsilon p e^{-rT}\le\epsilon P_0.
+\]
+
+Here \(\zeta^4>4\), \(m\ge128\), \(T\le m/128\), \(b\le m\), and the elementary estimates \(8m^5\le2^m\) and \(16m\le2^{m/2}\) hold on this range. This coupling avoids amplifying the rounding error by the coefficients in (5). Together with (4) we have \(|B_b(T)/A_m(T)-1|\le2\epsilon\), proving (1) by (3) of the grid proof.
+
+\textbf{Cost.} The entries needed are bounded in number by \((m+2)^{D+2}\). Each direct subset transformation per entry has at most \(2^{D+2}\) terms. For rational input one can compute \(h\) by algebraic comparisons, and all remaining rounded integer parameters by rational or integer comparisons. The coefficients of \(R\) are rational and can be computed by the three-term Chebyshev recurrence. Their bit lengths are polynomial in \(m\) as \(D\) is polynomial in \(m\) and the arguments have integer numerators and denominators of size \(O(m)\) before powers are taken. The same holds for the finite differences. Represent elements of \(\mathbb Q(\sqrt5)\) in the basis \(1,\sqrt5\) with common rational denominators. A common denominator for the initial entries has polynomial bit length in \(L+m\) by the Taylor formula and the bound \(m\) on the sum of exponents in a product. It is squared at each of the \(2h\) transforms. The maximum numerator bit length at most doubles plus \(O(m)\) per transform, since at most \(2^{m+1}\) terms are summed and the multiplication table of the basis is fixed. As \(4^h\le4m^4\), all these lengths remain polynomial. The final linear combination can also use a common denominator from the polynomial coefficients and final grid table, with only polynomially many extra bits to sum the terms. This proves the stated bit bound.
+
+\clearpage
+\section{Continuous conduction on the critical diamond}\label{continuous-conduction-on-the-critical-diamond}
+
+This note treats \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627}, the diamond case of \href{https://arxiv.org/pdf/2606.11503v1\#page=39}{Alves, Baldasso, Moreira and Teixeira, \S{}12, Problem 7}. Their Theorem 4.1 concerns two observation times. We need estimates for an entire interval, including losses that are repaired before the next observation.
+
+\subsection{1. Result}\label{result}
+
+Write \(p=(\sqrt5-1)/2\), \(r=1-p=p^2\), and \(\zeta=4r>3/2\). Then \(q(T)\) exists for every \(T>0\). We give its large-\(T\) order by an explicit finite function of \(T\). The answer is a combinatorial expression. Its size grows rapidly. It requires no infinite-time constants, limiting probabilities or network optimization.
+
+For \(T\ge1\) put \[
+ m=\lceil10 T^2\rceil,\qquad h=\lceil\log_\zeta m\rceil,\qquad
+ w=\exp[-T/(m\zeta^h)] .
+\] Form an array on the subsets of \(\{0,\ldots,m\}\). Set \(v(\varnothing)=1\) and \[
+ v(\{j_1<\cdots<j_b\})=
+ p\prod_{\ell=1}^{b-1}(p+r w^{j_{\ell+1}-j_\ell})\quad (b\ge1).
+\] Apply the following operation \(2h\) times, using the previous array on the right. \[
+               v(S)\ \longleftarrow\ \sum_{J\subseteq S}(-1)^{|J|}v(J)^2.
+                                                               \tag{1}
+\] Write \(A_m(T)\) for the resulting entry at the full set.
+
+\textbf{Theorem.} For the indicated \(m\), \[
+       \tfrac12 e^{-r/2} A_m(T)\le q(T)\le e^{r/2} A_m(T).         \tag{2}
+\] More generally for all integers \(m\ge 10 T^2\) with \(h,w\) defined by that \(m\), \[
+       (1-5T^2/m)e^{-5r T^2/m}
+       \le\frac{q(T)}{A_m(T)}\le e^{5r T^2/m}.                    \tag{3}
+\] Thus, for example, \(m=\lceil 10 T^2\log(2+T)\rceil\) gives an asymptotic equivalent, with relative error \(O(1/\log T)\). Each step of (1) needs only \(O(m2^m)\) arithmetic operations. After squaring and multiplying by the parity sign, sum over submasks by processing one index at a time, adding the entry without that index into the entry with it. The formula specifies the order up to fixed factors directly in terms of \(T\). We do not identify it with a simpler elementary tail.
+
+The proof has two uniform relative comparisons. The first controls the number of hierarchical levels. The second controls the mesh even after conditioning on success at \emph{all} the sample times. An unconditional mesh error alone would be insufficient in (2).
+
+\subsection{2. Comparing depths}\label{comparing-depths}
+
+An output at depth \(n\) is the diamond Boolean function of its \(4^n\) final bits. Unless specified otherwise, time is scaled so that every bit refreshes at rate \(\zeta^{-n}\). At a fixed time all bits have the independent Bernoulli law of parameter \(p\). The output is one with probability \(p\). In a depth-\(n\) network each depth-\((n-1)\) child runs in its own scaled time divided by \(\zeta\). The time horizon in this convention is \(T\).
+
+At unscaled rate one, the total expected number of pivotal bits is \(\zeta^n\), by differentiating the product-measure probability \(F^{\circ n}(p)\), where \(F(x)=2x^2-x^4\). Every pivotal bit is open with probability \(p\) independently of its pivotality. The scaled stationary loss rate is therefore \(pr\).
+
+Restrict the finite-state generator of the scaled process to conducting states, retaining its diagonal so exits are killing. This submatrix is self-adjoint and nonpositive in stationary weights, by reversibility and extension of test functions by zero. Its exponential gives the killed transition probabilities by the finite forward equation. Thus \(q_n(u)/p\) is the Laplace transform of a probability law on nonnegative rates, by taking the matrix element against the normalized indicator of conduction. The mean is \(r\), from the loss rate. Consequently \[
+ q_n(u)\ge p e^{-ru},\qquad -r\le(\log q_n)'(u)\le0 .             \tag{4}
+\] For the slope bound the logarithm is convex and its derivative at zero is \(-r\).
+
+For the two endpoints there is also a uniform second-order bound. Expand the centered, variance-one depth-one output in the orthonormal products of centered, variance-one input bits. The squared coefficients sum to one. Let \(D\) have the law of the degree of a product sampled with these weights. Its support is contained in \(\{1,2,3,4\}\). Its mean is \(\zeta\), since summing the squared coefficients involving an input gives the expected conditional variance given all other inputs, which equals its pivotal probability after normalization.
+
+For independent copies of input pairs with marginal \(p\) and correlation \(x\), the output correlation is \(\mathbb E x^D\) by this same expansion. Composition therefore gives the scaled two-time output correlation at lag \(u\) as \[
+ \mathbb E\exp(-u Z_n/\zeta^n),
+\] where \(Z_0=1\) and \(Z_n\) is the generation size of the branching process with offspring \(D\). This also follows from the single-bit correlation \(e^{-u/\zeta^n}\) by composing the generating function \(n\) times. Conditioning on the preceding generation gives \[
+ \mathbb E (Z_n/\zeta^n)=1,\qquad
+ \mathbb E (Z_n/\zeta^n)^2
+ \le 1+\frac{\mathrm{Var}(D)}{\zeta(\zeta-1)}<10,
+\] using \(D^2\le4D\). It follows that, for any nonempty deterministic finite time set of span \(u\), the probability of conducting on that set belongs to \[
+                [p e^{-ru},\quad p(1-ru+5ru^2)].                 \tag{5}
+\] The first bound uses the whole interval. The second uses only its endpoints and \(e^{-x}\le1-x+x^2/2\) for \(x\ge0\).
+
+Take \(0\le u\le s\le1/10\). A single stationary bit run at speed \(1+5s\) conducts on such a set with probability at most \[
+ p[p+r e^{-(1+5s)u}]\le p(1-ru)\le p e^{-ru}.
+\] Indeed \(1-e^{-(1+5s)u}\ge (1+5s)u-(1+5s)^2u^2/2\ge u\). At speed \(1-5s\) its probability is at least \(p e^{-r(1-5s)u}\ge p(1-ru+5ru^2)\). Empty sets have probability one in all cases.
+
+Compare depths \(n\ge h\), keeping the top \(h\) levels and treating the \(4^h\) remaining subtrees as independent input processes. Fix a finite observation set in \([0,T]\). After all the other input paths are fixed, monotonicity makes the requirement on one input either impossible or precisely that it conduct at a deterministic subset of observation times. That subset has span at most \(s=T/\zeta^h\) in the input's own time. Hence (5) permits replacing one input at a time by the faster or slower single bit for a lower or upper bound. Passing to nested dense meshes, including both endpoints, gives \[
+ q_h((1+5s)T)\le q_n(T)\le q_h((1-5s)T),\qquad s\le1/10 .
+\] This passage uses only finite chains, whose paths are right continuous with finitely many jumps on compact intervals. In particular a missed loss before the right endpoint persists on a nonempty interval almost surely.
+
+By (4) this yields \[
+             |\log q_n(T)-\log q_h(T)|\le5rT^2/\zeta^h.           \tag{6}
+\] For each fixed \(T\) the logarithms are Cauchy. We have proved existence and strict positivity, and (6) holds also with \(q_n\) replaced by \(q\).
+
+\subsection{3. Uniform control after conditioning on many observations}\label{uniform-control-after-conditioning-on-many-observations}
+
+Call a conducting input bit to a gate \emph{required} if its change to zero disconnects the gate. For a diamond gate with its two parallel branches, a child is required exactly when its branch is the sole conducting branch and both inputs on that branch are one.
+
+First consider a fixed-time product configuration of the final bits weighted by any nonnegative increasing function \(W\) and conditioned on conduction. Ignore choices of zero total weight. Under that law the expected number of required children of the top gate is at most \(\zeta\). In fact let \(a,b,c\) be the probabilities that just the first, just the second, or both branches conduct, respectively. Given that the first conducts, the second conducts with probability at least \(p^2\). To see this, fix all bits in the first branch in a conducting configuration. The remaining tilt is increasing, so the probability of the increasing second-branch event is at least its product-law value by positive association. The same reasoning with the branches exchanged gives \[
+       c\ge p^2(a+c),\qquad c\ge p^2(b+c).
+\] Hence \(a+b\le 2(1-p^2)/(2-p^2)=2p^2\), using \(p+p^2=1\). The required count is \(2(a+b)\) in expectation.
+
+It follows by induction that under any such tilt the expected number of pivotal final bits on conduction is at most \(\zeta^n\) at depth \(n\). The depth-zero count is one. Fixing all bits outside a given child, either this child cannot be required, or it must conduct and the remaining weight is increasing on its bits. In the latter case apply the induction bound inside that child and sum over required children. Positive association of product bits used here follows by conditioning on successive coordinates, with the one-coordinate inequality immediate.
+
+Let \(H\) require root conduction at an arbitrary finite set of deterministic times, possibly empty. Under \(H\), the expected number of output changes in any interval of length \(s\) is at most \(2rs\). To prove it, at a time \(t\) outside the finite set let \(h_-(x),h_+(x)\) be the conditional probabilities of the past and future requirements given configuration \(x\) at \(t\). Both functions are increasing by the common-refresh coupling and stationarity with reversibility for the past. The configuration law under \(H\) is the product law \(\pi\) weighted by \(h_-h_+\).
+
+Write \(Q\) for the generator, \(\mathcal A\) for the set of conducting configurations. The conditional expected number of losses per unit time at \(t\) is \[
+ \frac{1}{\Pr(H)}
+ \sum_{x\in\mathcal A,\,y\notin\mathcal A}
+        \pi(x) h_-(x) Q(x,y) h_+(y).
+\] This follows by inserting a jump in the finite transition semigroup, or by the Markov property on an infinitesimal interval. Each contributing jump changes an open bit to closed. Thus \(h_+(y)\le h_+(x)\) and the unweighted exit rate from \(x\) is \(r\zeta^{-n}\) times its pivotal count. Applying the tilted count bound conditional on conduction gives a loss rate at most \(r\). The gain estimate follows by reversing time. Integrating proves the claimed bound. The finite set of prescribed times contributes no jumps of positive probability.
+
+Now suppose there is at least one time of \(H\) in a window of length \(s\). We claim \[
+ \Pr(\text{at least two output changes in the window}\mid H)\le 5s^2 .
+                                                               \tag{7}
+\] At depth zero a bit needs two or more refreshes. Conditional on its Poisson clock points, the probability of \(H\) is \(p^j\) where \(j\) counts the distinct holding intervals containing prescribed times. Inserting points only increases \(j\). Adding extra independent uniform points in the window therefore shows that conditioning on \(H\) can only decrease the tail of the number of points there. The Poisson tail is at most \(s^2/2\).
+
+At positive depth fix all child paths except one. Under \(H\), the remaining child has only a finite set of required times, by the same monotonicity used in \S{}2. Its probability of changing in the window is at most \(2rs/\zeta\), even if its required set is empty. For two distinct children, condition first on all paths except one and then apply the single-child bound to the other. Their probability of both changing is at most \((2rs/\zeta)^2\).
+
+If only one child changes and the root changes twice, the gate as a function of that child is the identity throughout the window. In particular the child is required at a fixed observation time in the window. The condition that the gate be the identity at that time depends only on the other children. Fixing their paths and using the induction hypothesis in the varying child bounds this case by \(5(s/\zeta)^2\) times the conditional probability that the child is required at that time. At this observation the root configuration has an increasing weight from its past and future and is conditioned on conduction. Thus the sum of the required probabilities over children is at most \(\zeta\). Adding the six two-child bounds proves (7), since \[
+         6(2r/\zeta)^2+5/\zeta=3/2+5/\zeta<5.
+\]
+
+\subsection{4. A finite function for the tail}\label{a-finite-function-for-the-tail}
+
+At depth \(h\) observe the output on the \(m+1\) equally spaced times from zero through \(T\). For a subset of observation times the single-bit probability of conducting on that subset is the initial array in \S{}1 by the two-state transition formula. Squaring is the all-open probability for a series pair of independent children. Taking the alternating subset sum gives the all-closed probability for that pair by inclusion-exclusion. Applying the same operation again yields the all-open probability for two such pairs in parallel. Thus (1) applied twice per level gives exactly the grid probability \(A_m(T)\).
+
+Condition on success at all grid points. Any loss in a mesh interval must be repaired there, apart from null endpoint events. By (7) the probability of any missed interruption under this conditioning is at most \(5m(T/m)^2\). Hence \[
+        (1-5T^2/m)A_m(T)\le q_h(T)\le A_m(T).
+\] Combining with (6) gives (3) and (2). The number of scalar array operations grows with \(T\), while the comparison factors do not. In particular both changes of scale in the formula are justified by relative estimates even for very small persistence probabilities.
+
+\clearpage
+\section{Time cumulants and a superpolynomial upper bound}\label{time-cumulants-and-a-superpolynomial-upper-bound}
+
+This section uses the model of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{PC-91627, proposal 15868}. Write \(p=(\sqrt5-1)/2\), \(a=p^2\) and \(\zeta=4a\). Write \(X_k(t)\) for the stationary root indicator at physical time \(t/\zeta^k\), extended to all real times. In particular, each \(X_k(t)\) has mean \(p\).
+
+\textbf{Claim.} For each integer \(m\ge1\) there is a finite \(C_m\), independent of the depth, such that for \(T\ge1\) \[
+ E\left(\int_0^T(X_k(t)-p)\,dt\right)^{2m}\le C_m T^m,\qquad
+ q_k(T)\le C_m(1-p)^{-2m}T^{-m}.
+\] This gives a tail upper bound for the limiting probability at every polynomial order. Constants in this statement may depend arbitrarily on the order.
+
+\subsection{1. Pair decorrelation and small mixed cumulants}\label{pair-decorrelation-and-small-mixed-cumulants}
+
+Let \(c_k(t)\) be the correlation coefficient of \(X_k(0),X_k(t)\) for \(t\ge0\). One Boolean diamond transforms four independent input pairs of correlation \(s\) to a pair of correlation \[
+ H(s)=\sum_{j=1}^4 b_j s^j,\qquad b_j\ge0,\quad
+ \sum b_j=1,\quad b_1=4a^2,\quad H'(1)=\zeta .
+\] Indeed, take the orthonormal product basis of centered standardized input bits. The squared coefficients of the standardized output grouped by degree give the \(b_j\), by independence across inputs. A child is pivotal precisely when its partner conducts and the other branch does not, of probability \(p(1-p^2)=a\). This gives each linear coefficient. Summing the conditional variances in individual bits, normalized by \(p(1-p)\), counts each squared coefficient with its degree and also equals the sum of pivotal probabilities. Thus \(c_k(t)=H^{\circ k}(\exp(-t/\zeta^k))\). This is the two-time recursion related to \href{https://arxiv.org/abs/2606.11503v1}{Alves et al., Theorem 4.1}.
+
+In particular \(\sup_k c_k(t)\to0\). To see uniformity, take the branching process \(N_j\) started at one with offspring probabilities \(b_i\). Then \(c_k(t)=E\exp(-t N_k/\zeta^k)\). The normalized process is a mean-one martingale with summable second moments of its increments, since the variance of increment \(j+1\) is \(\mathrm{Var}(N_1)\zeta^{-j-2}\). Its limit has mean one. The probability that it vanishes is a fixed point of \(H\), hence zero. Almost surely \(\inf_j N_j/\zeta^j>0\), which proves the assertion by dominated convergence.
+
+All time samples are associated. At ordered times a refreshed bit has a transition probability for state one increasing in its previous state. Successive independent uniforms thus construct all samples by increasing functions of independent variables. Distinct bonds are independent and the root is increasing. For two disjoint lists of binary samples \(U,V\), association gives \[
+ 0\le \mathrm{Cov}(\prod U,\prod V)\le
+ \sum_{u\in U,v\in V}\mathrm{Cov}(u,v).
+\] Apply association twice using that \(\sum U-\prod U\) is increasing, and likewise for \(V\). Products here and below allow repeated times. Consequently any fixed-order joint cumulant of products of finitely many samples tends uniformly to zero when the time groups are mutually far apart. Indeed each joint moment differs from the product of the individual group moments by a telescoping sum of these covariance bounds. The cumulant is polynomial in those moments and vanishes for independent groups.
+
+\subsection{2. Uniform integrability of higher cumulants}\label{uniform-integrability-of-higher-cumulants}
+
+Fix an integer \(M\). Group at most \(M\) observation times into \(r\ge2\) nonempty lists. Each list has form \(t_i+D_i\) with \(0\in D_i\subset[0,W]\). Set \(Y_i=\prod_{s\in D_i}X_k(t_i+s)\). We prove by induction on \(r\), for every fixed finite \(W\), a bound on the absolute joint cumulant integrated in any proper subset of the \(r\) anchors \(t_i\) over the whole real line, uniformly in depth, offsets and the remaining fixed anchors. Denote the supremum at depth \(k\) by \(B_k(r,W)\), keeping \(M\) fixed.
+
+At each fixed depth these norms are finite. Across the largest consecutive gap in the sorted anchors all leaf clocks can be coupled to a fresh stationary copy, with failure probability at most \(4^k\exp[-(\mathrm{gap}-W)_+/\zeta^k]\). This bounds the failure of factorization of all moments across that split and thus the cumulant, up to an order-dependent constant. The gap is at least the largest distance to one fixed anchor divided by \(r-1\).
+
+\textbf{Nearby anchors.} Fix a finite cutoff \(D>W\). Where two anchors differ by at most \(D\), merge their groups. The cumulant with those variables multiplied equals the original cumulant plus products of two cumulants, one for each part of a bipartition separating those two indices. This follows by expanding moments in partitions and retaining the partitions connected by the merge. The same connected-partition rule used below follows by the same expansion, since every partition decomposes uniquely over the partition it induces on the groups.
+
+For \(r=2\) use boundedness directly on this region. Otherwise the merged term has order \(r-1\) and width at most \(W+D\). Integrate with one of the two anchors and their difference if both are free, splitting by order, or keep the fixed anchor and integrate the difference if only one is free. The earlier of the two is the merged anchor. Its shift for fixed difference has unit Jacobian. If either anchor is fixed, the merged anchor is fixed for each such difference. If both are free, at least one other anchor is fixed. The induction hypothesis applies.
+
+If both parts of a bipartition contain fixed anchors, integrate them separately by induction after dropping the proximity restriction. Otherwise use the part containing a fixed anchor for the outer integral. In the inner integral hold the other part's endpoint of the near pair fixed, integrate its remaining variables by induction, then integrate this endpoint over a range of length at most \(2D\) about its partner in the outer integral. The resulting bound is uniform in the outer variables. Apply induction to the outer integral. Singleton factors are bounded by one. Thus the entire nearby contribution is bounded independently of \(k\).
+
+\textbf{Separated anchors.} Expand the top \(h\) levels at once, for \(k\ge h\). Each group variable is a multilinear polynomial in the observed bits of the \(4^h\) independent subtrees, at times divided by \(\zeta^h\). Use ordinary Boolean monomials. For each monomial and each subtree it uses, the corresponding variable is a product of a sublist of the group. In expanding the joint cumulant, retain only partitions of those variables connected on the \(r\) groups, with each block contained in one subtree by independence. Each block then uses distinct group indices. For fixed \(h,M\) there are finitely many terms with bounded coefficients. The sublist can be anchored at its earliest retained time. This translates the divided anchor by a fixed offset, leaves the width at most \(W\), and preserves all fixed/free choices.
+
+If all blocks have size below \(r\), their product is integrable with a uniform bound. Starting at any fixed vertex, select successively intersecting blocks reaching at least one new vertex until all are reached. This is possible by connectedness. Bound unused factors by constants. In reverse order integrate just the newly reached free vertices in each block, holding at least one earlier vertex fixed, using the lower-order bound. All time rescaling costs at most \(\zeta^{h(r-1)}\).
+
+Suppose a block uses all \(r\) groups. If another nonsingleton block occurs, bound that other cumulant by a quantity tending to zero as \(D\to\infty\) for fixed \(h,M,W\), by Section 1. Integrate the full block using \(B_{k-h}(r,W)\) and bound all remaining factors by constants. The total coefficient of \(B_{k-h}(r,W)\) from these terms can be made arbitrarily small after choosing \(h\).
+
+It remains to handle one full block with only singleton companions. For a fixed distinguished subtree, summing the singleton factors is exactly the conditional expectation polynomial of each group given that subtree's bits at the group's times. Only its nonconstant coefficients are used in the full block. Changing the entire supplied bit list changes this conditional expectation by at most \(M a^h\): a difference requires that the distinguished subtree be pivotal at one of these times. At a single time the \(h\) tests for pivotality use independent siblings, hence have probability \(a^h\). Multilinear inclusion-exclusion on at most \(M\) bits bounds the sum of absolute nonconstant coefficients by \(C(M)a^h\), for example \(C(M)=M3^M\). The bound holds on the full bit cube by defining the polynomial by substitution, even for repeated times.
+
+Consequently these terms contribute at most \[
+ C(M)^r \left(4 a^r \zeta^{r-1}\right)^h B_{k-h}(r,W).
+\] For \(r=2\) the base is \(\zeta^3/4<1\), and each additional order multiplies it by \(a\zeta<1\). First choose \(h\) large enough for this coefficient to be below \(1/4\). Then choose \(D\) so that the other full-block coefficient is below \(1/4\). The resulting recursion \[
+ B_k(r,W)\le C(M,r,W,h,D)+\tfrac12 B_{k-h}(r,W)
+\] proves the induction, using the finitely many smaller depths. The proof of the two-group case uses only the nearby bound and the full-block estimates.
+
+\subsection{3. From cumulants to persistence}\label{from-cumulants-to-persistence}
+
+Take singleton lists, \(M=2m\) and \(W=0\). The cumulant of each order from two to \(2m\) of the time integral is \(O_m(T)\) by fixing one anchor, integrating all the others by Section 2, then integrating the fixed anchor over \([0,T]\). Centering removes the first cumulant. The moment expansion now has at most \(m\) blocks in any contributing term. This proves the moment bound. Continuous conduction forces the centered integral to equal \((1-p)T\), giving the stated tail.
+
+The same argument yields a central limit theorem along arbitrary sequences \(k,T\to\infty\). The covariance is uniformly integrable: its integral tail is uniformly small by a geometric contraction for \(\zeta H(s)/s\) at sufficiently small \(s\), since \(\zeta H'(0)=\zeta^3/4<1\). Explicitly, beyond a fixed \(R\), \(c_k(\zeta u)=H(c_{k-1}(u))\le b c_{k-1}(u)\) for \(k\ge1\), \(u\ge R\), with \(b<1/\zeta\). For \(k=0\) enlarge \(R\) to enforce the same estimate with \(c_0\) on both sides. Iteration gives an integrable envelope. By the branching representation \(c_k\) tends pointwise to \(c\). Thus the variance after division by \(\sqrt T\) converges to \(2p(1-p)\int_0^\infty c(t)\,dt\), finite and positive. Higher normalized cumulants vanish and the Gaussian distribution is determined by its moments.
+
+\clearpage
+\section{Independent cuts and the tail of continuous conduction}\label{independent-cuts-and-the-tail-of-continuous-conduction}
+
+Use the \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15868}{critical diamond model} and the time convention of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/proof.md}{the grid proof}. Write \(p=(\sqrt5-1)/2\), \(r=1-p=p^2\), \(\zeta=4r\), \(\lambda=\log(1/r)\), and \(q(T)=\lim_k q_k(T)\). All logarithms are natural. For every integer \(h\ge0\), put \(M=2^h\).
+
+\textbf{Results.} The following explicit bound holds for every \(T>0\) and every depth \(k\ge h\): \[
+ q_k(T)\le \min\left\{1,\left(\frac{32\zeta^h}{T r^M}\right)^M\right\}.       \tag{1}
+\] By itself this implies \[
+ \log q(T)\le-\frac{2}{9\lambda}(\log T)^2+O(\log T\log\log T).
+\] Using in addition the uniform integrated cumulant bounds of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/occupation.md}{the occupation argument, \S{}2}, one has \[
+          q(T)=o\!\left(\exp[-A(\log T)^2]\right)
+                    \qquad\text{for every fixed }A>0.              \tag{2}
+\] These statements concern upper bounds. They do not identify the sharp logarithmic rate.
+
+The cut decomposition is inspired by the independent vertical slabs in \href{https://arxiv.org/pdf/1111.6618\#page=14}{Hammond, Mossel and Pete, Corollary 4.1}. They prove superpolynomial decay for a planar crossing problem. On the diamond, the widths and the number of independent cuts can grow together with a precisely known cost for closure of each cut. A partition calculation below retains that cost for every fixed cumulant order.
+
+\subsection{1. Independent cuts}\label{independent-cuts}
+
+At every diamond label a child by two binary digits, its parallel branch and its serial position on that branch. Index the \(4^h\) subtrees below the first \(h\) levels by the two strings of these digits. For each fixed string of serial positions, take the set of all \(M\) subtrees with those positions. There are \(M\) disjoint such sets, called cuts. They partition the subtrees.
+
+If the root conducts, each cut contains a conducting subtree. Indeed one may choose a conducting parallel branch at the root and follow the specified serial position in it, then repeat within the selected conducting child. At each observation time the choices may be made anew. Since the cuts involve disjoint sets of bonds, their entire processes are independent.
+
+Let \(d=k-h\), \(U=T/\zeta^h\), and let \(X_d^{(i)}\) be independent stationary depth-\(d\) conducting indicators in their own time units, with bond refresh rate \(\zeta^{-d}\). In one cut set \[
+ Z_i(t)=1-X_d^{(i)}(t),\qquad Y(t)=\prod_{i=1}^M Z_i(t),\qquad
+ J=\int_0^U Y(t)\,dt,\qquad \mu=\mathbb E J=U r^M .
+\] Continuous conduction forces \(J=0\) in every cut. Thus \(q_k(T)\le\Pr(J=0)^M\). Only this implication is needed.
+
+\subsection{2. An explicit second-moment estimate}\label{an-explicit-second-moment-estimate}
+
+Let \(c_d(t)\) denote the correlation coefficient at lag \(t\ge0\) of a single depth-\(d\) conducting indicator. We first give a uniform numerical bound \[
+                   \int_0^\infty c_d(t)\,dt<16.                    \tag{3}
+\] For a gate with four independent input pairs at correlation \(s\), the joint probability of success at both times is \[
+ 1-2(1-p^2)^2+\left[1-2p^2+(p^2+pr s)^2\right]^2.
+\] This follows by inclusion-exclusion over the two times and independence of the two parallel branches. Subtract \(p^2\) and divide by \(pr\) to obtain the output correlation \(H(s)\). It is a probability generating polynomial with zero constant term, \(H'(0)=4r^2<3/5\), \(H'(1)=\zeta\), \(H''(1)=4pr(1+r)\). Hence on \([0,1]\), \[
+ s^\zeta\le H(s)\le G(s):=s(3+2s)/5
+\] by Jensen's inequality and comparison of each power of order at least two with \(s^2\).
+
+In particular \(c_d(t)=H^{\circ d}(\exp[-t/\zeta^d])\) is the Laplace transform of a nonnegative variable of mean one and second moment below two. In fact the variable is the generation size in the branching process with offspring polynomial \(H\), divided by \(\zeta^d\) and started from one. The second moment is at most \[
+ 1+\frac{\operatorname{Var}(\text{offspring})}{\zeta(\zeta-1)}
+ =\frac{H''(1)}{\zeta(\zeta-1)}=\frac1p<2
+\] by summing conditional variances of the martingale increments. Thus \(c_d(1/2)\le3/4\) by \(e^{-x}\le1-x+x^2/2\). For \(d\ge1\), \(c_d(\zeta t)\le G(c_{d-1}(t))\). Also \(c_0(\zeta t)=c_0(t)^\zeta\le G(c_0(t))\).
+
+Start with \(v_0=3/4\), iterating \(v_{j+1}=10^{-5}\lceil 10^5G(v_j)\rceil\) through \(j=11\). Monotonicity yields \(c_d(t)\le v_j\) for \(t\ge\zeta^j/2\) and every \(d\). After \(j=12\) replace the rounding iteration by \(v_{12+i}=v_{12}[(3+2v_{12})/5]^i\), an upper envelope since \(G(s)/s\) increases. For \(u=153/100>\zeta\), summing the lengths of the intervals times the corresponding bounds gives \[
+ \int_0^\infty c_d(t)\,dt
+ \le \tfrac12+\frac{u-1}{2}\sum_{j\ge0}u^j v_j <16.
+\] Here is the full rational check. The output is \textbf{357/25000 5792121/6250000 15880}.
+
+\begin{verbatim}
+from fractions import Fraction as F
+from math import ceil
+u, v = F(153,100), F(3,4)
+area = F(1,2)
+for i in range(12):
+    area += (u-1)*u**i*v/2
+    v = F(ceil(100000*v*(3+2*v)/5),100000)
+ratio = u*(3+2*v)/5
+assert 0 < ratio < 1
+area += (u-1)*u**12*v/(2*(1-ratio))
+assert area < 16
+print(v, ratio, ceil(area*1000))
+\end{verbatim}
+
+Independence inside a cut now gives \[
+ \operatorname{Cov}(Y(0),Y(t))
+     = r^M\left[(r+p c_d(t))^M-r^M\right]\le r^M c_d(t).
+\] The inequality compares the convex function \((r+ps)^M\) with its endpoint chord. Consequently \(\operatorname{Var}J\le32\mu\). Chebyshev's inequality followed by cut independence gives (1).
+
+For large \(T\) put \(L=\log T\) and choose a power of two \(M\) in \([L/(3\lambda),2L/(3\lambda)]\). Then \(M(L-\lambda M)\ge 2L^2/(9\lambda)\), and \(h=O(\log L)\). Take the depth limit in (1) at this choice. This proves the stated explicit logarithmic upper estimate.
+
+\subsection{3. Higher moments with a growing number of subtrees}\label{higher-moments-with-a-growing-number-of-subtrees}
+
+We give the dependence on \(M\) explicitly, since a bound for fixed cuts alone would not justify (2). For every fixed \(j\ge2\) we claim \[
+ \int_{\mathbb R^{j-1}}
+ \left|\operatorname{cum}(Y(0),Y(t_2),\ldots,Y(t_j))\right|
+                  \,dt_2\cdots dt_j
+       \le C_j M^{j-1} r^M ,                                      \tag{4}
+\] with constants independent of \(M,d\). Use the result of \href{https://github.com/gawakkyu0603-bit/physics/blob/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential/occupation.md}{the occupation argument, \S{}2} at width zero for orders two through \(j\). Namely, the absolute cumulants of a single \(X_d\) are uniformly integrable in any proper subset of time arguments, uniformly in the others. The same holds for \(Z=1-X_d\) by multilinearity and vanishing of higher cumulants with a constant argument. All fixed-order cumulants here are also uniformly bounded since the variables take values in \([0,1]\).
+
+Order partitions of \(\{1,\ldots,j\}\) by refinement and write \(\vee\) for their join, the least common coarsening. Denote the singleton partition by \(0_j\) and the one-block partition by \(1_j\). For a partition \(\sigma\) put \[
+ K(\sigma)=\prod_{B\in\sigma}\operatorname{cum}(Z(t_b): b\in B).
+\] By independence across subtrees the cumulant in (4) is \[
+           \sum_{\sigma_1\vee\cdots\vee\sigma_M=1_j}
+                         \prod_{i=1}^M K(\sigma_i).                \tag{5}
+\] Indeed expanding the moments of the products gives one partition per independent subtree. Group the terms by their join. Within each block of that join the choices with connected join are independent of the choices on the other blocks, giving the usual moment expansion by partitions. Uniqueness of cumulants gives (5).
+
+Start at \(0_j\) and update the running partition by joining it with \(\sigma_i\). Group (5) by the positions of the strict changes and the partitions used at those positions. There are at most \(j-1\) strict changes. During a step that leaves the current partition \(\pi\) unchanged, sum all compatible terms \textbf{before} taking absolute values. This step contributes \[
+ \sum_{\sigma\le\pi}K(\sigma)
+     =\prod_{B\in\pi}\mathbb E\!\left[\prod_{b\in B}Z(t_b)\right]\le r,
+\] since every block is nonempty and the factors are zero-one with mean \(r\). This step factor is nonnegative. With \(a\) strict changes all such steps together contribute at most \(r^{M-a}\).
+
+The blocks of the strict-change partitions connect all \(j\) indices because their join is \(1_j\). Starting from index 1 choose successive blocks meeting a reached index and adding at least one new index until all are reached. Bound all unused cumulant factors by constants. Integrate the selected factors in reverse order of selection, at each step integrating the time arguments newly reached by that block. At least one earlier argument is held fixed and earlier factors do not use any newly reached argument. The stated integrated cumulant bounds therefore give a constant depending only on \(j\). There are at most \(\binom Ma\) choices of positions and a bounded number depending only on \(j\) of partition choices at them. Summing over \(a\le j-1\) yields (4).
+
+Integrating (4) with one time free in \([0,U]\) shows that the order-\(j\) cumulant of \(J\) is at most \(C_j M^{j-1}\mu\) in modulus. Expand the centered moment of order \(2m\), for a fixed positive integer \(m\). Each partition with \(b\) blocks and no singletons contributes in modulus at most \(C_m M^{2m-b}\mu^b\), with \(b\le m\). When \(\mu\ge M\) this gives \[
+ \mathbb E(J-\mu)^{2m}\le C'_m M^m\mu^m,\qquad
+ \Pr(J=0)\le C'_m(M/\mu)^m .
+\] The probability inequality also holds for \(\mu<M\) by choosing \(C'_m\ge1\). Raise to the \(M\)th power and use the same dyadic choice as in \S{}2. Uniformly in \(k\ge h\), and hence in the depth limit, \[
+ \log q(T)\le -\frac{2m}{9\lambda}(\log T)^2
+                   +O_m(\log T\log\log T).
+\] For each requested \(A\) choose a fixed \(m\) with \(2m/(9\lambda)>A\). This proves (2) without exchanging an unbounded moment order with the large-time limit.
+
+\end{document}

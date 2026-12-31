@@ -1,0 +1,4 @@
+bounds for p, F, gradient, Lipschitz constant and support: OK
+block extraction from truncated L and M: 8/8
+rational sphere pairs, widths, gradients and support gaps: 75/75
+tent identity and second differences: 1681 and 5043 cases

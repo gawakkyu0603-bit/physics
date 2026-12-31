@@ -1,0 +1,3 @@
+Parabola polygons, n=4 through 13: [4, 8, 14, 16, 22, 26, 32, 38, 44, 52]
+Exact disjoint-output examples: 256
+Single-relation coefficient tests: 525

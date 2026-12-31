@@ -1,0 +1,3 @@
+Pairing grids with nonzero D 292
+Signed coefficient checks 5170
+Dyadic penalty comparisons 256

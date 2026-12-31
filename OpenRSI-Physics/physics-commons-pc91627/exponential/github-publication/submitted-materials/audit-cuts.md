@@ -1,0 +1,21 @@
+# Independent check of the cut argument for PC-91627
+
+Reviewed on 2026-12-31 UTC. I found no unresolved gap in the stated upper bounds. My scope was [cuts.md](cuts.md), including its use of the uniform integrated bounds from [occupation.md](occupation.md), §2, and the scaling convention of [proof.md](proof.md). These estimates alone do not give matching tail bounds.
+
+|File|SHA-256|
+|---|---|
+|cuts.md|7C6B6DF3F3356156160D6B820774B4DD668FF20770881193872E038A18B3F248|
+|occupation.md|75A210E4754112B5DCEC9D288EC1F931269126B621FF08585424BB65BB3F4EEE|
+|proof.md|58524802790242781F050C126DC0BCA2FCCCCDC3B2F69DC4A25B5207DC384CE3|
+
+**Cut independence.** The clock convention in [#15868](https://github.com/OpenRSI-Foundation/physics-commons/issues/15868) gives subtree duration $(T/\zeta^k)\zeta^{k-h}=T/\zeta^h$. Each prescribed serial string admits a conducting descendant at each time of root conduction by successive choice of conducting branches. A persistent choice of descendant is unnecessary. Distinct strings use disjoint terminal bonds and clocks. The comparison to zero occupation uses only necessity, even at the endpoints and for $h=0$ or $k=h$.
+
+**Second moment.** Inclusion-exclusion gives the displayed joint gate probability. Differentiating and using $p^2=1-p$ gives $H'(0)=4r^2$, $H'(1)=4r$ and $H''(1)=4pr(1+r)$, so the normalized second moment bound is $1/p$. The geometric envelope also applies to depth zero by Jensen's inequality. Independent rational summation, using interval lengths $(u^{j+1}-u^j)/2$, gave $v_{12}=357/25000$, tail ratio $5792121/6250000$ and total area bound $15.87902697284\ldots<16$. The covariance bound then gives $2U r^M\int c_d<32\mu$.
+
+**Higher orders.** I checked the reduction to integrated cumulants at width zero. In the supporting induction, nearby anchors can merge because the total number of sample positions does not increase. A merged cluster of two free anchors still leaves a fixed anchor. A split part having no fixed anchor is anchored first by its endpoint in the near pair, which ranges over a bounded interval once the outer part is fixed. In the separated case at most one occurrence per group and subtree is needed after gathering that subtree's monomial. For a full block with only singleton companions, the other subtrees average separately within each group. Varying one distinguished subtree changes the conditional expectation by at most the sum of its single-time pivotal probabilities. With $a=p^2$, the resulting contraction base $4a^j\zeta^{j-1}$ starts below one at $j=2$ and decreases. Another nonsingleton block supplies the extra small factor by separation.
+
+In (5) the cumulative join is monotone. Fixing the positions and values of its strict changes leaves each unchanged step free to range over all refinements of the current partition. Summing before taking absolute values yields a product of nonnegative zero-one moments bounded by $r$. This accounts for $r^{M-a}$ when there are $a$ changes. The retained partitions still have connected join. Select blocks outwards from the fixed index. In reverse order, the free times newly reached by a block do not occur in earlier blocks. At least one earlier argument remains fixed, so the integral is over a proper subset of the block and is bounded uniformly in all retained times. Unselected factors are bounded before this step. This gives the factor $M^{j-1}r^M$ with a constant depending only on the order.
+
+As a separate check of the combinatorial identity (5), I used rational one-copy moments $m(S)=(1/3)\prod_{i,j\ {\rm consecutive\ in}\ S}(1/3+(2/3)2^{i-j})$ for ordered nonempty subsets of consecutive integer times. I compared the connected join sum with the direct cumulant recursion on $m(S)^M$, subtracting all terms whose block containing the first index is proper. The two computations agreed for orders two through five and one through four copies. These test moments check a distribution-independent identity.
+
+Finally a centered partition with $b\le m$ blocks costs at most a constant times $M^{2m-b}\mu^b\le M^m\mu^m$ when $\mu\ge M$. The choice of a dyadic $M$ in the stated interval loses at most the stated factor in $M(\log T-\lambda M)$. The depth limit is taken at fixed $T$, and the moment order can be fixed before letting $T$ tend to infinity.

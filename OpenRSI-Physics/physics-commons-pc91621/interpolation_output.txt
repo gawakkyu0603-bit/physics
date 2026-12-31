@@ -1,0 +1,3 @@
+rational margins 24 24
+rational interpolation identities 6084
+witness margin factors 9.313225746154785e-10 0.0009775161743164062

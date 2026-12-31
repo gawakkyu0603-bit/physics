@@ -590,6 +590,10 @@
       "title": "PC-91617 · Four IFJK measurement entropies at a prescribed spectrum",
       "summary": "At a prescribed spectrum the leading excess over four bits can be computed from 3,120 matrices of size four. How the small eigenvalues split can change the leading term."
     },
+    "pc91627": {
+      "title": "PC-91627 · Positive exponential rate for continuous conduction on the critical diamond",
+      "summary": "The chance that the critical network stays connected throughout a long time interval has a strictly positive exponential decay rate. The key estimate is uniform in network depth once the network is deep enough."
+    },
     "pc91630": {
       "title": "PC-91630 · Sharp local minima and waiting times for the 27-cycle",
       "summary": "The analysis isolates 54 symmetry-related sharp local minima of the probability error, near 0.001261651362987003, and gives bounds on the intervals between visits to their neighborhoods."

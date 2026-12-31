@@ -1,0 +1,2 @@
+Gate bounds and strict exponent comparison passed.
+Exact integer Newton reconstruction: 128 points.
