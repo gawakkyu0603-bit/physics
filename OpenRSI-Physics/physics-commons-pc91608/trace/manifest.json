@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91608",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T11:45:53Z",
+  "ended": "2026-12-31T11:58:09Z",
+  "events": 22,
+  "events_with_time": 22,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "The record covers the extension after the prior issue, not the earlier unpublished work on the original question. These are selected original scientific tool inputs and results. Private content, deliberations, prompts, unrelated tasks, local identifiers, machine details and administration are omitted.",
+    "Some events show just a title, digest, error or URL. Long calls and results are excerpted. Code prepared in stages is grouped with its completion and final timestamp. Replays are shown as equivalent portable commands. All times use UTC to seconds.",
+    "The initial text and the save operation include a notation correction. Analytic and topological steps are assessed in audit.md.",
+    "A space is added after a set-builder colon in the tool excerpt. The saved proof and its recorded digest are unchanged."
+  ],
+  "removed": {
+    "events marked for extraction or shortening": 22
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 22,
+      "sha256": "7c9ca864e0927f7dca47821ea2ddcdf310ab625113a1fdb67c5cf32f8e4c3a4a"
+    }
+  ],
+  "source_scope": "Digest of this public selection only. An excerpt of research and review activity, followed by one rerun by the coordinator."
+}

@@ -1,0 +1,5 @@
+Free radial interval contains [1.493, 1.496]
+Lower-bound coefficient exceeds 6/7
+Disjoint same-color cell pairs in dimensions 0 through 5: [0, 1, 8, 49, 272, 1441]
+Local inversion through order 10 recovers all 9 monomial jets
+Finite checks passed

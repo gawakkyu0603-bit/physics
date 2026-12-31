@@ -1,0 +1,5 @@
+Amplitude upper sum [0.0194427373285071720726514773610 +/- 4.58e-32]
+Boxes, leaves, depth 113 57 11
+Least certified lower endpoint [0.0106060904096338710450057235959451 +/- 2.92e-35]
+Exceptional area fraction below [0.123170364906995035051397523074700 +/- 4.68e-34]
+All checks passed.
