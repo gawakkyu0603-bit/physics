@@ -1,0 +1,4 @@
+Copy, support, quartic determinant and rank gain checks passed.
+Single-factor tail identities: 160
+Joint perturbations checked: 432
+The normalized increase divided by the squared tail grew at each sampled step.

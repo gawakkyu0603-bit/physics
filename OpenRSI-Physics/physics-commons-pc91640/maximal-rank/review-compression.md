@@ -1,0 +1,15 @@
+# Independent review of the changing-rank compression criterion
+
+I reviewed compression.md at SHA-256 `181A3ACD0A2FE852A8CB828A49C8D80A4B6108990275D5E20EA6765B909C2692` against [#16156](https://github.com/OpenRSI-Foundation/physics-commons/issues/16156), [#16187](https://github.com/OpenRSI-Foundation/physics-commons/issues/16187) and the one-full-row theorem. The pinned [earlier example](https://github.com/gawakkyu0603-bit/physics/blob/9b2acce06e0d87a198e7844940326c17d9700cea/OpenRSI-Physics/physics-commons-pc91640/rectangular/example.md) supplies the compressed minimum. I used §§1, 4–6 of the [competing proof](https://github.com/gitchw/physics-commons-contributions/blob/3e41f18ffa8320c6cca44838c3546a330c539938/pc91640/proof.md) for the comparison.
+
+**Verdict.** The proof is sound given its two cited inputs. The example lies outside the explicit hypotheses compared in the note.
+
+The compressed matrix $Y$ can lie outside the original tensor subspace. This causes no problem because the one-full-row theorem applies in $PK_1\otimes K_2$, after restricting the first output to the range of $P$, and the moving-base lemma holds in the ambient space. Orthogonality of the two row projections gives $\|Y\|^2=1-t^2$. The row reflection fixes $Y$ and reverses $D$, so differentiability at $p>1$ kills the whole linear term. Hypothesis 2 gives injectivity on the image $(I-P)K_1$ even if different $H$ have the same image. Tensoring preserves injectivity. Thus every limiting unit direction of $D/t$ has nonzero restriction to a subspace of the product kernel and maps it into the product left kernel. The divergent remainder survives the normalization cost of at most $q_1q_2 t^2$. A bounded-above subsequence of the normalized difference would contradict this argument. Using the scalar second factor first establishes the individual minimum without circularity.
+
+In the $3\times7$ example the seventh column detects the entire new row coefficient, even at $c=0$. The determinant on columns $1,2,7$ along the new generator is $2z/5$, independent of $c$. Both original bases therefore have submaximal rank, and $B$ remains a right copy. For $s=|t|^2$ the top two rows of $X_0+tU$ have Gram diagonal $(4+3s,1+2s)/5$ and off-diagonal squared modulus $3s/25$. Their normalized determinant is
+$$
+ \frac{4+8s+6s^2}{25(1+s)^2}=\frac4{25}+\frac{2s^2}{25(1+s)^2}.
+$$
+The positive eigenvalues are distinct at $s=0$ and the trace power increases there with finite positive derivative in the determinant. Thus $U$ is a zero-curvature tangent with $\Delta U=0$ and nonzero support block. Neither copy span can contain it. This refutes applicability of either alternative of #16187 to either factor, including after simultaneous adjoints.
+
+The example distinguishes the hypotheses. One could also derive this particular example by compressing both factors and using the rectangular theorem of #16156 with the same row-reflection argument. The general new statement allows an unrestricted second minimum. It does not claim the equality classification or the sharp coefficient of #16187, and it leaves unrestricted rank-changing minima open.
