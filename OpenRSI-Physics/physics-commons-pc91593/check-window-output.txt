@@ -1,0 +1,2 @@
+posterior thresholds and worst tail channels: 6552
+binary noise block and budget pairs: 2144

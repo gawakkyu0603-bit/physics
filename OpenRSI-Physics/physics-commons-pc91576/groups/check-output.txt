@@ -1,0 +1,4 @@
+(r,m)=(2,3): 4096 binary lifts, 4 target profiles, all 64 sets
+(r,m)=(2,4): 4096 binary lifts, 2 target profiles, all 64 sets
+free transfers: 40 matrices, 20 maximal minors and 64 sets per matrix
+All exact checks passed.
