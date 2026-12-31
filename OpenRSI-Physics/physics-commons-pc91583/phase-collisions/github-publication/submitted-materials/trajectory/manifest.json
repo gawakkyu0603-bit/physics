@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91583",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T08:58:16Z",
+  "ended": "2026-12-31T09:01:00Z",
+  "events": 6,
+  "events_with_time": 6,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected cubic proof excerpts from two draft writes, then the Fock checker invocation and output. Only added lines from the second text edit are included. Empty objects indicate successful edits. Other work including the classification, local metadata, private material and wrappers omitted."
+  ],
+  "removed": {
+    "wrappers and metadata": 6
+  },
+  "sources": [
+    {
+      "file": "excerpts.jsonl",
+      "records": 6,
+      "sha256": "8cf4737700b68e9a97097767df36f92994bd627a74a419c6ad35d8e5cf6fa198"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}
