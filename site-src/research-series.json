@@ -454,9 +454,25 @@
       "title": "PC-91549 · Strict convexity of all Brownian first-passage quantiles under Poisson resetting",
       "summary": "Every first-passage quantile of a Brownian searcher is strictly convex in the Poisson reset rate. Every mean arrival rank for independent searchers has a unique minimizing rate."
     },
+    "pc91550": {
+      "title": "PC-91550 · A dilation criterion for finite optimal trapping",
+      "summary": "A positive dilation derivative at an optimum forces a finite number of trapping sites."
+    },
+    "pc91552": {
+      "title": "PC-91552 · A logarithmic efficiency bound for gratings with free spectral phase",
+      "summary": "Free spectral phase leaves the excess broadband efficiency of a relief grating of order one over the squared logarithm of bandwidth ratio."
+    },
     "pc91553": {
       "title": "PC-91553 · Balanced Dyck adsorption for bounded minority counts and at most three neutral sites",
       "summary": "Balanced spacing uniquely maximizes the critical adsorption increment up to translation when the number of attractive or neutral sites stays bounded and the period is sufficiently long. With at most three neutral sites this holds at every period."
+    },
+    "pc91555": {
+      "title": "PC-91555 · Two-sided bounds for the Plummer aperture deficit",
+      "summary": "The asymptotic Plummer aperture coefficient lies between explicit bounds with approximate endpoints 0.05155375 and 0.06118681."
+    },
+    "pc91556": {
+      "title": "PC-91556 · Sharp wave-packet participation at the square of the hopping range",
+      "summary": "At time R squared, optimal wave-packet participation exceeds one half by a term asymptotic to log R divided by πR."
     },
     "pc91558": {
       "title": "PC-91558 · Every fixed overload bounds the length of a run of closed contacts",
@@ -466,6 +482,10 @@
       "title": "PC-91560 · Concavity of the Schmidt sum at a beam splitter with vacuum",
       "summary": "A balanced beam splitter maximizes the output logarithmic negativity for any fixed pure input mixed with vacuum. The Schmidt sum is concave, with a unique maximum for finite nonvacuum photon support."
     },
+    "pc91563": {
+      "title": "PC-91563 · Nonlinear Love-wave stability with two unknown profiles",
+      "summary": "The general Love-wave stability estimate improves when both profiles are unknown. The rate is sharp against an unperturbed reference."
+    },
     "pc91564": {
       "title": "PC-91564 · Strict increase in transverse Stokes flux at every phase offset up to half a period",
       "summary": "In a channel with sinusoidal slip on both walls, the transverse Stokes flux increases strictly as the patterns shift from alignment to half a period apart."
@@ -473,6 +493,10 @@
     "pc91565": {
       "title": "PC-91565 · A uniform force derivative excludes stable circular orbits of like-charged spheres",
       "summary": "At fixed positive charges, two conducting spheres cannot sustain a radially stable circular orbit at any positive surface gap."
+    },
+    "pc91565-sharp": {
+      "title": "PC-91565 · Supplement · The sharp force derivative bound for two conducting spheres",
+      "summary": "For two positively charged conducting spheres the best uniform coefficient in the force derivative inequality is one."
     },
     "pc91567": {
       "title": "PC-91567 · Mean separation time for asymmetric superdiffusive elephant walks",

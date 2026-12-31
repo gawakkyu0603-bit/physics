@@ -1,0 +1,4 @@
+Derivative positivity, subdivision depth 7
+S lower, A upper, integral upper (decimal display only)
+10000.715712525536 25939.01512886824 379.4734465814347
+C_plus < 131584/100000
