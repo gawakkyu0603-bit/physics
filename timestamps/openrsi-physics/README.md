@@ -79,3 +79,11 @@ The hashes below identify the files submitted to aiXiv. Each OpenTimestamps rece
 | [PC-91070](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/README.md) | [aixiv.261229.000003v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261229.000003v1.1.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc91070/aixiv/v1.1/PC-91070.tex) | `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60` | [.ots](aixiv.261229.000003v1.1.pdf.ots) |
 
 This PDF is identical to the [corrected distribution](../editions-20261230/README.md). [Verified Bitcoin proofs](../editions-20261230/bitcoin/README.md) cover the same PDF and the release manifest. The original submission and its receipt remain in the 29 December table.
+
+## Correction of 31 December 2026
+
+| Paper | aiXiv | Files | PDF SHA-256 | Receipt |
+| --- | --- | --- | --- | --- |
+| [PC-90992](../../OpenRSI-Physics/physics-commons-pc90992/aixiv/v1.2/README.md) | [aixiv.261227.000010v1.2](https://aixiv.science/abs/aixiv.261227.000010v1.2) | [Submitted PDF](https://aixiv.science/pdf/aixiv.261227.000010v1.2.pdf) · [TeX](../../OpenRSI-Physics/physics-commons-pc90992/aixiv/v1.2/PC-90992.tex) | `41b0c25c228efd3260c1187ffcd8c78f9d3b9020a0d99f81151d3273d95b69e9` | [.ots](aixiv.261227.000010v1.2.pdf.ots) |
+
+The [corrected edition](../editions-20261231/README.md) uses the same PDF. Earlier records retain their own receipts.

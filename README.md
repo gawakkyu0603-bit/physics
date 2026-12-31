@@ -22,7 +22,7 @@ Self-contained studies outside the OSTQD series. The first letter asks when a qu
 
 Proofs and partial results for Physics Commons problems, organized by PC number. Each entry links to the paper, reproducibility files and official review thread.
 
-[Browse the Physics Commons papers](OpenRSI-Physics/README.md) · [PC-91070 · Corrected manuscript on aiXiv](https://aixiv.science/abs/aixiv.261229.000003v1.1)
+[Browse the Physics Commons papers](OpenRSI-Physics/README.md) · [PC-90992 · Corrected shift formula](https://aixiv.science/abs/aixiv.261227.000010v1.2) · [PC-91070 · Corrected manuscript on aiXiv](https://aixiv.science/abs/aixiv.261229.000003v1.1)
 
 ## OpenPhysics-Bench
 

@@ -61,7 +61,7 @@ def receipt(data, proof):
 
 def build(tag):
     matches = []
-    for date in ("20261229", "20261230"):
+    for date in ("20261229", "20261230", "20261231"):
         editions = json.loads(read(f"timestamps/editions-{date}/distributions.json"))
         if tag in editions:
             matches.append((editions[tag], date))
@@ -158,11 +158,28 @@ def supplemented(tag, folder, date):
         files[archive] = read(archive)
         ensure(sha(files[archive]) == meta["verification_sha256"], "Verification archive mismatch")
         with zipfile.ZipFile(io.BytesIO(files[archive])) as source:
-            for item in ("check.py", "check_intervals.py", "check-bins.txt",
-                         "check-output.txt", "check-intervals-output.txt", "solution.md"):
+            required = ["check.py", "check-output.txt", "solution.md"]
+            if tag == "pc-90992-v2":
+                required.append("LICENSE-APACHE-2.0.txt")
+                ensure(source.read("check_shift.py") == files[f"{folder}/supplement-{date}/check_shift.py"],
+                       "Stale shift check")
+            else:
+                required.extend(["check_intervals.py", "check-bins.txt", "check-intervals-output.txt"])
+            for item in required:
                 ensure(source.read(item) == files[folder + "/" + item], f"Stale {item}")
             tex = name + ".tex"
             ensure(source.read(tex) == files[f"{folder}/supplement-{date}/{tex}"], "Stale manuscript")
+    if tag == "pc-90992-v2":
+        edition = "aixiv.261227.000010v1.2"
+        corrected = f"timestamps/openrsi-physics/{edition}.pdf.ots"
+        ensure(meta["corrected_aiXiv"] == edition and meta["corrected_aiXiv_receipt"] == corrected
+               and meta["corrected_aiXiv_url"] == "https://aixiv.science/abs/" + edition
+               and meta["corrected_aiXiv_pdf"] == f"https://aixiv.science/pdf/{edition}.pdf"
+               and meta["corrected_aiXiv_sha256"] == sha(pdf), "Wrong corrected edition")
+        ensure(files[f"{folder}/aixiv/v1.2/{name}.pdf"] == pdf and read(corrected) == proof
+               and files[f"{folder}/aixiv/v1.2/{name}.tex"] == files[f"{folder}/supplement-{date}/{name}.tex"],
+               "Corrected distribution differs from aiXiv")
+        files[corrected] = proof
     submitted = meta["aiXiv_receipt"]
     ensure(re.fullmatch(r"timestamps/(?:openrsi-physics/)?[a-z0-9.-]+\.pdf\.ots", submitted), submitted)
     original = read(submitted)

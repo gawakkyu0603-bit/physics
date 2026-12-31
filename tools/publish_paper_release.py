@@ -79,6 +79,8 @@ def stage(tag):
     source = ""
     if "paper_id" in record:
         source = f"{record['heading']} ({record['date']}), based on {record['aiXiv']}. "
+        if "corrected_aiXiv" in record:
+            source += f"The PDF matches [{record['corrected_aiXiv']}]({record['corrected_aiXiv_url']}). "
     message = (
         f"{title}\n\n"
         f"[Reading guide]({links[0]['url']}) · [aiXiv]({links[1]['url']}) · "

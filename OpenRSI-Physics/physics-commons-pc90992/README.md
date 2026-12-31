@@ -1,5 +1,9 @@
 # The constant-order crossover for two planar heat observations
 
+**Corrected edition · 31 December 2026** · [aiXiv v1.2](https://aixiv.science/abs/aixiv.261227.000010v1.2) · [Paper, 11 pages](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261231/PC-90992.pdf) · [Reproduction files](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261231/PC-90992.zip) · [TeX and checksums](supplement-20261231/README.md) · [Version record](aixiv/v1.2/README.md)
+
+On page 10, “Meaning of the shift” now takes a supremum. Subtracting $2C_1+\lambda$ from the limiting cost gives $\min\{-\lambda,C_2-2C_1\}$. This equals the shift whenever $\lambda\le 2C_1-C_2$ and tends to negative infinity as $\lambda$ increases without bound. The infimum in the earlier paragraph therefore cannot recover the shift. The theorem and its proof are unchanged. See the [exact checks](supplement-20261231/check_shift.py). The earlier editions remain available below.
+
 [Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/PC-90992.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261227.000010) · [aixiv.261227.000010v1.1](https://aixiv.science/abs/aixiv.261227.000010v1.1)
 
 Yohtaro Soga · Independent researcher · [Physics Commons PC-90992](https://github.com/OpenRSI-Foundation/physics-commons/issues/8824#issuecomment-8100964479)
