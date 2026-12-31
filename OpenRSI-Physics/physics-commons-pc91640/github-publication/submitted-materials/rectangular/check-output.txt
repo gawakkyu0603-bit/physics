@@ -1,0 +1,3 @@
+determinant inequalities with complex coefficients 6561
+quartic identities in span(X,Y) 81
+flat identities in span(X,B) 81

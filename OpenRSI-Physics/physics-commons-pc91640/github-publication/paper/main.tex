@@ -1,0 +1,256 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Local additivity beyond quadratic growth for singular Rényi minima},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries QUANTUM INFORMATION / ENTROPY\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Local additivity beyond quadratic growth\\for singular Rényi minima\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 14:34:11 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091640/}{PC-91640}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16156}{Issue \#16156}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/9b2acce06e0d87a198e7844940326c17d9700cea/OpenRSI-Physics/physics-commons-pc91640}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\section{Result and scope}\label{result-and-scope}
+
+Fix \(1<p=2\alpha<2\). Write \(F(T)=\sum_j s_j(T)^p\) for the sum of the \(p\)th powers of the singular values, and use the Hilbert--Schmidt norm and inner product (linear in the second slot). On the unit sphere this gives the same minima as the R\'{e}nyi objective in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15993}{PC-91640, proposal \#15993}. All matrix spaces are finite dimensional over the complex numbers.
+
+Let \(X_i\) be normalized local minima in complex linear subspaces \(K_i\). A \textbf{right copy} at \(X\) means a unit \(B\in K\) satisfying \[
+XB^*=0,\qquad BB^*=XX^*.
+\] A \textbf{left copy} means that \(B^*\) is a right copy at \(X^*\) in \(K^*\). In particular a copy keeps the entire singular spectrum constant along the normalized line \(X+zB\).
+
+\textbf{Theorem 1.} If the two minima do not both admit a right copy and do not both admit a left copy, their tensor product is a local minimum. In particular this holds if even one minimum is isolated on projective space. It also holds if one rank exceeds half of both its ambient matrix dimensions. Both factors may be singular with no quadratic growth. If both are projectively strict, so is the product.
+
+Here isolation means strict local minimality modulo phase. The two copy tests are exact tests for absence of zero \emph{mixed regular curvature} on directions with zero null--null block. Presence of a common copy alone gives no counterexample.
+
+\href{https://arxiv.org/abs/2612.06433}{Yang and Gour, arXiv:2612.06433}, abbreviated YG, proved the invertible and quadratic-growth cases in Theorems 11 and 15. We use their scalar and tensor curvature comparisons. We replace the factor gradient estimate in their smooth proof by an exact contraction at a shifted product. This is useful when gradients cease to be Lipschitz. The last section gives a test family where both minima grow strictly more slowly than quadratically.
+
+\section{1. A moving lower bound at a singular point}\label{a-moving-lower-bound-at-a-singular-point}
+
+In singular bases write \(X\) as a positive diagonal support \(S\) padded with zeros. Use blocks \(11,12,21,22\) for the support and null row and column coordinates. Square padding with additional zeros is harmless. Put \(q=F(X)\) and \(V_X=K\cap X^\perp\). Let \(\Delta_X H=H_{22}\) and \(W_X=V_X\cap\ker\Delta_X\).
+
+We recall the regular form of YG (36). For positive \(s,t\) use continuous diagonal values in \[
+g(s,t)=\frac{s^p-t^p}{s^2-t^2},\qquad
+e(s,t)=\frac{s t^{p-1}-t s^{p-1}}{s^2-t^2}.
+\] Set \(g(s,0)=s^{p-2}\), \(e(s,0)=0\) for \(s>0\), and use symmetry. Omit pairs of zeros. For \(\Delta_XH=0\) put \[
+A_X(H)=\sum_{ij}g(s_i,s_j)|H_{ij}|^2,\quad
+C_X(H)=\sum_{ij}e(s_i,s_j)H_{ij}H_{ji},\quad
+b_X=A_X-\mathrm{Re}\, C_X-q\|\cdot\|^2 .
+\] For \(H\in W_X\) local minimality gives \(b_X(H)\ge 0\) by YG (41). The null singular values along the line are \(O(t^2)\) by the Schur complement, so their \(p\)th powers are \(o(t^2)\).
+
+\textbf{Lemma.} Suppose \(S_n\to X\), \(H_n\to H\) and \(t_n>0\) tends to zero. Then \[
+\liminf_n
+\frac{F(S_n+t_nH_n)-F(S_n)-t_n DF(S_n)[H_n]}{t_n^2}
+\ \ge\ \frac p2\left(A_X(H)-\mathrm{Re}\,C_X(H)\right)
+\] when \(\Delta_XH=0\). The left side is infinite otherwise.
+
+\textbf{Proof.} Dilate a rectangular matrix \(T\) to the Hermitian block matrix \(D(T)\) with off-diagonal blocks \(T,T^*\) and zero diagonal blocks. Then \(F(T)=\tfrac12\mathrm{Tr}|D(T)|^p\). Take the even function \(\phi_M\) vanishing with first derivative at zero and with continuous second derivative \(\min(M,p(p-1)|s|^{p-2})\), valued \(M\) at zero. The residual \(|s|^p-\phi_M(s)\) is convex and differentiable. Its spectral trace is convex by scalar Jensen in the eigenbasis of a convex combination. Thus the displayed numerator bounds below the same numerator for \(\tfrac12\mathrm{Tr}\,\phi_M(D(T))\).
+
+For fixed \(M\) Taylor's formula gives the limit for this smooth minorization as \[
+\frac14\sum_{a,b}\phi_M'{}^{[1]}(\lambda_a,\lambda_b)
+|\langle v_a,D(H)v_b\rangle|^2 ,
+\] with an orthonormal eigensystem of \(D(X)\) and first divided difference (derivative at repeated nodes). This is the spectral trace Hessian formula used in YG (12), also obtained by polynomial approximation of the second derivative on a compact interval followed by two integrations. All terms are nonnegative. Send \(M\) to infinity after taking the lower limit. The zero eigenspace compression has squared norm \(2\|\Delta_X H\|^2\) and coefficient \(M/4\). Every other coefficient tends to the divided difference of the derivative of \(|s|^p\), including pairs with just one zero. Substitution of the support eigenvectors \((u_i,\pm v_i)/\sqrt{2}\) in singular bases gives exactly the regular form above as in YG (36)--(38). This argument allows arbitrary relative rates of approach of both sequences.
+
+\section{2. The exact mixed obstruction}\label{the-exact-mixed-obstruction}
+
+Take \(X=X_1\otimes X_2\) with \(q_i=F(X_i)\). Write \(V_i=V_{X_i}\) and \(W_i=W_{X_i}\). We prove \[
+b_X(Y)>0\quad\text{for }0\ne Y\in V_1\otimes V_2,\quad\Delta_XY=0
+\tag{1}
+\] under the copy hypotheses. By YG Lemma 14, \(Y\in W_1\otimes W_2\). Indeed projecting onto both null spaces of either individual factor leaves zero. On orthonormal bases of \(W_i\) write \(A_i=c^*G_i c\), \(C_i=c^T Z_i c\) and \(D_i=G_i-q_i I\). Testing \(b_i\) at all phases gives \[
+D_i\ge0,\qquad |c^TZ_ic|\le c^*D_ic .
+\] YG Lemma 7 and (43) bound the product form for coefficient vector \(y\) of \(Y\) by \[
+b_X(Y)\ge y^*(D_1\otimes D_2+q_1 I\otimes D_2+q_2 D_1\otimes I)y
+-\mathrm{Re}\,y^T(Z_1\otimes Z_2)y
+\ge0 .
+\] Equality forces \(y\in\ker D_1\otimes\ker D_2\), and the symmetric tensor contraction then vanishes. Each scalar gap in the first estimate must vanish as well.
+
+On the product support the skew-Hermitian part is zero by the strict comparison YG (26), applied as in (29). The symmetric tensor contraction there is therefore a sum of squared absolute entries with positive coefficients \(e(s_i,s_j)e(t_k,t_l)\). All terms outside the support have coefficient zero. Hence the entire support block is zero. On a support-to-null entry the gap is strict if only one column index is null, since \(g(s,t)<s^{p-2}\) for every \(s,t>0\) (including \(s=t\)). The adjoint argument treats a null-to-support entry. Thus only blocks of types \(12\otimes12\) and \(21\otimes21\) remain.
+
+If the first type is nonzero, slice by a coordinate of the second \(12\) block to get a nonzero pure \(12\) matrix in \(\ker D_1\), and interchange factors to get one in \(\ker D_2\). A normalized such matrix \(B\) satisfies \(XB^*=0\) in the individual factor, and \(A_X(B)=q\). In particular the range of \(BB^*\) is contained in the range of \(X\). The function \[
+s\longmapsto\mathrm{Tr}\big((1-s)XX^*+sBB^*\big)^{p/2}
+\] has derivative zero at zero and is at least \(q\) for small \(s\ge0\) by the normalized line with coefficients \(\sqrt{1-s},\sqrt s\). Strict concavity on the support forces \(BB^*=XX^*\). This is a right copy. The other type gives left copies by taking adjoints. Conversely two right copies give a product direction of zero curvature by the constant spectrum, and likewise for two left copies. This proves the criterion. Orthogonality of the right supports of \(X,B\) requires at least twice the rank in column dimension. The left analogue gives the stated dimension test.
+
+\section{3. Contracting one factor removes the entire first variation}\label{contracting-one-factor-removes-the-entire-first-variation}
+
+As in YG Theorem 11, after a phase choice write a nearby unit input in Schmidt coordinates for the Hilbert spaces \(K_i\), \[
+Z=(U\otimes V+W)/\sqrt{1+\|W\|^2},
+\qquad W\in(K_1\cap U^\perp)\otimes(K_2\cap V^\perp).
+\] Here \(U,V\) are unit and tend to \(X_1,X_2\), and \(W\to0\). The leading Schmidt coefficient tends to one and is simple. Denote by \(J(V)\) the matrix with the singular vectors of \(V\) and singular values \(s^{p-1}\), including zero. It is continuous, \(DF(V)[D]=p\,\mathrm{Re}\langle J(V),D\rangle\) and \(J\) respects tensor products.
+
+Apply the linear functional \(\ell_V(D)=\langle J(V),D\rangle/F(V)\) in just the second factor. Define \[
+H=(I\otimes\ell_V)W,\qquad
+S=(U+H)\otimes V,\qquad R=W-H\otimes V .
+\] Then \(H\perp U\) and \(H=o(\|W\|)\) since stationarity and complex linearity give \(\ell_{X_2}|_{K_2}=\langle X_2,\cdot\rangle\). Crucially \((I\otimes\ell_V)R=0\), so \[
+DF(S)[R]=0,\qquad F(S)\ge q_1q_2(1+\|H\|^2)^{p/2}.
+\] The inequality uses the two local minimum properties and homogeneity. Neither shifted factor is assumed stationary.
+
+If the desired minimum fails, take a sequence of strict improvements tending to the product. Each has \(t=\|W\|>0\) and along a subsequence \(W/t\to Y\) of norm one in \(V_1\otimes V_2\). Then \(R/t\to Y\). By the lemma, the lower limit of \((F(S+R)-F(S))/t^2\) is infinite if \(\Delta_XY\ne0\). Otherwise it is at least \[
+\frac p2(q_1q_2+b_X(Y))>\frac p2 q_1q_2
+\] by (1). Both conclusions contradict \(F(S+R)<q_1q_2(1+t^2)^{p/2}\). The argument also excludes a sequence of equal values with \(W\ne0\). When both minima are projectively strict, equality for \(W=0\) requires both original rays. This proves Theorem 1.
+
+\section{4. Two genuinely singular flat factors}\label{two-genuinely-singular-flat-factors}
+
+For any \(a,b>0\) with \(a^2+b^2=1\) take the complex span of \[
+X=\mathrm{diag}(a,b,0),\qquad
+B=\frac{1}{\sqrt{2}}\begin{pmatrix}0&0&a\\0&0&b\\a&b&0\end{pmatrix}.
+\] These are orthonormal, \(A_X(B)=a^p+b^p\) and \(C_X(B)=0\). The regular quadratic term vanishes. The two positive singular values together contribute a smooth normalized power sum invariant under \(z\mapsto-z\) by diagonal sign conjugation, so its change along \(X+zB\) after normalization is \(O(|z|^4)\) uniformly in phase. The determinant is \(-ab(a+b)z^2/2\), hence the smallest normalized singular value is asymptotic to \((a+b)|z|^2/2\). Its positive contribution of order \(|z|^{2p}\) dominates the regular change. Thus \(X\) is projectively strict with zero quadratic growth in every tangent direction. A pair of these examples satisfies Theorem 1 for all \(1<p<2\).
+
+The argument leaves open the general case where both factors admit copies on a common side. It makes no claim at \(p=1\).
+
+\par\bigskip
+\section{Rectangular local additivity with one fixed support on each factor}\label{rectangular-local-additivity-with-one-fixed-support-on-each-factor}
+
+\textbf{Theorem.} Let \(1<p<2\), \(\alpha=p/2\), and let \(X_i\) be Hilbert--Schmidt unit local minima of \[
+              f(Z)=\operatorname{Tr}(ZZ^*)^\alpha
+\] on the unit spheres of finite-dimensional complex matrix subspaces \(K_i\), \(i=1,2\). Suppose \[
+              \operatorname{ran} U\subseteq\operatorname{ran}X_i
+                     \quad (U\in K_i,\ i=1,2).                         \tag{1}
+\] Then \(X_1\otimes X_2\) is a local minimum on the unit sphere of \(K_1\otimes K_2\). The same holds with (1) imposed on both adjoint spaces. Projective strictness and quadratic growth are not assumed.
+
+After deleting common zero rows this treats \textbf{full row rank in rectangular spaces}, including arbitrarily many extra columns. Taking both adjoints preserves the product problem. The proof permits a whole linear family of inputs with the same normalized output matrix. It does not cover arbitrary rank loss on both sides. For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15993}{PC-91640} the logarithmic entropy is increasing in \(f\).
+
+We use the mixed curvature comparison of \href{https://arxiv.org/pdf/2612.06433}{Yang and Gour (YG), \S{}\S{}IV.A--B}, especially Lemmas 6--7, the proof of Theorem 8 and (36)--(44). Their Theorem 11 treats invertible matrices and Theorem 15 assumes local quadratic growth. The additional issue here is that the mixed Hessian itself can vanish. We identify the relevant families via a dual variable, estimate conditional output matrices, and apply the strict comparison only on a smaller space.
+
+\subsection{1. Dual test and flat families}\label{dual-test-and-flat-families}
+
+Work with both factors of full row rank. Use the Hilbert--Schmidt norm and inner product \(\langle V,U\rangle=\operatorname{Tr}(V^*U)\). Write \[
+ \Phi_i(U,V)=UV^*,\qquad
+ \langle V,Q_i(M)U\rangle=\operatorname{Tr}MUV^*,\qquad
+ \rho_i=X_iX_i^*,\quad q_i=f(X_i),\quad M_i^0=\rho_i^{\alpha-1}.
+\] We use \(\Phi_i\) as a linear map on operators by \(\Phi_i(|U\rangle\langle V|)=\Phi_i(U,V)\). Thus the joint output map and the joint linear adjoint are \(\Phi=\Phi_1\otimes\Phi_2\) and \(Q=Q_1\otimes Q_2\). In particular \(\Phi(Z,Z)=ZZ^*\) in tensor coordinates. Superscript zero denotes evaluation at the base point. Set \(s=\alpha/(1-\alpha)\) and, for \(M>0\), \[
+     v_i(M)=q_i^{1/\alpha}(\operatorname{Tr} M^{-s})^{-1/s},
+     \qquad H_i(M)=Q_i(M)-v_i(M) I .
+\] Use \(q=q_1q_2\) instead of \(q_i\) for the analogous joint function \(v\). For \(D\ge0\), \[
+       \operatorname{Tr}MD\ge
+       (\operatorname{Tr}D^\alpha)^{1/\alpha}
+                    (\operatorname{Tr} M^{-s})^{-1/s}.                 \tag{2}
+\] Indeed, normalize \((\operatorname{Tr} D^\alpha)^{1/\alpha}\) to one and use the tangent plane of the strictly concave function \(\operatorname{Tr}D^\alpha\) at the normalized multiple of \(M^{-1/(1-\alpha)}\). Its derivative is a positive multiple of \(M\). Equality for nonzero \(D\) requires proportionality to this matrix. In particular at positive definite \(D\) equality holds for \(M=D^{\alpha-1}\).
+
+Consequently \(\langle U,H_i(M)U\rangle\ge0\) for every \(M>0\) and every \(U\) in the cone over a small projective neighborhood of \(X_i\). Here the local test always uses \(U/\|U\|\). At \(M_i^0\) equality holds at \(X_i\), and \(v_i(M_i^0)=q_i\). Hence \(H_i^0 X_i=0\) and \(H_i^0\ge0\) on all of \(K_i\), by expanding this quadratic form about \(X_i\). Define \[
+ F_i=\ker H_i^0,\qquad T_i=K_i\ominus F_i,\qquad \Pi_i=\text{orthogonal projection onto }F_i .
+\] Equality in (2) for \(U\in F_i\) close to \(X_i\) gives \(UU^*=\|U\|^2\rho_i\). Polynomial continuation within \(F_i\) and polarization give \[
+              UV^*=\langle V,U\rangle\rho_i\qquad(U,V\in F_i).         \tag{3}
+\] In particular every member of \(F_i\) orthogonal to \(X_i\) has only an upper-right block in YG's notation, since \(UX_i^*=0\). Conversely any pure upper-right tangent \(U\) satisfying \(\operatorname{Tr} M_i^0 UU^*=q_i\|U\|^2\) lies in \(F_i\).
+
+\subsection{\texorpdfstring{2. Strict mixed curvature on \(T_1\otimes T_2\)}{2. Strict mixed curvature on T\_1\textbackslash otimes T\_2}}\label{strict-mixed-curvature-on-t_1otimes-t_2}
+
+Write \(X=X_1\otimes X_2\), \(M^0=M_1^0\otimes M_2^0\). For \(W\in T_1\otimes T_2\) the regular curvature \(b_X(W)\) of YG is positive whenever \(W\ne0\). We give the equality argument to account for the zero columns.
+
+Use singular-value coordinates \(X_i=[S_i\ 0]\) with \(S_i\) positive diagonal, and zero-pad to square matrices for the coefficient comparison. Put \(V_i=K_i\ominus\mathbb C X_i\). On each \(V_i\) the phase test for the real Hessian gives \(D_i\ge0\) and \(|c^t Z_i c|\le c^*D_i c\) in the notation of YG (27), (36) and Theorem 15. Here \(D_i\) represents \(A_{X_i}(U)-q_i\|U\|^2\), and \(Z_i\) represents \(C_{X_i}\). Since all new rows are zero, there are no null--null entries. With \(c\) the tensor coefficient vector of \(W\), (43)--(44) and Lemma 7 give \[
+ b_X(W)\ge c^*(q_1I\otimes D_2+q_2 D_1\otimes I)c+\mathcal R(W),
+\] where \(\mathcal R\ge0\) is the sum of the comparison gaps retained in (43). If \(b_X(W)=0\) then \(c\in\ker D_1\otimes\ker D_2\) and \(c^t(Z_1\otimes Z_2)c=0\). On the positive-positive block the strictly positive second gap of YG (29) forces that block to be Hermitian. The last vanishing bilinear form on such a block is the sum of squared absolute entries with strictly positive weights \(e_p(s_i,s_j)e_p(t_k,t_l)\). Other blocks have zero weights. Thus the entire positive-positive block is zero.
+
+If just one column index is null, the scalar comparison in (43) is strict. For instance, when \(s_i,t_k,t_l>0\) and \(s_j=0\), the gap is \(s_i^{p-2}(t_k^{p-2}-g_p(t_k,t_l))>0\), since \((1-u^p)/(1-u^2)<1\) for \(u>0\), with value \(p/2\) at one. The transpose-pair terms vanish there. This leaves only upper-right tensor upper-right. Contracting against any functional in the other factor then gives an upper-right element in \(\ker D_i\cap T_i\). On this block \(A_{X_i}(U)=\operatorname{Tr} M_i^0 UU^*\) by (36). Section 1 puts the element in \(F_i\), so it vanishes. This proves strictness on the asserted space.
+
+\subsection{3. Coordinates for nearby positive dual matrices}\label{coordinates-for-nearby-positive-dual-matrices}
+
+Write \(\gamma_i(M_i)=\nabla v_i(M_i)\) for the gradient in the real trace pairing. Then \(\gamma_i^0=\rho_i\), \(\operatorname{Tr}\gamma_i M_i=v_i(M_i)\), and at any product the joint \(v\) and its gradient are the corresponding tensor products (ordinary multiplication for the scalar). This follows by differentiating the trace of the power. Each \(v\) is concave by (2) and equality in it. Its Hessian is strictly negative on directions transverse to the radial kernel. In fact the second derivative of \(\operatorname{Tr}M^{-s}\) is positive definite by the spectral Hessian formula: diagonal coefficients are \(s(s+1)t^{-s-2}\) and the off-diagonal coefficients are divided differences of the strictly increasing derivative \(-s t^{-s-1}\). On the kernel of its first derivative the outer scalar function in \(v\) has negative derivative and gives strict negativity. Homogeneity supplies the radial kernel.
+
+Every \(M\) near \(M^0\) admits the following expression up to multiplication by a positive scalar: \[
+ M=M_1\otimes M_2+N,\quad v_i(M_i)=q_i,\quad
+ \operatorname{Tr}N(\gamma_1\otimes B)=
+ \operatorname{Tr}N(A\otimes\gamma_2)=0                           \tag{4}
+\] for all Hermitian \(A,B\) of the respective output sizes, with \(M_i\to M_i^0\) and \(N\to0\). Indeed the last equations are a smooth vector bundle of constant rank, namely the tensor product of the two real hyperplanes \(\gamma_i^\perp\). Together with the radial coordinate and the two level-surface tangents, the differential of the parametrization at zero gives the four summands of the tensor decomposition associated with \(\operatorname{Herm}_i=\mathbb R M_i^0\oplus(\gamma_i^0)^\perp\). They form a direct sum because \(\operatorname{Tr}\gamma_i^0 M_i^0=q_i>0\). The inverse function theorem proves (4). Homogeneity permits us to drop the positive scalar.
+
+\subsection{4. Conditional estimates from local minimality}\label{conditional-estimates-from-local-minimality}
+
+From now on \(Z\to X\) has norm one and \(M_i\to M_i^0\) satisfy (4). Suppress arguments, and define \[
+ g_1=\langle Z,(H_1\otimes Q_2)Z\rangle,\qquad
+ g_2=q_1\langle Z,(I\otimes H_2)Z\rangle,\qquad
+ g=g_1+g_2=\langle Z,(Q_1\otimes Q_2-q I)Z\rangle .
+\] We claim \(g_i\ge0\) and, using the linear maps \[
+ C_i(U,V)=UV^*-\langle V,U\rangle\gamma_i ,
+\] all matrix coefficients of \((C_1\otimes{\rm id})(|Z\rangle\langle Z|)\) and \(({\rm id}\otimes C_2)(|Z\rangle\langle Z|)\) are \(O(\sqrt{g_1})\) and \(O(\sqrt{g_2})\), respectively.
+
+For the first claim choose a finite family \(b_j\) in \(K_2\) with \(\sum_j |b_j\rangle\langle b_j|=I\), whose projectors span the Hermitian matrices and with none orthogonal to \(X_2\). Such a family is obtained from a union of orthonormal bases spanning the Hermitian matrices by their projectors, a common generic unitary rotation and a common scaling. One can include, besides a fixed basis, bases containing each real and imaginary pairwise sum of basis vectors after normalization. Put \(w_j=Q_2^{1/2}b_j\). The conditional vectors \(U_j=(I\otimes\langle w_j|)Z\) tend to nonzero multiples of \(X_1\), since \(Q_2^0 X_2=q_2 X_2\). Thus \[
+                g_1=\sum_j \langle U_j,H_1 U_j\rangle\ge0 .
+\] Each term is nonnegative for \textbf{all} first-factor dual matrices near \(M_1^0\), with \(U_j\) held fixed. Its gradient at \(M_1\) is \(C_1(U_j,U_j)\), and its second derivatives are locally uniformly bounded. The elementary descent estimate gives \(\|C_1(U_j,U_j)\|^2\le C\langle U_j,H_1 U_j\rangle\): take a sufficiently small fixed step along the negative gradient and use Taylor's upper bound. This step stays in the positive cone since the base point is interior and the gradients tend to zero. The projectors of \(w_j\) still span, with uniformly bounded reconstruction coefficients by invertibility of \(Q_2^{1/2}\) near the base point. This gives the asserted coefficient estimate by linearity of contraction in the projectors. For \(g_2\) use a family on \(K_1\) with weight \(I\).
+
+Next write \(D'_i\) for the compression of \(Q_i-q_i I\) to \(T_i\). It is uniformly positive definite by the definition of \(F_i\). For each \(a\in F_i\) let \(P_i a\) have projection \(a\) onto \(F_i\) and satisfy \(H_i P_i a\perp T_i\). Explicitly, \[
+            P_i a=a-(D'_i)^{-1}(I-\Pi_i)H_i a .
+\] Thus \(P_i\) tends to the inclusion. Set \(E_i=I-P_i\Pi_i\) so that \(E_i\) has range \(T_i\) and tends to the orthogonal projection onto \(T_i\). For each conditional vector in the preceding argument the two summands \(P_i\Pi_i U_j\) and \(E_i U_j\) have zero cross term for \(H_i\). The first summand still tends to a nonzero multiple of \(X_i\), so its quadratic form is nonnegative by local minimality. Summing gives \[
+ \begin{aligned}
+ g_1&\ge\langle (E_1\otimes I)Z,(D'_1\otimes Q_2)(E_1\otimes I)Z\rangle,\\
+ g_2&\ge q_1\langle (I\otimes E_2)Z,(I\otimes D'_2)(I\otimes E_2)Z\rangle .
+ \end{aligned}                                                     \tag{5}
+\] Zero-dimensional complements simply give zero terms. Both projected vectors are \(O(\sqrt g)\). Define \(W=(E_1\otimes E_2)Z\in T_1\otimes T_2\) and \(H^0=Q(M^0)-q I\). Then \[
+                  g\ge \langle W,H^0 W\rangle-o(g).                \tag{6}
+\] Indeed replacing the operators on the right in (5) by their base values costs \(o(g)\). The first quadratic form then splits orthogonally by \(F_2\oplus T_2\) since \(Q_2^0\) preserves these spaces. Retain its \(T_2\) term, whose vector differs from \(W\) by \(o(\sqrt g)\) because \(E_2-(I-\Pi_2)=o(1)\). Likewise retain the \(T_1\) term in the second form. On \(T_1\otimes T_2\) the sum of the two retained operators equals \(H^0\).
+
+\subsection{5. Correlation estimate and conclusion}\label{correlation-estimate-and-conclusion}
+
+We claim \[
+          (C_1\otimes C_2)(|Z\rangle\langle Z|)
+                =WX^*+XW^*+o(\sqrt g).                           \tag{7}
+\] To see this, write \(Z=U+V\) with \(U=(I\otimes P_2\Pi_2)Z\) and \(V=(I\otimes E_2)Z\). In the \(U,U\) term first apply \(C_1\) to the first factor. The result has size \(O(\sqrt g)\) by \S{}4, since the second factor merely applies a bounded congruence. Its second-factor entries are supported on the moving subspace \(P_2 F_2\). By (3), \(C_2\) restricted to operators supported there is \(o(1)\) in norm. The \(V,V\) term is \(O(g)\). In the cross terms replace \(U\) by \(X\) at cost \(o(\sqrt g)\), using \(V=O(\sqrt g)\). Now \(V-W=(P_1\Pi_1\otimes E_2)Z\) has size \(O(\sqrt g)\) and lies in \(P_1 F_1\otimes T_2\). The restriction of \(C_1(\cdot,X_1)\) to \(P_1 F_1\) tends to zero by (3), so \(V-W\) contributes \(o(\sqrt g)\). Finally the contractions of \(W\) with either \(X_i\) on its own factor vanish since \(T_i\perp X_i\). This proves (7). All bounds with \(o(\sqrt g)\) or \(o(g)\) mean bounds by a coefficient tending to zero times the indicated quantity, including when \(g=0\).
+
+By (4) the pairing of \(N\) with the joint output equals its pairing with the left side of (7). The first derivative of \(v\) in direction \(N\) at \(M_1\otimes M_2\) vanishes. Consequently \[
+ \begin{aligned}
+ \operatorname{Tr}M ZZ^*-v(M)
+  &=g+\operatorname{Tr}N(WX^*+XW^*)-\tfrac12 D^2v(M^0)[N,N]\\
+  &\quad+o(\sqrt g\,\|N\|+\|N\|^2).
+ \end{aligned}                                                   \tag{8}
+\] On \(T_1\otimes T_2\) and the normal space in (4) at the base, the quadratic form \[
+ B(W,N)=\langle W,H^0 W\rangle+\operatorname{Tr}N(WX^*+XW^*)
+                    -\tfrac12 D^2v(M^0)[N,N]
+\] is positive definite. For \(W\ne0\) apply (2) with \(D=(X+tW)(X+tW)^*\) and \(M=M^0+tN\). Subtract \(v(M)\|X+tW\|^2\) and compare the coefficients of \(t^2\). The left coefficient is \(B(W,N)\) since \(H^0X=0\) and \(\nabla v(M^0)=XX^*\). On the right the normalized objective has expansion \(q+\alpha b_X(W)t^2+o(t^2)\) by YG (41), with factor stationarity giving product stationarity. Since \(\operatorname{Tr}(M^0)^{-s}=q\), the coefficient after taking the power \(1/\alpha\) and multiplying by \((\operatorname{Tr}(M^0)^{-s})^{-1/s}\) is exactly \(b_X(W)>0\) by \S{}2. For \(W=0\), strict negativity of the Hessian on the normal space gives positivity unless \(N=0\). Finite dimensionality and continuity give a common positive quadratic lower bound also for the nearby normal spaces in (4).
+
+In particular for some fixed \(\theta\in(0,1)\) and \(c>0\) we have \(B(W,N)\ge\theta\langle W,H^0 W\rangle+c\|N\|^2\). Combining (6) and (8) now gives \[
+        \operatorname{Tr}M ZZ^*-v(M)
+              \ge \theta g+c\|N\|^2-o(g+\|N\|^2)\ge0
+\] for sufficiently nearby arguments. For each normalized \(Z\) close to \(X\), \(ZZ^*\) is positive definite. Use \(M=(ZZ^*)^{\alpha-1}\) in this inequality, restoring the immaterial positive scalar from (4). Equality in (2) then gives \(f(Z)\ge q\), as required.
+
+\par\bigskip
+\section{A rectangular example with intersecting flat and quartic directions}\label{a-rectangular-example-with-intersecting-flat-and-quartic-directions}
+
+Use the following Hilbert--Schmidt orthonormal family in the complex \(2\) by \(6\) matrices: \[
+\begin{aligned}
+ X&=(2E_{11}+E_{22})/\sqrt5,& B&=(2E_{13}+E_{24})/\sqrt5,\\
+ Y&=(\sqrt3 E_{12}+\sqrt2 E_{25})/\sqrt5,&
+ Z&=(7E_{14}+E_{15})/10+E_{26}/\sqrt2 .
+\end{aligned}
+\] Let \(K\) be its complex span. For every \(1<p=2\alpha<2\) the \textbf{entire} minimum set on the unit sphere is the unit sphere of \(\operatorname{span}(X,B)\). The growth transverse to that family at \(X\) along \(Y\) is quartic. There is no nontrivial splitting of \(K\) into two subspaces with mutually vanishing output cross terms.
+
+Indeed, for \(D=uX+vB+yY+zZ\) put \(U=|u|^2+|v|^2\), \(T=|y|^2+|z|^2\) and \[
+ C=\tfrac35 |y|^2+\tfrac12 |z|^2,\qquad
+ A=\tfrac{\sqrt3}{5}y\bar u+\tfrac7{10\sqrt5}z\bar v,\qquad
+ E=\tfrac1{10}\sqrt{\tfrac25}\,z\bar y .
+\] The diagonal entries of \(DD^*\) are \(4U/5+C\) and \(U/5+T-C\), and the upper off-diagonal is \(A+E\). By Cauchy--Schwarz, \(|A|^2\le UC/5\). Thus before subtracting \(2\operatorname{Re}(A\bar E)+|E|^2\) we have \[
+\begin{aligned}
+ &(4U/5+C)(U/5+T-C)-|A|^2-\tfrac4{25}(U+T)^2\\
+ &\hspace{1em}\ge \tfrac45 U\big((T-C)-\tfrac25 T\big)
+                  + C(T-C)-\tfrac4{25}T^2
+ \ge \tfrac2{25}(U|z|^2+T^2).
+\end{aligned}
+\] The last inequality uses \(T/2\le C\le 3T/5\). Also \[
+ 2|A|\,|E|+|E|^2
+ \le \tfrac{\sqrt2}{50}(U|z|^2+T^2)+\tfrac1{250}T^2
+ \le \tfrac1{25}(U|z|^2+T^2),
+\] by \(C\le T\), \(|y|\le\sqrt T\) and \(2\sqrt U|z|T\le U|z|^2+T^2\). Consequently \[
+         \det DD^*\ \ge\ \tfrac4{25}\|D\|^4+
+                  \tfrac1{25}(U|z|^2+T^2) .                       \tag{1}
+\] On trace-one positive two by two matrices the sum of the \(\alpha\) powers of the eigenvalues increases strictly with the determinant for \(0<\alpha<1\). Equality with the minimum in (1) on the unit sphere holds just for \(T=0\). Along \((X+tY)/\sqrt{1+|t|^2}\) the normalized determinant is exactly \[
+                    \frac4{25}+\frac{2|t|^4}{25(1+|t|^2)^2}.
+\] The derivative of the power sum as a function of the determinant at \(4/25\) is strictly positive and finite, giving the stated fourth-order growth.
+
+To check the assertion on splittings, suppose \(K=K'\oplus K''\) with \(RS^*=0\) for \(R\in K'\), \(S\in K''\). This is automatically an orthogonal sum. Its projection onto \(K'\) commutes with every operator \(Q(M)\) on \(K\) defined by \(\langle S,Q(M)R\rangle=\operatorname{Tr}MRS^*\). In the displayed basis \(Q(E_{11})\) for the two by two output matrix unit has diagonal \(4/5,4/5,3/5,1/2\) and no off-diagonal entries. Therefore \(Y,Z\) must each belong to one summand. They must belong to the same one since \(YZ^*\ne0\). Any vector in the other summand now has form \(uX+vB\), and vanishing cross products with \(Y,Z\) force \(u=v=0\) successively. This proves the assertion.
+
+By the preceding rectangular theorem, \(X\otimes X\) is a local minimum on the tensor square. Zero rows may be appended to make square singular representatives. The mixed direction \(B\otimes B\) is flat because \(XB^*=0\) and \(XX^*=BB^*\). Thus strict positivity on all mixed directions fails in this example, and even transverse to the flat family the factor lacks a quadratic lower bound. In particular equality of the output matrices along a copy line does not force vanishing matrix products with the remaining directions.
+
+\end{document}

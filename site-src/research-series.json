@@ -605,6 +605,10 @@
     "pc91630": {
       "title": "PC-91630 · Sharp local minima and waiting times for the 27-cycle",
       "summary": "The analysis isolates 54 symmetry-related sharp local minima of the probability error, near 0.001261651362987003, and gives bounds on the intervals between visits to their neighborhoods."
+    },
+    "pc91640": {
+      "title": "PC-91640 · Local additivity beyond quadratic growth for singular Rényi minima",
+      "summary": "A pair of locally optimal inputs stays locally optimal if even one is isolated up to phase. The same holds for two rectangular inputs of full row rank without isolation."
     }
   }
 }
