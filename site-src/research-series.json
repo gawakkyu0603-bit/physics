@@ -470,6 +470,10 @@
       "title": "PC-91565 · A uniform force derivative excludes stable circular orbits of like-charged spheres",
       "summary": "At fixed positive charges, two conducting spheres cannot sustain a radially stable circular orbit at any positive surface gap."
     },
+    "pc91567": {
+      "title": "PC-91567 · Mean separation time for asymmetric superdiffusive elephant walks",
+      "summary": "For two elephant walks with unequal imitation rates in the stated superdiffusive regime, the mean first time their positions separate by c grows on the scale c to the power 3 minus twice the effective memory parameter."
+    },
     "pc91570": {
       "title": "PC-91570 · One-sided photon symmetry testing at error 1/N for every odd prime and exact abelian optima",
       "summary": "For every odd prime number N of photons, a single privately sampled optical test has worst false acceptance 1/N. The optimum for mixtures of abelian invariant projections is determined at every size."
@@ -477,6 +481,18 @@
     "pc91574": {
       "title": "PC-91574 · A computable sharp limit for critical-current ambiguity from transmission moments",
       "summary": "The largest critical-current ambiguity for short Josephson junctions with n matching power sums is asymptotic to C/n². The limit has a certified evaluation procedure and satisfies 0.3905 < C ≤ 1.125."
+    },
+    "pc91580": {
+      "title": "PC-91580 · The exact two-qubit Wigner distance maximum and all sixteen maximizing states",
+      "summary": "The greatest Wigner distance to the stabilizer polytope for two qubits is √3/2. Exactly sixteen pure product states attain it. Every entangled pair falls strictly below that value."
+    },
+    "pc91581": {
+      "title": "PC-91581 · A sharp collision bound for arbitrarily overlapping locally commuting Pauli checks",
+      "summary": "The conditional collision bound holds for any number of overlapping Pauli checks that commute at each site. At nondegenerate threshold laws, equality characterizes codes fixing individual qubits."
+    },
+    "pc91585": {
+      "title": "PC-91585 · One twelfth per generation in the two-dimensional hierarchical Lorentz mirror model",
+      "summary": "The two-dimensional hierarchical Lorentz mirror recursion has asymptotic mean conductance growth of one twelfth per generation. The variance grows by one eighteenth per generation."
     }
   }
 }

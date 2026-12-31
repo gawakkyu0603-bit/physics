@@ -1,0 +1,7 @@
+Forward moments and conditional drifts: 3705 tests
+Stable variance: 900 checks, quadratic coefficient: 603 checks
+c = 2, survival at 2, 3, 4: 159/160 1557/1600 1411987/1536000
+c = 2 survival at c^2 and 2 c^2 (rounded): 0.919262370 0.637003874
+c = 4 survival at c^2 and 2 c^2 (rounded): 0.893959620 0.565573484
+c = 8 survival at c^2 and 2 c^2 (rounded): 0.837700197 0.484321786
+PASS
