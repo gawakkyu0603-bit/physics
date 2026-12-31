@@ -1,0 +1,41 @@
+# Independent check of the upper bound for PC-91610
+
+I compared the construction with [the question](https://github.com/OpenRSI-Foundation/physics-commons/issues/15813) and [Zhang and Cui's fixed note](https://github.com/DelicateNorman/contact-limited-thermal-window/blob/3d2630e561a103d4f9a6f4e3916d9a26654cb29d/proof.md), in particular §§2–5 there. The question permits an exact variational value. This review concerns the upper bound, including the edge results it uses. It does not certify the result by a finite numerical test.
+
+## Finite synthesis
+
+1. **Two types.** Integrating the diagonal Poisson kernel from $b$ to $d$ gives $2\log[\sinh(d/2)/\sinh(b/2)]$. The off-diagonal integral uses $\cosh$ in its place. Thus for two fixed positive deficits $1-\tau_\pm$ the two fitted densities are positive and tend to zero as $b$ tends to zero. The $O(v^3/t^3)$ remainder on $t>2v$ integrates to $O(v)$ independently of $b$. The logarithmic singularity on $t\le 2v$ also costs $O(v)$. The error can be absorbed using the smaller fixed type. This argument allows unequal deficits and would not by itself cover a zero deficit. The use of $\tau_R=(1-1/R)\tau$ before taking the length limit is essential here. The bounds need not be uniform in $R$.
+2. **Interpolation and angular gaps.** After division by the auxiliary factor the comparison difference has degree at most $m_0+K_0$. Outside an interior gap at least $m_0-1$ sign changes remain between consecutive fitted maxima. At an end gap the count is at least $m_0$. The extra alternating samples inside the gap more than compensate for $K_0$. For the reflected kernel the distance of $\theta+\theta_0$ to $2\pi\mathbb Z$ is at least $|\theta-\theta_0|$ on the half-circle. Also $\sin\theta_0\gtrsim L/n$ for the gap center. Thus the weighted tail estimate still works next to an end. In the interpolation step the derivative rows use the heights at their unique maxima, so variations of those maximizing points disappear. A vanishing linear combination of the columns gives a rational function with more distinct zeros than the degree of its numerator. This also works with the strictly ordered exterior roots after the fixed point step.
+3. **Exterior positions and leakage.** Distinguishing the short exterior roots from the auxiliary ones is necessary. The former satisfy $nt_j=O(1)$ by the large interior value in a subgap of the proposed outer interval. The latter lie in a fixed compact set away from both edges and have mutual distances of order at least $1/n$. The $n^{-10}$ disks therefore contain isolated simple roots for large $n$. On a real interval of radius $r$ about one of them the bound by a constant times $\log(1+r^2/s^2)$ at distance $s$ integrates to $O(r)$. The trivial bound for $T$ there suffices even with the factor $\lambda^{-1}$. Outside the disks and the short-root region the displayed bound on $p$ gives
+\[
+ n^2\int_{v>A/n} (1+|w|/\lambda)|p|^{-2}|dx|
+   \ \le C\int_A^\infty (1+u^2)u^3e^{-c' u}\,du ,
+\]
+where the disks are omitted, $u=nv$, and $A$ is sufficiently large. This controls both physical tails, also beyond the contour base. On the active interval the bounded quantity in the move estimate is $s(1-U)$, since $(s-1)p^2$ is bounded there.
+4. **Shifted zeros.** On the doubled rectangle the analytic numerator $(1-x^2-\lambda\sigma g)p^2-\lambda\sigma g$ gives degree count $2n+2$ by comparison on the boundary with $(1-x^2)p^2$. Multiplying this count by the auxiliary disk radius bounds their total imaginary contribution. In a bulk translate with bounded imaginary coordinate, limiting levels strictly between zero and one are simple. As the level tends to zero one can split the two square-root levels in a common disk. As it tends to one the two real crossings persist because the actual maximum has height one and the prefactor is at least one. This handles levels arbitrarily close to the endpoints of the open integration range.
+
+## Truncation
+
+1. **Uniform bounds.** The dyadic average of the original imaginary-axis growth up to $r_j$ forces one of the first $j$ maxima to be exponentially large in $r_j$. This transfers the lower bound (24) even if several roots coincide. In the gap contradiction, removing the intervening factors gives the claimed log-concavity estimate. The first gap requires its separate argument. When the first noncollapsed imaginary maximum occurs at $v$, the potentially adverse logarithm in the interpolation is bounded by $\log^+(v/B)/(1+(v/B)^2)$. For the upper estimate at $x+i\epsilon L$, each conjugate imaginary pair has modulus ratio to its value at $x$ bounded by $1+\epsilon^2 L^2/(x^2+r'^2)$. The late reciprocal sum in (24) and $x\gtrsim L$ thus suffice. The order of limits avoids requiring the same constants for arbitrary positive replacements as the lists grow.
+2. **Comb boundaries.** On $|z|\le R/2$, discarded negative roots change the argument by at most $Cxy\sum_{r_j>R}r_j^{-2}=o(x)$. At bounded $|z|$ use the sharper $o(xy)$ version. The argument from positive roots prevents the image from reaching the truncated ceiling. Positive slits whose heights have changed are at indices of order at least $R^2$, whereas the absolute negative argument is $O(1+R)$. At a common root of multiplicity $p$ the two logarithms have the same singular coefficient, equal to $p+1/2$ at the origin with the stated convention. Local inversion after exponentiation is regular. On the last negative interval the new boundary may be a ceiling instead of a slit. A critical point of the old map in that interval inside the disk would map some upper points above that ceiling, contrary to strict interior inclusion. This checks reflection and the applicability of disk distortion in (25).
+3. **Moves and tails.** In transported coordinates (26) and $1/2\le\Phi_R(Y)/Y\le2$ give $J_R(\Phi_R(Y))\le2J(Y)$. For $|Y|>2R$, the factors at $|t_j|\le R$ have bounded original product by summability and separation, so no global derivative bound tending to one is needed. Doubled distances take care of the remaining selected negative roots. Suppressing moves at distant negative roots without this comparison could increase leakage. On the remaining exterior part the weighted contribution of the small exceptional intervals is $O(K R^{-7})$. The logarithmic terms are bounded by $O((K+K^2)R^{-9}\log R)$ using each Green singularity separately. Overlapping disks cause no loss in these upper bounds. For the expected shifted-zero cost one must first keep a fixed good vertical cut for the original function, use convergence on that side with uniform estimates high on it, and only then send the cut to infinity. This is the order used in §4.
+4. **Bulk and contact.** Near a late maximum a deficit $\epsilon$ gives imaginary displacement $O(\sqrt\epsilon)$ and requires $1-\sigma=O(\epsilon)$. The measure of that interval is $O(\epsilon^{3/2})$. The change to $Y$ therefore gives the summable majorant $Cj\epsilon^2$. The excess-height term has the same order by its width and the $3/2$ power in $\Psi$. Finally with $E_\lambda=L+\lambda b-F(\lambda)$ the identity
+\[
+ E_\lambda=E_{\lambda_0}+(\lambda-\lambda_0)(b-\beta)
+       +F(\lambda_0)+\beta(\lambda-\lambda_0)-F(\lambda)
+\]
+has $E_{\lambda_0}\ge0$ by the fixed note. The last three terms after the product together have order at least $n^{-3}$ at the chosen endpoints. Hence $E_\lambda=O(n^{-4})$ gives the asserted strict budget crossing. At equality the scale in (4) is $n^4\lambda h/(4n^2)\to c/4$ for each edge. The Jacobi realization uses the rank-one residues and the two normalized port vectors, so the contact budget concerns the sum of the two half-widths multiplied by $\pi$ exactly as in the question.
+
+**Finding.** I found no unresolved obstruction to the upper bound in the versions examined. The estimates depend on the stated order of limits and the matching of collapsed roots in the comb argument.
+
+## Reviewed versions
+
+SHA-256 digests at review on 31 December 2026.
+
+| File | Digest |
+|---|---|
+| proof.md | 6D3916662D7D9829B908DA5FA8D24058479D38E9748439B0B3759CA531C4D1A3 |
+| edge.md | 5F48F324F3C120579E22F84FA67F2142EA6B04DD73606892F6E13DE5F3DFF7D3 |
+| finite.md | 08893C4F6F0710E1DCC267F11A5780E85F4358648367C5F34B87AAB4C961D5BD |
+| truncation.md | EFDFC62C4D6808BD297913214EDB5655321BAEA1E7B51A23D2F9C71098E19207 |
+

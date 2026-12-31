@@ -557,6 +557,18 @@
     "pc91607": {
       "title": "PC-91607 · The sharp finite-displacement cost for a pressure-release sphere",
       "summary": "The exact leading loss in axial pulling force is determined for a beam required to restore a displaced sphere over an entire interval."
+    },
+    "pc91609": {
+      "title": "PC-91609 · A single phase mask attains the full asymptotic receiver optimum",
+      "summary": "A single fixed phase mask can asymptotically match the best fixed receiver even when the source centroid is unknown."
+    },
+    "pc91610": {
+      "title": "PC-91610 · A two-end variational limit for a contact-limited thermal window",
+      "summary": "The scaled loss from finite chain length converges to a positive constant below one tenth for the prescribed logarithmic contact widths."
+    },
+    "pc91611": {
+      "title": "PC-91611 · A logarithmic penalty for every perfect quantum mirror on a path",
+      "summary": "Every perfect quantum mirror on a long path pays a static detuning penalty of at least order n log n."
     }
   }
 }

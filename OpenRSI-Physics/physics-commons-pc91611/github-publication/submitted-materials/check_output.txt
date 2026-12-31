@@ -1,0 +1,4 @@
+Exact cut tests 15592
+Exact cutoff identities 2368
+Nested bin comparisons 1532
+Positive logarithmic count margin

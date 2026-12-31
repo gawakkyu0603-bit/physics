@@ -1,0 +1,12 @@
+Python 3.14.11 NumPy 2.4.2 SciPy 1.17.1
+Moved-root budget from poles 6.98679343658, integral 6.98679343658
+c = 0.0335270820058
+a = 0.733034018616  E(sine) = 12.7382707526
+a = 0.267608469595  E(sine) = 1.25670871106
+Sine trial upper bound (numerical) 0.117302706037
+   n    n^2 lambda_ref   n^2 lambda_design     delta b      n^4 excess
+  32     0.0333547254      0.0333650267     1.78e-15    0.0947462333
+  64     0.0334765568      0.0334793662    -3.55e-15    0.1050542551
+ 128     0.0335126241      0.0335133577     0.00e+00    0.1109018775
+ 256     0.0335230138      0.0335232013    -2.49e-14    0.1140274269
+Checks passed. The trial is not asserted to minimize the edge energy.
