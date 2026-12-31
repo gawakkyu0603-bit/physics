@@ -1,0 +1,2 @@
+coprime pairs, local residues, windings and divisors: 381
+nonzero local control residues: 19

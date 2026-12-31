@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91642",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T16:19:40Z",
+  "ended": "2026-12-31T16:19:41Z",
+  "events": 8,
+  "events_with_time": 8,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Verification subset only. No original prompt, derivation history, local paths, environment wrappers, unrelated work or private material."
+  ],
+  "removed": {
+    "local execution wrappers": 4
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 8,
+      "sha256": "3ddef1170d8a3bdbd778971695b5dc8765904bce70e283635a88a0f62ea3017d"
+    }
+  ],
+  "source_scope": "Verification subprocesses recorded by a local wrapper at execution time. Relative command, input script and output. Times are UTC to seconds."
+}

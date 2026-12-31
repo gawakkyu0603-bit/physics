@@ -617,6 +617,14 @@
     "pc91640": {
       "title": "PC-91640 · Local additivity beyond quadratic growth for singular Rényi minima",
       "summary": "A pair of locally optimal inputs stays locally optimal if even one is isolated up to phase. The same holds for two rectangular inputs of full row rank without isolation."
+    },
+    "pc91642": {
+      "title": "PC-91642 · Ellipse rigidity via the tangent slope and disk rigidity on rational lemniscates",
+      "summary": "An algebraic rotating patch must be an ellipse when its irreducible complex projective plane curve is smooth. A boundary contained in any rational lemniscate forces a disk."
+    },
+    "pc91645": {
+      "title": "PC-91645 · Nondegenerate outer billiard orbits in a C^{3,9/20} neighborhood of each ellipse",
+      "summary": "Every ellipse has a neighborhood in the C³ Hölder norm with exponent 9/20 where every nonellipse has an outer billiard orbit without multiplier +1 at its least period."
     }
   }
 }

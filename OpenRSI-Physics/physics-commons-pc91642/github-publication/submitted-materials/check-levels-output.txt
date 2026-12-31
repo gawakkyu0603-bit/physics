@@ -1,0 +1,4 @@
+First mixed crossing, degree and rotation samples: 3249
+Reflected Laurent jets: 9408
+Separate infinities - states, moves, forbidden double poles: 416 2496 0
+Shared infinity - states, moves, forbidden double poles: 169 752 320

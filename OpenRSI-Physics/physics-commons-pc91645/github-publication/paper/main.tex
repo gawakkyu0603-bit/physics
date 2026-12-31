@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Nondegenerate outer billiard orbits near ellipses at lower regularity},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries DYNAMICS / OUTER BILLIARDS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Nondegenerate outer billiard orbits\\near ellipses at lower regularity\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 16:33:19 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091645/}{PC-91645}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16395}{Issue \#16395}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91645}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Overview.} We give an analytic argument at exponent \(1/2\) and then improve the exponent to \(9/20\) with a rational certificate. The last section compares two quantitative hypotheses on affine images. The general \(C^2\) question is open.
+
+\textbf{Theorem.} Every ellipse has a neighborhood in the \(C^{3,1/2}\) norm of the support function in which each nonellipse has a periodic orbit of its outer billiard with no multiplier \(+1\) at its least period. We use the usual Hölder norm, including the full \(1/2\)-Hölder seminorm of the third derivative.
+
+This is a partial result for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15976}{PC-91645}, \href{https://arxiv.org/abs/2612.25586}{Baracco et al., Conjecture 5.14}. The accepted \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16177}{gitchw submission \#16177}, henceforth \href{https://github.com/gitchw/physics-commons-contributions/blob/794b5ead567bbb8de063417474c24adc87ad6d8a/pc91645/proof.md}{G, fixed version}, proves a pair of orbits in a \(C^5\) neighborhood and in additional quantified ranges allowing rough errors. We use its choice of winding numbers, uniform transverse inversion and multiplier test. For the tangent-polygon reduction see also \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/8856}{Bo Chen, \#8856}. The gains here come from changing the angular coordinate using the width, cancelling a term odd under the half-turn, and testing simultaneous degeneracy at two critical points. We only need one of the two orbits to be nondegenerate. General \(C^2\) tables remain outside the theorem.
+
+\section{1. Coordinates and scale}\label{coordinates-and-scale}
+
+Orientation-preserving affine changes conjugate the billiard maps. First map the given ellipse to the unit disk. In what follows \(h\) is a support function close to \(1\). In terms of its half-width \(b(a)=(h(a)+h(a+\pi))/2\) define the change of angle \[
+ c=\frac1{2\pi}\int_0^{2\pi} b(a)^{-2}\,da,\qquad
+ t=B(a)=\frac1c\int_0^a b(v)^{-2}\,dv,\qquad a=A(t)=B^{-1}(t).
+\] Both changes commute with translation by \(\pi\). Write \[
+ H(t)=h(A(t))=1+f(t),\qquad
+ w(t)=\tfrac12(H(t)+H(t+\pi)),\qquad o(t)=H(t)-w(t).
+\] Then \(A'=cw^2\), \(w\) has period \(\pi\), and \(o\) changes sign after a half-turn.
+
+We may remove the five real Fourier coefficients of \(f\) at \(|j|\le2\) by a further affine transformation. Indeed for \(n(a)=(\cos a,\sin a)\) a symmetric linear perturbation \(I+S\) and translation \(v\) transform the support to \[
+ |(I+S)n(a)|\,h(\arg((I+S)n(a)))+v\cdot n(a).
+\] Recompute \(B\) for the transformed support. The low coefficients of \(H-1\) are continuously differentiable functions of the parameters and the support near the disk, as is seen by changing variables back to \(a\) in their integrals. The map into continuous functions before integration only requires one derivative of \(h\). At the disk the variation of \(A\) contributes zero, leaving \(n\cdot Sn+v\cdot n\), an isomorphism onto the five modes. The implicit function theorem applies. The resulting \(\delta=\|f\|_{C^{3,1/2}}\) tends to zero with the original distance to the disk. Indeed the smooth affine factors and the reparametrizations have uniformly bounded \(C^{3,1/2}\) norms on one turn, with the affine factors tending to the identity smoothly. Apply the chain and product rules to the small difference from the constant support. No continuity of translations in the top Hölder seminorm is needed. The curvature radius stays positive.
+
+For a nonellipse the resulting \(f\) is nonzero. Use normalized Fourier coefficients and set \[
+ M=\sup_{j\ge3} j^{7/2}|\widehat f(j)|,\qquad
+ 0<M\le C\delta,\qquad \|f\|_{C^{2,1/2}}\le CM .                   \tag{1}
+\] The first bound follows by differencing \(f'''\) with step \(\pi/j\). For the second, sum the Fourier series of \(f''\), using \(\sum_{j\ge3} j^{-3/2}\min(2,j|u|)\le C|u|^{1/2}\) for its modulus of continuity. We will choose a period \(q\) with \(q^{7/2}|\widehat f(q)|\) arbitrarily close to \(M\). Attainment of the supremum is unnecessary.
+
+\section{2. The reparametrized edge}\label{the-reparametrized-edge}
+
+For each \(q\ge3\) take the winding \(p\) from G \S{}2, namely \((q-1)/2\) for odd \(q\), \(q/2-1\) for \(4\mid q\), and \(q/2-2\) otherwise. Then \((p,q)=1\) and \[
+ \alpha=2\pi p/q=\pi-\lambda/q,\qquad
+ \lambda\in\{\pi,2\pi,4\pi\},\qquad \alpha\ge\pi/3.
+\] Write \(z_i=t+i\alpha+u_i\) with periodic \(u\) of mean zero, \((Du)_i=q(u_{i+1}-u_i)\), \(s_i=\lambda-(Du)_i\). The actual normals are \(a_i=A(z_i)\). For \(|s-\lambda|\le1/2\) put \[
+ R(z,s)=\int_0^1 w(z-rs/q)^2\,dr,\quad
+ U=\tfrac12(H(z)+H(z+\pi-s/q)),\quad V=\tfrac12(H(z)-H(z+\pi-s/q)).
+\] The physical gap from \(A(z)\) to \(A(z+\pi-s/q)\) is \(\pi-csR/q\) and belongs to \((0,\pi)\) when \(\delta\) is small. The signed area action divided by \(q^2\) from G \S{}1 is therefore \[
+ F(t,u)=\operatorname{avg}_i E(z_i,s_i),\qquad
+ E(z,s)=\frac1q\cot\left(\frac{csR}{2q}\right)U^2
+          -\frac1q\tan\left(\frac{csR}{2q}\right)V^2 .          \tag{2}
+\] Here and throughout, the average is normalized. Define \[
+ e_q(s)=q^{-1}\cot(s/(2q)),\quad
+ B_q(z,s)=E(z,s)-e_q(s)-\frac{2(c^{-1}-1)}s .
+\] All estimates below have constants independent of \(q\). On the stated intervals, \(e_q\) and its derivatives up to order five are uniformly bounded, as are \(1/e_q\) and \(1/e_q''\). This follows from the limit \(2/s\) for each fixed \(\lambda\) and strict positivity in the finitely many remaining cases.
+
+The key estimates, with norms in both edge variables, are \[
+ \begin{aligned}
+ \left\|B_q-\frac{2o'}{cq w}\right\|_{C^1}&\le CM q^{-3/2},\\
+ \|B_q\|_{C^2}&\le C\min(M q^{-1/2},\,\delta q^{-1}),\\
+ \|B_q\|_{C^3}&\le C\delta .
+ \end{aligned}                                                    \tag{3}
+\] For details, \(c^{-1}=\operatorname{avg}_{t}w^2\) on the circle, so \(|c-1|\le CM\). Write \(e_q(x)=2/x+q^{-2}l_q(x)\) and \(q^{-1}\tan(x/(2q))=q^{-2}j_q(x)\). The regular functions \(l_q,j_q\) have uniformly bounded derivatives through order four on the slightly enlarged intervals needed for \(x=csR\), by removal of the singularities at \(1/q=0\). Thus \[
+ B_q=\frac{2}{cs}\left(\frac{U^2}{R}-1\right)
+       +q^{-2}\left[l_q(csR)U^2-l_q(s)-j_q(csR)V^2\right].
+\] The bracket is \(O(M)\) through order two and \(O(\delta)\) through order three. For the first term \(U-w\) and \(R-w^2\) have \(C^2\) norms bounded by \(C\min(Mq^{-1/2},\delta/q)\), by (1) and the displacement \(O(1/q)\). Each \(s\) derivative of a shifted argument contributes \(O(1/q)\). The third derivatives of the differences are \(O(\delta)\). Finally Taylor expansion in the shift gives \[
+ U=w-\frac{s}{2q}(w'-o')+O_{C^1}(Mq^{-3/2}),\qquad
+ R=w^2-\frac{s}{q}ww'+O_{C^1}(Mq^{-3/2}).
+\] For the \(z\) derivative the remainder uses the half-Hölder bound on \(f''\), and the \(s\) derivative has error \(O(Mq^{-2})\). Taking the quotient proves (3). In particular the first correction is independent of \(s\) and changes sign under \(z\mapsto z+\pi\).
+
+\section{3. The transverse correction}\label{the-transverse-correction}
+
+On mean-zero arrays use \(\|v\|_*=\|Dv\|_\infty\) and on functionals use the supremum over \(\operatorname{avg}|Dv|\le1\). In particular \(\|v\|_\infty\le\operatorname{avg}|Dv|\). As in G \S{}2, \[
+ J(v,y)=e_q''(\lambda)\operatorname{avg}(Dv)(Dy)
+\] has uniformly bounded inverse between these norms, since \(Dy\) ranges over mean-zero arrays and one can test the difference of the largest and smallest entries of \(Dv\). On \(\|Du\|_\infty\le\rho\) the difference \(F_{uu}-J\) has operator norm \(O(\rho+\delta)\) by (2)--(3), using the variations \((v_i,-Dv_i)\). More precisely its bilinear form is bounded by \[
+ C(\rho+\delta)\operatorname{avg}_i
+ (|v_i|+|Dv_i|)(|y_i|+|Dy_i|).
+\] For small fixed \(\rho\) and then small \(\delta\), the equation \(F_u=0\) has a unique small solution \(u(t)\) by contraction of \(u\mapsto u-J^{-1}F_u\), since \(F_u(t,0)=O(\delta)\). It is \(C^1\) by implicit differentiation and \(F_{uu}\) is positive definite there. Define \(W(t)=F(t,u(t))\). Uniqueness and cyclic permutation give period \(2\pi/q\) for \(W\), by coprimality.
+
+We claim the sharper bounds \[
+ \|Du\|_\infty\le CM q^{-3/2},\qquad
+ \|Du'\|_\infty\le C\min(Mq^{-1/2},\delta/q).                   \tag{4}
+\] The terms depending on \(s\) alone make no contribution to \(F_u(t,0)\), since \(\sum_i Dv_i=0\). By (3) the remaining leading term acting on \(v\) is \(2\operatorname{avg} b_i v_i/(cq)\) with \(b_i=(o'/w)'(t+i\alpha)\). This function of angle is antiperiodic under a half-turn and its \(C^{0,1/2}\) norm is at most \(CM\). Thus \(|b_i+b_{i+1}|\le CM q^{-1/2}\). Twice the average of \(b_i v_i\) equals the average of \((b_i+b_{i+1})v_i+b_{i+1}(v_{i+1}-v_i)\). The absolute value is at most \(CM q^{-1/2}\operatorname{avg}|Dv|\). Including the remainder in (3) gives the first bound of (4) by contraction. For the second, \(F_{ut}\) only sees derivatives of \(B_q\). Apply (3) and uniform inversion to \(F_{uu}u'=-F_{ut}\).
+
+The identity \(W''=F_{tt}(t,u)+F_{tu}(t,u)[u']\) now gives \[
+ \|W''-F_{tt}(\,\cdot\,,0)\|_\infty\le C\delta M q^{-3/2}.       \tag{5}
+\] For the first term use the \(C^3\) estimate and the first bound of (4). For the second use \(\min(Mq^{-1/2},\delta/q)^2\le M\delta q^{-3/2}\).
+
+\section{4. The uncorrected grid}\label{the-uncorrected-grid}
+
+Let \(P_q f(t)=\operatorname{avg}_i f(t+i\alpha)\). Then \[
+ \|F(\,\cdot\,,0)-e_q(\lambda)-2e_q(\lambda)P_q f\|_{C^{3,1/2}}
+ \le C\delta M .                                                \tag{6}
+\] Indeed put \(d_i=cR(t+i\alpha,\lambda)-1\). Their sum vanishes identically because the physical gaps sum to \(2\pi p\). The linear terms of the edge are \[
+ e_q(\lambda)\,[f(t+i\alpha)+f(t+(i+1)\alpha)]
+                  +\lambda e_q'(\lambda)d_i .
+\] The errors are products of at least two small factors among \(d_i\) and the endpoint deviations, times smooth coefficients uniformly bounded in \(C^{3,1/2}\). This follows by Taylor expansion of the two scalar trigonometric coefficients around \(\lambda\). Each small factor is \(O(M)\) in \(C^{2,1/2}\) and \(O(\delta)\) in \(C^{3,1/2}\). Leibniz' rule and the Hölder product inequality give \(O(M\delta)\) for each product, since at most one factor receives three derivatives. This proves (6).
+
+The expression in (6) has period \(2\pi/q\). Its third derivative has mean zero and half-Hölder seminorm \(O(\delta M)\), hence supremum \(O(\delta M q^{-1/2})\). Integrating on one period and using (5) gives \[
+ \|(W-2e_q(\lambda)P_q f)^{(j)}\|_\infty
+ \le C\delta M q^{j-7/2},\qquad j=1,2 .                         \tag{7}
+\] The first derivative bound uses periodicity once more.
+
+\section{5. Two zero tests}\label{two-zero-tests}
+
+Choose \(q\) so that \(D_0=M/(q^{7/2}|\widehat f(q)|)\le1.001\). Put \(\theta=qt+\arg\widehat f(q)\). By (7), after making the initial neighborhood small enough, \[
+ V_0(\theta)=\frac{W'(t)}{4e_q(\lambda)q|\widehat f(q)|}
+     =-\sin\theta+\sum_{k\ge2} V_k(\theta)+\epsilon(\theta),
+ \quad \|\epsilon\|_{C^1}\le10^{-4},
+\] where \(V_k\) is a real sinusoid at frequency \(k\) of amplitude at most \(D_0 k^{-5/2}\). In fact the averaging selects precisely the multiples of \(q\). Both the displayed series and its first derivative converge absolutely.
+
+There is a zero in each of \([-.36,.36]\) and \([\pi-.36,\pi+.36]\), since \(\sum_{k\ge2} k^{-5/2}<.343\) and \(\sin(.36)>.352\). Choose one zero in each. Write them as \(\ell-d\) and \(\ell+\pi+d\), so \(|\ell|,|d|\le.36\). Set \(a=\pi/2+d\), \(b=\ell+\pi/2\) and \(\mu=2\tan(2d)\). For a function \(V\) define \[
+ \mathcal L V=
+ \tfrac12\big(V'(b+a)-V'(b-a)\big)
+ +\tfrac\mu2\big(V(b+a)+V(b-a)\big).
+\] If both zeros are degenerate, \(\mathcal L V_0=0\). We prove this impossible. The fundamental term gives \[
+ \mathcal L(-\sin)=\cos\ell\,(\cos d+\mu\sin d)>0.
+\] For each \(k\) only the cosine part of \(V_k(b+\cdot)\) contributes. The second harmonic is killed exactly by the choice of \(\mu\). Consequently \[
+ \left|\sum_{k\ge2}\mathcal L V_k\right|
+ \le D_0 \sum_{k\ge3} k^{-3/2}
+        \left|\sin(ka)-\frac{\mu}{k}\cos(ka)\right| .              \tag{8}
+\]
+
+Here are uniform estimates for the sum. Write \[
+ A_*=\sum_{k\ge3} k^{-3/2}<1.26,\quad
+ B_*=\sum_{k\ge3,\ k\ {\rm odd}} k^{-3/2}<.69,\quad
+ C_*=\sum_{k\ge3} k^{-7/2}<.04.
+\] These bounds and the preceding bound for the exponent \(5/2\) follow by summing through \(k=7\) and using the midpoint integral bound on each remaining term of a convex power function. For the odd sum take intervals of length two.
+
+For \(|d|\le.36\), \[
+ U_*(d)=\sum_{k\ge3}(-1)^{k+1}k^{-3/2}\cos(2kd)
+       \le U_*(0)=2B_*-A_*<.2 .                                 \tag{9}
+\] Indeed \(k^{-3/2}\) is a positive mixture of \(r^{k-3}\) on \(0<r<1\) via the density \(r^2\sqrt{-\ln r}/\Gamma(3/2)\). Absolute summability permits the exchange. With \(x=2d\) the geometric sum of the integrand is \[
+ \frac{\cos(3x)+r\cos(2x)}{1+2r\cos x+r^2}\le \frac1{1+r}.
+\] Both cosines in the numerator are at most \(\cos x\) here, and \((1+r)^2\cos x\le1+2r\cos x+r^2\). The last strict bound in (9) follows from the alternating series test.
+
+Since \(a=\pi/2+d\), the sum of \(k^{-3/2}\sin^2(ka)\) over \(k\ge3\) is \((A_*+U_*(d))/2\le B_*\). The cross term in the sum of weighted squares in (8) is \[
+ -\mu\sum_{k\ge3}k^{-5/2}\sin(2ka)
+   =2\mu\int_0^d U_*(v)\,dv\le .4|\mu d|.
+\] The inequality uses the agreement of the signs of \(\mu,d\). We have \(4|d|\le|\mu|\le6|d|\) by elementary tangent bounds. Cauchy--Schwarz therefore gives \[
+ \left(\sum_{k\ge3} k^{-3/2}
+        \left|\sin(ka)-\frac{\mu}{k}\cos(ka)\right|\right)^2
+ \le A_* (B_*+.4|\mu d|+C_*\mu^2)
+ < .8694+4.8384d^2 .
+\] By contrast \(\sin |d|\ge.97|d|\) and \(\cos d\ge 1-d^2/2\), so \[
+ \big(\mathcal L(-\sin)\big)^2
+ \ge (1-.36^2/2)^2(1+3.38d^2)^2
+ > .874+5.90d^2.
+\] After multiplication by \(D_0^2\) the upper bound still falls short of the latter lower bound by more than \(.0028\). The sum of the two compared amplitudes using these bounds is less than \(3\), so the amplitude margin exceeds \(.0028/3\). This exceeds \(|\mathcal L\epsilon|\le(1+6\cdot .36)10^{-4}\). Thus \(\mathcal L V_0\ne0\). At least one chosen zero has nonzero derivative.
+
+\section{6. Return map}\label{return-map}
+
+At the corresponding \(t\) we have \(W'=0\) and \(W''\ne0\). The mean-free and common-shift directions span all angular variations. As \(F_{uu}\) is invertible and \(W''\) is its Schur complement in the full Hessian, that Hessian is nonsingular. At stationarity the change of angular coordinate is a congruence of Hessians and \(q^{-2}\) is an irrelevant nonzero scale. Hence the original tangent-polygon area Hessian is nonsingular.
+
+For clarity, G \S{}1 identifies critical points at gaps in \((0,\pi)\) with the tangent-midpoint orbits. It uses the inverse orientation to the question. Consecutive tangent angles are local coordinates on the exterior vertex, and the mixed second derivative on each edge at an orbit equals \(-s_i^*s_{i+1}^*/\sin(a_{i+1}-a_i)\), where \(s_i^*>0\) are the tangent half-lengths. Thus the linearized stationarity equations propagate the derivative in these coordinates. A multiplier \(+1\) would give a nonzero periodic solution of this recurrence, contradicting nonsingularity. The winding is \(p\) and the period \(q\) is primitive by coprimality. Passing to the inverse does not change the multiplier test. This proves the theorem.
+
+\clearpage
+\section{\texorpdfstring{A \(C^{3,9/20}\) neighborhood using both zero tests}{A C\^{}\{3,9/20\} neighborhood using both zero tests}}\label{a-c3920-neighborhood-using-both-zero-tests}
+
+\textbf{Corollary.} The theorem in \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91645/proof.md}{proof.md} holds with the Hölder exponent \(1/2\) replaced by \(9/20\).
+
+The analytic reduction in Sections 1--4 works with any fixed \(0<\beta<1\). Set \(\delta=\|f\|_{C^{3,\beta}}\) and \(M=\sup_{j\ge3}j^{3+\beta}|\widehat f(j)|\). In (1) the modulus estimate now uses \(\sum_{j\ge3}j^{-1-\beta}\min(2,j|u|)\le C_\beta |u|^\beta\), by splitting at \(1/|u|\). The \(C^1\) shift remainder in (3) is \(O(Mq^{-1-\beta})\), and the \(C^2\) bound is \(C\min(Mq^{-\beta},\delta/q)\). Half-turn cancellation uses the \(\beta\)-Hölder bound on \((o'/w)'\). Thus in (4) the bounds become \(CMq^{-1-\beta}\) and \(C\min(Mq^{-\beta},\delta/q)\), respectively. Their use in (5) gives \(C\delta M q^{-1-\beta}\). The product estimate (6) in \(C^{3,\beta}\) gives the same bound for the uncorrected second derivative by periodicity. In (7) replace \(j-7/2\) by \(j-3-\beta\).
+
+Take \(\beta=9/20\), \(s=1+\beta=29/20\) and choose \(q\) with \(M/(q^{3+\beta}|\widehat f(q)|)\le1.001\). The normalized derivative \(V_0\) from Section 5 now has a first term \(-\sin\theta\), higher sinusoids of amplitudes at most \(1.001k^{-1-s}\), and an error of \(C^1\) norm at most \(10^{-4}\) for a sufficiently small neighborhood. Since \(\sum_{k\ge2}k^{-1-s}<.365\), the two zeros can be chosen in the arcs of radius \(.38\) about \(0,\pi\). Keep \(a=\pi/2+d\), \(b=\ell+\pi/2\) so the zeros are \(b\pm a\) and \(|d|\le.38\).
+
+\subsection{Two linear functionals}\label{two-linear-functionals}
+
+For any \(V\) write \(V_\pm=V(b\pm a)\) and use the same convention for derivatives. Let \(\mu=2\tan(2d)\) and \(\nu=\mu/4\). Form the vector \[
+ \mathcal D V=\left(
+ \frac{V'_+-V'_-+\mu(V_++V_-)}{2(\cos d+\mu\sin d)},
+ \frac{V_+-V_--\nu(V'_++V'_-)}{2(\cos d+\nu\sin d)}
+ \right).
+\] Both parenthesized denominators are at least one. Indeed \(\nu\sin d=\cos d\,\sin^2d/\cos(2d)\) and \(\cos^3 d\ge\cos(2d)>0\). Also \(|\mu|\le2\) since \(.38<\pi/8\). Thus the error contributes less than \(.0004\) in Euclidean norm. The fundamental gives \((\cos\ell,\sin\ell)\), of norm one. The two components respectively see only the cosine and sine coefficients about \(b\). Both kill harmonic two. For \(k\ge3\) the contribution has norm at most \(1.001k^{-s}L_k(d)\) with \[
+ L_k(d)=\max\left(
+ \frac{|\sin(ka)-(\mu/k)\cos(ka)|}{\cos d+\mu\sin d},
+ \frac{|\sin(ka)/k-\nu\cos(ka)|}{\cos d+\nu\sin d}
+ \right).
+\] This uses the Euclidean norm of the pair of coefficients of a single harmonic. It suffices to prove \[
+ 1.001\sum_{k\ge3} k^{-s} L_k(d)+.0004 < 1                 \tag{10}
+\] on \(0\le d\le.38\), since \(L_k\) is even. Indeed if both zeros were degenerate, \(\mathcal D V_0\) would vanish.
+
+\subsection{Certificate for (10)}\label{certificate-for-10}
+
+The following bounds specify the calculation in \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91645/grid.py}{grid.py}. All powers and trigonometric approximations there are enclosed by integer and rational operations.
+
+\textbf{Tail.} Put \(N=257\). For \(k\ge N\) we have \(L_k\le\max(|\sin(ka)|,1/2)+2/N\). Two consecutive absolute sines have sum at most \(\sqrt{2+2|\cos a|}\) by taking either the sum or the difference of the sines. If either is replaced by \(1/2\) the new sum is at most \(1.5\). Thus \[
+ \sum_{k\ge N} k^{-s}L_k(d)
+ \le\left(\max(1.5,1.415+.71d)+4/N\right)
+        \frac{(N-1)^{1-s}}{2(s-1)}.
+\] Here \(\sqrt{2+2\sin d}\le1.415+.71d\) by squaring. We used the larger of the two weights for each pair and the convex midpoint integral estimate with spacing two.
+
+\textbf{Mesh.} Write \(S=\sin(ka)\), \(T=\cos(ka)\), \(C=\cos(2d)\), \(D=\sin(2d)\), \(u=\sin d\), \(v=\cos d\). The two entries of the maximum defining \(L_k\) are \[
+ \frac{|CS-2DT/k|}{v(1+2u^2)},\qquad
+ \frac{|CS/k-DT/2|}{v^3}.
+\] The derivatives of the signed numerators are \((k-4/k)CT\) and \((k/2-2/k)DS\) respectively. The numerators have magnitudes at most \(1\) and \(1/2\) by Cauchy--Schwarz. The denominators are at least one and \(.78\) respectively, since the first starts at one with derivative \(3uC\ge0\) and \(v\ge1-.38^2/2\). Both denominator derivatives have magnitude at most \(3\cdot .38\). The quotient rule therefore bounds both Lipschitz constants by \(k+2\), also valid for their maximum. At each node \(i/10000\) for \(0\le i\le3800\) the script adds \[
+ \frac1{20000}\sum_{k=3}^{N-1}(k+2)k^{-s}
+\] to the finite sum bound and uses the tail estimate with \(d\) increased by \(1/20000\). These closed neighborhoods cover the interval.
+
+\textbf{Rounding.} Use scale \(L=10^{13}\). The upper weight for \(n^{-p/20}\) is the smallest \(j/L\) with \(j^{20}n^p\ge L^{20}\). The initial sum \(\sum_{k\ge2}k^{-1-s}\) uses these upper weights through \(N-1\) and the integral from \(N-1\) onward. For sine and cosine at the node the alternating Taylor sums through degrees \(17,16\) have errors below \(1/L\), verified by the term of degree \(17\). Truncating to the grid of scale \(L\) gives component errors at most \(2/L\). The initial angle \(a\) therefore has a sine-cosine vector with Euclidean error at most \(3/L\). The recursion for the harmonics uses multiplication by this approximate unit complex number with component floors, starting with its square. If the vector error at \(k\) is \(e_k\), then \[
+ e_{k+1}\le(1+3/L)e_k+5/L,\qquad e_k\le 6k/L\quad(k\le256).
+\] In particular \(C,D\) obtained by negating the second harmonic have errors at most \(12/L\), and \(S,T\) have errors at most \(2000/L\). The formulas above give signed numerator errors below \(3400/L\) and denominator errors below \(20/L\) by the product rule for differences. Since the approximate denominators exceed \(.77\) and the true numerators are bounded by one, each quotient error is below \(10000/L\). The script adds \(10001\) units to include the final floor. All these error bounds apply before multiplication by upper weights.
+
+Run \texttt{python\ -I\ -B\ grid.py}. The largest certified bound for the left side of (10) is \[
+ \frac{229857775682793453312404420743037}{231300000000000000000000000000000}<1.
+\] Thus at least one zero is simple and Section 6 of the main proof applies. The numerical exponent \(9/20\) is sufficient. No optimality of this exponent is claimed.
+
+\clearpage
+\section{Two neighboring high frequencies}\label{two-neighboring-high-frequencies}
+
+Consider \(h_n(a)=1+n^{-9/2}(\cos(na)+\cos((n+1)a))\). Curvature radii are positive for large \(n\). A translated centrally symmetric body has no odd frequencies beyond the first, so these are nonelliptic. Their errors from \(1\) are \(O(n^{-1})\) in \(C^{3,1/2}\) by \(|e^{ikx}-e^{iky}|\le\min(2,k|x-y|)\), but at least \(n^{1/2}/2\) in \(C^5\).
+
+For large \(n\) no affine image satisfies either quantified hypothesis of \href{https://github.com/gitchw/physics-commons-contributions/blob/794b5ead567bbb8de063417474c24adc87ad6d8a/pc91645/proof.md}{G, Theorem A and the second \(C^2\) range} with \(c,\delta_0,b_0\le1/20\). This cap is explicit. G uses existential small constants which may be decreased. No optimal thresholds or exclusions from the generic theorem are asserted.
+
+Write \(H=1+g+e\) for such a transformed support, with period \(q\ge3\) selected by G and \(\epsilon=\|e\|_{C^2}\).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  In the first case \(\widehat g(k)=0\) for \(|k|\le2\), \(\|g\|_{C^5}\le\delta_0\), and \(\epsilon\le c q^2|\widehat g(q)|\le c\delta_0/q^3\) by the maximizing property.
+\item
+  In the second \(g=(b/q^2)\cos(qa+\varphi)\), \(0<|b|\le b_0\) and \(\epsilon\le b_0|b|=2b_0 q^2|\widehat g(q)|\). Drop the additional restriction \(q\|e\|_{C^1}\le b_0\).
+\end{enumerate}
+
+Both imply \(\|H-1\|_\infty\le.053\) and \[
+ \epsilon\le q^2|\widehat H(q)|/9                               \tag{1}
+\] since \(q^2|\widehat e(q)|\le\epsilon\) and \(\epsilon\le q^2|\widehat g(q)|/10\).
+
+Write \(E=|L^T\nu(a)|\), \(\nu(a)=(\cos a,\sin a)\), \(\theta=\arg(L^T\nu(a))\) for an invertible linear part \(L\). With translation \(v\), \[
+ H=E+v\cdot\nu+R,\qquad R=E(h_n(\theta)-1).
+\] Taking half-widths cancels the translation and multiplies \(E\) by a factor within \(2n^{-9/2}\) of one. Thus \(D=\|E-1\|_\infty\le .06\) for large \(n\). Both singular values of \(L\) lie in \([1-D,1+D]\), giving \(\|R\|_\infty=O(n^{-9/2})\) and \(\|R\|_{C^2}=O(n^{-5/2})\) uniformly, using \(\theta'=\det L/E^2\).
+
+Only frequencies \(0,\pm2\) occur in \(E^2\). At each of these \(|\widehat{E-1}(k)|\le\epsilon+\|R\|_\infty\). Expanding \(E^2-1=2(E-1)+(E-1)^2\) gives \[
+ (2-D)D\le6(\epsilon+\|R\|_\infty)+3D^2,\qquad
+ D\le4(\epsilon+\|R\|_\infty).
+\] The squared singular values differ by at most \(4D\), so \(\|(E^2)'\|_\infty\le4D\) and \(\|(E^2)''\|_\infty\le8D\). Consequently \(\|E'\|_\infty\le3D\) and \(\|E''\|_\infty\le5D\). At every \(k\ge3\) the expansion gives \[
+ k^2|\widehat E(k)|\le\|E'\|_\infty^2+D\|E''\|_\infty\le14D^2 .
+\] Using (1), \(D\le(56/9)D^2+O(n^{-5/2})\). Since \(D\le.06\), we get \(D=O(n^{-5/2})\).
+
+By polar decomposition \(\theta\) differs from \(\theta_0(a)=\pm a+\alpha\) by \(O(D)\) uniformly for some constant \(\alpha\), choosing compatible lifts. The same holds for the first and second derivatives by the formula for \(\theta'\). Thus \[
+ \|R-(h_n(\theta_0)-1)\|_{C^2}=O(n^{-9/2}n^3 D)=o(n^{-5/2}).
+\] Two derivatives cost at most two powers of the frequency and the change of phase one more. Therefore uniformly for \(k\ge3\), \[
+ k^2|\widehat H(k)|=
+ \begin{cases}
+ (1/2+o(1))n^{-5/2}& k=n,n+1,\\
+ o(n^{-5/2})&\text{otherwise}.
+ \end{cases}
+\] Equation (1) forces \(\epsilon\le(1/18+o(1))n^{-5/2}\). In the first case \(k^2|\widehat g(k)|\le\delta_0/k^3\) at both high frequencies. In the second case \(g\) misses at least one of them. Either way, at one such frequency \(\epsilon\ge k^2|\widehat e(k)|\ge(1/2-o(1))n^{-5/2}\), a contradiction.
+
+\end{document}

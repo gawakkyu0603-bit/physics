@@ -1,0 +1,530 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Ellipse rigidity via the tangent slope and disk rigidity on rational lemniscates},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries FLUID DYNAMICS / VORTEX PATCHES\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Ellipse rigidity via the tangent slope\\and disk rigidity on rational lemniscates\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 16:33:08 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091642/}{PC-91642}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16394}{Issue \#16394}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Overview.} Tangent slope bounds give ellipse rigidity for smooth projective models and for immersed affine branches when the projective curve avoids the isotropic points. The final proof shows that every rotating patch on a rational lemniscate is a disk, including when infinity lies on the level. The general case is open.
+
+\section{A pole bound for the tangent direction}\label{a-pole-bound-for-the-tangent-direction}
+
+\section{1. The result}\label{the-result}
+
+Consider \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091642/}{PC-91642}, proposed in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{\#15978}. The patch has unit vorticity, zero exterior vorticity, no background flow, centroid zero and a smooth Jordan boundary \(\Gamma\) bounding a simply connected domain \(D\). The velocity relative to some real angular speed \(\Omega\) is tangent along \(\Gamma\). A nonzero real polynomial vanishes on the whole boundary.
+
+Use complex coordinates \(z=x+iy\), \(w=x-iy\), treated as independent on the complexification. Take the \textbf{irreducible} complex projective plane curve carrying \(\Gamma\), of total degree \(d\), and let \(X\) be its compact normalization. The choice and the boundary differential used below follow the analytic setup of \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{\#16181, \S{}2}. That contribution proves a rigidity theorem under high transitivity and gives additional cases, including two extreme sheet counts. The criterion here uses the degree of the rational function \(dw/dz\) and its polar data. It makes no assumption on the permutation group, the separating character of the oval or the genus.
+
+\textbf{Theorem A.} If the irreducible projective plane curve is nonsingular over \(\mathbb C\), the patch is an ellipse, allowing the disk. In particular the conclusion holds even with repeated directions at infinity, with the two isotropic points at infinity on the curve, or with imprimitive monodromy.
+
+The nonsingularity assumption concerns the projective model itself. Passing to its normalization does not make that assumption automatic. We give a criterion on the normalization that also treats singular models.
+
+For a nonconstant meromorphic function \(a\) write \(e_p(a)\) for its local degree, also at a pole, and \(h_p(a)=\max(0,-\operatorname{ord}_p a)\) for its pole order, taken as zero at a regular point. For an ordered pair \(a,b\) of such functions define an effective rational divisor \[
+ B(a,b)=\sum_{v\in\mathbb P^1}
+ \left(\max_{p:\,a(p)=v}\frac{h_p(b)}{e_p(a)}\right)a^*[v].
+ \tag{1}
+\] Only projections of poles of \(b\) occur. Set \(B_z=B(z,w)\), \(B_w=B(w,z)\), \(B=B_z\vee B_w\), where \(\vee\) denotes coefficientwise maximum. Put \(G=dw/dz\), the meromorphic slope on \(X\). It is nonconstant since a complex affine line cannot carry the oval.
+
+\textbf{Theorem B.} Any patch as above must satisfy \[
+ \deg G\ \le\ \deg B .                                           \tag{2}
+\] More precisely, with \(\wedge\) denoting coefficientwise minimum, it must satisfy \[
+ \deg\big(B_w\wedge(B_z+\operatorname{div}G)\big)\ \ge\ 0 .         \tag{3}
+\] These tests apply to the full normalization with all branches at singular points. They do not require that the other branches through a point of the oval be nonsingular.
+
+As one consequence suppose the projective model avoids \([0:1:0]\) and \([1:0:0]\) in coordinates \([Z:W:T]\) with \(z=Z/T\), \(w=W/T\). Write \(g\) for the genus of \(X\), \(r\) for the number of points above infinity and \[
+ c=\sum_{\text{finite }p}
+          \big(\min(e_p(z),e_p(w))-1\big),
+\] where finite means both coordinates finite. Then necessarily \[
+                   2g-2+r\le c.                                  \tag{4}
+\] In particular a positive-genus normalization with every affine branch immersed is excluded in this case, allowing nodes and more general intersections of smooth branches.
+
+\section{2. The boundary relation and its nonvanishing}\label{the-boundary-relation-and-its-nonvanishing}
+
+For completeness recall the analytic setup. A smooth graph contained in a real plane algebraic curve is real analytic locally. Indeed use a generic horizontal coordinate along which the graph is regular, and take a square-free polynomial with no vertical component. The roots in the other coordinate have convergent Puiseux series near each exceptional abscissa. This follows by killing the local root permutation by a power substitution and using the polynomial root bound to obtain meromorphic extensions. On each side of the abscissa the graph follows one branch. Taylor estimates of every order exclude fractional powers and the two ordinary series agree by smoothness. An irreducible complex factor then vanishes on an arc and by analytic continuation on all of \(\Gamma\). Distinct irreducible factors cannot share an arc. Reflection interchanging \(z,w\) with conjugation preserves this curve and lifts to \(X\). The selected smooth analytic branch of the oval lifts to a closed embedded curve \(L\) on which both projections are locally unramified. Locally \(w=S(z)\) is the holomorphic Schwarz function extending \(\bar z\) on the oval.
+
+Orient \(\Gamma\) positively. Put \[
+ C(u)=\frac1\pi\int_D\frac{dA(v)}{u-v},\qquad
+ I(u)=\frac1{2\pi i}\oint_\Gamma\frac{\bar v\,dv}{v-u},
+ \qquad f=I|_D,\qquad \lambda=1-2\Omega .
+\] Cauchy--Pompeiu gives \(I=\bar u-C\) inside and \(I=-C\) outside. The area integral is continuous across the curve by local integrability and translation continuity. The interior and exterior holomorphic determinations of \(I\) both extend across the contour locally, with interior minus exterior equal to \(S\), by deforming a small arc of the integration contour. In particular \(f\) extends through the boundary.
+
+In complex notation the induced velocity is \(i\overline C/2\), so tangency gives \(\operatorname{Re}((C-2\Omega\bar z)\,dz)=0\) along \(\Gamma\). With \(f^*(s)=\overline{f(\bar s)}\), the resulting germ identity on \(X\) is \[
+            (f(z)-\lambda w)\,dz+(f^*(w)-\lambda z)\,dw=0.         \tag{5}
+\] Here the two terms on \(L\) are complex conjugates. The identity theorem gives (5) in a collar.
+
+For a non-disk neither coefficient is the zero germ. Indeed if the first vanishes, its boundary identity \(f(z)=\lambda\bar z\) gives \[
+ 0=\oint_\Gamma f(z)\,dz=2i\lambda\,\operatorname{area}(D).
+\] Then \(\lambda=0\) and \(f=0\). The function \(zC(z)\) is holomorphic in the exterior including infinity, continuous up to \(\Gamma\), and equals \(|z|^2\) there. Its imaginary part vanishes by the maximum principle, so it is constant. Thus \(\Gamma\) is a circle. The second coefficient vanishes identically only if the first does too, by (5). This argument avoids an angular-speed restriction.
+
+\section{3. Passing to a compact cover}\label{passing-to-a-compact-cover}
+
+We prove the following fact for a non-disk. There is a finite surjective holomorphic map \(\pi:\widehat X\to X\) from a compact connected Riemann surface and there are two nonzero meromorphic functions \(u,v\) on \(\widehat X\) with \[
+ u=-v(G\circ\pi),\qquad (u)_\infty\le\pi^*B_z,\qquad
+                         (v)_\infty\le\pi^*B_w.                   \tag{6}
+\] The point is that the coefficients of (5) need not themselves have finite monodromy. A nonzero change around a loop will also furnish (6).
+
+Remove finitely many points from \(X\) so that both projected values avoid infinity, branch values of their respective maps, projections of any poles of the other coordinate and coincidences of distinct sheet values. Call the remaining surface \(X^\circ\). Over it all the algebraic values of \(w\) above \(z\) and of \(z\) above \(w\) can be locally listed. Take a connected finite covering trivializing the two permutations, for example the covering defined by the kernel of the simultaneous permutation representation. Complete it over the removed points to obtain \(\widehat X\). This is the usual filling of finite covers of punctured disks by local power maps. A sheet value over the \(z\)-projection extends meromorphically to \(\widehat X\) with poles bounded by \(\pi^*B_z\). In fact near \(a(p)=v_0\) in (1), a local parameter for the base is a parameter upstairs raised to \(e_p(a)\), so the growth exponent of the branch \(b\) is at most \(h_p(b)/e_p(a)\) in the base parameter. Pullback multiplies the exponent by the local degree of the composed projection. The same proof gives the \(B_w\) bound on the other list.
+
+Choose a base germ of (5) in the collar over \(X^\circ\), with the two base values off the contours. Both Cauchy germs continue along all paths in \(X^\circ\). For the first one, use \(I\) on the current side of the projected contour, adding or subtracting the Schwarz branch at each crossing, and continue all previously added branches. A starting correction may already be present in the collar. For the second use the reflected construction. Paths may be chosen transverse with finitely many crossings, and the local extensions across the contours also give continuation through tangencies. Equivalently near any point over a contour either holomorphic determination can be chosen and the change between them is a single local sheet. Thus the construction gives analytic continuation along arbitrary paths, with differences between determinations locally integral linear combinations of the sheet values. This is the Cauchy-integral continuation used in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16181}{\#16181, \S{}3}, related to \href{https://arxiv.org/pdf/math/0312353}{Pakovich, Roytvarf and Yomdin, \S{}4}. It needs no information about the crossing numbers.
+
+If some based loop in the punctured cover changes either coefficient of (5) as a germ, subtract the initial identity from the continued one. The changes are linear combinations of the respective sheet values, hence single-valued meromorphic on the compact cover with the stated pole bounds. By (5) both changes are nonzero and give (6).
+
+Otherwise the two coefficients themselves are single-valued on the punctured cover. They have the same bounds at its missing points. Indeed on a small base disk at the projected value use a fixed holomorphic determination of the Cauchy integral, including at a point on the contour by the local extension above, and use the exterior determination at infinity. On a punctured disk upstairs the continued coefficient differs from this fixed holomorphic function by a linear combination of single-valued sheets, including the distinguished sheet for the term with \(\lambda\). An identity on one open sector suffices by single-valuedness and analytic continuation. This proves meromorphic extension and the bounds. The coefficients are nonzero by \S{}2, giving (6) also in this case.
+
+\section{4. The slope obstruction on the normalization}\label{the-slope-obstruction-on-the-normalization}
+
+From (6) we have at every point upstairs \[
+ \operatorname{div}v\ge -\pi^*B_w,\qquad
+ \operatorname{div}v\ge -\pi^*(B_z+\operatorname{div}G).
+\] Taking their coefficientwise maximum, then degrees, gives (3), since the degree of a principal divisor is zero and pullback scales degrees by \(\deg\pi\). Replacing both bounds by the larger common divisor \(B\) gives (2). In fact \(B\wedge(B+\operatorname{div}G)=B-(G)_\infty\).
+
+For a circle the minimal equation is \((z-a)(w-\bar a)=R^2\). On its normalization both maps have degree one. The divisors \(B_z,B_w\) are respectively the pole divisors of \(w,z\), and \(\operatorname{div}G=2(z)_\infty-2(w)_\infty\). Thus (2) holds with equality and the degree in (3) is zero.
+
+Here is a convenient general formula for the slope degree, \[
+             \deg G=2g-2+d+r-c .                                 \tag{7}
+\] Indeed \(\operatorname{ord}G=\operatorname{ord}dw-\operatorname{ord}dz\). Hence the degree of the pole divisor of \(G\) is the degree \(2g-2\) of the divisor of \(dz\) minus the sum of the pointwise minima of the two differential orders. The canonical degree is standard, for instance \href{https://www.mat.univie.ac.at/~armin/lect/Riemann_surfaces.pdf\#page=67}{these Riemann surface notes, \S{}\S{}14--15}. At finite points the minima sum to \(c\). At points above infinity each minimum is \(-1-\max(h_p(z),h_p(w))\). The maximum is the local multiplicity of the line at infinity on the normalization since at least one of \(Z,W\) is nonzero there. These multiplicities sum to \(d\) by B\'{e}zout. This proves (7).
+
+When the two isotropic points are absent, the pole divisors of both coordinates equal the line section \(H\) at infinity. Then \(B_z=B_w=H\) and (7) and (2) give (4).
+
+\section{5. All smooth projective plane models}\label{all-smooth-projective-plane-models}
+
+Suppose the plane model is smooth. A line cannot carry the oval and a real conic carrying it is an ellipse. The real form exists by reflection and uniqueness, or one may take a nonzero real or imaginary part of the equation on the real plane. We show that \(d\ge3\) is impossible.
+
+Write \(r\) for the number of distinct points at infinity. The slope has degree \[
+                    \deg G=d(d-2)+r.                             \tag{8}
+\] This follows from (7) and the smooth plane genus formula. It also follows directly from the two homogeneous polars of the equation \(F(Z,W,T)=0\). The slope is \(-F_Z/F_W\), a ratio of sections of degree \(d(d-1)\) by B\'{e}zout. They have no common zero at a finite point by smoothness and Euler's identity. If the line at infinity has contact order \(e\) at a point, the common vanishing order is \(e-1\). To check this use the chart \(W=1\) or interchange \(Z,W\). At \(e=1\), \(F_Z\) is nonzero in this chart. At \(e>1\), \(F_T\) is nonzero, \(T\) is a local function of \(Z\) of zero order \(e\), and \(F_Z=-F_T\,dT/dZ\) has order \(e-1\). Euler's identity \(F_W=-ZF_Z-TF_T\) gives order at least \(e-1\) for the other polar. The total common order is \(d-r\), proving (8).
+
+If the isotropic points are absent, then \(\deg B=d<d(d-2)+r\). Otherwise both isotropic points are present by reflection and their contact orders \(e\) are equal.
+
+\begin{itemize}
+\item
+  Suppose \(e=1\). At \(p=[0:1:0]\), \(w\) has a simple pole and \(z\) is finite, say \(a\), since \(T\) is a local parameter in the chart \(W=1\). The reflected point \(p'\) has the interchanged behavior. All other points at infinity have equal pole orders for the two coordinates. In particular \(\deg z=\deg w=d-1\). The only possible additional poles in \(B_z\) beyond the line section \(H\) are supported on \(z^{-1}(a)\). The base exponent there is \(1/e_p(z)\le1\), and the coefficient at \(p\) itself is exactly one, already covered by \(H\). Thus \[
+  B\le H+\big(z^*[a]-[p]\big)+\big(w^*[\bar a]-[p']\big),
+  \qquad \deg B\le3d-4 .
+  \] For \(d=3\) there is a third point at infinity, giving \(\deg G=6>5\). For \(d\ge4\) one has \(r\ge2\) and \(d(d-2)+r>3d-4\).
+\item
+  Suppose \(e\ge2\). At \(p\) the coordinate \(Z\) is a local parameter in the same chart, so \(z,w\) have pole orders \(e-1,e\). These are reversed at \(p'\). All poles are now shared and the largest growth ratio for either projection is at most two. Consequently \(B\le2H\). Here \(d\ge2e\ge4\) and \(d(d-2)+r>2d\).
+\end{itemize}
+
+Every case contradicts (2). This proves Theorem A.
+
+\section{6. Examples and scope}\label{examples-and-scope}
+
+The centered oval \(x^4+y^4=1\) is the control case \(c=0\) in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16181}{\#16181, \S{}7}. Its projective equation is smooth by taking the three partial derivatives. It is irreducible since distinct positive-degree projective components would intersect. The real oval is a smooth Jordan curve by its positive polar radius and is centered by symmetry. The complex equation is \[
+                    w^4+6z^2w^2+z^4=8 .
+\] The monodromy preserves opposite pairs, since the involution \(w\mapsto-w\) commutes with continuation over \(z\). In particular it is not doubly transitive. Also neither extreme sheet count from \#16181 applies if the oval separates. Indeed all four points at infinity are nonisotropic, with simple poles for both coordinates. Reflection would exchange the two sides with two poles of \(z\) on each. Theorem A excludes rotation. More generally the same argument applies to \(x^{4l}+y^{4l}=1\) for all positive integers \(l\). The two highest pure coefficients in \(z,w\) are nonzero and all odd powers of \(w\) vanish by the binomial theorem. The hyperplane at infinity cuts out \(4l\) distinct points. Thus the slope degree is \(4l(4l-1)\) while \(\deg B=4l\).
+
+A singular example is the projective closure of \[
+             x^8+y^8-x^4-y^4=0 .
+\] The positive polar radius \([(\cos^4\theta+\sin^4\theta)/(\cos^8\theta+\sin^8\theta)]^{1/4}\) gives a smooth centered oval separate from the origin. The only affine singularity even over \(\mathbb C\) is the origin, since at a critical point both fourth powers must be in \(\{0,1/2\}\) and the equation forces both to vanish. The degree-four initial form has four distinct linear factors, giving four smooth branches with pairwise distinct tangents there. All eight points at infinity are simple, nonisotropic and smooth. There is no repeated component. A factorization into two curves of positive degree would give intersection number at least seven by B\'{e}zout. The only possible intersection is the origin, where partitioning the four transverse branches between the factors gives local intersection number at most four. Thus the curve is irreducible. Here \(r=8\) and \(c=0\), so (4) excludes rotation even without computing the genus. Again the equation in \(z,w\) is even in \(w\) and has degree eight in that variable. If the oval separates, the same pole count rules out the extreme cases.
+
+The general conjecture remains open by this argument. For example, affine cusps may lower the slope degree, and multiple branches through an isotropic point can increase the divisor in (1). The test makes no assertion of existence or rotation when its necessary inequalities are satisfied.
+
+\clearpage
+\section{The two-point equality case}\label{the-two-point-equality-case}
+
+This note supplements \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642/proof.md}{the slope obstruction} for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{PC-91642}. It settles the equality case of (4) when every affine branch is immersed. The rational parameter below need not uniformize the exterior domain.
+
+\textbf{Theorem C.} Suppose the irreducible plane model avoids both isotropic points \([0:1:0]\) and \([1:0:0]\). If every affine branch is immersed, the rotating patch must be an ellipse. Arbitrary singularities at infinity and intersections of smooth branches in the affine plane are allowed.
+
+\subsection{1. Equality in the slope bound}\label{equality-in-the-slope-bound}
+
+Use \(X,L,g,r,c,z,w,f,\lambda\) as in the preceding note. Assume the patch is not a disk. Since \(c=0\), (4) gives \(2g-2+r\le0\). As \(r>0\), \(X\) has genus zero, hence is a sphere by \href{https://www.mat.univie.ac.at/~armin/lect/Riemann_surfaces.pdf\#page=61}{Corollary 13.7 of these Riemann surface notes}. Its antiholomorphic involution fixes \(L\) pointwise. Sending three of its fixed points to \(0,1,\infty\) shows the entire fixed locus is a single circle and thus equals \(L\). No pole is fixed, so the poles form exactly one pair.
+
+Choose a coordinate \(t\) taking \(L\) to the unit circle and this pair to \(0,\infty\), with the local side above \(D\) mapping to \(|t|<1\). Indeed put the poles at zero and infinity, then apply a scaling and, if needed, inversion. Reflection acts by \(t\mapsto1/\bar t\). Both \(z,w\) are Laurent polynomials with \[
+ w(t)=\overline{z(1/\bar t)},\qquad
+          (z)_\infty=(w)_\infty=h[0]+h[\infty]
+\] for a positive integer \(h\). The equality at each pole uses absence of the isotropic points and equality between poles uses reflection. Normalization gives \(\mathbb C(z,w)=\mathbb C(t)\).
+
+Here the original coefficients in (5) of the preceding note have finite continuation. Indeed \[
+  I(a)=\frac1{2\pi i}\oint_{|t|=1}
+             \frac{w(t)z'(t)}{z(t)-a}\,dt
+\] is a sum of residues at selected roots of \(z(t)=a\) and at fixed poles, for generic \(a\) on either side. Fixed-pole residues are rational in \(a\) by Laurent expansion, and moving residues are sheet values. The reflected integral has the same property. Thus on the finite cover trivializing both permutations the \textbf{original} two coefficients \[
+            u=f(z)-\lambda w,\qquad v=f^*(w)-\lambda z
+\] are single-valued. They have poles bounded by the pullback of \(h[0]+h[\infty]\), by the single-valued case of \S{}3 of the preceding note. This residue argument is also the separating-oval formula of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16181}{\#16181, \S{}4}.
+
+The meromorphic function \[
+                 \frac{u}{t w'(t)}=-\frac{v}{t z'(t)}
+\] on that cover has no poles. Away from zero and infinity at least one denominator is nonzero by immersion. At zero and infinity each denominator has the full allowed pole order. These are derivatives in the base coordinate \(t\) pulled back as functions, so branching of the cover does not affect this comparison. By compactness the ratio is a constant \(b\), nonzero by \S{}2. Consequently the interior germ satisfies \[
+               f(z(t))=F(t),\qquad F=\lambda w+b\,t w'(t).        \tag{9}
+\] The exterior germ satisfies \(-C(z(t))=F(t)-w(t)\) in the collar. The Laurent polynomials \(F\) and \(F-w\) have pole orders at most \(h\) at both ends.
+
+\subsection{2. Recovering the parameter from one of the two germs}\label{recovering-the-parameter-from-one-of-the-two-germs}
+
+At least one of the fields \(\mathbb C(z,F)\) and \(\mathbb C(z,F-w)\) equals \(\mathbb C(t)\). To see this, consider a proper such field, writing \(A=F\) or \(A=F-w\) accordingly. It is generated by a rational function \(y(t)\) of degree greater than one. Indeed normalize the image of the map \((z,A)\) in \(\mathbb P^1\times\mathbb P^1\). The map from the \(t\)-sphere to that normalization forces its genus to be zero by Riemann--Hurwitz. A coordinate on the image normalization gives \(y\). Write \(z=Z(y)\), \(A=U(y)\).
+
+The poles of \(Z\) have full preimage \(\{0,\infty\}\). If there are two, normalize their values to zero and infinity so that \(y(t)\) has a unique zero and a unique pole at the respective ends. Then \(y(t)\) is a constant times \(t^{\pm l}\) with \(l>1\). Both \(z\) and by reflection \(w\) are invariant under multiplying \(t\) by an \(l\)-th root of unity. This contradicts \(\mathbb C(z,w)=\mathbb C(t)\).
+
+Thus \(Z\) has a single pole. Put it at infinity. Then \(y\) has poles at both ends and no others. The function \(U\) has no finite pole since its preimages would yield a pole of \(A\) away from the ends. Both \(Z\) and \(U\) are polynomials, with \(\deg U\le\deg Z\) by the order bounds, allowing \(U\) constant or zero. Hence \(A/z\) has the same finite limit at the two ends.
+
+If both fields were proper, the limits of \(F/z\) would agree at the two ends and the same would hold for \((F-w)/z\). Subtracting gives a common nonzero limit \(a\) for \(w/z\). But \(t w'/z\) then has opposite limits \(-ha\) and \(ha\) at zero and infinity. This contradicts (9) since \(b\ne0\).
+
+\subsection{3. The inverse branch forces a simple pole}\label{the-inverse-branch-forces-a-simple-pole}
+
+If \(\mathbb C(z,F)=\mathbb C(t)\), write \(t\) rationally in \(z,F\) and substitute \(F=f(z)\) on \(D\). This gives a meromorphic map from \(D\) to the \(t\)-sphere agreeing with the local inverse on the collar. The rational denominator is not identically zero by its nonvanishing as a function on the normalized curve. The one-variable meromorphic quotient extends at isolated indeterminacies. If instead \(\mathbb C(z,F-w)=\mathbb C(t)\), the same argument with \(-C(z)\) works on the exterior including infinity. In each case the identity \(z(t(u))=u\) follows by continuation from the collar.
+
+The image avoids \(L\) because its projection avoids \(\Gamma\). It is open, and closed relative to its side of \(L\). Indeed a converging sequence of images with limit off \(L\) comes from a sequence of arguments on the compact closed side of \(\Gamma\) with a converging subsequence. A boundary limit is impossible by the collar agreement. Hence the image is the entire corresponding side, and \(z\) is its biholomorphic inverse.
+
+The interior alternative is impossible because its image contains \(t=0\), a pole. The exterior alternative forces \(t=\infty\) to be a simple pole of \(z\), giving \(h=1\). Therefore \(z(t)=a_1 t+a_0+a_{-1}/t\) on the unit circle. This is a real affine image of a circle, nondegenerate by the Jordan assumption.
+
+\subsection{4. Boundary example}\label{boundary-example}
+
+For any nonzero real \(\epsilon\), take \[
+                  z(t)=t+\epsilon(t^2+t^{-2}),\qquad |t|=1 .
+\] This is the image of the unit circle under the polynomial shear \((x,y)\mapsto(x+2\epsilon(1-2y^2),y)\). Translation to the centroid preserves the orders and the theorem. The complexified shear is invertible, so the affine curve is smooth, has the displayed birational parameter, and the normalization is a sphere with just two ends, both nonisotropic with \(h=2\). This is an equality case of (4). It cannot rotate by Theorem C since the irreducible equation \((x-2\epsilon(1-2y^2))^2+y^2=1\) has degree four.
+
+Although this parametrization is Laurent, no exterior conformal map can have a finite Laurent expansion. If it did, that map and its reflection would parametrize the curve rationally. The normalization parameter would be a nonconstant rational function of the exterior variable, so its preimages of \(0,\infty\) could occur only at \(0,\infty\), because both values are poles of \(z(t)\). The parameter would be a constant times a nonzero integral power of the exterior variable, giving pole order at least two at infinity for the proposed conformal map. A normalized exterior conformal map has order one there.
+
+\par\bigskip
+\section{An imprimitive family attaining the slope bound}\label{an-imprimitive-family-attaining-the-slope-bound}
+
+This gives another application of \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642/equality.md}{Theorem C}, outside the hypotheses of the monodromy criterion of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/16181}{\#16181}. Put \[
+ y=t+\frac1{2t},\qquad y^*=\frac1t+\frac t2,\qquad
+ z=y^2+Ay,\qquad w=(y^*)^2+Ay^*,\qquad A\in\mathbb R,\quad A>4 .
+\] On the unit circle the first map traces a nondegenerate ellipse once with \(|y|\le3/2\), and \(s\mapsto s^2+As\) is injective with nonzero derivative on that closed disk, by factoring a difference. Thus the image is a smooth Jordan curve. Its equation is algebraic by elimination. Translating to its centroid changes none of the tests below.
+
+Both coordinate functions have just the two poles \(0,\infty\), each of order two. The parametrization is birational. Indeed \([\mathbb C(t):\mathbb C(z)]=4\). If \(\mathbb C(z,w)\) were proper in \(\mathbb C(t)\), its index would be two or four. For index two the quadratic extension gives a nonidentity Möbius involution preserving both functions. For index four one would have \(w\in\mathbb C(z)\), so the involution \(t\mapsto1/(2t)\) fixing \(z\) also fixes \(w\). But any such involution must preserve the pole pair. For \(t\mapsto ct\), the linear term in \(z\) forces \(c=1\). For \(t\mapsto c/t\), the terms of orders \(1,-1\) in \(z\) force \(c=1/2\), whereas those of \(w\) force \(c=2\). Both possibilities are excluded.
+
+The two derivatives cannot vanish together away from the ends. The critical points of \(y,y^*\) have respectively \(t^2=1/2,2\) and there \(|y^*|,|y|\) respectively are \(5/(2\sqrt2)<2\). This excludes each cross pairing with \(2y^*+A=0\) or \(2y+A=0\). Finally \(y=y^*=-A/2\) would imply \(t=\pm1\), where \(|y|=3/2\). Thus every affine branch is immersed. The pole orders give two nonisotropic ends. We have \(g=0\), \(r=2\), \(c=0\) in the slope test, so \(\deg G=d=4\). Theorem C excludes rotation, since this model has degree four.
+
+The intermediate map \(y\) gives an invariant partition of the four \(z\)-sheets into pairs. The lift separates, and its interior side has one pole of order two, giving \(k=2\) for \(n=4\). The monodromy and extreme sheet-count hypotheses of \#16181 therefore both fail. The same pole argument as in \S{}4 of equality.md excludes a finite Laurent \textbf{exterior conformal} parametrization. A rational parametrization of this curve factors through the normalized parameter \(t\), and any Laurent pair can hit its poles only at the two ends of its own parameter. Its \(z\)-coordinate must therefore have pole order at least two at infinity.
+
+\clearpage
+\section{An obstruction from the ends of the exterior lift}\label{an-obstruction-from-the-ends-of-the-exterior-lift}
+
+We use the setting of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{PC-91642, proposal \#15978}. The local analytic setup and the Cauchy identities below are from \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{Cao, \#16181, \S{}2}. Work on the compact normalization \(X\) of the irreducible complex curve carrying the interface. In coordinates \(z=x+iy\), \(w=x-iy\) the lifted boundary \(L\) is a regular oval, both projections are unramified there and \(w=\bar z\) there. The centroid is the origin. For a nondisk the angular-velocity reduction cited there gives \(0<\lambda=1-2\Omega<1\).
+
+Let \(E\) be the component of \(z^{-1}(\widehat{\mathbb C}\setminus\overline D)\) adjacent to \(L\). It exists since the local exterior collar is connected. Call a pole \(p\) of \(z\) eligible if one of the following holds.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \(w\) also has a pole at \(p\).
+\item
+  \(w(p)=b\ne0\) is finite and \(\mu_p+1\le \mu_{\max}(b)\).
+\item
+  \(w(p)=0\) and \(\mu_{\max}(0)\ge1\).
+\end{enumerate}
+
+For finite \(b\) occurring at a pole of \(z\) put \[
+ h_p=-\operatorname{ord}_p z,\qquad e_p=\operatorname{ord}_p(w-b),\qquad
+ \mu_p=h_p/e_p,\qquad
+ \mu_{\max}(b)=\max_{z(p)=\infty,\ w(p)=b}\mu_p .
+\]
+
+\textbf{Theorem.} For a rotating nondisk every pole of \(z\) in \(E\) must be eligible. If the sum of \(h_p\) over eligible poles in all of \(X\) is at most one, the domain is a disk.
+
+\textbf{Proof.} Define, with the boundary oriented positively, \[
+ C(z)=\pi^{-1}\int_D(z-\zeta)^{-1}dA(\zeta),\qquad
+ f(z)=(2\pi i)^{-1}\oint_{\partial D}\frac{\bar\zeta}{\zeta-z}d\zeta
+ \quad(z\in D),\qquad f^*(w)=\overline{f(\bar w)}.
+\] In the collar the velocity condition and the Cauchy jump give \[
+ f(z)dz+f^*(w)dw=\lambda\,d(zw),\qquad f(z)=w-C(z)
+\] on the distinguished branch on the exterior side. Thus there \[
+ f^*(w)=\lambda z+\big((\lambda-1)w+C(z)\big)\frac{dz}{dw}.
+ \tag{E}
+\] The right side is a single-valued meromorphic function throughout \(E\). At a pole of \(z\), \(C(z)=M/z+O(1/z^2)\) where \(M=|D|/\pi>0\).
+
+Fix \(p\in E\) with \(z(p)=\infty\) and \(w(p)=b\) finite. Along a path from the exterior collar to a sector approaching \(p\), the continued left side is \(O(|w-b|^{-\mu_{\max}(b)})\). To justify the bound, choose the path in \(E\) avoiding the finitely many exceptional fibers of the \(w\) projection before the endpoint. These include branch values and values supporting poles or coincidences of inverse sheets. Its image under \(w\) may be chosen to cross the conjugate oval only finitely many times, transversally. Perturb the compact part in local charts and take the last part over a straight ray toward \(b\) missing the oval except possibly at \(b\). When \(b\) belongs to that oval choose a nontangent ray. The conjugate Cauchy integral on the two sides gives a bounded local term even up to the oval. Each crossing adds or subtracts one branch of the inverse coordinate \(z_j(w)\) by the Cauchy jump, as in Cao \S{}3. At the last sector we thus have a bounded term plus a finite sum of inverse branches with signs. A branch with pole above \(b\) grows like \(|w-b|^{-h/e}\) by the local parameter on \(X\). This proves the bound for the chosen path without a finite-monodromy assumption on the Cauchy integral.
+
+Write \(s=w-b\) on this sector. With \(c\ne0\) and \(\mu=\mu_p\) one has \(z\sim c s^{-\mu}\) and \(dz/dw\sim-\mu c s^{-\mu-1}\) by Puiseux expansion. If \(b\ne0\), the leading term in (E) is \((1-\lambda)b\mu c\,s^{-\mu-1}\), nonzero and forcing condition 2. If \(b=0\) and \(\mu_{\max}(0)<1\), then \(\mu<1\) and the leading term in (E) is \(-M\mu/s\), again impossible.
+
+The projection from \(E\) onto the exterior including infinity is proper, since the preimage of a compact set in this target intersects the component in a closed subset of a compact set. Its image is open and closed. Its degree equals the sum of the orders of its poles. The bound of one would imply degree one and hence biholomorphy. The whole preimage in \(E\) of a sufficiently thin exterior collar is then the distinguished collar, by uniqueness and compactness of \(L\). Thus the boundary of \(E\) on \(X\) is just \(L\). In particular \(L\) separates \(X\) and \(E\) is the side called \(K\) in Cao \S{}4. With \(n=\deg z\), the other side has \(k=n-1\). Cao's extreme-count argument (or his \S{}2 for \(n=1\)) gives an ellipse including the disk. A noncircular centered ellipse has the parametrization \(z=A(t+Q/t)\), \(w=A(1/t+Qt)\) up to opposite rotations, with \(0<Q<1\). Its poles over \(z=\infty\) are both shared and simple, contradicting the assumed bound. This proves the theorem.
+
+\textbf{Corollary 1.} Suppose the pole sets of \(z\) and \(w\) are disjoint. If the spread of \(\mu_p\) at each nonzero finite \(w\)-value of a \(z\)-pole is less than one, and the total \(z\)-pole order above \(w=0\) is at most one, any rotating patch is a disk. This includes the case of simple \(z\)-poles with pairwise distinct \(w\)-values.
+
+\textbf{Corollary 2.} Every rotating smooth Jordan component of a polynomial lemniscate \(|P(z)|=r\) with \(P\) nonconstant and \(r>0\) must be a circle. It suffices that the boundary be contained in the level set. No connectedness of the remaining level set is assumed.
+
+After translating the polynomial to center the patch we have \(P(z)P^*(w)=r^2\) on the normalization. At each pole of \(z\) of order \(h\), \(w\) approaches a finite root \(b\) of \(P^*\) of multiplicity \(l_b\). Equating orders gives \(h\deg P=l_b e\). Every \(\mu\) above that value equals \(l_b/\deg P\). No nonzero \(b\) is eligible. Unless \(P\) is a constant times \(z^{\deg P}\), any root at zero has ratio strictly less than one as well. Thus there are no eligible poles at all, which is impossible. The monomial gives a circle.
+
+\textbf{Examples outside high transitivity.} For \(d\ge3\) and real \(0<a<1\), \(|z^d-a|=1\) is a smooth centered Jordan oval by the positive polar solution \[
+ \rho^d=a\cos(d\theta)+\sqrt{1-a^2\sin^2(d\theta)}.
+\] The complex equation is \(w^d=a+1/(z^d-a)\). Each simple pole inside gives a full \(d\)-cycle, and all continuations act by multiplying \(w\) by \(d\)-th roots of unity. The cover is connected with cyclic monodromy, with trivial point stabilizer. Simple zeros in the exterior (\(|z^d-a|=1/a>1\)) and simple poles in the interior imply that the preimages of each open side are connected. The lifted boundary has \(d\) disjoint components since the distinguished branch closes and the action is regular. The other components connect the interior and exterior lifts even after removing \(L\), hence \(L\) is nonseparating. Thus Cao's nonseparating double transitivity hypothesis does not apply.
+
+\clearpage
+\section{Comparing continuations on the two sides}\label{comparing-continuations-on-the-two-sides}
+
+Use \(X,L,z,w,D,\lambda,f,C,E\) and pole ratios from \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642/exterior.md}{the exterior note}. See \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{\#16181, \S{}\S{}2--3} for the boundary identities and \href{https://arxiv.org/pdf/1908.01722\#page=9}{Gómez-Serrano, Park, Shi and Yao, Theorem 2.2} for the angular restriction.
+
+\textbf{Limit test.} Suppose \(z\) and \(w\) have disjoint pole sets. Suppose at each finite \(w\)-value \(b\) attained at a pole of \(z\) the spread of \(\mu_p\) is strictly less than one. Then for a rotating nondisk every pole of \(z\), even outside \(E\), lies over \(w=0\).
+
+Start with the distinguished germ at a generic boundary point, with label 1. Whenever continuing this sheet continue both germs in \[
+       (f(z)-\lambda w)\,dz+(f^*(w)-\lambda z)\,dw=0.
+\] Exclude finitely many base values for regularity, including the \(z\)-images of the exceptional points for \(w\). End any path over a ray to infinity. Put \(s=w-b\) at its endpoint. The crossing argument in \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642/exterior.md}{the exterior note} gives \(f^*(w)=O(|s|^{-\mu_{\max}(b)})\). The terminal Puiseux arc eventually stays on one side or lies on the analytic contour, where one can use the local extension. Since \(|dw/dz|=O(|s|^{\mu_p+1})\), every such continuation satisfies \[
+                         \lim f(z)=\lambda b.                       \tag{1}
+\]
+
+Declare labels equivalent when their \(w\)-limits agree after transport along every common path to infinity. This relation is invariant under monodromy by prepending loops. Thicken \(D\) and its exterior by a thin common open collar on which \(f\) and \(-C\) extend holomorphically from their respective sides. Delete the exceptional values throughout. For a based loop in the thickened interior, \(f\) returns unchanged. Compare any path to infinity with that path preceded by this loop. By (1) and \(\lambda\ne0\) the loop preserves the class of 1. For a loop in the thickened exterior \(f-w=-C\) returns unchanged instead, giving the same conclusion since \(\lambda-1\ne0\).
+
+The overlap, a collar minus finitely many points, is path connected. Thus these loops generate the full fundamental group, by subdividing loops and joining the subdivision points to the base point in the overlap. Transitivity implies that all sheets belong to the class of 1. Their limiting values therefore coincide. At least one pole belongs to \(E\) and its finite value must be zero by the exterior test. This proves the claim.
+
+\textbf{Application to a rational level set.} Suppose the boundary lies in \(|R(z)|=r\), \(R\) nonconstant rational, \(0<r<\infty\). Use the centered coordinates of the problem and assume \(|R(\infty)|\ne r\). Write \(k\) for the local degree at infinity and \(l\) for that at zero. A rotating nondisk requires all the following.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \(R^*(0)=r^2/R(\infty)\) on the Riemann sphere.
+\item
+  \(k\ge2\) and \(l/k\) is an integer at least two.
+\item
+  On the selected irreducible component all poles of \(z\) project to \(w=0\). Thus even a single pole projecting elsewhere suffices to exclude rotation.
+\end{enumerate}
+
+On \(X\) we have \(R(z)=r^2/R^*(w)\), so there are no shared poles. At \(z=\infty,w=b\) comparing orders gives \(\mu_p=e_b(R^*)/k\), constant above \(b\). This proves items 1 and 3 by the limit test. The common ratio \(\mu=l/k\) must be at least one by the exterior note. If it were one, all poles of \(z\) would cancel zeros of \(w\) of the same order. Since both projections have the same degree, these exhaust the zeros of \(w\). By reflection the same holds with \(z,w\) reversed. Then \(zw\) is constant, giving a circle.
+
+For \(\mu>1\) let \(p\in E\) lie above \(z=\infty\). On a sector near \(w=0\) every divergent inverse sheet has an expansion \[
+                 z_j(w)=a_j w^{-\mu} B(w)+O(1),\qquad B(0)=1,
+\] where \(B\) is holomorphic and common to all the sheets. Indeed choose a coordinate in the target vanishing at \(R(\infty)\). In that coordinate the two sides become the \(k\)-th power of a local parameter at infinity and \(w^l\) times a holomorphic unit. Inverting the former local parameter gives a simple Laurent pole plus a holomorphic term. The different \(a_j\) are nonzero and distinct since the possible choices differ by \(k\)-th roots of unity.
+
+Write \(z=z_i(w)\) for the distinguished continuation along \(E\). The jump expression for \(f^*(w)\) is a bounded term plus integer multiples of inverse sheets. The coefficient of label \(i\) in this expression is zero. Start on the exterior side of the \(z\) collar, where \(w\) is on the conjugate interior side and no correction is needed. A crossing adds or subtracts the branch meeting \(L\). Such a branch can only end at label \(i\) if the chosen lift itself meets \(L\), by uniqueness of path lifting away from the exceptional points. The lift stays in \(E\).
+
+By (E) in the exterior note the leading term of \(f^*\) is \(D_0 a_i w^{-\mu}\) where \(D_0=\lambda+(1-\lambda)\mu>1\). There must be at least two divergent sheets and hence \(k\ge2\). The common factor \(B\) now implies \(f^*(w)-D_0 z=O(1)\). Substituting (E) gives \[
+      (1-\lambda)(-\mu z-w z')-\mu M/w=O(1),                       \tag{2}
+\] since \(C(z)z'=M z'/z+O(w^{\mu-1})\) and \(z'/z=-\mu/w+O(1)\). All series are convergent Puiseux series on this sector. If \(\mu\) is nonintegral the first parentheses have no \(w^{-1}\) term, contrary to \(M>0\). Otherwise the coefficient \(a_{-1}\) of \(w^{-1}\) in \(z_i\) satisfies \[
+                  (1-\lambda)(1-\mu)a_{-1}=\mu M.
+\] In particular \(a_{-1}\) must be negative real. This proves item 2 and a further necessary condition.
+
+If the whole relation \(R(z)=r^2/R^*(w)\) is irreducible, item 3 means that \(R^*(w)=r^2/R(\infty)\) has just one distinct preimage and \(l=\deg R\). No irreducibility of the full relation is assumed elsewhere in this argument. The case with infinity on the level and the exceptional configurations passing these tests are not settled in general here.
+
+\clearpage
+\section{Rigidity for a rational level away from its value at infinity}\label{rigidity-for-a-rational-level-away-from-its-value-at-infinity}
+
+This completes the rational-level application of \href{https://github.com/gawakkyu0603-bit/physics/blob/b6f529f9e854b674e72272f3a519130d3e52bf7f/OpenRSI-Physics/physics-commons-pc91642/limits.md}{the limit test} for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{PC-91642}. Use its hypotheses, notation and intermediate conclusions. In particular \(R\) is a nonconstant rational function, \(\Gamma\) lies on \(|R(z)|=r\) with \(0<r<\infty\), and \(|R(\infty)|\ne r\). Only the irreducible component carrying the boundary is used. No condition on the other components of the level set is required.
+
+\textbf{Theorem.} Under these hypotheses a rotating patch is a disk.
+
+Suppose instead that it is a nondisk. By the limit test all poles of \(z\) on \(X\) lie over \(w=0\), and the ratio \(q=l/k\) of local degrees in that test is an integer greater than one. In particular every divergent inverse branch on a sector at \(w=0\) has the form \[
+          z_j(w)=a_j w^{-q}B(w)+O(1),\qquad B(0)=1,             \tag{1}
+\] where \(B\) is holomorphic and common to all these branches. The different \(a_j\) have equal absolute value and are distinct. Indeed the equation in local coordinates there is a \(k\)-th power equal to \(w^{kq}\) times a nonvanishing unit. Each of the \(k\) choices yields an ordinary meromorphic graph over \(w\), with leading coefficients differing by \(k\)-th roots of unity. Only a subset may occur on the component in question. Thus \(w\) is unramified at these points and the order of each pole of \(z\) is exactly \(q\).
+
+Put \(\beta=[w^{q-1}]B\). By the coefficient calculation following (2) in the limit test, \[
+          (1-\lambda)(1-q)\,\beta a_i=q M                       \tag{2}
+\] at a pole reached through the exterior component \(E\), where \(M=|D|/\pi>0\). In particular \(\beta\ne0\). Such a pole exists by properness of \(z\) on \(E\). Fix a path \(P\) from a regular boundary base point along the exterior collar through \(E\) to a terminal sector at this pole. As in the limit test we mean the projection of that path when prescribing how other labels are transported. Avoid the finitely many exceptional values before the endpoint.
+
+On the common terminal sector at \(z=\infty\) choose a determination of \(s=z^{-1/q}\). Label the direct sheets there by \(j\) and write \[
+                  w_j(z)=c_j s+O(s^2).
+\] Then \(c_j^q\) is the coefficient \(a\) in (1) at the corresponding pole. The \(c_j\) are all distinct with the same nonzero modulus. Each pole gives the \(q\) different roots of its \(a\) by inversion. Labels in what follows refer to these direct sheets. Let \(i\) be the one reached by the distinguished lift of \(P\).
+
+Prepend to \(P\) any based loop in the thickened interior from the limit test, with the same exceptional values deleted. This may change the distinguished terminal label from \(i\) to \(j\). It \textbf{does not change the terminal germ of \(f\)}, since \(f\) is holomorphic and single-valued on the thickened interior. For both paths its value is \[
+                    f(z)=w_i(z)-C(z)=c_i s+O(s^2).              \tag{3}
+\] The index in this expression stays \(i\) even if the physical \(w\)-sheet is now \(j\).
+
+On this new path the continued \(f^*\) at \(w=0\) has the form \[
+                f^*(w)=H_j w^{-q}B(w)+O(1).
+\] Here \(H_j\) denotes a number for the chosen path, with no assertion yet of path independence. This follows from the signed jump rule and (1), since all other branches are bounded on a sector. The order-one coefficient is \(\beta H_j\). If zero belongs to the contour use an extended local determination of the Cauchy integral for its bounded term. An approach along a Puiseux arc permits these computations on a sufficiently small sector.
+
+Use \(s\) as local coordinate. Although bounded terms in a jump description can individually have fractional powers, the identity below expresses \(f^*(w_j)\,dw_j\) as a meromorphic differential in \(s\), because (3) and each \(w_j\) are meromorphic there. Take residues in \[
+               f(z)\,dz+f^*(w_j)\,dw_j=\lambda\,d(zw_j).
+\] The right side is exact. The first residue is independent of \(j\) by (3). The second is \(\beta H_j\), since \(w_j=c_js+O(s^2)\) is a local coordinate too. Consequently \(H_j=H_i\) by \(\beta\ne0\). No jump coefficient is assumed to be zero for the path with the prepended loop.
+
+Comparison at \(s^{-q}\,ds\) in the same equation gives \[
+           -q c_i+H_j c_j^{1-q}=\lambda(1-q)c_j .
+\] Put \(u=c_j/c_i\), so \(|u|=1\). Comparing with the unmodified path and using \(H_j=H_i\) yields \[
+             u^{q-1}\big(q-\lambda(q-1)u\big)
+                          =q-\lambda(q-1).
+\] Since \(0<\lambda<1\) and \(q>1\), the absolute value of the expression in parentheses attains the right side only at \(u=1\). Hence \(j=i\). The projected path \(P\) transports sheets bijectively, so every loop of the thickened interior fixes the original distinguished sheet.
+
+It follows that the distinguished inverse of \(z\) near \(\Gamma\) extends to a section over \(D\). Indeed the loops just considered give a single-valued lift away from finitely many points. A local inverse around an omitted value can return to itself after one turn only at an unramified preimage, where it extends by the local power map description. The lift agrees on the collar with the boundary section, hence extends across \(\Gamma\). Its image on \(D\) is open in \(X\) and relatively closed in \(X\setminus L\), since the continuous extension to the compact closure takes the boundary to \(L\). It is thus a component of the complement and fills only the local interior side along \(L\). The other side remains outside this component. Accordingly \(L\) separates and the side over \(D\) has no poles of \(z\). This is the \(k=0\) sheet-count case of \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{\#16181, \S{}4}, which forces a circle. Here the letter \(k\) in that reference denotes a pole count, independent of the local degree used above. This contradiction proves the theorem.
+
+The argument above does not treat \(|R(\infty)|=r\).
+
+\clearpage
+\section{A residue test at ends over the origin}\label{a-residue-test-at-ends-over-the-origin}
+
+This supplements the exterior-lift test for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{PC-91642}. We use its notation and its equation (E). The underlying boundary identity and the signed crossing rule come from \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{\#16181, \S{}\S{}2--3}.
+
+Let \(M=|D|/\pi>0\) and let \(E\) be the component over the exterior of the \(z\)-oval adjacent to the distinguished lift \(L\). For each \(q\) above \(w=0\) write \[
+ e_q=\operatorname{ord}_q w,\qquad
+ a_q=\frac1{e_q}\operatorname{Res}_q(z\,dw).
+\] The number \(a_q\) is exactly the coefficient of \(w^{-1}\) in each of the \(e_q\) inverse Puiseux branches at \(q\). Indeed one can take a local parameter \(t\) with \(w=t^{e_q}\). It vanishes if \(z\) is finite there.
+
+\textbf{Necessary condition.} Suppose \(p\in E\) is a pole of \(z\) of order \(h_p\) with \(w(p)=0\). List the inverse sheets over a punctured sector at \(w=0\), writing \(q_j\) for their limiting points and \(i\) for the endpoint of a chosen distinguished path approaching \(p\). Thus \(q_i=p\). There are integers \(n_j\) such that \[
+        n_i=0,\qquad
+        \frac{h_p}{e_p}M
+                =a_p-\sum_{j\ne i} n_j a_{q_j}.
+ \tag{1}
+\] In particular, if all residues above zero vanish, no such pole can belong to \(E\), regardless of the number of divergent inverse sheets. The other sheets at the same point as \(p\) must be counted when \(e_p>1\).
+
+\textbf{Proof.} Start in the exterior \(z\)-collar. The \(w\)-value is then inside the reflected oval because reflection interchanges the two local sides of \(L\). Thus the initial germ of \(f^*\) is the uncorrected inner Cauchy integral. Continue along a path in \(E\) to the given sector, with transverse crossings as in the exterior-lift proof. The result on that sector is a bounded holomorphic term plus \(\sum_j n_j z_j(w)\) with signed integer crossing counts. No added branch can end at label \(i\). By uniqueness of lifts that would require the actual path in \(E\) to pass through \(L\), which is disjoint from \(E\).
+
+Equation (E) multiplied by \(dw\) reads \[
+            f^*(w)\,dw=\lambda\,d(zw)+C(z)\,dz-w\,dz .
+\] Take residues in a common power parameter resolving all the branches, dividing by the order of \(w\) in that parameter. The exact differential contributes zero. The term \(C(z)\,dz\) has normalized residue \(-M h_p/e_p\) since \(C(z)=M/z+O(z^{-2})\) near infinity. Finally \(-w\,dz\) and \(z\,dw\) differ by an exact differential. This gives (1), including its sign.
+
+The same integers satisfy further conditions at every exponent \(\nu>1\). If \(c_{j,\nu}\) denotes the coefficient of \(w^{-\nu}\) in the consistently chosen branch on the sector, then \[
+       \sum_{j\ne i} n_j c_{j,\nu}
+       =\big(\lambda+(1-\lambda)\nu\big)c_{i,\nu}.
+ \tag{2}
+\] Indeed \(C(z)\,dz/dw=O(w^{-1})\) on the distinguished branch, and the remaining two terms of (E) act diagonally on these powers. No analogous omission of the Cauchy term at exponent one is valid.
+
+\subsection{A family with many divergent sheets}\label{a-family-with-many-divergent-sheets}
+
+Fix integers \(m\ge2\) and \(s>m\) with \(\gcd(m,s)=1\), write \(N=s+1\) and take \(0<c<1/N\). Define the boundary by \[
+       z=\xi(1-c\xi^m)^{s/m},\qquad |\xi|=1 ,
+ \tag{3}
+\] using the logarithm of \(1-c\xi^m\) normalized to zero at \(\xi=0\). The derivative of the polar angle with respect to \(\arg\xi\) is \[
+       \operatorname{Re}\frac{1-Nc\xi^m}{1-c\xi^m}
+                   \ \ge\ 1-\frac{sc}{1-c}>0 .
+\] The total winding is one. Thus this is a regular analytic Jordan curve, centered by its rotational symmetry of order \(m\).
+
+With \(t=\xi^m\) the two coordinates satisfy \[
+ z^m=A(t)=t(1-ct)^s,\qquad w^m=A(1/t).
+ \tag{4}
+\] They define a connected \(m^2\)-sheeted cover of the \(t\)-sphere after normalization. Indeed on the complement of \(0,\infty,c,1/c\) the sheets are choices of two independent roots. The local winding vectors at \(1/c\) and \(c\) are \((s,0)\) and \((0,s)\) modulo \(m\), generating every shift of the roots. Each of the four exceptional values has inertia order \(m\), the vectors at zero and infinity being \((1,-N)\) and \((-N,1)\). Hence each has \(m\) preimages of degree \(m\). Riemann--Hurwitz gives \(2g-2=2m^2-4m\), or \(g=(m-1)^2\).
+
+This is the normalization of the plane correspondence. In fact \(A(t)\) and \(A(1/t)\) generate \(\mathbb C(t)\). If their map from the sphere to its normalized image had degree \(l>1\), the image normalization would be a sphere by Riemann--Hurwitz. The two coordinate functions have unique poles upstairs at \(\infty\) and \(0\), respectively. Their poles on the image are distinct points with singleton fibers. In a coordinate taking these points to \(\infty,0\), the map is a constant times \(t^l\). This contradicts the simple zero of \(A(t)\) at \(0\). Thus \(t\) belongs to \(\mathbb C(z,w)\) by (4). In particular the boundary lies in the irreducible plane image of this cover. A real polynomial vanishing on the boundary follows by restricting the real and imaginary parts of its complex equation to \(w=\bar z\) and taking a nonzero part.
+
+Every pole of \(z\) lies over \(t=\infty\), and there are \(m\) such poles, each of order \(N\) with \(w\) vanishing simply. With \(v=1/t\) small, \(w^m=A(v)\) and \(A'(0)=1\), so \(v\) is a holomorphic function of \(w^m\) with a simple zero in that argument. The other equation gives \[
+                  z=w^{-N} H(w^m),\qquad H(0)\ne0
+\] with \(H\) holomorphic for each choice of branch. Indeed \(z^m=v^{-N}(v-c)^s\). A term of exponent \(-1\) would require \(m\mid (N-1)=s\), impossible. Thus every residue in (1) vanishes, while all the poles have \(\mu=N>1\). The component \(E\) must contain a pole of \(z\) by properness over the exterior including infinity. This contradicts (1), so (3) cannot rotate.
+
+\clearpage
+
+\subsection{Scope of the example}\label{scope-of-the-example}
+
+The preimages of the two open sides of \(|t|=1\) are each connected. The two local winding vectors on either side generate both shifts. The circle lifts to \(m\) components, since its winding vector \((1,-1)\) has order \(m\). Formula (3) with \(w=\bar z\) traverses one of them. Thus this component does not separate the normalization, as the others still join the two sides. The generic \(z\) fiber has \(N\) blocks of size \(m\) given by the values of \(t\) in (4). Consequently neither the nonseparating double transitivity criterion of \#16181 nor a rational parametrization applies.
+
+All poles are eligible for the initial exterior order test. The two divisors of the tangent pole test are \(B_z=N z^*[0]\) and \(B_w=N w^*[0]\). For \(G=dw/dz\) the table gives local orders and the coefficient of \(B_w\wedge(B_z+\operatorname{div}G)\). Use \(A'(t)=(1-ct)^{s-1}(1-Nct)\). Outside the table all three orders vanish.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(t\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+number
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\operatorname{ord}dz\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\operatorname{ord}dw\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+minimum
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(0\) & \(m\) & \(0\) & \(-N-1\) & \(-1\) \\
+\(\infty\) & \(m\) & \(-N-1\) & \(0\) & \(N\) \\
+\(c\) & \(m\) & \(m-1\) & \(s-1\) & \(s-m\) \\
+\(1/c\) & \(m\) & \(s-1\) & \(m-1\) & \(0\) \\
+\(1/(Nc)\) & \(m^2\) & \(1\) & \(0\) & \(-1\) \\
+\(Nc\) & \(m^2\) & \(0\) & \(1\) & \(0\) \\
+\end{longtable}
+}
+
+Thus \(\deg G=2mN\), while \(\deg(B_z\vee B_w)=2mN^2\) and the refined minimum has degree \(2m(s-m)>0\). Both necessary inequalities hold. The obstruction here comes from retaining the coefficient at exponent one.
+
+\par\bigskip
+\section{Rigidity of every rational lemniscate under vortex-patch rotation}\label{rigidity-of-every-rational-lemniscate-under-vortex-patch-rotation}
+
+This gives a partial solution to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15978}{PC-91642}. A common rational parameter for the two coordinates supplies simultaneous inverse sheets. At each boundary crossing a pair of Cauchy residues is exchanged with a change of sign. The argument uses the boundary identity and jump rule of \href{https://github.com/gitchw/physics-commons-contributions/blob/1c6a0e9c23d0b71ccdef2a7217df2c314dc3e7dc/pc91642/proof.md}{\#16181, \S{}\S{}2--3} and requires no permutation-group hypothesis.
+
+\textbf{Theorem.} Let \(D\) be a bounded simply connected domain with smooth Jordan boundary \(\Gamma\) and centroid zero, with vorticity one inside and zero outside and no imposed flow. Suppose the velocity relative to uniform rotation is tangent along \(\Gamma\). If a nonconstant rational function takes \(\Gamma\) into a generalized circle on the Riemann sphere, then \(D\) is a disk.
+
+In particular the conclusion holds for \(|R(z)|=r\) with \(R\) rational, \(0<r<\infty\), even if \(|R(\infty)|=r\). It is enough for \(\Gamma\) to lie on the level. The remaining level set can have other components. An equivalent hypothesis in terms of function fields is given at the end.
+
+\subsection{1. The boundary identity}\label{the-boundary-identity}
+
+Choose a fractional linear transformation of the values so that the resulting nonconstant rational function \(T\) maps \(\Gamma\) into the extended real line. By a further real fractional linear transformation we can take \(a=T(\infty)\) to be either nonreal or infinity. Write \(T^*(w)=\overline{T(\bar w)}\), and use the same star convention for other functions. In the complex coordinates \(z=x+iy\), \(w=x-iy\), the real boundary then lies on \[
+                        T(z)=T^*(w)=t .
+\] Take the compact normalization \(X\) of the unique irreducible component carrying the entire boundary. As in \S{}2 of \#16181, a smooth algebraic graph is real analytic by Puiseux expansions and Taylor estimates of all orders, and analyticity extends one irreducible factor from an arc to the whole boundary. Distinct factors cannot share an arc. Reflection \((z,w)\mapsto(\bar w,\bar z)\) preserves this component and lifts to the normalization. The selected branch gives a regular lifted oval on which both projections are locally unramified and have the same degree on \(X\) by reflection.
+
+Assume a nondisk. By \href{https://arxiv.org/abs/1908.01722}{Gómez-Serrano, Park, Shi and Yao, Theorem 2.2}, we may take \(\lambda=1-2\Omega\in(0,1)\). With the boundary oriented counterclockwise, set \[
+ C(z)=\frac1\pi\int_D\frac{dA(v)}{z-v},\qquad
+ I(z)=\frac1{2\pi i}\oint_\Gamma\frac{\bar v\,dv}{v-z},\qquad f=I|_D .
+\] Cauchy--Pompeiu gives \(I=-C\) outside and \(f=\bar z-C\) inside. In particular \(C(z)=M/z+O(z^{-2})\) at infinity, \(M=|D|/\pi>0\). Locally the two Cauchy determinations extend across \(\Gamma\), with interior minus exterior equal to the Schwarz branch \(w\) by deforming the contour across its simple kernel pole. The complex velocity is \(i\overline C/2\), so the normal condition gives \(\operatorname{Re}(f\,dz)=\lambda\operatorname{Re}(w\,dz)\) on \(\Gamma\). Continuing this identity gives \[
+                f(z)\,dz+f^*(w)\,dw=\lambda\,d(zw)
+ \tag{1}
+\] on the lifted collar.
+
+\subsection{2. Pairing the crossings}\label{pairing-the-crossings}
+
+Write \(k\) for the local degree of \(T\) at infinity. Take a small sector at \(t=a\) away from the real axis and set \(s=(t-a)^{1/k}\) if \(a\) is finite, \(s=t^{-1/k}\) otherwise. List all inverse sheets \(z_i(t)\) of \(T\) and \(w_j(t)\) of \(T^*\). Call a label infinite or finite according to its limit on this starting sector. The designation stays attached to the label along any continuation. There are infinite \(z\) labels. An infinite \(w\) label is possible only for \(a=\infty\). Infinite labels have expansions \(z_i=b_i/s+O(1)\) or \(w_j=a_j/s+O(1)\) with nonzero coefficients. Finite labels approach their limiting point with leading deviation a nonzero constant times \(s^{k/l}\), where \(l\) is the local degree of the corresponding rational function at that point. These are convergent Puiseux expansions by the local power map description. In all residues at \(s=0\) use a common parameter \(s=\xi^e\) resolving the sheets, and divide ordinary residues by \(e\).
+
+Fix \textbf{any} pole \(p\) of \(z\) on \(X\). It is over \(t=a\). Pick one local branch above the starting sector approaching \(p\), corresponding to a pair of labels, at least the first infinite. Choose a path on \(X\) from that branch to a generic point of the lifted oval, and project to the \(t\)-sphere. Avoid all critical values of \(T,T^*\) and the values \(\infty,a,\bar a\), removing their finitely many preimages on \(X\) when choosing the path. One may also avoid the singularities of the plane model and their fibers. The punctured normalization is connected. Arrange finitely many transverse real-axis crossings, continuing slightly beyond the endpoint, by using piecewise analytic arcs in unramified charts. All the inverse sheets can be followed along this single projected path.
+
+At each real-axis crossing, each \(z_i\) meeting \(\Gamma\) is paired with the unique \(w_j=\bar z_i\), and conversely for \(\bar\Gamma\). Locally \(w_j(t)=\overline{z_i(\bar t)}\) and the real axis parametrizes the two contours because the maps are unramified there. Thus the two labels have opposite interior and exterior status immediately before the crossing and exchange these statuses afterwards. Simultaneous pairs are disjoint, so can be processed in any order. The initially chosen pair occurs among the crossings by the choice of endpoint.
+
+\subsection{3. A residue exchange}\label{a-residue-exchange}
+
+At any time between crossings take the \textbf{ordinary current-side} germs \(I(z_i)\) and \(I^*(w_j)\) and continue them \textbf{backward} along the path so far to the starting sector. Write \(F_i,H_j\) for the resulting functions there, and put \[
+                 U_i=\operatorname{Res} F_i\,dz_i,\qquad
+                 V_j=\operatorname{Res} H_j\,dw_j .
+\] These are normalized residues at \(s=0\). Initially each residue is \(M\) for an infinite label and zero for a finite label. Indeed \(-C(z)\,dz\) has residue \(M\) at infinity, and finite starting limits give holomorphic germs, using the local extension even if the limit is on the contour.
+
+At a crossing \((i,j)\) put \(\epsilon=1\) if \(z_i\) enters the interior and \(-1\) if it leaves. The jump rule replaces the two transported functions by \[
+                 F_i+\epsilon w_j,\qquad H_j-\epsilon z_i .
+ \tag{2}
+\] All other labels outside the pair are unaffected by this update. Thus the functions always have convergent Laurent series in the common power parameter. Just before the crossing, continuing (1) back along the same path gives \[
+ \left(F_i+\frac{1+\epsilon}{2}w_j\right)dz_i+
+ \left(H_j+\frac{1-\epsilon}{2}z_i\right)dw_j
+                         =\lambda\,d(z_iw_j).
+ \tag{3}
+\] Indeed one side already uses its interior germ and the other requires its Schwarz correction. All formulas here use the starting-sector labels, including the factors added at this crossing.
+
+Let \(r_{ij}=\operatorname{Res} w_j\,dz_i=-\operatorname{Res}z_i\,dw_j\). Taking residues in (3) gives \(U_i+V_j+\epsilon r_{ij}=0\). Thus by (2) the new residues are \[
+                  U_i'=-V_j,\qquad V_j'=-U_i .
+ \tag{4}
+\] In particular every residue is real and every currently interior label has zero residue. The latter follows by induction since the two statuses exchange and every infinite label starts outside.
+
+\subsection{4. Mixed crossings}\label{mixed-crossings}
+
+Call a crossing mixed if exactly one label is infinite. At each mixed crossing before the first pair of infinite labels, or throughout if no such pair occurs, the finite label has starting limit zero. To see this, induct on those mixed crossings. Suppose \(z_i\) is infinite and \(w_j\) tends to \(b\). All earlier corrections to \(F_i\) were finite branches tending to zero by induction. Thus \(F_i=o(1)\), while \(H_j=O(s^{-1})\) by (2). We have \(dz_i/ds\sim-b_i s^{-2}\) and \(dw_j/ds=O(s^{-1+k/l})\). Comparing the \(s^{-2}\,ds\) terms of (3) gives \[
+                  \left(\frac{1+\epsilon}{2}-\lambda\right)b=0 .
+\] Hence \(b=0\). The other case follows by interchanging the lists and reversing \(\epsilon\).
+
+At least one crossing involves an infinite label by construction. The first such crossing must be mixed since every infinite label starts outside and two exterior labels cannot be paired. Consider the first mixed one, taking \(z_i\) infinite by symmetry. It is still exterior, so \(\epsilon=1\), \(F_i=-C(z_i)\) and \(H_j\) is bounded since all earlier corrections involved only finite labels. With \(\mu=l/k>0\), write \(z_i\sim c\,w_j^{-\mu}\), \(c\ne0\). Equation (3) becomes \[
+     H_j=\lambda z_i+\big((\lambda-1)w_j+C(z_i)\big)
+                                 \frac{dz_i}{dw_j}.
+\] For \(\mu>1\) the term of order \(w_j^{-\mu}\) has nonzero coefficient \((\lambda+(1-\lambda)\mu)c\). For \(\mu<1\) the leading term is \(-M\mu/w_j\). Both contradict boundedness. Thus \(l=k\).
+
+This fixes the local degree at zero for both \(T\) and \(T^*\), independent of the labels. Every mixed crossing in this initial portion therefore pairs a simple pole in \(s\) with a simple zero in \(s\), so \(r_{ij}\ne0\). Since the interior residue is zero, the exterior residue before that crossing is nonzero by (3), and the same holds after the crossing by (4). It follows inductively that every currently exterior infinite label has nonzero real residue up to the first crossing of two infinite labels.
+
+\subsection{5. No crossing pairs two infinite labels}\label{no-crossing-pairs-two-infinite-labels}
+
+If a crossing ever pairs two infinite labels, necessarily \(a=\infty\). At the first such crossing one residue is zero and the other is nonzero real. Thus (3) forces \(r_{ij}\) to be nonzero real. But this pair lies on a branch at \((\infty,\infty)\) fixed by the antiholomorphic involution \((z,w)\mapsto(\bar w,\bar z)\). Indeed \(T(z)=T^*(w)\) has exactly \(k\) local branches there, with \(w/z\) tending to distinct numbers of modulus one. This follows by taking local \(k\)th roots of the reciprocals of the two functions at infinity. Reflection sends the limiting slope \(d\) to \(1/\bar d=d\) and hence fixes each branch. At this point on the normalization, conjugation of residues gives \[
+                 \overline{\operatorname{Res} w\,dz}
+                   =\operatorname{Res} z\,dw=-\operatorname{Res} w\,dz .
+\] These are the same residues as in the starting-sector calculation since \(s\) is a local parameter on this branch. Thus \(r_{ij}\) is purely imaginary, a contradiction.
+
+\subsection{6. Conclusion and function fields}\label{conclusion-and-function-fields}
+
+The pair chosen at \(p\) does cross. Its \(z\) label is infinite, so its \(w\) label must be finite. By \S{}4, \(w(p)=0\) and the local degree of \(T^*\) at zero equals \(k\). Hence \(w\) has a zero of the same order as the pole of \(z\) at \(p\), by \(T(z)=T^*(w)\). This holds at every pole of \(z\). Reflection gives the reverse cancellation at every pole of \(w\). Thus \(zw\) is holomorphic on the compact normalization and is constant. On \(\Gamma\) this makes \(|z|\) constant, the desired contradiction.
+
+\textbf{Corollary.} For the algebraic boundary in PC-91642, the same conclusion holds if the intersection \(\mathbb C(z)\cap\mathbb C(w)\) inside \(\mathbb C(X)\) contains a nonconstant function.
+
+Indeed let \(\sigma\) be reflection on \(X\) and define \(h^\#(p)=\overline{h(\sigma p)}\). This conjugate-linear involution interchanges the two coordinate fields, hence preserves their intersection. For nonconstant \(h\) in the intersection at least one of \(h+h^\#\) and \(i(h-h^\#)\) is nonconstant. Both are fixed by the involution, so their values on the lifted oval belong to the extended real line. The nonconstant one is a rational function of \(z\) and the theorem applies. Conversely a nonconstant rational \(T\) real on the oval gives \(T(z)=T^*(w)\) in the intersection by continuation.
+
+The common-parameter argument does not give a conclusion for curves whose two coordinate fields meet only in the constants.
+
+\end{document}
