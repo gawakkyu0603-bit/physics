@@ -8,7 +8,11 @@ The smallest limiting value of the normalized hidden shear is about 81.522 perce
 
 The profile and lower limit apply to this normalization and physical model. The same limits hold when the second moment channel must vanish exactly.
 
-[Paper](paper/main.pdf) · [Submitted text](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/fb142f4afec2ab20733797e2a00f57629390eebe/OpenRSI-Physics/physics-commons-pc91597) · [Reproduction instructions](submitted-materials/README.md)
+[Paper](paper/main.pdf) · [Text with the phase correction](submission.md) · [Original commit](https://github.com/gawakkyu0603-bit/physics/tree/fb142f4afec2ab20733797e2a00f57629390eebe/OpenRSI-Physics/physics-commons-pc91597) · [Reproduction instructions](submitted-materials/README.md)
+
+## Phase convention
+
+In (1), with $\delta=d_0 e^x e_N$, the minimizing phase $x_c/\Lambda$ modulo one lies in $[0.431675142549,0.431675142550]$. Measured downwards from $d_0$ as in Section 2 of certificate.md, the distance in periods is $[0.568324857450,0.568324857451]$. The program prints the downward distance. The value of the ratio and the paper are unchanged.
 
 ## Research and verification
 

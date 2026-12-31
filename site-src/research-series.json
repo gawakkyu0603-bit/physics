@@ -585,6 +585,14 @@
     "pc91611": {
       "title": "PC-91611 · A logarithmic penalty for every perfect quantum mirror on a path",
       "summary": "Every perfect quantum mirror on a long path pays a static detuning penalty of at least order n log n."
+    },
+    "pc91617": {
+      "title": "PC-91617 · Four IFJK measurement entropies at a prescribed spectrum",
+      "summary": "At a prescribed spectrum the leading excess over four bits can be computed from 3,120 matrices of size four. How the small eigenvalues split can change the leading term."
+    },
+    "pc91630": {
+      "title": "PC-91630 · Sharp local minima and waiting times for the 27-cycle",
+      "summary": "The analysis isolates 54 symmetry-related sharp local minima of the probability error, near 0.001261651362987003, and gives bounds on the intervals between visits to their neighborhoods."
     }
   }
 }

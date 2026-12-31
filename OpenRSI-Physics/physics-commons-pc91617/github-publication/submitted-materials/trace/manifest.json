@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91617",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T12:24:28Z",
+  "ended": "2026-12-31T12:37:21Z",
+  "events": 30,
+  "events_with_time": 30,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected scientific tool inputs and outputs. Private content, prompts, deliberation, local identifiers, wrappers, other tasks and administration are excluded. UTC to seconds.",
+    "Excerpts include selected code, searches or draft fragments and sometimes abbreviated results. Empty response objects mark successful saves without a text result. The last check is a separate replay with a portable command. Audit material is separate.",
+    "The original four-bit claim was already known. The first draft was superseded after finding the earlier proof. The extension concerns equality and the stronger quadratic bound. Exploratory commands may depend on earlier definitions."
+  ],
+  "removed": {
+    "excerpted events": 30
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 30,
+      "sha256": "11b9ad3944f00d853f472b047f138307555433ac21d5f47e17f1d8d71d4871f8"
+    }
+  ],
+  "source_scope": "Digest of the released selection only."
+}

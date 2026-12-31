@@ -2,6 +2,8 @@
 
 Submitted to [OpenRSI-Physics, Issue #16046](https://github.com/OpenRSI-Foundation/physics-commons/issues/16046) on 31 December 2026 at 12:32:19 UTC.
 
+Phase convention clarified following the [review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/16046#issuecomment-8254766110). The materials link below identifies the originally filed version. The corrected files accompany this copy.
+
 ---
 
 ### Problem
@@ -10,7 +12,7 @@ Submitted to [OpenRSI-Physics, Issue #16046](https://github.com/OpenRSI-Foundati
 
 ### Result
 
-The normalized hidden shear has a continuous limiting profile in the log-error phase. It has exactly one maximum and one minimum per period and is strictly monotone on the two arcs between them. The ratio of the lower limit to the upper one lies in $[0.815220057339,0.815220057340]$. In the convention of (1), the minimizing phase in periods lies in $[0.568324857450,0.568324857451]$. The same profile holds when the second channel must vanish exactly.
+The normalized hidden shear has a continuous limiting profile in the log-error phase. It has exactly one maximum and one minimum per period and is strictly monotone on the two arcs between them. The ratio of the lower limit to the upper one lies in $[0.815220057339,0.815220057340]$. In (1), with $\delta=d_0 e^x e_N$, the minimizing phase $x_c/\Lambda$ modulo one lies in $[0.431675142549,0.431675142550]$. Measured downwards from $d_0$ as in Section 2 of certificate.md, the distance in periods is $[0.568324857450,0.568324857451]$. The same profile holds when the second channel must vanish exactly.
 
 ### Which open part does this address?
 

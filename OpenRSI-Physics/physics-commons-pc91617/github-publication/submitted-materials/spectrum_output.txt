@@ -1,0 +1,3 @@
+Phase tuples: 1024. Support choices per tuple: 3120
+Singular cases by positive eigenvalues: {(2, 2, 2): 1024, (2, 3, 3): 1280, (2, 2, 3): 64}
+32 eigenvector comparisons passed. Numerical diagnostics only.
