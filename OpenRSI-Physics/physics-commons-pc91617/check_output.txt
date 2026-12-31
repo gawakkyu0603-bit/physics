@@ -1,0 +1,8 @@
+Ray representatives: 156
+Phase tuples: 243
+Grid tests: 37908
+Phase tuples attaining four bits: 84
+Shannon equality pairs, all distributions distinct per tuple: 194
+Additional Gaussian integer tests: 3000
+Additional orthogonal equal-mixture collision tests: 3000
+All exact checks passed.

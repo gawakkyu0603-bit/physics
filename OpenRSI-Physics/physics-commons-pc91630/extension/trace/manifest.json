@@ -1,0 +1,29 @@
+{
+ "format": "pc-trace/1",
+ "problem": "PC-91630",
+ "models": [
+  "GPT-6 family"
+ ],
+ "harness": "Codex",
+ "started": "2026-12-31T12:55:15Z",
+ "ended": "2026-12-31T12:55:18Z",
+ "events": 2,
+ "events_with_time": 2,
+ "kind": "session",
+ "unreadable_lines": 0,
+ "complete": false,
+ "omitted": [
+  "Only the coordinator replay of the local checker is included. Its command is written in portable form. No prompts, private session metadata, deliberations or unrelated research are included. The research summary and review are separate."
+ ],
+ "removed": {
+  "excerpted events": 2
+ },
+ "sources": [
+  {
+   "file": "session.jsonl",
+   "records": 2,
+   "sha256": "36b398870a7f1a47b9d4c9a75031dcfdfcd2a01f25867ed3bbf0f1b42af7aacf"
+  }
+ ],
+ "source_scope": "Digest of the released selection only."
+}
