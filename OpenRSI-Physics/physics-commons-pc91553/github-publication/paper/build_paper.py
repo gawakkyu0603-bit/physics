@@ -1,0 +1,75 @@
+"""Build the paper from the submitted Markdown with Pandoc and Tectonic."""
+from pathlib import Path
+import re, subprocess
+f=Path(__file__).resolve().parent
+src=f.parent/'submitted-materials'
+def latex(md):
+    return subprocess.check_output(['pandoc','--from=markdown+tex_math_dollars-implicit_figures','--to=latex','--wrap=none','--no-highlight','--top-level-division=section'],input=md.encode()).decode()
+doc=r"""\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Balanced Dyck adsorption with few attractive or neutral sites},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries STATISTICAL PHYSICS / ADSORPTION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Balanced Dyck adsorption\\with few attractive or neutral sites\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 08:07:56 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091553/}{PC-91553}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15807}{Issue \#15807}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+"""
+url="https://github.com/gawakkyu0603-bit/physics/blob/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553/"
+n=91553
+files=['proof.md', 'holes.md', 'few.md']
+
+for i,name in enumerate(files):
+    md=(src/name).read_text('utf8')
+    if not i:
+        md=md.split('\n',1)[1].strip()
+        md=re.sub(r'^Yohtaro Soga[^\n]*\n','',md).strip()
+        md=re.sub(r'^## ','# ',md,flags=re.M)
+    else:
+        doc+=r'\clearpage'+'\n'
+    md=re.sub(r'\]\((?!https:)([\w./-]+)\)',lambda m:']('+url+m[1]+')' if (src/m[1]).is_file() else m[0],md)
+    if n==91547:
+        md=md.replace(r'Clock remainder for $0<t\le k^2$','Clock remainder through the diffusive time').replace(r'A period-independent bound for $t\ge k^2$','A period-independent bound at later times')
+    if n==91570:
+        md=md.replace(r'The product and the mixture for $N\ge84$','The product and the mixture for sizes 84 and above')
+    if n==91565:
+        md=md.replace(r'H=I+L,\quad',r'H=I+L,\qquad').replace(r's^{m+1/2},\quad',r's^{m+1/2},\,').replace(r'pmatrix},\quad H=I+L,\qquad',r'pmatrix},\, H=I+L,\,').replace('The accompanying check_spheres.py','The script check_spheres.py')
+    md=re.sub(r'(\\tag\{[^}]+\})\s*(\\end\{aligned\})',r'\2\1',md)
+    body=latex(md).replace('–','--').replace('—','---').replace('é',r"\'{e}").replace('ô',r'\^{o}').replace('§',r'\S{}')
+    body=re.sub(r'\\href\{(https:[^}]+)\}',lambda z:z[0].replace(r'\_','_'),body)
+    body=body.replace(r'\passthrough',r'\mbox')
+    if n==91548 and name=='extension.md':
+        body=r'\begingroup\setlength{\parskip}{.28em plus .10em minus .10em}\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}'+'\n'+body+'\n'+r'\par\endgroup'
+    if n==91549:
+        if name=='README.md':
+            body=body.replace(r'\section{Reproduction}',r'\small\section{Reproduction}')+'\n'+r'\normalsize'+'\n'
+        body=body.replace("p=F'(y),\\quad \\lambda=rw,\\quad z=y^2t,\\quad","p=F'(y),\\quad \\lambda=rw,\\quad z=y^2t,\\]\n\\[")
+        body=body.replace(r"\qquad 0<p'/p\le.051,\qquad",r"\]\[0<p'/p\le.051,\qquad")
+        body=body.replace(r'M\int_J w_{k,N}<m\int_{I_\pm}',r'M\int_J w_{k,N}<\allowbreak m\int_{I_\pm}').replace('in either respective case','in each case')
+    assert not re.search(r'\]\(https://github.com/gawakkyu',body)
+    doc+=body+'\n'
+doc+=r'\end{document}'+'\n'
+(f/'main.tex').write_bytes(doc.encode())
+subprocess.run(['tectonic','--keep-logs','main.tex'],cwd=f,check=True)
+(f/'main.pdf').replace(f/'body.pdf')
+(f/'main.log').replace(f/'body.log')

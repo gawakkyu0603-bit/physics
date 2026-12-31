@@ -1,0 +1,448 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Balanced Dyck adsorption with few attractive or neutral sites},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries STATISTICAL PHYSICS / ADSORPTION\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Balanced Dyck adsorption\\with few attractive or neutral sites\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 08:07:56 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091553/}{PC-91553}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15807}{Issue \#15807}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\section{The two results}\label{the-two-results}
+
+For \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15693}{Physics Commons PC-91553, proposal 15693}, let \(T\) be the period in pairs of steps. An attractive residue gives weight \(1+w\) to a visit to zero at positive even time, all other visits have unit weight. For \(k\) attractive sites set \(B_{T,k}=\{\lfloor iT/k\rfloor:0\le i<k\}\). Write \(w_c\) for the first positive-free-energy threshold in the question.
+
+\textbf{Theorem 1.} For every fixed \(k\ge1\) there exists \(T_k\) such that for every integer \(T\ge T_k\), every \(k\)-site set \(A\) satisfies \(w_c(A)\le w_c(B_{T,k})\), strictly unless \(A\) is a translate of \(B_{T,k}\).
+
+\textbf{Theorem 2.} The same conclusion holds for each fixed number \(h=T-k\) of neutral sites and all sufficiently large \(T\) depending on \(h\). The \href{https://github.com/gawakkyu0603-bit/physics/blob/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553/holes.md}{second proof} uses a different interaction derived from the full circulant resolvent.
+
+The cutoffs are existential. The case in which both counts grow without bound and the general finite-period question remain unresolved here. The fixed-count assertions cover all sufficiently large periods in every residue class.
+
+We use Zhang and Cui's \href{https://github.com/DelicateNorman/periodic-dyck-adsorption/blob/671e94659a0cc499d4d8e39bc13a0258c06354e3/proof.md}{pinned note, \S{}\S{}1--2}, abbreviated ZC. In particular \(w_c(A)=1/r(A)\), where \(r(A)\) is the Perron root of the directed matrix
+
+\[
+ M(A)_{ab}=\sum_{\substack{l\ge1\\l\equiv b-a\bmod T}}K(l),\qquad
+ K(x)=\frac{\Gamma(x+1/2)}{\sqrt\pi\,\Gamma(x+2)}.
+\]
+
+The omission of \(l=0\) matters. The identity follows by expanding each eligible weight and allowing arbitrary unmarked visits between marks. ZC prove exact optimality for \(k\mid T\), for \(k\le3\), and up to \(T=14\). Their relative bound for large mean spacing alone does not compare the integer roundings.
+
+\section{1. Why a positional Hessian suffices}\label{why-a-positional-hessian-suffices}
+
+Use \(q\) sites on a circle of length \(q\), written \(s_i=i+x_i\), \(x_{i+q}=x_i\), with \(g_i=s_{i+1}-s_i>0\). Functions below are invariant under translating all sites and cyclically relabeling them. For mesh parameter \(m=T/q\), admissible integer configurations have \(m s_i\) integral and \(s_0=0\) after translation.
+
+We record an elementary rounding argument. Suppose the objectives to minimize, denoted by \(f_m(x)\), are twice continuously differentiable in a fixed neighborhood of zero, with Hessians converging uniformly there to the Hessian of a \(C^2\) function \(f\). Suppose also
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Every sequence of minimizers under consideration has \(x\to0\) in the normalization \(x_0=0\).
+\item
+  For all \(i\ne j\), \(\partial_i\partial_j f(0)<0\).
+\end{enumerate}
+
+Then for sufficiently large \(T\) the rounded configuration \(B_{T,q}\) is optimal and unique up to translation. The same reasoning allows another varying parameter when convergence is uniform in it and the chosen minimizers beat or tie the rounded configuration for that parameter.
+
+Indeed the gradient at zero vanishes by symmetry, and translation invariance gives zero Hessian row sums. Therefore
+
+\[
+ x^\top f''(0)x=\sum_{0\le i<j<q} c_{j-i}(x_j-x_i)^2,
+ \qquad c_l=c_{q-l}>0 .
+ \tag{1}
+\]
+
+On \(x_0=0\) the form is positive definite for \(q\ge2\). The rounded configuration has \(\|x\|=O_q(1/m)\), so uniform quadratic lower and upper bounds imply the same for the minimizers. Write \(d_i=m x_i\). Taylor expansion gives
+
+\[
+ 2m^2(f_m(x)-f_m(0))=d^\top f''(0)d+o(1)
+\]
+
+uniformly for these bounded \(d\). For each \(1\le l<q\), the sum \(\sum_i(d_{i+l}-d_i)^2\) is minimized when all \(m(s_{i+l}-s_i)\) are the two nearest roundings \(\lfloor lm\rfloor,\lceil lm\rceil\). These are integers of prescribed sum \(lT\) and a unit transfer between two differing by at least two reduces the sum of squares by at least two. The floor configuration attains every such minimum simultaneously. Since (1) is a positive combination of these sums, failure at even one distance has a fixed positive penalty. If all distances are rounded, \(|d_i-d_j|<1\) for all pairs. With \(\theta=\max d_i\in[0,1)\) this gives \(m s_i=\lfloor im+\theta\rfloor\). These configurations are translates of the floor configuration. Indeed the fractional parts of \(im\) form the grid of step \(\gcd(T,q)/q\) on the unit interval, and \(\theta\) can be rounded down to that grid without changing any floor. A grid shift is obtained by cyclically relabeling the sites and subtracting an integer. This proves the assertion. A single site is trivial.
+
+\section{2. Sparse scaling}\label{sparse-scaling}
+
+Take \(q=k\ge2\) fixed, \(m=T/k\). For positive real gaps use the objective
+
+\[
+ f_m(x)=\log\rho(M_m(x)),\qquad
+ (M_m(x)v)_i=\sum_{l\ge1} K_m(s_{i+l}-s_i)v_{i+l},
+ \qquad K_m(z)=\sqrt{\pi}\,m^{3/2}K(mz).
+\]
+
+The scaling adds a constant to the original log root. The limit kernel is \(K_\infty(z)=z^{-3/2}\). Indeed the beta integral in ZC gives
+
+\[
+ K_m(z)=\frac2{\sqrt\pi}\int_0^\infty
+ e^{-tz} e^{-t/(2m)}\sqrt{m(1-e^{-t/m})}\,dt.
+\]
+
+The density is bounded above by \(2\sqrt{t/\pi}\) and converges to it. On every region with gaps bounded below by a positive constant, the series and the first two derivatives in \(x\) converge uniformly by dominated convergence, using the geometric sum of \(e^{-ct l}\) for a common lower gap \(c>0\). Positivity and simplicity of the Perron root give the same \(C^2\) convergence for \(f_m\) on compact such regions, by the implicit function theorem.
+
+Minimizers stay off the boundary. The cycle through consecutive sites gives
+
+\[
+ \rho(M_m)\ge\left(\prod_i K_m(g_i)\right)^{1/k},
+ \qquad K_m(g)\ge(g+1/m)^{-3/2}
+\]
+
+by ZC. If any gap tends to zero the bound diverges, since every other gap is at most \(k\), whereas the floor competitor remains bounded. The limiting log root has its unique minimum at equal gaps by the strict log convexity and cyclic averaging argument of ZC, which applies unchanged to \(z^{-3/2}\). Thus all minimizing sequences approach equal spacing. It remains to prove the strict signs in (1). This is precisely where convexity of the real-gap objective alone would be insufficient.
+
+\section{3. A transfer representation for the Hessian}\label{a-transfer-representation-for-the-hessian}
+
+First use a finite positive mixture of exponentials \(K_*(z)=\sum_a \mu_a e^{-t_a z}\) with distinct \(t_a>0\) and positive weights. Denote the gap matrix obtained with this kernel by \(M_*\). Write
+
+\[
+ E=\operatorname{diag}(e^{-t_a}),\quad
+ L=\operatorname{diag}(t_a),\quad b_a=\sqrt{\mu_a}\,e^{-t_a/2},
+ \quad D(w)=E+wbb^\top .
+\]
+
+For \(u_i=g_i-1\) consider the ordered product of the \(k\) matrices \(D(w)e^{-u_i L}\) and let \(\Psi(u,w)\) be the logarithm of its Perron root. Then
+
+\[
+ \Psi(u,w)=0\quad\text{when}\quad w=1/\rho(M_*).
+ \tag{2}
+\]
+
+For a direct verification take a positive vector \(c=wM_*c\) and set
+
+\[
+ z_i=w\sum_{l\ge0}e^{-(s_{i+l}-s_i)L}b\, c_{i+l}.
+\]
+
+This series converges geometrically. We have \(c_i=b^\top e^{-u_i L}z_{i+1}\) and \(z_i=D(w)e^{-u_i L}z_{i+1}\). The cyclic relation supplies a positive fixed vector of the product, proving (2).
+
+At equal gaps put \(v=(I-E)^{-1}b\), \(w=(b^\top v)^{-1}\). Then \(Dv=v\), and \(D\) is positive definite with positive entries. Its top eigenvalue is one, with unit vector \(\phi=v/\|v\|\). Write \(\lambda_a\in(0,1)\) and \(\phi_a\) for the remaining eigenvalues and orthonormal eigenvectors, counted with multiplicity. At this point
+
+\[
+ \Psi_w=k(b^\top\phi)^2=k/(w^2\|v\|^2).
+\]
+
+The Hessian in the gap variables of \(\Psi\) at fixed \(w\) is circulant with entries at forward separation \(d\in\{0,\dots,k-1\}\) equal to
+
+\[
+ C_d=\sum_a |\phi_a^\top L\phi|^2
+      \frac{\lambda_a^d+\lambda_a^{k-d}}{1-\lambda_a^k}.
+ \tag{3}
+\]
+
+Here and below the sum over \(a\) in spectral formulas excludes the top eigenvector. To verify (3), write \(P\) for the product and \(P_i,P_{ij}\) for its derivatives. At zero \(P=D^k\) and the first derivative of the eigenvalue is \(-\phi^\top L\phi\) for every \(i\). The mixed second derivative of its logarithm is
+
+\[
+ \phi^\top P_{ij}\phi-(\phi^\top L\phi)^2+
+ \sum_a\frac{(\phi^\top P_i\phi_a)(\phi_a^\top P_j\phi)
+                  +(\phi^\top P_j\phi_a)(\phi_a^\top P_i\phi)}
+                {1-\lambda_a^k}.
+\]
+
+This follows by differentiating the normalized eigenvector equation on the orthogonal complement of \(\phi\) at the base point. For \(i\le j\) the first two terms together give \(\sum_a|\phi_a^\top L\phi|^2\lambda_a^{j-i}\), also valid on the diagonal by the second derivative \(L^2\). Since \(P_i=-D^{i+1}LD^{k-1-i}\), the two numerators carry powers \(k-(j-i)\) and \(k+(j-i)\). Combining the three contributions proves (3).
+
+The first derivatives in the position variables vanish. Differentiating (2) twice, the positional Hessian of \(\log\rho(M_*)\) therefore equals the positional Hessian of \(\Psi\) divided by \(w\Psi_w\). The latter positional differentiation takes \(C_d\) to \(2C_d-C_{d-1}-C_{d+1}\) with cyclic indices. For \(1\le d<k\) its negative after division is
+
+\[
+ c_d=\frac{w}{k}\sum_a|\phi_a^\top Lv|^2(1-\lambda_a)^2
+ \frac{\lambda_a^{d-1}+\lambda_a^{k-d-1}}{1-\lambda_a^k}.
+ \tag{4}
+\]
+
+Thus the mixed positional entries have the required sign. To preserve strictness in the limit we still need a uniform lower bound for (4).
+
+\section{4. Passing to the power kernel}\label{passing-to-the-power-kernel}
+
+Take finite atomic approximations of the measure \(2\sqrt{t/\pi}\,dt\). For instance first restrict to \([1/N,N]\), then approximate by positive Riemann sums sufficiently fine that the finitely many matrix entries and their first two positional derivatives at zero differ from their truncated integrals by less than \(1/N\) in absolute value. The integrals here can be taken after summing over jumps, which gives smooth geometric series on each truncated interval. Also approximate the eight scalar integrals
+
+\[
+ \int \frac{t^i e^{-t}}{1-e^{-t}}\,d\mu(t)\quad (i=0,1),
+ \qquad
+ \int t^i e^{-jt}\,d\mu(t)\quad (0\le i\le2,\ j=1,2)
+\]
+
+to the same absolute accuracy. All are finite for the full measure. The first two ensure convergence of \(w\) and of \(\gamma=w b^\top L v\) to finite limits with \(w\) strictly positive.
+
+Define \(z=(I-D)Lv\). Its entries are \(b_a(t_a-\gamma)\) and \(z\perp\phi\). Dropping nonnegative terms in (4) gives
+
+\[
+ c_d\ge\frac{w}{k}z^\top D^{d-1}z .
+\]
+
+Now \(\|z\|^2\) and \(z^\top E z\) converge to strictly positive limits by the other scalar integrals, since the limiting measure is not supported at one point. For \(d=1\) the assertion follows directly. For \(d\ge2\), Jensen's inequality for the spectral measure of \(D\) and \(D\ge E\) as quadratic forms give
+
+\[
+ z^\top D^{d-1}z\ge\|z\|^2
+ \left(\frac{z^\top E z}{\|z\|^2}\right)^{d-1}.
+\]
+
+Thus every positional interaction remains strictly positive in (1) for the continuum limit. The convergence of the matrix derivatives and Perron simplicity identify this limit with the Hessian of the log root for \(K_\infty\). Section 1 completes the proof of Theorem 1.
+
+\clearpage
+\section{A fixed number of neutral sites}\label{a-fixed-number-of-neutral-sites}
+
+This proves Theorem 2 in \href{https://github.com/gawakkyu0603-bit/physics/blob/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553/proof.md}{the main note} for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15693}{PC-91553}. Keep \(h=T-k\) fixed and let \(T\to\infty\). We refer to neutral sites as holes. The cases \(h=0,1\) have a single translation class, so assume \(h\ge2\).
+
+The holes of \(B_{T,k}\) are a balanced \(h\)-site set up to translation. Indeed the indicator of \(B_{T,k}\) at residue \(j\) is \(\lceil(j+1)k/T\rceil-\lceil jk/T\rceil\), by counting integers in \([jk/T,(j+1)k/T)\). Its complement is \(\lfloor(j+1)h/T\rfloor-\lfloor jh/T\rfloor\). Thus its sites are \(\lceil iT/h\rceil-1\) for \(1\le i\le h\). All cyclic distances of any fixed index span are rounded, so this is a translate of \(B_{T,h}\) by the grid observation of \S{}1 of the main note.
+
+\subsection{1. Reducing to a centered inverse}\label{reducing-to-a-centered-inverse}
+
+Let \(P\) be the full \(T\times T\) directed matrix of the main note with every site present, and let \(A\) be the complement of a hole set \(H\). Write \(\lambda_A=\rho(P_{AA})\). For some constant \(C_h\) independent of the arrangement,
+
+\[
+ 1-C_h/T\le\lambda_A<1. \tag{5}
+\]
+
+Indeed \(P\) is strictly positive and stochastic. The equal-real-gap lower bound of \href{https://github.com/DelicateNorman/periodic-dyck-adsorption/blob/671e94659a0cc499d4d8e39bc13a0258c06354e3/proof.md}{Zhang and Cui, \S{}3} gives \(\lambda_A\ge\sum_{l\ge1} K(lT/(T-h))\). The same bound follows from averaging real gaps by their \S{}2. This sum equals one at spacing one and has bounded derivative for spacings at least one, since \(|K'(x)|=O(x^{-5/2})\) by the beta integral. This proves (5).
+
+Let \(z\) run over the \(T\)th roots of unity. The Fourier multiplier of \(P\) is
+
+\[
+ p(z)=\sum_{l\ge1} K(l)z^l
+     =\frac{1-\sqrt{1-z}}{1+\sqrt{1-z}}
+\]
+
+with the principal square root. The multiplier at one is exactly one. For real \(\lambda\) in the range (5), define \(G_\lambda\) by using multiplier \(1/(\lambda-p(z))\) on the other modes and zero at one. Write \(G_\lambda(d)\) for its entry at directed distance \(d\), and \(D_\lambda=G_\lambda(0)\). Indeed,
+
+\[
+ |1-p(z)|\ge c |1-z|^{1/2}\ge c' T^{-1/2}\quad(z\ne1),
+\]
+
+so these denominators stay away from zero for large \(T\) relative to \(T^{-1/2}\). By the Fourier sum,
+
+\[
+ \sup_d|\partial_\lambda G_\lambda(d)|=O(\log T),\qquad
+ \sup_d|G_\lambda(d)-G_1(d)|=O_h((\log T)/T). \tag{6}
+\]
+
+Here we used \(T^{-1}\sum_{z\ne1}|1-z|^{-1}=O(\log T)\) by the elementary sine bound. Although (5) excludes \(\lambda=1\), the centered inverse itself extends there.
+
+Take a positive right Perron vector of \(P_{AA}\), extended by zero on \(H\). Its image under \(\lambda_A I-P\) is strictly negative on \(H\) and zero elsewhere. Normalize its negative to a probability vector \(b\) on \(H\). The full inverse is \(G_{\lambda_A}-{\bf1}{\bf1}^\top/(T(1-\lambda_A))\). Restricting back to the holes gives
+
+\[
+ (G_{\lambda_A})_{HH} b=c_*(\lambda_A){\bf1},\qquad
+ c_*(\lambda)=\frac1{T(1-\lambda)} . \tag{7}
+\]
+
+This argument uses no symmetry of the directed matrix.
+
+\subsection{2. Noncollision estimates}\label{noncollision-estimates}
+
+Uniformly over the range (5),
+
+\[
+ D_\lambda=1+O_h(T^{-1/2}),\qquad
+ G_\lambda(d)=\tfrac12 b_d+O_h(T^{-1/2})\quad(1\le d<T),
+ \qquad b_d=4^{-d}\binom{2d}{d}.
+ \tag{8}
+\]
+
+To see this, at \(\lambda=1\) use \((1-p(z))^{-1}=\tfrac12+\tfrac12(1-z)^{-1/2}\) for \(z\ne1\). The centered cyclic coefficients for the second function \((1-z)^{-1/2}\) are obtained by subtracting the average over \(0\le d<T\) from
+
+\[
+ L_d=b_d+\sum_{j\ge1}(b_{d+jT}-b_{jT}).
+\]
+
+Indeed insert an Abel factor \(a^l\) in the power series, \(0<a<1\), and subtract the common sum over \(jT\) for \(j\ge1\) before centering. The remaining terms \(a^{jT}(b_{d+jT}-b_{jT})\) converge by domination. The extra part \((a^d-1)\sum_{j\ge1}a^{jT}b_{d+jT}\) tends to zero at fixed \(T\) since it is \(O_T((1-a)^{1/2})\). The sum of the absolute differences without Abel factors is bounded by \(b_T\) by monotonicity and telescoping. The mean of \(b_d\) is \(O(T^{-1/2})\) by \(b_d\asymp(d+1)^{-1/2}\), for example by Stirling's formula. Centering the constant multiplier contributes \(\tfrac12({\bf1}_{d=0}-1/T)\). This gives (8) by (6).
+
+Take an arrangement with \(\lambda_A\le\lambda_B\), where \(B=B_{T,k}\). Since balanced holes have all nonzero separations comparable to \(T\), averaging the \(h\) equations (7) for \(B\) gives \(c_*(\lambda_B)=1/h+O_h(T^{-1/2})\). Hence \(c_*(\lambda_A)\le1/h+O_h(T^{-1/2})\). All off-diagonal entries in (7) are bounded below by \(-O_h(T^{-1/2})\) by (8), so each \(b_i\le 1/h+O_h(T^{-1/2})\). The sum is one, hence also \(b_i\ge1/h-O_h(T^{-1/2})\). Each weighted off-diagonal row sum is therefore at most \(O_h(T^{-1/2})\). By the same lower bound on the other terms and \(b_i\ge1/(2h)\) for large \(T\), every off-diagonal entry is at most \(O_h(T^{-1/2})\). The lower estimate on \(b_d\) in (8) now forces every directed hole separation to be at least \(\epsilon_h T\) for some \(\epsilon_h>0\). This excludes all collisions on the rescaled circle.
+
+\subsection{3. Smooth dependence on hole distances}\label{smooth-dependence-on-hole-distances}
+
+In order to compare different integer roundings, we need two positional derivatives on compact subintervals of \(0<x<1\), where \(x=d/T\). We give an interpolation that agrees exactly at the grid points. Put \(a=(1-\lambda)/(1+\lambda)\) and \(\beta=1-a^2\). For \(\lambda<1\) and \(1\le d<T\),
+
+\[
+ \begin{aligned}
+ G_\lambda(d)=c_*(\lambda)+\frac{2}{(1+\lambda)^2}
+ \left[-\frac{2a\,\beta^{T-1-d}}{1-\beta^T}
+ +\frac1\pi\int_0^\infty
+ \frac{\sqrt s}{s+a^2}\frac{(1+s)^{-1-d}}{1-(1+s)^{-T}}\,ds\right].
+ \end{aligned}\tag{9}
+\]
+
+Indeed
+
+\[
+ \frac{1}{\lambda-p(z)}=\frac1{1+\lambda}
+ +\frac{2}{(1+\lambda)^2}
+ \left(\frac{2a}{1-z-a^2}+\frac1{\sqrt{1-z}+a}\right).
+\]
+
+Use \((\sqrt{X}+a)^{-1}=\pi^{-1}\int_0^\infty \sqrt s\,ds/[(s+a^2)(s+X)]\), obtained by \(s=u^2\) and partial fractions for \(X>0\), then continuation and the limit at zero. Expand \((\beta-z)^{-1}\) in negative powers of \(z\) and \((1+s-z)^{-1}\) in nonnegative powers. On the root grid these yield the two terms in (9), respectively. The integrals are absolutely integrable for \(a>0\) even at the mode \(z=1\). The constant multiplier contributes only on the diagonal. Finally remove the mode at one to get the displayed \(c_*\) term.
+
+Use (9) at \(d=Tx\) to define \(G_\lambda(Tx)\) off the grid. For \(l=1,2\), uniformly on compact subintervals of \((0,1)\) and over (5),
+
+\[
+ \sqrt T\ \partial_x^l G_\lambda(Tx)
+ \ \longrightarrow\
+ \frac{1}{2\pi}\int_0^\infty
+ \frac{(-v)^l v^{-1/2} e^{-xv}}{1-e^{-v}}\,dv .
+ \tag{10}
+\]
+
+In fact \(a=O_h(T^{-1})\), \(1-\beta^T\asymp T a^2\) and \(-\log\beta\asymp a^2\) uniformly for \(a>0\) this small. The scaled derivative of the pole term is \(O(\sqrt T\,a(Ta^2)^{l-1})=o(1)\). Substitute \(v=T\log(1+s)\) in the integral. The remaining density factor after multiplication by \(\sqrt T\) is \(T^{-1/2}\sqrt s/(s+a^2)\) with \(s=e^{v/T}-1\). This is at most \(v^{-1/2}\) and converges to it at every \(v>0\), uniformly in \(\lambda\). The factor \(v^l\) permits dominated convergence at the origin. This proves (10).
+
+Let \(g_{T,\lambda}(x)=\sqrt T G_\lambda(Tx)\) and let \(V(x)\) be the primitive of the \(l=1\) limit in (10) with \(V(1/2)=0\). Then \(V''(x)>0\). We have \(g_{T,\lambda}(x)-g_{T,\lambda}(1/2)\to V(x)\) in \(C^2\) on compact subintervals by (10). The constants \(g_{T,\lambda}(1/2)\) are uniformly bounded by (8) at a nearest grid point and the derivative bound.
+
+\subsection{4. A finite-dimensional comparison at a common spectral parameter}\label{a-finite-dimensional-comparison-at-a-common-spectral-parameter}
+
+For separated configurations of holes let \(G_H(\lambda)\) be the matrix in (7), with the extension (9) on its off-diagonal entries. It is \(D_\lambda I+O_h(T^{-1/2})\) and hence invertible for large \(T\). Put
+
+\[
+ c_H(\lambda)=\left({\bf1}^\top G_H(\lambda)^{-1}{\bf1}\right)^{-1}.
+\]
+
+Equation (7) gives \(c_H(\lambda_A)=c_*(\lambda_A)\). Let \(H_B\) be the balanced hole set. By (6), \(|\partial_\lambda c_{H_B}|=O_h(\log T)\), whereas \(c_*'(\lambda)=1/[T(1-\lambda)^2]\ge T/C_h^2\). Thus \(c_*-c_{H_B}\) is strictly increasing and vanishes at \(\lambda_B\). Every arrangement beating or tying \(B\) must satisfy
+
+\[
+ c_H(\lambda_A)\le c_{H_B}(\lambda_A). \tag{11}
+\]
+
+Now place the \(h\) holes at ordered positions \(s_i\) on a circle of length \(h\) in the coordinates of \S{}1 of the main note, and put \(x_{ij}=(s_j-s_i\bmod h)/h\) for \(i\ne j\). The matrix inverse expansion gives
+
+\[
+ \sqrt T\left(c_H(\lambda)-D_\lambda/h\right)=
+ \frac1{h^2}\sum_{i\ne j}g_{T,\lambda}(x_{ij})+O_h(T^{-1/2}).
+ \tag{12}
+\]
+
+The error holds through two positional derivatives, uniformly on closed regions of positive separation. This follows by the Neumann series around \(D_\lambda I\), since the off-diagonal perturbation and both of its derivatives are \(O_h(T^{-1/2})\). The first-order term in the scalar reciprocal is exactly the sum of these off-diagonal entries divided by \(h^2\).
+
+Subtract the configuration-independent term \((h-1)g_{T,\lambda}(1/2)/h\) on the right of (12) and on the left. The resulting objective converges uniformly with two derivatives to the pair energy \(h^{-2}\sum_{i\ne j}V(x_{ij})\). The latter is uniquely minimized, up to translation, by equal gaps. Indeed for each forward index span \(l\) the mean of \(x_{i,i+l}\) is \(l/h\), and strict Jensen for \(l=1\) forces all gaps to agree. Its mixed positional Hessian entries for distinct sites are strictly negative since the contributions are \(-h^{-4}(V''(x_{ij})+V''(x_{ji}))\).
+
+The noncollision estimate, compactness and (11) therefore imply that every sequence beating or tying the floor configuration tends to equal spacings after rescaling. Apply \S{}1 of the main note with \(q=h\), \(m=T/h\), at the common parameter \(\lambda_A\) of (11). Uniformity of (10)--(12) permits this varying parameter. Only the balanced hole configuration up to translation is possible for all sufficiently large \(T\). Taking complements proves Theorem 2.
+
+\clearpage
+\section{Two or three neutral sites at every period}\label{two-or-three-neutral-sites-at-every-period}
+
+\textbf{Theorem 3.} The comparison for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15693}{PC-91553} is strict outside translations of \(B_{T,k}\) whenever \(T-k\le3\). This holds for all admissible periods.
+
+The cases of at most one hole are immediate. Use the notation of \href{https://github.com/gawakkyu0603-bit/physics/blob/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553/holes.md}{the second proof}, but now work at the specific parameter \(\lambda=\lambda_B=\rho(P_{BB})\in(0,1)\) with no large-period approximation. Write \(R=(\lambda I-P)^{-1}\). It exists because \(p(1)=1\), \(p(-1)<0\), and nonreal roots of unity give nonreal multipliers. In particular \(\det(\lambda I-P)<0\) by conjugate pairing.
+
+For any hole set \(H\) with complement \(A\), Jacobi's complementary minor identity gives
+
+\[
+ \det(\lambda I-P_{AA})=\det(\lambda I-P)\det R_{HH}.
+\]
+
+If \(\det R_{HH}>0\) then \(\lambda_A>\lambda\), since the real characteristic polynomial at \(\lambda\) is negative and is positive far to the right. For the balanced holes \(\det R_{HH}=0\), and \(R_{HH}\) has a positive null vector by the same extension of the Perron vector as in (7) of the second proof.
+
+Put \(a=(1-\lambda)/(1+\lambda)\) and \(\beta=1-a^2\). The computation of (9) there is exact at all \(0<\lambda<1\). Thus on the directed nonzero distances \(1\le d<T\),
+
+\[
+ R_d=-\beta^{-d}f(d),\qquad
+ f(d)=\frac{2}{(1+\lambda)^2}
+ \left[
+ \frac{2a\beta^{T-1}}{1-\beta^T}
+ -\frac1\pi\int_0^\infty
+ \frac{\sqrt s}{s+a^2}\frac{(\beta/(1+s))^d}{(1+s)(1-(1+s)^{-T})}\,ds
+ \right].
+ \tag{13}
+\]
+
+The function \(f\) is strictly increasing and strictly concave on \(d\ge0\) by the integral. Also \(R_0=1/(1+\lambda)-f(0)\), and \(R_d\) is strictly decreasing over the integer distances \(0,\ldots,T-1\) by the separate negative pole and positive cut terms. Write \(D=R_0\).
+
+\subsection{1. Two holes}\label{two-holes}
+
+We have \(D>0\), since otherwise the matrix for the balanced holes could not annihilate a positive vector. Its two off-diagonal entries are then negative, so \(f\) is positive at both central roundings of \(T/2\). For any other unordered pair of gaps \(d,T-d\) the larger gap still gives a positive value of \(f\). If the smaller gives a nonpositive value, the product \(f(d)f(T-d)\) is nonpositive. Otherwise strict concavity of \(\log f\) on its positive interval shows that the product is strictly smaller than at the two central roundings. Thus \(D^2-\beta^{-T} f(d)f(T-d)\) is strictly positive for unbalanced holes. This proves the claim for two holes.
+
+\subsection{2. Three holes}\label{three-holes}
+
+For \(T\le14\) we invoke the finite certificate of \href{https://github.com/DelicateNorman/periodic-dyck-adsorption/blob/671e94659a0cc499d4d8e39bc13a0258c06354e3/proof.md}{Zhang and Cui, \S{}4}. For \(T\ge15\) we prove \(f(1)>0\) below. It follows that all off-diagonal entries are negative, and again the balanced null vector gives \(D>0\).
+
+Let \(d_1,d_2,d_3\) be the cyclic gaps between holes, with sum \(T\). Expanding the determinant gives
+
+\[
+ \det R_{HH}
+ =D^3-D\beta^{-T}\sum_{i=1}^3 f(d_i)f(T-d_i)
+ -\beta^{-T}\prod_{i=1}^3 f(d_i)
+ -\beta^{-2T}\prod_{i=1}^3 f(T-d_i).
+ \tag{14}
+\]
+
+The function \(f(d)f(T-d)\) is strictly concave on \([1,T-1]\) by the product rule, since \(f>0\), \(f'>0\) and \(f''<0\). Both \(\log f(d)\) and \(\log f(T-d)\) are strictly concave there as well. Each sum or product in (14) is therefore maximized at the most equal integer gaps, strictly unless the three gaps differ by at most one. With three gaps all permutations of these roundings are cyclic shifts because at least two entries agree. Such gaps give balanced holes. The determinant vanishes for them and is strictly positive for all other configurations.
+
+\subsection{3. The sign at unit distance}\label{the-sign-at-unit-distance}
+
+First we bound \(a\) for the balanced configuration. The lower bound by equal real gaps from ZC yields
+
+\[
+ \lambda\ge L(T/(T-3)),\qquad L(x)=\sum_{j\ge1}K(jx).
+\]
+
+The beta integral gives log convexity of \(L\) by Hölder and \(L(1)=1\). Also
+
+\[
+ -L'(1)=\frac2\pi\int_0^1 \frac{-u^{1/2}\log u}{(1-u)^{3/2}}\,du
+ =4(1-\log 2).
+\]
+
+For the integral, integrate \(-u\log u\) against the differential of \(2\sqrt{u/(1-u)}\). The remaining integral is \(2\int_0^1(1+\log u)\sqrt{u/(1-u)}\,du=\pi(2-2\log 2)\) by differentiating the beta integral at \((3/2,1/2)\), or by \(u=\sin^2\theta\). Applying the supporting line to \(\log L\) gives
+
+\[
+ a=\tanh(-\tfrac12\log\lambda)
+ \le\frac{6(1-\log2)}{T-3}<\frac{37}{20(T-3)}=:a_*.
+\]
+
+For the last inequality it suffices to retain the terms through degree five in \(2\operatorname{arctanh}(1/3)=\log 2\).
+
+In (13) at \(d=1\), divide the bracket by \(\beta\). Bound the integral using \((1-(1+s)^{-T})^{-1}\le1+1/(Ts)\) by Bernoulli's inequality. The two resulting integrals without the \(1/T\) factor in the second are
+
+\[
+ \frac1\pi\int_0^\infty\frac{\sqrt s}{(s+a^2)(1+s)^2}\,ds=\frac1{2(1+a)^2},
+ \quad
+ \frac1\pi\int_0^\infty\frac{ds}{\sqrt s(s+a^2)(1+s)^2}
+ =\frac{2+a}{2a(1+a)^2}.
+\]
+
+These follow by \(s=u^2\) and partial fractions. Multiplying by \(aT\) gives the sufficient inequality
+
+\[
+ \frac{(T+1)a+2}{2(1+a)^2}
+ < \frac{2T a^2\beta^{T-2}}{1-\beta^T}. \tag{15}
+\]
+
+The left side increases for \(a\le a_*\) since \((T-3)-(T+1)a>0\). The right side decreases in \(a\), as it equals \(2T\beta^{T-2}/\sum_{j=0}^{T-1}\beta^j\) and the weighted mean of \(j\) with weights \(\beta^j\) is at most \((T-1)/2<T-2\). Thus it suffices to check \(a=a_*\).
+
+Put \(u=T-3\), \(b=37/20\). At \(a=b/u\), Taylor bounds through degree three in \(a^2\) for \((1-a^2)^{T-2}\) and \((1-a^2)^T\) give
+
+\[
+ \beta^{T-2}\ge P/u^6,\qquad
+ (1-\beta^T)/(Ta^2)\le Q/u^4,
+\]
+
+where
+
+\[
+ \begin{aligned}
+ P&=(u^2-(T-2)b^2)u^4+
+       (T-2)(T-3)b^4(u^2/2-(T-4)b^2/6),\\
+ Q&=u^4-(T-1)b^2(u^2/2-(T-2)b^2/6).
+ \end{aligned}
+\]
+
+The Taylor remainders have the asserted signs by the nonnegative fourth derivatives. The sufficient polynomial inequality
+
+\[
+ 4(u+b)^2 P-u^3(b(T+1)+2u)Q>0
+\]
+
+follows because all nine coefficients in ascending powers of \(T-15\) are positive. The \href{https://github.com/gawakkyu0603-bit/physics/blob/a45713071ebec3a5010b4ea0dd977c89d40d9de3/OpenRSI-Physics/physics-commons-pc91553/check.py}{exact rational check} computes them by finite multiplication. This proves (15), hence \(f(1)>0\), completing Theorem 3.
+
+\end{document}

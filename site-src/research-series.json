@@ -446,9 +446,25 @@
       "title": "PC-91547 · Periodic trapping at all thresholds near uniformity and a quantitative large-time bound",
       "summary": "Periodic waiting times increase the mean squared distance beyond every integer threshold when the waiting means are sufficiently close to uniform. A separate time bound allows arbitrary contrast in a central range."
     },
+    "pc91548": {
+      "title": "PC-91548 · Strict uphill delay for drift and propulsion growing together under fast rotation",
+      "summary": "With sufficiently fast angular diffusion, uphill escape takes longer on average even when both the applied drift and propulsion grow on the scale of the square root of the rotation rate."
+    },
     "pc91549": {
       "title": "PC-91549 · Strict convexity of all Brownian first-passage quantiles under Poisson resetting",
       "summary": "Every first-passage quantile of a Brownian searcher is strictly convex in the Poisson reset rate. Every mean arrival rank for independent searchers has a unique minimizing rate."
+    },
+    "pc91553": {
+      "title": "PC-91553 · Balanced Dyck adsorption for bounded minority counts and at most three neutral sites",
+      "summary": "Balanced spacing uniquely maximizes the critical adsorption increment up to translation when the number of attractive or neutral sites stays bounded and the period is sufficiently long. With at most three neutral sites this holds at every period."
+    },
+    "pc91564": {
+      "title": "PC-91564 · Strict increase in transverse Stokes flux at every phase offset up to half a period",
+      "summary": "In a channel with sinusoidal slip on both walls, the transverse Stokes flux increases strictly as the patterns shift from alignment to half a period apart."
+    },
+    "pc91565": {
+      "title": "PC-91565 · A uniform force derivative excludes stable circular orbits of like-charged spheres",
+      "summary": "At fixed positive charges, two conducting spheres cannot sustain a radially stable circular orbit at any positive surface gap."
     }
   }
 }

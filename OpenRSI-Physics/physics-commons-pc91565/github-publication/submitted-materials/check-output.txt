@@ -1,0 +1,12 @@
+$ python -B check_spheres.py
+Bernstein tests: 1254 least coefficient, n, j: (Fraction(1177, 30720), 1, 6)
+tail at 44 and contraction ratio: OK
+
+$ python -B audit_spheres.py
+1254 (Fraction(1177, 30720), 1, 6)
+Tail tests 10518338006223151578401961/19342813113834066795298816 273375/340736
+
+$ python -B crosscheck.py
+alternative minimum 1254 (Fraction(1177, 30720), 1, 6)
+44 0.5437853296892161
+45 0.4362237285274018
