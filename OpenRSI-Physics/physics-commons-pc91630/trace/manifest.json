@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91630",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T12:22:15Z",
+  "ended": "2026-12-31T12:34:48Z",
+  "events": 22,
+  "events_with_time": 22,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected scientific tool inputs and outputs. Private content, prompts, deliberation, local identifiers, wrappers, other tasks and administration are excluded. UTC to seconds.",
+    "Excerpts include selected code, searches or draft fragments and sometimes abbreviated results. Empty response objects mark successful saves without a text result. The last check is a separate replay with a portable command. Audit material is separate.",
+    "Early estimates and drafts contain a discarded lower bound from an omitted factor of 27. See the correction and the final check. The final bound uses 27 to the fourth power. Some exploration scripts are fragments using definitions from earlier runs. The data path is shortened to the file name. The final checker also verifies the shifted matrix range."
+  ],
+  "removed": {
+    "excerpted events": 22
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 22,
+      "sha256": "848d4a9605c0903b00a1e0de8f0451e9ac0335f8b1e7bbf10b1d44c8fd227905"
+    }
+  ],
+  "source_scope": "Digest of the released selection only."
+}

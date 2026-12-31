@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91597",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T12:04:43Z",
+  "ended": "2026-12-31T12:18:20Z",
+  "events": 22,
+  "events_with_time": 22,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected scientific tool inputs and outputs for the extension. The earlier work on nonconvergence is excluded. Private content, prompts, deliberation, local identifiers, wrappers and administrative actions are excluded. Times are UTC to seconds.",
+    "Excerpts can be limited to the query, first result title, code fragment, file size or digest. Empty output is marked. The draft is superseded by a replacement argument and a link edit. Use proof.md for the final text. The final replay command uses the package directory."
+  ],
+  "removed": {
+    "excerpted events": 22
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 22,
+      "sha256": "64e68f912bdbf0bf101a5c335daaf9c8d505d97b856afe61daae44df80bff815"
+    }
+  ],
+  "source_scope": "Digest of the published selection only."
+}

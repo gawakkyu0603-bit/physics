@@ -1,0 +1,6 @@
+Upper < 0.001261652
+Residual l1 times 4096 = 613102
+All 13 multiplier splittings verified.
+Block size = 3490 max row error < 1/16
+Lower square > 53063/1347202935000
+0.00019846 < infimum < 0.001261652

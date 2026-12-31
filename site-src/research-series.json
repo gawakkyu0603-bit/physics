@@ -554,6 +554,10 @@
       "title": "PC-91596 · The second-order cost of hiding reverse timing",
       "summary": "For a Markov network with N states, the second term of the inverse performance ratio 2N/R is three halves of log log N."
     },
+    "pc91597": {
+      "title": "PC-91597 · The full phase profile of the hidden zonal shear",
+      "summary": "The smallest limiting value of the normalized hidden shear is about 81.522 percent of its largest. A periodic curve describes the intermediate values."
+    },
     "pc91598": {
       "title": "PC-91598 · Eventual exact optimality of the equally spaced elastic rim",
       "summary": "For sufficiently many elastic rim segments, equal spacing uniquely maximizes the critical Bond number up to rotation and null sets."

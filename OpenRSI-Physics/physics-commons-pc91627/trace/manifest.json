@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91627",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T12:22:02Z",
+  "ended": "2026-12-31T12:33:59Z",
+  "events": 14,
+  "events_with_time": 14,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected scientific tool inputs and outputs. Private content, prompts, deliberation, local identifiers, wrappers, other tasks and administration are excluded. UTC to seconds.",
+    "Excerpts include selected code, searches or draft fragments and sometimes abbreviated results. Empty response objects mark successful saves without a text result. The last check is a separate replay with a portable command. Audit material is separate.",
+    "The occupation draft precedes a clarification to the order of integration in Section 2. See occupation.md for the revised text. Search results are shortened to URLs."
+  ],
+  "removed": {
+    "excerpted events": 14
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 14,
+      "sha256": "08e033f59eab348a2e0af86d5ba3f3c69fb0c888c8715aea2e2bfb4d6cd1aeee"
+    }
+  ],
+  "source_scope": "Digest of the released selection only."
+}

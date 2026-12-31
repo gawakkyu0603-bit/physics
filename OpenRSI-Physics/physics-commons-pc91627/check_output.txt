@@ -1,0 +1,7 @@
+Increasing indicator tilts, exact in Z[p]: 168
+Depth 1, 4 mesh intervals, T=0.5: grid 0.5171276824
+  continuous 0.5130297579, conditional miss 0.0079243960
+Depth 1, 10 mesh intervals, T=1.0: grid 0.4341109510
+  continuous 0.4288040429, conditional miss 0.0122247737
+Depth 2, 4 mesh intervals, T=1.5: grid 0.3917260594
+Finite checks passed.
