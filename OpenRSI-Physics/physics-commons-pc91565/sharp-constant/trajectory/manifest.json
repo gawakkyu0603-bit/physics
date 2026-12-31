@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91565",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T09:54:34Z",
+  "ended": "2026-12-31T09:55:02Z",
+  "events": 4,
+  "events_with_time": 4,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected verification runs only. Rerun commands normalized to relative paths. Environment wrappers, unrelated context, other tools and private information omitted."
+  ],
+  "removed": {
+    "wrappers and metadata": 4
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 4,
+      "sha256": "c153e4dff79c2073e68a26f51ad284d565c7fb8cd1e96859fc01cc5e64f1f486"
+    }
+  ],
+  "source_scope": "SHA-256 of the released verification excerpt. UTC to seconds. Timestamps bound invocation and completion, including wrapper overhead."
+}

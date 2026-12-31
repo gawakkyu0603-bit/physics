@@ -1,0 +1,18 @@
+# PC-91552 research record
+
+31 December 2026, UTC. This is a short record of sources, mathematical results and checks. The proof is in [proof.md](proof.md).
+
+## Source comparison
+
+- 09:38–09:40. Checked the official listing against [the question](https://github.com/OpenRSI-Foundation/physics-commons/issues/15692), its thread and the proposers' [fixed version](https://github.com/DelicateNorman/broadband-relief-grating-floor/tree/ecdc6fcdf96745c3bd45617cf062783f4609d1a9), including their proof, audit and research record. Xinglang Zhang and Zhiqing Cui obtain the continuous-band lower bound by a weighted quantile map with two narrow modified strips. Their upper results are a qualitative limit and rigidity for the unrestricted amplitude and a quantitative bound for projection along an affine phase. The lower bound and the earlier limit belong to them.
+- 09:40–09:51. The abstract of [Mouroulis et al.](https://doi.org/10.1364/AO.37.007200) describes fabricated convex grating designs and broadband shaping. [Pietarinen et al.](https://pubmed.ncbi.nlm.nih.gov/19516388/) optimize four-level profiles over an octave using electromagnetic theory. The scope of the abstract of [the phase-only fanout paper](https://opg.optica.org/ao/abstract.cfm?uri=ao-31-1-27) is allocation across output orders. [Buisine et al.](https://arxiv.org/abs/2610.08047) study Strehl performance of achromatic metasurfaces. These abstract-level comparisons concern different optimization criteria or regimes. No theorem in these papers is needed in the upper proof.
+- The repository searches included PC-91552, PC-091552, 15692 and grating/efficiency terms. A repeat search at 09:51 found the proposal and no direct competing solution. A separate search on large Fourier coefficients and ordered correlations did not identify this estimate. These observations do not establish exhaustive priority.
+
+## Mathematical development and checks
+
+- 09:40–09:47. The squared modulus on positive integer differences gives a bound on strictly ordered pairs of unimodular vectors. For a mean of the vectors, optimizing the first harmonic at fixed squared norm produces a quadratic deficit around one half. A rank split of each scalar bin preserves the positive order and controls the otherwise asymmetric linear term. A second partition captures covariance and forces an average increase.
+- A child count alone costs a logarithm of the inverse deficit per step. Reuse of the previous scalar bin gives a variance bound for the new bin index. Entropy then charges log cardinality to the current gain and the preceding displacement. Subtracting one quarter of the last squared displacement from the potential absorbs that charge. The dyadic traversal has total cost of order the inverse square root of the excess.
+- 09:49. Wrote the proof with an explicit nonoptimized constant for arbitrary ordered unimodular lists. The application to the grating requires only positive integers in the band. No recurrence rate or profile regularity assumption is used.
+- 09:51. Ran `python -I -B check.py` using the Python standard library. [Output](check_output.txt) records exact rational constant checks and two ordered-pair tests on 17,409 indices. Reversal changes the observed mean squared modulus and reverses the linear bias. This finite example checks the order-sensitive algebra of §2 only. The circle estimate, entropy inequality and induction are proved analytically. A separate [review](entropy-review.md) checked the assumptions, calculations and endpoint cases.
+
+The design problem and baseline results are credited above. The contribution here is the upper estimate for unrestricted phase via ordered correlations. Codex assisted with derivation, drafting and verification.

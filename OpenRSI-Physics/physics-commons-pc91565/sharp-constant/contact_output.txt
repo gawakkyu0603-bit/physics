@@ -1,0 +1,6 @@
+2 {'boxes': 1351, 'depth': 12, 'terms': 56827}
+3 {'boxes': 1862, 'depth': 12, 'terms': 90946}
+4 {'boxes': 2507, 'depth': 13, 'terms': 173983}
+5 {'boxes': 3808, 'depth': 15, 'terms': 497761}
+6 {'boxes': 7061, 'depth': 18, 'terms': 2106930}
+PASS

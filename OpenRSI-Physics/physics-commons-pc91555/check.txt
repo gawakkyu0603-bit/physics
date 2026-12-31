@@ -1,0 +1,6 @@
+Boxes 56285 depth 14
+Dual lower bound 602433389635493/320000000000000 1.8826043426109156
+Step test 8200 intervals
+Upper slope (approximate) 4.321980822656269
+Lower and upper coefficients (approximate) 0.05155374783120754 0.061186810366612075
+PASS

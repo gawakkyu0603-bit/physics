@@ -1,0 +1,2 @@
+{'boxes': 2811, 'depth': 16, 'terms': 940041}
+Independent forward Gram bound passed.

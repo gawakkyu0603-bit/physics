@@ -1,0 +1,6 @@
+gain coefficient 87/4864 > 1/64
+entropy product 48922361856000 surplus factor 3517/8192
+final constant 108900000000
+forward n 17409 bins 3 tie mass 1/5803 mean squared modulus 26613/46424
+reversed n 17409 bins 3 tie mass 1/5803 mean squared modulus 31417/46424
+order-sensitive pairing and all constants passed
