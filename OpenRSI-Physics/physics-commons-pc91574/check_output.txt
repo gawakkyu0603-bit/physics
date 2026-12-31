@@ -1,0 +1,5 @@
+nonzero coefficients, least, sum: 50 2 20583
+upper bound 9/8
+nu loss > 1.14700, mu loss < 0.75648
+lower bound > 781/2000
+PASS

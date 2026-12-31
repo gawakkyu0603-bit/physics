@@ -1,0 +1,4 @@
+20 complex rational midpoint tests passed, dimensions 2 to 5
+24 complex Hankel tests passed, 168 grid indices
+4950 strict second-difference checks for number states passed
+PASS
