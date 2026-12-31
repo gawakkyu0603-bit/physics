@@ -1,0 +1,4 @@
+parameter triples 20
+ordered failure paths 5408
+M=2, t= 1 full arrays per real label 4096
+M=2, t= 2 full arrays per real label 256

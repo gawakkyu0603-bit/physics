@@ -1,0 +1,9 @@
+# Work record for the PC-91593 supplement
+
+31 December 2026 UTC.
+
+- The classical threshold argument in the first submission used a common input basis. With noncommuting inputs the orthogonal supports on the output still produce a family of effects with sum bounded by identity under the comparison channel.
+- A first random-list design incurred an extra constant. Testing the first occurrence by rows and padding the sum of failure deficits to a scalar makes the mean preceding product commute with the designated effect. An inverse-square-root failure operator then gives the factor one quarter.
+- For a nonvanishing fidelity at the communication threshold the constant-factor comparison alone is insufficient. Pinching the conditional states against their average lets a separate random-bin measurement approach the required conditional success. The independent check emphasized the need to project on Bob's input for the converse and to purify the random seed before averaging. Both are explicit in the proof.
+- A separate attempt to treat arbitrary conditional targets by diagonal mixtures lost a factor M on a coherent example. Splitting the amplitude by scales and using signs after selecting a proposal solves the problem under a commuting comparator hypothesis. The first review found a phase symmetry making this condition automatic for a family outside both earlier regimes. A second check tested the action on the reference and across tensor powers. The last example in limits.md explains why the reduction cannot simply be applied to all sources.
+- The first test uses exact arithmetic on finite paths. The second uses numerical spectral decompositions and checks the binning step. The third tests interval masks, sign averages and parameters for the exponential loss. The verification extract records relative script commands, source code and output with UTC run times. This selected record does not cover the entire research session.

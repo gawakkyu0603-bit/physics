@@ -1,0 +1,5 @@
+spectral checks 9
+positive conditional tests 25
+collision patterns 6400
+largest commutator norm 0.70710678
+smallest success / acceptance 0.82763672
