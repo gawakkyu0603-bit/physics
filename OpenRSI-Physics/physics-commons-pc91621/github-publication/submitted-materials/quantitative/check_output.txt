@@ -1,0 +1,5 @@
+Chord deficit and p bounds passed
+Homogeneous extension bounds passed
+Both tent bounds passed, errors below 2^-120
+Two-operator bounds passed
+Compression contradiction passed, eta = 1/(2^4096 - 1)

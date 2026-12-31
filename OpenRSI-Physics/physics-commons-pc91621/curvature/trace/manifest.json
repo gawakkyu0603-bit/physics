@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91621",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T14:01:44Z",
+  "ended": "2026-12-31T14:07:15Z",
+  "events": 12,
+  "events_with_time": 12,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected public mathematical tool inputs and outputs only. No shareable initial prompt. Local paths and wrappers removed or shortened, filenames normalized. Drafts and shortened outputs included. See log.md."
+  ],
+  "removed": {
+    "extracted or shortened": 12
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 12,
+      "sha256": "b9a29fe8c86fb39f39bc3a89acb557d0447ad12a56bee77aec1ca5848ef13249",
+      "bytes": 44782
+    }
+  ],
+  "source_scope": "Selected tool excerpts, not an unabridged transcript."
+}

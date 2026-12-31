@@ -1,0 +1,5 @@
+Planar support checks: 2424
+Hilbert-space inner ball tests: 248
+Four-map coefficient tests: 32
+Minimax constants: OK
+Crossed-evaluation identities: 162

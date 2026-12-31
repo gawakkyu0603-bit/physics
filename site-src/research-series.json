@@ -590,6 +590,10 @@
       "title": "PC-91617 · Four IFJK measurement entropies at a prescribed spectrum",
       "summary": "At a prescribed spectrum the leading excess over four bits can be computed from 3,120 matrices of size four. How the small eigenvalues split can change the leading term."
     },
+    "pc91621": {
+      "title": "PC-91621 · Binary steering without postselection in two infinite-dimensional regimes",
+      "summary": "Two measurements with two outcomes can reveal steering in two broad classes of systems. The measured system or the receiving system can have infinitely many dimensions."
+    },
     "pc91627": {
       "title": "PC-91627 · Positive exponential rate for continuous conduction on the critical diamond",
       "summary": "The chance that the critical network stays connected throughout a long time interval has a strictly positive exponential decay rate. The key estimate is uniform in network depth once the network is deep enough."

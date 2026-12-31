@@ -1,0 +1,2 @@
+polygon samples, corners, extra incidence 250 2095 44
+PSD positive generator evaluations 18289

@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91621",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T13:23:30Z",
+  "ended": "2026-12-31T13:47:36Z",
+  "events": 64,
+  "events_with_time": 64,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected science tool inputs and outputs. No shareable original prompt. Unrelated tasks, private data, wrappers and portions of outputs omitted. Grouped calls, redactions and edits described in log.md."
+  ],
+  "removed": {
+    "events extracted or shortened": 64
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 64,
+      "sha256": "06d04d06e65418c93a9397e83dca50aa938a84064057e7a5466a1b60bb18bdb2",
+      "bytes": 114697
+    }
+  ],
+  "source_scope": "Public excerpts from research and verification only."
+}

@@ -1,0 +1,3 @@
+Fourth moment exponents (r,d), multiplicities [((1, 4), 4), ((1, 6), 2), ((2, 2), 1), ((2, 4), 8), ((2, 6), 2), ((3, 4), 6), ((4, 2), 1)]
+Parameter triples 82012
+Complex multipartite filter identities 96
