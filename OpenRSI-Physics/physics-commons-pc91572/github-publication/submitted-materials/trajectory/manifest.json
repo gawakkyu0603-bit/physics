@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91572",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T08:48:23Z",
+  "ended": "2026-12-31T08:58:26Z",
+  "events": 8,
+  "events_with_time": 8,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected first draft, enumeration and two reviewer checks only. Tool wrappers, local paths, private content, other actions and unrelated outputs omitted. Use the final version for the branch estimate and the prior work discussion."
+  ],
+  "removed": {
+    "wrappers and metadata": 8
+  },
+  "sources": [
+    {
+      "file": "excerpts.jsonl",
+      "records": 8,
+      "sha256": "556b9e12af73b11ffe71935265a35cc634f3f21e1777584c0e0bbb0925d86c64"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}

@@ -1,0 +1,373 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Two-interval optima at both diffusion extremes and five certified finite bands},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries THERMAL MECHANICS / SHALLOW ARCHES\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Two-interval optima at both diffusion extremes\\and five certified finite bands\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 09:08:56 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091571/}{PC-91571}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15857}{Issue \#15857}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/e6e8d78e25f307c5dd34a10aa722ac22033d23bd/OpenRSI-Physics/physics-commons-pc91571}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Partial answer to \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15733}{PC-91571}.} Write \(J_\ell(m)=A_c(m,\ell)^{-2}\) and \(J_\ell^*=\max J_\ell\) over balanced masks. Label positions by \(0\le t\le1\). For some \(0<\ell_0<\ell_1<\infty\) the following statements hold up to reflection and null sets.
+
+\begin{itemize}
+\tightlist
+\item
+  If \(0<\ell<\ell_0\), the unique optimal mask has the form \([0,u]\cup[v,w]\), with \(0<u<v<w<1\). Its three cuts converge to \((1/2-a_*,1/2,1/2+a_*)\), where \(a_*\) is the optimal local half-width.
+\item
+  If \(\ell>\ell_1\), the unique optimal mask has the form \([0,u]\cup[1-v,1]\), with \(0<v<u\) and \(u+v<1\). Its two widths have the limiting ratio in the proposers' calculation.
+\end{itemize}
+
+These conclusions concern \textbf{every} optimizer at finite thermal length in the indicated ranges, including optimizers of the relaxation. Equation (3) below gives a first-order correction at the weak-diffusion end. The proof does not supply explicit cutoffs or decide the remaining compact range.
+
+\section{1. Inputs and variational principle}\label{inputs-and-variational-principle}
+
+I use the following results of Zhang and Cui at their fixed commit \href{https://github.com/DelicateNorman/diffusive-arch-actuation/tree/fc35617b1c6598834aa960b95734f4aad4e425a4}{fc35617}.
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://github.com/DelicateNorman/diffusive-arch-actuation/blob/fc35617b1c6598834aa960b95734f4aad4e425a4/proof.md}{Arch calculation \S{}\S{}2--4} and \href{https://github.com/DelicateNorman/diffusive-arch-actuation/blob/fc35617b1c6598834aa960b95734f4aad4e425a4/local.md}{local proof \S{}\S{}1--3} give the spectrum and the unique local optimum up to reflection, including quantitative estimates near its cuts.
+\item
+  \href{https://github.com/DelicateNorman/diffusive-arch-actuation/blob/fc35617b1c6598834aa960b95734f4aad4e425a4/thermal.md}{Thermal proof \S{}\S{}1--6} gives existence, binarity, compactness of scaled moments, and a sharp limiting objective attained to leading order by a specific family of edge strips. Below, references to the thermal proof use its section and equation numbers.
+\end{itemize}
+
+Set \(k=2\pi\), \(C(t)=\cos kt\), and let \(H_\ell=(1-\ell^2\partial_t^2)^{-1}\) with zero Dirichlet data, \(H_0=I\). Introduce \[
+ Kf=\sum_{\nu>k} B_\nu \langle f,r_\nu\rangle r_\nu,\qquad
+ B_\nu=\frac{\nu^2}{2(\nu^2-k^2)^2}.
+\] The frequencies are \(2\pi j\) for \(j\ge2\) with parity \(p=1\), and positive roots above \(k\) of \(\tan(\nu/2)=\nu/2\) with parity \(p=-1\). Orient \(r_\nu/\sqrt2=\cos(\nu t)+(p-1)\sin(\nu t)/\nu\), so \(r_\nu(1-t)=p r_\nu(t)\). These real functions are orthonormal. The kernel of \(K\) is continuous by summability of \(B_\nu\), and \(K:L^2\to C^1\) is compact by Bessel and \(\sum B_\nu^2\nu^2<\infty\), using finite-rank truncations.
+
+The constraints on the relaxed masks are \(0\le m\le1\) and \(\langle m,H_\ell C\rangle=0\). The objective equals \[
+ J_\ell(m)=\langle m,H_\ell K H_\ell m\rangle .
+\] For use off the balance hyperplane take this expression as the extension of the objective. By differentiation along feasible segments, a maximizer \(m\) maximizes the linear functional with coefficient \(H_\ell K H_\ell m\) on the same feasible set. Subtracting a suitable multiple of \(H_\ell C\) produces a switching function \(W\) such that \[
+ m=1\text{ on }\{W>0\},\qquad m=0\text{ on }\{W<0\}
+ \quad\text{almost everywhere}. \tag{1}
+\] Indeed the image of the box under the two linear functionals of balance and score is compact and convex. Its concave upper boundary has a finite supporting slope at zero balance, an interior point of the horizontal projection since the balance weight changes sign. The subtraction then gives a maximum over the whole box.
+
+\section{2. Weak diffusion}\label{weak-diffusion}
+
+Denote the local optimum oriented with its left edge lit by \(m_*\). Every sequence of optimizers with \(\ell\to0\) has a subsequence converging in \(L^2\) to \(m_*\) after reflection. To see this, first take a weak limit in the box. The self-adjoint contractions \(H_\ell\) tend strongly to \(I\) on \(L^2\) by the sine expansion. Thus \(H_\ell m\) has the same weak limit as \(m\), balance passes to the limit, and compactness of \(K\) gives convergence of the objective. The optimal values have liminf at least \(J_0(m_*)\) because one can adjust the middle cut of \(m_*\) by \(o(1)\) to restore exact balance. Indeed \(H_\ell C\to C\) uniformly near that cut where \(C=-1\). Hence the weak limit is a relaxed local maximizer. It is binary by the local result, so convergence is strong since the squared norms are the masses for binary masks.
+
+Write \(W=H_\ell h\), with \(h=KH_\ell m-\tau C\). The multipliers \(\tau\) stay bounded. Otherwise a further subsequence with \(|\tau|\to\infty\) would force \(m_*\) to be the indicator of one sign of \(C\) by (1), contradicting local balance. Here \(KH_\ell m\to Km_*\) in \(C^1\), and \(H_\ell\) contracts the uniform norm. Every finite limit \(\tau_*\) gives \(W\to Km_*-\tau_* C\) locally uniformly in the open interval. This limit must vanish at the middle jump of \(m_*\). Since \(K\) annihilates constants and preserves reflection symmetry, \(Km_*\) is odd about the midpoint. Therefore \(\tau_*=0\).
+
+In fact the convergence \(W\to Km_*\) is in \(C^1\) on every compact interior interval. For clarity, extend a convergent family of \(C^1\) inputs \(h\) to uniformly bounded \(C^1\) functions on the line with equicontinuous derivatives, by continuing the endpoint tangents with a smooth cutoff. Convolve with \(e^{-|t|/\ell}/(2\ell)\) and subtract the homogeneous solutions matching the two boundary values. The latter and their derivatives tend to zero on interior compact sets. This argument also proves that if \(h\) converges to a function strictly positive at the left endpoint, then \(H_\ell h\) is positive throughout a fixed small interval \((0,\eta]\) for small \(\ell\). In detail, on \([0,\eta]\) its forcing is positive and its value at \(\eta\) is positive by interior convergence, so the maximum principle applies. The other signs and endpoint follow identically.
+
+The local proof \S{}2 gives three simple interior zeros of \(Km_*\), with nonzero endpoint values of opposite signs. Thus (1) forces exactly three switches for all sufficiently small positive \(\ell\). This is a subsequence argument, since any violating sequence would have a subsequence with the stated properties.
+
+\subsubsection{Uniqueness and the value correction}\label{uniqueness-and-the-value-correction}
+
+Parameterize the cuts in centered coordinates by \((-a+D,c,a+D)\). Near \((a_*,0,0)\) the balance equation solves uniquely for \(c=c_\ell(a,D)\), and these functions converge in \(C^2\) to the local ones. This follows from the nonzero central balance derivative and interior \(C^1\) convergence of \(H_\ell C\). The unrestricted cut objectives converge in \(C^2\) on the same neighborhood. Here are details. First derivatives are signed twice the evaluations of \(H_\ell K H_\ell m\) at the cuts. Second derivatives use the corresponding kernel values at pairs of cuts and spatial derivatives of the first variation at individual cuts. The kernels converge uniformly on interior compact squares, including their diagonals, by applying \(H_\ell\) in each variable to the continuous kernel of \(K\). The first variations converge in interior \(C^1\) by the preceding convolution argument, uniformly since this family of interval masks is compact in \(L^2\). This proves the claimed \(C^2\) convergence also after imposing balance.
+
+For nearby locally balanced cuts the comparison in the local proof \S{}3 gives \[
+ J_0(m)\le J_0(m_a)-0.009(2D^2+c^2), \tag{2}
+\] where \(m_a\) has cuts \((-a,0,a)\). The comparison only requires cuts in their specified windows and the strict lower bound on the leading projection, both open conditions satisfied at \(m_*\). The explicit local formula in the arch calculation \S{}4 has strictly negative second derivative at \(a_*\). Thus (2) makes the constrained Hessian in \((a,D)\) negative definite there. Strict concavity persists on a small convex neighborhood for small \(\ell\), proving uniqueness after orientation.
+
+There is also a first-order correction \[
+ J_\ell^*=J_0^*-2\ell(Km_*)(0)+o(\ell). \tag{3}
+\] Position zero here is the left clamp. For cuts in a fixed small neighborhood let \(f=m\) and \(\Delta=H_\ell f-f\). The convolution formula gives \(\|\Delta\|_1=O(\ell)\) uniformly since each jump contributes \(O(\ell)\) and the boundary correction has that same order. Boundedness of the kernel gives \(\langle\Delta,K\Delta\rangle=O(\ell^2)\). By self-adjointness the linear term is twice \(\langle f,(H_\ell-I)Kf\rangle\). For the compact family \(Kf\) in \(C^1\), symmetric convolution of the extensions differs from the input by \(o(\ell)\) uniformly, by cancellation of the linear Taylor term. The subtracted endpoint solutions are multiples of \(\sinh((1-t)/\ell)/\sinh(1/\ell)\) and its reflection. Their integrals against \(f\) are \(\ell+o(\ell)\) and \(o(\ell)\) respectively because the left end alone is lit. This proves the expansion uniformly before rebalancing. The same argument with \(C\) shows \(c_\ell-c_0=O(\ell)\). For cuts approaching the optimizer this rebalancing changes \(J_0\) by \(o(\ell)\) because its middle-cut derivative vanishes at \(m_*\). Applying the expansion to the true optimal cuts for an upper bound, and the rebalanced \(m_*\) for a lower bound, proves (3).
+
+\section{3. Strong diffusion}\label{strong-diffusion}
+
+Take \(\epsilon=\ell^{-2}\downarrow0\), \(g=1-C\), \(d(t)=\min(t,1-t)\), \(G_\epsilon=(-\partial_t^2+\epsilon)^{-1}\) with zero boundary conditions. Let \(L_{\epsilon,p}\) solve \(L''=\epsilon L\) with endpoint data \((1,p)\) and put \(L_{0,p}=1+(p-1)t\). Define \[
+ f_\epsilon=L_{\epsilon,1}-C,\qquad
+ P_{\nu,\epsilon}=\frac{k^2}{\nu^2+\epsilon}
+     (L_{\epsilon,p}-r_\nu/\sqrt2),\qquad
+ q_\nu=\frac{(2+p)k^2}{3\nu^2}.
+\] Balance is \(\int f_\epsilon m=0\) and \(H_\ell r_\nu=-\sqrt2\,\epsilon P_{\nu,\epsilon}/k^2\). The switching rule (1) now applies to \[
+ W_\epsilon=\sum_\nu B_\nu a_{\nu,\epsilon}P_{\nu,\epsilon}-\mu_\epsilon f_\epsilon,
+ \qquad
+ a_{\nu,\epsilon}=\frac{2}{b\epsilon^3}\int m P_{\nu,\epsilon},
+ \qquad b=\frac9{8k^4}. \tag{4}
+\] Indeed we have only rescaled the score by a positive constant and changed the normalization of the balance multiplier.
+
+\subsubsection{3.1. Bulk and endpoint estimates}\label{bulk-and-endpoint-estimates}
+
+The thermal proof \S{}4 gives \(P_{\nu,0}=gF_\nu\) with \(|F_\nu|\le1\). Since \(L_{\epsilon,p}=L_{0,p}-\epsilon G_\epsilon L_{0,p}\), positivity and the Dirichlet kernel bound imply uniformly \[
+ |P_{\nu,\epsilon}|\le g+O(\epsilon d),\qquad
+ f_\epsilon=g+O(\epsilon d). \tag{5}
+\] Thermal \S{}2 gives \(\int dm=O(\epsilon^2)\), \(\int gm=O(\epsilon^3)\), where the first integral means \(\int d(t)m(t)\,dt\). Hence \(|a_{\nu,\epsilon}|\) is bounded uniformly over frequencies, small \(\epsilon\) and balanced masks.
+
+For bounded \(s\ge0\) the endpoint limits in \(C^1\) as functions of \(s\) are \[
+ \frac{2P_{\nu,\epsilon}(\epsilon s)}{\epsilon^2}\longrightarrow
+ k^2s^2-q_\nu s,\qquad
+ \frac{2 f_\epsilon(\epsilon s)}{\epsilon^2}\longrightarrow
+ k^2s^2-s. \tag{6}
+\] At \(1-\epsilon s\) the first limit acquires a factor \(p\). Indeed \(r_\nu/\sqrt2\) has initial data \((1,p-1)\) and second derivative \(-\nu^2\) at zero. Also \((G_\epsilon L_{0,p})'(0)\to\int(1-t)L_{0,p}(t)\,dt=(2+p)/6\), by the resolvent identity or the explicit kernel. These prove (6) by Taylor expansion at each fixed frequency. The rescaled \(C^1\) norms are bounded independently of \(\nu\) on bounded \(s\) intervals since the second derivatives of \(r_\nu/\sqrt2\) are \(O(\nu^2)\) and \(G_\epsilon L_{0,p}\) has uniformly bounded first derivative. Thus the limits may be summed with the weights in (4).
+
+\subsubsection{3.2. Rigidity of the limiting masks}\label{rigidity-of-the-limiting-masks}
+
+Recall the compactness and comparison in thermal \S{}\S{}3--6. For a sequence of optimizers, reflect to order the left and right first moments, pass to a subsequence, and write \[
+ x=\lim\frac{\int_0^{1/2}t m(t)\,dt}{b\epsilon^2},\qquad
+ y=\lim\frac{\int_{1/2}^1(1-t)m(t)\,dt}{b\epsilon^2},\qquad
+ \beta=\lim\frac{2g m\,dt}{b\epsilon^3}
+\] with weak convergence of measures. Then \(x\ge y\), \(\beta\) has mass \(x+y\) and endpoint masses at least \(x^{3/2}\) and \(y^{3/2}\). In particular \(y\le1\). Define \(Y=y\) and take \(X\ge1\) with \(X^{3/2}-X=Y-Y^{3/2}\), so \(X\ge x\). By thermal (5)--(6), \[
+ a_{\nu,\epsilon}\longrightarrow \int F_\nu\,d\beta-q_\nu(x+py),
+ \qquad
+ \left|\int F_\nu\,d\beta-q_\nu(x+py)\right|
+ \le A_\nu:=X^{3/2}+pY^{3/2}-q_\nu(X+pY). \tag{7}
+\] Since \[
+ J_\ell(m)=\frac{b^2\epsilon^8}{2k^4}\sum_\nu B_\nu a_{\nu,\epsilon}^2
+\] and the bound is attained to leading order by the construction in thermal \S{}6, the limiting pair \((X,Y)\) maximizes \(\sum B_\nu A_\nu^2\) and every inequality in (7) is an equality. The unique maximizing pair has \(X>1\) and \(0<Y<1\) by thermal \S{}6.
+
+In fact \(x=X\). For any plus mode the positive branch of (7) is bounded by \((1-q_\nu)(x+y)\), strictly less than \(A_\nu\) if \(x<X\). The negative branch is at most \[
+ \sum_{w=x,y}\big[(1+q_\nu)w-2w^{3/2}\big]
+ \le 2(1+q_\nu)^3/27<1-q_\nu\le A_\nu ,
+\] using the endpoint masses and \(q_\nu\le1/4\). Thus \(\beta=X^{3/2}\delta_0+Y^{3/2}\delta_1\) by total mass. In particular \(a_{\nu,\epsilon}\to A_\nu\) with the \textbf{positive} sign for every mode, since \(F_\nu(0)=1\), \(F_\nu(1)=p\) and \(X^{3/2}-Y^{3/2}\ge\sqrt X(X-Y)\).
+
+Let \[
+ a=\sqrt{2bX},\qquad c=\sqrt{2bY}.
+\] Then \(m(\epsilon s)\) and \(m(1-\epsilon s)\) converge in local \(L^1\) on \([0,\infty)\) to the indicators of \([0,a]\) and \([0,c]\). To prove this on the left, consider any local weak-star limit \(u\) of the rescaled masks. The first moment is tight on the rescaled half interval by \(\int d^2m=O(\epsilon^3)\), so \(\int_0^\infty s u(s)\,ds=bX\). Integrating the rescaled \(\beta\) densities up to any fixed \(s=R\), then comparing with the mass of a fixed closed neighborhood of zero and shrinking it, yields \[
+ \frac{k^2}{b}\int_0^\infty s^2u(s)\,ds\le X^{3/2}.
+\] The indicator of \([0,a]\) gives equality and is the unique minimizer of this second moment at fixed first moment. Indeed integration of \(s(s-a)(u-\mathbf1_{[0,a]})\ge0\) proves both facts, with \(k^2a^3/(3b)=X^{3/2}\). Thus the limit is this indicator, upgrading to local \(L^1\) by testing on each side of its cut. The right endpoint follows in the same way.
+
+\subsubsection{3.3. Strict sign in the bulk and exactly one cut at each end}\label{strict-sign-in-the-bulk-and-exactly-one-cut-at-each-end}
+
+Write \(S=\sum B_\nu A_\nu\) and \(Q=\sum B_\nu q_\nu A_\nu\). Then \(0<Q<S\). The multipliers in (4) are bounded along the subsequence. Otherwise divide by \(|\mu_\epsilon|\) and use (6) on the left. The sign would be forced to be constant on a small neighborhood of \(s=a\) because \(k^2a=3\sqrt X/2>1\). This contradicts the limiting jump there. For any convergent subsequence of multipliers with limit \(\mu\), equations (4) and (6) give \[
+ \frac{2W_\epsilon(\epsilon s)}{\epsilon^2}
+ \longrightarrow (S-\mu)k^2s^2+(\mu-Q)s. \tag{8}
+\] The right side must vanish at \(s=a\) by the same jump. Consequently \[
+ \mu=S+\frac{S-Q}{k^2a-1}>S . \tag{9}
+\] This strict inequality controls the entire interior, including possible satellite patches shrinking to zero. Indeed \(\sum B_\nu|a_{\nu,\epsilon}|\to S\) by dominated convergence. From (5) and \(g\ge8d^2\) there are constants \(\eta,C_1>0\) such that \[
+ W_\epsilon\le-\eta g+C_1\epsilon d<0
+ \quad\text{if }d\ge R\epsilon
+\] for fixed sufficiently large \(R>\max(a,c)\) and all small \(\epsilon\).
+
+In the two remaining regions use (8) and its right-end version, replacing \(S,Q\) there by \(\sum pB_\nu A_\nu,\sum pB_\nu q_\nu A_\nu\). At each end the limiting quadratic has strictly positive slope at zero and strictly negative quadratic coefficient by (9). The positive root is the corresponding cut \(a\) or \(c\) by local mask convergence. Both roots, zero and the cut, are simple. The finite-\(\epsilon\) functions vanish at zero, so \(C^1\) convergence on \([0,R]\) forces exactly one interior zero there with a change from positive to negative. The sign rule proves the two-edge-interval assertion. The subsequence reasoning excludes any violating sequence tending to infinite thermal length.
+
+\subsubsection{3.4. Uniqueness of the finite widths}\label{uniqueness-of-the-finite-widths}
+
+For trial widths \(\epsilon r,\epsilon s\) near the pair \(\epsilon a,\epsilon c\), the balance integral multiplied by \(2/\epsilon^3\) tends in \(C^2\) to \[
+ k^2(r^3+s^3)/3-(r^2+s^2)/2 .
+\] Its derivative in \(r\) at \((a,c)\) is \(a(k^2a-1)>0\). Hence balance determines \(r\) as a function of \(s\) on a fixed neighborhood, with \(C^2\) convergence. In the same variables \(a_{\nu,\epsilon}\) tends to \[
+ \frac1b\left[\frac{k^2(r^3+p s^3)}3-
+                     \frac{q_\nu(r^2+p s^2)}2\right]
+\] in \(C^2\), with uniform bounds in frequency. Both assertions follow by integrating (6) with variable upper endpoint. Thus the normalized objective \(\sum B_\nu a_{\nu,\epsilon}^2\) after imposing balance converges in \(C^2\) to the limiting objective in thermal \S{}6.
+
+At its maximum that objective has strictly negative second derivative. In detail the coordinate \(z=((r-s)/(r+s))^2\) is regular along the limiting curve, since its inverse has \(s=\sqrt{2b}(1-\sqrt z)(1+z)/(1+3z)\) with strictly negative derivative near the maximizing \(0<z<1\). In the notation of thermal \S{}6 the derivative of the objective is \[
+ 16\,\frac{(1+z)^3(1-z)}{(1+3z)^5}H(z)D(z).
+\] The prefactor is positive and \(D'(z)\le-3\) by the monotonicity estimates there. Strict concavity in the width parameter therefore persists in a fixed neighborhood at sufficiently small positive \(\epsilon\). Every oriented global optimizer lies in this neighborhood by the preceding compactness and sign argument. This proves uniqueness and the claimed convergence of the width ratio.
+
+\clearpage
+\section{Exact optimal geometry at finite lengths, including the benchmark}\label{exact-optimal-geometry-at-finite-lengths-including-the-benchmark}
+
+This is a separate computer-assisted partial result for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15733}{PC-91571, issue 15733}. It uses only the spectral representation in \href{https://github.com/DelicateNorman/diffusive-arch-actuation/blob/fc35617b1c6598834aa960b95734f4aad4e425a4/proof.md}{the proposers' fixed proof, Section 2} and \href{https://github.com/DelicateNorman/diffusive-arch-actuation/blob/fc35617b1c6598834aa960b95734f4aad4e425a4/thermal.md}{the Dirichlet thermal model}. It does not use the asymptotic conclusions in the accompanying note.
+
+\textbf{Theorem.} For every thermal length in either closed interval below, the optimal mask among all balanced \(0\le m\le1\) is unique up to reflection and null sets. It consists of \([0,a]\cup[1-c,1]\) with \(0<a<c<1/2\).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Thermal length
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Shorter width \(a\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Longer width \(c\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Minimum drive
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\([0.19997,0.20003]\) & \((0.1327,0.1338)\) & \((0.3205,0.3210)\) & \((105,107)\) \\
+\([0.99999,1.00001]\) & \((0.01973,0.01976)\) & \((0.03823,0.03824)\) & \((481000,483000)\) \\
+\end{longtable}
+}
+
+The intervals include the example \(\ell=1\) in the proposal, where the symmetric two-strip trial has drive above 643000. The theorem compares the optimum with all measurable masks. The two length intervals do not cover the whole finite range.
+
+\subsection{1. A global comparison test}\label{a-global-comparison-test}
+
+Let \(k=2\pi\). For \(j=3,4,\ldots\) use parity \(p=(-1)^j\), frequency \(\nu=j\pi\) for even \(j\) and the unique root of \(\nu+2\arctan(2/\nu)=j\pi\) in \(((j-1)\pi,j\pi)\) for odd \(j\). Put \[
+ L_p(t)=\frac{e^{-t/\ell}+p e^{(t-1)/\ell}}{1+p e^{-1/\ell}},\qquad
+ f(t)=L_1(t)-\cos(kt),
+\] \[
+ G_j(t)=\frac{\nu}{(\nu^2-k^2)(1+\ell^2\nu^2)}
+ \left(\cos(\nu t)+\frac{p-1}{\nu}\sin(\nu t)-L_p(t)\right).
+\] Balance is \(\int fm=0\). The squared inverse drive is \(\|Y\|^2\) for \(Y=\int Gm\) in the real Hilbert space of square-summable coordinates. Indeed the homogeneous correction \(L_p\) enforces the thermal endpoint data when applying the self-adjoint temperature operator to the normalized modal derivative. The prefactor includes its \(\sqrt 2\) normalization and the square root of the spectral weight. Reflection acts diagonally by \(p\) on these coordinates. All integrals without limits are over \([0,1]\).
+
+For a balanced candidate \(m_0\) set \(U=\int Gm_0\), \(J=\|U\|^2>0\), and let \(U_e\) be its projection onto the even coordinates. For a multiplier \(\lambda\) define \[
+ h=U\cdot G-\lambda f,\qquad
+ z=\left\|G-U\frac{U\cdot G}{J}\right\|.
+\] Assume that \(m_0=\mathbf1_{\{h>0\}}\) almost everywhere and \(h\) has only finitely many zeros. For a competitor \(m\), reflect it if needed so \(U\cdot Y\ge U_e\cdot Y\). This is possible because the even part is unchanged while the odd part changes sign. Set \(\delta=|m-m_0|\). By balance and the sign rule, \[
+ D=1-\frac{U\cdot Y}{J}=\frac1J\int |h|\delta,\qquad
+ \int f\,\mathrm{sgn}(h)\delta=0.
+\] In particular \(D\ge0\) and equality implies \(m=m_0\) almost everywhere. The component of \(Y\) orthogonal to \(U\), divided by \(\sqrt J\), has norm \(E\) satisfying \[
+ E\le J^{-1/2}\int z\delta,\qquad
+ \frac{\|Y\|^2}{J}=(1-D)^2+E^2. \tag{1}
+\] The inequality follows by projecting \(Y-U\). It remains to show \(E<\sqrt{2D-D^2}\) whenever \(D>0\).
+
+\subsubsection{Moderate and large losses}\label{moderate-and-large-losses}
+
+Write \([u]_+=\max(u,0)\). The following five strict bounds suffice for this part. Use \(\eta=1/25\) on the first interval and \(\eta=0\) on the second. \[
+ \frac1J\int[-U_e\cdot G-\eta\lambda f]_+<0.04,
+ \tag{2}
+\] \[
+ \frac1J\int
+ [\sqrt J z-q|h|+\mathbf1_{\{q=1/2\}}\lambda f\mathrm{sgn}(h)/5]_+
+ < b_q,\qquad
+ (b_{1/2},b_1,b_2,b_5)=(0.46,0.23,0.12,0.05). \tag{3}
+\] Indeed (2) implies \(D<1.04\) by orientation, balance and \(0\le m\le1\). Equation (3) implies \(E<qD+b_q\) by (1), balance and \(0\le\delta\le1\). On the successive intervals with endpoints \[
+ 0.002,\quad 0.04,\quad 0.2,\quad 0.5,\quad 1.04
+\] take \(q=5,2,1,1/2\) respectively. In each case \((qD+b_q)^2<2D-D^2\) at both endpoints by rational arithmetic, hence throughout by convexity of the difference.
+
+\subsubsection{Small losses}\label{small-losses}
+
+Around each internal cut \(t_i\) use a neighborhood on which \(|h'|\ge d_i>0\) with constant sign and \(z\le Z_i\). The sufficient conditions are \[
+ \sum_i Z_i^2/d_i<0.30,\qquad
+ \sqrt J z\le7|h|\quad\text{off the neighborhoods}. \tag{4}
+\] Take the neighborhoods disjoint. If the mass of \(\delta\) in one is \(m_i\), then \(\int |t-t_i|\delta(t)\,dt\) there is at least \(m_i^2/4\). This follows by filling the nearest points on the whole line first since \(\delta\le1\). Consequently \(\sum d_i m_i^2/4\le JD\). Applying Cauchy--Schwarz to \(\sum Z_i m_i\) gives \[
+ E\le 2\sqrt{0.30D}+7D < \sqrt{2D-D^2}
+ \quad (0<D\le0.002).
+\] For the final strict inequality divide by \(\sqrt D\) and check the right endpoint. This establishes the comparison for arbitrary competitors once the candidate, its signs and (2)--(4) have been certified.
+
+\subsection{2. Locating the candidate by continuity}\label{locating-the-candidate-by-continuity}
+
+The verification uses \href{https://github.com/gawakkyu0603-bit/physics/blob/e6e8d78e25f307c5dd34a10aa722ac22033d23bd/OpenRSI-Physics/physics-commons-pc91571/finite.py}{finite.py} with \href{https://python-flint.readthedocs.io/}{python-flint} 0.9.0 and its Arb ball arithmetic at 105 bits. From this directory run
+
+\begin{verbatim}
+python -I -B finite.py
+\end{verbatim}
+
+Use an environment where python-flint is installed. All numerical decisions use enclosures. The printed floating approximations to the integrals and the runtime are informational. The check at each parameter interval treats \(\ell\) as one ball containing the entire interval.
+
+Let \(B(t)=\int_0^t f\), \(I(t)=\int_0^t G\), and \(R\) denote reflection on vectors. For tentative widths \(x,y\), put \(U=I(x)+RI(y)\) and \[
+ w(x,y)=(U\cdot G(x)) f(y)-(U\cdot R G(y))f(x).
+\] The two equations to solve are \(B(x)+B(y)=0\) and \(w(x,y)=0\). When \(f(y)>0\), set \(\lambda=U\cdot R G(y)/f(y)\). Then \(h(x)=h(1-y)=0\).
+
+The code specifies center widths \(a_0,c_0\), radius \(b\) and slope \(r\) in each call to certify. For each \(x=a_0\pm b\), the balance function has opposite signs at \(y=c_0\pm br-b/8\) and \(y=c_0\pm br+b/8\), using the same center sign as for \(x\). The derivative \(f(x)\) in the first argument is negative and \(f(y)\) in the second is positive throughout the rectangle \[
+ |x-a_0|\le b,\qquad |y-c_0|\le b(r+1/8).
+\] Thus there is a continuous increasing balance curve spanning the rectangle in the \(x\) direction. Along it the two end values of \(w\) have opposite signs, checked by enclosing \(w\) at the centers \(c_0\pm br\) and adding the variation over the respective brackets. The derivative used is \[
+ w_y=(RG(y)\cdot G(x)) f(y)+(U\cdot G(x)) f'(y)
+       -(\|G(y)\|^2+U\cdot RG'(y)) f(x).
+\] An exact candidate therefore exists within the reported widths. It need not be solved for numerically. All subsequent checks allow the full rectangle of uncertainty. The derivative sign tests near the cuts use the existence of these exact zeros.
+
+\subsection{3. Error bounds and coverage}\label{error-bounds-and-coverage}
+
+In each finite sum the retained indices run from \(3\) through \(N\) inclusive. For odd indices an iteration only proposes the root center. The code checks the defining signs at both ends of its enclosure. In the tail \(j>N\ge48\), \(\nu>3(j-1)\), \(\ell>0.14\), \(|L_p|\le1\), \(|L_p'|\le1/\ell+2\) and \(L_p''=L_p/\ell^2\). The derivative bound follows from \(\coth s\le 1+1/s\). The elementary formula in Section 1 then gives \[
+ |G_j^{(r)}|\le3\ell^{-2}\nu^{r-3},\qquad r=0,1,2.
+\] Indeed \(\nu>144\) gives \((1-k^2/\nu^2)^{-1}<1.003\) and \(\sqrt{1+4/\nu^2}<1.001\). Summing the squared majorants by the integral test yields tail norm bounds \[
+ T_r=\frac{3\ell^{-2}}
+ {3^{3-r}\sqrt{(5-2r)(N-1)^{5-2r}}}.
+\] The tail of \(U\) is bounded by \((x+y)T_0\). Inner product errors use products of the two tail bounds by Cauchy--Schwarz. In particular the bound for the error in a squared norm is the square of the tail bound.
+
+The integrals use exact elementary primitives, including \[
+ \int_0^t L_p=\ell(1-e^{-t/\ell})(1+p e^{(t-1)/\ell})/(1+p e^{-1/\ell}).
+\] The code evaluates this expression at the thermal-length midpoint and adds the radius times an enclosure of its derivative in \(\ell\) from direct differentiation. For \(L_p\) itself the analogous derivative bound is \(\ell^{-3}t(1-t)\), since differentiating the boundary problem gives \(2\ell^{-3}(-\partial_t^2+\ell^{-2})^{-1}L_p\) with zero boundary values. The positive Dirichlet inverse is dominated by the zero-mass inverse, which sends one to \(t(1-t)/2\). Integrals at uncertain widths are evaluated at the width midpoints with errors bounded by the radii times bounds on the integrands.
+
+The grid covers each half of the arch, in the coordinate measured from its own clamp. The right half uses \(RU\) in place of \(U\). A cut neighborhood runs from \(0.91\) to \(1.09\) times the corresponding center width. The other intervals extend to the clamp and to the center of the arch, with a finer partition near the clamp. Every cell uses its full radius, including its endpoints. The code first bounds \(\|G''\|\), \(|(U\cdot G)''|\), \(|f''|\) and \(|h''|\) from the explicit modes and \(T_2\). At a cell midpoint it encloses the functions and first derivatives using \(T_0,T_1\). Over the entire cell it uses the first-order Taylor formula with these uniform second-derivative bounds. In particular, for cell radius \(\Delta\) the midpoint upper bound on \(z\) comes from \[
+ z^2=\|G\|^2-(U\cdot G)^2/J.
+\] The added variation is at most \(\Delta(\|G'(\mathrm{midpoint})\|+\Delta\sup\|G''\|)\) because orthogonal projection contracts norm.
+
+The cut neighborhoods have negative derivative of \(h\) measured away from either clamp. Outside them the code checks the required signs and (4) directly. On the first cell at each clamp it instead checks \(h'>0\) and \(\sqrt J\sup\|G'\|<7\inf h'\), using \(G=h=0\) at the clamp. This proves the signs throughout and rules out any further zeros. For (2)--(3), cell upper bounds on the positive parts are multiplied by cell lengths and summed. The uncertain sign in the correction term of (3) costs at most \(|\lambda f|/5\) on any cell containing a possible zero.
+
+For reference, the computed upper bounds, rounded upward, are as follows. The first numerical column is the sum in (4), the second is (2), and the last four are (3) in increasing order of \(q\).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrrrrrr@{}}
+\toprule\noalign{}
+Center & Small losses & Orientation & \(1/2\) & \(1\) & \(2\) & \(5\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(0.2\) & 0.250 & 0.0084 & 0.343 & 0.181 & 0.094 & 0.046 \\
+\(1\) & 0.296 & 0.00035 & 0.453 & 0.200 & 0.093 & 0.042 \\
+\end{longtable}
+}
+
+This verifies (2)--(4) with strict slack and completes the finite-length proof.
+
+\clearpage
+\section{Three interior switches at explicit positive lengths}\label{three-interior-switches-at-explicit-positive-lengths}
+
+This supplements \href{https://github.com/gawakkyu0603-bit/physics/blob/e6e8d78e25f307c5dd34a10aa722ac22033d23bd/OpenRSI-Physics/physics-commons-pc91571/finite.md}{the finite comparison} for \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15733}{PC-91571}. In each interval below, every maximizer among all measurable balanced \(0\le m\le1\) has the form \[
+ m=\mathbf 1_{[0,x_1]\cup[x_2,x_3]},\qquad 0<x_1<x_2<x_3<1
+\] up to reflection and null sets. It is unique modulo these symmetries. The three cuts are within \(0.0002\) of the rounded centers in the table.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrrrr@{}}
+\toprule\noalign{}
+Thermal length & \(x_1\) & \(x_2\) & \(x_3\) & Minimum drive \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\([0.07999,0.08001]\) & 0.1580 & 0.5480 & 0.9088 & \((27,28)\) \\
+\([0.09999,0.10001]\) & 0.1530 & 0.5627 & 0.9383 & \((33,34)\) \\
+\([0.119995,0.120005]\) & 0.1483 & 0.5805 & 0.9743 & \((41,42)\) \\
+\end{longtable}
+}
+
+Thus the two configurations proved at the ends of the thermal-length range both occur at certified, explicitly specified finite lengths. The parameter values separating them remain open.
+
+\subsection{Existence of a stationary candidate}\label{existence-of-a-stationary-candidate}
+
+Use the functions \(G,f\) and their primitives \(I,B\) from \href{https://github.com/gawakkyu0603-bit/physics/blob/e6e8d78e25f307c5dd34a10aa722ac22033d23bd/OpenRSI-Physics/physics-commons-pc91571/finite.md}{finite.md}, with all coordinates measured from the left endpoint. Set \(\sigma=(1,-1,1)\), \[
+ U=\sum_{i=1}^3 \sigma_i I(x_i),\quad h=U\cdot G-\lambda f,
+ \quad X=(x_1,x_2,x_3,\lambda).
+\] For each fixed thermal length define the four-dimensional map \[
+ F(X)=\big(h(x_1),h(x_2),h(x_3),\sum_i\sigma_i B(x_i)\big).
+\] Its first three rows of derivatives in the cuts have entries \[
+ \sigma_j G(x_i)\cdot G(x_j)+\delta_{ij}h'(x_i),
+\] where the prime is a spatial derivative at fixed \(U,\lambda\). The multiplier derivatives are \(-f(x_i)\). The last row is \((\sigma_1f(x_1),\sigma_2f(x_2),\sigma_3f(x_3),0)\).
+
+The \href{https://github.com/gawakkyu0603-bit/physics/blob/e6e8d78e25f307c5dd34a10aa722ac22033d23bd/OpenRSI-Physics/physics-commons-pc91571/detached.py}{checker} specifies decimal centers \(X_0\) and takes radii \((10^{-4},10^{-4},10^{-4},5\cdot10^{-6})\) for the box \(X_0+P\). Let \(\mathcal J\) enclose the Jacobian throughout this box and throughout the entire length interval. The program computes an inverse \(R\) of the midpoint matrix of \(\mathcal J\) with interval enclosures and verifies \[
+ -RF(X_0)+(I_4-R\mathcal J)P\subset\mathrm{int}P .
+\] The matrix inverse must be finite for these checks to succeed. By the integral form of the mean-value formula the continuous map \(X\mapsto X-RF(X)\) maps the closed box into itself. Brouwer's theorem yields a fixed point and hence a zero of \(F\). This argument is applied separately at every thermal length in the interval with the same enclosures.
+
+\subsection{Global comparison}\label{global-comparison}
+
+Run the following in the directory containing both Python files, with python-flint 0.9.0 installed.
+
+\begin{verbatim}
+python -I -B detached.py
+\end{verbatim}
+
+The retained modes end at \(N=108\). The tail bounds in Section 3 of finite.md still apply because \(\ell>0.075\) and every omitted frequency exceeds 324. In particular \(1/\ell+2<16\) and \(1/\ell^2<178\), sufficient for the same factor 3 in all three derivative majorants. The omitted coordinates of \(U\) have norm at most \(T_0\) since the two intervals have total length at most one.
+
+The remaining computations use the cell bounds and comparison of finite.md on the whole physical interval. Neighborhoods of the first two cuts have radius \(0.011\) about their box midpoints. The third neighborhood has radius \(0.008\). The code verifies successive derivative signs \(-,+,-\) on these neighborhoods and the signs \(+,-,+,-\) for \(h\) in the intervening regions. At both clamps the derivative in the coordinate increasing from left to right is positive. Since the exact zeros lie in the three neighborhoods, these checks establish the required sign pattern. The signs for the first and last cells touching a clamp, and the estimate for \(z\) there, follow by integration from that clamp. The five integral tests and the small-loss estimate are then verified for the full candidate box.
+
+The orientation parameter \(\eta\) in (2) is \(0.15,0.13,0.10\) in order of increasing length. The following upper bounds are rounded upward. The first numerical column is the coefficient sum in (4), followed by (2) and the four integrals (3) in increasing order of \(q\) in finite.md.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrrrrrr@{}}
+\toprule\noalign{}
+Center & Small losses & Orientation & \(1/2\) & \(1\) & \(2\) & \(5\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.08 & 0.202 & 0.034 & 0.372 & 0.185 & 0.092 & 0.037 \\
+0.10 & 0.183 & 0.027 & 0.330 & 0.166 & 0.082 & 0.034 \\
+0.12 & 0.175 & 0.021 & 0.300 & 0.153 & 0.076 & 0.031 \\
+\end{longtable}
+}
+
+All conditions in the comparison are strict, proving the asserted geometry and uniqueness.
+
+\end{document}

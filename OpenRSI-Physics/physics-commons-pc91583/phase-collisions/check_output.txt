@@ -1,0 +1,23 @@
+one-, two-, three-photon and vacuum indices: 2964 in 48 complete lists
+L 3 m 1 rank 6 all eight orders
+L 3 m 2 rank 15 all eight orders
+L 3 m 3 rank 28 all eight orders
+L 3 m 4 rank 45 all eight orders
+L 3 m 5 rank 66 all eight orders
+L 3 m 6 rank 91 all eight orders
+L 4 m 1 rank 6 all eight orders
+L 4 m 2 rank 15 all eight orders
+L 4 m 3 rank 28 all eight orders
+L 4 m 4 rank 45 all eight orders
+L 4 m 5 rank 66 all eight orders
+L 4 m 6 rank 91 all eight orders
+full rank cases: 96
+full rank off the unit circle: 24
+complex passive rank m^2 from degrees 1-3: 54
+L 2, phase 1, m 1 observed rank loss 0
+L 2, phase 1, m 2 observed rank loss 0
+L 2, phase 1, m 3 observed rank loss 1
+L 2, phase 1, m 4 observed rank loss 3
+L 2, phase 1, m 5 observed rank loss 6
+L 2, phase 1, m 6 observed rank loss 10
+PASS

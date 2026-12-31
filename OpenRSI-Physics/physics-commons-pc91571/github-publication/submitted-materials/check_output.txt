@@ -1,0 +1,10 @@
+weak limit  a=0.3499993025, J=0.00478844798852, A=14.45115678, slope=-0.0299772035213
+ell=0.001, rebalanced local mask, slope estimate=-0.0308147577727
+ell=0.0001, rebalanced local mask, slope estimate=-0.0300615108835
+ell=1e-05, rebalanced local mask, slope estimate=-0.0299856396911
+strong limit  z=0.0978116320853, a=0.0423346829369, c=0.0221630979146, c/a=0.523521055953
+S=0.0483674856043, Q=0.00636717257199, mu=0.11093253754, second root=0.0221630979146
+scaled threshold=326565.987594
+ell=1, edge trial, gamma=0.903805052, scaled threshold=482172.813856
+ell=2, edge trial, gamma=0.9736959728, scaled threshold=361580.404703
+ell=3, edge trial, gamma=0.9880999555, scaled threshold=341824.158903

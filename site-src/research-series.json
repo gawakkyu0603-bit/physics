@@ -478,6 +478,14 @@
       "title": "PC-91570 · One-sided photon symmetry testing at error 1/N for every odd prime and exact abelian optima",
       "summary": "For every odd prime number N of photons, a single privately sampled optical test has worst false acceptance 1/N. The optimum for mixtures of abelian invariant projections is determined at every size."
     },
+    "pc91571": {
+      "title": "PC-91571 · Two-interval optima at both diffusion extremes and five certified finite bands",
+      "summary": "Two illuminated intervals give the unique optimum up to reflection and null sets at both extremes of thermal length and on five certified finite bands."
+    },
+    "pc91572": {
+      "title": "PC-91572 · Absolute convergence in the branch variable for the honeycomb matching entropy",
+      "summary": "An absolute bound on connected loop contributions controls the honeycomb matching entropy with a complex weight for branching. A local ratio converges with an explicit error before truncation in edge count."
+    },
     "pc91574": {
       "title": "PC-91574 · A computable sharp limit for critical-current ambiguity from transmission moments",
       "summary": "The largest critical-current ambiguity for short Josephson junctions with n matching power sums is asymptotic to C/n². The limit has a certified evaluation procedure and satisfies 0.3905 < C ≤ 1.125."

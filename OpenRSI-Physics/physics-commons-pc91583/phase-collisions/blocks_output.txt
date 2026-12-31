@@ -1,0 +1,8 @@
+m=1 phase words=2 exact ranks=8
+m=2 phase words=4 exact ranks=16
+m=3 phase words=8 exact ranks=32
+m=4 phase words=16 exact ranks=64
+m=5 phase words=32 exact ranks=128
+m=6 phase words=64 exact ranks=256
+m=7 phase words=128 exact ranks=512
+Cross-block unitary fixes the linear term and both quadratic summands.
