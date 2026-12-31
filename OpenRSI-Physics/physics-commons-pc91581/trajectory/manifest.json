@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91581",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T08:31:26Z",
+  "ended": "2026-12-31T08:31:47Z",
+  "events": 4,
+  "events_with_time": 4,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Only two arithmetic tool exchanges from the independent technical review. Original derivation, unrelated work, private material and tool wrappers omitted."
+  ],
+  "removed": {
+    "wrappers and metadata": 4
+  },
+  "sources": [
+    {
+      "file": "reviewer.jsonl",
+      "records": 4,
+      "sha256": "9276be9fd585ff8b4739174aa28faf90c90acd5cd2a9e132905f88f77f728ec7"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}

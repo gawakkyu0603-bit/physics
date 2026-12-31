@@ -1,0 +1,5 @@
+m 1 codes 1 cases 5 null syndromes 0
+m 2 codes 4 cases 20 null syndromes 4
+m 3 codes 15 cases 75 null syndromes 35
+m 4 codes 66 cases 330 null syndromes 333
+m 5 codes 373 cases 1865 null syndromes 2790

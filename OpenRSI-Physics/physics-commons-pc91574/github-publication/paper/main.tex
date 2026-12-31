@@ -1,0 +1,262 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={A computable sharp limit for critical-current ambiguity from transmission moments},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries MESOSCOPIC PHYSICS / JOSEPHSON JUNCTIONS\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright A computable sharp limit for critical-current\\ambiguity from transmission moments\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 08:40:51 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091574/}{PC-91574}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15834}{Issue \#15834}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\textbf{Theorem.} In \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15731}{Physics Commons PC-91574, issue 15731}, the liminf and limsup coincide. Their common value is the following computable real number, defined without junctions, moment constraints or a large-degree limit.
+
+For \(u>0\) put \[
+ g_u(s)=\sqrt{\frac{u}{u+s^2}}\qquad(s\in\mathbb R).
+\] Let \(\mathcal E\) consist of even entire functions, real on the real axis, with \[
+ |F(z)|\le \exp(2|\operatorname{Im} z|)\qquad(z\in\mathbb C).
+\] Define \[
+ V(u)=\min\{v\ge u \mid \exists F\in\mathcal E,\quad
+                         g_u\le F\le g_v\text{ on }\mathbb R\}.
+\] Then \[
+ \boxed{\displaystyle
+ \lim_{n\to\infty} n^2D_n=C=\frac12\sup_{u>0}\big(V(u)-u\big).}
+ \tag{1}
+\] The \href{https://github.com/gawakkyu0603-bit/physics/blob/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574/certification.md}{certification argument} gives terminating upper and lower searches for any prescribed positive rational tolerance. These searches are intended to establish computability. They need not be fast. We also give a direct upper bound \[
+ 781/2000<C\le 9/8.
+\] The proposers, Xinglang Zhang and Zhiqing Cui, obtained the lower bound \(0.38\) and upper bound \(\pi^2/8\) in their \href{https://github.com/DelicateNorman/transmission-moments-critical-current/blob/acdfced418c56d84a3ec32cf8c4f6d3ac065bb60/proof.md}{fixed manuscript}. We retain their model and the weighted variable \(y=1-T\). Our proof optimizes the competing phase before passing to the scaling limit. Section 5 improves the numerical lower bound by retaining more terms in their construction.
+
+\section{1. A two-phase polynomial problem}\label{a-two-phase-polynomial-problem}
+
+With \(x=\cot^2(\phi/2)>0\), write \[
+ f_x(y)=\frac{1}{\sqrt{1+x}}\sqrt{\frac{x}{x+y}},
+ \qquad J(\mu)=\sup_{x>0}\int f_x\,d\mu .
+\] A list has probability measure \(\mu=\sum_i T_i\delta_{1-T_i}/S_1\). Equality of the first \(n\) power sums implies equality of all polynomial moments through degree \(n-1\).
+
+\textbf{Exact relaxation.} The same \(D_n\) results from taking all probability pairs on \([0,1]\) matching these polynomial moments. To see the converse direction, fix \(n\) and one such pair. Approximate each measure by rational finite probabilities on rational points in \([0,1)\), keeping any atom at zero located there. We can obtain convergence of the moments and of the currents uniformly in phase before maximization. Indeed, first isolate the atom at zero, and make the mass in \((0,\eta)\) arbitrarily small. Its current contribution is bounded by that mass. On \([\eta,1]\) the functions are jointly continuous in \(y\) and \(t=(1+x)^{-1}\in[0,1]\) after assigning the endpoint values. Ordinary discretization and rational approximation there suffice. The weight at zero can also be approximated, since its response is bounded.
+
+The residual moment difference, including the zeroth moment, is rational and tends to zero. Represent it by a signed measure \(\lambda\) on \(n\) fixed distinct rational points in \((0,1)\) using the invertible Vandermonde matrix. Its total variation tends to zero and its mass is zero. If the difference was first minus second, add \(\lambda^-\) to the first and \(\lambda^+\) to the second, then divide by the common new mass. This restores exact equality and changes the phase responses uniformly by a quantity tending to zero. For each resulting pair clear all denominators of both sets of weights \(w_y/(1-y)\) by a common integer \(M\). The multiplicities \(Mw_y/(1-y)\) give finite lists with \(S_j=M\sum_y w_y(1-y)^{j-1}\), as in the \href{https://github.com/DelicateNorman/transmission-moments-critical-current/blob/acdfced418c56d84a3ec32cf8c4f6d3ac065bb60/proof.md}{fixed manuscript, Section 4}. In particular the extra point \(y=1\) in the relaxation causes no zero-transmission channel in these lists.
+
+Let \(\Pi_{n-1}\) be the real polynomials of degree at most \(n-1\). We claim that \[
+ D_n=\sup_{x>0}\ \inf\big\{d \mid \exists z>0,\ p\in\Pi_{n-1},\
+                            f_x-d\le p\le f_z \text{ on }[0,1]\big\}.
+ \tag{2}
+\] The inner infimum is taken over real \(d\). Only the outer supremum is needed.
+
+Here are the details. We can maximize \(J(\mu)-J(\nu)\) by symmetry. For fixed \(x\) we must maximize over the compact convex set \(K\) of matching pairs (weak topology) the infimum over \(0<t<1\), \(z=(1-t)/t\), of \[
+ L((\mu,\nu),t)=\int f_x\,d\mu-\int f_z\,d\nu .
+\] For fixed \(t\) this is continuous affine on \(K\). It is convex in \(t\), since \(f_z(y)\) is the square root of \(t(1-t)/(1-(1-y)t)\), a nonnegative concave function with second derivative before taking the square root equal to \(-2y/(1-(1-y)t)^3\).
+
+For any \(a>\sup_K\inf_t L\), the open sets \(\{L(\cdot,t)<a\}\) cover \(K\). Choose a finite subcover at \(t_1,\ldots,t_k\). The compact convex image \((L(\cdot,t_i))_{i=1}^k\) misses \([a,\infty)^k\). Strict separation gives nonnegative weights summing to one whose weighted average of the coordinates is uniformly below \(a\). Convexity in \(t\) gives the same bound at the weighted average phase parameter. Thus \(\sup_K\inf_t L=\inf_t\sup_K L\), with no assumption about an optimizer at either endpoint.
+
+For fixed \(x,z\), \(\sup_K L\) is the infimum of \(d\) permitting the polynomial in (2). One inequality follows by integrating the sandwich. For the other, take any \(d>\sup_K L\) and form the compact convex image of \textbf{all} probability pairs by the map sending them to their moment difference vector and the value of \(L\). Strictly separate this set from \((0,d)\). In a functional larger at that point the coefficient of the last coordinate is positive, by comparison with any matching pair. After normalization the separation gives a polynomial \(p_0\in\Pi_{n-1}\) with \[
+ \max_y(f_x(y)-p_0(y))+\max_y(p_0(y)-f_z(y))<d.
+\] Subtract the second maximum from \(p_0\) to get \(p\). This proves (2).
+
+\section{2. Scaling and approximation facts}\label{scaling-and-approximation-facts}
+
+On setting \(s=n\sqrt y\) and \(u=n^2x\) we have \(f_x(y)=g_u(s)/\sqrt{1+x}\). Two elementary facts explain the type bound in (1).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Suppose \(P_n\) are real even polynomials of degree at most \(2n-2\), bounded by one on \([-n,n]\). They have a subsequence converging locally uniformly in \(\mathbb C\) to a member of \(\mathcal E\). Indeed, for \(z/n=(w+w^{-1})/2\) and \(|w|\ge1\), the maximum principle on the exterior disk applied to \(w^{-(2n-2)}P_n(n(w+w^{-1})/2)\) gives \(|P_n(z)|\le |w|^{2n-2}\). On compact \(z\)-sets, \(\log|w|=|\operatorname{Im}\arcsin(z/n)|=|\operatorname{Im} z|/n+O(n^{-3})\). This gives local boundedness and the required limiting bound by normal family compactness.
+\item
+  Conversely, suppose \(F\) is even, entire, real on \(\mathbb R\), and \(|F(z)|\le e^{\tau|\operatorname{Im} z|}\) for some \(\tau<2\). On \([-n,n]\) it has even polynomial approximations of degree at most \(2n-2\) with error \(O(e^{-cn})\) uniformly over this class, for some \(c>0\) depending only on \(\tau\). Indeed the Laurent coefficients of \(F(n(w+w^{-1})/2)\) at indices \(\pm k\) coincide and are bounded by \(\exp(\tau n\sinh h-kh)\) for \(k\ge0\), from \(|w|=e^h\). Odd indices vanish. Truncation at \(2n-2\) gives a polynomial through \(w^k+w^{-k}=2T_k((w+w^{-1})/2)\). Choose \(h>0\) small enough that \(\tau\sinh h<2h\) and sum the geometric tail on the unit circle. The same proof works for any degree \(\lfloor\gamma n\rfloor\) with \(\gamma>\tau\).
+\end{enumerate}
+
+We will also use the following growth observation. If \(|F(s)|\le1\) on the real line and \(|F(z)|\le M(1+|z|)^k e^{\tau|\operatorname{Im}z|}\) on the plane, the factor \(M(1+|z|)^k\) can be removed. Apply the maximum principle to \(F(z)e^{i\tau z}/(1-i\epsilon z)^{k+1}\) on large upper half disks, first letting the radius and then \(1/\epsilon\) tend to infinity. Treat the lower half-plane by reflection.
+
+\section{3. An explicit entire sandwich and a uniform tail estimate}\label{an-explicit-entire-sandwich-and-a-uniform-tail-estimate}
+
+For \(a>0\) set \[
+ K(z)=\left(\frac{\sin z}{z}\right)^2,\qquad
+ H_a(z)=\frac{a^2+z^2 K(z)/K(ia)}{a^2+z^2}.
+\] Fill all removable singularities, including \(K(0)=1\). Cancellation at \(\pm ia\) makes \(H_a\) entire. Average \(H_a\) over \(a=\sqrt u/\sin\theta\), \(0<\theta<\pi/2\), with normalized Lebesgue measure. Write \(F_u\) for the resulting function and \(\mathbb E\) for this average. For real \(s\), \[
+ g_u(s)=\mathbb E\frac{a^2}{a^2+s^2},\qquad
+ F_u(s)=g_u(s)+K(s)\,\mathbb E\frac{s^2}{(a^2+s^2)K(ia)} .
+ \tag{3}
+\] The first identity follows by the tangent substitution. In particular \(g_u\le F_u\le1\). The integral defines an even entire function with growth bounded by \(e^{2|\operatorname{Im}z|}\). To see this, outside disks of radius \(\min(1,\sqrt u/2)\) about \(\pm ia\), use \(|z^2+a^2|\) bounded away from zero, \(a^2/(z^2+a^2)=1-z^2/(z^2+a^2)\) and \(|\sin z|\le e^{|\operatorname{Im}z|}\). This gives a bound \(M_u(1+|z|)^2e^{2|\operatorname{Im}z|}\) independent of \(a\). The maximum principle on the disks preserves the bound up to a fixed factor. Local uniform domination allows integration and the growth observation in Section 2 applies.
+
+\textbf{Uniform tail.} For \(\delta>0\), \[
+ u\ge U(\delta):=\max(1,\delta,108/\delta)
+ \quad\Longrightarrow\quad V(u)\le u+\delta .
+ \tag{4}
+\] Indeed set \(b^2=a^2(1+\delta/u)\). The inequality \(H_a(s)\le b^2/(b^2+s^2)\) follows if \((b^2+s^2)K(s)\le (b^2-a^2)K(ia)\). The left side is at most \(b^2+1\le3a^2\). The right side is at least \(\delta a^6/(36u)\) since \(\sinh a\ge a^3/6\). Now \(a^2\ge u\) suffices under (4). Average to conclude. This also implies existence of some finite feasible \(v\) for every \(u>0\), by increasing \(u\) to the tail if necessary. Compactness of \(\mathcal E\) for locally uniform convergence proves attainment of the minimum defining \(V\). Clearly \(V\) is nondecreasing.
+
+\textbf{Explicit global bound.} In fact \[
+ g_u\le F_u\le g_{u+9/4}\quad(u>0).
+ \tag{5}
+\] The elementary estimates used below are \(K(ia)\ge1+a^2/3\) and \(K(s)\le1/(1+s^2/3)\). For the latter, if \(s^2\ge3/2\) use \(\sin^2s\le1\). Otherwise use \(\sin^2s\le s^2-s^4/3+2s^6/45\) from the alternating cosine series and multiply by \(1+s^2/3\).
+
+Write \(g=g_u(s)\), \(h=g_u(\sqrt3)\) and \(t=s^2/3\). Equation (3) gives \[
+ F_u(s)\le g+\frac{1}{1+t}\,\mathbb E
+             \frac{3s^2}{(a^2+s^2)(a^2+3)}
+ =g+\frac{(1-g)(1-h)(g+h+gh)}{(1+t)(g+h)}.
+\] In fact the average is \(((1-g)-t(1-h))/(1-t)\) by partial fractions, with continuity at \(t=1\). Substitute \(p=1/h-1\), \(q=1/g-1\), \(A=p(p+2)=3/u\), \(B=q(q+2)=s^2/u\). The final right side is \(N/D\) where \[
+ N=(p+1)(p+q+2)(A+B)+pqA(p+q+3),\qquad
+ D=(q+1)(p+1)(p+q+2)(A+B).
+\] The polynomial \[
+ (4+3A)D^2-(4+3A+4B)N^2
+\] has nonnegative coefficients in \(p,q\) by expansion, reproducible with \href{https://github.com/gawakkyu0603-bit/physics/blob/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574/check.py}{check.py}. Since \(g_{u+9/4}^2=(4+3A)/(4+3A+4B)\), this proves (5).
+
+\section{4. Proof of the sharp limit}\label{proof-of-the-sharp-limit}
+
+\textbf{Lower bound.} Pass to any subsequence with \(n^2D_n\to L<\infty\). Fix \(u>0\) and take \(x=u/n^2\) in (2). Choose \(p_n,z_n\) with \[
+ f_x-D_n-n^{-3}\le p_n\le f_{z_n}.
+\] At \(y=0\) this forces \(z_n=O(n^{-2})\) and \(\limsup n^2z_n\le u+2L\). Take a further subsequence with \(n^2 z_n\to v\). The polynomials \(p_n((s/n)^2)\) are bounded in modulus by one on \([-n,n]\) for large \(n\). By Section 2 a subsequential limit \(F\in\mathcal E\) exists. Testing the sandwich at \(s=1\) forces \(v\ge u\) since \(w\mapsto\sqrt{w/(1+w)}\) is strictly increasing including at zero. Taking the limit at every fixed real \(s\) gives \(g_u\le F\le g_v\). Thus \(V(u)\le u+2L\). Taking the supremum proves \(L\ge C\).
+
+\textbf{Upper bound.} For any \(\epsilon>0\) we construct, uniformly for all \(u>0\), sandwiches \(g_u\le F\le g_v\) with \[
+ 0\le v-u\le2C+\epsilon,\qquad |F(z)|\le e^{\tau|\operatorname{Im}z|}
+ \quad\text{for one fixed }\tau<2.
+\] For \(u\ge 4U(\epsilon/4)\) use \(F_{u/4}(s/2)\) from (3)--(4). It has exponent at most 1 and permits \(v=u+\epsilon\). On the remaining bounded interval use a minimizing function for \(V(u)\) evaluated at \(rs\), where \(0<r<1\) is fixed sufficiently close to one. The bounds become \(g_{u/r^2}\le F\le g_{V(u)/r^2}\). The former dominates \(g_u\), and \(V(u)\le u+2C\) is uniformly bounded on this interval, so \(v=V(u)/r^2\) works. Take \(\tau=\max(1,2r)\).
+
+Apply Section 2, fact 2, with uniform approximation error \(\eta_n=O(e^{-cn})\). The approximating even polynomial on substituting \(s=n\sqrt y\) is a polynomial of degree at most \(n-1\) in \(y\). Subtract \(\eta_n\) and divide by \(\sqrt{1+z}\) with \(z=v/n^2\) to obtain \(p\le f_z\). For \(x=u/n^2\) we have \[
+ f_x-p\le (1+x)^{-1/2}-(1+z)^{-1/2}+2\eta_n
+ \le \frac{2C+\epsilon}{2n^2}+2\eta_n.
+\] The estimate holds for every \(x>0\), including arbitrarily small \(x\), so (2) proves \(\limsup n^2D_n\le C\). This finishes (1). The certificate procedure for the real constant is in \href{https://github.com/gawakkyu0603-bit/physics/blob/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574/certification.md}{certification.md}.
+
+\section{5. A rational starting lower bound}\label{a-rational-starting-lower-bound}
+
+Use the extrapolation construction of \href{https://github.com/DelicateNorman/transmission-moments-critical-current/blob/acdfced418c56d84a3ec32cf8c4f6d3ac065bb60/proof.md}{Zhang and Cui, Sections 4 and 6} with \(A=6/7\), \(a=A/n^4\), \(b=1-1/n\) and \(m=n-1\). The interpolation nodes are \[
+ y_i=a+(b-a)\sin^2(i\pi/(2m)),\qquad 0\le i\le m.
+\] The Lagrange weights \(\ell_i\) for evaluation at zero have signs \((-1)^i\). With \(W=\sum_{i\ {\rm even}}\ell_i\), use \[
+ \mu=W^{-1}\left(\delta_0+\sum_{i\ {\rm odd}}|\ell_i|\delta_{y_i}\right),
+ \qquad \nu=W^{-1}\sum_{i\ {\rm even}}\ell_i\delta_{y_i}.
+\] Interpolation gives the required moments and Section 1 ensures realizability in the supremum.
+
+For clarity the end-node asymptotics used here hold for any fixed \(A>0\). With \(z_*=(a+b)/(b-a)\) and \(z_i=\cos(i\pi/m)\) we have \(2W-1=T_m(z_*)\) by interpolating the Chebyshev polynomial. Since \(z_*-1\sim2A/n^4\), \(T_m(\cosh t)=\cosh(mt)\) gives \(n^2(W-1)\to A\). For each fixed \(i\ge1\), \(n^2 y_i\to\pi^2 i^2/4\) and \(n^2|\ell_i|\to8A/(\pi^2i^2)\). Indeed, with \(H(z)=(z^2-1)T_m'(z)\) one has \(\ell_i=H(z_*)/((z_*-z_i)H'(z_i))\), \(H'(z_i)=(-1)^i m^2\) at interior nodes, and \(T_m'(z_*)\sim m^2\) by differentiating the hyperbolic identity.
+
+For \(\mu\), test \(x=t/n^2\) with \(t=7/40\) and retain the ballistic atom and the first eight odd nodes. For \(\nu\), write its response loss as the loss for \(a\) plus the weighted differences between the response at \(a\) and those at its other nodes. These differences are nonnegative. At the maximizing \(x_n\), bounded scaled loss implies \(n^2x_n\) stays in a compact subset of \((0,\infty)\) since the response is at most \([(1+x_n)(1+a/x_n)]^{-1/2}\). Thus along a finite liminf subsequence take \(n^2x_n\to r>0\), retaining first finitely many differences and then increasing their number. We obtain \[
+ \limsup n^2(1-J(\mu))\le A+\frac t2-
+ \sum_{i=1,3,\ldots,15}\frac{8A}{\pi^2i^2}
+              \sqrt{\frac{t}{t+\pi^2i^2/4}}<0.75648,
+\] \[
+ \liminf n^2(1-J(\nu))\ge
+ \frac{r+A/r}{2}+
+ \sum_{j\ge1}\frac{2A}{\pi^2j^2}
+ \left(1-\sqrt{\frac{r}{r+\pi^2j^2}}\right)
+ \ge \sqrt{A(1-B)}+\frac A3-\frac B2>1.14700,
+\] where \(B=2A(1.2021)/(3.14159)^3\). A divergent scaled loss needs no lower estimate. The second inequality uses \(\sum j^{-2}=\pi^2/6\), \(\sum j^{-3}<1.2021\), \(\sqrt r\le(1+r)/2\) and the arithmetic-geometric mean inequality. The \href{https://github.com/gawakkyu0603-bit/physics/blob/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574/check.py}{rational checker} verifies both decimals. Subtraction yields \(C>781/2000\).
+
+\clearpage
+\section{Certified evaluation of the constant}\label{certified-evaluation-of-the-constant}
+
+This supplies an algorithm for the characterization in \href{https://github.com/gawakkyu0603-bit/physics/blob/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91574/proof.md}{Eq. (1)}. It uses finite rational tests, possibly very large ones. Its termination for every requested tolerance is part of the argument. We distinguish the two directions because a feasible sandwich may touch both bounds at the origin.
+
+For a rational \(c>0\) we describe two certificate searches.
+
+\begin{itemize}
+\tightlist
+\item
+  The lower search certifies \(C>c\) and succeeds whenever \(C>c\).
+\item
+  The upper search certifies \(C\le c\) and succeeds whenever \(C<c\).
+\end{itemize}
+
+Run all searches at rational \(c\) in parallel by successive finite stages. Start with the proved bounds \(0\le C\le9/8\) and keep the strongest certified endpoints. For any positive rational tolerance stop when the interval is shorter. Strict rational comparisons exist as close to \(C\) as desired on both sides. The behavior of either search at equality is immaterial.
+
+\subsection{1. Lower certificates by finite linear systems}\label{lower-certificates-by-finite-linear-systems}
+
+Try positive rational \(u\) with \(v=u+2c\). If \(C>c\), some real \(u_0\) has \(V(u_0)>u_0+2c\). Since \(V\) is nondecreasing, any sufficiently close rational \(u>u_0\) still has \(V(u)>v\). It suffices to detect nonexistence of a sandwich at each fixed rational pair.
+
+Write \(F(z)=\sum_{j\ge0}a_j z^j\). The coefficients are real, \(a_0=1\), odd coefficients vanish, and Cauchy's estimate on the circle of radius \(j\) gives \[
+ |a_j|\le (8/j)^j\qquad(j\ge1).
+\] At stage \(m\) consider coefficients through degree \(m\). For each sample point with rational real and imaginary parts choose a fixed rational \(R\ge\max(1,|z|)\). If \(q=8R/(m+1)<1\), the tail at the point is bounded by \[
+ E_m(R)=q^{m+1}/(1-q).
+\] Use the first \(m\) tests of each of the following enumerations, skipping a test while \(q\ge1\).
+
+\begin{itemize}
+\tightlist
+\item
+  For rational real \(s\) impose \(g_u(s)\le F(s)\le g_v(s)\) on the partial sum, relaxing each side outwards by \(E_m(R)\).
+\item
+  For rational complex \(z,\lambda\) with \(|\lambda|\le1\) impose \(\operatorname{Re}(\lambda F(z))\le e^{2|\operatorname{Im}z|}\) on the partial sum, relaxing the upper bound by \(E_m(R)\). Here \(z\) is unrestricted and the condition on the modulus concerns \(\lambda\) alone.
+\end{itemize}
+
+Round the square roots and exponentials outwards by at most \(1/m\) using rational arithmetic. Bisection for square roots and the exponential series with a geometric tail after its ratios drop below \(1/2\) suffice. The resulting finite rational linear system includes the coefficient constraints. Infeasibility can be checked, for example, by eliminating one variable at a time by all pairs of lower and upper bounds.
+
+A feasible entire function supplies feasible truncations. Conversely, if arbitrarily large stages have feasible coefficient lists, extend those lists by zeros and extract a coordinatewise convergent subsequence by the fixed coefficient bounds. The bounds give locally uniform absolute convergence of the limiting series and locally uniform convergence along this subsequence. Each fixed sample constraint passes to the limit. Density and continuity give the real sandwich and the full complex growth bound. This proves that failure of a sandwich always has a finite certificate.
+
+\subsection{2. Explicit functions for the upper search}\label{explicit-functions-for-the-upper-search}
+
+A certificate for a rational interval \([l,h]\), \(0\le l<h\), uses a rational \(v>h\) with \(v-l\le2c\) and a single \(F\in\mathcal E\) with \(g_h\le F\le g_v\). It then gives \(V(u)-u\le2c\) for every positive \(u\) in that interval. By (4) of the proof with \(\delta=2c\), it suffices to cover \([0,U(2c)]\) by finitely many certified intervals.
+
+Enumerate the following functions with rational parameters. Write \[
+ K_R(s)=\left(\frac{\sin(s/R)}{s/R}\right)^2,\qquad
+ G(s)=d\frac{\operatorname{Si}(s)}s,\qquad
+ \operatorname{Si}(s)=\int_0^s\frac{\sin t}{t}\,dt,
+\] \[
+ Q(s)=\sum_{j=0}^k b_j\cos(\lambda_j s),\qquad
+ F(s)=K_R(s)Q(s)+(1-K_R(s))G(s).
+ \tag{6}
+\] Take \(R>0\), \(d>0\), \(\lambda_j\ge0\), \(\sum b_j=1\), and \(\max(1,\lambda_0,\ldots,\lambda_k)+2/R<2\). Removable singularities are filled by continuity. These are even entire functions. The growth of \(G\) is bounded by \(d e^{|\operatorname{Im}s|}\) by writing \(\sin t/t=\int_0^1\cos(rt)\,dr\) and integrating along a segment. The analogous bound for \(K_R\) has exponent \(2/R\). Once the inequalities on the real line are verified, \(F\) belongs to \(\mathcal E\) by the growth observation in the proof.
+
+Here are finite tests that succeed whenever \[
+ \sqrt h<d\pi/2<\sqrt v,\qquad
+ \frac{F(s)-g_h(s)}{s^2}>0,\qquad
+ \frac{g_v(s)-F(s)}{s^2}>0
+ \quad(s\in\mathbb R)
+ \tag{7}
+\] with continuous values at zero.
+
+\textbf{Tail.} Put \(M=\sum|b_j|\). For \(s\ge N>0\), \[
+ \left|sF(s)-d\pi/2\right|
+ \le \frac{2d+R^2 M}{N}
+       +\frac{R^2d}{N^2}\left(\frac\pi2+\frac2N\right),
+ \qquad
+ 0\le\sqrt w-sg_w(s)\le\frac{w^{3/2}}{2N^2}.
+\] Indeed \(|\operatorname{Si}(s)-\pi/2|\le2/s\) by integration by parts. For the limiting integral one may insert \(e^{-\epsilon t}\), use \(\sin t/t=\int_0^1\cos(rt)\,dr\) and integrate to obtain \(\arctan(1/\epsilon)\). The tail is bounded by \(2/s\) uniformly in \(\epsilon>0\) by monotonicity of \(e^{-\epsilon t}/t\). Use \(K_R(s)\le R^2/s^2\) for the displayed estimate. Increase integer \(N\) and rational precision until these bounds certify the two inequalities on \([N,\infty)\). For instance the alternating series for \(4\arctan(1)\) encloses \(\pi\).
+
+\textbf{Compact interval.} On \([0,N]\) verify strict positivity of both divided differences in (7) by rational interval subdivision. The following formulas avoid subtracting nearly equal quantities at zero. Use \[
+ \frac{F-1}{s^2}=K_R\,\frac{Q-1}{s^2}
+                    +\frac{1-K_R}{s^2}(G-1),\qquad
+ \frac{1-g_w}{s^2}=\frac{1}{\sqrt{w+s^2}(\sqrt{w+s^2}+\sqrt w)}.
+\] Expand each cosine in \(Q\) after subtracting its constant term. Use \[
+ K_R(s)=\sum_{j\ge0}\frac{2(-1)^j(2s/R)^{2j}}{(2j+2)!},
+ \qquad
+ G(s)=d\sum_{j\ge0}\frac{(-1)^j s^{2j}}{(2j+1)(2j+1)!}.
+\] For \((1-K_R)/s^2\) omit the constant term, negate and lower powers by two. The tails admit rational bounds from the first omitted absolute majorant at \(N\) times two once the majorant ratios are at most \(1/2\) thereafter. Use interval arithmetic on the truncated polynomials, add the tails and enclose the positive square roots by rational bisection. Try all truncation orders, precisions and uniform mesh sizes by increasing finite stages. Strict positivity on the compact interval ensures success. Indeed first make the uniform truncation and arithmetic errors small compared with the positive minimum. For fixed truncations, interval overestimation on the finite expressions tends to zero with the mesh size and increased precision.
+
+\subsection{3. Completeness of the upper search}\label{completeness-of-the-upper-search}
+
+We show that the explicit family is sufficiently rich. Suppose \[
+ 0<h<u_1\le v_1<v,\qquad
+ g_{u_1}\le F_0\le g_{v_1},\qquad
+ |F_0(z)|\le e^{\tau|\operatorname{Im}z|}\quad(\tau<2),
+\] where \(F_0\) is even, entire and real on the real line. There is a function (6) satisfying (7).
+
+Choose positive rational \(d\) so that \(\sqrt h<d\pi/2<\sqrt v\). Then \(G\) lies strictly between \(g_h\) and \(g_v\) for all sufficiently large \(|s|\). The margins on either side of \(F_0\) are bounded below by a positive constant times \[
+ m(s)=\frac{s^2}{(1+|s|)^3}.
+\] Indeed the differences \(g_{u_1}-g_h\) and \(g_v-g_{v_1}\) have strictly positive ratios to \(m\) both at zero by Taylor expansion and at infinity by their leading terms. The same margin estimate holds for \(G\) outside some fixed compact interval.
+
+Choose \(\beta\) with \(\max(1,\tau)<\beta<2\). For sufficiently large rational \(R\) with \(\beta+2/R<2\), the function \(K_RF_0+(1-K_R)G\) still has two-sided margins at least \(\eta m(s)\) for some \(\eta>0\). Outside that compact interval this follows by convex combination. Inside, \(1-K_R(s)=O(s^2/R^2)\) uniformly, so the change from \(F_0\) is small relative to \(m(s)\).
+
+We next approximate \(F_0\) by even trigonometric polynomials \(Q\) with rational coefficients and rational frequencies at most \(\beta\), \(Q(0)=1\), and \(|Q(s)|\le2\) on all of \(\mathbb R\). They can be chosen converging locally uniformly with their first two derivatives. To prove this, apply Section 2 of the proof on \([-L,L]\) for integers \(L\to\infty\) with degree at most \(\lfloor\beta L\rfloor\). Compose the approximating even polynomial with \(L\sin(s/L)\). On the real axis its modulus is at most \(1+o(1)\) and it converges to \(F_0\) on compact intervals. Its frequencies are integer multiples of \(1/L\) bounded by \(\beta\), and evenness gives a cosine expansion. Round its finitely many coefficients to rationals with total error tending to zero and correct the constant term to give value one at zero. These polynomials have modulus at most two on the real axis for large \(L\). The growth observation applied to half of each polynomial gives a common bound \(2e^{\beta|\operatorname{Im}z|}\). Normal family compactness and uniqueness from the real limit now give locally uniform complex convergence and convergence of derivatives.
+
+Replacing \(F_0\) by such a \(Q\) inside the mixture preserves strict margins. For fixed \(R\), the change is at most \(3R^2/s^2\) for large \(|s|\), which is less than \(\eta m(s)/2\) beyond a fixed threshold independent of \(Q\). On the remaining compact interval it is at most \(s^2\sup|Q''-F_0''|/2\) since the values and first derivatives at zero agree. This is less than \(\eta m(s)/2\) for sufficiently accurate approximation, away from zero, with the corresponding strict inequalities after division at zero. This proves the claimed existence.
+
+Finally let \(c>C\). Partition \([0,U(2c)]\) into finitely many rational intervals \([l,h]\) of length strictly less than \(2(c-C)\). For each choose \(u_*>h\) sufficiently close to \(h\) that \[
+ V(u_*)\le u_*+2C<l+2c.
+\] Take an attaining function for \(V(u_*)\) and evaluate it at \(rs\), \(r<1\) sufficiently close to one. This gives exponent \(\tau=2r<2\) and bounds with \(u_1=u_*/r^2>h\) and \(v_1=V(u_*)/r^2<l+2c\). Choose a rational \(v\) strictly between \(v_1\) and \(l+2c\). The construction above gives a finitely certifiable function (6) for this interval. Enumerating all rational intervals and candidates with all finite test parameters eventually finds a finite cover, which can be checked with rational comparisons. The enumeration does not require knowing \(C\), the minimizing functions or any convergence rates. This finishes the certified evaluation argument.
+
+\end{document}

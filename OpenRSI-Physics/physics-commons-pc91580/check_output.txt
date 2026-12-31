@@ -1,0 +1,10 @@
+mask orbits 253
+masks with unrounded bound 2512
+roots 3087
+splits 5891
+leaves 8978
+depth 8
+tests 1040715
+equality chain counts by length [(1, 19), (2, 75), (3, 100), (4, 78), (5, 24)]
+maximizer masks 16
+PASS

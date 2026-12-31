@@ -1,0 +1,16 @@
+generation 1 lower mean numerator 2396744 denominator 1048576
+generation 10 lower mean numerator 3217922 denominator 1048576
+generation 100 lower mean numerator 11325090 denominator 1048576
+generation 500 lower mean numerator 46512412 denominator 1048576
+generation 1000 lower mean numerator 90178946 denominator 1048576
+generation 1200 lower mean numerator 107600290 denominator 1048576
+generation 1300 lower mean numerator 116282590 denominator 1048576
+ratio <= 2 implies drift > -2/5
+ratio <= 41/50 implies drift > 1/500
+ratio <= 2 implies next ratio < 5/4
+ratio <= 5/4 implies next ratio < 1
+ratio <= 1 implies next ratio < 9/10
+ratio <= 9/10 implies next ratio < 21/25
+ratio <= 21/25 implies next ratio < 41/50
+ratio <= 41/50 implies next ratio < 41/50
+PASS

@@ -1,0 +1,370 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={One-sided photon symmetry tests and exact abelian optima},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries QUANTUM OPTICS / PHOTON COUNTING\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright One-sided photon symmetry tests\\and exact abelian optima\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 08:39:31 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091570/}{PC-91570}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15831}{Issue \#15831}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+In \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15732}{Physics Commons proposal 15732}, one photon enters each of \(N\) spatial modes. Its internal space has dimension three. The measurement applies a lossless spatial unitary followed by number counting without resolving the internal modes. The symmetric internal subspace must be accepted with certainty. The input for the worst-case false acceptance is any fixed unit vector in the orthogonal complement, before private sampling.
+
+\textbf{Theorem 1.} For every integer \(N\ge3\) other than six, including all the odd primes in the question, the unrestricted optimum satisfies
+
+\[
+ \beta_N\le \frac1N .
+\]
+
+Moreover \(1/N\) is the exact optimum in this range for mixtures of measurements whose acceptance effects are invariant projectors of abelian subgroups of the input permutation group, allowing also effects that dominate such projectors. In this restricted class the optimum at six is \(1/5\), and at two it is zero. The lower bound \(1/N\) holds for every \(N\ge3\) in this class.
+
+The improvement is over \(1/(N-2)\) in \href{https://github.com/DelicateNorman/one-sided-photon-symmetry/blob/de01a73a243ed8b0b9c080d7245b10c290588418/proof.md}{Zhang and Cui, fixed proof, sections 4--7}. Their five-port construction shows that mixtures can help. We give an asymptotic construction and prove a matching converse for the whole abelian-projector class. A one-sided detector can in principle use further zeros of the ideal output amplitudes, so the unrestricted asymptotic lower bound remains open here.
+
+\section{1. Spectral bookkeeping}\label{spectral-bookkeeping}
+
+We use section 4 of the fixed proof. Randomly relabel the input ports before the network. Under the permutation average, the acceptance effect is scalar on each Schur--Weyl summand labeled by a partition \(\lambda\) of \(N\) with at most three parts. Denote its scalar by \(e_\lambda\), and the dimension of the symmetric-group module by \(f_\lambda\). Relative to \(S_N\), the rank fraction on that module is the scalar for the average of a subgroup invariant projector. The worst error is the largest scalar except for \(\lambda=(N)\). Averaging does not increase this error and preserves sector traces.
+
+Let \(T(h)=N!/\prod h_i!\) for a nonnegative count triple summing to \(N\), and zero for an invalid triple. If \(t(h)\) is the average number of fixed words with these counts under the sampled permutations in the group average, use the alternating extraction
+
+\[
+ f_\lambda e_\lambda=\sum_{\pi\in S_3}\operatorname{sgn}(\pi)\,
+ t\big((\lambda_i-i+\pi(i))_{i=1}^3\big).
+ \tag{1}
+\]
+
+Indeed the trace against a diagonal internal action is \(\sum_h t(h)x^h=\sum_\lambda f_\lambda e_\lambda s_\lambda(x)\). Multiplying by the Vandermonde determinant and extracting the strictly decreasing exponent triple \(\lambda+(2,1,0)\) gives (1). Taking \(t=T\) gives
+
+\[
+ f_{(a,b,c)}=T(a,b,c)\frac{(a-b+1)(a-c+2)(b-c+1)}{(a+1)(a+2)(b+1)}.
+ \tag{2}
+\]
+
+These formulas apply to arbitrary sizes, also to a single permutation when its normalized character is used in place of \(e_\lambda\).
+
+\section{2. The lower bound for all abelian projectors}\label{the-lower-bound-for-all-abelian-projectors}
+
+Throughout sections 2--5 take \(N\ge4\). The smaller sizes are handled in section 6.
+
+For a permutation group let \(h,u,v\) be its numbers of orbits on points, unordered pairs and ordered distinct pairs. By averaging fixed words these are the respective traces for counts \((N-1,1,0)\), \((N-2,2,0)\) and \((N-2,1,1)\). Formula (1) gives invariant dimensions
+
+\[
+ h-1,\qquad u-h,\qquad v-u-h+1
+\]
+
+in the three respective irreducible modules of shapes \((N-1,1)\), \((N-2,2)\) and \((N-2,1,1)\). Their dimensions are \(N-1\), \(N(N-3)/2\) and \((N-1)(N-2)/2\).
+
+Fix an abelian group with point orbit sizes \(m_i\). Its action on each orbit factors through a regular abelian group because all point stabilizers within that orbit coincide. Ordered distinct pairs in that orbit are classified by their nonzero difference. Every ordered pair of distinct point orbits gives at least one further orbit of ordered pairs, so \(v\ge N-h+h(h-1)\). Thus the sum of the three invariant dimensions is
+
+\[
+ v-h\ge N-2+(h-1)(h-2)\ge N-2.
+\]
+
+The three module dimensions sum to \(N(N-2)\). Their dimension-weighted average acceptance is therefore at least \(1/N\). This trace inequality survives arbitrary mixtures, without aligning the adversary with any privately sampled subgroup. It also holds for effects dominating the subgroup projectors in positive semidefinite order.
+
+For odd \(N\) the second sector alone suffices. Unordered pairs within one point orbit correspond to nonzero differences modulo inversion. Their number is \((m_i-1+d_i)/2\) where \(d_i\) counts nonidentity elements of order two in the regular quotient. In particular \(d_i\ge1\) for even \(m_i\), by pairing inverses. There is at least one unordered pair orbit for every two different point orbits.
+
+The trace on the unordered-pair permutation module counts its orbits by averaging fixed points. Subtracting the point trace gives the invariant dimension for \((N-2,2)\) by (1). Thus this dimension is at least
+
+\[
+ \frac{N-h+\sum_i d_i}{2}+\binom h2-h
+ =\frac{N-3+(h-1)(h-3)+\sum_i d_i}{2}\ge\frac{N-3}{2}.
+\]
+
+Only \(h=2\) needs attention and then one orbit has even size. Since \(f_{(N-2,2)}=N(N-3)/2\), the sector average is at least \(1/N\).
+
+\section{3. The optical construction and the first three sectors}\label{the-optical-construction-and-the-first-three-sectors}
+
+Randomly permute inputs and choose a spatial unitary as follows. All displayed probabilities are unconditional.
+
+\begin{itemize}
+\tightlist
+\item
+  With probability \(1/N\) use the \(N\)-port Fourier transform, accepting when the sum of the occupied output indices with multiplicities vanishes modulo \(N\).
+\item
+  For odd \(N\) use two Fourier blocks of lengths \(m=(N-1)/2\), \(n=(N+1)/2\) with probability \(1-1/N\).
+\item
+  For even \(N\) use two odd lengths with probability \(1/2\) and two even lengths with probability \(1/2-1/N\). In either choice the lengths sum to \(N\) and are as equal as possible subject to the parity condition, hence \(|m-n|\le2\).
+\end{itemize}
+
+In every two-block case apply a single block diagonal matrix and accept when both block sums vanish modulo their respective block lengths.
+
+Each is a single passive interferometer and a binary function of its counts. Fourier diagonalization takes each block rotation to phases, whose product on an occupation is determined by the block sum. The effect on one photon per input is the projector onto invariants of the cyclic group, or of the product of two independent cyclic groups. This is the cyclic measurement of the fixed proof, section 5, applied on disjoint blocks. The rotation is the identity on all symmetric internal states. No assertion that this support rule is minimal is needed.
+
+The orbit counts for a full cycle are \((1,\lfloor N/2\rfloor,N-1)\). For a product of two cycles they are
+
+\[
+ (2,\lfloor m/2\rfloor+\lfloor n/2\rfloor+1,N).
+\]
+
+For odd \(N\) the two-block unordered count is \((N+1)/2\). For even \(N\) it equals \(N/2\) in the odd-length choice and \(N/2+1\) in the even-length choice. Consequently for either parity the mixture has
+
+\[
+ (\mathbb E h,\mathbb E u,\mathbb E v)=
+ (2-1/N,(N+1)/2-1/N,N-1/N).
+\]
+
+Substituting into the three dimension formulas of section 2 gives precisely \(1/N\) in all three sectors. The remaining sectors require uniform estimates for cycles of arbitrary lengths.
+
+\section{4. A uniform estimate for a single cycle of arbitrary length}\label{a-uniform-estimate-for-a-single-cycle-of-arbitrary-length}
+
+For a full cycle on \(M\) letters, let \(a_M(\nu)\) be the invariant dimension divided by \(f_\nu\). Uniformly over nontrivial partitions of \(M\) with at most three parts,
+
+\[
+ a_M(\nu)\le(1+o(1))/M\qquad (M\to\infty).
+ \tag{3}
+\]
+
+To verify this write \(k=M-\nu_1\). For \(k=1\) the invariant dimension is zero by transitivity. For fixed \(k\ge2\), consider a nonidentity power with cycle length \(d\ge2\). In the six terms of (1) the sum of counts outside the first color lies in \([k-2,k]\). If this sum is zero, all outside counts vanish. That case occurs only at \(k=2\) for shape \((M-2,1,1)\), where it gives a positive character contribution of one for each nonidentity power. For \(k=2\) simply count pair orbits directly. The point, unordered-pair and ordered-pair orbit counts are \(1,\lfloor M/2\rfloor,M-1\). Both two-box invariant fractions are \((1+O(1/M))/M\).
+
+For fixed \(k\ge3\), the outside count is positive and at most \(k\). The power can fix words only if \(d\le k\), so there are at most \(\sum_{d=2}^k d\) contributing powers. Each count of fixed words is \(O_k(M^{\lfloor k/2\rfloor})\), since only this many choices of at most \(\lfloor k/2\rfloor\) cycles and colors are needed. By (2), \(f_\nu\) has order \(M^k\) for fixed \(k\). All nonidentity powers therefore have total normalized character \(o(1)\) for each fixed \(k\ge3\).
+
+For the uniform bound take \(k\ge12\). For a valid shifted count triple \(h\) in (1), \(T(h)\le M^2 T(\nu)\) since at most two units of count move. For each nonidentity power the fixed-word count is zero unless all counts are divisible by \(d\). Otherwise it is the multinomial for \(h/d\) and is at most \(T(h)^{1/d}\), by concatenating \(d\) independent such words. Therefore the sum of absolute normalized characters over the nonidentity powers is at most
+
+\[
+ \frac{6M^2\sqrt{T(\nu)}}{f_\nu}
+ \le\frac{6M^2(M+2)^3}{\sqrt{\binom M{12}}}=o(1).
+\]
+
+Here \(T(\nu)\ge\binom M k\ge\binom M{12}\) for large \(M\), since \(k\le2M/3\). Together with the finitely many small values of \(k\) this proves (3).
+
+\section{5. Two blocks and the remaining sectors}\label{two-blocks-and-the-remaining-sectors}
+
+Fix \(\lambda=(a,b,c)\) and \(k=b+c\ge3\). In the restriction to \(S_m\times S_n\) the constituents have at most three rows in each factor, by the \href{https://www.maths.dur.ac.uk/users/jamie.j.mason/RepresentationTheoryNotes-michaelmas/Ch4.S20.html}{branching rule, Theorem 4.20.1} applied separately to each factor. Choose a constituent with probability proportional to its dimension times multiplicity. The product-test invariant fraction is the expectation of the product of the two cycle fractions.
+
+Write \(P_j\) for the probability that the factor on \(j\) letters is trivial, \(j=m,n\). Repeated branching gives the fraction of standard tableaux of shape \(\lambda\) whose first \(j\) entries are in the top row. With \(l=N-j\) this is zero if \(a<j\). Otherwise, dropping column constraints between the first row and lower rows gives at most \(\binom l k f_{(b,c)}\) fillings. Division by (2) gives
+
+\[
+ P_j\le\frac{(a+1)(a+2)}{(a-b+1)(a-c+2)}
+                 \frac{\binom l k}{\binom N k}
+ \le\frac{(a+1)(a+2)}{(a-b+1)(a-c+2)}
+                 (l/N)^k .
+\]
+
+Uniformly in \(k\ge3\) this is at most \(1/8+o(1)\). For \(k\le\sqrt N\) the prefactor is \(1+O(N^{-1/2})\) and the power is at most \((1/2+1/N)^3\). Otherwise the power beats the quadratic prefactor.
+
+The probability \(P_{mn}\) of both factors being trivial is \(o(1/N)\) uniformly. Indeed (1) for the full subgroup \(S_m\times S_n\) counts word orbits by their three counts in the first block. The two non-first color counts have at most \((k+1)^2\) choices in each term, so \(P_{mn}\le6(k+1)^2/f_\lambda\). For \(3\le k<12\) use \(f_\lambda\) of order \(N^k\) and for \(k\ge12\) use \(f_\lambda\ge\binom N{12}/(N+2)^3\) as above.
+
+Finally (3) bounds the product fraction by
+
+\[
+ P_{mn}+(1+o(1))\left(\frac{P_m}{n}+\frac{P_n}{m}\right)
+ +\frac{1+o(1)}{mn}\le\frac{1/2+o(1)}N .
+\]
+
+The bound holds uniformly for every block choice above. The remaining full-cycle branch has probability \(1/N\) and by (3) contributes at most \((1+o(1))/N^2\). Therefore the mixed value is below \(1/N\) for all these shapes once \(N\) is large enough.
+
+\section{6. Explicit range and finite sizes}\label{explicit-range-and-finite-sizes}
+
+The \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/bounds.md}{explicit estimates} give a uniform upper bound \(43888147/(46879728N)<1/N\) for the remaining sectors whenever \(N\ge84\). Thus there is no reliance on extrapolation from finite checks.
+
+For \(4\le N\le83\), \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/check.py}{check.py} verifies the exact mixture fractions by (1). For a cycle power of order \(d\) on \(M\) letters, the fixed word counts are the coefficients of \((x_1^d+x_2^d+x_3^d)^{M/d}\). This follows by choosing one color on each of its \(M/d\) cycles. The script averages these coefficients over the \(M\) powers, multiplying the two averaged polynomials for independent blocks. It then uses (1) for the numerators and the identity permutation for the dimensions. On each ordered partition into at most three parts other than \((N)\) it forms the exact rational mixture value, checking the three lowest sectors separately. The \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/check_output.txt}{recorded output} verifies maximum \(1/N\) for every size in this range except six, where the general mixture gives \(7/30\). The \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/lower.md}{six-port calculation} proves optimum \(1/5\) in the class by using a different test.
+
+At \(N=3\) the only nonsymmetric shapes are the two-dimensional standard and the one-dimensional sign. The full cyclic projector has invariant fractions \((0,1)\) there. A transposition with a bypass has fractions \((1/2,0)\). Every abelian subgroup is contained in one of these two types, up to relabeling. The dimension-weighted mean gives the lower bound \(1/3\), attained by mixing the two types with probabilities \(1/3\) and \(2/3\) after uniform input relabeling. At \(N=2\) the cyclic projection already equals the symmetric projector. This completes the proof of Theorem 1.
+
+\clearpage
+\section{A separate obstruction for optical tests with many two-photon completions}\label{a-separate-obstruction-for-optical-tests-with-many-two-photon-completions}
+
+This gives a sufficient condition for the desired lower bound on general, possibly nonflat, mixtures. It also identifies a matrix-rank consequence that any counterexample would have to satisfy.
+
+Use the notation of \href{https://github.com/DelicateNorman/one-sided-photon-symmetry/blob/de01a73a243ed8b0b9c080d7245b10c290588418/proof.md}{the proposers' sections 1--3}. Put \(m=N(N-1)\) and let \(T_1,T_2\) denote the traces of minimal acceptance on the nonsymmetric parts of the one-tag and two-different-tag spaces. Their dimensions are \(N-1\) and \(m-1\). For any randomized test with worst-case error \(\delta\),
+
+\[
+ \mathbb E T_1\le(N-1)\delta,\qquad \mathbb E T_2\le(m-1)\delta.
+\]
+
+Indeed one-sidedness forces acceptance whenever the all-equal amplitude is nonzero, almost surely over the network. Restricting to these outcomes minimizes the effect in operator order. Both traces omit the one-dimensional symmetric line.
+
+Write \(p_{ri}=|U_{ri}|^2\) and \(d_i=\|p_{\cdot i}-\mathbf1/N\|_2\). Then \(D=\sum_i d_i^2\le T_1\). To recall why, for a fixed output row \(r\) let \(X_i(s)\) be the one-tag amplitude for input \(i\) exiting at \(r\) and total occupation \(s\). These are orthogonal as vectors indexed by \(s\) by unitarity on the remaining missing-input states, and \(\|X_i\|^2=p_{ri}\). Their sum \(v(s)=\sqrt{s_r}c_s\) has norm one by row normalization, with \(c_s\) the all-equal amplitude. Thus on the accepted set the inner product of \(X_i-v/N\) with \(v\) is \(p_{ri}-1/N\). Summing Cauchy--Schwarz over \(i,r\) gives \(D\le T_1\).
+
+For an occupation \(b\) of \(N-2\) photons, let \(R_b\) be the symmetric matrix with zero diagonal and entries \(c_{ij}(b)\) for \(i\ne j\). This is the amplitude for the all-equal input with inputs \(i,j\) omitted. Put \(B_b=UR_b U^{\mathsf T}\). Annihilating two output photons gives
+
+\[
+ (B_b)_{rt}=\sqrt{(b_r+1)(b_t+1+\mathbf1_{r=t})}\ c_{b+e_r+e_t}.
+\]
+
+In particular its nonzero entries identify the allowed ordered completions. For two orthogonal tags output in rows \(r,t\) the probability at \(b\) is \(p_{ri}p_{tj}|c_{ij}(b)|^2\), with no extra multiplicity even at equal rows because the tags are different. Hence
+
+\[
+ 1+T_2=\sum_{b,i\ne j}|c_{ij}(b)|^2
+             \sum_{(r,t):(B_b)_{rt}\ne0}p_{ri}p_{tj}.
+ \tag{1}
+\]
+
+For each \(b\) choose a matching of size \(L_b\) in the bipartite support of \(B_b\). One can always take \(L_b\ge\mathrm{rank}\,R_b\), since some minor of that order has a nonzero permutation term. Define
+
+\[
+ \rho(U)=\frac1{Nm}\sum_b L_b\|R_b\|_F^2\ \in[0,1].
+\]
+
+\textbf{Theorem 2.} Every test satisfies
+
+\[
+ \mathbb E\rho(U)
+ \le\frac{1+(m-1)\delta}{N-1}+2\sqrt{(N-1)\delta}.
+ \tag{2}
+\]
+
+In particular a sequence with \(\delta=o(1/N)\) must have vanishing mean normalized matching size, and hence vanishing mean normalized rank, with the indicated weights. If all matrices have full matchings whenever \(R_b\ne0\), the stronger exact bound is
+
+\[
+ \delta\ge\frac{N-2}{m-1+(N-1)^2}.
+ \tag{3}
+\]
+
+For flat networks with this matching property the denominator improves to \(m-1\).
+
+\textbf{Proof.} Write \(a_i=\|p_{\cdot i}-\mathbf1/N\|_1\). A single matching contributes at least \(L_b/N^2-(a_i+a_j)/N\) to the inner sum of (1). Indeed truncate each factor from above at \(1/N\), expand the product and drop the nonnegative product of deficits. No row or column occurs twice. By normalization \(\sum_b|c_{ij}(b)|^2=1\). Since \(\sum_i a_i\le N\sqrt D\), summing gives \(1+T_2\ge(N-1)(\rho-2\sqrt D)\). Take expectations and use Jensen's inequality.
+
+For a complete matching, sum instead over a permutation of the rows. The two first-order deviations from uniform cancel exactly, so the contribution is at least \(1/N-d_i d_j\). Summing gives \(1+T_2\ge N-1-(N-1)D\) since \(\sum_{i\ne j}d_i d_j\le(N-1)D\). This proves both remaining assertions.
+
+\subsection{1. An arithmetic full-rank criterion}\label{an-arithmetic-full-rank-criterion}
+
+Suppose \(N=p\) is an odd prime. Assume that after rescaling individual rows and columns by nonzero complex constants the network entries belong to a subring of \(\mathbb C\) with a homomorphism to a field of characteristic \(p\) under which all these entries map to one. Then \(\mathrm{rank}\,R_b=N\) for \textbf{every} \(b\).
+
+Indeed multiply \(R_b\) by \(\sqrt{\prod_r b_r!}\) to obtain off-diagonal permanents of the matrix of output rows repeated with multiplicities \(b_r\), with columns \(i,j\) deleted. Under the rescaling the row factors give a common nonzero multiplier. The column factors give another common nonzero multiplier and an invertible diagonal congruence. Thus we can compute rank using the rescaled permanents. Reducing them to the field gives \((p-2)!(\mathbf1\mathbf1^{\mathsf T}-I)\), invertible there since \((\mathbf1\mathbf1^{\mathsf T})^2=0\) in characteristic \(p\) and \((p-2)!\ne0\). Consequently the original determinant was nonzero. This proves (3) for every mixture satisfying the criterion almost surely.
+
+For example, after rescaling, entries may be arbitrary \(p^a\)-th roots of unity. The ring \(\mathbb Z[\zeta_{p^a}]\) maps to \(\mathbb F_p\) by \(\zeta_{p^a}\mapsto1\) since the cyclotomic polynomial takes value \(p\) at one. These networks are flat before a common normalization if no unequal rescaling is used. The criterion also allows nonflat networks. For instance start with a normalized prime Fourier matrix and premultiply by a rotation on two rows with entries \((1-p^2)/(1+p^2)\) and \(\pm2p/(1+p^2)\) on the appropriate diagonal and off-diagonal positions. After common rescaling the reduction is still all ones because \(1+p^2\) maps to one. Thus the argument does not need exact rejection of one-tag superpositions.
+
+The arithmetic hypothesis is sufficient only. No assertion that it is automatic or that the conclusion extends from a dense family by continuity is used. Exact optical suppression can change discontinuously.
+
+\subsection{2. A small exception in the abelian-projector class}\label{a-small-exception-in-the-abelian-projector-class}
+
+For \(N=6\) the optimal error for mixtures of abelian invariant projectors, including dominating effects as in \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/proof.md}{Theorem 1}, is exactly \(1/5\). This statement concerns only the restricted class.
+
+To see the lower bound, enlarge any abelian permutation group to the product of its regular quotients acting independently on its point orbits. This is a supergroup, so the enlarged group's invariant projector is smaller in positive semidefinite order. For \(h\ge3\) point orbits the standard-sector fraction is \((h-1)/5\ge2/5\). For \(h=1\) the only abelian group of order six is cyclic. For \(h=2\) the orbit sizes are \(5+1\), \(3+3\), or \(4+2\), with the four-point regular quotient cyclic or Klein. For these possibilities the two sector fractions are
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Product & \((5,1)\) & \((2,2,2)\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(C_6\) & \(0\) & \(2/5\) \\
+\(C_5\times C_1\) & \(1/5\) & \(1/5\) \\
+\(C_3\times C_3\) & \(1/5\) & \(1/5\) \\
+\(C_4\times C_2\) & \(1/5\) & \(1/5\) \\
+\((C_2\times C_2)\times C_2\) on \(4+2\) points & \(1/5\) & \(2/5\) \\
+\end{longtable}
+}
+
+For reproduction, a permutation with cycle lengths \(l_i\) contributes the word-count polynomial \(\prod_i(x_1^{l_i}+x_2^{l_i}+x_3^{l_i})\). Average over the cyclic powers on each block and multiply across blocks. For the regular Klein action on four points the average is \([(x_1+x_2+x_3)^4+3(x_1^2+x_2^2+x_3^2)^2]/4\). Apply (1) of the main proof and divide by (2). The routine six in \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/check.py}{check.py} performs this calculation exactly.
+
+In every case the two sector fractions sum to at least \(2/5\), also after mixing. This forces worst-case acceptance at least \(1/5\). Conversely the two three-port Fourier blocks with uniform input relabeling have fractions \(1/5,0,1/5,1/5,1/9,1/5\) for shapes \((2,2,2),(3,2,1),(3,3),(4,1,1),(4,2),(5,1)\) respectively, giving equality. The general parity mixture of Theorem 1 would give \(7/30\) at six, so this separate choice is needed.
+
+\clearpage
+\section{Explicit tail bound for every size at least 84}\label{explicit-tail-bound-for-every-size-at-least-84}
+
+Use the notation and formulas (1)--(2) of \href{https://github.com/gawakkyu0603-bit/physics/blob/6c5f401cd1555044dfc636b1b87ea5fb84ae2beb/OpenRSI-Physics/physics-commons-pc91570/proof.md}{the main proof}. The following estimates replace the unspecified threshold in its asymptotic argument.
+
+\subsection{1. A cycle of length at least 41}\label{a-cycle-of-length-at-least-41}
+
+For every \(M\ge41\) and every nontrivial partition \(\nu=(a,b,c)\) of \(M\) with at most three rows, we claim
+
+\[
+ a_M(\nu)\le A/M,\qquad A=5/4.
+\]
+
+Write \(k=b+c\), \(T=T(\nu)\) and \(z=f_\nu/T\). For \(k=1\) transitivity gives zero. For \(k=2\) use the three orbit counts in section 3 of the main proof. Both fractions are at most \(1/(M-3)\le A/M\). It suffices for \(k\ge3\) to bound the sum \(S\) of absolute normalized characters of all nonidentity powers by \(1/4\).
+
+If \(k\le M/3\), equation (2) gives
+
+\[
+ z\ge \frac{3}{8(k/2+1)}.
+\]
+
+Indeed \(b\le a/2\) and \(c\le a/4\). The final factor \((b-c+1)/(b+1)\) is at least \(1/(k/2+1)\) since \(b\ge k/2\) and the factor increases with \(b\) at fixed \(k\).
+
+For \(3\le k\le5\) one thus has \(z\ge1/10\). In (1) the outside count \(t=h_2+h_3\) belongs to \([k-2,k]\) with at most two terms for each value. For a single such term, the total number of fixed words over nonidentity powers is bounded above by
+
+\[
+\begin{array}{c|ccccc}
+ t&1&2&3&4&5\\\hline
+ \text{bound}&0&M/2&2M/3&M^2/4&4M/5 .
+\end{array}
+\]
+
+The cycle length \(d\ge2\) must divide \(t\), and there are at most \(\varphi(d)\) such powers. For prime \(t\) just one outside cycle is possible. For \(t=4\), length two gives at most \(2\binom{M/2}2\) assignments and length four at most \(2M/4\), totaling \(M^2/4\). A term requiring a cycle length that does not divide \(M\) contributes zero. Hence for \(k=3\), \(S\le10(7M/3)/\binom M3\), and for \(k=4,5\), \(S\le10(M^2/2+4M)/\binom M4\). Both bounds are below \(1/4\) at \(M=41\) and decrease thereafter.
+
+For \(k\ge6\), every valid shifted triple \(h\) in (1) satisfies \(T(h)\le T\). Its first count is at least \(a\) and its last count at most \(c\), so it is obtained by transferring units from later to earlier positions. For instance, if the middle count decreases, its deficit and that of the last count both go to the first. If it increases, the last count supplies both increases. Each transfer from a weakly smaller count to a larger one can only decrease the multinomial. Thus the fixed-word bound \(T(h)^{1/d}\) from section 4 gives
+
+\[
+ S\le 6z^{-1}\big(T^{-1/2}+2T^{-2/3}+M T^{-3/4}\big).
+\]
+
+The three terms distinguish orders two, three and at least four. Use the following bounds.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Range & Lower bound for \(T\) & Upper bound for \(z^{-1}\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(6\le k\le M/3\) & \(\binom M6\) & \((8/3)(M/6+1)\) \\
+\(k>M/3,\ c\le M/5\) & \(\binom M{14}\) & \((M+2)^2/2\) \\
+\(k>M/3,\ c>M/5\) & \(256\binom M{14}\) & \((3M/5+2)^3/2\) \\
+\end{longtable}
+}
+
+In the last two rows \(k,a\ge14\) so \(\binom Mk\ge\binom M{14}\). In the second row \(a\ge2M/5\), so \((a-c+2)/(a+2)\ge1/2\) and \((a+1)(b+1)\le(M+2)^2/4\). In the last row \(\binom kc\ge2^c\ge256\), \(a\le3M/5\), and the numerator in (2) after removing \(T\) is at least two.
+
+Each resulting bound on \(S\) decreases for \(M\ge41\). Indeed \(\binom M r/M^r\) increases for fixed \(r\) and each polynomial factor grows at most as its degree, including the extra \(M\) in the last term. At \(41\) the three lower bounds on \(T\) exceed \(2^{22},2^{35},2^{43}\) and the three upper bounds on \(z^{-1}\) are below \(21,925,10000\), respectively. Rounding down each exponent in the denominators, for the corresponding pairs \((u,w)=(22,21),(35,925),(43,10000)\) we get
+
+\[
+ 6w\big(2^{-\lfloor u/2\rfloor}+2\cdot2^{-\lfloor 2u/3\rfloor}
+ +41\cdot2^{-\lfloor3u/4\rfloor}\big)<1/4 .
+\]
+
+This proves the cycle claim.
+
+\subsection{2. The product and the mixture for sizes 84 and above}\label{the-product-and-the-mixture-for-sizes-84-and-above}
+
+Every block length belongs to \([N/2-1,N/2+1]\). Put \(q=43/84\) and \(L=N/2-1\). The marginal branching probabilities \(P_j\) of section 5, for \(k=b+c\ge3\), satisfy \(P_j\le3/20\). Indeed, the power there is at most \(q^k\), and the prefactor is
+
+\[
+ \left[(1-b/(a+1))(1-c/(a+2))\right]^{-1}
+ \le (1-k/(a+1))^{-1}\qquad(k\le N/3).
+\]
+
+For \(3\le k\le6\) this gives at most \((79/73)q^3<3/20\) for \(P_j\). For \(7\le k\le N/3\) use \(2q^7<3/20\). For \(k>N/3\) the crude bound \((N+2)^2q^{N/3}\) is below \(3/20\) at \(84\) and decreases.
+
+For the simultaneous event, the dimension of \(S_m\times S_n\) invariants equals the multiplicity in the permutation module of \(m\)-element subsets by Frobenius reciprocity. Equivalently, an intertwiner out of this transitive permutation module is specified by the image of a fixed subset, which can be any vector fixed by its stabilizer. This binary word module has no three-row constituent by Schur--Weyl duality on \((\mathbb C^2)^{\otimes N}\). For \(\lambda=(N-k,k,0)\) formula (1) applied to the subgroup projector gives the difference between its numbers of orbits on \(k\)- and \((k-1)\)-subsets. For \(s\le N/2\) its orbit count on \(s\)-subsets is \(1+\min(s,m,n)\), by counting the number in the first block. The difference is at most one. Equation (2) now gives
+
+\[
+ P_{mn}\le\frac{N+1}{\binom N3}
+\]
+
+because for these two-row shapes \(f_\lambda=\binom Nk(N-2k+1)/(N-k+1)\), with \(3\le k\le N/2\).
+
+The sum of the mixing probabilities of the two-block branches is at most one. The mixing probability of the full-cycle branch is exactly \(1/N\), and its invariant fraction is at most \(A/N\). The mixed acceptance on any sector with \(k\ge3\), multiplied by \(N\), is bounded by
+
+\[
+ \frac{N(N+1)}{\binom N3}
+ +\frac{3AN}{10L}+\frac{NA^2}{L^2}+\frac AN .
+\]
+
+All four terms decrease for \(N\ge84\). Their sum there is \(43888147/46879728<1\). Together with the exact three-sector calculation in section 3, this proves equality to \(1/N\) for the worst error of the construction for every \(N\ge84\).
+
+\end{document}

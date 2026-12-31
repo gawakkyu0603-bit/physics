@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91560",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T08:28:14Z",
+  "ended": "2026-12-31T08:29:07Z",
+  "events": 4,
+  "events_with_time": 4,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Only selected mathematical tool calls and outputs from the original solver, including excerpts of draft writes and the finite checks. Empty JSON objects indicate responses to file edits. Tool wrappers, private content, user messages, other sessions, machine metadata and unrelated outputs omitted. The final files take precedence over historical excerpts."
+  ],
+  "removed": {
+    "wrappers and metadata": 4
+  },
+  "sources": [
+    {
+      "file": "solver.jsonl",
+      "records": 4,
+      "sha256": "8e007282c763afe14410bd4d2643f27ad95f80e2f8f967e2379ccf54935a59e3"
+    }
+  ],
+  "source_scope": "SHA-256 of released session.jsonl bytes. UTC times truncated to seconds."
+}
