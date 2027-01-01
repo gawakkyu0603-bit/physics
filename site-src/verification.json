@@ -2,7 +2,7 @@
   "checks": {
     "html_pages": 750,
     "article_pages": 120,
-    "local_links": 15191,
+    "local_links": 15195,
     "paper_source_links": 1624,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
@@ -37,6 +37,7 @@
       "downloads/editions-20270101/OSTQD-13.pdf": "6242dcf5b1dd2aeaadce2079a6fc4972867bac68bc6c5961dc0e53478075731c",
       "downloads/ostqd-bfss-equivalence-map.pdf": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
       "downloads/editions-20261229/OSTQD-13.pdf": "17df6d1414d1157360b61c72cbaa1f01fae1c70656d8a076bd12230a9eb4319c",
+      "downloads/editions-20270101/OSTQD-14-guide.pdf": "173512e2c8363b9bec06454dcb3dcf1d0d58b8190bcfa3580ad8eb851226009f",
       "downloads/editions-20270101/OSTQD-14.pdf": "49c06bd7a9d57205aefeb0cd5bb55bee0c30c57c6cc3c092e4326df3fd8ed57e",
       "downloads/ostqd-bfss-diamond-gluing.pdf": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
       "downloads/editions-20261229/OSTQD-14.pdf": "1dd33a4240d3dbcd2e35b50f6b9f95457dd360c6dfbd634a97e9ea479608601a",
@@ -330,6 +331,13 @@
       },
       "quantum-gravity/ostqd-bfss-equivalence-map/v1/supplemented-20261229": {
         "path": "downloads/editions-20261229/OSTQD-13.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-diamond-gluing/v1/clarified-20270101": {
+        "path": "downloads/editions-20270101/OSTQD-14-guide.pdf",
         "identity": "verified",
         "methods": [
           "sha256"

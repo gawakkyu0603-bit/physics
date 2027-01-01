@@ -895,6 +895,13 @@
       "hero_figure": "ostqd-bfss-diamond-gluing-overview",
       "documents": [
         {
+          "id": "clarified-20270101",
+          "label": "Clarified paper · 1 Jan 2027",
+          "path": "downloads/editions-20270101/OSTQD-14-guide.pdf",
+          "sha256": "173512e2c8363b9bec06454dcb3dcf1d0d58b8190bcfa3580ad8eb851226009f",
+          "page_count": 115
+        },
+        {
           "id": "corrected-20270101",
           "label": "Corrected paper · 1 Jan 2027",
           "path": "downloads/editions-20270101/OSTQD-14.pdf",
@@ -917,7 +924,7 @@
           "page_count": 113
         }
       ],
-      "downloads_intro": "Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human). Conjecture 4 (P-3c) is restricted to unprotected sectors with an open scattering channel of matching quantum numbers, away from thresholds. Theorem 15 leaves this physical conjecture open.",
+      "downloads_intro": "Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human). The clarified edition distinguishes the finite overlap tests from the open continuum problem and links each theorem to its verification material. The previous correction to Conjecture 4 is retained.",
       "submission_url": "https://aixiv.science/abs/aixiv.261226.000003v1.2"
     },
     {

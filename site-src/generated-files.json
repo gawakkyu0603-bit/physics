@@ -92,6 +92,11 @@
       "sha256": "6242dcf5b1dd2aeaadce2079a6fc4972867bac68bc6c5961dc0e53478075731c"
     },
     {
+      "path": "downloads/editions-20270101/OSTQD-14-guide.pdf",
+      "role": "document",
+      "sha256": "173512e2c8363b9bec06454dcb3dcf1d0d58b8190bcfa3580ad8eb851226009f"
+    },
+    {
       "path": "downloads/editions-20270101/OSTQD-14.pdf",
       "role": "document",
       "sha256": "49c06bd7a9d57205aefeb0cd5bb55bee0c30c57c6cc3c092e4326df3fd8ed57e"
@@ -1144,22 +1149,22 @@
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/expert.html",
       "role": "page",
-      "sha256": "e79336b0fd26c1131f7e2c2dfcdb60ad805ff8164fdf73a914863fb411801c72"
+      "sha256": "710bc4f50e572d06b014fa5c02c13744b8e0015ced771f9c63c72a91554cea47"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/general.html",
       "role": "page",
-      "sha256": "070b51e5d142ba9be59b64752134c65b5ce7e83d1bcf4ca65b3fd1a4a48c1144"
+      "sha256": "c5d2c4229471a68a1275e6de4990961255aca31e42c2552321823bbae75fefc5"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html",
       "role": "page",
-      "sha256": "c448a3610049e9a479df98185d4a314b7c0093e0956f6de0b9360fb1f4344000"
+      "sha256": "8a1fd6163eb8cc4e3d1496654cccea11add56f56ef441c4288929f86612f85b4"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/student.html",
       "role": "page",
-      "sha256": "231e29452092752975e0ebc57277f52b557e982ba71b8e19570ba199f50bc16b"
+      "sha256": "625ccabfb2534db5bfa38626b3aa0667392903eb0ab92101e7b12dbcf7f99251"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html",

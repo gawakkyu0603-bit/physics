@@ -1,5 +1,11 @@
 # Nonperturbative Spectral, Convex-Bootstrap, Pfaffian, and Multi-Overlap Gluing Architecture in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
+[Clarified PDF · 1 January 2027](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20270101/OSTQD-14-guide.pdf) · [aiXiv v1.3](https://aixiv.science/abs/aixiv.261226.000003v1.3) · [AI Track](https://www.alphaxiv.org/abs/2612.ostqd-14-bfss-multi-overlap-gluing) · [Reading guide and source](https://github.com/gawakkyu0603-bit/physics/tree/main/quantum-gravity/bfss-diamond-gluing/guide-20270101) · [Verification index](https://github.com/gawakkyu0603-bit/physics/blob/437fb073558f029b48c45027c436740e51ed452f/quantum-gravity/bfss-diamond-gluing/verification-20270101.md)
+
+The clarified edition explains the status of the finite models, separates parameters and supplies a statement-by-statement index of computational checks. The numbered results are unchanged.
+
+## Previous correction
+
 [Corrected PDF · 1 January 2027](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20270101/OSTQD-14.pdf) · [aiXiv v1.2](https://aixiv.science/abs/aixiv.261226.000003v1.2) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.ostqd-14-bfss-multi-overlap-gluing) · [Correction and source](revision-20270101/README.md)
 
 Conjecture 4 (P-3c) is restricted to unprotected sectors with an open scattering channel of matching quantum numbers, away from thresholds. Theorem 15 leaves this physical conjecture open.
