@@ -1,5 +1,7 @@
 # aiXiv records and PDF timestamps
 
+[OpenRSI-Physics verification supplements · 1 January 2027](openrsi-physics/review-20270101/README.md)
+
 [PC-90992 · Corrected shift formula, 31 December 2026](editions-20261231/README.md) · [aiXiv v1.2](https://aixiv.science/abs/aixiv.261227.000010v1.2) · [Corrected PDF](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261231/PC-90992.pdf) · [Receipt](editions-20261231/PC-90992.pdf.ots) · SHA-256 `41b0c25c228efd3260c1187ffcd8c78f9d3b9020a0d99f81151d3273d95b69e9`
 
 [PC-91070 · Corrected certificate, 30 December 2026](editions-20261230/README.md) · [aiXiv v1.1](https://aixiv.science/abs/aixiv.261229.000003v1.1) · [Original aiXiv submission](https://aixiv.science/abs/aixiv.261229.000003v1.0) · [Corrected PDF](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261230/PC-91070.pdf) · [Receipt](editions-20261230/PC-91070.pdf.ots) · SHA-256 `8ef27ff3173403e1148158088d55bc1be1c1f2596e486773db37a59399b4ec60`

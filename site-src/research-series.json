@@ -448,7 +448,10 @@
     },
     "pc91548": {
       "title": "PC-91548 · Strict uphill delay for drift and propulsion growing together under fast rotation",
-      "summary": "With sufficiently fast angular diffusion, uphill escape takes longer on average even when both the applied drift and propulsion grow on the scale of the square root of the rotation rate."
+      "summary": "With sufficiently fast angular diffusion, uphill escape takes longer on average even when both the applied drift and propulsion grow on the scale of the square root of the rotation rate.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91548-review-20270101.zip"
+      }
     },
     "pc91549": {
       "title": "PC-91549 · Strict convexity of all Brownian first-passage quantiles under Poisson resetting",
@@ -456,7 +459,10 @@
     },
     "pc91550": {
       "title": "PC-91550 · A dilation criterion for finite optimal trapping",
-      "summary": "A positive dilation derivative at an optimum forces a finite number of trapping sites."
+      "summary": "A positive dilation derivative at an optimum forces a finite number of trapping sites.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91550-review-20270101.zip"
+      }
     },
     "pc91552": {
       "title": "PC-91552 · A logarithmic efficiency bound for gratings with free spectral phase",
@@ -468,15 +474,24 @@
     },
     "pc91555": {
       "title": "PC-91555 · Two-sided bounds for the Plummer aperture deficit",
-      "summary": "The asymptotic Plummer aperture coefficient lies between explicit bounds with approximate endpoints 0.05155375 and 0.06118681."
+      "summary": "The asymptotic Plummer aperture coefficient lies between explicit bounds with approximate endpoints 0.05155375 and 0.06118681.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91555-review-20270101.zip"
+      }
     },
     "pc91556": {
       "title": "PC-91556 · Sharp wave-packet participation at the square of the hopping range",
-      "summary": "At time R squared, optimal wave-packet participation exceeds one half by a term asymptotic to log R divided by πR."
+      "summary": "At time R squared, optimal wave-packet participation exceeds one half by a term asymptotic to log R divided by πR.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91556-review-20270101.zip"
+      }
     },
     "pc91557": {
       "title": "PC-91557 · Five stiff layers and heat bounds for a chain with one damper",
-      "summary": "Five stiff layers improve the guaranteed decay rate of a chain with one damper. A four-time estimate limits any further gain."
+      "summary": "Five stiff layers improve the guaranteed decay rate of a chain with one damper. A four-time estimate limits any further gain.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91557-review-20270101.zip"
+      }
     },
     "pc91558": {
       "title": "PC-91558 · Every fixed overload bounds the length of a run of closed contacts",
@@ -488,7 +503,10 @@
     },
     "pc91563": {
       "title": "PC-91563 · Nonlinear Love-wave stability with two unknown profiles",
-      "summary": "The general Love-wave stability estimate improves when both profiles are unknown. The rate is sharp against an unperturbed reference."
+      "summary": "The general Love-wave stability estimate improves when both profiles are unknown. The rate is sharp against an unperturbed reference.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91563-review-20270101.zip"
+      }
     },
     "pc91564": {
       "title": "PC-91564 · Strict increase in transverse Stokes flux at every phase offset up to half a period",
@@ -500,7 +518,10 @@
     },
     "pc91565-sharp": {
       "title": "PC-91565 · Supplement · The sharp force derivative bound for two conducting spheres",
-      "summary": "For two positively charged conducting spheres the best uniform coefficient in the force derivative inequality is one."
+      "summary": "For two positively charged conducting spheres the best uniform coefficient in the force derivative inequality is one.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91565-sharp-review-20270101.zip"
+      }
     },
     "pc91567": {
       "title": "PC-91567 · Mean separation time for asymmetric superdiffusive elephant walks",
@@ -516,11 +537,17 @@
     },
     "pc91572": {
       "title": "PC-91572 · Absolute convergence in the branch variable for the honeycomb matching entropy",
-      "summary": "An absolute bound on connected loop contributions controls the honeycomb matching entropy with a complex weight for branching. A local ratio converges with an explicit error before truncation in edge count."
+      "summary": "An absolute bound on connected loop contributions controls the honeycomb matching entropy with a complex weight for branching. A local ratio converges with an explicit error before truncation in edge count.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91572-review-20270101.zip"
+      }
     },
     "pc91573": {
       "title": "PC-91573 · Reflection and bifurcation in equilateral five-body configurations",
-      "summary": "For exponents from 2 through 3.05 the equilateral five-body problem has three shapes, including crossings. In the symmetric convex family the count changes from one to three just above a critical exponent near 3.12037."
+      "summary": "For exponents from 2 through 3.05 the equilateral five-body problem has three shapes, including crossings. In the symmetric convex family the count changes from one to three just above a critical exponent near 3.12037.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91573-review-20270101.zip"
+      }
     },
     "pc91574": {
       "title": "PC-91574 · A computable sharp limit for critical-current ambiguity from transmission moments",
@@ -528,7 +555,10 @@
     },
     "pc91576": {
       "title": "PC-91576 · Length bounds and prime-power transfers for five-party stabilizer entropies",
-      "summary": "For five parties and a purifier, subgroup profiles of total length at most eleven give entropy vectors in every cyclic-qudit cone."
+      "summary": "For five parties and a purifier, subgroup profiles of total length at most eleven give entropy vectors in every cyclic-qudit cone.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91576-review-20270101.zip"
+      }
     },
     "pc91580": {
       "title": "PC-91580 · The exact two-qubit Wigner distance maximum and all sixteen maximizing states",
@@ -548,11 +578,17 @@
     },
     "pc91593": {
       "title": "PC-91593 · Coherent list selection for redistribution with feedback and a second-order fidelity law",
-      "summary": "With suitable diagonal marginals, entanglement and free feedback match the non-signalling fidelity exponent at every rate. Orthogonal labels admit a second-order limit."
+      "summary": "With suitable diagonal marginals, entanglement and free feedback match the non-signalling fidelity exponent at every rate. Orthogonal labels admit a second-order limit.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91593-review-20270101.zip"
+      }
     },
     "pc91594": {
       "title": "PC-91594 · Agreement on more than seven eighths of the stellar belt",
-      "summary": "Outside a set smaller than 12.3171 percent of the partially visible belt, all maximizing maps share a common binary pattern on the visible part, up to null sets."
+      "summary": "Outside a set smaller than 12.3171 percent of the partially visible belt, all maximizing maps share a common binary pattern on the visible part, up to null sets.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91594-review-20270101.zip"
+      }
     },
     "pc91595": {
       "title": "PC-91595 · Four phases identify the velocity scale of a projected Kepler signal",
@@ -564,7 +600,10 @@
     },
     "pc91597": {
       "title": "PC-91597 · The full phase profile of the hidden zonal shear",
-      "summary": "The smallest limiting value of the normalized hidden shear is about 81.522 percent of its largest. A periodic curve describes the intermediate values."
+      "summary": "The smallest limiting value of the normalized hidden shear is about 81.522 percent of its largest. A periodic curve describes the intermediate values.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91597-review-20270101.zip"
+      }
     },
     "pc91598": {
       "title": "PC-91598 · Eventual exact optimality of the equally spaced elastic rim",
@@ -608,7 +647,10 @@
     },
     "pc91627": {
       "title": "PC-91627 · Positive exponential rate for continuous conduction on the critical diamond",
-      "summary": "The chance that the critical network stays connected throughout a long time interval has a strictly positive exponential decay rate. The key estimate is uniform in network depth once the network is deep enough."
+      "summary": "The chance that the critical network stays connected throughout a long time interval has a strictly positive exponential decay rate. The key estimate is uniform in network depth once the network is deep enough.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91627-review-20270101.zip"
+      }
     },
     "pc91630": {
       "title": "PC-91630 · Sharp local minima and waiting times for the 27-cycle",
@@ -620,11 +662,17 @@
     },
     "pc91642": {
       "title": "PC-91642 · Ellipse rigidity via the tangent slope and disk rigidity on rational lemniscates",
-      "summary": "An algebraic rotating patch must be an ellipse when its irreducible complex projective plane curve is smooth. A boundary contained in any rational lemniscate forces a disk."
+      "summary": "An algebraic rotating patch must be an ellipse when its irreducible complex projective plane curve is smooth. A boundary contained in any rational lemniscate forces a disk.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91642-review-20270101.zip"
+      }
     },
     "pc91645": {
       "title": "PC-91645 · Nondegenerate outer billiard orbits in a C^{3,9/20} neighborhood of each ellipse",
-      "summary": "Every ellipse has a neighborhood in the C³ Hölder norm with exponent 9/20 where every nonellipse has an outer billiard orbit without multiplier +1 at its least period."
+      "summary": "Every ellipse has a neighborhood in the C³ Hölder norm with exponent 9/20 where every nonellipse has an outer billiard orbit without multiplier +1 at its least period.",
+      "index_downloads": {
+        "Verification supplement · 1 Jan 2027 (ZIP)": "downloads/pc91645-review-20270101.zip"
+      }
     }
   }
 }
