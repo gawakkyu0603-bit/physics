@@ -1,0 +1,441 @@
+{
+  "utc": "2027-01-01T07:22:05.267970+00:00",
+  "sources": [
+    "https://mempool.space/api/",
+    "https://blockstream.info/api/"
+  ],
+  "proofs": [
+    {
+      "file": "SHA256SUMS.ots",
+      "sha256": "8616fb49673ba535f1061740efc88174d86501406f930cf5a66c0389341a7cbf",
+      "ots_sha256": "c8a30169b186397d66699e40368bd49cc2702f7abf5bc1f83790c3bf2889986c",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000033v1.0.pdf.ots",
+      "sha256": "b8a0338e124968b4d87a8f9e6c69c26af8ed52544745199200bc2bfa7524e1f4",
+      "ots_sha256": "5f3702477c1f3950d64609d6aaffe7b857eeddc95713d10d63c1cd40c56d21d6",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000034v1.0.pdf.ots",
+      "sha256": "4c6a4d52d42fd56428a117481c519361afc45a2d1bd3492b805cf867d463cb51",
+      "ots_sha256": "b67eb4cffb62c091c4c0091ca4749f8764188c518185b627eaafda6c6afde74f",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000035v1.0.pdf.ots",
+      "sha256": "99c6112e278b8fbef36c42114adc5da43afdcd3ebaf38728da03d2ab78f51762",
+      "ots_sha256": "e95e4f8785240d78a13473c63d38bd4e96961573ccded8b695c2e32d2e1449a8",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000036v1.0.pdf.ots",
+      "sha256": "0b90a1e258c365f5ba9e2ec258e0101c11b3de4243a0eef5c6ecd91e608b086a",
+      "ots_sha256": "c426d24b5f717b4f1626cf08dd836686552d97afcb51f42db74e25f693a20dd5",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000037v1.0.pdf.ots",
+      "sha256": "2da1c1d5f5a52d1c58968fe649a3f98d11d3a17a4a746140d9b040b6329600b8",
+      "ots_sha256": "ae014c930cfdb0bda94da8e50ad53357c5c86ba6e7b8c7004c3929c9ab1207b2",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000038v1.0.pdf.ots",
+      "sha256": "c203952c82bc47d658f503b47e1a9432971188acccc24a98a8ccdafd42361a53",
+      "ots_sha256": "bad967f9a8591ac724ba2ba072b1d8c6915c23cd53f3f6f13ea3ed98e8e64274",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000039v1.0.pdf.ots",
+      "sha256": "98dab23188f7a90c6f2f22b4c2ec3673792596a6c65173fa9cb54be2e8f00c01",
+      "ots_sha256": "f8f926e19e37913c8d57ea6de618c0336cd9ad858ede167c8101998b98688c8f",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    },
+    {
+      "file": "aixiv.261231.000040v1.0.pdf.ots",
+      "sha256": "35a20595e198c392c0008000f993cf5c7536802185a4a9ab9d93745061567b29",
+      "ots_sha256": "db18195866848545f80eb43239fd814915a3b2e057115796d0cb5df8f621ce8d",
+      "verified": true,
+      "blocks": [
+        {
+          "height": 982416,
+          "confirmations": 177,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000000c20053e3bda3ba57ecdfe7ac74f9f2f50b494ad0b641",
+          "header": "00000030c131375759b59a519cfabcdca3d79cec06d21ef88d99000000000000000000006d65f0a1d1f261eee5e49f23d9f85ada88eb362e1d445d396cb934eba61807d56f1a366bda380217030759cb"
+        },
+        {
+          "height": 982456,
+          "confirmations": 137,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000002b9e4659c21bc835a21adf05d7f7930fa0a71bed61f1",
+          "header": "00c010202b1eb507f8997880d24a420f965ef2660d69d8cbd6af0100000000000000000049a36044a1a05ed63fba0684130d5312fada2dc136724ccdf4e25d20e1bd2ed74a4b366bda38021736a63492"
+        },
+        {
+          "height": 982418,
+          "confirmations": 175,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "000000000000000000016c995e70908b6e0cac651f9d0af9e037d1a579a62348",
+          "header": "00803e37da13976c152e8e7efdf0e787d7e3ad7022aa7427cd3e00000000000000000000e287d40c04953e09ae3a4fa0e88cbacd0ab50d5c7ad25ffa81d570f287916cb7751b366bda3802173408d4f9"
+        },
+        {
+          "height": 982420,
+          "confirmations": 173,
+          "tips": [
+            982592,
+            982592
+          ],
+          "hash": "00000000000000000002099e15d87e05b05df9307511d401a8732327295c8a73",
+          "header": "008026284fcf6379af3dd3466db7e257a897e3b2fb2b47665cc5000000000000000000005c08b27fea2c0ced5edc8d71a16dcfb0ba97e96c22215de617972fb6aad01fbadf1e366bda3802172b4cbbfa"
+        }
+      ]
+    }
+  ]
+}

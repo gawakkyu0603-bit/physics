@@ -90,7 +90,7 @@ The [corrected edition](../editions-20261231/README.md) uses the same PDF. Earli
 
 ## Submissions of 31 December 2026
 
-[SHA-256 list](20261231/SHA256SUMS) · [List receipt](20261231/SHA256SUMS.ots)
+[SHA-256 list](20261231/SHA256SUMS) · [List receipt](20261231/SHA256SUMS.ots) · [Verified Bitcoin proofs](https://github.com/gawakkyu0603-bit/physics/blob/main/timestamps/openrsi-physics/20261231/bitcoin/README.md)
 
 | Paper | aiXiv | PDF and source | SHA-256 | Receipt |
 |---|---|---|---|---|
