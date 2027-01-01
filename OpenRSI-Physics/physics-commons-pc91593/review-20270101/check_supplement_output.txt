@@ -1,0 +1,8 @@
+posterior given b, for x=0: 6/7 2/5 ratio: 400/49
+exact threshold counts: 329
+normal mixture comparisons (quadrature): 272
+n=  4 W(nh)=0.7131614 G(0)=0.6918471
+n= 16 W(nh)=0.7110868 G(0)=0.6918471
+n= 64 W(nh)=0.7021785 G(0)=0.6918471
+n=128 W(nh)=0.6996385 G(0)=0.6918471
+Diagnostics only. No fit or quadrature is used in the proof.

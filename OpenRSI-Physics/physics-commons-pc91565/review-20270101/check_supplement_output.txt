@@ -1,0 +1,3 @@
+Laguerre kernel comparisons 405, difference Gram entries 64
+Upper bounds for source sum, S11 and S22: 26314/81375 568620809/1275989841 2840304533/12250000000
+Lower bound for the determinant gap: 24929/1800000

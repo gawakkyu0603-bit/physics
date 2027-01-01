@@ -1,0 +1,5 @@
+Local opposite-side cases: 6 compatible, 4 excluded, 2 shared-pole contradictions
+Mixed orientations and statuses: 4, every limiting product / M = 1
+Unit-disk crossings with finite a / infinite a: 110 / 220 pairs, 3 orders each
+Shared-pole family for m=2..16: exact critical-fiber gcd degrees and order checks passed
+PASS: finite diagnostics only. No proof of analytic continuation or general rigidity.

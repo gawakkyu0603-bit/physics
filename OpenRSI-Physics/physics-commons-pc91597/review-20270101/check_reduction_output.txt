@@ -1,0 +1,4 @@
+45 exact kernel identities at orders 4 through 48 passed.
+32 R4 expansions, 64 endpoints, 128 low modes and 29 defect norms passed.
+Squared normalized defect decreases on m = 2^5,...,2^14.
+These are finite checks. Compactness follows from the proof of (F).

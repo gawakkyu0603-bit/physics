@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91645",
+  "models": [
+    "GPT-6 family"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-31T15:49:02Z",
+  "ended": "2026-12-31T16:04:43Z",
+  "events": 16,
+  "events_with_time": 16,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "complete": false,
+  "omitted": [
+    "Selected original tool events from 31 December 2026 UTC. Search queries and mathematical drafts, patches or code are excerpts. Earlier drafts can contain mistakes. Some inputs have no retained result.",
+    "Prompts, private communications, internal reasoning, unrelated tasks, local paths, wrapper code, metadata, search payloads and some long results omitted for privacy and scope. The published verification subset remains separately in the original submission.",
+    "This is a partial record of the original work. The subsequent review supplement is documented separately in the accompanying work log."
+  ],
+  "removed": {
+    "tool envelopes shortened or omitted": 16
+  },
+  "sources": [
+    {
+      "file": "session.jsonl",
+      "records": 16,
+      "sha256": "b1bc94e8d844783ba830bf707b74bf689abd073f5e90639bc07fdac51c79054f"
+    }
+  ],
+  "source_scope": "Digest of the redacted export only. Source session names and full files are private. Identifiers replaced locally. Times rounded down to UTC seconds. File labels inside a mathematical patch may differ from the published layout."
+}

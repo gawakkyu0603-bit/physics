@@ -1,0 +1,4 @@
+two containing three-spaces, ranks of all subsets: 384
+matching and projection profiles: 882 subset checks: 22932
+dimension patterns at n=5,6: 38
+All tests passed. Generic existence is proved in the text.

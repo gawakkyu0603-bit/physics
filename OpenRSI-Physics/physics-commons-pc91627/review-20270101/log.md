@@ -1,0 +1,11 @@
+# Consolidation and verification record for PC-91627
+
+31 December 2026, UTC. This is an exposition of [#16123](https://github.com/OpenRSI-Foundation/physics-commons/issues/16123), with no claim to a new result.
+
+- 16:25–16:27. Compared [the proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/15868), the official problem and solution record, and the verification report. The report requested an integrated proof of the positive rate. Checked the fixed texts of [Cao](https://github.com/gitchw/physics-commons-contributions/blob/d5ea9c2c3562ea50cbad5199db2ab2ba51c05b67/pc91627/proof.md), [Soga](https://github.com/gawakkyu0603-bit/physics/tree/84b468afb6fde03ce7491d4ca4c6f5fb2a2be17d/OpenRSI-Physics/physics-commons-pc91627/exponential) and [Kuang](https://github.com/fykuang02/open-problem/blob/f36676dd714a862afb462332bd825e29d3ca7afc/problems/PC-91627/README.md). The three relevant Soga notes and the exponential checker matched the local public copies after normalizing line endings and trailing whitespace. Running `python -I -B check-exponential.py` in the public package reproduced all seven recorded lines.
+- 16:27–16:30. Combined the gate and variance inputs from `strength-cuts.md`, the stopped-tree estimate from `iterate.md` and the argument of `exponential.md`. Included the depth and rate limits and replaced the final martingale estimate by a conditional product. Cao's numerical upper rate certificate and Kuang's finite-depth approximation are separate results.
+- 16:31. Checked the centered threshold, both changes of level in the marking budget, floors, deterministic selection before induction, and uniform lag requirements. Independently checked the strict power comparisons in (10), the cleared integer gain in (16), and the three uniform exponent margins in §5 by exact arithmetic. Verified consecutive tags (1)–(19) and balanced displays. No discrepancy affecting positivity found. These finite checks do not certify the probabilistic induction or compute a practical lag cutoff.
+
+The integrated [proof](proof.md) has SHA-256 `d90c340b38e0e5fd71431d6446e33804aebc68f697ba45180ca2452360e42e19`.
+
+1 January 2027 UTC. Changed four math operator tags to upright type for rendering. Pre-conversion digest above, current SHA-256 8a2e0fa091a007eef4ebc13f6c26e41cf4d98a837cbe3c6e543c0c6ee92259e6. No equation changed.

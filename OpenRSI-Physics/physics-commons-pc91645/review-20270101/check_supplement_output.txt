@@ -1,0 +1,4 @@
+Sections 1-4: scalar comparisons passed
+Sections 5-6: gap from cited grid bound 1442224317206546687595579256963/231300000000000000000000000000000
+Section 7: slope and lacunary-series bounds passed
+Section 6: 42 exact cyclic Hessian checks, q = 3 through 23

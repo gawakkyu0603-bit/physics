@@ -1,0 +1,10 @@
+L [4.018918754010, 4.018918754011]
+minus log rho [2.432563888944, 2.432563888945]
+omega [0.605278194916, 0.605278194917]
+critical depth / L [0.517490987525, 0.517490987526]
+Green value [0.327953829497, 0.327953829498]
+liminf / limsup [0.815220057339, 0.815220057340]
+minimum phase (x_c / Lambda) mod 1, delta = d_0 exp(x) e_N [0.431675142549, 0.431675142550]
+downward distance from d_0 in periods (-x_c / Lambda) [0.568324857450, 0.568324857451]
+d_min / d_0 (downward representative) [0.025564823526, 0.025564823527]
+Certified enclosures passed.

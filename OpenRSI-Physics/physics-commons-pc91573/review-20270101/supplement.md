@@ -1,0 +1,26 @@
+# PC-91573 · What the three-shape census adds
+
+Supplement to [#15900](https://github.com/OpenRSI-Foundation/physics-commons/issues/15900), specifically the [fixed census](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/census.md). Here $A=k$ is the exponent in the denominator of the vector force, and the positive normalized masses may vary.
+
+## Prior results and the crossing convention
+
+[Deng and Hampton, §4, Theorem 2 and its proof](https://arxiv.org/pdf/2112.06755#page=9) give uniqueness of the concave type A2 for every $A\ge2$ and restrict branch A to A2 and A4. On [p. 11](https://arxiv.org/pdf/2112.06755#page=11) they report A4 uniqueness on $[2,3]$ and describe the expected transition near $3.12036856$. Their Theorem 3 gives only the regular configuration of type B2 on branch B for every $A\ge2$. These are symmetric results. The census rederives the overlapping counts within its exponent band. It does not claim priority for them.
+
+In the census coordinates the complementary lengths $a,b,d$ are respectively $r_{13},r_{14},r_{35}$ in their unit-cycle order. For the regular star $x=(1-\sqrt5)/4$ all three lengths are $1/p$ with $p=(1+\sqrt5)/2$. In particular they are shorter than the specified unit edges. Thus their regular **B2** configuration is exactly our crossing star. The points are in convex position while the unit cycle follows diagonals. See also [their §5, Region II](https://arxiv.org/pdf/2112.06755#page=12), with cyclic order 13524. The regular boundary-order pentagon has all three lengths $p$ and is A4. In the concave bracket $0.530\le x\le0.544$ with $w<0$, we have $a,d>1>b$. To distinguish A2 from A3, the oriented double areas also satisfy $\Delta_{134}=(x+1/2)z-y/2=xy+(x+1/2)w<0$ and $\Delta_{345}=2xw<0$. Indeed $xy\le0.544$ and $(x+1/2)|w|\ge1.03\sqrt{1-0.544^2}>0.544$. This gives A2. The crossing regular example was therefore already present in the earlier symmetric classification.
+
+[Qian, #15862](https://github.com/QingyunQian/OpenProblemHunter/blob/c9b509981f06ab45e2eb730c25ad2125490ca6ea/problems/mathematical-physics/PC-091573-equilateral-five-body-reflection/submission/solution.md) proved reflection at $A=3$ including crossing cycles. The contribution of the [uniform proof](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/band.md) is removal of the symmetry assumption throughout $[2,61/20]$, including the vortex law at 2. The census combines this with explicit mass positivity and isolation of the three roots, also covering $3<A\le61/20$. Separately, the [global A4 proof](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/global.md) gives the transition equation $A_c/(p^{A_c}-1)=2/\sqrt5$, uniqueness through $A_c$ and three solutions above it. This last count is restricted to the symmetric convex family.
+
+## Reproducibility of the two historical checks
+
+The Newtonian baseline is in the original [pentagon/check.py](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/pentagon/check.py) and [pentagon/check.txt](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/pentagon/check.txt). A fresh run with CPython 3.12.3 and python-flint 0.9.0 reproduced 36,290 cells including 9,072 subdivisions, maximum depth 29, and all leaf counts.
+
+The exploratory 17,978-cell vortex run mentioned in the research record is absent from the submitted archive. The archived construction of the exploratory verifier (31 December 2026, 09:22 UTC), combined with the corresponding Newtonian routines, now supplies a [replay](vortex.py). Run `python -B vortex.py 24 2 0` with python-flint 0.9.0. The [recorded output](vortex.txt) was reproduced line for line including all leaf counts, 4,494 subdivisions, maximum depth 16 and zero unresolved cells. The header has been updated to identify the intended exploratory use. This is a replay of the particular run, with no claim of byte identity of the entire original script.
+
+Here is a separate check using the final verifier with the exponent interval reduced to the singleton 2. Run from the original materials directory with python-flint 0.9.0.
+
+~~~text
+python -I -B pentagon/check.py
+python -B -c "import band as b; b.K=b.M=b.A(2); b.W=b.A(0); b.explore()"
+~~~
+
+The second command sets the exponent enclosure and Taylor center to 2 and the width to zero. Its first output line is a fixed string in the program and still names the full interval. The singleton check gave 9,234 cells including 2,308 subdivisions, maximum depth 13, and PASS. The counts reflect a different verifier from the exploratory run. The unchanged full-band certificate covers $A=2$ already and depends on neither historical test. Its [saved output](https://github.com/gawakkyu0603-bit/physics/blob/f117bb1fe40de47b910a6166df17f25c2b2f82f9/OpenRSI-Physics/physics-commons-pc91573/band-output.txt) records 26,994 cells. The four verification runs archived with the original submission are only a partial record. The checks here cannot reconstruct the missing derivation history.
