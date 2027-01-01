@@ -1,5 +1,13 @@
 # Observer-Separated Two-Time Quantum Dynamics
 
+[Corrected PDF · 1 January 2027](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20270101/OSTQD-01.pdf) · [aiXiv v1.5](https://aixiv.science/abs/aixiv.261213.000001v1.5) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.ostqd-01-observer-separated-two-time-quantum-dynamics) · [Correction and source](revision-20270101/README.md)
+
+The two Rényi-2 entropies at x = 0.1 and x = 2 are 0.69065445 and 0.23570609. The locality comparison now states when the feasible space is nonzero.
+
+Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human).
+
+## Earlier editions
+
 [Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-01.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261213.000001) · [aixiv.261213.000001v1.4](https://aixiv.science/abs/aixiv.261213.000001v1.4)
 
 **Algebra Closure, Local Dissipation Bounds, and Joint Channels in Finite Dimensions**

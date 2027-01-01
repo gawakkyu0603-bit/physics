@@ -1,5 +1,7 @@
 # PC-91565 · Like-charged conducting spheres
 
+[PC-91565 · Exact coefficients for the 11/12 bound · 1 January 2027](certificate-20270101/README.md)
+
 [aiXiv](https://aixiv.science/abs/aixiv.270101.000022) · [aixiv.270101.000022v1.0](https://aixiv.science/abs/aixiv.270101.000022v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91565.pdf) · [Source and receipt](aixiv/v1.0/README.md)
 
 Yohtaro Soga · Independent researcher

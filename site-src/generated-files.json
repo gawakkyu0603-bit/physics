@@ -82,6 +82,21 @@
       "sha256": "1dd33a4240d3dbcd2e35b50f6b9f95457dd360c6dfbd634a97e9ea479608601a"
     },
     {
+      "path": "downloads/editions-20270101/OSTQD-01.pdf",
+      "role": "document",
+      "sha256": "8197378b2cca28e68d38aa30ad9fa6ab2978a13703525ffe63842f36ecd4c159"
+    },
+    {
+      "path": "downloads/editions-20270101/OSTQD-13.pdf",
+      "role": "document",
+      "sha256": "6242dcf5b1dd2aeaadce2079a6fc4972867bac68bc6c5961dc0e53478075731c"
+    },
+    {
+      "path": "downloads/editions-20270101/OSTQD-14.pdf",
+      "role": "document",
+      "sha256": "49c06bd7a9d57205aefeb0cd5bb55bee0c30c57c6cc3c092e4326df3fd8ed57e"
+    },
+    {
       "path": "downloads/ostqd-background-independent-ikkt.pdf",
       "role": "document",
       "sha256": "79bdafce50c8eb8ea3e89cec292944cbcb2bf16a2af6529bb4a903b4252d8c21"
@@ -1129,42 +1144,42 @@
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/expert.html",
       "role": "page",
-      "sha256": "d1cf145cc44eda50407fa33c5e9c0c02456e0fd6b7bbeff2ee94169daa0cce04"
+      "sha256": "e79336b0fd26c1131f7e2c2dfcdb60ad805ff8164fdf73a914863fb411801c72"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/general.html",
       "role": "page",
-      "sha256": "6c9d4c831f7c38b8554d7aa25e50f952c27391b5abdc7a8061a2cc46c8bb6175"
+      "sha256": "070b51e5d142ba9be59b64752134c65b5ce7e83d1bcf4ca65b3fd1a4a48c1144"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/index.html",
       "role": "page",
-      "sha256": "f4c7d40cb107ec523cd0da15585d3050d8436f93594d304e6a06ddb0d6ba2841"
+      "sha256": "c448a3610049e9a479df98185d4a314b7c0093e0956f6de0b9360fb1f4344000"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-diamond-gluing/student.html",
       "role": "page",
-      "sha256": "503201074f0f3b097f43c2469b744f53d88c861ef2e37d4feabafaf7bbf6a728"
+      "sha256": "231e29452092752975e0ebc57277f52b557e982ba71b8e19570ba199f50bc16b"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-equivalence-map/expert.html",
       "role": "page",
-      "sha256": "c4feb12d1b1e3d198496941ca7ff13de79658fd581a7a8b37b3a83448ffffff6"
+      "sha256": "402a994b3733a4d9c1765f700e61580e35f557ce37e3d8ade63882ef54b75aa2"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-equivalence-map/general.html",
       "role": "page",
-      "sha256": "4e969818138bdba03558a91e825e437e0e75fdfc6d0ea6f9d3670594446cce88"
+      "sha256": "ff9b654fe07e1ec2761eb1141919f4a8537e4e0569397e93d314fb10688ac7aa"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-equivalence-map/index.html",
       "role": "page",
-      "sha256": "5826ec7cee77a8c4c4db8b5fec18835c26605b9d5d7ebeea35e9ac71ce8ed39c"
+      "sha256": "9f067c37922809ef39ef52aa1b34791d294b164118a52d22850b20482fcc6d34"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-equivalence-map/student.html",
       "role": "page",
-      "sha256": "c5954d0409c1a7e8f4790dc6ce2b20ae9af2f06ca93402f016a7057d1f77f115"
+      "sha256": "42fae5b40f61f601b8170b25ae39f6eff469fb6cf917c8b51be5cf5a4dba47ab"
     },
     {
       "path": "en/quantum-gravity/ostqd-bfss-evaporation/expert.html",
@@ -1369,22 +1384,22 @@
     {
       "path": "en/quantum-gravity/ostqd/expert.html",
       "role": "page",
-      "sha256": "e3fb6be3d23e2a4fd2c5d32a8ec5995e4a6de9bc385514f96b16a50ab60c517d"
+      "sha256": "670f4182717877ff3dfa2d3783ee2864d86814f8dbbb03915d54337b948ad760"
     },
     {
       "path": "en/quantum-gravity/ostqd/general.html",
       "role": "page",
-      "sha256": "955983d603dc93f3990f28d8d8a37f3433ba793f8a695f81c6541ad82c7c6b6f"
+      "sha256": "5693a2912ccf7b7e0fc5a946b6641ea37ea017d6c0803021acea7f1e055e1a0a"
     },
     {
       "path": "en/quantum-gravity/ostqd/index.html",
       "role": "page",
-      "sha256": "f419329d07ffc739a02fda677f6e868b36260e6c37dad50edde74f0f6ce56fd5"
+      "sha256": "83d7d7f79c6e01ff9e78a75d2a2530c43eb3b1e7308f0a4410b33fb98bf06b33"
     },
     {
       "path": "en/quantum-gravity/ostqd/student.html",
       "role": "page",
-      "sha256": "47d2ec33b43d61cc93673f5d3184305016f57de2fd950b775bec151d8779972b"
+      "sha256": "f051d3dac197996b1b4f45df1761869aa39a6dc32acdefa3171c12399dedbb1a"
     },
     {
       "path": "index.html",

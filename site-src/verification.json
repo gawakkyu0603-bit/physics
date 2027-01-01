@@ -2,13 +2,14 @@
   "checks": {
     "html_pages": 750,
     "article_pages": 120,
-    "local_links": 15179,
+    "local_links": 15191,
     "paper_source_links": 1624,
     "site_verification_files": {
       "google6aa3895dea8c1557.html": "5b9c46fad26d3c7397473062d68e456b36bbd1efdd8d5e654828c89d64926f05",
       "BingSiteAuth.xml": "0641e41018c7090d26c0c43efad945042319990fc8a45b6e0591aee0112ec82e"
     },
     "document_sha256": {
+      "downloads/editions-20270101/OSTQD-01.pdf": "8197378b2cca28e68d38aa30ad9fa6ab2978a13703525ffe63842f36ecd4c159",
       "downloads/ostqd.pdf": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
       "downloads/editions-20261229/OSTQD-01.pdf": "a85d2119c36978ae0746e4a3b90e472da7886348676d655454c2d3bc915127fd",
       "downloads/ostqd-sk-jt.pdf": "b0cdcbf2ef0db5c21dedff0737d696bf15d650c5932601a528d797a5aabd09df",
@@ -33,8 +34,10 @@
       "downloads/editions-20261229/OSTQD-11.pdf": "c358748ba433b341b06c2505ae02a1918473ec3ae60a0e73f2c1868310988305",
       "downloads/ostqd-bfss-evaporation.pdf": "cc770e805c8cb83eab39eab590e54253c4924ebbbd6fbd07ff54c54a90512ef7",
       "downloads/editions-20261229/OSTQD-12.pdf": "67f71489a81e46d1b6a66ef108db4499999e737c7befe4b0600d182b4269adb9",
+      "downloads/editions-20270101/OSTQD-13.pdf": "6242dcf5b1dd2aeaadce2079a6fc4972867bac68bc6c5961dc0e53478075731c",
       "downloads/ostqd-bfss-equivalence-map.pdf": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
       "downloads/editions-20261229/OSTQD-13.pdf": "17df6d1414d1157360b61c72cbaa1f01fae1c70656d8a076bd12230a9eb4319c",
+      "downloads/editions-20270101/OSTQD-14.pdf": "49c06bd7a9d57205aefeb0cd5bb55bee0c30c57c6cc3c092e4326df3fd8ed57e",
       "downloads/ostqd-bfss-diamond-gluing.pdf": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
       "downloads/editions-20261229/OSTQD-14.pdf": "1dd33a4240d3dbcd2e35b50f6b9f95457dd360c6dfbd634a97e9ea479608601a",
       "downloads/pc268.pdf": "2fd99ec2f14ade3e77c097f23bcd0fcfb5f7e45cd77a6e4331c455db6b5a0549",
@@ -123,6 +126,13 @@
       "downloads/editions-20261229/D-CTC.pdf": "e3daa821d192c2243fe794f8580863a3ff40b451ee070745423dc9b700b8d40b"
     },
     "document_identity": {
+      "quantum-gravity/ostqd/v1/corrected-20270101": {
+        "path": "downloads/editions-20270101/OSTQD-01.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd/v1/main": {
         "path": "downloads/ostqd.pdf",
         "identity": "verified",
@@ -303,6 +313,13 @@
           "sha256"
         ]
       },
+      "quantum-gravity/ostqd-bfss-equivalence-map/v1/corrected-20270101": {
+        "path": "downloads/editions-20270101/OSTQD-13.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
       "quantum-gravity/ostqd-bfss-equivalence-map/v1/main": {
         "path": "downloads/ostqd-bfss-equivalence-map.pdf",
         "identity": "verified",
@@ -313,6 +330,13 @@
       },
       "quantum-gravity/ostqd-bfss-equivalence-map/v1/supplemented-20261229": {
         "path": "downloads/editions-20261229/OSTQD-13.pdf",
+        "identity": "verified",
+        "methods": [
+          "sha256"
+        ]
+      },
+      "quantum-gravity/ostqd-bfss-diamond-gluing/v1/corrected-20270101": {
+        "path": "downloads/editions-20270101/OSTQD-14.pdf",
         "identity": "verified",
         "methods": [
           "sha256"

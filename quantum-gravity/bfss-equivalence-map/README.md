@@ -1,5 +1,13 @@
 # Equivalence-Map Consistency, Modular-Time Formulation, and Nonperturbative Obstructions in Sixteen-Supercharge SU(N) BFSS Matrix Quantum Mechanics
 
+[Corrected PDF · 1 January 2027](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20270101/OSTQD-13.pdf) · [aiXiv v1.3](https://aixiv.science/abs/aixiv.261224.000009v1.3) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.ostqd-13-bfss-equivalence-map) · [Correction and source](revision-20270101/README.md)
+
+The caption identifies the pole used in the inset at φ = 0.15 and distinguishes it from the two tracked branches. The numerical results are unchanged.
+
+Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human).
+
+## Earlier editions
+
 [Supplemented PDF · 29 December 2026](https://gawakkyu0603-bit.github.io/physics/downloads/editions-20261229/OSTQD-13.pdf) · [Source and verification](supplement-20261229/README.md) · [aiXiv](https://aixiv.science/abs/aixiv.261224.000009) · [aixiv.261224.000009v1.2](https://aixiv.science/abs/aixiv.261224.000009v1.2)
 
 Yohtaro Soga · 22 December 2026 · 139 pages

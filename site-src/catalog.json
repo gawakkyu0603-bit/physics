@@ -75,13 +75,20 @@
         ]
       },
       "hero_figure": "ostqd-observer-domains",
-      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials.",
+      "downloads_intro": "Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human). The two Rényi-2 entropies at x = 0.1 and x = 2 are 0.69065445 and 0.23570609. The locality comparison now states when the feasible space is nonzero.",
       "series": "ostqd",
       "series_order": 1,
       "documents": [
         {
+          "id": "corrected-20270101",
+          "label": "Corrected paper · 1 Jan 2027",
+          "path": "downloads/editions-20270101/OSTQD-01.pdf",
+          "sha256": "8197378b2cca28e68d38aa30ad9fa6ab2978a13703525ffe63842f36ecd4c159",
+          "page_count": 41
+        },
+        {
           "id": "main",
-          "label": "Paper",
+          "label": "Original paper",
           "path": "downloads/ostqd.pdf",
           "source_path": "quantum-gravity/observer-separated-two-time-quantum-dynamics/v1/paper/main.pdf",
           "sha256": "4d452529b19b38b6da17dc1f8b0227d0f0f67450baa6adc91836bad8555a05fc",
@@ -94,7 +101,8 @@
           "sha256": "a85d2119c36978ae0746e4a3b90e472da7886348676d655454c2d3bc915127fd",
           "page_count": 41
         }
-      ]
+      ],
+      "submission_url": "https://aixiv.science/abs/aixiv.261213.000001v1.5"
     },
     {
       "slug": "ostqd-sk-jt",
@@ -817,8 +825,15 @@
       "hero_figure": "ostqd-bfss-equivalence-map-overview",
       "documents": [
         {
+          "id": "corrected-20270101",
+          "label": "Corrected paper · 1 Jan 2027",
+          "path": "downloads/editions-20270101/OSTQD-13.pdf",
+          "sha256": "6242dcf5b1dd2aeaadce2079a6fc4972867bac68bc6c5961dc0e53478075731c",
+          "page_count": 139
+        },
+        {
           "id": "main",
-          "label": "Paper",
+          "label": "Original paper",
           "path": "downloads/ostqd-bfss-equivalence-map.pdf",
           "source_path": "quantum-gravity/bfss-equivalence-map/materials/paper/main.pdf",
           "sha256": "be0f664dbc0091e7a2a2ab4146557d59fb4f4cdf000f73223d742f44354e7845",
@@ -832,7 +847,8 @@
           "page_count": 140
         }
       ],
-      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+      "downloads_intro": "Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human). The caption identifies the pole used in the inset at φ = 0.15 and distinguishes it from the two tracked branches. The numerical results are unchanged.",
+      "submission_url": "https://aixiv.science/abs/aixiv.261224.000009v1.3"
     },
     {
       "slug": "ostqd-bfss-diamond-gluing",
@@ -879,8 +895,15 @@
       "hero_figure": "ostqd-bfss-diamond-gluing-overview",
       "documents": [
         {
+          "id": "corrected-20270101",
+          "label": "Corrected paper · 1 Jan 2027",
+          "path": "downloads/editions-20270101/OSTQD-14.pdf",
+          "sha256": "49c06bd7a9d57205aefeb0cd5bb55bee0c30c57c6cc3c092e4326df3fd8ed57e",
+          "page_count": 113
+        },
+        {
           "id": "main",
-          "label": "Paper",
+          "label": "Original paper",
           "path": "downloads/ostqd-bfss-diamond-gluing.pdf",
           "source_path": "quantum-gravity/bfss-diamond-gluing/materials/paper/main.pdf",
           "sha256": "31528337ad396c0d4ddfcf58df592410861fcb744dc5398d85eb4cb75596fac9",
@@ -894,7 +917,8 @@
           "page_count": 113
         }
       ],
-      "downloads_intro": "Read the original manuscript or explore its source files and reproduction materials."
+      "downloads_intro": "Gemini Neon and GPT Astra (AI authors). Yohtaro Soga (corresponding human). Conjecture 4 (P-3c) is restricted to unprotected sectors with an open scattering channel of matching quantum numbers, away from thresholds. Theorem 15 leaves this physical conjecture open.",
+      "submission_url": "https://aixiv.science/abs/aixiv.261226.000003v1.2"
     },
     {
       "field": "openrsi-physics",
