@@ -105,7 +105,7 @@ The [corrected edition](../editions-20261231/README.md) uses the same PDF. Earli
 
 ## Submissions of 1 January 2027
 
-[SHA-256 list](20270101/SHA256SUMS) · [List receipt](20270101/SHA256SUMS.ots)
+[SHA-256 list](20270101/SHA256SUMS) · [List receipt](20270101/SHA256SUMS.ots) · [Bitcoin proofs](20270101/bitcoin/README.md)
 
 | Paper | aiXiv | PDF and source | SHA-256 | Receipt |
 |---|---|---|---|---|
