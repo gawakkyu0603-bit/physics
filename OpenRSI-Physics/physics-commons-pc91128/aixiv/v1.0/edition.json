@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91128",
+  "title": "A sharp level-set formula for the fourth-order critical-area penalty",
+  "folder": "OpenRSI-Physics/physics-commons-pc91128",
+  "aiXiv": "aixiv.270101.000018v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000018v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000018v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000018v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91128/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91128.pdf",
+  "sha256": "ff64ce42eaa967226209ed97d494e250ab1d12f95b423dfb31a1f7155af83b4f",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000018v1.0.pdf.ots",
+  "pages": 8,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/68f12ce067002af9fdab104a58becb0582263c69/OpenRSI-Physics/physics-commons-pc91128",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10526"
+}

@@ -1,5 +1,7 @@
 # Concavity of the Schmidt sum at a beam splitter with vacuum
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000023) · [aixiv.270101.000023v1.0](https://aixiv.science/abs/aixiv.270101.000023v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91560.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [PC-91560](https://openrsi.foundation/openrsi-physics/commons/p/PC-091560/) · [Proposal #15708](https://github.com/OpenRSI-Foundation/physics-commons/issues/15708) · [Proof](proof.md) · [Research record](log.md)

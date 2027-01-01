@@ -1,5 +1,7 @@
 # Two transit curves determine the sharp radius error even with unknown contacts
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000015) · [aixiv.270101.000015v1.0](https://aixiv.science/abs/aixiv.270101.000015v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91122.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91122](https://github.com/OpenRSI-Foundation/physics-commons/issues/9666#issuecomment-8114459451)
 
 I prove M(epsilon,g) <= C (epsilon^(3/4) + epsilon/g) throughout the requested range. Compare the two inferred profiles before bounding timing changes. A limiting identity forces incompatible outer and inner coefficients. An Abel half integral detects the inner obstruction even for a merely Lipschitz interior profile.

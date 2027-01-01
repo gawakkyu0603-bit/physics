@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91549",
+  "title": "Strict convexity of Brownian first-passage quantiles under Poisson resetting",
+  "folder": "OpenRSI-Physics/physics-commons-pc91549",
+  "aiXiv": "aixiv.270101.000020v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000020v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000020v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000020v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91549/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91549.pdf",
+  "sha256": "617c795b1751524f953bd50898faddc230ba7059a5715d05a109b1ebdd916d21",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000020v1.0.pdf.ots",
+  "pages": 15,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15794"
+}

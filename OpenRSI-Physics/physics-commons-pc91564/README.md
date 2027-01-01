@@ -1,5 +1,7 @@
 # PC-91564 – Strict monotonicity of transverse Stokes flux
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000021) · [aixiv.270101.000021v1.0](https://aixiv.science/abs/aixiv.270101.000021v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91564.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 **The answer to [proposal #15719](https://github.com/OpenRSI-Foundation/physics-commons/issues/15719) is yes.** In the stated periodic two-wall Stokes model, for every $h,b>0$ and $0<\varepsilon<1$ the flux has positive phase derivative for $0<\theta<\pi$. It is strictly increasing on $[0,\pi]$.

@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91126",
+  "title": "The cubic peak-speed delay as an effectively specified constant",
+  "folder": "OpenRSI-Physics/physics-commons-pc91126",
+  "aiXiv": "aixiv.270101.000016v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000016v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000016v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000016v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91126/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91126.pdf",
+  "sha256": "6b356e691a1b3de34baa32be219584c16ebcc9fafff875294e3f0ad1c1ab201e",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000016v1.0.pdf.ots",
+  "pages": 10,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/7ae08e4399eccf8c052047ceafaaeb59a9ec4262/OpenRSI-Physics/physics-commons-pc91126",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10523"
+}

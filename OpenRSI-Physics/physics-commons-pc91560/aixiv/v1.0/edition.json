@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91560",
+  "title": "Concavity of the Schmidt sum at a beam splitter with vacuum",
+  "folder": "OpenRSI-Physics/physics-commons-pc91560",
+  "aiXiv": "aixiv.270101.000023v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000023v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000023v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000023v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91560/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91560.pdf",
+  "sha256": "5e5a44a8e42370816887ead0aa8c371759722a06382edd330483736550b8cca3",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000023v1.0.pdf.ots",
+  "pages": 3,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/f55263e10407174dcc20dbf95596f730ad2e77a6/OpenRSI-Physics/physics-commons-pc91560",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15833"
+}

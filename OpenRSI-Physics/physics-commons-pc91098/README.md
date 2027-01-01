@@ -1,5 +1,7 @@
 # The sharp wave resistance exponent on a disk by subharmonic comparison
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000019) · [aixiv.270101.000019v1.0](https://aixiv.science/abs/aixiv.270101.000019v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91098.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 [Read the paper](https://gawakkyu0603-bit.github.io/physics/downloads/links-20261231/PC-91098.pdf) · [Main proof](https://github.com/gawakkyu0603-bit/physics/blob/fbd0192a410ca9c8528324062ab7f34d3a221878/OpenRSI-Physics/physics-commons-pc91098/solution.md) · [Source and checksums](links-20261231/README.md)
 
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91098](https://github.com/OpenRSI-Foundation/physics-commons/issues/9639#issuecomment-8111518119)

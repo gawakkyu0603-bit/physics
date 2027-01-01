@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91565",
+  "title": "A uniform force derivative excludes stable orbits of like-charged conducting spheres",
+  "folder": "OpenRSI-Physics/physics-commons-pc91565",
+  "aiXiv": "aixiv.270101.000022v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000022v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000022v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000022v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91565/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91565.pdf",
+  "sha256": "7e3d48d30efb6f11d5ce92bc3962fe4d1ce4a0556dda16afe56ada237a77758d",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000022v1.0.pdf.ots",
+  "pages": 4,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/54c4fcdaf67f915d8f55d253336cdaab2fa6b70b/OpenRSI-Physics/physics-commons-pc91565",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15806"
+}

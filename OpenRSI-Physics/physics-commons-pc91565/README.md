@@ -1,5 +1,7 @@
 # PC-91565 · Like-charged conducting spheres
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000022) · [aixiv.270101.000022v1.0](https://aixiv.science/abs/aixiv.270101.000022v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91565.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [Proof and sources](solution.md) · [Proposal #15720](https://github.com/OpenRSI-Foundation/physics-commons/issues/15720)

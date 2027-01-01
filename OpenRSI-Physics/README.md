@@ -1,5 +1,7 @@
 # OpenRSI-Physics series
 
+[Ten aiXiv manuscripts · 1 January 2027](../timestamps/openrsi-physics/README.md#submissions-of-1-january-2027)
+
 [Eight aiXiv manuscripts · 31 December 2026](../timestamps/openrsi-physics/README.md#submissions-of-31-december-2026)
 
 [Ten aiXiv manuscripts · 30 December 2026](../timestamps/openrsi-physics/README.md#submissions-of-30-december-2026)

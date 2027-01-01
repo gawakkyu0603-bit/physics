@@ -1,5 +1,7 @@
 # PC-91549 — strict convexity of every Brownian first-passage quantile under Poisson resetting
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000020) · [aixiv.270101.000020v1.0](https://aixiv.science/abs/aixiv.270101.000020v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91549.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 ## Statement and answer

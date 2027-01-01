@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91153",
+  "title": "A spectral gap at the reactor trough",
+  "folder": "OpenRSI-Physics/physics-commons-pc91153",
+  "aiXiv": "aixiv.270101.000013v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000013v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000013v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000013v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91153/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91153.pdf",
+  "sha256": "04d481656b3f4a5f03c87eaeb974a5d0086cda2c062b7ec071799b59a0575e54",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000013v1.0.pdf.ots",
+  "pages": 12,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/9f7b2b8b49378912d530d57d763b773b3b4f53ad/OpenRSI-Physics/physics-commons-pc91153",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10692"
+}

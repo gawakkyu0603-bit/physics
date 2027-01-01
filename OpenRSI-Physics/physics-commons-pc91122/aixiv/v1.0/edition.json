@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91122",
+  "title": "Two transit curves determine the sharp radius error even with unknown contacts",
+  "folder": "OpenRSI-Physics/physics-commons-pc91122",
+  "aiXiv": "aixiv.270101.000015v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270101.000015v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270101.000015v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270101.000015v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91122/index.html",
+  "pdf": "docs/downloads/aixiv-20270101/PC-91122.pdf",
+  "sha256": "c7fd1705153afedfee68abc1e2ac0087faea81fdc331ca420f096e24ca4b19d6",
+  "receipt": "timestamps/openrsi-physics/aixiv.270101.000015v1.0.pdf.ots",
+  "pages": 6,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/7ae08e4399eccf8c052047ceafaaeb59a9ec4262/OpenRSI-Physics/physics-commons-pc91122",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10519"
+}

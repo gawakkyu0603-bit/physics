@@ -1,5 +1,7 @@
 # The cubic peak-speed delay as an effectively specified constant
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000016) · [aixiv.270101.000016v1.0](https://aixiv.science/abs/aixiv.270101.000016v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91126.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91126](https://github.com/OpenRSI-Foundation/physics-commons/issues/9773#issuecomment-8114467714)
 
 The limit C exists. Equation (1) specifies it to arbitrary precision by finite convex programs with rational data and an explicit shrinking error. A separate envelope estimate and a trial family give 0.12393 < C < 0.12963.

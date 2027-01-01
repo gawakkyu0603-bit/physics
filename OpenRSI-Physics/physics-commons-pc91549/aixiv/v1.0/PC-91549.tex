@@ -1,0 +1,634 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,longtable,array,calc,microtype,xcolor}
+\usepackage[margin=24mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{titlesec}
+\definecolor{navy}{HTML}{10355C}
+\definecolor{teal}{HTML}{006E73}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Strict convexity of Brownian first-passage quantiles under Poisson resetting},pdfauthor={Yohtaro Soga}]{hyperref}
+\titleformat{\section}{\color{navy}\sffamily\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\color{navy}\sffamily\large\bfseries}{}{0pt}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em plus .12em minus .12em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\pagestyle{empty}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\bfseries STOCHASTIC PROCESSES / FIRST PASSAGE\par}
+\vspace{3mm}
+{\color{navy}\sffamily\bfseries\fontsize{23}{26}\selectfont\raggedright Strict convexity of Brownian\\first-passage quantiles under Poisson resetting\par}
+\vspace{2mm}
+{\large Yohtaro Soga}\quad Independent researcher\quad\href{mailto:gawakkyu0603@gmail.com}{gawakkyu0603@gmail.com}\par
+{\small Submitted to OpenRSI-Physics on 31 December 2026 at 07:44:56 UTC.\\
+Physics Commons \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-091549/}{PC-91549}\quad \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15794}{Issue \#15794}\quad \href{https://github.com/gawakkyu0603-bit/physics/tree/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549}{Submitted materials}\quad CC BY 4.0\par}
+\medskip\hrule
+\section{Statement and answer}\label{statement-and-answer}
+
+\textbf{Yes.} In \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-91549}{Physics Commons PC-91549}, a Brownian searcher starts at one, accumulates variance \(2t\) in elapsed time \(t\), and returns instantly to one at the times of an independent Poisson process of rate \(r\). Write \(T_r\) for its first hit of zero, \(Q_r(t)=\Pr(T_r>t)\) and \(t_r(v)\) for the solution of \(Q_r(t)=1-v\).
+
+\textbf{Theorem.} For every \(0<v<1\) and \(r\ge0\) we have \(d^2t_r(v)/dr^2>0\), with right derivatives at the endpoint. Consequently, for every finite \(1\le k\le N\), the mean of the \(k\)th smallest of \(N\) independent copies of \(T_r\) is strictly convex in their common rate. Infinite endpoint values at zero are allowed. Each quantile and each rank mean has a unique minimizing rate.
+
+This is a computer-assisted proof with explicit analytic error bounds. The problem is listed for expert review. The programs here check finite inequalities in the proof.
+
+\section{Proof and coverage}\label{proof-and-coverage}
+
+The renewal equation and the no-reset contribution give local smoothness in rate and time and a strictly positive hitting density at every positive time, as detailed in sections 2--3 of the pinned manuscript below. Thus every finite pair \((r,t)\) with \(r\ge0,t>0\) corresponds to a quantile \(v=1-Q_r(t)\), and implicit differentiation applies. It suffices to prove the curvature sign at every such pair. Use three overlapping regions.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Short times.} \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/short.md}{The analytic proof} controls the first term of the hitting CDF and the full series remainder when \(t\le1/100\) and \(rt^2\le4\). The complementary short-time case is treated by separating the pole in section 4 there. This proof also covers all \(r\ge40000\), and more generally all \(y\ge20\) with \(yt\ge1.9\) in the pole coordinate \(r=F(y)=y^2/(1-e^{-y})\).
+\item
+  \textbf{Long times.} \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/large.md}{The long-time interval proof} covers \(t\ge4\) and also the region \(4\le y\le20\), \(y^2t\ge y+20\). The small-rate branch uses a regular kernel after subtracting a term that accounts for the transition near \(y\sqrt{t}=1\). The large-rate branch bounds the derivatives of the relative cut term.
+\item
+  \textbf{Intermediate times.} \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/compact.md}{The compact interval proof} covers \(1/100\le t\le4\). It bounds a two-variable Taylor determinant on a finite mesh, with a Cauchy estimate accounting for both discarded Taylor degrees and discarded terms of the hitting CDF. Section 1 there proves that all rates beyond the finite mesh are already covered by the preceding pole estimates.
+\end{enumerate}
+
+Together these prove strict quantile curvature. For rank means integrate each strict quantile chord against the positive density \(N!v^{k-1}(1-v)^{N-k}/((k-1)!(N-k)!)\) of the corresponding uniform order statistic. This gives strict convexity, including any chord from zero with finite endpoint mean. When that mean is infinite the strict comparison is automatic because all positive-rate means are finite. Existence of minimizers follows by lower semicontinuity at zero and divergence at infinity as in section 9 of the pinned source. Strict convexity gives uniqueness.
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/long.md}{An additional analytic argument} proves uniform eventual curvature and full-half-line convexity of sufficiently extreme ranks without the two interval programs. This argument is independent of the finite certificate for the remaining region.
+
+\small\section{Reproduction}\label{reproduction}
+
+Use Python 3.10 or newer with python-flint 0.9.0. In this directory run
+
+\begin{verbatim}
+python -m pip install python-flint==0.9.0
+python check_short.py
+python tail.py
+python large.py
+python sweep.py 4
+\end{verbatim}
+
+The integer after the final command sets the number of worker processes. A single worker checks exactly the same inequalities. The Taylor routines are in \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/middle.py}{middle.py}, imported by \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/sweep.py}{sweep.py}. A successful run requires all four commands to exit normally. No network access is needed after installing the package.
+
+\href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/verification.txt}{Recorded output} includes the exact scalar checks, three tail boxes and 273 bounded kernel boxes, then 7,419 small-\(x\), 1,433 large-\(x\) and 29 pole boxes. The compact program reports 140 time strips, 13,199 initial rectangles, 93,260 accepted rate subintervals and 73,680 retained CDF terms summed across rectangles. Recursive time splits inside each rate subinterval are checked directly. Timings can vary. See \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/log.md}{the work log}.
+
+\section{Prior work and source scope}\label{prior-work-and-source-scope}
+
+The main source is the proposers' \href{https://github.com/DelicateNorman/resetting-quantile-curvature/blob/fd4d6b6c8a69bf05a60193b502c6aa73dc953f40/proof.md}{pinned proof by Zhang and Cui}, sections 2--6 and 11, read together with the CDF expansion in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15653}{the proposal}. Their large-rate result holds for a fixed quantile or compact subinterval of quantiles. Their low-quantile expansion holds for bounded rates. Here the short-time and high-rate conclusions allow both parameters to approach their endpoints simultaneously. The uniform long-time and extreme-rank conclusions also concern curvature. The ordering of optima and equivalence of the original formulations belong to the proposers.
+
+Background records consulted at abstract or bibliographic level include \href{https://arxiv.org/abs/1102.2704}{Evans and Majumdar} on Brownian resetting, \href{https://arxiv.org/abs/1906.05619}{Belan} on quantile response, \href{https://arxiv.org/abs/2303.18012}{Biroli, Majumdar and Schehr} on first arrivals, and \href{https://arxiv.org/abs/2609.23542}{Vatash et al.} on rank-dependent resetting. The mathematical inputs from preceding work used here are specified in the linked proofs. No priority claim beyond the stated comparison is intended.
+
+\section{Review and records}\label{review-and-records}
+
+OpenAI Codex assisted the research, writing and verification. Separate agents reviewed the \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/audit-short.md}{first short-time proof}, the \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/audit-compact.md}{intermediate-time certificate} and the \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/audit-large.md}{large-time and high-rate estimates}. The first report describes a partial result before the other two regions were covered. These are internal technical reviews. The finite computation assumes valid enclosures from the underlying ball arithmetic.
+
+A \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/trajectory/session.jsonl}{selection of timestamped tool inputs and outputs} records mathematical drafts, implementation and changes to the bounds. See \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/trajectory/manifest.json}{scope} and \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/log.md}{work log}. Use the final proofs and scripts above for reproduction.
+
+Original text and data are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Original code is licensed under \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0}.
+
+\normalsize
+
+\clearpage
+\section{Uniform quantile curvature at short times and high rates}\label{uniform-quantile-curvature-at-short-times-and-high-rates}
+
+Write \(H=1-Q\) and \(t=t_r(v)\) for the model of \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15653}{Physics Commons \#15653}. The following estimates address two simultaneous limits left open by the fixed-quantile result in \href{https://github.com/DelicateNorman/resetting-quantile-curvature/blob/fd4d6b6c8a69bf05a60193b502c6aa73dc953f40/proof.md}{Zhang and Cui, section 11}. All decimal bounds in this proof denote rationals.
+
+\textbf{Theorem.} For every \(0<v<1\), the second rate derivative of \(t_r(v)\) is strictly positive at each point with \(t\le 1/100\) or \(r\ge40000\). This includes the right derivative at zero. Hence every independent rank mean is strictly convex on \([40000,\infty)\), and each quantile with \(v\le e^{-400}\operatorname{erfc}(5)\) is strictly convex on the entire rate half-line.
+
+The last claim follows since \(H(1/100,r)\ge e^{-400}\operatorname{erfc}(5)\) for \(r\le40000\), by counting hits with no reset. The rank claim follows by integrating strict chords against the positive beta density of the corresponding uniform order statistic. The continuous positive density, differentiability and exponential tails at positive rates follow from the renewal expansion in sections 2--3 of the cited fixed manuscript.
+
+\subsection{1. The endpoint and the moving saddle}\label{the-endpoint-and-the-moving-saddle}
+
+Suppose \(0<t\le.01\) and \(rt^2\le4\). Use the CDF expansion in the original issue. For \(m\ge1\), put
+
+\[
+ f_m(u)=\frac{m e^{-m^2/(4u)}}{2\sqrt\pi u^{3/2}},\qquad
+ H_m=(-1)^{m-1}\int_0^t e^{-ru} f_m(u)
+ \left[\frac{(r(t-u))^{m-1}}{(m-1)!}+
+ \frac{(r(t-u))^m}{m!}\right]du.
+\]
+
+Then \(H=\sum H_m\). Indeed \(\widehat f_m(s)=e^{-m\sqrt s}\), so summing the transformed geometric series gives \((s+r)e^{-\sqrt{s+r}}/[s(s+re^{-\sqrt{s+r}})]\) for large \(s\), the renewal transform. Local convergence through two derivatives follows by the factorial denominators and the Gaussian in \(m\).
+
+Let \(I=H_1\), \(A=\int_0^t e^{-ru} f_1(u)\,du\), and let \(\mathbb E\) denote expectation with respect to this integrand divided by \(A\). Put \(X=t-u\), \(M=\mathbb E X\), \(U=1+rM\), \(I=AU\). A subscript \(I\) denotes the further change of density by \((1+rX)/U\). Define
+
+\[
+ h=e^{-rt} f_1(t)/A,\quad k=h+r,\quad
+ \phi(u)=(\log f_1)'(u)=\frac{1-6u}{4u^2},
+ \quad a=M/t,\quad b=1-a.
+\]
+
+Both densities of \(X\) have negative log second derivative at least \(\kappa=(1-3t)/(2t^3)\), in the sense \(-(\log p)''\ge\kappa\). We record the bounds
+
+\[
+ h M\le1,\quad \mathbb E X^2\le 2M^2,\quad
+ \mathbb E X^3\le6 M^3,\quad
+ \mathrm{Var}_I X\le1/\kappa,\quad
+ k=\mathbb E\phi(u)\ge\phi(bt).
+\]
+
+For the first three, the survival \(S(x)\) of \(X\) has increasing hazard, since \(S(x)/p(x)\) is the integral over \(z\ge0\) of the decreasing ratios \(p(x+z)/p(x)\). Thus \(S(x)\le e^{-hx}\) and \(S(x+z)\le S(x)S(z)\). Integrating the latter in \(z\) and then against \(1\) or \(x\) gives the moment inequalities. For the variance, the increasing score \(-(\log p_I)'\) has slope at least \(\kappa\), so its covariance with \(X\) is at least \(\kappa\mathrm{Var}_I X\) by the independent-copy formula. Integration by parts gives this covariance as \(1-\mathbb E_I X\,p_I(0)\le1\). The final identity follows by integrating the derivative of \(e^{-ru}f_1(u)\), and the inequality by convexity of \(\phi\) on the integration range.
+
+Also \(a\ge2.8t\). Indeed on \(0\le X\le.13t\) the log slope \(r-\phi(t-X)\) is at least \(-1/(3t^2)\) since \(.87^2>.75\). Conditioning on this interval reduces the mean. There the density divided by that of the truncated exponential of mean parameter \(3t^2\) is increasing, so the conditional mean is at least \(3t^2[1-z/(e^z-1)]\) with \(z=.13/(3t)\ge13/3\), which exceeds \(2.8t^2\). In particular
+
+\[
+ .235/b^2\le k t^2\le4+1/2.8<4.36,\qquad b>.2.
+\]
+
+\subsection{2. A curvature inequality without Laplace inversion}\label{a-curvature-inequality-without-laplace-inversion}
+
+Set \(D=I_t/I=k/U\), \(s=-I_r/I\), and \(\alpha=I_{tt}I/I_t^2\). Differentiating gives
+
+\[
+ s=t-\mathbb E_I X-M/U=bt-\frac{M+r\mathrm{Var}X}{U},
+ \quad I_{rt}=I-t I_t,\quad I_{tt}=Ah\phi(t).
+\]
+
+In particular \(t\ge s\ge bt-M\ge t(1-2a)\) and also
+
+\[
+s/t\ge b-2.1t/a-4.3t b^2,\quad
+ \alpha=\frac{\phi(t)}k\left[1-\frac r k(1-hM)\right]\le b^2,
+ \quad \frac{1}{Dt}\le a+4.3t b^2<1.
+\]
+
+Here \(M/U\le1/k\) since \(hM\le1\), and \(r\mathrm{Var}X/U\le\mathrm{Var}X/M\le2.1t^3/M\) by the same score argument as for \(\mathrm{Var}_I X\).
+
+Set \(d=t-s\), \(Y=hM\). Then
+
+\[
+ k(d-1/D)\ge k(M+M/U)-U=Y-(1-Y)/U.
+\]
+
+This is nonnegative when \(Y\ge1/2\), and always at least \(-1\). If \(Y<1/2\) then \(r/k=1-Y/(kM)>1-.5/(.235\cdot2.8)>.238\), so \(\alpha\le.881 b^2\).
+
+By differentiating the log of the integral,
+
+\[
+ \begin{aligned}
+ B=(\log I)_{rr}
+ &=\mathrm{Var}_I(X+X/(1+rX))-\mathbb E_I[X^2/(1+rX)^2]\\
+ &=\mathrm{Var}_I X+(2\mathrm{Var}X-M^2)/U^2\\
+ &\le\min(6M^2,\ 2.1t^3+(4.3t^2 b^2)^2).
+ \end{aligned}
+\]
+
+Indeed \(\mathbb E_I X^2\le6M^2\), \(\mathbb E_I X\ge M\) and \(\mathrm{Var}X\le M^2\).
+
+The quantity controlling the implicit curvature of a level of \(I\) is
+
+\[
+ \mathcal C= -I_{rr}/I-2s I_{rt}/I_t-s^2\alpha
+ =s^2(1-\alpha)+2s(d-1/D)-B .
+\]
+
+We claim \(\mathcal C/t^2>.2t\). If \(a\le.1\) then \(s/t\ge.8\), and the first two terms are at least \(s^2(1-b^2)\). Indeed if \(Y<1/2\) the extra \(.119s^2 b^2\) exceeds \(2s/k\le.086st b^2\). This gives \(\mathcal C/t^2\ge.64(1.9a)-6a^2>.6a\).
+
+Otherwise divide \([.2,.9]\) for \(b\) at \(.25,.35,.5,.65,.8\). For each resulting interval \([c,e]\) put \(L=c-.021/(1-e)-.043 e^2\) and \(J=.021+(.043e^2)^2\). Direct rational substitution gives \(s/t\ge L>0\) and
+
+\[
+ \mathcal C/t^2\ge
+ \min\{ L^2(1-e^2)-J,\ L^2(1-.881e^2)-.086 e^3-J\}>.003 .
+\]
+
+The alternatives are \(Y\ge1/2\) and \(Y<1/2\), respectively.
+
+\subsection{3. Controlling the other summands}\label{controlling-the-other-summands}
+
+Normalize the five entries
+
+\[
+ (I_r/t,\ tI_t,\ I_{rr}/t^2,\ I_{rt},\ t^2 I_{tt})/I
+ =(A_1,A_2,A_3,A_4,A_5).
+\]
+
+Their magnitudes are bounded by \(1,5/t,3,5/t,2/t^2\) respectively and \(A_2>1\), by the preceding formulas and direct differentiation of the integral. Replacing \(I\) in the numerator only by \(H\) changes each entry by less than \(\epsilon=10^{-8}t^4\). Here are details to make this numerical margin reproducible.
+
+Use \(f_m(u)/f_1(u)\le m e^{-(m^2-1)/(4t)}\) on \(0<u\le t\). For each of the two monomials in the integrand put \(z=r(t-u)\), so \(0\le z\le4/t\). At a fixed point measure increments in \(r,t\) in units \(1/t,t\), respectively. Derivatives of the exponential through order two cost at most one times itself, while \(z\) and its derivatives through order two cost at most \(5/t\) each. The interior product rule through order two on \(e^{-ru}z^j\) has at most \((j+1)^2\) terms each bounded by \(e^{-ru}(5/t)^j\). For \(m\ge2\) the endpoint vanishes, except at the second time derivative when \(m=2\) and the extra normalized term has magnitude \(t^2 r e^{-rt} f_2(t)/I\le 8h e^{-3/(4t)}\). For a mixed derivative take the rate derivative first, preserving the factor \(t-u\) even in the term with \(m=2\). Thus the total change is at most
+
+\[
+ \sum_{m\ge2}100m^6(5/t)^{m+1}e^{-(m^2-1)/(4t)}
+ <\epsilon .
+\]
+
+After division by \(t^4\) every summand increases up to \(.01\), and there the ratio is below \(1/2\) and twice the first term below \(10^{-8}\).
+
+Now \(\mathcal C/t^2=-A_3+2A_1A_4/A_2-A_1^2 A_5/A_2^2\). Along the segment to the perturbed entries \(|A_1|\le2\), \(A_2\ge1/2\), \(|A_4|\le6/t\), \(|A_5|\le3/t^2\). The sum of the absolute partial derivatives of this rational function is below \(1000/t^2\). Hence the perturbed expression remains positive. For the perturbed entries it is exactly \(H_t t_r''(v)/(I t^2)\) by implicit differentiation. This proves the first region.
+
+\subsection{4. Beyond the saddle}\label{beyond-the-saddle}
+
+In the notation of sections 1 and 4 of the fixed manuscript, set
+
+\[
+ w=e^{-y},\quad r=F(y)=y^2/(1-w),\quad
+ p=F'(y),\quad \lambda=rw,\quad z=y^2t,\]
+\[
+ C=1-(1+y/2)w,\quad A=2y/p=(1-w)^2/C,\quad a=\log A .
+\]
+
+We prove strict convexity whenever \(y\ge20\) and \(z\ge1.9y\). This region contains the rest of the theorem. Indeed if \(rt^2>4\) and either \(t\le.01\) or \(r\ge40000\), then \(r\ge40000\), hence \(y>20\) and \(yt>2\sqrt{1-w}>1.9\). If \(rt^2\le4\) and \(r\ge40000\), then \(t\le.01\).
+
+The elementary bounds needed here are
+
+\[
+ 1\le A,\qquad -yw/2\le a'\le0,\qquad 0\le a''\le yw,
+ \]\[0<p'/p\le.051,\qquad
+ .9\le-\lambda'/\lambda\le1,\qquad \lambda''/\lambda\le1.
+\]
+
+They follow by substitution in
+
+\[
+ \begin{aligned}
+ a'&=2w/(1-w)-(1+y)w/(2C),\\
+ a''&=-2w/(1-w)^2+yw/(2C)+(1+y)^2 w^2/(4C^2),\\
+ p'/p&=1/y-a',\quad \lambda'/\lambda=2/y-1/(1-w),\\
+ \lambda''/\lambda&=(\lambda'/\lambda)^2-2/y^2+w/(1-w)^2,
+ \end{aligned}
+\]
+
+using \(y^j w\le20^j e^{-20}\) for \(0\le j\le2\).
+
+We use the pole and cut formula (6) of the fixed manuscript, whose contour derivation is in its section 4. Write
+
+\[
+ \begin{aligned}
+ \mathcal L=\log Q&=a-\lambda t+\log(1+R),\\
+ R&=\int_0^\infty \frac{2u\sin u}{\pi D A}e^{-z-tu^2}\,du,\quad
+ D=u^2+(ru^2+r^2)\,\frac{2(1-\cos u)}{u^2}.
+ \end{aligned}
+\]
+
+For \(i+j\le2\) we have
+
+\[
+ |t^i\partial_t^i\partial_y^j R|\le
+ 20(z+2)^2 e^{-z}/\sqrt t .
+\]
+
+Indeed \(D\ge u^2\), \(0\le D_y/D\le2p/r\le4/y\) and \(0\le D_{yy}/D\le2p'/r+2(p/r)^2\le13/y^2\), since \(p\le2y\) and \(p'\le 2+2y|a'|\le2.01\). For the integrand set \(h=tu^2\). The first derivatives of the log of its positive variable factor \(e^{-z-h}/(D A)\), in units \(t\) for time and one for \(y\), have magnitudes at most \(z+h+1\). Its second log derivatives in the same units are bounded by \(z+h+1\) using \(2yt=2z/y\) and \(2t=2z/y^2\). Using \(|\sin u|\le u\), the differentiated integrand is bounded in magnitude by \((2/\pi)e^{-z-h} 10(z+h+1)^2\). The normalized Gaussian moments of \(h,h^2\) are \(1/2,3/4\), proving the bound and justifying differentiation.
+
+This upper bound is less than \(10^{-4}\) both absolutely and after division by \(\lambda t\ge z e^{-y}\). Indeed the divided bound is at most \(24 y\sqrt z\, e^{y-z}\), maximized at \(z=1.9y,\ y=20\). For the absolute bound the expression \(20y(z+2)^2 e^{-z}/\sqrt z\) has the same maximizing point. The same derivatives of \(\log(1+R)\) are therefore at most \(.001\lambda t\) in magnitude, by the product and chain rules.
+
+Along the level set write \(q=dt/dy=-\mathcal L_y/\mathcal L_t\). Since \(|a'|/(\lambda t)\le1/3.8\) we obtain \(.63<q/t<1.01\). The sign of \(d^2t/dr^2\) equals the sign of
+
+\[
+ \mathcal L_{yy}+2q\mathcal L_{yt}+q^2\mathcal L_{tt}-(p'/p)\mathcal L_y,
+\]
+
+since the denominator is \(-p^2\mathcal L_t>0\). Dividing this numerator by \(\lambda t\) gives a lower bound
+
+\[
+ -1.001+2(.63)(.899)-.001(1.01)^2-.051(1.001)>0 .
+\]
+
+This completes the theorem.
+
+\clearpage
+\section{Explicit long-time cutoff and pole certificate}\label{explicit-long-time-cutoff-and-pole-certificate}
+
+We prove positivity at every time \(t\ge4\), and also when \(4\le y\le20\) and \(y^2t\ge y+20\), in the coordinates \(r=F(y)\) of \href{https://github.com/DelicateNorman/resetting-quantile-curvature/blob/fd4d6b6c8a69bf05a60193b502c6aa73dc953f40/proof.md}{the fixed manuscript}. This section uses \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/tail.py}{tail.py} and \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/large.py}{large.py} with 90-bit real balls. It makes the cutoff of \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/long.md}{the analytic long-time argument} explicit.
+
+\subsection{1. Smooth kernel bounds}\label{smooth-kernel-bounds}
+
+Use the functions \(R,D,S,W\) and divided differences from sections 4--6 of the fixed manuscript. To specify the implementation, let \(v=u^2\), \(z=-y^2\), \(p=F'(y)\), \(\lambda=r-y^2\), and
+
+\[
+ S(v)=\frac{\sin\sqrt v}{\sqrt v},\quad
+ W(v)=\frac{2(1-\cos\sqrt v)}v,\quad
+ D=v+(rv+r^2)W(v).
+\]
+
+The continued values at \(v=0\) are used. The regularized kernel has the two equivalent expressions
+
+\[
+ R=\frac{2}{\pi}\left(\frac{p S(v)}D-\frac1{v+y^2}\right)
+  =\frac{2}{\pi}\frac{p S_1-r W_1-r\lambda W_2}{1+r W(v)+r\lambda W_1}.
+\]
+
+Here subscript \(j\) denotes the divided difference at \(v\) and \(j\) copies of \(z\). The second expression removes the joint singularity. The check proves
+
+\[
+ |R|<.13,\quad |R_y|<.13,\quad |R_{yy}|<.4
+ \qquad (0\le y\le4,\ u\ge0).
+\]
+
+All derivatives used in this script are ordinary derivatives with respect to \(y\). Tuples are values and first two derivatives, propagated by product and quotient rules. Differentiating a divided difference \(S_j\) gives \(-2yj S_{j+1}\) and differentiating again gives \(-2j S_{j+1}+4y^2j(j+1)S_{j+2}\), with the same rule for \(W\). These follow by differentiating the repeated nodes. For boxes wholly above 2 in either variable use the first expression, with \(W(u^2)=(\sin(u/2)/(u/2))^2\). For \(u\ge16\) write \(b=1/u\in[0,1/16]\), use \(S\in b[-1,1]\), \(W\in b^2[0,4]\) and factor \(u^2\) from the denominators.
+
+In the small-variable branch use the power series through degree 24 for \(S,W\). The descending Horner update for the coefficients at \(v,z,z,z,z\) gives the value and differences through order four. For example \(v^n\) has difference \(\sum_{i=0}^{n-j}\binom{i+j-1}{j-1}v^{n-j-i}z^i\) at order \(j>0\). Here \(|v|,|z|\le5\), so each tail is bounded by \(\sum_{n\ge25} n^4 5^n/(2n+1)!<10^{-13}\), by comparison with a geometric series of ratio \(1/10\).
+
+When \(y<2.6\) throughout, evaluate \(F\) and its first three derivatives using \(F=y+y^2/2+\sum_{n\ge1} B_{2n}y^{2n+1}/(2n)!\) through \(n=36\). By the Bernoulli bound in section 10 of the fixed note, each omitted tail is bounded by \(4\sum_{n\ge37}(2n+1)^3 (2.61)^{2n+1}/6^{2n}<10^{-13}\) with successive ratio below \(1/4\). The code adds the stated error radii. Otherwise use \(\lambda=y^2/(e^y-1)\) and its logarithmic derivatives directly. An indeterminate interval cannot pass a positive comparison.
+
+\subsection{2. Scaled curvature test}\label{scaled-curvature-test}
+
+For \(k=1/\sqrt t\), \(x=y/k\), \(g=e^{-x^2}/\sqrt\pi\), \(e=\operatorname{erfc}(-x)\), put
+
+\[
+ q=p e^{\lambda t}Q_r(t)=k(g+xe)+\int_0^\infty e^{-t(y^2+u^2)}u^2 R(y,u)\,du .
+\]
+
+This is equation (7) of the fixed manuscript. For \(0\le x\le6\) and \(k\le1/2\), define \(A=q/k,\ B=q_y,\ C=k q_{yy},\ D=t q_t/k,\ E=t^2 q_{tt}/k,\ J=t q_{ty}\). With \(c=k^2 g\pi/4\), \(h=x^2+3/2\), the following formulas are interval inclusions. Every occurrence of \(R,S,T\) on the right denotes an independent symmetric interval of radius \(.13,.13,.4\), respectively, for \(R,R_y,R_{yy}\).
+
+\[
+ \begin{aligned}
+ A&=g+xe+cR,& B&=e+c(kS-2xR),\\
+ C&=2g+c(k^2T-4kx S+(4x^2-2)R),&
+ D&=-g/2-chR,\\
+ E&=gh/2+c(h^2+3/2)R,&
+ J&=xg+c(-khS+2x(h+1)R).
+ \end{aligned}
+\]
+
+Indeed differentiate first and substitute \(u=kw\). The measure \(k^2w^2e^{-x^2-w^2}dw\) has mass \(c\), with normalized moments of \(w^2,w^4\) equal to \(3/2,15/4\). For \(J\) the coefficient of \(R\) in the integral is \(2x(x^2+w^2-1)\), which can change sign. Its magnitude is bounded by \(2x(x^2+w^2+1)\), giving the factor \(h+1\).
+
+Write \(L=\log Q_r(t)\) as a function of \(y,t\). Then
+
+\[
+ \begin{aligned}
+ N=-L_t&=\lambda-k^2D/A>0,\\
+ M=L_y/t&=-\lambda'+k B/A-k^2p'/p,\\
+ U=L_{yy}/t&=-\lambda''+C/A-(B/A)^2-k^2(p''/p-(p'/p)^2),\\
+ V=L_{yt}&=-\lambda'+k(J/A-DB/A^2),\\
+ W=t^2 L_{tt}&=E/A-(D/A)^2.
+ \end{aligned}
+\]
+
+All primes here mean \(y\) derivatives. The strict inequality \(N>0\) follows from the positive hitting density. From implicit differentiation, the sign test after multiplication by \(N/t\) is
+
+\[
+ N(U-(p'/p)M)+2MV+(k^2/N)M^2W>0 .
+\]
+
+The test can drop the final term whenever \(W>0\). Otherwise the code requires a positive interval lower bound for \(N\). The comparison includes the right derivatives at \(y=0\) via the smooth continuation.
+
+For \(x\ge6\) let \(\delta=1/x\) and \(k=y\delta\). Replace \(k\) by \(y\) \textbf{in the definitions of \(A,C,D,E\) only}, so \(A=q/y\), \(C=yq_{yy}\), \(D=t q_t/y\), \(E=t^2q_{tt}/y\). Compared to the preceding scaled formulas these quantities change by factors \(1/x,x,1/x,1/x\) respectively. Therefore in \(M,V\) the coefficient of the term linear in \(k\) becomes \(k^2/y=y\delta^2\), and the middle part of \(U\) becomes \(\delta^2(C/A-(B/A)^2)\). All other factors retain their displayed forms.
+
+For these rescaled values,
+
+\[
+ |A-2|,\ |B-2|,\ |C|,\ |D|,\ |E|,\ |J| <10^{-10}.
+\]
+
+For example substitute the preceding bounds, using \(k\le1\), \(2-e=\operatorname{erfc}(x)\le g/x\), and \(\pi/4<1\). Each error is bounded by \(20x^4 g\) for \(x\ge6\), decreasing and below \(10^{-10}\) there. Also \(k^2/y\le4/36\) and \(\lambda/y=y/(e^y-1)\ge4/(e^4-1)>.07\). Thus \(k^2/N\le20\). The symmetric error interval for \(W\) contains zero, so multiplying it by 20 covers all smaller nonnegative multipliers. The code subdivides \([0,4]\times[0,.167]\) in \((y,\delta)\), which covers this entire region. All uses of \(k=0\) in interval calculations bound limits, with the actual sign required only for \(t<\infty\).
+
+\subsection{3. Pole region}\label{pole-region}
+
+For \(y\ge20\) and \(t\ge4\) we already have \(yt>1.9\). For \(4\le y\le20\) and \(t\ge4\) we have \(z=y^2 t\ge y+20\). We prove that the latter inequality suffices throughout this parameter band.
+
+Use the pole notation of \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/short.md}{section 4 of the short-time proof}. In particular \(w=e^{-y}\), \(A=2y/p\), \(a=\log A\), and \(L=a-\lambda t+\log(1+R)\), where \(R\) now denotes the relative cut term. The same derivative bound
+
+\[
+ |t^i\partial_t^i\partial_y^j R|\le20(z+2)^2e^{-z}/\sqrt t,\qquad i+j\le2
+\]
+
+continues to hold. Indeed \(A\ge1\), \(|a'|<.15\) and \(|a''|<.15\) by the formulas there, since \((1+y/2)w\), \((1+y)w\) and \(yw\) decrease. Also \(p\le2y\), \(|p'|\le2+2y|a'|\). Thus \(D_y/D\le4/y\le1\) and \(|D_{yy}/D|\le 2|p'|/r+2(p/r)^2\le 12/y^2+.6/y\le.9\). With \(h=tu^2\) and \(z\ge24\), the same first and second log derivative bounds by \(z+h+1\) follow using \(2yt\le z/2\) and \(2t\le z/8\). The Gaussian integration is unchanged.
+
+Both the absolute bound and that bound divided by \(\lambda t\) are less than \(10^{-4}\). For the latter use \(24y\sqrt z e^{y-z}\), maximal for fixed \(y\) at \(z=y+20\) and then at \(y=20\). For the former use \(20y(z+2)^2e^{-z}/\sqrt z\) with \(y\le20\), \(z\ge24\). Thus the same scaled derivatives of \(\log(1+R)\) are bounded by \(.001\lambda t\).
+
+The predicate named pole uses \(e=1/t\le y^2/(y+20)\le10\) and encloses \(M=L_y/(\lambda t)\), \(N=-L_t/\lambda\), \(U=L_{yy}/(\lambda t)\), \(V=L_{yt}/\lambda\), all with independent errors of radius \(.001\). Its variables \(d_1,d_2\) are \(a'/w,a''/w\), and the other ratios follow from the elementary formulas in the short-time proof. Since the remaining term \(tL_{tt}/\lambda\) has magnitude at most \(.001\), the last sign check is
+
+\[
+ U-(p'/p)M+2VM/N+[-.001,.001](M/N)^2>0.
+\]
+
+This proves the claimed pole region together with the interval comparisons.
+
+\clearpage
+\section{Finite certificate for the intermediate times}\label{finite-certificate-for-the-intermediate-times}
+
+We use the CDF expansion of \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/short.md}{the short-time proof}, adapted from \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/15653}{proposal \#15653}. The two scripts \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/middle.py}{middle.py} and \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/sweep.py}{sweep.py} implement the following certificate in real balls. All conditions for accepting a box are strict inequalities on enclosures of entire intervals.
+
+\subsection{1. Coordinates and coverage}\label{coordinates-and-coverage}
+
+Subdivide \([2^{-7},4]\) into dyadic octaves with 16 equal subintervals per octave and discard subintervals lying below \(.01\). The midpoint of a retained subinterval is \(t_0=(i+1/2)2^j/16\), where \(16\le i\le31\) and \(-7\le j\le1\). Write
+
+\[
+ t=t_0(1+x),\quad rt_0=c+b,\quad |x|\le1/32,\quad |b|\le1/2 .
+\]
+
+Every point of that time subinterval is covered since its relative half-width is at most \(1/33\). For \(c\) take successive half-integers starting at \(1/2\) until \(rt_0\) is covered up to the integer
+
+\[
+ L=\max\left(\lceil 4.3/t_0\rceil,44,\lceil17t_0\rceil\right).
+\]
+
+The floating-point ceiling is used only to choose the mesh. The code checks coverage with slack using the weaker inequalities \(100Lt_0\ge429\), \(L\ge44\) and \(10L\ge169t_0\). All values in these comparisons are small integers or exactly representable dyadic rationals.
+
+Beyond these boxes, \(rt_0>L\) implies \(rt^2>4.29(31/32)^2>4\), \(r>16.9>F(4)\) and \(rt>44(31/32)\). Write \(r=F(y)\) as in the short-time proof. If \(y\ge20\), then \(yt>2\sqrt{1-e^{-y}}>1.9\) and section 4 of that proof applies. For \(4\le y\le20\), \(y^2t=rt(1-e^{-y})>40\ge y+20\) and the \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/large.md}{large-time certificate} applies. Thus the finite boxes cover all remaining points with \(.01\le t\le4\).
+
+\subsection{2. What is expanded}\label{what-is-expanded}
+
+Put \(J=e^b H(t_0(1+x),(c+b)/t_0)\). With \(z=m^2/(4t_0)\) define
+
+\[
+ g(u)=\sqrt{z/\pi}\,u^{-3/2}e^{-z/u-cu},\qquad
+ C_j(x,b)=\int_0^{1+x}g(u)e^{b(1-u)}
+              \frac{(1+x-u)^j}{j!}\,du .
+\]
+
+For term \(m\) the contribution to \(J\) is
+
+\[
+ (-1)^{m-1}\sum_{j=m-1}^{m}(c+b)^j C_j(x,b).
+\]
+
+By the chain rule, the five derivatives of \(H\) in the new coordinates, multiplied by \(e^b\), are
+
+\[
+ A=J_b-J,\quad D=J_x,\quad B=J_{bb}-2J_b+J,\quad
+ G=J_{xb}-J_x,\quad K=J_{xx}.
+\]
+
+Since \(D>0\), positive implicit curvature is equivalent to
+
+\[
+ -B D^2+2 A G D-K A^2>0.
+\]
+
+The changes in rate and time are affine with positive slopes. For fixed \(b\) the sign above is that of the second rate derivative of the original quantile.
+
+\subsection{3. Taylor coefficients without quadrature}\label{taylor-coefficients-without-quadrature}
+
+The code retains powers \(0\le i,l\le n\) of \(x^i b^l\). First calculate \(U_j=\int_0^1 g(u)u^j\,du\). With \(v=\sqrt z\), \(h=\sqrt c\),
+
+\[
+ a=e^{-2vh}\operatorname{erfc}(v-h),\quad
+ d=e^{2vh}\operatorname{erfc}(v+h),\quad
+ U_0=(a+d)/2,\quad U_1=v(a-d)/(2h).
+\]
+
+For the first identity at variable upper limit \(w\) replace \(v\pm h\) inside the complementary error functions by \(v/\sqrt w\pm h\sqrt w\), differentiate in \(w\) and use the limit at zero. The second follows by \(-\partial_c\). Integration of \((u^{j+1}g(u))'\) for \(j\ge1\) gives
+
+\[
+ cU_{j+1}=zU_{j-1}+(j-1/2)U_j-g(1).
+\]
+
+The moment \(M_j=\int_0^1(1-u)^j g(u)\,du\) is \(j!\) times coefficient \(j\) of the product of the series with coefficients \((-1)^l U_l/l!\) and \(1/l!\). Therefore \([b^l] C_j(0,b)=M_{j+l}/(j!\,l!)\).
+
+For \(i\le j\), \([x^i]C_j=C_{j-i}(0,b)/i!\). For \(i>j\) let \(d=i-j-1\). Then
+
+\[
+ [x^i] C_j=\frac{d!}{i!}\,[x^d]\big(g(1+x)e^{-bx}\big)
+\]
+
+because \(\partial_x^{j+1}C_j=g(1+x)e^{-bx}\). For \(G_i=[x^i]g(1+x)\) start at \(G_0=g(1)\) with negative indices zero. The logarithmic derivative multiplied by \((1+x)^2\) gives
+
+\[
+ (i+1)G_{i+1}=(z-c-3/2-2i)G_i-(2c+i+1/2)G_{i-1}-cG_{i-2}.
+\]
+
+Thus all retained coefficients are obtained by finite operations, using the error functions only at center parameters. The script uses 460 bits of working precision to limit loss of significance. Every computed object remains a ball.
+
+\subsection{4. A priori analytic tails through second derivatives}\label{a-priori-analytic-tails-through-second-derivatives}
+
+Use the complex polydisc \(|x|\le R=1/4\), \(|b|\le B_0=4\). Substitute \(u=(1+x)v\) in the integral, \(0\le v\le1\), with the principal branch of \((1+x)^{-1/2}\). This gives its analytic continuation, by the locally integrable exponential bound below. Since \(\Re(1/(1+x))\ge1/(1+R)\), the exponential has modulus at most
+
+\[
+ \exp\left(B_0-\frac{z}{(1+R)v}-(c+B_0)(1-R)v\right)
+\]
+
+using \(|1-(1+x)v|\le1-(1-R)v\). Keep \(1/20\) of the inverse-\(v\) term in the integral. Bounding its integral with weight \(\sqrt{z/\pi}v^{-3/2}\) by extending the upper limit to infinity gives \(\sqrt{20(1+R)}\). For the rest put
+
+\[
+ a=\frac{19}{80t_0(1+R)},\quad d=(c+B_0)(1-R),\quad
+ W=(c+B_0)(1+R),\quad
+ D_m=\begin{cases}am^2+d&am^2>d,\\2m\sqrt{ad}&am^2\le d.\end{cases}
+\]
+
+Here \(D_m\) is the minimum of \(am^2/v+dv\) on \(0<v\le1\). If the branch comparison cannot certify \(am^2>d\), the code uses \(2m\sqrt{ad}\), always a valid lower bound. Term \(m\) is bounded on the full polydisc by
+
+\[
+ U_m^*=\sqrt{20(1+R)/(1-R)}\ e^{B_0-D_m}
+ \left(\frac{W^{m-1}}{(m-1)!}+\frac{W^m}{m!}\right).
+\]
+
+As a function of real \(m\), \(D_m\) has slope at least \(2\sqrt{ad}\). Hence after reaching an index \(m\) with \(2We^{-2\sqrt{ad}}<m\) the sum starting there is bounded by \(2U_m^*\). The target in the program only selects how many terms to include. Every omitted term is charged using this bound.
+
+Write \(s=(1/32)/R\), \(u=(1/2)/B_0\) and \(V=\sum_{i<m} U_i^*\). For \(0\le j\le2\), normalized derivative weights for a geometric Taylor series sum to at most \(2/(1-s)^3\), and the part beyond index \(n\) is at most
+
+\[
+ T_n(s)=(n+2)(n+3)s^{n-1}/(1-s)^3.
+\]
+
+Indeed bound the falling factorial at \(n+1+l\) by \((n+2)(n+3)(l+1)(l+2)/2\) and sum. By Cauchy's coefficient bound and a union bound on discarded degrees, the error in \(\partial_x^i\partial_b^j J\) is at most \(R^{-i} B_0^{-j}\Delta\) for \(0\le i,j\le2\), where
+
+\[
+ \Delta=\frac{8U_m^*}{(1-s)^3(1-u)^3}
+ +V\left(\frac{2T_n(s)}{(1-u)^3}+\frac{2T_n(u)}{(1-s)^3}\right).
+\]
+
+The five derivative balls therefore receive additional radii \(\Delta\) times \(1+1/B_0\), \(1/R\), \((1+1/B_0)^2\), \((1+1/B_0)/R\) and \(1/R^2\) respectively. No sign assumption on any omitted coefficient is used.
+
+\subsection{5. Strict comparison}\label{strict-comparison}
+
+For each interval of \(b\), evaluate the retained coefficient polynomials in that interval to get five polynomials in \(x\) with ball coefficients. Add each error ball to the corresponding constant coefficient. This is legitimate pointwise even when the unknown errors vary with \(x\). Form the determinant polynomial before interval evaluation in \(x\) to reduce cancellation. A box passes only when its lower bound is strictly positive. When subdivision is used, both halves must pass. If the test fails, the program may increase the degree and retry the full box, otherwise it reports failure. Only the final successful run is used for certification.
+
+\clearpage
+\section{Uniform long-time convexity and extreme ranks}\label{uniform-long-time-convexity-and-extreme-ranks}
+
+Continue the notation of \href{https://github.com/gawakkyu0603-bit/physics/blob/3bb4df1ff1c192618e2e820040fc5e1bb3a00036/OpenRSI-Physics/physics-commons-pc91549/short.md}{the short-time proof}. All results below are analytic. No upper time cutoff is evaluated numerically.
+
+\textbf{Theorem.} There is a finite \(T\) such that \(t_r''(v)>0\) whenever \(t_r(v)\ge T\), simultaneously for every \(r\ge0\). Consequently there are \(0<v_-<v_+<1\) such that every quantile outside \((v_-,v_+)\) has strictly positive curvature on the entire half-line. There is also a \(\delta>0\) such that \textbf{every} independent rank mean with \(k/N\le\delta\) or \((N-k+1)/N\le\delta\) is strictly convex on the entire rate half-line, allowing infinity at zero in the problem's sense.
+
+\subsection{1. Strict curvature of the reciprocal decay rate}\label{strict-curvature-of-the-reciprocal-decay-rate}
+
+Use \(r=F(y)=y^2/(1-e^{-y})\) and \(\lambda=r e^{-y}\). For \(y>0\) put \(u=(\log r)'=2/y-1/(e^y-1)>0\), where primes on these functions mean \(y\) derivatives. With \(f=1/\lambda=e^y/r\),
+
+\[
+ \frac{f''F'-f'F''}{fr}=u(1-u)(1-2u)-u',
+ \qquad -u'=\frac{2}{y^2}-\frac{1}{4\sinh^2(y/2)}>\frac{1}{y^2}.
+\]
+
+The first term is nonnegative unless \(1/2<u<1\). In that range its magnitude is bounded by \(1/(6\sqrt3)\) by differentiation. This suffices for \(y\le16/5\) since \(25/256>1/(6\sqrt3)\). Otherwise \(u<2/y<5/8\) and \(y<4\). Thus \(u(1-u)(2u-1)\le1/16<1/y^2\). This proves \((d/dr)^2(1/\lambda)>0\) for all \(y>0\).
+
+For \(y\) in any compact subinterval of \((0,\infty)\) the pole formula (6) in \href{https://github.com/DelicateNorman/resetting-quantile-curvature/blob/fd4d6b6c8a69bf05a60193b502c6aa73dc953f40/proof.md}{the fixed note} gives
+
+\[
+ L(t,r)=\log Q_r(t)=-\lambda t+\log(2y/F')+O(e^{-ct})
+\]
+
+for some \(c>0\), including all mixed derivatives through order two of the error. Indeed \(D\ge u^2\) in the cut integral, and the logarithmic derivatives in the rate of \(D\) are bounded uniformly by its polynomial dependence on the rate with nonnegative coefficients. Polynomial factors from differentiation are absorbed by the exponential. At the level through \((t,r)\) this gives
+
+\[
+ \frac{t_r''(v)}{t}
+ =\lambda\frac{d^2}{dr^2}(1/\lambda)+o(1)
+\]
+
+uniformly on that compact interval, by using \(t_r'(v)=-L_r/L_t\) and differentiating once more. The limiting expression is strictly positive.
+
+\subsection{2. Simultaneously vanishing rate and diverging time}\label{simultaneously-vanishing-rate-and-diverging-time}
+
+The problem here is that the pole approximation loses its uniform error as \(y\to0\). Let \(k=t^{-1/2}\) temporarily, \(x=y/k\), \(g=e^{-x^2}/\sqrt{\pi}\), \(E=\operatorname{erfc}(-x)\) and \(G=g+xE\). We use equations (7) and (10) of the fixed note, writing \(p=F'\) and
+
+\[
+ q=e^{\lambda t}p Q_r(t)=kG+\int_0^\infty e^{-t(y^2+u^2)}u^2 R(y,u)\,du .
+\]
+
+For \(0\le y\le1\) the first two \(y\) derivatives of \(R\) and \(R\) itself are bounded on \(u\ge0\). In detail, for bounded \(u\) the divided-difference formula (10) writes \(R=(2/\pi)P/d\) with analytic numerator and denominator. The denominator is \(D/(u^2+y^2)>0\) off the origin and equals one at the origin. The numerator uses divided differences of entire functions at \(u^2,-y^2\), which are analytic even at coincident arguments by their power series. For \(u\ge1\) use \(R=(2/\pi)[p\sin u/(uD)-1/(u^2+y^2)]\) and \(D\ge u^2\). The first two \(y\) derivatives of \(D\) are bounded there by the explicit expression for \(D\). This also gives the one-sided derivatives at \(y=0\) by dominated convergence.
+
+Consider any sequence \(t\to\infty\), \(y\to0\) including \(y=0\). The following bounds hold without restrictions on \(x\):
+
+\[
+ \begin{aligned}
+ q &= k G+O(k^3g),\\
+ t q_t &= -kg/2 +O(k^3g(1+x^2)),\\
+ t^2 q_{tt} &= (kg/2)(x^2+3/2)+O(k^3g(1+x^2)^2),\\
+ q_y &= E+ O(k^2g(k+x)),\\
+ q_{yy}&=2g/k+O(kg(1+x^2)),\\
+ t q_{ty}&=xg+O(k^2 g(1+x^2)(k+x)).
+ \end{aligned}
+\]
+
+Indeed \(G'=E\), \(E'=2g\). Each differentiated remainder is estimated by changing variables \(u=kw\) \textbf{after} differentiation. Each \(t\) derivative multiplied by \(t\) introduces a factor bounded by \(x^2+w^2\). A \(y\) derivative on the exponential contributes \(-2x/k\), and two such derivatives contribute \((4x^2-2)/k^2\). The remaining Gaussian moments in \(w\) are finite.
+
+As \(k^2(1+x^2)=k^2+y^2\to0\), the relative errors in the first three lines vanish. Hence \(q q_{tt}>q_t^2\) eventually, since the ratio of the leading terms is \(2(G/g)(x^2+3/2)\ge3\). In particular \(L_{tt}>0\). Also \(G\ge G(0)>0\) and every fixed power of \(x\) times \(g\) is bounded. The remaining estimates and \(L=-\lambda t-\log p+\log q\) give derivatives in \(y\) at fixed \(t\),
+
+\[
+ L_y=-\lambda' t+O(\sqrt t),\quad L_{yy}=O(t),\quad
+ L_{yt}=-\lambda'+O(t^{-1/2}),\quad
+ L_t=-\lambda+O(1/t)<0 .
+\]
+
+Here \(\lambda'(0)=p(0)=1\) and all derivatives of \(F\) used above remain bounded near zero by removability. Thus \(h=-L_y/L_t<0\) eventually, and \(|h|/t\to\infty\). It follows that
+
+\[
+ L_{yy}-(p'/p)L_y+2hL_{yt}+h^2L_{tt}>0
+\]
+
+eventually, because the first pair is \(O(t)\), the third term is asymptotic to \(2|h|\), and the last is nonnegative. Dividing by \(-p^2 L_t>0\) proves positive quantile curvature along every such sequence.
+
+If no \(T\) as in the theorem existed, there would be a sequence of failures at \(t\to\infty\). By the short-time and high-rate theorem we could assume \(r<40000\), and pass to a subsequence with \(y\) tending to a finite limit. Sections 1 and 2 exclude respectively a positive limit and zero. This proves existence of \(T\).
+
+\subsection{3. Extreme quantiles and ranks}\label{extreme-quantiles-and-ranks}
+
+Take \(T>1\), increasing it if necessary. For \(r\le40000\) survival obeys \(Q_r(T)\ge e^{-40000T}Q_0(T)>0\) by the event with no reset. Thus \(v_+=1-e^{-40000T}Q_0(T)\) and \(v_-=e^{-400}\operatorname{erfc}(5)\) suffice by the two time regimes and the uniform high-rate result.
+
+For clarity the rank argument does not require a prior justification of differentiating an improper integral. Let \(c(r,v)=t_r''(v)\), continuous for \(r\ge0\), \(0<v<1\), by the locally differentiable renewal series and the strictly positive hitting density. Write \(J=[v_-,v_+]\). Negative values are confined to the compact rectangle \([0,40000]\times J\), so \(c\ge-M\) globally for some finite \(M>0\). On each of the fixed intervals \(I_-=[v_-/4,v_-/2]\) and \(I_+=[(1+v_+)/2,(3+v_+)/4]\) the function \(c\) has a common positive lower bound \(m\) for \(0\le r\le40000\).
+
+The beta weight \(w_{k,N}\) is proportional to \(v^{k-1}(1-v)^{N-k}\). When \(k/N\) is small,
+
+\[
+ \frac{\sup_J w_{k,N}}{\inf_{I_-}w_{k,N}}
+ \le (4/v_-)^{k-1}
+ \left(\frac{1-v_-}{1-v_-/2}\right)^{N-k}.
+\]
+
+This tends to zero uniformly as the allowed upper bound on \(k/N\) decreases to zero, since then \(N\ge1/(k/N)\). For \(k/N\) near one the analogous bound is
+
+\[
+ \frac{\sup_J w_{k,N}}{\inf_{I_+}w_{k,N}}
+ \le \left(\frac{2v_+}{1+v_+}\right)^{k-1}
+        \left(\frac{4}{1-v_+}\right)^{N-k}.
+\]
+
+This second bound tends uniformly to zero as the allowed upper bound on \((N-k+1)/N\) tends to zero, which also forces \(N\to\infty\). This is the reason for the \(+1\) in the upper-rank condition.
+
+Choose \(\delta\) so small that in each case \(M\int_J w_{k,N}<\allowbreak m\int_{I_\pm}w_{k,N}\). Then \(\int_0^1 c(r,v) w_{k,N}(v)\,dv>0\) for every rate, as an extended integral. For any finite chord \(r_0<r_1\) and \(r\in(r_0,r_1)\) the linear interpolant minus the quantile equals
+
+\[
+ \int_{r_0}^{r_1}
+ \frac{(\min(r,u)-r_0)(r_1-\max(r,u))}{r_1-r_0}
+ c(u,v)\,du .
+\]
+
+This identity follows by two integrations by parts. Integrate against \(w_{k,N}\) and interchange the integrals using the global lower bound \(-M\) and Tonelli's theorem after adding \(M\). The result is strictly positive. The beta integral is exactly the independent rank mean, which is finite at every positive rate. If the zero-rate endpoint has infinite mean the strict chord conclusion is automatic. This proves the theorem.
+
+\end{document}

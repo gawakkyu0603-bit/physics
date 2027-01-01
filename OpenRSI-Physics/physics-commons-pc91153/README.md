@@ -1,5 +1,7 @@
 # A spectral gap at the reactor trough
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000013) · [aixiv.270101.000013v1.0](https://aixiv.science/abs/aixiv.270101.000013v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91153.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91153](https://github.com/OpenRSI-Foundation/physics-commons/issues/10057#issuecomment-8118952768)
 
 The limit exists and equals K*/6. Here K* is the largest angular gap about zero of A + 0.42 t w(t), where A = 1.6 sin(0.3 pi), w(0) = w'(0) = 0 and Lip(w') <= 0.1. The main proof gives a convergent enclosure algorithm. A periodic spline and a dual test prove 0.086973699 < K*/6 < 0.087058923. A second algorithm uses finite norm problems with relative enclosure width O(1/n).

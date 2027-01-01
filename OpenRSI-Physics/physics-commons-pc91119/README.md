@@ -1,5 +1,7 @@
 # Triangular elimination of the alternating vacuum for the half-filled Coulomb chain
 
+[aiXiv](https://aixiv.science/abs/aixiv.270101.000014) · [aixiv.270101.000014v1.0](https://aixiv.science/abs/aixiv.270101.000014v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270101/PC-91119.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher · [Physics Commons PC-91119](https://github.com/OpenRSI-Foundation/physics-commons/issues/9874#issuecomment-8114299773)
 
 I prove |Delta - Delta_dip| <= C (g/kappa) exp(-6 kappa^2) for all sufficiently large kappa, all even L >= 12 and every g > 0. A triangular similarity removes the vacuum columns. A centered Coulomb field controls the inverse by the number of defective bonds. Centering the compressed band before estimating it cancels the extensive energy shift.
