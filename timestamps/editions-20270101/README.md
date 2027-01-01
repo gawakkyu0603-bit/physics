@@ -1,6 +1,6 @@
 # Editions and verification material · 1 January 2027
 
-[Checksums](SHA256SUMS) · [Manifest timestamp](SHA256SUMS.ots)
+[Checksums](SHA256SUMS) · [Manifest timestamp](SHA256SUMS.ots) · [Confirmed Bitcoin proofs](https://github.com/gawakkyu0603-bit/physics/blob/main/timestamps/editions-20270101/bitcoin/README.md)
 
 Run `sha256sum -c timestamps/editions-20270101/SHA256SUMS` from the repository root. Each PDF has a detached OpenTimestamps receipt here. For example, run `ots verify -f docs/downloads/editions-20270101/OSTQD-14.pdf timestamps/editions-20270101/OSTQD-14.pdf.ots`. A calendar receipt alone does not establish Bitcoin confirmation or the time of publication.
 
