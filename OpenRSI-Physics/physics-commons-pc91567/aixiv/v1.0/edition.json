@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91567",
+  "title": "Mean separation time for asymmetric superdiffusive elephant walks",
+  "folder": "OpenRSI-Physics/physics-commons-pc91567",
+  "aiXiv": "aixiv.270102.000010v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000010v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000010v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000010v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91567/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91567.pdf",
+  "sha256": "8c60f65612c399cc54f63bc236a76e41eb73aadaf57790eeba3354dc1f3aef14",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000010v1.0.pdf.ots",
+  "pages": 5,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/d7933aabceb8b33d06b4b0f9d7ae51d98f84b6a6/OpenRSI-Physics/physics-commons-pc91567",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15849"
+}

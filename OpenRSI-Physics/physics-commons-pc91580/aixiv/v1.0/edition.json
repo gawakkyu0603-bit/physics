@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91580",
+  "title": "The exact two-qubit Wigner distance maximum and all sixteen maximizing states",
+  "folder": "OpenRSI-Physics/physics-commons-pc91580",
+  "aiXiv": "aixiv.270102.000011v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000011v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000011v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000011v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91580/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91580.pdf",
+  "sha256": "a79e487d30e2a49b2830b9a66431e0cb0b206a23fc7dd7f1d9a226f9a503a487",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000011v1.0.pdf.ots",
+  "pages": 4,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/d7933aabceb8b33d06b4b0f9d7ae51d98f84b6a6/OpenRSI-Physics/physics-commons-pc91580",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15850"
+}

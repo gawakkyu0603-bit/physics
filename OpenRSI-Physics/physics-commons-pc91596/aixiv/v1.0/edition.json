@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91596",
+  "title": "The second-order cost of hiding reverse timing",
+  "folder": "OpenRSI-Physics/physics-commons-pc91596",
+  "aiXiv": "aixiv.270102.000016v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000016v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000016v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000016v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91596/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91596.pdf",
+  "sha256": "7ee982a30238ee52a589926e435a781727fc4dd99350fff2dccb3bef354660de",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000016v1.0.pdf.ots",
+  "pages": 6,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/6a350d7482fea78c73ea6d0dcb7861ecc3d53150/OpenRSI-Physics/physics-commons-pc91596",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15951"
+}

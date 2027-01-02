@@ -1,5 +1,7 @@
 # Four phases identify the velocity scale of a projected Kepler signal
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000015) · [aixiv.270102.000015v1.0](https://aixiv.science/abs/aixiv.270102.000015v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91595.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [PC-91595](https://github.com/OpenRSI-Foundation/physics-commons/issues/15785) · [Proof](proof.md) · [Independent internal review](audit.md) · [Work record and references](log.md)

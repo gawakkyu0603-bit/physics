@@ -1,5 +1,7 @@
 # PC-91580 · Two-qubit Wigner distance
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000011) · [aixiv.270102.000011v1.0](https://aixiv.science/abs/aixiv.270102.000011v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91580.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [Problem statement](https://github.com/OpenRSI-Foundation/physics-commons/issues/15749) · [Proof](proof.md) · [Independent audit](audit.md) · [Work record](log.md)

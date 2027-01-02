@@ -1,5 +1,7 @@
 # Every fixed overload bounds the length of a run of closed contacts
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000013) · [aixiv.270102.000013v1.0](https://aixiv.science/abs/aixiv.270102.000013v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91558.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [PC-91558](https://github.com/OpenRSI-Foundation/physics-commons/issues/14429) · [Proof](proof.md) · [Independent technical review](audit.md) · [Research log](log.md)

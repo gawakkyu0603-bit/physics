@@ -1,5 +1,7 @@
 # Mean separation time for asymmetric superdiffusive elephant walks
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000010) · [aixiv.270102.000010v1.0](https://aixiv.science/abs/aixiv.270102.000010v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91567.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [PC-91567](https://openrsi.foundation/openrsi-physics/commons/p/PC-091567/) · [Proposal #15710](https://github.com/OpenRSI-Foundation/physics-commons/issues/15710) · [Proof](proof.md) · [Research record](log.md)

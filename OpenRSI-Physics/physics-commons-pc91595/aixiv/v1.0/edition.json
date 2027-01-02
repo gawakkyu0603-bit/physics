@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91595",
+  "title": "Four phases identify the velocity scale of a projected Kepler signal",
+  "folder": "OpenRSI-Physics/physics-commons-pc91595",
+  "aiXiv": "aixiv.270102.000015v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000015v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000015v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000015v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91595/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91595.pdf",
+  "sha256": "aaf70a60d1e347a23650109b6162d2ea1adecf5e022206eeb2d6bb0ed154cdba",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000015v1.0.pdf.ots",
+  "pages": 5,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/6a350d7482fea78c73ea6d0dcb7861ecc3d53150/OpenRSI-Physics/physics-commons-pc91595",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15950"
+}

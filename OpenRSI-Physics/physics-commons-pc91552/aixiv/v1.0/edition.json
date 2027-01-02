@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91552",
+  "title": "A logarithmic efficiency bound for gratings with free spectral phase",
+  "folder": "OpenRSI-Physics/physics-commons-pc91552",
+  "aiXiv": "aixiv.270102.000014v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000014v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000014v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000014v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91552/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91552.pdf",
+  "sha256": "d25ccbdd3c0325c9057412c5b94fe16e9be1ca408770ac2f23eb403415b549df",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000014v1.0.pdf.ots",
+  "pages": 4,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/831d8a31fd6963c839d781750dc0f62fffd068b6/OpenRSI-Physics/physics-commons-pc91552",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15914"
+}

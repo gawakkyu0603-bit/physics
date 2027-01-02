@@ -1,5 +1,7 @@
 # A single phase mask attains the full asymptotic receiver optimum
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000019) · [aixiv.270102.000019v1.0](https://aixiv.science/abs/aixiv.270102.000019v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91609.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [Proof](proof.md) · [Proof review](audit.md) · [Scope review](scope-review.md) · [Work record and literature](log.md)

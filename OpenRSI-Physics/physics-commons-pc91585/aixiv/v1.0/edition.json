@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91585",
+  "title": "One twelfth per generation in the two-dimensional hierarchical Lorentz mirror model",
+  "folder": "OpenRSI-Physics/physics-commons-pc91585",
+  "aiXiv": "aixiv.270102.000012v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000012v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000012v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000012v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91585/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91585.pdf",
+  "sha256": "6fc2cfd756bcd8773fa03a57876c744e06777d457ac6695b7a754f20aa46371a",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000012v1.0.pdf.ots",
+  "pages": 4,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/d7933aabceb8b33d06b4b0f9d7ae51d98f84b6a6/OpenRSI-Physics/physics-commons-pc91585",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15851"
+}

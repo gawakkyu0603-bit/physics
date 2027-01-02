@@ -1,5 +1,7 @@
 # A logarithmic efficiency bound for gratings with free spectral phase
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000014) · [aixiv.270102.000014v1.0](https://aixiv.science/abs/aixiv.270102.000014v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91552.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [Question #15692](https://github.com/OpenRSI-Foundation/physics-commons/issues/15692) asks whether optimizing an unrestricted spectral phase can change the rate at which the best guaranteed efficiency approaches its limit. The answer is no. [Zhang and Cui](https://github.com/DelicateNorman/broadband-relief-grating-floor/blob/ecdc6fcdf96745c3bd45617cf062783f4609d1a9/proof.md) obtained the lower construction, the unrestricted limit and an affine-phase rate. The [proof](proof.md) establishes the missing unrestricted upper rate through an inequality for ordered complex correlations. The coefficient is deliberately loose.

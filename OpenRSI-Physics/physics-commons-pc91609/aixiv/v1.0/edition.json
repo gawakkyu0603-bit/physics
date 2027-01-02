@@ -1,0 +1,16 @@
+{
+  "paper": "PC-91609",
+  "title": "A single phase mask attains the full asymptotic receiver optimum",
+  "folder": "OpenRSI-Physics/physics-commons-pc91609",
+  "aiXiv": "aixiv.270102.000019v1.0",
+  "aiXiv_url": "https://aixiv.science/abs/aixiv.270102.000019v1.0",
+  "aiXiv_pdf": "https://aixiv.science/pdf/aixiv.270102.000019v1.0.pdf",
+  "aiXiv_receipt": "timestamps/openrsi-physics/aixiv.270102.000019v1.0.pdf.ots",
+  "guide": "https://gawakkyu0603-bit.github.io/physics/en/openrsi-physics/pc91609/index.html",
+  "pdf": "docs/downloads/aixiv-20270102/PC-91609.pdf",
+  "sha256": "f7ae9e37431b5b210f7f9c0f4119689a23cf950d8fdba9e2acdce09da16b2bbf",
+  "receipt": "timestamps/openrsi-physics/aixiv.270102.000019v1.0.pdf.ots",
+  "pages": 6,
+  "materials": "https://github.com/gawakkyu0603-bit/physics/tree/8a217917d246a968b70fff90e83d9a14642dcf73/OpenRSI-Physics/physics-commons-pc91609",
+  "commons": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15956"
+}

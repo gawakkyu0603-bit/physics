@@ -1,5 +1,7 @@
 # The sharp finite-displacement cost for a pressure-release sphere
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000018) · [aixiv.270102.000018v1.0](https://aixiv.science/abs/aixiv.270102.000018v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91607.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [PC-91607](https://github.com/OpenRSI-Foundation/physics-commons/issues/15787) · [Proof](proof.md) · [Independent internal review](audit.md) · [Work record and references](log.md)

@@ -1,5 +1,7 @@
 # The second-order cost of hiding reverse timing
 
+[aiXiv](https://aixiv.science/abs/aixiv.270102.000016) · [aixiv.270102.000016v1.0](https://aixiv.science/abs/aixiv.270102.000016v1.0) · [Submitted PDF](https://gawakkyu0603-bit.github.io/physics/downloads/aixiv-20270102/PC-91596.pdf) · [Source and receipt](aixiv/v1.0/README.md)
+
 Yohtaro Soga · Independent researcher
 
 [Proof](proof.md) · [Independent internal review](audit.md) · [Work record](log.md)
